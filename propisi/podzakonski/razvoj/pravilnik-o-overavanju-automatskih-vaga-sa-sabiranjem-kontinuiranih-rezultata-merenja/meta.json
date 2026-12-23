@@ -1,0 +1,62 @@
+{
+  "id": "pravilnik-o-overavanju-automatskih-vaga-sa-sabiranjem-kontinuiranih-rezultata-merenja",
+  "naziv": "Pravilnik o overavanju automatskih vaga sa sabiranjem kontinuiranih rezultata merenja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-metrologiji",
+      "clanovi": [
+        "23",
+        "25"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "3. Metrologija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "93/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/04320c93-6d61-4b86-a141-ad039842516c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/04320c93-6d61-4b86-a141-ad039842516c?lawActId=436275",
+    "pis_guid": "04320c93-6d61-4b86-a141-ad039842516c",
+    "pis_id": 436275,
+    "verzija_guid": "A6F44937-CB08-493D-8CB4-8FB6A41C00AD",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2023/93/1",
+    "glasnici_u_pis": [
+      "93/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "721845e77ae2478bc4731da917b1508459d3be48659d44ff3bab65c949340464",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-odredjenim-opasnim-biocidnim-proizvodima-koji-ne-mogu-da-se-stavljaju-u-promet",
+  "naziv": "Pravilnik o određenim opasnim biocidnim proizvodima koji ne mogu da se stavljaju u promet za opštu upotrebu",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Agencije za hemikalije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-biocidnim-proizvodima",
+      "clanovi": [
+        "40"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-05-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/584426bd-0103-460e-b17a-f3258f4ae9d9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/584426bd-0103-460e-b17a-f3258f4ae9d9?lawActId=418766",
+    "pis_guid": "584426bd-0103-460e-b17a-f3258f4ae9d9",
+    "pis_id": 418766,
+    "verzija_guid": "B608134F-C9D5-453D-BC51-1312A1F0B51A",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2011/37/3",
+    "glasnici_u_pis": [
+      "37/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8205ceaf6409445801a5a12dd72b73199f9ebad98057341fd909c003eb072293",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

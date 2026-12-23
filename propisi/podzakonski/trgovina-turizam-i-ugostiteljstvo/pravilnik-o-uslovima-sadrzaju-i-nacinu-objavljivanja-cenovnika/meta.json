@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika",
+  "naziv": "Pravilnik o uslovima, sadržaju i načinu objavljivanja cenovnika",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar unutrašnje i spoljne trgovine",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-potrosaca",
+      "clanovi": [
+        "6"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina, javne nabavke i zaštita potrošača"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "76/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-08-21"
+    },
+    {
+      "broj": "98/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-10-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "98/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7c141789-a2ea-48cd-a732-1c087544f895",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7c141789-a2ea-48cd-a732-1c087544f895?lawActId=440714",
+    "pis_guid": "7c141789-a2ea-48cd-a732-1c087544f895",
+    "pis_id": 440714,
+    "verzija_guid": "cc8be885-316d-4ae1-b7b6-cbd6014ef2c6",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2026/76/3",
+    "glasnici_u_pis": [
+      "76/2026",
+      "98/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a71b3c62d34fd3ff0066e145d74c181dc00b05d47721429f1e7c1c3032fdeb0e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

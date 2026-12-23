@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn-8-1978",
+  "naziv": "Pravilnik o tehničkim i eksploatacionim uslovima pod kojima se mogu koristiti radio-difuzne stanice za emisije crno-bele televizije i televizije u boji",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 136. tačka 1a. Zakona o osnovama sistema veza (“Službeni list SFRJ”, br. 24/74 i 29/77), u sporazumu sa predsednikom Saveznog komiteta za energetiku i industriju, presednik Saveznog komiteta za saobraćaj i veze propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/1978",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1978-02-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/1978",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c02eed1a-1815-483d-a13b-ad0c5ac77b23",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c02eed1a-1815-483d-a13b-ad0c5ac77b23?lawActId=425674",
+    "pis_guid": "c02eed1a-1815-483d-a13b-ad0c5ac77b23",
+    "pis_id": 425674,
+    "verzija_guid": "98A7453D-B0AD-46F8-A04E-B9F9E6509B70",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1978/8/5",
+    "glasnici_u_pis": [
+      "8/1978"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7dc8f5bb8c869e87f4d2bb3008f930e4b09bfb3890d991b06b24a56fd88b051e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

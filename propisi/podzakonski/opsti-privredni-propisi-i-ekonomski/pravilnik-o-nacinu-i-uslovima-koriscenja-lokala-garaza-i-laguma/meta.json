@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-nacinu-i-uslovima-koriscenja-lokala-garaza-i-laguma",
+  "naziv": "Pravilnik o načinu i uslovima korišćenja lokala, garaža i laguma",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Javnog preduzeća za skloništa",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 8. tačka 10. Odluke o osnivanju Javnog preduzeća za skloništa („Službeni glasnik RS”, br. 3/92 i 63/01) i člana 37. tačka 13. Statuta Javnog preduzeća za skloništa",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "1. Privredna društva, preduzeća i preduzetnici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "113/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-10-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "113/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9eaa8fb4-03b0-416b-a1fc-df3c3dcfa87d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9eaa8fb4-03b0-416b-a1fc-df3c3dcfa87d?lawActId=409604",
+    "pis_guid": "9eaa8fb4-03b0-416b-a1fc-df3c3dcfa87d",
+    "pis_id": 409604,
+    "verzija_guid": "C787E59A-53A4-4F14-BB84-0254CC190C75",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/statut/2004/113/1",
+    "glasnici_u_pis": [
+      "113/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "066e53dc4325f8a6cef40417c28b45b320eb6c936a8b736d8c71e5cc1f173eb7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

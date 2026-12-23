@@ -1,0 +1,71 @@
+{
+  "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-masina-za-susenje-vesa-sa-bubnjem-za-domaci",
+  "naziv": "Pravilnik o označavanju energetske efikasnosti mašina za sušenje veša sa bubnjem za domaćinstvo",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rudarstva i energetike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-energetskoj-efikasnosti-i-racionalnoj-upotrebi-energije",
+      "clanovi": [
+        "63"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-04-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5f40bc5c-7ce0-429d-bd61-1bf7675e64ae",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5f40bc5c-7ce0-429d-bd61-1bf7675e64ae?lawActId=438538",
+    "pis_guid": "5f40bc5c-7ce0-429d-bd61-1bf7675e64ae",
+    "pis_id": 438538,
+    "verzija_guid": "b6597ae3-9c03-457d-9ab4-47b0c4a882ed",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2025/31/11",
+    "glasnici_u_pis": [
+      "31/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "09c26cd938e4dfd1ad31d23e0c5ae89e29b98e3af2a7f3e8719195670c7c3714",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

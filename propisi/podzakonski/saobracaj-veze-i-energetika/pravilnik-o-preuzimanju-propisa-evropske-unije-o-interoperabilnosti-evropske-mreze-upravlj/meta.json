@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-preuzimanju-propisa-evropske-unije-o-interoperabilnosti-evropske-mreze-upravlj",
+  "naziv": "Pravilnik o preuzimanju propisa Evropske unije o interoperabilnosti evropske mreže upravljanja vazdušnim saobraćajem",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "265",
+        "237"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "69/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-09-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "69/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b87d79af-0d7b-4afa-8422-518aa54940bc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b87d79af-0d7b-4afa-8422-518aa54940bc?lawActId=413671",
+    "pis_guid": "b87d79af-0d7b-4afa-8422-518aa54940bc",
+    "pis_id": 413671,
+    "verzija_guid": "A4401B93-76D6-493A-826A-A492DEAD9D41",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2011/69/2",
+    "glasnici_u_pis": [
+      "69/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "36808e6234097f9d067dfec6358c5f8c870a67a2401702c3f527f77917d065e9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

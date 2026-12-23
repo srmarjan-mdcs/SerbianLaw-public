@@ -1,0 +1,68 @@
+{
+  "id": "uredba-komisije-eu-o-sprovodjenju-broj-709-2013-od-24-jula-2013-godine-kojom-se-menja-i-do",
+  "naziv": "Uredba Komisije (EU) o sprovođenju broj 709/2013 od 24. jula 2013. godine kojom se menja i dopunjuje Uredba Komisije (EU) 717/10 od 6. avgusta 2010. godine u vezi sa svrstavanjem određenih roba u Kombinovanoj nomenklaturi",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "8. Propisi Evropske unije",
+    "8.17 Propisi objavljeni u 2010. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "74/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-08-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "74/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/73680634-4a2c-4505-917a-9fc8c8875173",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/73680634-4a2c-4505-917a-9fc8c8875173?lawActId=417597",
+    "pis_guid": "73680634-4a2c-4505-917a-9fc8c8875173",
+    "pis_id": 417597,
+    "verzija_guid": "67206CE3-863A-4E58-B22C-CA9CC89F7924",
+    "eli": "/eli/rep/sgrs/ministarstva/uredba/2013/74/12",
+    "glasnici_u_pis": [
+      "74/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7e2f7a5b019228225afa563312f392f2f21e2a5c0bab71c9de358bbacf11bed9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

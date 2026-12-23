@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj",
+  "naziv": "Pravilnik o prijavljivanju, istraživanju, evidentiranju, statističkom praćenju i objavljivanju podataka o nesrećama i nezgodama",
+  "vrsta": "pravilnik",
+  "donosilac": "Vršilac dužnosti direktora Direkcije za železnice",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-u-zeleznickom-saobracaju",
+      "clanovi": [
+        "94"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "32/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-04-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "32/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ae92a00b-8c4d-46c8-9d0f-2565e9ad81dc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ae92a00b-8c4d-46c8-9d0f-2565e9ad81dc?lawActId=431987",
+    "pis_guid": "ae92a00b-8c4d-46c8-9d0f-2565e9ad81dc",
+    "pis_id": 431987,
+    "verzija_guid": "16629A43-A729-4BEA-810E-FA44A6330661",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2021/32/2",
+    "glasnici_u_pis": [
+      "32/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "71e45711eab34573ab5e23a0952989716bf6ebbc7e88048a94c1c03f1109c895",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

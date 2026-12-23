@@ -1,0 +1,89 @@
+{
+  "id": "pravilnik-o-katastarskom-premeru-obnovi-katastra-i-geodetskim-radovima-u-odrzavanju-katast",
+  "naziv": "Pravilnik o katastarskom premeru, obnovi katastra i geodetskim radovima u održavanju katastra nepokretnosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Republičkog geodetskog zavoda",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "181"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "1. Premer i katastar"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-06"
+    },
+    {
+      "broj": "26/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-03-13"
+    },
+    {
+      "broj": "122/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-10-09"
+    },
+    {
+      "broj": "93/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-27"
+    },
+    {
+      "broj": "100/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-10-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "100/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bb81325d-147a-4dac-a794-e756195f5fda",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bb81325d-147a-4dac-a794-e756195f5fda?lawActId=440733",
+    "pis_guid": "bb81325d-147a-4dac-a794-e756195f5fda",
+    "pis_id": 440733,
+    "verzija_guid": "dbd42312-c4c0-4bff-b5ee-7792808c1f41",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2019/7/1",
+    "glasnici_u_pis": [
+      "7/2019",
+      "26/2020",
+      "122/2020",
+      "93/2023",
+      "100/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ed38eeea3c4939c821e674f41700e7334c4c09eb9dd9aa8aa61a780f58dbd2fe",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

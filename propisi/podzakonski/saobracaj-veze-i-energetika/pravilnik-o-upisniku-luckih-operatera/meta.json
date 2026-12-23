@@ -1,0 +1,70 @@
+{
+  "id": "pravilnik-o-upisniku-luckih-operatera",
+  "naziv": "Pravilnik o upisniku lučkih operatera",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Agencije za upravljanje lukama",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama",
+      "clanovi": [
+        "226"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-01-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/678e9412-953a-4f0f-bb5f-b35a7dbef898",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/678e9412-953a-4f0f-bb5f-b35a7dbef898?lawActId=429694",
+    "pis_guid": "678e9412-953a-4f0f-bb5f-b35a7dbef898",
+    "pis_id": 429694,
+    "verzija_guid": "373AE6D6-CE38-4FBE-8D6B-76FBA5B9A435",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2020/1/5",
+    "glasnici_u_pis": [
+      "1/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "035c040f0d698e94ddafcbd692a98b4e3cd51fb10ecc2c9594dd3ae2a8d297e1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 13"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

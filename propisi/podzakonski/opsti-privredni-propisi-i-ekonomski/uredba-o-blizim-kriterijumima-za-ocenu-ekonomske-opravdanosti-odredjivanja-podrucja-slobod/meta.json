@@ -1,0 +1,70 @@
+{
+  "id": "uredba-o-blizim-kriterijumima-za-ocenu-ekonomske-opravdanosti-odredjivanja-podrucja-slobod",
+  "naziv": "Uredba o bližim kriterijumima za ocenu ekonomske opravdanosti određivanja područja slobodne zone",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-slobodnim-zonama",
+      "clanovi": [
+        "7"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "6. Slobodne zone"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-04-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8b8f7fa5-4c6d-426e-a9b0-9fb254b2ac83",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8b8f7fa5-4c6d-426e-a9b0-9fb254b2ac83?lawActId=430336",
+    "pis_guid": "8b8f7fa5-4c6d-426e-a9b0-9fb254b2ac83",
+    "pis_id": 430336,
+    "verzija_guid": "3DB9DC2F-6CB2-4047-9178-6D2B87A6FB96",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2020/63/1",
+    "glasnici_u_pis": [
+      "63/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0cd5b9587b9a60281412624e115ebe6925a80ecabca14241736435a6722be263",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

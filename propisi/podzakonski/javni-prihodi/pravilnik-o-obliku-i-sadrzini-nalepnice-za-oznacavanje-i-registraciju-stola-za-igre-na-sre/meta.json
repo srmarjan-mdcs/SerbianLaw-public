@@ -1,0 +1,69 @@
+{
+  "id": "pravilnik-o-obliku-i-sadrzini-nalepnice-za-oznacavanje-i-registraciju-stola-za-igre-na-sre",
+  "naziv": "Pravilnik o obliku i sadržini nalepnice za označavanje i registraciju stola za igre na sreću, automata za igre na sreću i uplatno-isplatnog mesta u kladionici",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-igrama-na-srecu",
+      "clanovi": [
+        "45",
+        "74",
+        "89"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "7. Igre na sreću"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "152/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-18"
+    },
+    {
+      "broj": "31/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-04-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0b7da36d-4539-4681-89c7-342732427b79",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0b7da36d-4539-4681-89c7-342732427b79?lawActId=438527",
+    "pis_guid": "0b7da36d-4539-4681-89c7-342732427b79",
+    "pis_id": 438527,
+    "verzija_guid": "d7f5f0a8-4b84-4d0e-9ad8-d665eaab9373",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2020/152/4",
+    "glasnici_u_pis": [
+      "152/2020",
+      "31/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "505063c4963ad21014b9cb4aab619150dff0e97e75b8fa65bfb64db14096f7af",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

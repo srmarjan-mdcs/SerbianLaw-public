@@ -1,0 +1,80 @@
+{
+  "id": "pravilnik-o-naucnim-umetnickim-odnosno-strucnim-oblastima-u-okviru-obrazovno-naucnih-odnos",
+  "naziv": "Pravilnik o naučnim, umetničkim, odnosno stručnim oblastima u okviru obrazovno-naučnih, odnosno obrazovno-umetničkih polja",
+  "vrsta": "pravilnik",
+  "donosilac": "Nacionalni savet za visoko obrazovanje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-visokom-obrazovanju",
+      "clanovi": [
+        "12"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "114/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-12-20"
+    },
+    {
+      "broj": "24/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-03-11"
+    },
+    {
+      "broj": "115/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-12-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "115/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9efa625a-0eeb-4e55-b282-48f3aa0edeb2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9efa625a-0eeb-4e55-b282-48f3aa0edeb2?lawActId=436618",
+    "pis_guid": "9efa625a-0eeb-4e55-b282-48f3aa0edeb2",
+    "pis_id": 436618,
+    "verzija_guid": "1CBCEF7F-C58C-48FD-99F1-7E787A576FE3",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2017/114/1",
+    "glasnici_u_pis": [
+      "114/2017",
+      "24/2020",
+      "115/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5e3e2e4251578c8fb2709586f84dbab83308ccd73153aaf424570adb3d31beac",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

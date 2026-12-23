@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-izdavanju-licence-za-uzajamnu-katalogizaciju",
+  "naziv": "Pravilnik o izdavanju licence za uzajamnu katalogizaciju",
+  "vrsta": "pravilnik",
+  "donosilac": "Osnivači Virtuelne bibloteke Srbije: Narodna biblioteka Srbije, Beograd, Biblioteka Matice srpske, Novi Sad i Univerzitetska biblioteka „Svetozar Marković”, Beograd",
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "13. Biblioteke, muzeji i arhivi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "70/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-08-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "70/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a7e9b285-1558-41b1-a3f6-e6c6433c9845",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a7e9b285-1558-41b1-a3f6-e6c6433c9845?lawActId=425615",
+    "pis_guid": "a7e9b285-1558-41b1-a3f6-e6c6433c9845",
+    "pis_id": 425615,
+    "verzija_guid": "008DB8E8-6E46-4199-B42E-79136E596E18",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2009/70/1",
+    "glasnici_u_pis": [
+      "70/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "017c5a64b80b5ad3a710d5a0e90f7bccb873295b564756f59d35da96c946a65f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

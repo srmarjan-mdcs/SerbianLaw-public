@@ -1,0 +1,79 @@
+{
+  "id": "uredba-komisije-ez-broj-216-2006-od-8-februara-2006-godine-u-vezi-sa-svrstavanjem-odredjen",
+  "naziv": "Uredba Komisije (EZ) broj 216/2006 od 8. februara 2006. godine u vezi sa svrstavanjem određenih roba prema Kombinovanoj nomenklaturi",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "8. Propisi Evropske unije",
+    "8.17 Propisi objavljeni u 2010. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-01-15"
+    },
+    {
+      "broj": "2/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-01-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1be0ab6a-0b78-40eb-b16d-e1d9fca58bec",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1be0ab6a-0b78-40eb-b16d-e1d9fca58bec?lawActId=417649",
+    "pis_guid": "1be0ab6a-0b78-40eb-b16d-e1d9fca58bec",
+    "pis_id": 417649,
+    "verzija_guid": "3A99CCDD-4C89-4241-B648-00AD8E159F5D",
+    "eli": "/eli/rep/sgrs/ministarstva/uredba/2010/2/1",
+    "glasnici_u_pis": [
+      "2/2010",
+      "2/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0e10b7808c1a55ab239176af252e4aca3054f8828646f0bf76863a8c7d9370db",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 2/2010; registar: 2/2010, 2/2010"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

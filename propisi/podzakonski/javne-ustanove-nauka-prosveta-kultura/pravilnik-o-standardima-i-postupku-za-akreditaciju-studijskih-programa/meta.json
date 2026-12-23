@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-standardima-i-postupku-za-akreditaciju-studijskih-programa",
+  "naziv": "Pravilnik o standardima i postupku za akreditaciju studijskih programa",
+  "vrsta": "pravilnik",
+  "donosilac": "Nacionalni savet za visoko obrazovanje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-visokom-obrazovanju",
+      "clanovi": [
+        "12"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-01-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7570c5cf-2ba4-4ebb-821a-d5f17d46bbd8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7570c5cf-2ba4-4ebb-821a-d5f17d46bbd8?lawActId=439666",
+    "pis_guid": "7570c5cf-2ba4-4ebb-821a-d5f17d46bbd8",
+    "pis_id": 439666,
+    "verzija_guid": "d4311783-4224-4697-bc50-7c4c733a90d9",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2026/8/4",
+    "glasnici_u_pis": [
+      "8/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "721318732d005453bfc6407e3ea719351085395a8376bd0b2126968c6c21db4a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

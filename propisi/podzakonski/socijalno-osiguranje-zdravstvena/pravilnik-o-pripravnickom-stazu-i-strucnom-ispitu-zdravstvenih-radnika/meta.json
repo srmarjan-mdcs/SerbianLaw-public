@@ -1,0 +1,82 @@
+{
+  "id": "pravilnik-o-pripravnickom-stazu-i-strucnom-ispitu-zdravstvenih-radnika",
+  "naziv": "Pravilnik o pripravničkom stažu i stručnom ispitu zdravstvenih radnika",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "166",
+        "168"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "2. Zdravstvena zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-05-10"
+    },
+    {
+      "broj": "65/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-06-03"
+    },
+    {
+      "broj": "66/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-06-10"
+    },
+    {
+      "broj": "68/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-08-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "68/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/011c56c7-81f9-4719-be10-b9bd1149e8ec",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/011c56c7-81f9-4719-be10-b9bd1149e8ec?lawActId=435891",
+    "pis_guid": "011c56c7-81f9-4719-be10-b9bd1149e8ec",
+    "pis_id": 435891,
+    "verzija_guid": "CE16622D-72FB-4EDA-8B0B-11A098DA573D",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/33/4",
+    "glasnici_u_pis": [
+      "33/2019",
+      "65/2022",
+      "66/2022",
+      "68/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b46c92a3c82901454b283a96aac5fc10683790008f607dc03d58dcf71aafb427",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "pravilnik-o-upisu-zaloznog-prava-na-investicionim-jedinicama-alternativnih-investicionih-f",
+  "naziv": "Pravilnik o upisu založnog prava na investicionim jedinicama alternativnih investicionih fondova i otvorenih investicionih fondova sa javnom ponudom",
+  "vrsta": "pravilnik",
+  "donosilac": "Komisija za hartije od vrednosti",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-otvorenim-investicionim-fondovima-sa-javnom-ponudom",
+      "clanovi": [
+        "3"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-alternativnim-investicionim-fondovima",
+      "clanovi": [
+        "115a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-02-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/954a67cd-1996-4946-adf8-bb476d620ad5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/954a67cd-1996-4946-adf8-bb476d620ad5?lawActId=438221",
+    "pis_guid": "954a67cd-1996-4946-adf8-bb476d620ad5",
+    "pis_id": 438221,
+    "verzija_guid": "0e4e1cb5-392f-41d4-a447-85d90fba232d",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2025/13/1",
+    "glasnici_u_pis": [
+      "13/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e2e08e1b26fb9bb51c89c1eb94bc38989be1222d01c81d6c418aa8cb053e0eac",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

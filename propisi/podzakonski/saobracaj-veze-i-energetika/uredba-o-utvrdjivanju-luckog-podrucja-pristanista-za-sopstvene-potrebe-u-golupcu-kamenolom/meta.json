@@ -1,0 +1,70 @@
+{
+  "id": "uredba-o-utvrdjivanju-luckog-podrucja-pristanista-za-sopstvene-potrebe-u-golupcu-kamenolom",
+  "naziv": "Uredba o utvrđivanju lučkog područja pristaništa za sopstvene potrebe u Golupcu, kamenolom „Jelenska stena”",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama",
+      "clanovi": [
+        "214a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-02-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/778cd936-9622-46ff-a522-9ce9afc2f022",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/778cd936-9622-46ff-a522-9ce9afc2f022?lawActId=429865",
+    "pis_guid": "778cd936-9622-46ff-a522-9ce9afc2f022",
+    "pis_id": 429865,
+    "verzija_guid": "BB34BF38-0799-4FA7-B33B-8DF271514D2E",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2020/11/5",
+    "glasnici_u_pis": [
+      "11/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8a20d72b1b3f3d6203894b2e435e0cbdc90c62ab75bed7301ac925ec3a3eb873",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

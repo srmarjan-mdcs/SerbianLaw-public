@@ -1,0 +1,75 @@
+{
+  "id": "pravilnik-o-tehnickim-normativima-za-rukovanje-i-skladistenje-djubriva-u-cvrstom-stanju-ko",
+  "naziv": "Pravilnik o tehničkim normativima za rukovanje i skladištenje đubriva u čvrstom stanju koja sadrže amonijum-nitrat",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-standardizaciji",
+      "clanovi": [
+        "81"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/1991",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1991-07-19"
+    },
+    {
+      "broj": "70/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-09-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "70/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0c2a1ab6-e936-47f8-81bd-cf510455bbce",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0c2a1ab6-e936-47f8-81bd-cf510455bbce?lawActId=421380",
+    "pis_guid": "0c2a1ab6-e936-47f8-81bd-cf510455bbce",
+    "pis_id": 421380,
+    "verzija_guid": "E8AF85E9-38AC-46EE-819B-9D639BEB212D",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1991/55/2",
+    "glasnici_u_pis": [
+      "55/1991",
+      "70/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0357509bb0e1d44f4fd9321915e157ad81f2694ce1d1f78a60f2c2edac8d45d4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "pravilnik-o-nacinu-i-kriterijumima-za-davanje-stanova-u-zakup-i-dodeljivanje-stambenih-zaj",
+  "naziv": "Pravilnik o načinu i kriterijumima za davanje stanova u zakup i dodeljivanje stambenih zajmova za rešavanje stambenih pitanja zaposlenih u Vojsci Jugoslavije",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 22. stav 2. Zakona o imovini Savezne Republike Jugoslavije (“Službeni list SRJ”, br. 41/93 i 24/94), savezni ministar za odbranu, u saglasnosti sa Saveznom vladom, propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "1. Oblici svojine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "45/1995",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1995-10-06"
+    },
+    {
+      "broj": "28/1996",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1996-07-21"
+    },
+    {
+      "broj": "56/1996",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1996-11-22"
+    },
+    {
+      "broj": "42/1997",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1997-08-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "42/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0a0f6b8a-6d7e-4c99-b112-62293ea5eb36",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0a0f6b8a-6d7e-4c99-b112-62293ea5eb36?lawActId=424735",
+    "pis_guid": "0a0f6b8a-6d7e-4c99-b112-62293ea5eb36",
+    "pis_id": 424735,
+    "verzija_guid": "6ADAA6CB-2866-4F0F-A28A-C74DEFD9CABC",
+    "eli": "/eli/rep/slsrj/ministarstva/pravilnik/1995/45/2",
+    "glasnici_u_pis": [
+      "45/1995",
+      "28/1996",
+      "56/1996",
+      "42/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "782570cea177adb287173c2422e3fa5cfde691c8034e4c89f25b830d5177f775",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

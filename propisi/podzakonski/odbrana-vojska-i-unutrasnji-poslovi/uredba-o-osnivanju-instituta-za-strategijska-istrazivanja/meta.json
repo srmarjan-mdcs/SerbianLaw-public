@@ -1,0 +1,81 @@
+{
+  "id": "uredba-o-osnivanju-instituta-za-strategijska-istrazivanja",
+  "naziv": "Uredba o osnivanju Instituta za strategijska istraživanja",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vojnim-skolama-i-vojnim-naucnoistrazivackim-ustanovama",
+      "clanovi": [
+        "129"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "2. Vojska Srbije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "53/2000",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2000-10-06"
+    },
+    {
+      "broj": "81/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-11-01"
+    },
+    {
+      "broj": "95/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-11-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7256b630-24c0-4c98-a4dc-54de23e4dd52",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7256b630-24c0-4c98-a4dc-54de23e4dd52?lawActId=425844",
+    "pis_guid": "7256b630-24c0-4c98-a4dc-54de23e4dd52",
+    "pis_id": 425844,
+    "verzija_guid": "DD4B4066-A4D7-4B9B-A367-DDB3E3FF5AFA",
+    "eli": null,
+    "glasnici_u_pis": [
+      "53/2000",
+      "81/2011",
+      "95/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "28aefc0ca581133b1dbdcdd35e7132177095c13be702b3173db5f6ed8fd244da",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

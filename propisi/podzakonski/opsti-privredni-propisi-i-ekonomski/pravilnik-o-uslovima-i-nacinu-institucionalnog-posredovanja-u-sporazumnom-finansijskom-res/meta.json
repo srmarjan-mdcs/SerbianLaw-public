@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-uslovima-i-nacinu-institucionalnog-posredovanja-u-sporazumnom-finansijskom-res",
+  "naziv": "Pravilnik o uslovima i načinu institucionalnog posredovanja u sporazumnom finansijskom restrukturiranju",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Privredne komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-sporazumnom-finansijskom-restrukturiranju",
+      "clanovi": [
+        "14"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "1. Privredna društva, preduzeća i preduzetnici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-12-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4b6afeda-7ff4-4046-be5b-8fcadcbea075",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4b6afeda-7ff4-4046-be5b-8fcadcbea075?lawActId=425343",
+    "pis_guid": "4b6afeda-7ff4-4046-be5b-8fcadcbea075",
+    "pis_id": 425343,
+    "verzija_guid": "B7CDB90F-6DF5-4694-9DA9-192CC8618ED2",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2015/109/1",
+    "glasnici_u_pis": [
+      "109/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5d77c897067974185bdcdc64e7dd45bca7eb2c04ea1e46528487d088b5c24682",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

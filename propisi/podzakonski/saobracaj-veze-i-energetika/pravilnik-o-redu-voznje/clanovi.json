@@ -1,0 +1,5630 @@
+{
+ "akt": "pravilnik-o-redu-voznje",
+ "verzija": "1/2020",
+ "uvod": [
+  "Na osnovu člana 34. stav 12. Zakona o železnici („Službeni glasnik RS”, broj 41/18),",
+  "Vršilac dužnosti direktora Direkcije za železnice donosi",
+  "PRAVILNIK",
+  "o redu vožnje",
+  "\"Službeni glasnik RS\", br. 58 od 16. avgusta 2019, 1 od 10. januara 2020."
+ ],
+ "sluzbeni_glasnik": [
+  "58/2019",
+  "1/2020"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet uređivanja",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se sastavni delovi reda vožnje, oblik i njihova sadržina.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Značenje pojedinih izraza",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi koji se upotrebljavaju u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-2/st-1/t-1",
+       "tekst": "1) APB je automatski pružni blok;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-2/st-1/t-2",
+       "tekst": "2) AS je autostop uređaj;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-2/st-1/t-3",
+       "tekst": "3) V je brzina izražena u km/h;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-2/st-1/t-4",
+       "tekst": "4) GP je gradsko-prigradski voz;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-2/st-1/t-5",
+       "tekst": "5) ES je EuroCity voz;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-2/st-1/t-6",
+       "tekst": "6) IC je InterCity voz;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-2/st-1/t-7",
+       "tekst": "7) IR je Inter Regio voz;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-2/st-1/t-8",
+       "tekst": "8) KM je kontaktna mreža;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-2/st-1/t-9",
+       "tekst": "9) L je dužina izražena u metrima;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-2/st-1/t-10",
+       "tekst": "10) MZ je međustanična zavisnost;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-2/st-1/t-11",
+       "tekst": "11) Q je masa izražena u tonama;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-2/st-1/t-12",
+       "tekst": "12) RDV je radio-dispečerska veza;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-2/st-1/t-13",
+       "tekst": "13) Re je Regio voz;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-2/st-1/t-14",
+       "tekst": "14) REh je Regio Express voz;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-2/st-1/t-15",
+       "tekst": "15) SS su signalno-sigurnosni uređaji;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-2/st-1/t-16",
+       "tekst": "16) TK je telekomanda;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-2/st-1/t-17",
+       "tekst": "17) TT su telekomunikaciona postrojenja;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-2/st-1/t-18",
+       "tekst": "18) „Upravljač” označava upravljača infrastrukture."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Sastavni delovi reda vožnje",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "1. Sastavni delovi reda vožnje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sastavni delovi reda vožnje su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-3/st-1/t-1",
+       "tekst": "1) grafikon saobraćaja vozova;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-3/st-1/t-2",
+       "tekst": "2) knjižica reda vožnje;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-3/st-1/t-3",
+       "tekst": "3) izvodi iz reda vožnje;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-3/st-1/t-4",
+       "tekst": "4) mere za prelazak na novi red vožnje."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-3/st-1"
+    },
+    {
+     "tekst": "Sastavni delovi reda vožnje mogu se objavljivati u štampanom i elektronskom obliku.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-3/st-2"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Univerzalne oznake u redu vožnje",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "2. Oznake u redu vožnje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U redu vožnje upotrebljavaju se sledeće univerzalne oznake:",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-1"
+    },
+    {
+     "tekst": "1)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-2"
+    },
+    {
+     "tekst": "S",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-3"
+    },
+    {
+     "tekst": "= Redom vožnje predviđena vožnja u skretanje. Ova oznaka upisuje se ispred odgovarajućeg vremena dolaska ili polaska u koloni 6 Tabele 25, u zavisnosti da li je vožnja u skretanje pri ulasku ili izlasku.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-4"
+    },
+    {
+     "tekst": "2)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-5"
+    },
+    {
+     "tekst": "= Ulazak voza na slepi (krnji) kolosek ograničenom brzinom od 30 km/h. Upisuje se ispred vremena dolaska u koloni 6 Tabele 25.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-6"
+    },
+    {
+     "tekst": "3)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-7"
+    },
+    {
+     "tekst": "= Ulazak motornog voza ograničenom brzinom od 10 km/h na kolosek koji je zauzet ovakvim vozovima u stanicama u kojima glavni koloseci nisu podeljeni propisanim signalima na ograničene odseke puta vožnje. Upisuje se ispred vremena dolaska u koloni 6 Tabele 25.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-8"
+    },
+    {
+     "tekst": "4)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-9"
+    },
+    {
+     "tekst": "= Ulazak teretnog voza brzinom od Z0 km/h na kolosek na kojem vozu nije obezbeđen put pretrčavanja na izlaznoj strani zbog manevrisanja. Upisuje se ispred vremena dolaska u koloni 6 Tabele 25.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-10"
+    },
+    {
+     "tekst": "5)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-11"
+    },
+    {
+     "tekst": "= Službeno mesto za odnosni voz nije posednuto. Glavni signali izuzetno ne važe za odnosni voz kada kroz njega prolazi u vreme propisanog prekida službe. Voz prolazi kroz službeno mesto brzinom od 50 km/h ukoliko nije propisana niža ograničena brzina. Upisuje se ispred vremena dolaska u koloni 6 Tabele 25. Ova oznaka se ne upisuje kod službenih mesta na TK pruzi",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-12"
+    },
+    {
+     "tekst": "6)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-13"
+    },
+    {
+     "tekst": "= Službeno mesto za odnosni voz nije posednuto samo određenog dana, a glavni signali izuzetno ne važe za odnosni voz. Voz prolazi kroz službeno mesto brzinom od 50 km/h ukoliko nije propisana niža ograničena brzina. Upisuje se ispred vremena dolaska/prolaska u koloni 6 Tabele 25. Zvezdica (*) desno iznad crnog ključa označava da službeno mesto za odnosni voz nije posednuto u dane državnih i verskih praznika koji se obeležavaju neradno.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-14"
+    },
+    {
+     "tekst": "7)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-15"
+    },
+    {
+     "tekst": "= Crni kvadrat sa strelicom označava gurani voz. Upisuje se ispred vremena polaska u koloni 6 Tabele 25.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-16"
+    },
+    {
+     "tekst": "8)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-17"
+    },
+    {
+     "tekst": "—",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-18"
+    },
+    {
+     "tekst": "= Crtica označava redom vožnje nepredviđenu ili tehnički neostvarljivu vožnju preko rasputnice ili skretničkog područja. Upisuje se u kolonu 2 ili 3 Tabele 25.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-19"
+    },
+    {
+     "tekst": "9)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-20"
+    },
+    {
+     "tekst": "↑",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-21"
+    },
+    {
+     "tekst": "↑",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-22"
+    },
+    {
+     "tekst": "↑",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-23"
+    },
+    {
+     "tekst": "= Strelice prema gore označavaju vožnju po nepravilnom koloseku na dvokolosečnoj pruzi. Upisuje se ispred vremena polaska u koloni 6 Tabele 25.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-24"
+    },
+    {
+     "tekst": "10)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-25"
+    },
+    {
+     "tekst": "= Vertikalnom linijom povezane horizontalne crtice označavaju prugu ili deo pruge na kojoj se saobraćaj uzastopnih vozova odvija u staničnom ili odjavnom razmaku. Upisuje se u kolonu 7 Tabele 2 i na grafikonu.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-26"
+    },
+    {
+     "tekst": "11)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-27"
+    },
+    {
+     "tekst": "= Vertikalna linija u vidu povezanih kosih krstića označava prugu ili deo pruge s međustaničnom zavisnošću. Upisuje se u koloni 7 Tabele 2 i na grafikonu.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-28"
+    },
+    {
+     "tekst": "12)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-29"
+    },
+    {
+     "tekst": "= Vertikalna linija u vidu povezanih kružića, označava prugu ili deo pruge opremljen APB-om. Upisuje se u koloni 7 Tabele 2 i na grafikonu.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-30"
+    },
+    {
+     "tekst": "13)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-31"
+    },
+    {
+     "tekst": "= Vertikalna linija u vidu povezanih tačaka, označava prugu ili deo pruge opremljen telekomandom sa APB-om. Upisuje se u koloni 7 Tabele 2 i na grafikonu.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-32"
+    },
+    {
+     "tekst": "14)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-33"
+    },
+    {
+     "tekst": "= Vertikalna linija u vidu povezanih tačaka sa kosim krstićem, označava prugu ili deo pruge opremljen telekomandom sa međustaničnom zavisnošću. Upisuje se u koloni 7 Tabele 2 i na grafikonu.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-34"
+    },
+    {
+     "tekst": "15)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-35"
+    },
+    {
+     "tekst": "= Vertikalna linija u vidu povezanih kvadrata označava prugu ili deo APB pruge sa obostranim saobraćajem. Upisuje se u koloni 7 Tabele 2 i na grafikonu.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-36"
+    },
+    {
+     "tekst": "16)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-37"
+    },
+    {
+     "tekst": "= Vertikalna linija u vidu povezanih crnih kvadrata označava prugu ili deo TK pruge sa obostranim saobraćajem. Upisuje se u koloni 7 Tabele 2 i na grafikonu.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-38"
+    },
+    {
+     "tekst": "17)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-39"
+    },
+    {
+     "tekst": "= Testerasta linija označava elektrificiranu prugu. Upisuje se na grafikonu.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-40"
+    },
+    {
+     "tekst": "18)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-41"
+    },
+    {
+     "tekst": "= Dve uspravne paralelne linije označavaju dvokolosečnu prugu. Upisuje na grafikonu.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-42"
+    },
+    {
+     "tekst": "19)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-43"
+    },
+    {
+     "tekst": "X",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-44"
+    },
+    {
+     "tekst": "= Bavljenje voza za prevoz putnika samo iz saobraćajnih razloga. Upisuje se u koloni 6 Tabele 25 ispred vremena dolaska i na grafikonu.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-45"
+    },
+    {
+     "tekst": "20)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-46"
+    },
+    {
+     "tekst": "Y",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-47"
+    },
+    {
+     "tekst": "= Bavljenje voza za potrebe putnika i iz saobraćajnih razloga. Upisuje se u koloni 6 Tabele 25 ispred vremena dolaska i na grafikonu.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-48"
+    },
+    {
+     "tekst": "21)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-49"
+    },
+    {
+     "tekst": "= Voz saobraća u dane upisane u krugu.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-50"
+    },
+    {
+     "tekst": "22)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-51"
+    },
+    {
+     "tekst": "□",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-52"
+    },
+    {
+     "tekst": "= Voz ne saobraća u dane upisane u kvadratu.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-53"
+    },
+    {
+     "tekst": "23)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-54"
+    },
+    {
+     "tekst": "Dani u nedelji označavaju se brojevima:",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-55"
+    },
+    {
+     "tekst": "1 – Ponedeljak",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-56"
+    },
+    {
+     "tekst": "2 – Utorak",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-57"
+    },
+    {
+     "tekst": "3 – Sreda",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-58"
+    },
+    {
+     "tekst": "4 – Četvrtak",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-59"
+    },
+    {
+     "tekst": "5 – Petak",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-60"
+    },
+    {
+     "tekst": "6 – Subota",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-61"
+    },
+    {
+     "tekst": "7 – Nedelja",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-62"
+    },
+    {
+     "tekst": "24)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-63"
+    },
+    {
+     "tekst": "AS R-1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-64"
+    },
+    {
+     "tekst": "= Označava prvi režim vožnje (odnosno 2, 3, ili E-režim) na (prugama opremljenim auto-stop uređajima, kao i u slučajevima kada se menja režim rada. Upisuje se u koloni 9 Tabele 26.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-65"
+    },
+    {
+     "tekst": "25)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-66"
+    },
+    {
+     "tekst": "RDV A-63",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-67"
+    },
+    {
+     "tekst": "= Označava režim rada (A) i broj kanala (63) lokomotivske radio-dispečerske veze, kao i u slučaju kada se menja broj kanala (kolona 4 Tabele 25 ispod imena službenog mesta).",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-68"
+    },
+    {
+     "tekst": "26)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-69"
+    },
+    {
+     "tekst": "1), 2) ...",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-70"
+    },
+    {
+     "tekst": "= Oznake za napomene koje služe da se označe bliža obaveštenja o nazivu voza, relaciji, periodu saobraćaja i sl.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-71"
+    },
+    {
+     "tekst": "27)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-72"
+    },
+    {
+     "tekst": "sk = skretnica (ako je na otvorenoj pruzi)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-73"
+    },
+    {
+     "tekst": "m = most",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-74"
+    },
+    {
+     "tekst": "pp = putni prelaz",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-75"
+    },
+    {
+     "tekst": "t = tunel",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-76"
+    },
+    {
+     "tekst": "st = slab teren",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-77"
+    },
+    {
+     "tekst": "k = krivina",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-78"
+    },
+    {
+     "tekst": "mr = mesto merenja radioaktivnosti",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-79"
+    },
+    {
+     "tekst": "Uzroci ograničenih brzina označavaju se prikazanim skraćenicama.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-80"
+    },
+    {
+     "tekst": "U koloni 4 Tabele 25 upisuje se kilometarski položaj početka, uzrok i veličina ograničene brzine u kilometrima na čas na sledeći način:",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-81"
+    },
+    {
+     "tekst": "km 125+375 st: 30",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-82"
+    },
+    {
+     "tekst": "28)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-83"
+    },
+    {
+     "tekst": "pb",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-84"
+    },
+    {
+     "tekst": "= Prelom brzine na otvorenoj pruzi. Upisuje se u koloni 4 Tabele 25 između naziva službenih mesta na sledeći način:",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-85"
+    },
+    {
+     "tekst": "km 445+123 pb",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-86"
+    },
+    {
+     "tekst": "29)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-87"
+    },
+    {
+     "tekst": "MV = vučno vozilo posednuto samo mašinovođom",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-88"
+    },
+    {
+     "tekst": "VV = voz saobraća samo s vozovođom",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-89"
+    },
+    {
+     "tekst": "bez = voz saobraća bez vozopratnog osoblja",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-90"
+    },
+    {
+     "tekst": "Vzm = voz saobraća samo sa voznim manevristom",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-91"
+    },
+    {
+     "tekst": "Mv-bez = voz saobraća bez vozopratnog osoblja, samo s mašinovođom na vučnom vozilu",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-92"
+    },
+    {
+     "tekst": "Kdk = voz saobraća samo sa kondukterom/kondukterima",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-93"
+    },
+    {
+     "tekst": "Oznake za pratnju vozova i posedanje vučnih vozila, Upisuju se u koloni 11. Tabele 26.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-94"
+    },
+    {
+     "tekst": "30)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-95"
+    },
+    {
+     "tekst": "SO = saobraćajno otpremništvo",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-96"
+    },
+    {
+     "tekst": "STO = saobraćajno-transportno otpremništvo",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-97"
+    },
+    {
+     "tekst": "Ukr = ukrsnica",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-98"
+    },
+    {
+     "tekst": "TO = transportno otpremništvo",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-99"
+    },
+    {
+     "tekst": "Tov = tovarište",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-100"
+    },
+    {
+     "tekst": "Staj = stajalište",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-101"
+    },
+    {
+     "tekst": "MP = mesto prelaza",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-102"
+    },
+    {
+     "tekst": "Odj = odjavnica",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-103"
+    },
+    {
+     "tekst": "GS = granična stanica na TK pruzi",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-104"
+    },
+    {
+     "tekst": "Rasp = rasputnica",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-105"
+    },
+    {
+     "tekst": "Oznake za bliže definisanje vrste službenog mesta. Upisuju se iza imena službenog mesta, osim stanica, u grafikonu i svim obrascima u kojima se navodi spisak službenih mesta.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-4/st-106"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Primeri oblika slova i brojeva koji se koriste u redu vožnje",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "2. Oznake u redu vožnje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Primeri oblika slova kojima se označavaju službena mesta s obzirom na ulogu na pruzi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-5/st-1/t-1",
+       "tekst": "1) NIŠ"
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-5/st-1"
+    },
+    {
+     "tekst": "naziv prve i poslednje stanice date u tabelarnom pregledu reda vožnje štampa se velikim boldovanim slovima;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-5/st-2/t-1",
+       "tekst": "2) RUMA"
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-5/st-2"
+    },
+    {
+     "tekst": "naziv službenog mesta štampan velikim slovima označava službeno mesto većeg značaja na pruzi (ranžirna, rasporedna, odvojna i sl. stanica), odnosno službeno mesto od značaja za organizaciju saobraćaja voza;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-5/st-3/t-1",
+       "tekst": "3) Vrbnica"
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-5/st-3"
+    },
+    {
+     "tekst": "naziv službenog mesta štampan boldovanim slovima označava službeno mesto manjeg značaja u kojima saobraćaj reguliše otpravnik vozova;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-5/st-4/t-1",
+       "tekst": "4) Sebeš"
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-5/st-4"
+    },
+    {
+     "tekst": "naziv službenog mesta štampan običnim slovima označava ostala službena mesta (stajališta, odjavnice, otpremništva i sl.) i stanice i ukrsnice u kojima ne dežura otpravnik vozova;",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-5/st-5"
+    },
+    {
+     "tekst": "Primeri oblika brojeva i slova koji se koriste u tabelarnom pregledu reda vožnje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-5/st-6/t-1",
+       "tekst": "1) 7813"
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-5/st-6"
+    },
+    {
+     "tekst": "velikim boldovanim brojevima označava se broj voza u zaglavlju Tabele 25;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-5/st-7/t-1",
+       "tekst": "2) 125,1"
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-5/st-7"
+    },
+    {
+     "tekst": "kt 31 + 120 CT:50",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-5/st-8"
+    },
+    {
+     "tekst": "kurzivom se označava kilometraža pruge (kolona 1 Tabele 25) i podaci o ograničenju brzine na otvorenoj pruzi (kolona 4 Tabele 25);",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-5/st-9/t-1",
+       "tekst": "3) 40"
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-5/st-9"
+    },
+    {
+     "tekst": "boldovanim brojevima srednje veličine označavaju se brzine preko skretnica (kolone 2 i 3 Tabele 25) i maksimalne brzine voza (kolona 5 Tabele 25);",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-5/st-10/t-1",
+       "tekst": "4) 2.25"
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-5/st-10"
+    },
+    {
+     "tekst": "boldovanim brojevima manje veličine označavaju se dolasci i polasci vozova (kolona 6 Tabele 25);",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-5/st-11/t-1",
+       "tekst": "5) 13.08 81313"
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-5/st-11"
+    },
+    {
+     "tekst": "običnim brojevima manje veličine označavaju se vreme prolaska voza (kolona 6 Tabele 25) i brojevi vozova u koloni 7 Tabele 25;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-5/st-12/t-1",
+       "tekst": "6) RDV A-63"
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-5/st-12"
+    },
+    {
+     "tekst": "oznake za RDV štampaju se velikim slovima i običnim brojevima.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-5/st-13"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Pojam grafikona saobraćaja vozova",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "3. Grafikon saobraćaja vozova",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Grafikon saobraćaja vozova je grafički prikaz kretanja vozova na određenoj železničkoj pruzi ucrtan u koordinatni sistem.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-6/st-1"
+    },
+    {
+     "tekst": "Grafikon saobraćaja vozova (u daljem tekstu: grafikon) sastoji se od:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-6/st-2/t-1",
+       "tekst": "1) leve strane grafikona;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-6/st-2/t-2",
+       "tekst": "2) grafikonske mreže;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-6/st-2/t-3",
+       "tekst": "3) desne strane grafikona."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-6/st-2"
+    },
+    {
+     "tekst": "Svaki grafikon sadrži u zaglavlju sledeće podatke:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-6/st-3/t-1",
+       "tekst": "1) broj grafikona;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-6/st-3/t-2",
+       "tekst": "2) naziv pruge;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-6/st-3/t-3",
+       "tekst": "3) period važenja grafikona;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-6/st-3/t-4",
+       "tekst": "4) logotip upravljača koji izrađuje grafikon."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-6/st-3"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Oblik i sadržina leve strane grafikona",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "3. Grafikon saobraćaja vozova",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na levoj strani grafikona ispisuju se podaci o puštanju pruge, ili dela pruge u javni saobraćaj upisivanjem datuma puštanja u saobraćaj za svaki kolosek posebno.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-7/st-1"
+    },
+    {
+     "tekst": "Pored podataka o puštanju pruge u saobraćaj, upisuju se kilometarske udaljenosti i to delimično od jednog do drugog susednog službenog mesta u celim i desetim delovima kilometra i zbirno računato od početne stanice grafikona, dok se kilometarsko odstojanje na pruzi upisuje prema postojećoj stacionaži. Na levoj strani grafikona prikazuje se i kilometarski položaj granice između upravljača i kilometarski položaj državne granice.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-7/st-2"
+    },
+    {
+     "tekst": "Na levoj strani grafikona prikazuje se u kom se razmaku obavlja saobraćaj vozova (stanični, odjavni ili blokovni razmak).",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-7/st-3"
+    },
+    {
+     "tekst": "Iza poslednje vertikalne linije leve strane grafikona ucrtava se testerasta vertikalna linija kao oznaka pruge (ili njenog dela) koja je elektrificirana.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-7/st-4"
+    },
+    {
+     "tekst": "Između poslednje vertikalne linije ili testeraste linije ako je pruga elektrificirana i početne satne linije rrafikonske mreže ispisuju se nazivi službenih mesta i granice između upravljača.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-7/st-5"
+    },
+    {
+     "tekst": "Nazivi službenih mesta ispisuju se na način propisan članom 5. stav 1. ovog pravilnika, a kako su dati u Izjavi o mreži.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-7/st-6"
+    },
+    {
+     "tekst": "Neposredno ispred početne satne linije grafikonske mreže, ako je pruga dvokolosečna, povlači se paralelna deblja linija na delu na kome je pruga dvokolosečna, što simboliše dvokolosečnu prugu.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-7/st-7"
+    },
+    {
+     "tekst": "Oblik i sadržina leve strane grafikona dati su na Slici 1.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-7/st-8"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Oblik i sadržina desne strane grafikona",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "3. Grafikon saobraćaja vozova",
+   "pododeljak": "Slika 1: Oblik i sadržina leve strane grafikona",
+   "stavovi": [
+    {
+     "tekst": "Sa desne strane grafikonske mreže neposredno iza poslednje satne linije, ako je pruga dvokolosečna, povlači se paralelna deblja linija na delu na kome je pruga dvokolosečna, što simboliše dvokolosečnu prugu.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-8/st-1"
+    },
+    {
+     "tekst": "Iza poslednje satne linije grafikonske mreže upisuju se nazivi službenih mesta.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-8/st-2"
+    },
+    {
+     "tekst": "Iza naziva službenih mesta daje se šematski prikaz pruge i staničnih koloseka, tj. kolosečna mreža. Kolosečna mreža pojedinih stanica ucrtava se tako što se glavni koloseci iscrtavaju paralelno s prugom. Pored koloseka ucrtava se i položaj stanične zgrade koja se prikazuje punim kvadratićem na onoj strani koja odgovara položaju stanične zgrade u prirodi.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-8/st-3"
+    },
+    {
+     "tekst": "Odvojne pruge se ucrtavaju prema položaju u prirodi, tako da se njihove linije koje se završavaju strelicom crtaju kao produženje staničnih koloseka sa kojih se stvarno izlazi na odnosnu prugu u smeru koji pruga u prirodi ima.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-8/st-4"
+    },
+    {
+     "tekst": "Za pruge koje se odvajaju od rasputnice na otvorenoj pruzi linija odvojne pruge se iscrtava od linije pruge u visini rasputnice i strelicom pokazuje smer pruge koji odgovara položaju pruge u prirodi. Ispred strelice se ispisuje naziv krajnje stanice odvojne pruge.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-8/st-5"
+    },
+    {
+     "tekst": "Iza mreže pruga i koloseka prikazuju se podaci o tehničkim karakteristikama pruge:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-8/st-6/t-1",
+       "tekst": "1) najveća dopuštena brzina na pruzi po deonicama, posebno za svaki kolosek;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-8/st-6/t-2",
+       "tekst": "2) najmanji poluprečnik krivine po međustaničnim odstojanjima;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-8/st-6/t-3",
+       "tekst": "3) najveći nagib staničnih platoa u promilima;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-8/st-6/t-4",
+       "tekst": "4) merodavni uspon i pad za međustanični odsek;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-8/st-6/t-5",
+       "tekst": "5) nadmorska visina."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-8/st-6"
+    },
+    {
+     "tekst": "Pored brojčanih podataka, nadmorska visina se prikazuje i grafički, tako što se kroz odnosnu rubriku prikazuje u vidu linija u određenoj razmeri čiji se krajevi spajaju. Kao razmera za nadmorsku visinu uzima se jedan milimetar za 20 metara nadmorske visine.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-8/st-7"
+    },
+    {
+     "tekst": "Oblik i sadržina desne strane grafikona dati su na Slici 2.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-8/st-8"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Oblik i sadržina grafikonske mreže",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "3. Grafikon saobraćaja vozova",
+   "pododeljak": "Slika 2: Oblik i sadržina desne strane grafikona",
+   "stavovi": [
+    {
+     "tekst": "Grafikonska mreža je sastavljena od horizontalnih i vertikalnih linija, pri čemu horizontalne linije predstavljaju službena mesta na pruzi a vertikalne linije vremensku podelu.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Horizontalna podela grafikonske mreže",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "3. Grafikon saobraćaja vozova",
+   "pododeljak": "Slika 2: Oblik i sadržina desne strane grafikona",
+   "stavovi": [
+    {
+     "tekst": "Ucrtavanje horizontalnih linija koje predstavljaju službena mesta na pruzi vrši se paralelno na odstojanju u razmeri zavisno od dužine pruge i željene preglednosti.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-10/st-1"
+    },
+    {
+     "tekst": "Razmera koja se uzima za jedan kilometar iznosi 1,5–3 mm prostora na mreži.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-10/st-2"
+    },
+    {
+     "tekst": "Horizontalne linije se povlače za svako službeno mesto, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-10/st-3/t-1",
+       "tekst": "1) deblje linije za početne, krajnje i odvojne stanice;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-10/st-3/t-2",
+       "tekst": "2) tanje linije za stanice i ukrsnice;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-10/st-3/t-3",
+       "tekst": "3) isprekidane linije za ostala službena mesta na pruzi koja učestvuju u saobraćaju vozova ili se vozovi u njima samo zaustavljaju (stajališta)."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-10/st-3"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Vertikalna podela grafikonske mreže",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "3. Grafikon saobraćaja vozova",
+   "pododeljak": "Slika 2: Oblik i sadržina desne strane grafikona",
+   "stavovi": [
+    {
+     "tekst": "Prva horizontalna deblja linija deli se na 24, odnosno 12 jednakih delova, od kojih svaki predstavlja vreme od jednog sata počev od 0 do 24, odnosno od 0 do 12 i od 12 do 24 sata.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-11/st-1"
+    },
+    {
+     "tekst": "Vertikalne linije koje predstavljaju pune sate (satne linije) štampaju se punim i jasnim linijama, s tim da su linije koje označavaju 0, 6, 12, 18 i 24 časa izrazito deblje.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-11/st-2"
+    },
+    {
+     "tekst": "Prostor između časova deli se tanjim vertikalnim linijama na šest jednakih delova, od kojih svaki deo predstavlja vreme od 10 minuta.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-11/st-3"
+    },
+    {
+     "tekst": "Linija koja pokazuje vreme od 30 minuta (polovina sata) iscrtava se isprekidano radi lakše orijentacije pri čitanju grafikona.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-11/st-4"
+    },
+    {
+     "tekst": "Iznad prve i ispod poslednje horizontalne linije na položaju satnih vertikalnih linija ispisuju se sati (0-24, 0-12, 12-24) koje te linije označavaju.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-11/st-5"
+    },
+    {
+     "tekst": "Razmera za razmak vertikalnih linija koje predstavljaju pune sate kod 24-satne podele je 30 mm, a kod 12-satne podele je 60 mm.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-11/st-6"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Ucrtavanje trase voza u grafikon",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "3. Grafikon saobraćaja vozova",
+   "pododeljak": "Slika 2: Oblik i sadržina desne strane grafikona",
+   "stavovi": [
+    {
+     "tekst": "Pri izradi reda vožnje za jedan voz, za jedno odstojanje određuju se dve tačke, od kojih jedna na liniji službenog mesta iz koga voz polazi i označava vreme polaska voza, a druga na liniji narednog službenog mesta u koje voz dolazi i označava vreme dolaska voza.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-12/st-1"
+    },
+    {
+     "tekst": "Kada se tačka vremena polaska i tačka vremena dolaska spoje, dobija se trasa voza izmeću dva službena mesta. Ovakvo obeležavanje i spajanje tačaka vrši se do krajnje stanice voza.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-12/st-2"
+    },
+    {
+     "tekst": "Vreme dolaska voza u naredno službeno mesto dobija se kada se na vreme polaska voza iz prethodnog službenog mesta doda vreme vožnje između ta dva službena mesta, vodeći računa o uračunavanju vremena potrebnih za pokretanje voza u polaznoj stanici i dodatka za zaustavljanje voza u sledećoj stanici.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-12/st-3"
+    },
+    {
+     "tekst": "Zbog razmera grafikonske mreže, naročito 10-minutnih linija, same trase vozova nisu dovoljne za tačnost čitanja vremena polaska i dolaska vozova. Zato se pored linija za oznaku vremena dolaska i polaska vozova upisuju jednocifreni brojevi koji označavaju minute, i to u oštrom uglu koji čini trasa voza i linija službenog mesta.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-12/st-4"
+    },
+    {
+     "tekst": "Brojevi koji označavaju vreme dolaska voza pišu se s leve strane trase voza iznad ili ispod linije službenog mesta, zavisno od smera trase, a brojevi koji označavaju vreme polaska, odnosno prolaska voza s desne strane trase.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-12/st-5"
+    },
+    {
+     "tekst": "Vreme polaska, dolaska, odnosno prolaska upisuje se na grafikonu za svaku stanicu, ukrsnicu, rasputnicu, STO i granicu upravljača, a za ostala službena mesta vreme se upisuje samo kod onih vozova koji u tim službenim mestima imaju bavljenje.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-12/st-6"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Vrste linija za ucrtavanje trasa vozova",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "3. Grafikon saobraćaja vozova",
+   "pododeljak": "Slika 2: Oblik i sadržina desne strane grafikona",
+   "stavovi": [
+    {
+     "tekst": "Trase vozova ucrtavaju se sledećim linijama:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-13/st-1/t-1",
+       "tekst": "1) trase vozova za prevoz putnika ucrtavaju se punom linijom crne boje;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-13/st-1/t-2",
+       "tekst": "2) trase teretnih vozova ucrtavaju se isprekidanom linijom plave boje;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-13/st-1/t-3",
+       "tekst": "3) pomoćne trase ucrtavaju se tačkastom linijom plave boje."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-13/st-1"
+    },
+    {
+     "tekst": "Jedna trasa može da posluži za više vozova, pod uslovom da vozovi saobraćaju u različite dane.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-13/st-2"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Ostali elementi grafikonske mreže",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "3. Grafikon saobraćaja vozova",
+   "pododeljak": "Slika 2: Oblik i sadržina desne strane grafikona",
+   "stavovi": [
+    {
+     "tekst": "Podloga grafikonske mreže mora da bude takve boje koja omogućava jasno isticanje trasa vozova i oznaka na grafikonskoj mreži;",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-14/st-1"
+    },
+    {
+     "tekst": "Oznake X i Y se ucrtavaju crnom bojom kod dolaska voza.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-14/st-2"
+    },
+    {
+     "tekst": "Oznake napomena 1), 2) itd. uz broj voza, kao i sam tekst napomene ispod grafikona, štampaju se istom bojom kojom je odštampana i trasa voza na koji se napomena odnosi.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-14/st-3"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Osnovne odredbe o knjižici reda vožnje",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Knjižica reda vožnje služi za službenu upotrebu železničkom osoblju. Izrađuje se u dva dela:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-15/st-1/t-1",
+       "tekst": "1) stalni deo;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-15/st-1/t-2",
+       "tekst": "2) promenljivi deo."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-15/st-1"
+    },
+    {
+     "tekst": "Knjižica reda vožnje – stalni deo je skup tabelarnih pregleda tehničkih podataka o pruzi, službenih mesta na njoj i podataka značajnih za organizaciju saobraćaja koji su stalnog karaktera na pruzi odnosno prugama za koje se izrađuje.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-15/st-2"
+    },
+    {
+     "tekst": "Knjižica reda vožnje – promenljivi deo sadrži tabelarne preglede koji se menjaju sa promenom reda vožnje, a pre svega pregled i redove vožnje svih vozova koji su ucrtani u grafikon za odnosnu prugu.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-15/st-3"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Naslovna strana knjižice reda vožnje – stalni deo",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "1) Oblik i sadržina knjižice reda vožnje – stalni deo",
+   "stavovi": [
+    {
+     "tekst": "Naslovna strana knjižice reda vožnje – stalni deo sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-16/st-1/t-1",
+       "tekst": "1) naziv i logo upravljača;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-16/st-1/t-2",
+       "tekst": "2) oznaku „Stalni deo”;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-16/st-1/t-3",
+       "tekst": "3) naziv „RED VOŽNJE” i broj grafikona reda vožnje na koji se odnosi;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-16/st-1/t-4",
+       "tekst": "4) šematski prikaz pruga na koje se odnosi;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-16/st-1/t-5",
+       "tekst": "4) period važenja;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-16/st-1/t-6",
+       "tekst": "5) napomenu „Samo za službenu upotrebu”."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-16/st-1"
+    },
+    {
+     "tekst": "Naslovna strana iz stava 1. ovog člana data je na Slici 3.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-16/st-2"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Izmene, dopune i ispravke knjižice reda vožnje – stalni deo",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "Slika 3: Naslovna strana knjižice reda vožnje – stalni deo",
+   "stavovi": [
+    {
+     "tekst": "Knjižica reda vožnje – stalni deo na početku sadrži pregled izmena, dopuna i ispravki reda vožnje, u koji se unose sve ispravke, izmene i dopune koje nastanu u toku važenja reda vožnje, a koje se objave putem službenih akata upravljača.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-17/st-1"
+    },
+    {
+     "tekst": "Upisivanje izmena, dopuna i ispravki iz stava 1. ovog člana dato je u Tabeli 1.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-17/st-2"
+    },
+    {
+     "tekst": "Tabela 1: Izmene, dopune i ispravke reda vožnje",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-17/st-3"
+    },
+    {
+     "tekst": "Redni broj",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-17/st-4"
+    },
+    {
+     "tekst": "P R E D M E T",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-17/st-5"
+    },
+    {
+     "tekst": "Objavljeno službenim aktom upravljača",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-17/st-6"
+    },
+    {
+     "tekst": "Važi od",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-17/st-7"
+    },
+    {
+     "tekst": "izmene, dopune i ispravke",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-17/st-8"
+    },
+    {
+     "tekst": "broj",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-17/st-9"
+    },
+    {
+     "tekst": "datum",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-17/st-10"
+    },
+    {
+     "tekst": "datum",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-17/st-11"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-17/st-12"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-17/st-13"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-17/st-14"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-17/st-15"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Sadržina knjižice reda vožnje – stalni deo",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "5",
+   "stavovi": [
+    {
+     "tekst": "Sadržina knjižice reda vožnje – stalni deo obuhvata sve preglede propisane čl. 21–36. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-18/st-1"
+    },
+    {
+     "tekst": "Ukoliko se knjižicom reda vožnje obuhvata više pruga, na početku knjižice daje se spisak svih obuhvaćenih pruga.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-18/st-2"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Objašnjenje oznaka u knjižici reda vožnje – stalni deo",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "5",
+   "stavovi": [
+    {
+     "tekst": "Na početku knjižice reda vožnje – stalni deo je pregled i objašnjenje oznaka, skraćenica i drugih elemenata koje sadrži.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-19/st-1"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": "Osnovne karakteristike pruge",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "5",
+   "stavovi": [
+    {
+     "tekst": "U knjižici reda vožnje – stalni deo daju se podaci o pruzi prema Slici 4.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-20/st-1"
+    },
+    {
+     "tekst": "Slika 4: Osnovne karakteristike pruge",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-20/st-2"
+    },
+    {
+     "tekst": "Ukoliko jedna knjižica obuhvata red vožnje za više pruga, osnovne karakteristike prikazuju se za svaku prugu posebno.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-20/st-3"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": "Pregled službenih mesta, udaljenosti i najvećih dopuštenih brzina",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "5",
+   "stavovi": [
+    {
+     "tekst": "Pregled službenih mesta, udaljenosti i najvećih dopuštenih brzina sadrži popis svih službenih mesta na pruzi, vrstu službenog mesta, međusobnu udaljenost, najveće dopuštene brzine i kilometarski položaj granice upravljača.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-21/st-1"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana dat je u Tabeli 2.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-21/st-2"
+    },
+    {
+     "tekst": "U kolonama 1 i 2 upisuju se najveće dopuštene brzine na deonicama dvokolosečne pruge, i to za levi i desni kolosek posebno, a u objedinjenim kolonama za jednokolosečnu prugu.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-21/st-3"
+    },
+    {
+     "tekst": "Iza naziva službenog mesta u koloni 3 upisuje se oznaka vrste službenog mesta na način propisan članom 4. tačka 31) ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-21/st-4"
+    },
+    {
+     "tekst": "Udaljenosti na pruzi prikazuju se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-21/st-5/t-1",
+       "tekst": "1) delimična udaljenost između susednih službenih mesta, odnosno granice upravljača ili državne granice u koloni 4;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-21/st-5/t-2",
+       "tekst": "2) zbirna udaljenost svakog službenog mesta od početnog službenog mesta u koloni 5;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-21/st-5/t-3",
+       "tekst": "3) kilometraža pruge koja se prikazuje u kilometrima i stotinama metara od nulte tačke pruge u koloni 6."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-21/st-5"
+    },
+    {
+     "tekst": "U koloni 7 prikazuju se prostorni razmaci u kojima saobraćaju vozovi upotrebom oznaka propisanih članom 4. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-21/st-6"
+    },
+    {
+     "tekst": "Tabela 2: Pregled službenih mesta, udaljenosti i najvećih dopuštenih brzina",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-21/st-7"
+    },
+    {
+     "tekst": "Najveća dopuštena brzina",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-21/st-8"
+    },
+    {
+     "tekst": "SLUŽBENA MESTA",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-21/st-9"
+    },
+    {
+     "tekst": "Udaljenost u km",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-21/st-10"
+    },
+    {
+     "tekst": "Kilometraža pruge",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-21/st-11"
+    },
+    {
+     "tekst": "Saobraćaj se vrši u razmaku",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-21/st-12"
+    },
+    {
+     "tekst": "levi kol.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-21/st-13"
+    },
+    {
+     "tekst": "desni kol.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-21/st-14"
+    },
+    {
+     "tekst": "Delimično",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-21/st-15"
+    },
+    {
+     "tekst": "Zbirno",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-21/st-16"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-21/st-17"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-21/st-18"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-21/st-19"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-21/st-20"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-21/st-21"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-21/st-22"
+    },
+    {
+     "tekst": "7",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-21/st-23/t-1",
+       "tekst": "1) PRUGA ...."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-21/st-23"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": "Pregled službenih mesta u kojima je dopuštena redovna indirektna otprema vozova",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "5",
+   "stavovi": [
+    {
+     "tekst": "Pregled službenih mesta u kojima je dopuštena indirektna otprema vozova dat je u Tabeli 3 i sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-22/st-1/t-1",
+       "tekst": "1) naziv službenog mesta;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-22/st-1/t-2",
+       "tekst": "2) smer u kome je dopuštena indirektna otprema;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-22/st-1/t-3",
+       "tekst": "3) ko je posrednik u prenošenju naređenja za polazak;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-22/st-1/t-4",
+       "tekst": "4) način otpreme: telefonom, putem knjige indirektne otpreme ili opštim nalogom."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-22/st-1"
+    },
+    {
+     "tekst": "Tabela 3: Pregled službenih mesta u kojima je dopuštena redovna indirektna otprema vozova",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-22/st-2"
+    },
+    {
+     "tekst": "Službeno mesto",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-22/st-3"
+    },
+    {
+     "tekst": "Smer",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-22/st-4"
+    },
+    {
+     "tekst": "Naređenje za polazak daje otpravnik vozova posredovanjem",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-22/st-5"
+    },
+    {
+     "tekst": "Način otpreme",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-22/st-6"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-22/st-7"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-22/st-8"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-22/st-9"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": "Pregled serija i najvećeg broja vučnih vozila koje mogu saobraćati na pojedinim prugama",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "4",
+   "stavovi": [
+    {
+     "tekst": "Pregled serija vučnih vozila koja mogu saobraćati na pojedinim prugama s obzirom na opterećenje po osovini i dužnom metru i koja se mogu upotrebiti za vuču vozova na čelu i kraju voza, kao i broj vučnih vozila koja se mogu otpremiti kao radna van službe jednim lokomotivskim vozom dat je u Tabeli 4.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-23/st-1"
+    },
+    {
+     "tekst": "U koloni 6 (primedba) upisuju se posebne specifičnosti za pojedine pruge i vučna vozila.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-23/st-2"
+    },
+    {
+     "tekst": "Tabela 4: Pregled serija i najvećeg broja vučnih vozila koja mogu saobraćati na pojedinim prugama",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-23/st-3"
+    },
+    {
+     "tekst": "Serija vučnog vozila",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-23/st-4"
+    },
+    {
+     "tekst": "Broj vučnih vozila",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-23/st-5"
+    },
+    {
+     "tekst": "Pruga (deo pruge)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-23/st-6"
+    },
+    {
+     "tekst": "Primedba",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-23/st-7"
+    },
+    {
+     "tekst": "na čelu voza",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-23/st-8"
+    },
+    {
+     "tekst": "na kraju voza",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-23/st-9"
+    },
+    {
+     "tekst": "kao lokomotivski voz",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-23/st-10"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-23/st-11"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-23/st-12"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-23/st-13"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-23/st-14"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-23/st-15"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": "Pregled tunela u kojima putničke garniture vozova moraju biti osvetljene i u toku dana",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "6",
+   "stavovi": [
+    {
+     "tekst": "Pregled tunela u kojima putničke garniture vozova moraju biti osvetljene i u toku dana sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-24/st-1/t-1",
+       "tekst": "1) prugu na kojoj se tunel nalazi;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-24/st-1/t-2",
+       "tekst": "2) naziv i broj tunela;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-24/st-1/t-3",
+       "tekst": "3) između kojih se stanica nalazi;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-24/st-1/t-4",
+       "tekst": "4) kilometar pruge od – do."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-24/st-1"
+    },
+    {
+     "tekst": "Pri unošenju podataka za delove pruge sa više uzastopnih tunela, u koloni 1 unose se naziv i broj prvog i poslednjeg tunela na tom delu pruge, a u koloni 3 početak i kraj deonice na kojoj putničke garniture moraju biti osvetljene.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-24/st-2"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana dat je u Tabeli 5.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-24/st-3"
+    },
+    {
+     "tekst": "Tabela 5: Pregled tunela u kojima putničke garniture vozova moraju biti osvetljene i u toku dana",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-24/st-4"
+    },
+    {
+     "tekst": "Naziv i broj tunela",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-24/st-5"
+    },
+    {
+     "tekst": "Nalazi se između stanica",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-24/st-6"
+    },
+    {
+     "tekst": "km pruge od–do",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-24/st-7"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-24/st-8"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-24/st-9"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": "Pregled propisanih razmaka za otpravljanje uzastopnih vozova u blokovnom (odjavnom) razmaku",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "3",
+   "stavovi": [
+    {
+     "tekst": "Pregled propisanih razmaka za otpravljanje uzastopnih vozova u blokovnom (odjavnom) razmaku, posebno za vozove koji imaju zaustavljanje, a posebno za vozove koji se ne zaustavljaju, dat je u Tabeli 6 i važi za sve vozove iste vrste sa približno jednakim brzinama.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-1"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-25/st-2/t-1",
+       "tekst": "1) nazive službenih mesta između kojih su dati propisani razmaci;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-25/st-2/t-2",
+       "tekst": "2) propisane razmake u minutima po vrstama vozova, i to:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-redu-voznje/cl-25/st-2/t-2/pt-1",
+         "tekst": "(1) za ES, IC, IR i REx;"
+        },
+        {
+         "id": "pravilnik-o-redu-voznje/cl-25/st-2/t-2/pt-2",
+         "tekst": "(2) za RE i GP;"
+        },
+        {
+         "id": "pravilnik-o-redu-voznje/cl-25/st-2/t-2/pt-3",
+         "tekst": "(3) za ekspresne i brze teretne;"
+        },
+        {
+         "id": "pravilnik-o-redu-voznje/cl-25/st-2/t-2/pt-4",
+         "tekst": "(4) za ostale teretne (direktne, deoničke, sabirne i dr.)."
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-2"
+    },
+    {
+     "tekst": "U slučaju da se voz prema kojem se računa propisani razmak zadržava u prostornom odseku (bilo po redu vožnje ili po naređenju), tom izračunatom propisanom razmaku dodaje se i to vreme zadržavanja, kao i vreme za zaustavljanje i pokretanje voza koje iznosi najviše 2 minuta.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-3"
+    },
+    {
+     "tekst": "Tabela 6: Pregled propisanih razmaka za otpravljanje uzastopnih vozova u blokovnom (odjavnom) razmaku",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-4"
+    },
+    {
+     "tekst": "Između službenih mesta",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-5"
+    },
+    {
+     "tekst": "Propisani razmak u minutima za vozove",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-6"
+    },
+    {
+     "tekst": "ES, IC, IR i REx",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-7"
+    },
+    {
+     "tekst": "RE i GP",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-8"
+    },
+    {
+     "tekst": "Teretne ekspresne i brze",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-9"
+    },
+    {
+     "tekst": "Ostale teretne",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-10"
+    },
+    {
+     "tekst": "direktne, deoničke i dr.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-11"
+    },
+    {
+     "tekst": "bez",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-12"
+    },
+    {
+     "tekst": "sa",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-13"
+    },
+    {
+     "tekst": "bez",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-14"
+    },
+    {
+     "tekst": "sa",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-15"
+    },
+    {
+     "tekst": "bez",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-16"
+    },
+    {
+     "tekst": "sa",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-17"
+    },
+    {
+     "tekst": "bez",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-18"
+    },
+    {
+     "tekst": "sa",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-19"
+    },
+    {
+     "tekst": "Zadržavanje u službenim mestima",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-20"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-21"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-22"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-23"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-24"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-25"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-26"
+    },
+    {
+     "tekst": "7",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-27"
+    },
+    {
+     "tekst": "8",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-25/st-28"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": "Pregled službenih mesta čiji glavni signali nisu u zavisnosti sa putevima vožnje ili ne mogu pokazivati signalni znak 11: „Ograničena brzina”",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "9",
+   "stavovi": [
+    {
+     "tekst": "Sva službena mesta pruge čiji glavni signali nisu u zavisnosti sa putevima vožnje ili ne mogu pokazivati signalni znak 11: „Ograničena brzina” prikazuju se u posebnom pregledu u knjižici reda vožnje – stalni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-26/st-1"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-26/st-2/t-1",
+       "tekst": "1) naziv službenog mesta;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-26/st-2/t-2",
+       "tekst": "2) smer;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-26/st-2/t-3",
+       "tekst": "3) vrstu i broj signala;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-26/st-2/t-4",
+       "tekst": "4) broj koloseka;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-26/st-2/t-5",
+       "tekst": "5) primedbu."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-26/st-2"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana dat je u Tabeli 7.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-26/st-3"
+    },
+    {
+     "tekst": "Tabela 7: Pregled službenih mesta čiji glavni signali nisu u zavisnosti sa putevima vožnje ili ne mogu pokazivati signalni znak 11: „Ograničena brzina”",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-26/st-4"
+    },
+    {
+     "tekst": "Službeno mesto",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-26/st-5"
+    },
+    {
+     "tekst": "Smer",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-26/st-6"
+    },
+    {
+     "tekst": "Vrsta i broj signala",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-26/st-7"
+    },
+    {
+     "tekst": "Broj koloseka",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-26/st-8"
+    },
+    {
+     "tekst": "Primedba",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-26/st-9"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-26/st-10"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-26/st-11"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-26/st-12"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-26/st-13"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": "Pregled službenih mesta sa posebnim načinom signalisanja pravca vožnje",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "5",
+   "stavovi": [
+    {
+     "tekst": "U knjižici reda vožnje – stalni deo daje se pregled službenih mesta u kojima se izlazni signali ne mogu opremiti pokazivačem za pravac vožnje, pa se signalisanje pravca vožnje vrši na poseban način.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-27/st-1"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-27/st-2/t-1",
+       "tekst": "1) naziv službenog mesta;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-27/st-2/t-2",
+       "tekst": "2) smer;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-27/st-2/t-3",
+       "tekst": "3) vrstu i broj signala;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-27/st-2/t-4",
+       "tekst": "4) dnevne i noćne signalne znakove koji se razlikuju od onih utvrđenih propisom kojim se uređuje oblik i značenje signalnih znakova;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-27/st-2/t-5",
+       "tekst": "5) značenje tih signalnih znakova."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-27/st-2"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana dat je u Tabeli 8.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-27/st-3"
+    },
+    {
+     "tekst": "Tabela 8: Pregled službenih mesta sa posebnim načinom signalisanja pravca vožnje",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-27/st-4"
+    },
+    {
+     "tekst": "Službeno mesto",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-27/st-5"
+    },
+    {
+     "tekst": "Smer",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-27/st-6"
+    },
+    {
+     "tekst": "Vrsta i broj signala",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-27/st-7"
+    },
+    {
+     "tekst": "Signalni znak",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-27/st-8"
+    },
+    {
+     "tekst": "Značenje",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-27/st-9"
+    },
+    {
+     "tekst": "dnevni",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-27/st-10"
+    },
+    {
+     "tekst": "noćni",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-27/st-11"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-27/st-12"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-27/st-13"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-27/st-14"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-27/st-15"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-27/st-16"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": "Pregled putnih prelaza koji su osigurani automatskim uređajima za obezbeđenje saobraćaja sa kontrolnim signalima ugrađenim sa leve strane koloseka",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "6",
+   "stavovi": [
+    {
+     "tekst": "Pregled putnih prelaza koji su osigurani automatskim uređajima za obezbeđenje saobraćaja sa kontrolnim signalima ugrađenim sa leve strane koloseka sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-28/st-1/t-1",
+       "tekst": "1) službena mesta između kojih se nalazi putni prelaz;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-28/st-1/t-2",
+       "tekst": "2) kilometarski položaj putnog prelaza;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-28/st-1/t-3",
+       "tekst": "3) kilometarski položaj kontrolnog signala."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-28/st-1"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana dat je u Tabeli 9.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-28/st-2"
+    },
+    {
+     "tekst": "Tabela 9: Pregled putnih prelaza koji su osigurani automatskim uređajem za obezbeđenje saobraćaja s kontrolnim signalima ugrađenim sa leve strane koloseka",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-28/st-3"
+    },
+    {
+     "tekst": "Između stanica",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-28/st-4"
+    },
+    {
+     "tekst": "Kilometarski položaj",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-28/st-5"
+    },
+    {
+     "tekst": "putnog prelaza",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-28/st-6"
+    },
+    {
+     "tekst": "kontrolnog signala",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-28/st-7"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-28/st-8"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-28/st-9"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": "Pregled položaja uređaja za javljanje lavina i odrona",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "3",
+   "stavovi": [
+    {
+     "tekst": "Pregled položaja uređaja za javljanje lavina i odrona dat je u Tabeli 10.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-29/st-1"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-29/st-2/t-1",
+       "tekst": "1) nazive službenih mesta između kojih se nalazi uređaj;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-29/st-2/t-2",
+       "tekst": "2) od kog do kog kilometra je postavljena mreža javljača;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-29/st-2/t-3",
+       "tekst": "3) primedbu."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-29/st-2"
+    },
+    {
+     "tekst": "Tabela 10: Pregled položaja uređaja za javljanje lavina i odrona",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-29/st-3"
+    },
+    {
+     "tekst": "Između službenih mesta",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-29/st-4"
+    },
+    {
+     "tekst": "Od km ......... Do km .........",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-29/st-5"
+    },
+    {
+     "tekst": "Primedba",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-29/st-6"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-29/st-7"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-29/st-8"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": "Pregled ograničenih brzina preko skretnica pri manevrisanju i zabrane odbacivanja",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "3",
+   "stavovi": [
+    {
+     "tekst": "Pregled ograničenih brzina preko skretnica pri manevrisanju i zabrane odbacivanja sadrži spisak službenih mesta:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-30/st-1/t-1",
+       "tekst": "1) u kojima je preko skretnica ograničena brzina pri manevrisanju;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-30/st-1/t-2",
+       "tekst": "2) na čijim je kolosecima zabranjeno manevrisanje odbacivanjem i spuštanjem kola."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-30/st-1"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana dat je u Tabeli 11.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-30/st-2"
+    },
+    {
+     "tekst": "Ako je u nekom službenom mestu zabranjeno odbacivanje na svim kolosecima, onda se u kolonama 4 i 5 upisuje „svim”.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-30/st-3"
+    },
+    {
+     "tekst": "Kod službenih mesta s više priključnih pruga navode se podaci za svaki smer u posebnom redu.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-30/st-4"
+    },
+    {
+     "tekst": "Ukoliko je preko skretnica službenog mesta brzina ograničena na manje od 35 km/h, ista se upisuje u ovaj pregled.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-30/st-5"
+    },
+    {
+     "tekst": "Tabela 11: Pregled službenih mesta sa ograničenom brzinom preko skretnica pri vožnji manevarskog sastava i pregled koloseka na kojima je zabranjeno manevrisanje odbačajem",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-30/st-6"
+    },
+    {
+     "tekst": "Naziv službenog mesta",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-30/st-7"
+    },
+    {
+     "tekst": "Broj i naziv koloseka – industrijski kolosek",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-30/st-8"
+    },
+    {
+     "tekst": "Brzina km/h",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-30/st-9"
+    },
+    {
+     "tekst": "Odbacivanje kola zabranjeno na koloseke ................. u smeru ..................",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-30/st-10"
+    },
+    {
+     "tekst": "Primedba",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-30/st-11"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-30/st-12"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-30/st-13"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-30/st-14"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-30/st-15"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": "Pregled neutralnih sekcija i signala za elektrovuču",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "5",
+   "stavovi": [
+    {
+     "tekst": "Pregled neutralnih sekcija i signala za elektrovuču sadrži podatke o mestu neutralnih sekcija i mestima gde su ugrađeni stalni signali za rukovanje glavnim prekidačima i pantografima, posebno za svaku relaciju za oba smera i sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-31/st-1/t-1",
+       "tekst": "1) međustanične odseke na kojima su ugrađene neutralne sekcije;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-31/st-1/t-2",
+       "tekst": "2) pregled kilometarskog položaja ugrađenih signalnih znakova za jedan i drugi smer."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-31/st-1"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana dat je u Tabeli 12.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-31/st-2"
+    },
+    {
+     "tekst": "Tabela 12: Pregled položaja neutralnih sekcija i signala za elektrovuču",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-31/st-3"
+    },
+    {
+     "tekst": "PRUGA:",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-31/st-4"
+    },
+    {
+     "tekst": "Smer",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-31/st-5"
+    },
+    {
+     "tekst": "km položaj neutralne sekcije",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-31/st-6"
+    },
+    {
+     "tekst": "Između stanica",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-31/st-7"
+    },
+    {
+     "tekst": "Smer",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-31/st-8"
+    },
+    {
+     "tekst": "km položaj stalnih signala sa signalnim znacima",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-31/st-9"
+    },
+    {
+     "tekst": "km položaj stalnih signala sa signalnim znacima",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-31/st-10"
+    },
+    {
+     "tekst": "46*",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-31/st-11"
+    },
+    {
+     "tekst": "45",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-31/st-12"
+    },
+    {
+     "tekst": "44",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-31/st-13"
+    },
+    {
+     "tekst": "43",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-31/st-14"
+    },
+    {
+     "tekst": "42a",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-31/st-15"
+    },
+    {
+     "tekst": "41",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-31/st-16"
+    },
+    {
+     "tekst": "41*",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-31/st-17"
+    },
+    {
+     "tekst": "42a",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-31/st-18"
+    },
+    {
+     "tekst": "43",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-31/st-19"
+    },
+    {
+     "tekst": "44",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-31/st-20"
+    },
+    {
+     "tekst": "45",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-31/st-21"
+    },
+    {
+     "tekst": "46",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-31/st-22"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": "Pregled službenih mesta u kojima vozno osoblje obaveštava stanično osoblje da je voz prispeo ceo i da se smestio unutar međika",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "* Nepotrebno izostaviti",
+   "stavovi": [
+    {
+     "tekst": "Stanice u kojima vozno osoblje dovikivanjem, telefonom ili signalnim znacima obaveštava otpravnika vozova da je voz ušao ceo, stao i smestio se unutar međika unose se u poseban pregled dat u Tabeli 13.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-32/st-1"
+    },
+    {
+     "tekst": "Tabela 13: Pregled službenih mesta u kojima vozno osoblje obaveštava stanično osoblje da je voz prispeo ceo i smestio se unutar međika",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-32/st-2"
+    },
+    {
+     "tekst": "Službeno mesto",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-32/st-3"
+    },
+    {
+     "tekst": "Za kraj voza",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-32/st-4"
+    },
+    {
+     "tekst": "završni vozopratilac",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-32/st-5"
+    },
+    {
+     "tekst": "Za čelo voza",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-32/st-6"
+    },
+    {
+     "tekst": "mašinovođa – vozovođa",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-32/st-7"
+    },
+    {
+     "tekst": "Primedba",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-32/st-8"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-32/st-9"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-32/st-10"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-32/st-11"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-32/st-12"
+    },
+    {
+     "tekst": "U kojim stanicama i na koji način se obaveštava otpravnik vozova da je voz ceo prispeo i smestio se unutar međika određuje upravljač. Način obaveštavanja unosi se u poslovni red stanice radi upoznavanja staničnog osoblja.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-32/st-13"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": "Pregled službenih mesta u kojima se na izlaznoj strani daje signalni znak „Pazi” zbog putnog prelaza",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "* Nepotrebno izostaviti",
+   "stavovi": [
+    {
+     "tekst": "Kod službenih mesta u kojima se na izlaznoj strani nalazi putni prelaz na kome je saobraćaj obezbeđen Andrejinim krstom i pružnom opomenicom, potrebno je da mašinovođa pri pokretanju voza da više puta signalni znak „Pazi” i da vozi s uvećanom pažnjom do prelaska preko putnog prelaza.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-33/st-1"
+    },
+    {
+     "tekst": "Pregled službenih mesta iz stava 1. ovog člana dat je u Tabeli 14 i sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-33/st-2/t-1",
+       "tekst": "1) naziv službenog mesta;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-33/st-2/t-2",
+       "tekst": "2) udaljenost putnog prelaza od poslednje izlazne skretnice u metrima;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-33/st-2/t-3",
+       "tekst": "3) sa koje strane službenog mesta se nalazi putni prelaz (prema početku ili kraju pruge);"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-33/st-2/t-4",
+       "tekst": "4) primedbu."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-33/st-2"
+    },
+    {
+     "tekst": "Tabela 14: Pregled službenih mesta u kojima se na izlaznoj strani daje signalni znak „Pazi”",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-33/st-3"
+    },
+    {
+     "tekst": "Naziv službenog mesta",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-33/st-4"
+    },
+    {
+     "tekst": "Udaljenost putnog prelaza od poslednje izlazne skretnice",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-33/st-5"
+    },
+    {
+     "tekst": "Sa koje se strane sl. mesta nalazi put. prelaz (prema poč. ili kraju pruge)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-33/st-6"
+    },
+    {
+     "tekst": "Primedba",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-33/st-7"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-33/st-8"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-33/st-9"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-33/st-10"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": "Pregled opremljenosti pruga auto-stop uređajima",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "4",
+   "stavovi": [
+    {
+     "tekst": "Pregled opremljenosti pruga auto-stop uređajima sadrži podatke o prugama ili delovima pruga na kojima su ugrađeni aktivni auto-stop uređaji, kao i o položaju prve i poslednje balize na toj pruzi ili delu pruge.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-34/st-1"
+    },
+    {
+     "tekst": "Ukoliko su na nekoj pruzi ugrađene i balize od 500 Hz, u koloni „Primedba” stavlja se odgovarajuća oznaka.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-34/st-2"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana dat je u Tabeli 15.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-34/st-3"
+    },
+    {
+     "tekst": "Tabela 15: Pregled opremljenosti pruga auto-stop uređajima",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-34/st-4"
+    },
+    {
+     "tekst": "Pruga",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-34/st-5"
+    },
+    {
+     "tekst": "km položaj početne balize i oznaka signala",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-34/st-6"
+    },
+    {
+     "tekst": "km položaj krajnje balize i oznaka signala",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-34/st-7"
+    },
+    {
+     "tekst": "Primedba",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-34/st-8"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-34/st-9"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-34/st-10"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-34/st-11"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": "Pregled radio-kanala radio-dispečerske mreže",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "4",
+   "stavovi": [
+    {
+     "tekst": "Pregled radio-kanala radio-dispečerske mreže sadrži naziv pruge odnosno službenog mesta gde se primenjuje radio-kanal, režim i broj radio-kanala i područje njegove primene.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-35/st-1"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana dat je u Tabeli 16.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-35/st-2"
+    },
+    {
+     "tekst": "Tabela 16: Pregled radio-kanala radio-dispečerske veze",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-35/st-3"
+    },
+    {
+     "tekst": "Deo pruge odnosno službeno mesto",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-35/st-4"
+    },
+    {
+     "tekst": "Režim i broj radio-kanala",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-35/st-5"
+    },
+    {
+     "tekst": "Stanice uključenja",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-35/st-6"
+    },
+    {
+     "tekst": "Primedba",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-35/st-7"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-35/st-8"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-35/st-9"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-35/st-10"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": "Pregled pružnih telefonskih aparata",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "4",
+   "stavovi": [
+    {
+     "tekst": "Pregled pružnih telefonskih aparata ugrađenih pored pruge koji se mogu koristiti za sporazumevanje osoblja sa pruge sa osobljem službenih mesta ili sa dispečerima dat je u Tabeli 17.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-36/st-1"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana obuhvata sve pružne telefonske aparate namenjene za sporazumevanje osoblja sa pruge i telefone ostalih radnih mesta kao što su čuvar prelaza, čuvar mosta, odjavničar i drugi.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-36/st-2"
+    },
+    {
+     "tekst": "U koloni 3 upisuje se u kom se objektu ili na kom uređaju nalazi telefon, kao npr.:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-36/st-3/t-1",
+       "tekst": "1) betonska blok-kućica;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-36/st-3/t-2",
+       "tekst": "2) ormar postrojenja jake struje;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-36/st-3/t-3",
+       "tekst": "3) ulazni signal B;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-36/st-3/t-4",
+       "tekst": "4) putni prelaz – T ormar itd."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-36/st-3"
+    },
+    {
+     "tekst": "Tabela 17: Pregled pružnih telefonskih aparata",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-36/st-4"
+    },
+    {
+     "tekst": "Između službenih mesta",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-36/st-5"
+    },
+    {
+     "tekst": "Kilometarski položaj",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-36/st-6"
+    },
+    {
+     "tekst": "Mesto telefonskog aparata",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-36/st-7"
+    },
+    {
+     "tekst": "Strana pruge",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-36/st-8"
+    },
+    {
+     "tekst": "Primedba",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-36/st-9"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-36/st-10"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-36/st-11"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-36/st-12"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-36/st-13"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-36/st-14"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-36"
+  },
+  {
+   "broj": "37",
+   "naslov": "Naslovna strana knjižice reda vožnje – promenljivi deo",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "2) Oblik i sadržina knjižice reda vožnje – promenljivi deo",
+   "stavovi": [
+    {
+     "tekst": "Naslovna strana knjižice reda vožnje – promenljivi deo ima isti oblik kao i naslovna strana knjižice reda vožnje – stalni deo, samo što nosi oznaku „Promenljivi deo”.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-37/st-1"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-37"
+  },
+  {
+   "broj": "38",
+   "naslov": "Izmene, dopune i ispravke knjižice reda vožnje – promenljivi deo",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "2) Oblik i sadržina knjižice reda vožnje – promenljivi deo",
+   "stavovi": [
+    {
+     "tekst": "Knjižica reda vožnje – promenljivi deo na početku sadrži pregled izmena, dopuna i ispravki reda vožnje, u koji se unose sve ispravke, izmene i dopune koje nastanu u toku važenja reda vožnje, a koje se objave putem službenih akata upravljača.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-38/st-1"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana dat je u Tabeli 1.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-38/st-2"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-38"
+  },
+  {
+   "broj": "39",
+   "naslov": "Sadržina knjižice reda vožnje – promenljivi deo",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "2) Oblik i sadržina knjižice reda vožnje – promenljivi deo",
+   "stavovi": [
+    {
+     "tekst": "Sadržina knjižice reda vožnje – promenljivi deo obuhvata sve preglede propisane čl. 40–49. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-39/st-1"
+    },
+    {
+     "tekst": "Knjižica iz stava 1. ovog člana na početku sadrži pregled tumačenja znakova, skraćenica i objašnjenja elemenata koje sadrži.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-39/st-2"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-39"
+  },
+  {
+   "broj": "40",
+   "naslov": "Pregled službenih mesta, udaljenosti i najvećih dopuštenih brzina",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "2) Oblik i sadržina knjižice reda vožnje – promenljivi deo",
+   "stavovi": [
+    {
+     "tekst": "Pregled službenih mesta, udaljenosti i najvećih dopuštenih brzina sadrži popis svih službenih mesta na jednoj pruzi, vrstu službenog mesta, međusobnu udaljenost, najveće dopuštene brzine i kilometarski položaj granice upravljača.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-40/st-1"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana dat je u Tabeli 18.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-40/st-2"
+    },
+    {
+     "tekst": "U kolonama 1 i 2 upisuju se najveće dopuštene brzine na deonicama dvokolosečne pruge, i to za levi i desni kolosek posebno, a u objedinjenim kolonama za jednokolosečnu prugu.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-40/st-3"
+    },
+    {
+     "tekst": "Iza naziva službenog mesta u koloni 3 upisuje se oznaka vrste službenog mesta na način propisan članom 4. tačka 31) ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-40/st-4"
+    },
+    {
+     "tekst": "Udaljenosti na pruzi prikazuju se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-40/st-5/t-1",
+       "tekst": "1) delimična udaljenost između susednih službenih mesta, odnosno granice upravljača ili državne granice u koloni 4;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-40/st-5/t-2",
+       "tekst": "2) zbirna udaljenost svakog službenog mesta od početnog službenog mesta u koloni 5;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-40/st-5/t-3",
+       "tekst": "3) kilometraža pruge koja se prikazuje u kilometrima i stotinama metara od nulte tačke pruge u koloni 6."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-40/st-5"
+    },
+    {
+     "tekst": "U koloni 7 prikazuju se prostorni razmaci u kojima saobraćaju vozovi upotrebom oznaka propisanih članom 4. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-40/st-6"
+    },
+    {
+     "tekst": "Tabela 18: Pregled službenih mesta, udaljenosti i najvećih dopuštenih brzina",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-40/st-7"
+    },
+    {
+     "tekst": "Najveća dopuštena brzina",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-40/st-8"
+    },
+    {
+     "tekst": "SLUŽBENA MESTA",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-40/st-9"
+    },
+    {
+     "tekst": "Udaljenost u km",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-40/st-10"
+    },
+    {
+     "tekst": "Kilometraža pruge",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-40/st-11"
+    },
+    {
+     "tekst": "Saobraćaj se vrši u razmaku",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-40/st-12"
+    },
+    {
+     "tekst": "levi kol.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-40/st-13"
+    },
+    {
+     "tekst": "desni kol.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-40/st-14"
+    },
+    {
+     "tekst": "Delimično",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-40/st-15"
+    },
+    {
+     "tekst": "Zbirno",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-40/st-16"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-40/st-17"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-40/st-18"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-40/st-19"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-40/st-20"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-40/st-21"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-40/st-22"
+    },
+    {
+     "tekst": "7",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-40/st-23/t-1",
+       "tekst": "1) PRUGA ...."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-40/st-23"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-40"
+  },
+  {
+   "broj": "41",
+   "naslov": "Pregled ograničenih brzina na pruzi",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "2) Oblik i sadržina knjižice reda vožnje – promenljivi deo",
+   "stavovi": [
+    {
+     "tekst": "Pregled ograničenih brzina na pruzi daje se u dva slučaja:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-41/st-1/t-1",
+       "tekst": "1) ograničene brzine čija su produžena vremena vožnje uračunata u vremena vožnje vozova;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-41/st-1/t-2",
+       "tekst": "2) ograničene brzine čija produžena vremena vožnji nisu uračunata u vremena vožnje vozova prilikom izrade reda vožnje."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-41/st-1"
+    },
+    {
+     "tekst": "Pregled ograničenih brzina sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-41/st-2/t-1",
+       "tekst": "1) nazive službenih mesta između kojih je zavedena ograničena brzina;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-41/st-2/t-2",
+       "tekst": "2) kilometarski položaj početka i kraja ograničene brzine u kilometrima i metrima;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-41/st-2/t-3",
+       "tekst": "3) kolika je ograničena brzina u km/h;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-41/st-2/t-4",
+       "tekst": "4) primedbu – razlog ograničene brzine."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-41/st-2"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana izrađuje se za svaku prugu posebno i dat je u Tabeli 19.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-41/st-3"
+    },
+    {
+     "tekst": "Tabela 19: Pregled ograničenih vrzina",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-41/st-4"
+    },
+    {
+     "tekst": "Red. broj",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-41/st-5"
+    },
+    {
+     "tekst": "Između službenih mesta",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-41/st-6"
+    },
+    {
+     "tekst": "Od km",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-41/st-7"
+    },
+    {
+     "tekst": "Do km",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-41/st-8"
+    },
+    {
+     "tekst": "Brzina km/h",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-41/st-9"
+    },
+    {
+     "tekst": "Primedba (razlog)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-41/st-10"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-41/st-11"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-41/st-12"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-41/st-13"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-41/st-14"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-41/st-15"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-41/st-16"
+    },
+    {
+     "tekst": "A) Uračunatih u vreme vožnje voza",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-41/st-17"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-41"
+  },
+  {
+   "broj": "42",
+   "naslov": "Pregled službenih mesta sa ograničenim radnim vremenom",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "B) Nisu uračunate pri izradi reda vožnje",
+   "stavovi": [
+    {
+     "tekst": "Pregled službenih mesta sa ograničenim radnim vremenom sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-42/st-1/t-1",
+       "tekst": "1) naziv službenog mesta;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-42/st-1/t-2",
+       "tekst": "2) vreme kada je neposednuto od časa ....... do časa ........;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-42/st-1/t-3",
+       "tekst": "3) posle kog voza prestaje služba;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-42/st-1/t-4",
+       "tekst": "4) pre kog voza počinje služba;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-42/st-1/t-5",
+       "tekst": "5) kod kojih vozova se ne vrši služba;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-42/st-1/t-6",
+       "tekst": "6) susedne stanice u kojima služba ne prestaje;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-42/st-1/t-7",
+       "tekst": "7) ko čuva ključeve službenog mesta;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-42/st-1/t-8",
+       "tekst": "8) da li stanični radnik dočekuje ili ne dočekuje vozove."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-1"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana dat je u Tabeli 20.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-2"
+    },
+    {
+     "tekst": "Tabela 20: Pregled službenih mesta sa ograničenim radnim vremenom",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-3"
+    },
+    {
+     "tekst": "Redni broj",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-4"
+    },
+    {
+     "tekst": "Službeno mesto (nadzorna stanica)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-5"
+    },
+    {
+     "tekst": "Neposednuto",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-6"
+    },
+    {
+     "tekst": "Služba prestaje posle voza",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-7"
+    },
+    {
+     "tekst": "Služba počinje pre voza",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-8"
+    },
+    {
+     "tekst": "od časa",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-9"
+    },
+    {
+     "tekst": "do časa",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-10"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-11"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-12"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-13"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-14"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-15"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-16"
+    },
+    {
+     "tekst": "Ne vrši službu kod voza",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-17"
+    },
+    {
+     "tekst": "Susedna sl. mesta u kojima se služba ne prekida",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-18"
+    },
+    {
+     "tekst": "Ključeve čuva sl. mesto",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-19"
+    },
+    {
+     "tekst": "Stanični radnik dočekuje/ne dočekuje vozove",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-20"
+    },
+    {
+     "tekst": "Primedba",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-21"
+    },
+    {
+     "tekst": "7",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-22"
+    },
+    {
+     "tekst": "8",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-23"
+    },
+    {
+     "tekst": "9",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-24"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-42/st-25"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-42"
+  },
+  {
+   "broj": "43",
+   "naslov": "Pregled službenih mesta sa ograničenim brzinama preko skretnica pri vožnji nepravilnim odnosno susednim kolosekom",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "11",
+   "stavovi": [
+    {
+     "tekst": "Pregled službenih mesta u kojima postoji ograničenje brzine preko skretnica pri vožnji po nepravilnom odnosno susednom koloseku dat je u Tabeli 21.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-43/st-1"
+    },
+    {
+     "tekst": "Levo i desno od naziva službenog mesta ucrtava se strelica koja pokazuje za koji smer vožnje važe ograničene brzine.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-43/st-2"
+    },
+    {
+     "tekst": "Tabela 21: Pregled službenih mesta sa ograničenim brzinama preko skretnica pri vožnji nepravilnim odnosno susednim kolosekom",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-43/st-3"
+    },
+    {
+     "tekst": "Desni kolosek km/h",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-43/st-4"
+    },
+    {
+     "tekst": "Službeno mesto",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-43/st-5"
+    },
+    {
+     "tekst": "Levi kolosek km/h",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-43/st-6"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-43/st-7"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-43/st-8"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-43"
+  },
+  {
+   "broj": "44",
+   "naslov": "Pregled službenih mesta i vozova koje skretničar ne dočekuje kod ulazne skretnice",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "3",
+   "stavovi": [
+    {
+     "tekst": "Pregled službenih mesta i vozova koje skretničar ne dočekuje kod ulazne skretnice dat je u Tabeli 22 i sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-44/st-1/t-1",
+       "tekst": "1) naziv službenog mesta;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-44/st-1/t-2",
+       "tekst": "2) brojeve vozova koji se ne dočekuju;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-44/st-1/t-3",
+       "tekst": "3) napomenu."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-44/st-1"
+    },
+    {
+     "tekst": "Ukoliko je propisano da se nijedan voz ne dočekuje kod ulazne skretnice, onda se u koloni 2 upisuje „sve vozove”.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-44/st-2"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana ne izrađuje se za pruge opremljene uređajima APB, MZ i TK.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-44/st-3"
+    },
+    {
+     "tekst": "Tabela 22: Pregled službenih mesta i vozova koje skretničar ne dočekuje kod ulazne skretnice",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-44/st-4"
+    },
+    {
+     "tekst": "Službeno mesto",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-44/st-5"
+    },
+    {
+     "tekst": "Broj voza",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-44/st-6"
+    },
+    {
+     "tekst": "Napomena",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-44/st-7"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-44/st-8"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-44/st-9"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-44"
+  },
+  {
+   "broj": "45",
+   "naslov": "Pregled deonica za održavanje pruge, SS postrojenja, TT postrojenja i kontaktne mreže (KM)",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "3",
+   "stavovi": [
+    {
+     "tekst": "Pregled deonica za održavanje pruge, SS postrojenja, TT postrojenja i KM sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-45/st-1/t-1",
+       "tekst": "1) sedište deonice;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-45/st-1/t-2",
+       "tekst": "2) broj telefona dežurnog radnika;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-45/st-1/t-3",
+       "tekst": "3) relaciju održavanja."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-45/st-1"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana dat je u Tabeli 23.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-45/st-2"
+    },
+    {
+     "tekst": "Tabela 23: Pregled deonica za održavanje pruga, SS postrojenja, TT postrojenja i KM",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-45/st-3"
+    },
+    {
+     "tekst": "Sedište deonice",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-45/st-4"
+    },
+    {
+     "tekst": "Broj telefona dežurnog radnika",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-45/st-5"
+    },
+    {
+     "tekst": "Relacija održavanja",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-45/st-6"
+    },
+    {
+     "tekst": "Primedba",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-45/st-7"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-45/st-8"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-45/st-9"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-45/st-10"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-45"
+  },
+  {
+   "broj": "46",
+   "naslov": "Pregled zatvora koloseka za redovno održavanje pruge i pružnih postrojenja",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "4",
+   "stavovi": [
+    {
+     "tekst": "Pregled zatvora koloseka za redovno održavanje pruge i pružnih postrojenja sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-46/st-1/t-1",
+       "tekst": "1) nazive službenih mesta između kojih je uveden zatvor koloseka;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-46/st-1/t-2",
+       "tekst": "2) koji je kolosek zatvoren – levi, desni;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-46/st-1/t-3",
+       "tekst": "3) vreme zatvora koloseka od ...... do ......;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-46/st-1/t-4",
+       "tekst": "4) između kojih vozova traje zatvor koloseka;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-46/st-1/t-5",
+       "tekst": "5) primedbu."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-46/st-1"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana dat je u Tabeli 24.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-46/st-2"
+    },
+    {
+     "tekst": "Tabela 24: Pregled zatvora koloseka za redovno održavanje",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-46/st-3"
+    },
+    {
+     "tekst": "Između službenih mesta",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-46/st-4"
+    },
+    {
+     "tekst": "Kolosek",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-46/st-5"
+    },
+    {
+     "tekst": "Vreme",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-46/st-6"
+    },
+    {
+     "tekst": "Između vozova",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-46/st-7"
+    },
+    {
+     "tekst": "Primedba",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-46/st-8"
+    },
+    {
+     "tekst": "od",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-46/st-9"
+    },
+    {
+     "tekst": "do",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-46/st-10"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-46/st-11"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-46/st-12"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-46/st-13"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-46/st-14"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-46"
+  },
+  {
+   "broj": "47",
+   "naslov": "Pregled reda vožnje vozova",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "5",
+   "stavovi": [
+    {
+     "tekst": "Pregled reda vožnje vozova dat je u Tabeli 25.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-1"
+    },
+    {
+     "tekst": "Tabela 25: Pregled reda vožnje",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-2"
+    },
+    {
+     "tekst": "(Broj voza) dolazak polazak",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-3"
+    },
+    {
+     "tekst": "Sastajanje",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-4"
+    },
+    {
+     "tekst": "km pruge",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-5"
+    },
+    {
+     "tekst": "Brzina preko skretnica",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-6"
+    },
+    {
+     "tekst": "Službeno mesto",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-7"
+    },
+    {
+     "tekst": "Vmax",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-8"
+    },
+    {
+     "tekst": "(Broj voza) dolazak polazak",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-9"
+    },
+    {
+     "tekst": "Sastajanje",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-10"
+    },
+    {
+     "tekst": "p",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-11"
+    },
+    {
+     "tekst": "s",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-12"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-13"
+    },
+    {
+     "tekst": "7",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-14"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-15"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-16"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-17"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-18"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-19"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-20"
+    },
+    {
+     "tekst": "7",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-21"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-47/st-22/t-1",
+       "tekst": "1) Kolona 1 – kilometraža pruge. U koloni 1 upisuje se stvarna kilometraža pruge na osnovu podataka iz člana 21, Tabela 2 kolona 6 ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-47/st-22/t-2",
+       "tekst": "2) Kolona 2 – brzina preko skretnica za vožnju u pravac. U koloni 2 upisuju se brzine preko skretnica za vožnju u pravac na način propisan članom 48. ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-47/st-22/t-3",
+       "tekst": "3) Kolona 3 – brzina preko skretnica za vožnju u skretanje. U koloni 3 upisuju se ograničene brzine preko skretnica za vožnju u skretanje na način propisan članom 48. ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-47/st-22/t-4",
+       "tekst": "4) Kolona 4 – službeno mesto. U koloni 4 upisuju se:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-redu-voznje/cl-47/st-22/t-4/pt-1",
+         "tekst": "(1) nazivi službenih mesta redosledom prema kretanju voza;"
+        },
+        {
+         "id": "pravilnik-o-redu-voznje/cl-47/st-22/t-4/pt-2",
+         "tekst": "(2) ograničene brzine i prelomi brzina na otvorenoj pruzi (npr. km 252 + 100 pb);"
+        },
+        {
+         "id": "pravilnik-o-redu-voznje/cl-47/st-22/t-4/pt-3",
+         "tekst": "(3) oznake za RDV uređaje, režim rada i broj kanala (npr. RDV B – 63);"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-47/st-22/t-5",
+       "tekst": "5) Kolona 5 – maksimalna brzina. U koloni 5 upisuje se maksimalna brzina voza na celoj pruzi ili njenim delovima, s tim što se prelomi brzina računaju na osovinama stanične zgrade stanica ukoliko nema posebnih ograničenja na staničnom području i dalje. U nivou naziva službenog mesta ili mesta preloma brzine na otvorenoj pruzi u koloni 5 upisuje se crtica a ispod nje brzina do sledećeg preloma brzine;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-47/st-22/t-6",
+       "tekst": "6) Kolona 6 – vreme dolaska i polaska voza. U zaglavlju kolone 6 upisuje se broj voza na koji se kolona odnosi. U samoj koloni upisuju se vremena dolaska i polaska voza iz službenih mesta navedenih u koloni 4 i to vreme dolaska iznad vremena polaska. Vreme se upisuje u časovima i minutima, s tim da se časovi upisuju samo prvi put kada se pojave, u krajnjoj stanici voza, kao i kada se red vožnje prenosi na sledeću stranu. Ako voz ima bavljenje manje od pola minuta upisuje se vreme polaska jednako vremenu dolaska. Ako voz ima prolaz kroz službeno mesto, upisuje se samo vreme prolaska na mestu vremena polaska. U koloni 6 upisuju se ispred odgovarajućeg vremena dolaska odnosno polaska, oznake iz člana 4. ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-47/st-22/t-7",
+       "tekst": "7) Kolona 7 – sastajanja. Kolona 7 se izrađuje u pregledu reda vožnje na onim prugama na kojima se vozno osoblje obaveštava o promenama u saobraćaju i o promenama ukrštavanja. U njoj se upisuju sastajanja (ukrštavanja) vozova u stanicama jednokolosečne pruge i u stanicama prelaza sa dvokolosečne na jednokolosečnu prugu."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-22"
+    },
+    {
+     "tekst": "Na prugama na kojima se vozno osoblje ne obaveštava o promenama u saobraćaju i promenama ukrštavanja, kolone 7 se ne izrađuju, a umesto njih se mogu dodati još dve kolone 6.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-23"
+    },
+    {
+     "tekst": "Podaci dati u kolonama 1–5 su stalni i zajednički za sve vozove čiji je red vožnje dat u kolonama 6 na istoj strani. Radi bolje preglednosti, kolone 1-5 izrađuju se na podlozi žute boje.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-24"
+    },
+    {
+     "tekst": "Pregled reda vožnje vozova dat je na Slici 5.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-47/st-25"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-47"
+  },
+  {
+   "broj": "48",
+   "naslov": "Označavanje brzina preko skretnica",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "Slika 5: Pregled reda vožnje vozova",
+   "stavovi": [
+    {
+     "tekst": "Brzine preko skretnica označavaju se u pregledu reda vožnje vozova posebno za vožnju u pravac, a posebno za vožnju u skretanje.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-48/st-1"
+    },
+    {
+     "tekst": "Brzina preko skretnica za vožnju u pravac označava se samo brojem u koloni 2. Ako nije označena nikakva brzina, merodavna je maksimalna brzina voza (kolona 5).",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-48/st-2"
+    },
+    {
+     "tekst": "Osnovna brzina za vožnju u skretanje je 50 km/h i u pregledu reda vožnje se ne označava. Ako za vožnju u skretanje nije označena nikakva brzina, merodavna je brzina od 50 km/h, odnosno maksimalna brzina voza (kolona 5) ako je ona manja od 50 km/h.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-48/st-3"
+    },
+    {
+     "tekst": "Brzina preko skretnica za vožnju u skretanje veća ili manja od 50 km/h označava se na sledeći način:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-48/st-4/t-1",
+       "tekst": "1) samo brojem u koloni 3, ako se vožnja ograničenom brzinom predsignališe;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-48/st-4/t-2",
+       "tekst": "2) ako se vožnja ograničenom brzinom ne predsignališe, brojem u koloni 3 i oznakom „S” u koloni 6 ako je redom vožnje predviđena vožnja u skretanje. Oznaka „S” upisuje se ispred vremena dolaska ako voz ulazi u skretanje, ispred vremena polaska ako voz izlazi u skretanje odnosno ispred vremena dolaska i ispred vremena polaska ako voz ulazi i izlazi u skretanje. Isto važi i za prolazne vožnje iako se kod njih vreme dolaska ne upisuje. Ako je redom vožnje predviđena vožnja u skretanje, oznaka „S” upisuje se i u slučaju iz stava 3. ovog člana. Ako oznaka „S” nije upisana to znači da voz po redu vožnje ide u pravac."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-48/st-4"
+    },
+    {
+     "tekst": "Brzine pri vožnji u pravac preko pouzdano pritvrđenih ili pouzdano zaključanih ukrsnih skretnica i skretnica sa jezičcima na zglob, ako su manje od maksimalne brzine voza (kolona 5), prikazuju se kao ograničene brzine.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-48/st-5"
+    },
+    {
+     "tekst": "Ulazak na slepi kolosek, ulazak motornog voza na kolosek posednut drugim motornim vozom u stanicama u kojima glavni koloseci nisu podeljeni signalima na ograničene odseke puta vožnje, ulazak na kolosek na kome teretnom vozu nije obezbeđen put pretrčavanja zbog manevrisanja na suprotnoj strani i prolazak voza kroz službeno mesto za vreme prekida službe, prikazuju se odgovarajućim oznakama koje se upisuju u koloni 6 ispred vremena dolaska.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-48/st-6"
+    },
+    {
+     "tekst": "Ukoliko je u slučajevima iz stava 6. ovog člana potrebno voziti preko skretnica brzinom manjom od propisane članom 4. tač. 2), 3), 4) i 5) ovog pravilnika, onda je merodavna ta manja brzina.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-48/st-7"
+    },
+    {
+     "tekst": "Kod pouzdano pritvrđenih skretnica kod kojih su glavni signali sa dvoznačnom signalizacijom opremljeni pokazivačima i pretpokazivačima za brzine, brzine preko skretnica se ne prikazuju.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-48/st-8"
+    },
+    {
+     "tekst": "Brzine preko skretnica na otvorenoj pruzi označavaju se po odredbama ovog člana. Ako je odvojna skretnica ujedno i službeno mesto (rasputnica, mesto prelaza sa dvokolosečne na jednokolosečnu prugu i sl.) upisuje se naziv službenog mesta, a u ostalim slučajevima kilometarski položaj skretnice.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-48/st-9"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-48"
+  },
+  {
+   "broj": "49",
+   "naslov": "Pregled vozova po stranama",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "4. Knjižica reda vožnje",
+   "pododeljak": "Slika 5: Pregled reda vožnje vozova",
+   "stavovi": [
+    {
+     "tekst": "Na kraju knjižica reda vožnje – promenljivi deo nalazi se pregled vozova po stranama koji svojom konstrukcijom i rasporedom omogućava brzo i lako nalaženje određenog voza.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-1"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-49/st-2/t-1",
+       "tekst": "1) broj voza;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-49/st-2/t-2",
+       "tekst": "2) stranu na kojoj je red vožnje tog voza;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-49/st-2/t-3",
+       "tekst": "3) relaciju saobraćaja;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-49/st-2/t-4",
+       "tekst": "4) redovitost saobraćaja (za redovne vozove upisuje se „R”, a za vozove po potrebi „F” (fakultativan);"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-49/st-2/t-5",
+       "tekst": "5) procenat kočenja;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-49/st-2/t-6",
+       "tekst": "6) procenat ručnih kočnica;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-49/st-2/t-7",
+       "tekst": "7) seriju vučnog vozila;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-49/st-2/t-8",
+       "tekst": "8) maksimalnu masu voza za koju su računata vozna vremena;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-49/st-2/t-9",
+       "tekst": "9) režim rada AS-uređaja;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-49/st-2/t-10",
+       "tekst": "10) maksimalnu dužinu voza;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-49/st-2/t-11",
+       "tekst": "11) način posedanja vučnog vozila i voza;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-49/st-2/t-12",
+       "tekst": "12) naziv prevoznika;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-49/st-2/t-13",
+       "tekst": "13) primedbu (npr.: period saobraćaja, ne saobraća nedeljom, kombinovan sa vozom ....., ne saobraća voz . . . i sl.)."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-2"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana dat je u Tabeli 26.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-3"
+    },
+    {
+     "tekst": "Vozovi se u prvoj koloni upisuju prema rangu, a redosled brojeva vozova ide od najmanjeg do najvećeg broja.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-4"
+    },
+    {
+     "tekst": "Tabela 26: Registar vozova po stranama",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-5"
+    },
+    {
+     "tekst": "Broj voza",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-6"
+    },
+    {
+     "tekst": "Strana",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-7"
+    },
+    {
+     "tekst": "Relacija",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-8"
+    },
+    {
+     "tekst": "Redovitost",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-9"
+    },
+    {
+     "tekst": "% kočenja",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-10"
+    },
+    {
+     "tekst": "% ručnih kočnica",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-11"
+    },
+    {
+     "tekst": "Serija vučnog vozila",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-12"
+    },
+    {
+     "tekst": "Maksimalna masa voza (Q)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-13"
+    },
+    {
+     "tekst": "Režim rada AS uređaja",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-14"
+    },
+    {
+     "tekst": "Maksimalna dužina voza (L)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-15"
+    },
+    {
+     "tekst": "Vozno osoblje",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-16"
+    },
+    {
+     "tekst": "Prevoznik",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-17"
+    },
+    {
+     "tekst": "Primedba",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-18"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-19"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-20"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-21"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-22"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-23"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-24"
+    },
+    {
+     "tekst": "7",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-25"
+    },
+    {
+     "tekst": "8",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-26"
+    },
+    {
+     "tekst": "9",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-27"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-28"
+    },
+    {
+     "tekst": "11",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-29"
+    },
+    {
+     "tekst": "12",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-30"
+    },
+    {
+     "tekst": "13",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-49/st-31"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-49"
+  },
+  {
+   "broj": "50",
+   "naslov": "Vrste izvoda iz reda vožnje",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "5. Izvodi iz reda vožnje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na osnovu reda vožnje izrađuju se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-50/st-1/t-1",
+       "tekst": "1) izvod iz reda vožnje za putnike;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-50/st-1/t-2",
+       "tekst": "2) izvod iz reda vožnje za stanično osoblje i osoblje drugih službenih mesta;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-50/st-1/t-3",
+       "tekst": "3) izvod iz reda vožnje za pružno osoblje."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-50/st-1"
+    },
+    {
+     "tekst": "Svaki izvod iz reda vožnje sadrži logo i naziv upravljača, službeno odnosno radno mesto na koje se odnosi i period važnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-50/st-2"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-50"
+  },
+  {
+   "broj": "51",
+   "naslov": "Izvod iz reda vožnje za putnike",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "5. Izvodi iz reda vožnje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za stanice iz kojih polaze vozovi u unutrašnjem i međunarodnom saobraćaju, stanice u kojima se ovim vozovima dodaju direktna i kursna kola ili u kojima se vrše neke druge izmene u njihovom sastavu i stanice u kojima ovi vozovi staju ili završavaju vožnju, izrađuje se izvod iz reda vožnje za putnike prema Tabeli 27.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-1"
+    },
+    {
+     "tekst": "Podloga izvoda iz stava 1. ovog člana za vozove u odlasku je žute boje, a za vozove u dolasku bele boje.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-2"
+    },
+    {
+     "tekst": "Izvod iz stava 1. ovog člana sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-51/st-3/t-1",
+       "tekst": "1) vreme polaska odnosno dolaska voza;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-51/st-3/t-2",
+       "tekst": "2) kategoriju voza;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-51/st-3/t-3",
+       "tekst": "3) broj i komercijalni naziv voza;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-51/st-3/t-4",
+       "tekst": "4) sastav voza;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-51/st-3/t-5",
+       "tekst": "5) relaciju sa važnijim stanicama na putu;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-51/st-3/t-6",
+       "tekst": "6) kolosek – peron na koji voz dolazi odnosno odlazi."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-3"
+    },
+    {
+     "tekst": "Vozovi se unose u izvod hronološkim redom počev od 00.01 časova.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-4"
+    },
+    {
+     "tekst": "U kolonu 2 unose se i podaci o obavezi rezervisanja sedišta.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-5"
+    },
+    {
+     "tekst": "U kolonu 4 unose se i podaci o vrsti putničkih kola u sastavu voza (spavaća, kola sa ležajevima, bife, restoran, 1. i 2. razred, kola za prevoz praćenih automobila).",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-6"
+    },
+    {
+     "tekst": "Podaci iz stava 6. ovog člana označavaju se pomoću usvojenih znakova u međunarodnom putničkom saobraćaju i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-51/st-7/t-1",
+       "tekst": "1) cifra 1 odnosno 2 označava putnička kola 1. odnosno 2. razreda;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-51/st-7/t-2",
+       "tekst": "2) znak čaše označava bife u kolima;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-51/st-7/t-3",
+       "tekst": "3) znak ukršten nož sa viljuškom označava kola restoran;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-51/st-7/t-4",
+       "tekst": "4) znak kreveta označava kola za spavanje;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-51/st-7/t-5",
+       "tekst": "5) znak ležaja označava kola sa ležajevima."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-7"
+    },
+    {
+     "tekst": "Kolona „Peron” popunjava se rimskim brojevima, a kolona „Kolosek” arapskim brojevima. U službenim mestima u kojima ne postoje peroni, kolona „Peron” se ne popunjava.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-8"
+    },
+    {
+     "tekst": "Tabela 27: Izvod iz reda vožnje za putnike",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-9"
+    },
+    {
+     "tekst": "________________________ (Logo i naziv upravljača)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-10"
+    },
+    {
+     "tekst": "(Period važnosti)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-11"
+    },
+    {
+     "tekst": "Stanica ..............",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-12"
+    },
+    {
+     "tekst": "Odlazak vozova",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-13"
+    },
+    {
+     "tekst": "Vreme",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-14"
+    },
+    {
+     "tekst": "Voz",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-15"
+    },
+    {
+     "tekst": "Odlazak za smer",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-16"
+    },
+    {
+     "tekst": "Peron",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-17"
+    },
+    {
+     "tekst": "Kolosek",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-18"
+    },
+    {
+     "tekst": "kat.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-19"
+    },
+    {
+     "tekst": "broj",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-20"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-21"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-22"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-23"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-24"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-25"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-26"
+    },
+    {
+     "tekst": "________________________ (Logo i naziv upravljača)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-27"
+    },
+    {
+     "tekst": "(Period važnosti)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-28"
+    },
+    {
+     "tekst": "Stanica ..............",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-29"
+    },
+    {
+     "tekst": "Dolazak vozova",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-30"
+    },
+    {
+     "tekst": "Vreme",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-31"
+    },
+    {
+     "tekst": "Voz",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-32"
+    },
+    {
+     "tekst": "Dolazak iz smera",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-33"
+    },
+    {
+     "tekst": "Peron",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-34"
+    },
+    {
+     "tekst": "Kolosek",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-35"
+    },
+    {
+     "tekst": "kat.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-36"
+    },
+    {
+     "tekst": "broj",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-37"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-38"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-39"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-40"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-41"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-42"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-43"
+    },
+    {
+     "tekst": "Za stanice u kojima se zadržavaju vozovi iz međunarodnog i unutrašnjeg saobraćaja s mogućnošću rezervacije sedišta, mogu se izraditi šematski prikazi sastava tih vozova i objaviti putnicima.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-44"
+    },
+    {
+     "tekst": "Šematski prikaz sadrži broj, vrstu, relaciju i komercijalni naziv voza, seriju, redni broj i relaciju saobraćaja putničkih kola prema redosledu kako su uvrštena u voz. Smer kretanja voza označava se simbolom lokomotive.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-51/st-45"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-51"
+  },
+  {
+   "broj": "52",
+   "naslov": "Izvod iz reda vožnje za putnike za manje stanice",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "5. Izvodi iz reda vožnje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izvod iz reda vožnje za putnike za manje stanice izrađuje se prema Tabeli 28 i sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-52/st-1/t-1",
+       "tekst": "1) kategoriju voza;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-52/st-1/t-2",
+       "tekst": "2) broj voza (naziv voza);"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-52/st-1/t-3",
+       "tekst": "3) relaciju;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-52/st-1/t-4",
+       "tekst": "4) vreme dolaska voza;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-52/st-1/t-5",
+       "tekst": "5) vreme odlaska voza;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-52/st-1/t-6",
+       "tekst": "6) kolosek (peron);"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-52/st-1/t-7",
+       "tekst": "7) kolski razred;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-52/st-1/t-8",
+       "tekst": "8) rezervisanje sedišta;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-52/st-1/t-9",
+       "tekst": "9) podatke o vezama na usputnim stanicama (sa kojim vozom, u koje vreme i za koji pravac);"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-52/st-1/t-10",
+       "tekst": "10) primedbe."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-1"
+    },
+    {
+     "tekst": "U izvod iz stava 1. ovog člana ne unose se vozovi za prevoz putnika koji staju samo iz saobraćajnih razloga (označeni sa „X” za ta službena mesta).",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-2"
+    },
+    {
+     "tekst": "Kod sezonskih vozova u kolonu „Primedba” upisuje se od kada do kada saobraćaju.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-3"
+    },
+    {
+     "tekst": "Podaci za brze i ekspresne vozove upisuju se crvenom, a za ostale vozove crnom bojom.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-4"
+    },
+    {
+     "tekst": "Tabela 28: Izvod iz reda vožnje za putnike",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-5"
+    },
+    {
+     "tekst": "IZVOD IZ REDA VOŽNJE za putnike važi od ______ do ______",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-6"
+    },
+    {
+     "tekst": "(logo i naziv upravljača)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-7"
+    },
+    {
+     "tekst": "_____________________",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-8"
+    },
+    {
+     "tekst": "stanica _______________",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-9"
+    },
+    {
+     "tekst": "VOZ",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-10"
+    },
+    {
+     "tekst": "Pravac",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-11"
+    },
+    {
+     "tekst": "Dolazak",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-12"
+    },
+    {
+     "tekst": "Odlazak",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-13"
+    },
+    {
+     "tekst": "Kolosek",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-14"
+    },
+    {
+     "tekst": "(Peron)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-15"
+    },
+    {
+     "tekst": "Kolski",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-16"
+    },
+    {
+     "tekst": "razred",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-17"
+    },
+    {
+     "tekst": "Rezervacija sedišta",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-18"
+    },
+    {
+     "tekst": "obavezna",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-19"
+    },
+    {
+     "tekst": "Kategorija",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-20"
+    },
+    {
+     "tekst": "Broj voza (naziv)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-21"
+    },
+    {
+     "tekst": "čas",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-22"
+    },
+    {
+     "tekst": "min.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-23"
+    },
+    {
+     "tekst": "čas",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-24"
+    },
+    {
+     "tekst": "min.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-25"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-26"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-27"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-28"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-29"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-30"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-31"
+    },
+    {
+     "tekst": "7",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-32"
+    },
+    {
+     "tekst": "8",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-33"
+    },
+    {
+     "tekst": "9",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-34"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-35"
+    },
+    {
+     "tekst": "Ima vezu",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-36"
+    },
+    {
+     "tekst": "Primedba",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-37"
+    },
+    {
+     "tekst": "u stanici",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-38"
+    },
+    {
+     "tekst": "sa vozom",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-39"
+    },
+    {
+     "tekst": "odlazi u",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-40"
+    },
+    {
+     "tekst": "za smer",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-41"
+    },
+    {
+     "tekst": "vrsta",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-42"
+    },
+    {
+     "tekst": "broj",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-43"
+    },
+    {
+     "tekst": "čas",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-44"
+    },
+    {
+     "tekst": "min.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-45"
+    },
+    {
+     "tekst": "11",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-46"
+    },
+    {
+     "tekst": "12",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-47"
+    },
+    {
+     "tekst": "13",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-48"
+    },
+    {
+     "tekst": "14",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-49"
+    },
+    {
+     "tekst": "15",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-50"
+    },
+    {
+     "tekst": "16",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-52/st-51"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-52"
+  },
+  {
+   "broj": "53",
+   "naslov": "Izvod iz reda vožnje za stanično osoblje",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "5. Izvodi iz reda vožnje",
+   "pododeljak": "17",
+   "stavovi": [
+    {
+     "tekst": "Izvod iz reda vožnje za stanično osoblje izrađuje se prema Tabeli 29.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-1"
+    },
+    {
+     "tekst": "U izvod iz stava 1. ovog člana unose se vozovi hronološkim redom počev od 0.01 časova.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-2"
+    },
+    {
+     "tekst": "Vanredni vozovi se označavaju tako što se broj voza preko svih kolona podvlači, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-53/st-3/t-1",
+       "tekst": "1) teretni vozovi plavom bojom;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-53/st-3/t-2",
+       "tekst": "2) putnički vozovi crvenom bojom;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-53/st-3/t-3",
+       "tekst": "3) vozovi koji nisu redovni u izvesnom periodu važenja reda vožnje isprekidanom crnom bojom."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-3"
+    },
+    {
+     "tekst": "Posebni vozovi se obeležavaju u koloni 14 primedbom „Poseban”.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-4"
+    },
+    {
+     "tekst": "Izvod iz stava 1. ovog člana sadrži;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-53/st-5/t-1",
+       "tekst": "1) vrstu i broj voza;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-53/st-5/t-2",
+       "tekst": "2) vreme polaska iz susedne stanice;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-53/st-5/t-3",
+       "tekst": "3) vreme dolaska;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-53/st-5/t-4",
+       "tekst": "4) vreme bavljenja;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-53/st-5/t-5",
+       "tekst": "5) vreme odlaska iz stanice;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-53/st-5/t-6",
+       "tekst": "6) brojeve vozova sa kojima se sastaje;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-53/st-5/t-7",
+       "tekst": "7) broj ulaznog/izlaznog koloseka;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-53/st-5/t-8",
+       "tekst": "8) skretnice preko kojih voz prelazi pri ulazu i izlazu;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-53/st-5/t-9",
+       "tekst": "9) primedbe."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-5"
+    },
+    {
+     "tekst": "U koloni 10 vozovi koji nisu redovni takođe se podvlače. Vozovi upisani u kolonu 10 iste parnosti odnosno neparnosti u odnosu na voz upisan u koloni 2 koji saobraćaju iz suprotnog smera, označavaju se zvezdicom.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-6"
+    },
+    {
+     "tekst": "Vozovi za prevoz putnika koji staju samo iz saobraćajnih razloga označavaju se znakom „X” iza broja voza u koloni 2.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-7"
+    },
+    {
+     "tekst": "U kolonama 12 i 13 navode se skretnice preko kojih voz prelazi pri ulazu ili izlazu, i to samo u stanicama gde se one postavljaju ručno ili mehanički.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-8"
+    },
+    {
+     "tekst": "Kod vozova koji ne saobraćaju svakog dana, kao i kod sezonskih vozova, u koloni „Primedba” označava se period saobraćaja.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-9"
+    },
+    {
+     "tekst": "Tabela 29: Izvod iz reda vožnje za stanično osoblje",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-10"
+    },
+    {
+     "tekst": "IZVOD IZ REDA VOŽNJE za stanično osoblje važi od ______ do ______",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-11"
+    },
+    {
+     "tekst": "(logo i naziv upravljača)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-12"
+    },
+    {
+     "tekst": "__________________________________________________________________",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-13"
+    },
+    {
+     "tekst": "stanica _______________",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-14"
+    },
+    {
+     "tekst": "Vrsta",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-15"
+    },
+    {
+     "tekst": "Broj",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-16"
+    },
+    {
+     "tekst": "Vreme saobraćaja",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-17"
+    },
+    {
+     "tekst": "Sastajanja",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-18"
+    },
+    {
+     "tekst": "(ukrštavanja,",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-19"
+    },
+    {
+     "tekst": "preticanja,",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-20"
+    },
+    {
+     "tekst": "mimoilaže-nja)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-21"
+    },
+    {
+     "tekst": "Ulazni",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-22"
+    },
+    {
+     "tekst": "––––––––––",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-23"
+    },
+    {
+     "tekst": "Izlazni",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-24"
+    },
+    {
+     "tekst": "kolosek broj",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-25"
+    },
+    {
+     "tekst": "Skretnice",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-26"
+    },
+    {
+     "tekst": "preko kojih",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-27"
+    },
+    {
+     "tekst": "voz prelazi",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-28"
+    },
+    {
+     "tekst": "Primedba",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-29"
+    },
+    {
+     "tekst": "voza",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-30"
+    },
+    {
+     "tekst": "polazak iz",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-31"
+    },
+    {
+     "tekst": "susedne stanice",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-32"
+    },
+    {
+     "tekst": "dolazak",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-33"
+    },
+    {
+     "tekst": "bavljenje",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-34"
+    },
+    {
+     "tekst": "odlazak",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-35"
+    },
+    {
+     "tekst": "čas",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-36"
+    },
+    {
+     "tekst": "min",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-37"
+    },
+    {
+     "tekst": "čas",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-38"
+    },
+    {
+     "tekst": "min",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-39"
+    },
+    {
+     "tekst": "min",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-40"
+    },
+    {
+     "tekst": "čas",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-41"
+    },
+    {
+     "tekst": "min",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-42"
+    },
+    {
+     "tekst": "pri",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-43"
+    },
+    {
+     "tekst": "ulazu",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-44"
+    },
+    {
+     "tekst": "pri",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-45"
+    },
+    {
+     "tekst": "izlazu",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-46"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-47"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-48"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-49"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-50"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-51"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-52"
+    },
+    {
+     "tekst": "7",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-53"
+    },
+    {
+     "tekst": "8",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-54"
+    },
+    {
+     "tekst": "9",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-55"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-56"
+    },
+    {
+     "tekst": "11",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-57"
+    },
+    {
+     "tekst": "12",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-58"
+    },
+    {
+     "tekst": "13",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-53/st-59"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-53"
+  },
+  {
+   "broj": "54",
+   "naslov": "Izvod iz reda vožnje za stajališta, tovarišta i transportna otpremništva",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "5. Izvodi iz reda vožnje",
+   "pododeljak": "14",
+   "stavovi": [
+    {
+     "tekst": "Izvod iz reda vožnje za stajališta, tovarišta i transportna otpremništva dat je u Tabeli 30 i sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-54/st-1/t-1",
+       "tekst": "1) vrstu i broj voza;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-54/st-1/t-2",
+       "tekst": "2) polazak iz susedne stanice;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-54/st-1/t-3",
+       "tekst": "3) dolazak u službeno mesto;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-54/st-1/t-4",
+       "tekst": "4) bavljenje u službenom mestu;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-54/st-1/t-5",
+       "tekst": "5) odlazak;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-54/st-1/t-6",
+       "tekst": "6) dolazak u susednu stanicu;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-54/st-1/t-7",
+       "tekst": "7) primedbu."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-1"
+    },
+    {
+     "tekst": "U izvod iz stava 1. ovog člana vozovi se unose hronološkim redom počev od 0.01 časova.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-2"
+    },
+    {
+     "tekst": "Izvod iz stava 1. ovog člana popunjava se na isti način kao izvod iz reda vožnje za stanično osoblje.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-3"
+    },
+    {
+     "tekst": "Tabela 30: Izvod iz reda vožnje za stajališta, tovarišta i transportna otpremništva",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-4"
+    },
+    {
+     "tekst": "(logo i naziv upravljača)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-5"
+    },
+    {
+     "tekst": "_____________________",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-6"
+    },
+    {
+     "tekst": "Nadzorna stanica _______________",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-7"
+    },
+    {
+     "tekst": "IZVOD IZ REDA VOŽNJE za stajališta, tovarišta i transportna otpremništva važi od ______ do ______",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-8"
+    },
+    {
+     "tekst": "Voz",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-9"
+    },
+    {
+     "tekst": "Polazak iz susedne stanice",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-10"
+    },
+    {
+     "tekst": "Dolazak",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-11"
+    },
+    {
+     "tekst": "Bavljenje",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-12"
+    },
+    {
+     "tekst": "Odlazak",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-13"
+    },
+    {
+     "tekst": "Dolazak u susednu stanicu",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-14"
+    },
+    {
+     "tekst": "Primedba",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-15"
+    },
+    {
+     "tekst": "vrsta",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-16"
+    },
+    {
+     "tekst": "broj",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-17"
+    },
+    {
+     "tekst": "čas",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-18"
+    },
+    {
+     "tekst": "min",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-19"
+    },
+    {
+     "tekst": "čas",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-20"
+    },
+    {
+     "tekst": "min",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-21"
+    },
+    {
+     "tekst": "min",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-22"
+    },
+    {
+     "tekst": "čas",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-23"
+    },
+    {
+     "tekst": "min",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-24"
+    },
+    {
+     "tekst": "čas",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-25"
+    },
+    {
+     "tekst": "min",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-26"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-27"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-28"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-29"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-30"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-31"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-32"
+    },
+    {
+     "tekst": "7",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-33"
+    },
+    {
+     "tekst": "8",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-34"
+    },
+    {
+     "tekst": "9",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-35"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-36"
+    },
+    {
+     "tekst": "11",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-54/st-37"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-54"
+  },
+  {
+   "broj": "55",
+   "naslov": "Izvod iz reda vožnje za pružno osoblje",
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "5. Izvodi iz reda vožnje",
+   "pododeljak": "12",
+   "stavovi": [
+    {
+     "tekst": "Izvod iz reda vožnje za pružno osoblje dat je u Tabeli 31.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-1"
+    },
+    {
+     "tekst": "U izvod iz stava 1. ovog člana vozovi se unose hronološkim redom počev od 0.01 časova.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-2"
+    },
+    {
+     "tekst": "Označavanje vanrednih vozova i upisivanje oznaka u kolonu „Primedba” vrši se na način kako je to propisano za izvod iz reda vožnje za stanično osoblje.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-3"
+    },
+    {
+     "tekst": "Tabela 31: Izvod iz reda vožnje za pružno osoblje",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-4"
+    },
+    {
+     "tekst": "(logo i naziv upravljača)",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-5"
+    },
+    {
+     "tekst": "_____________________",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-6"
+    },
+    {
+     "tekst": "Pružna deonica _______________",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-7"
+    },
+    {
+     "tekst": "IZVOD IZ REDA VOŽNJE za pružno osoblje važi od ______ do ______",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-8"
+    },
+    {
+     "tekst": "Voz",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-9"
+    },
+    {
+     "tekst": "Polazak iz __________",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-10"
+    },
+    {
+     "tekst": "Dolazak u __________",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-11"
+    },
+    {
+     "tekst": "Primedba",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-12"
+    },
+    {
+     "tekst": "Vrsta",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-13"
+    },
+    {
+     "tekst": "Broj",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-14"
+    },
+    {
+     "tekst": "čas",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-15"
+    },
+    {
+     "tekst": "min",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-16"
+    },
+    {
+     "tekst": "čas",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-17"
+    },
+    {
+     "tekst": "min",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-18"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-19"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-20"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-21"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-22"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-23"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-24"
+    },
+    {
+     "tekst": "7",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-55/st-25"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-55"
+  },
+  {
+   "broj": "56",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. SASTAVNI DELOVI REDA VOŽNJE, OBLIK I NJIHOVA SADRŽINA",
+   "odeljak": "6. Mere za prelazak na novi red vožnje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Mere za prelazak na novi red vožnje sadrže:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-redu-voznje/cl-56/st-1/t-1",
+       "tekst": "1) datum prestanka važnosti važećeg reda vožnje i datum početka primene novog reda vožnje;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-56/st-1/t-2",
+       "tekst": "2) zaustavljanje svih vozova u stanicama pre 24.00 časa i njihov polazak po novom redu vožnje posle 00.00 časova;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-56/st-1/t-3",
+       "tekst": "3) pregled prelaska vozova u stanicama sa važećeg reda vožnje na novi red vožnje odvojeno po železničkim prugama;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-56/st-1/t-4",
+       "tekst": "4) pregled prelaska putničkih kola i motornih garnitura sa važećeg reda vožnje na novi red vožnje;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-56/st-1/t-5",
+       "tekst": "5) dostavu lokomotiva, putničkih kola i motornih garnitura za vozove koji prvi put saobraćaju po novom redu vožnje;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-56/st-1/t-6",
+       "tekst": "6) postupak sa lokomotivama, putničkim kolima i motornim garniturama koje po novom redu vožnje više ne saobraćaju;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-56/st-1/t-7",
+       "tekst": "7) popis operativnih brojeva teretnih vozova;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-56/st-1/t-8",
+       "tekst": "8) prestanak laganih vožnji do 24.00 časa i eventualno uvođenje novih od 00.00 časova sa tačnim podacima o kilometarskim položajima laganih vožnji i njihovim veličinama;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-56/st-1/t-9",
+       "tekst": "9) zabranu uvođenja u saobraćaj vozova po ad hoc zahtevu koji ne mogu stići u krajnju stanicu do 24.00 časa;"
+      },
+      {
+       "id": "pravilnik-o-redu-voznje/cl-56/st-1/t-10",
+       "tekst": "10) ispravke, izmene i dopune novog reda vožnje."
+      }
+     ],
+     "id": "pravilnik-o-redu-voznje/cl-56/st-1"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-56"
+  },
+  {
+   "broj": "57",
+   "naslov": "Prestanak važenja propisa",
+   "deo": null,
+   "glava": "III. ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o redu vožnje („Službeni glasnik RS”, br. 39/14 i 36/17).",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-57/st-1"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-57"
+  },
+  {
+   "broj": "58",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": "III. ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-58/st-1"
+    },
+    {
+     "tekst": "I broj 340-1064/2019",
+     "tacke": [],
+     "id": "pravilnik-o-redu-voznje/cl-58/st-2"
+    }
+   ],
+   "id": "pravilnik-o-redu-voznje/cl-58"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "58",
+   "tekst": [
+    "U Beogradu, 1. avgusta 2019. godine",
+    "Vršilac dužnosti direktora,",
+    "Lazar Mosurović, s.r."
+   ]
+  }
+ ]
+}

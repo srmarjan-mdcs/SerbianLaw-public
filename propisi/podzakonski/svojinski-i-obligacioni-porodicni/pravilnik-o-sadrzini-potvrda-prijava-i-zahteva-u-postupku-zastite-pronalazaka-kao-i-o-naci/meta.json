@@ -1,0 +1,83 @@
+{
+  "id": "pravilnik-o-sadrzini-potvrda-prijava-i-zahteva-u-postupku-zastite-pronalazaka-kao-i-o-naci",
+  "naziv": "Pravilnik o sadržini potvrda, prijava i zahteva u postupku zaštite pronalazaka, kao i o načinu podnošenja prijave i objavljivanja pronalazaka",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Zavoda za intelektualnu svojinu",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-patentima",
+      "clanovi": [
+        "47",
+        "48",
+        "53",
+        "77",
+        "80",
+        "82",
+        "83",
+        "84",
+        "85",
+        "86",
+        "99",
+        "100",
+        "102",
+        "110",
+        "111",
+        "112",
+        "122",
+        "131"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "7. Industrijska svojina i tehnička unapređenja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "78/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-11-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "78/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cf96475f-9cad-42bc-9349-3fb7f52de40f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cf96475f-9cad-42bc-9349-3fb7f52de40f?lawActId=429258",
+    "pis_guid": "cf96475f-9cad-42bc-9349-3fb7f52de40f",
+    "pis_id": 429258,
+    "verzija_guid": "D57AA165-AE48-4447-9A34-57D78EA198E8",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2019/78/1",
+    "glasnici_u_pis": [
+      "78/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e84a579db0b34592c851f0bf3be4af74b5d0e4f9bc81d614c590a7b78b50843a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

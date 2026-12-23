@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-opasnim-materijama-u-vodama",
+  "naziv": "Pravilnik o opasnim materijama u vodama",
+  "vrsta": "pravilnik",
+  "donosilac": "Republički sekretarijat za zdravlje i socijalnu politiku u saglasnosti sa Republičkim sekretarijatom za poljoprivredu, šumarstvo i vodoprivredu",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vodama",
+      "clanovi": [
+        "273"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "2. Vode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/1982",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1982-06-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/1982",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9360e4d4-b4e0-4001-a758-5fbc48db9381",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9360e4d4-b4e0-4001-a758-5fbc48db9381?lawActId=421788",
+    "pis_guid": "9360e4d4-b4e0-4001-a758-5fbc48db9381",
+    "pis_id": 421788,
+    "verzija_guid": "89826EFE-0A90-4145-95B4-B41F6873CEED",
+    "eli": "/eli/rep/sgsrs/ministarstva/pravilnik/1982/31/1",
+    "glasnici_u_pis": [
+      "31/1982"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7e3ec2fd124980f7b25b3d6cfa05dd02e232f1acafd1842b833b51ec8b7e7536",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "pravilnik-o-najvisem-iznosu-naknada-troskova-za-medicinsko-tehnicka-pomagala-koja-se-izdaj",
+  "naziv": "Pravilnik o najvišem iznosu naknada troškova za medicinsko-tehnička pomagala koja se izdaju na teret sredstava obaveznog zdravstvenog osiguranja",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Republičkog fonda za zdravstveno osiguranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenom-osiguranju",
+      "clanovi": [
+        "196",
+        "241"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "4. Zdravstveno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-04-18"
+    },
+    {
+      "broj": "71/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-08-14"
+    },
+    {
+      "broj": "65/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-07-15"
+    },
+    {
+      "broj": "90/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-09-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "90/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6076768f-62d6-4b1b-98cc-7e426c6221c1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6076768f-62d6-4b1b-98cc-7e426c6221c1?lawActId=440641",
+    "pis_guid": "6076768f-62d6-4b1b-98cc-7e426c6221c1",
+    "pis_id": 440641,
+    "verzija_guid": "bc670c0e-8397-4a1a-9c40-9c731b1b6724",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2024/33/1",
+    "glasnici_u_pis": [
+      "33/2024",
+      "71/2025",
+      "65/2026",
+      "90/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "70bb1dcdd89db6954c11a3b5ca11581decce0adb746ec1820b1eadda39eaa509",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

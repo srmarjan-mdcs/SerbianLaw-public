@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-visini-takse-za-pruzanje-strucne-usluge-vrsenja-pregleda-i-tehnickog-nadzora-c",
+  "naziv": "Pravilnik o visini takse za pružanje stručne usluge vršenja pregleda i tehničkog nadzora čamca, plovećeg tela i plutajućeg objekta",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar saobraćaja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama",
+      "clanovi": [
+        "126"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-11-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "104/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/eb78157d-f95f-45c1-963e-19ae9a331345",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/eb78157d-f95f-45c1-963e-19ae9a331345?lawActId=416350",
+    "pis_guid": "eb78157d-f95f-45c1-963e-19ae9a331345",
+    "pis_id": 416350,
+    "verzija_guid": "393DB6CB-5F07-46D5-B6DA-28B6C8EB248B",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2013/104/1",
+    "glasnici_u_pis": [
+      "104/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "75320fdbc1a66964d0288f5a0b8cfd9b9afefc847e26c5211d874f1c8e652645",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

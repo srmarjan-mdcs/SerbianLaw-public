@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-nacinu-obavljanja-vanrednog-prevoza",
+  "naziv": "Pravilnik o načinu obavljanja vanrednog prevoza",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-putevima",
+      "clanovi": [
+        "54"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "6. Putevi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d0043ff0-24b8-4bb5-90e9-538b97cc2129",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d0043ff0-24b8-4bb5-90e9-538b97cc2129?lawActId=427743",
+    "pis_guid": "d0043ff0-24b8-4bb5-90e9-538b97cc2129",
+    "pis_id": 427743,
+    "verzija_guid": "8CA10640-8679-4843-92D8-BE2A020819A9",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/6/7",
+    "glasnici_u_pis": [
+      "6/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d53e3dc265405a2f211c4c3a3215d861f77aa2f0cedeac3be8cddc31b6e45863",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

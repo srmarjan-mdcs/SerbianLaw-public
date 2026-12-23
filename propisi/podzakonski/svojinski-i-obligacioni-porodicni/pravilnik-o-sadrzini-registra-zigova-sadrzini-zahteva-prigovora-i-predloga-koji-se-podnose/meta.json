@@ -1,0 +1,89 @@
+{
+  "id": "pravilnik-o-sadrzini-registra-zigova-sadrzini-zahteva-prigovora-i-predloga-koji-se-podnose",
+  "naziv": "Pravilnik o sadržini Registra žigova, sadržini zahteva, prigovora i predloga koji se podnose u postupku za priznanje i zaštitu žiga i podacima koji se objavljuju u službenom glasilu nadležnog organa",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Zavoda za intelektualnu svojinu",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zigovima",
+      "clanovi": [
+        "10",
+        "14",
+        "22",
+        "29",
+        "34",
+        "39",
+        "40",
+        "42",
+        "47",
+        "58",
+        "60",
+        "61",
+        "62",
+        "67",
+        "68",
+        "79",
+        "86"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "7. Industrijska svojina i tehnička unapređenja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "25/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-03-21"
+    },
+    {
+      "broj": "47/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-05-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "47/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a25969f4-1e69-4e88-80e4-806e168f2bbd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a25969f4-1e69-4e88-80e4-806e168f2bbd?lawActId=440132",
+    "pis_guid": "a25969f4-1e69-4e88-80e4-806e168f2bbd",
+    "pis_id": 440132,
+    "verzija_guid": "07319ccf-226f-4922-9faf-cf2ac920bfc4",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2021/25/1",
+    "glasnici_u_pis": [
+      "25/2021",
+      "47/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dd4d37a293480080995d9054e5dcbbdcd77836e934ee0e381029e1f2e6667a8b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

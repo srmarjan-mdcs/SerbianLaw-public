@@ -1,0 +1,71 @@
+{
+  "id": "uredba-o-mreznim-pravilima-o-medjusobnoj-saradnji-operatora-transportnih-sistema-i-pravili",
+  "naziv": "Uredba o mrežnim pravilima o međusobnoj saradnji operatora transportnih sistema i pravilima za razmenu podataka za rad međusobno povezanih sistema za transport gasa",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "93a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "112/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-10-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "112/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8b2d670a-fd53-43ef-b62f-ccbddf9eb23d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8b2d670a-fd53-43ef-b62f-ccbddf9eb23d?lawActId=434485",
+    "pis_guid": "8b2d670a-fd53-43ef-b62f-ccbddf9eb23d",
+    "pis_id": 434485,
+    "verzija_guid": "5ACE1E3B-89A4-4EA4-A084-19DD71B52448",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2022/112/6",
+    "glasnici_u_pis": [
+      "112/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fbc22d81438ce8dd5833f3b42b37387d434db12c6c20d113d85abbb5510c519a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

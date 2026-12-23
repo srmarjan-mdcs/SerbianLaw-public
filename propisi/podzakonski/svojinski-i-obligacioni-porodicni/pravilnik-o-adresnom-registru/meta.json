@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-adresnom-registru",
+  "naziv": "Pravilnik o adresnom registru",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Republičkog geodetskog zavoda",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "181"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "1. Premer i katastar"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "16/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-03-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7af307e8-e910-47e3-b5f8-d6b70729ddce",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7af307e8-e910-47e3-b5f8-d6b70729ddce?lawActId=421540",
+    "pis_guid": "7af307e8-e910-47e3-b5f8-d6b70729ddce",
+    "pis_id": 421540,
+    "verzija_guid": "865F7766-FDDC-4A40-9A0C-88BA231DEF2F",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2012/16/2",
+    "glasnici_u_pis": [
+      "16/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f79065d01d3545572a5106552f54dd14f1d38872dc0bd2b49a628610f04d469a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

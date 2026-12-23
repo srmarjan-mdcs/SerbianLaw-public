@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-referentnim-uslovima-za-tipove-povrsinskih-voda",
+  "naziv": "Pravilnik o referentnim uslovima za tipove površinskih voda",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, trgovine, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vodama",
+      "clanovi": [
+        "7"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "2. Vode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "67/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-09-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "67/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e660f911-beea-4837-bdac-edf7ca800b63",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e660f911-beea-4837-bdac-edf7ca800b63?lawActId=421581",
+    "pis_guid": "e660f911-beea-4837-bdac-edf7ca800b63",
+    "pis_id": 421581,
+    "verzija_guid": "A33D5FAB-4C72-4C63-A7A2-A54533BF2354",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2011/67/6",
+    "glasnici_u_pis": [
+      "67/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "af72c1087aec356a0d071f647a324cfcf74ffc000ee95fd46bed0375745d724f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "pravilnik-o-elektricnim-instalacijama-i-zastiti-od-pozara-brodova-trgovacke-mornarice-fnrj",
+  "naziv": "Pravilnik o električnim instalacijama i zaštiti od požara brodova trgovačke mornarice FNRJ",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-prekrsajima",
+      "clanovi": [
+        "11",
+        "3"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "22/1960",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1960-06-01"
+    },
+    {
+      "broj": "28/1960",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1960-07-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "28/1960",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/353d7aa1-fbbd-4162-a1ad-bd060bcfaec6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/353d7aa1-fbbd-4162-a1ad-bd060bcfaec6?lawActId=416387",
+    "pis_guid": "353d7aa1-fbbd-4162-a1ad-bd060bcfaec6",
+    "pis_id": 416387,
+    "verzija_guid": "84FB548A-FD7B-4935-A7EA-2F67A6159A4F",
+    "eli": "/eli/rep/slfnrj/ministarstva/pravilnik/1960/22/2",
+    "glasnici_u_pis": [
+      "22/1960",
+      "28/1960"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1fe324474f8c678a751289f9dd15cdd62ed8b9e210314fc319b4ebe2c7f87565",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

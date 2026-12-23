@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-obrascu-obavestenja-i-obrascu-saglasnosti-primaoca-krvi-ili-komponenata-krvi",
+  "naziv": "Pravilnik o Obrascu obaveštenja i Obrascu saglasnosti primaoca krvi ili komponenata krvi",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-transfuzijskoj-medicini",
+      "clanovi": [
+        "31"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "6. Transplantacije i transfuziološka delatnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cff3db54-289d-40cd-9ac8-645b2de8a298",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cff3db54-289d-40cd-9ac8-645b2de8a298?lawActId=427748",
+    "pis_guid": "cff3db54-289d-40cd-9ac8-645b2de8a298",
+    "pis_id": 427748,
+    "verzija_guid": "34C28607-AFB3-4CFE-9C9B-687E9959D189",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/6/12",
+    "glasnici_u_pis": [
+      "6/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "13d41f05dc84b6c67d73b1033fe6c22fb7b7be83c17d5aa33a6464de88c65a29",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 945 znakova"
+    }
+  ]
+}

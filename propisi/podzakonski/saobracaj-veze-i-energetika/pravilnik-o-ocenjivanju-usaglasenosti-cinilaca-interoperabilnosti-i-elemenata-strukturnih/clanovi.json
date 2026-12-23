@@ -1,0 +1,1429 @@
+{
+ "akt": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih",
+ "verzija": "33/2022",
+ "uvod": [
+  "Na osnovu člana 14. stav 17, člana 17. stav 16, člana 21. stav 10, člana 22. stav 13, člana 28. stav 5. Zakona o interoperabilnosti železničkog sistema („Službeni glasnik RS”, broj 41/18 i 16/22 – autentično tumačenje) i člana 113. stav 1. Zakona o bezbednosti u železničkom saobraćaju („Službeni glasnik RS”, broj 41/18),",
+  "Vršilac dužnosti direktora Direkcije za železnice donosi",
+  "PRAVILNIK",
+  "o ocenjivanju usaglašenosti činilaca interoperabilnosti i elemenata strukturnih podsistema, verifikaciji strukturnih podsistema i izdavanju dozvola za korišćenje strukturnih podsistema",
+  "\"Službeni glasnik RS\", broj 33 od 11. marta 2022."
+ ],
+ "sluzbeni_glasnik": [
+  "33/2022"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet pravilnika",
+   "deo": null,
+   "glava": null,
+   "odeljak": "1. Uvodne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se moduli za ocenjivanje usaglašenosti i pogodnosti za upotrebu činilaca interoperabilnosti, elementi strukturnih podsistema na koje se primenjuju nacionalni železnički tehnički propisi koji podležu oceni usaglašenosti i pogodnosti za upotrebu, tehnička dokumentacija koja prati deklaraciju o usaglašenosti i deklaraciju o pogodnosti za upotrebu, sadržina deklaracije o usaglašenosti i deklaracije o pogodnosti za upotrebu, moduli za verifikaciju podsistema, tehnička dokumentacija koja se prilaže uz deklaraciju o verifikaciji podsistema, sadržina deklaracije o verifikaciji podsistema, uslovi za izdavanje dozvole za korišćenje strukturnih podsistema, dokumentacija koja se prilaže uz zahtev za izdavanje dozvole za korišćenje strukturnih podsistema, sadržina i obrazac dozvole za korišćenje strukturnih podsistema, uslovi za izdavanje dozvole za tip vozila, dokumentacija koja se prilaže uz zahtev za izdavanje dozvole za tip vozila, sadržina i obrazac deklaracije o usaglašenosti sa tipom vozila, sadržina i obrazac dozvole za tip vozila, numeracija dozvola za korišćenje u skladu sa evropskim identifikacionim brojem i parametri koje je potrebno proveriti u vezi sa izdavanjem dodatne dozvole za korišćenje vozila koja nisu usaglašena sa tehničkim specifikacijama interoperabilnosti (u daljem tekstu: TSI).",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Značenje pojedinih izraza",
+   "deo": null,
+   "glava": null,
+   "odeljak": "1. Uvodne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-2/st-1/t-1",
+       "tekst": "1) bezbedna integracija je skup mera preduzetih u svrhu obezbeđenja uključivanja nekog elementa (npr. novog tipa vozila, podsistema, dela, komponente, sastavnog dela, programske opreme, postupka, organizacije i sl.) u veći sistem, kojom se ne prouzrokuje neprihvatljiv rizik za sistem;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-2/st-1/t-2",
+       "tekst": "2) verifikacija podsistema je postupak kojim telo za ocenu usaglašenosti proverava i potvrđuje da je podsistem u skladu sa odgovarajućim tehničkim propisima;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-2/st-1/t-3",
+       "tekst": "3) dozvola za korišćenje je isprava kojom se dozvoljava puštanje u rad podsistema;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-2/st-1/t-4",
+       "tekst": "4) dozvola za tip vozila je isprava kojom se potvrđuje da je tip železničkog vozila usaglašen sa tehničkim specifikacijama interoperabilnosti ili nacionalnim železničkim tehničkim propisima;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-2/st-1/t-5",
+       "tekst": "5) elementi strukturnih podsistema su sve komponente, grupe komponenata, podsklopovi ili sklopovi opreme u celini, kao i softver, ugrađeni ili namenjeni ugradnji u podsistem na koje se primenjuju nacionalni železnički tehnički propisi;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-2/st-1/t-6",
+       "tekst": "6) zamena u okviru održavanja je svaka zamena komponenti delovima koji imaju iste funkcije i performanse u okviru redovnog i vanrednog održavanja;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-2/st-1/t-7",
+       "tekst": "7) imenovano telo je telo imenovano za ocenjivanje usaglašenosti i pogodnosti za upotrebu elemenata strukturnih podsistema na koje se primenjuju nacionalni železnički tehnički propisi i za postupak verifikacije podsistema na koje se primenjuju nacionalni železnički tehnički propisi;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-2/st-1/t-8",
+       "tekst": "8) isprava o usaglašenosti je deklaracija o usaglašenosti, deklaracija o verifikaciji, izveštaj o ispitivanju, sertifikat o usaglašenosti, sertifikat o verifikaciji ili drugi dokument kojim se potvrđuje usaglašenost proizvoda sa propisanim zahtevima;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-2/st-1/t-9",
+       "tekst": "9) OTIF je Međuvladina organizacija za međunarodni železnički prevoz;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-2/st-1/t-10",
+       "tekst": "10) ocenjivanje pogodnosti za upotrebu je postupak procene da li su zahtevi pogodnosti za upotrebu navedeni u odgovarajućem tehničkom propisu koji se odnose na činilac interoperabilnosti, odnosno element strukturnog podsistema ispunjeni;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-2/st-1/t-11",
+       "tekst": "11) ocenjivanje usaglašenosti je postupak procene da li su zahtevi navedeni u odgovarajućem tehničkom propisu koji se odnosi na činilac interoperabilnosti, odnosno element strukturnog podsistema ispunjeni;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-2/st-1/t-12",
+       "tekst": "12) prijavljeno telo je telo imenovano za ocenjivanje usaglašenosti i pogodnosti za upotrebu činilaca interoperabilnosti i za postupak verifikacije podsistema koji podležu tehničkim specifikacijama interoperabilnosti i koje je prijavljeno Generalnom sekretaru OTIF ili Evropskoj komisiji;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-2/st-1/t-13",
+       "tekst": "13) strukturni podsistemi su delovi železničkog sistema i to: podsistem infrastruktura, podsistem energija, podsistem kontrola, upravljanje i signalizacija – pružni deo, podsistem kontrola, upravljanje i signalizacija – deo na vozilima i podsistem železnička vozila (lokomotive, motorni vozovi, vučna vozila za posebne namene, putnička i teretna kola);"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-2/st-1/t-14",
+       "tekst": "14) telo za ocenu usaglašenosti je zajednički naziv za prijavljeno telo i imenovano telo;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-2/st-1/t-15",
+       "tekst": "15) tehnička usklađenost je sposobnost dva ili više strukturnih podsistema ili njihovih delova koji imaju najmanje jedan zajednički interfejs, za međusobnu interakciju dok istovremeno pojedinačno zadržavaju projektovano stanje i očekivani nivo radnih karakteristika;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-2/st-1/t-16",
+       "tekst": "16) tehničke specifikacije interoperabilnosti su tehničke specifikacije sa kojima podsistem ili deo podsistema konvencionalnog železničkog sistema mora biti usaglašen u cilju ispunjenja osnovnih zahteva i obezbeđivanja interoperabilnosti železničkog sistema;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-2/st-1/t-17",
+       "tekst": "17) tip vozila obuhvata osnovne projektne karakteristike železničkog vozila odobrene sertifikatom o ispitivanju tipa ili sertifikatom o ispitivanju projekta;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-2/st-1/t-18",
+       "tekst": "18) činioci interoperabilnosti su sve komponente, grupe komponenata, podsklopovi ili sklopovi opreme u celini, kao i softver, ugrađeni ili namenjeni ugradnji u podsistem, od kojih interoperabilnost železničkog sistema zavisi direktno ili indirektno."
+      }
+     ],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Moduli za ocenu usaglašenosti i ocenu pogodnosti za upotrebu",
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Ocenjivanje usaglašenosti i ocenjivanje pogodnosti za upotrebu činilaca interoperabilnosti i elemenata strukturnih podsistema na koje se primenjuju nacionalni železnički tehnički propisi",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prijavljeno telo, u skladu sa zakonom kojim se uređuje interoperabilnost železničkog sistema, obavlja ocenjivanje usaglašenosti i ocenjivanje pogodnosti za upotrebu činilaca interoperabilnosti, a imenovano telo, u skladu sa zakonom kojim se bezbednost u železničkom saobraćaju, obavlja ocenjivanje usaglašenosti i ocenjivanje pogodnosti za upotrebu elemenata strukturnih podsistema na koje se primenjuju nacionalni železnički tehnički propisi (u daljem tekstu: elementi strukturnih podsistema) primenom modula za ocenu usaglašenosti i pogodnosti za upotrebu.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-3/st-1"
+    },
+    {
+     "tekst": "Činioci interoperabilnosti i elementi strukturnih podsistema koji podležu oceni usaglašenosti i oceni pogodnosti za upotrebu i moduli koji se mogu primeniti za ocenu usaglašenosti i ocenu pogodnosti za upotrebu dati su u Prilogu 1, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-3/st-2"
+    },
+    {
+     "tekst": "Moduli za ocenu usaglašenosti odnosno pogodnosti za upotrebu dati su u Prilogu 2, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-3/st-3"
+    },
+    {
+     "tekst": "Proizvođač bira koji modul/kombinacija modula će se primeniti za ocenu usaglašenosti i ocenu pogodnosti za upotrebu činilaca interoperabilnosti, odnosno elemenata strukturnih podsistema.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-3/st-4"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Zahtev za ocenjivanje usaglašenosti i ocenjivanje pogodnosti za upotrebu",
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Ocenjivanje usaglašenosti i ocenjivanje pogodnosti za upotrebu činilaca interoperabilnosti i elemenata strukturnih podsistema na koje se primenjuju nacionalni železnički tehnički propisi",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtev za ocenjivanje usaglašenosti i ocenjivanje pogodnosti za upotrebu sadrži naročito:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-4/st-1/t-1",
+       "tekst": "1) poslovno ime i adresu sedišta podnosioca zahteva;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-4/st-1/t-2",
+       "tekst": "2) identifikaciju i ime lica koje je ovlašćeno da zastupa podnosioca zahteva;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-4/st-1/t-3",
+       "tekst": "3) naziv i opis činioca interoperabilnosti, odnosno elementa strukturnog podsistema koji je predmet ocenjivanja usaglašenosti, odnosno pogodnosti za upotrebu, kao i zahtevani modul/kombinaciju modula za ocenjivanje usaglašenosti, odnosno pogodnosti za upotrebu;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-4/st-1/t-4",
+       "tekst": "4) naziv tehničkog propisa na osnovu koga se traži ocenjivanje usaglašenosti, odnosno ocenjivanje pogodnosti za upotrebu, uključujući i broj službenog glasila u kome je taj propis objavljen i"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-4/st-1/t-5",
+       "tekst": "5) početnu tehničku dokumentaciju potrebnu za ocenjivanje usaglašenosti, odnosno ocenjivanje pogodnosti za upotrebu, koja se prilaže uz zahtev."
+      }
+     ],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Početna tehnička dokumentacija",
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Ocenjivanje usaglašenosti i ocenjivanje pogodnosti za upotrebu činilaca interoperabilnosti i elemenata strukturnih podsistema na koje se primenjuju nacionalni železnički tehnički propisi",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Početnu tehničku dokumentaciju koja omogućava ocenu usaglašenosti i ocenu pogodnosti za upotrebu činilaca interoperabilnosti, odnosno elemenata strukturnih podsistema priprema proizvođač.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-5/st-1"
+    },
+    {
+     "tekst": "Elementi početne tehničke dokumentacije propisani su u svakom modulu za ocenu usaglašenosti, odnosno modulu za ocenu pogodnosti za upotrebu.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-5/st-2"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Sertifikat o usaglašenosti i sertifikat o pogodnosti za upotrebu činioca interoperabilnosti, odnosno elementa strukturnog podsistema",
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Ocenjivanje usaglašenosti i ocenjivanje pogodnosti za upotrebu činilaca interoperabilnosti i elemenata strukturnih podsistema na koje se primenjuju nacionalni železnički tehnički propisi",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Telo za ocenu usaglašenosti izdaje sertifikat o usaglašenosti i sertifikat o pogodnosti za upotrebu činioca interoperabilnosti odnosno elementa strukturnog podsistema.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-6/st-1"
+    },
+    {
+     "tekst": "Sertifikat o usaglašenosti i sertifikat o pogodnosti za upotrebu činioca interoperabilnosti odnosno elementa strukturnog podsistema sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-6/st-2/t-1",
+       "tekst": "1) naziv tela za ocenjivanje usaglašenosti koje je izdalo sertifikat;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-6/st-2/t-2",
+       "tekst": "2) naslov „Sertifikat o usaglašenosti” ili „Sertifikat o pogodnosti za upotrebu” i broj sertifikata;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-6/st-2/t-3",
+       "tekst": "3) naziv činioca interoperabilnosti, odnosno elementa strukturnog podsistema (marka, tip, oznaka i sl.);"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-6/st-2/t-4",
+       "tekst": "4) poslovno ime proizvođača i njegovu adresu;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-6/st-2/t-5",
+       "tekst": "5) spisak tehničkih propisa i standarda sa kojima je činilac interoperabilnosti, odnosno element strukturnog podsistema usaglašen;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-6/st-2/t-6",
+       "tekst": "6) uslove (ako ih ima) za njegovo važenje;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-6/st-2/t-7",
+       "tekst": "7) datum izdavanja;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-6/st-2/t-8",
+       "tekst": "8) rok važenja;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-6/st-2/t-9",
+       "tekst": "9) pečat i potpis odgovornog lica."
+      }
+     ],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-6/st-2"
+    },
+    {
+     "tekst": "Rok važenja sertifikata iz stava 1. ovog člana je pet godina.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-6/st-3"
+    },
+    {
+     "tekst": "Sertifikati iz stava 1. ovog člana mogu da sadrže jedan ili više aneksa sa spiskom delova tehničke dokumentacije, zaključcima ispitivanja, testiranja, eksploatacionog ispitivanja (samo kod sertifikata o pogodnosti za upotrebu) i sl.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-6/st-4"
+    },
+    {
+     "tekst": "Sertifikat o usaglašenosti i sertifikat o pogodnosti za upotrebu izdaje se u dva originalna primerka od kojih jedan primerak zadržava telo za ocenu usaglašenosti a drugi primerak se predaje podnosiocu zahteva.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-6/st-5"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Deklaracija o usaglašenosti i deklaracija o pogodnosti za upotrebu činioca interoperabilnosti, odnosno elementa strukturnog podsistema",
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Ocenjivanje usaglašenosti i ocenjivanje pogodnosti za upotrebu činilaca interoperabilnosti i elemenata strukturnih podsistema na koje se primenjuju nacionalni železnički tehnički propisi",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na osnovu sertifikata iz člana 6. ovog pravilnika, podnosilac zahteva sastavlja deklaraciju o usaglašenosti i deklaraciju o pogodnosti za upotrebu činioca interoperabilnosti odnosno elementa strukturnog podsistema.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-7/st-1"
+    },
+    {
+     "tekst": "Deklaracija o usaglašenosti i deklaracija o pogodnosti za upotrebu činioca interoperabilnosti odnosno elementa strukturnog podsistema i prateći dokumenti moraju biti potpisani i datirani.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-7/st-2"
+    },
+    {
+     "tekst": "Deklaracije iz stava 1. ovog člana sadrže:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-7/st-3/t-1",
+       "tekst": "1) poslovno ime i adresu proizvođača ili njegovog ovlašćenog zastupnika sa sedištem u Republici Srbiji (u slučaju ovlašćenog zastupnika takođe navesti ime i adresu proizvođača);"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-7/st-3/t-2",
+       "tekst": "2) naziv činioca interoperabilnosti, odnosno elementa strukturnog podsistema (marka, tip, oznaka i sl.);"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-7/st-3/t-3",
+       "tekst": "3) upućivanje na tehničke propise sa kojima je činilac interoperabilnosti, odnosno element strukturnog podsistema usaglašen;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-7/st-3/t-4",
+       "tekst": "4) naziv i adresu tela za ocenu usaglašenosti koje je učestvovalo u ocenjivanju usaglašenosti ili pogodnosti za upotrebu;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-7/st-3/t-5",
+       "tekst": "5) datum izdatog sertifikata o usaglašenosti, uslove i rok važenja sertifikata o usaglašenosti;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-7/st-3/t-6",
+       "tekst": "6) naziv postupaka (modula) primenjenih u cilju ocenjivanja usaglašenosti ili ocenjivanja pogodnosti za upotrebu;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-7/st-3/t-7",
+       "tekst": "7) eventualna ograničenja i uslove korišćenja;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-7/st-3/t-8",
+       "tekst": "8) po potrebi, upućivanje na standarde;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-7/st-3/t-9",
+       "tekst": "9) spisak priloga i"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-7/st-3/t-10",
+       "tekst": "10) podatke o potpisniku (naziv, potpis i pečat)."
+      }
+     ],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-7/st-3"
+    },
+    {
+     "tekst": "Sadržine deklaracija iz stava 2. ovog člana date su u Prilogu 3, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-7/st-4"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Tehnička dokumentacija koja prati deklaraciju o usaglašenosti i deklaraciju o pogodnosti za upotrebu",
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Ocenjivanje usaglašenosti i ocenjivanje pogodnosti za upotrebu činilaca interoperabilnosti i elemenata strukturnih podsistema na koje se primenjuju nacionalni železnički tehnički propisi",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tehnička dokumentacija koja prati deklaraciju o usaglašenosti i deklaraciju o pogodnosti za upotrebu sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-8/st-1/t-1",
+       "tekst": "1) početnu tehničku dokumentaciju propisanu članom 5. ovog pravilnika i"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-8/st-1/t-2",
+       "tekst": "2) kopije sertifikata o usaglašenosti, odnosno sertifikata o pogodnosti za upotrebu sa njihovim prilozima."
+      }
+     ],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-8/st-1"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Opšte odredbe o verifikaciji strukturnih podsistema",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Verifikacija strukturnih podsistema",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Verifikacija strukturnog podsistema je postupak koji sprovodi podnosilac zahteva (naručilac ili proizvođač podsistema) u cilju dokazivanja da su ispunjeni zahtevi važećih propisa, uključujući i nacionalne železničke tehničke propise, koji se odnose na podsistem kako bi strukturni podsistem mogao dobiti dozvolu za korišćenje.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-9/st-1"
+    },
+    {
+     "tekst": "Strukturni podsistemi koji podležu verifikaciji i moduli koji se mogu primeniti na njih dati su u Prilogu 4, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-9/st-2"
+    },
+    {
+     "tekst": "Podsistem ili delovi podsistema se proveravaju u svakoj od sledećih faza:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-9/st-3/t-1",
+       "tekst": "1) celokupni projekat;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-9/st-3/t-2",
+       "tekst": "2) izgradnja – gradnja podsistema, uključujući posebno građevinske radove, proizvodnja, sklapanje činilaca interoperabilnosti, odnosno elemenata strukturnih podsistema, podešavanje celog podsistema i"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-9/st-3/t-3",
+       "tekst": "3) konačno ispitivanje podsistema."
+      }
+     ],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-9/st-3"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Moduli za verifikaciju strukturnih podsistema",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Verifikacija strukturnih podsistema",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Telo za ocenu usaglašenosti obavlja verifikaciju strukturnih podsistema primenom modula za verifikaciju strukturnih podsistema.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-10/st-1"
+    },
+    {
+     "tekst": "Moduli za verifikaciju strukturnih podsistema dati su u Prilogu 5, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-10/st-2"
+    },
+    {
+     "tekst": "Podnosilac zahteva bira modul/kombinaciju modula koji će se primeniti za verifikaciju strukturnog podsistema.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-10/st-3"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Zahtev za verifikaciju strukturnih podsistema",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Verifikacija strukturnih podsistema",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtev za verifikaciju strukturnih podsistema sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-11/st-1/t-1",
+       "tekst": "1) poslovno ime, odnosno ime ili naziv i adresu sedišta podnosioca zahteva;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-11/st-1/t-2",
+       "tekst": "2) identifikaciju i ime lica koje je ovlašćeno da predstavlja podnosioca zahteva;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-11/st-1/t-3",
+       "tekst": "3) naziv i opis strukturnog podsistema koji je predmet verifikacije, kao i zahtevani modul/kombinaciju modula za verifikaciju strukturnog podsistema;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-11/st-1/t-4",
+       "tekst": "4) naziv tehničkog propisa na osnovu koga se traži verifikacija, uključujući i broj službenog glasila u kome je taj propis objavljen i"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-11/st-1/t-5",
+       "tekst": "5) početnu tehničku dokumentaciju potrebnu za verifikaciju strukturnog podsistema, koja se prilaže uz zahtev."
+      }
+     ],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Početna tehnička dokumentacija",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Verifikacija strukturnih podsistema",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Početnu tehničku dokumentaciju koja omogućava verifikaciju strukturnog podsistema priprema proizvođač.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-12/st-1"
+    },
+    {
+     "tekst": "Elementi početne tehničke dokumentacije propisani su u svakom modulu za verifikaciju strukturnih podsistema.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-12/st-2"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Sertifikat o verifikaciji strukturnog podsistema",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Verifikacija strukturnih podsistema",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Telo za ocenu usaglašenosti koje sprovodi postupak verifikacije ocenjuje projektovanje i izgradnju strukturnog podsistema i, ukoliko strukturni podsistem ispunjava zahteve TSI i/ili nacionalnih železničkih tehničkih propisa, podnosiocu zahteva izdaje sertifikat o verifikaciji strukturnog podsistema.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-1"
+    },
+    {
+     "tekst": "Ako je to navedeno u TSI, odnosno nacionalnom železničkom tehničkom propisu ili na zahtev podnosioca zahteva, podsistem se može podeliti na delove ili proveriti u određenim fazama postupka verifikacije.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-2"
+    },
+    {
+     "tekst": "Podnosilac zahteva može tražiti prelaznu izjavu za fazu projektovanja (uključujući tipska ispitivanja) i za fazu proizvodnje za celi podsistem ili bilo koji od delova na koje je odlučio podeliti podsistem.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-3"
+    },
+    {
+     "tekst": "U slučaju iz stava 3. ovog člana telo za ocenu usaglašenosti proverava i potvrđuje određene delove podsistema ili određene faze postupka verifikacije i izdaje prelaznu izjavu o verifikaciji.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-4"
+    },
+    {
+     "tekst": "Ako podnosilac zahteva traži prelaznu izjavu o verifikaciji za određene delove podsistema, ti delovi se proveravaju u svakoj fazi propisanoj članom 9. stav 3. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-5"
+    },
+    {
+     "tekst": "Telo za ocenu usaglašenosti izdaje jednu ili više prelaznih izjava o verifikaciji. Podnosilac zahteva izdaje prelaznu deklaraciju o verifikaciji za odgovarajuću fazu.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-6"
+    },
+    {
+     "tekst": "Na osnovu sertifikata iz stava 1. ovog člana, podnosilac zahteva sastavlja deklaraciju o verifikaciji.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-7"
+    },
+    {
+     "tekst": "U slučaju da postoje prelazne izjave o verifikaciji, telo za ocenu usaglašenosti ih uzima u obzir, i pre izdavanja sertifikata iz stava 1. ovog člana:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-8/t-1",
+       "tekst": "1) potvrđuje da prelazne izjave o verifikaciji obuhvataju odnosne zahteve iz TSI, odnosno nacionalnih železničkih tehničkih propisa;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-8/t-2",
+       "tekst": "2) proverava sve elemente strukturnog podsistema koji nisu obuhvaćeni prelaznim izveštajima o verifikaciji i"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-8/t-3",
+       "tekst": "3) proverava rezultate konačnog ispitivanja strukturnog podsistema kao celine."
+      }
+     ],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-8"
+    },
+    {
+     "tekst": "Sertifikat iz stava 1. ovog člana sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-9/t-1",
+       "tekst": "1) naziv tela za ocenjivanje usaglašenosti koje je izdalo sertifikat;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-9/t-2",
+       "tekst": "2) naziv „Sertifikat o verifikaciji” i broj sertifikata;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-9/t-3",
+       "tekst": "3) naziv/kratak opis strukturnog podsistema;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-9/t-4",
+       "tekst": "4) poslovno ime i adresu naručioca ili proizvođača strukturnog podsistema;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-9/t-5",
+       "tekst": "5) spisak tehničkih propisa (TSI i/ili nacionalnih železničkih tehničkih propisa) i standarda sa kojima je strukturni podsistem usaglašen;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-9/t-6",
+       "tekst": "6) upućivanje na TSI ili njihove delove sa kojima nije ocenjena usaglašenost (u slučajevima odstupanja od primene TSI, delimične primene kod obnove ili unapređenja podsistema, u specifičnim slučajevima i sl.);"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-9/t-7",
+       "tekst": "7) datum izdavanja;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-9/t-8",
+       "tekst": "8) rok važenja i"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-9/t-9",
+       "tekst": "9) pečat i potpis odgovornog lica."
+      }
+     ],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-9"
+    },
+    {
+     "tekst": "Rok važenja sertifikata iz stava 1. ovog člana je pet godina.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-10"
+    },
+    {
+     "tekst": "Sertifikat iz stava 1. ovog člana može da sadrži jedan ili više aneksa sa spiskom delova tehničke dokumentacije, zaključcima ispitivanja, testiranja i sl.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-11"
+    },
+    {
+     "tekst": "Sertifikat iz stava 1. ovog člana izdaje se u dva originalna primerka od kojih jedan primerak zadržava telo za ocenu usaglašenosti a drugi primerak se predaje podnosiocu zahteva.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-12"
+    },
+    {
+     "tekst": "U slučaju modifikacije strukturnog podsistema za koji je izdat sertifikat o verifikaciji, telo za ocenu usaglašenosti sprovodi samo ona ispitivanja i testiranja delova podsistema koji su modifikovani i njihove interfejse prema neizmenjenim delovima podsistema.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13/st-13"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Deklaracija o verifikaciji strukturnog podsistema",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Verifikacija strukturnih podsistema",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Deklaracija o verifikaciji strukturnog podsistema i prateći dokumenti su potpisani i datirani.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-14/st-1"
+    },
+    {
+     "tekst": "Deklaracija iz stava 1. ovog člana zasniva se na informacijama koje su rezultat postupka verifikacije strukturnog podsistema, sastavlja se na istom jeziku kao i tehnička dokumentacija iz člana 17. ovog pravilnika i sadrži naročito:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-14/st-2/t-1",
+       "tekst": "1) upućivanje na zakon kojim se uređuje interoperabilnost železničkog sistema odnosno na zakon kojim se uređuje bezbednost u železničkom saobraćaju, TSI i primenjene nacionalne železničke tehničke propise;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-14/st-2/t-2",
+       "tekst": "2) upućivanje na TSI ili njihove delove u odnosu na koje u toku postupka verifikacije nije ispitana usaglašenost i primenjene nacionalne propise, u slučajevima odstupanja od TSI, delimične primene TSI kod obnove ili unapređenja, prelaznog perioda u TSI ili u specifičnom slučaju;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-14/st-2/t-3",
+       "tekst": "3) poslovno ime i adresu naručioca ili proizvođača ili njegovog ovlašćenog predstavnika sa sedištem u Republici Srbiji (u slučaju ovlašćenog predstavnika navodi se i poslovno ime naručioca ili proizvođača);"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-14/st-2/t-4",
+       "tekst": "4) naziv/kratak opis strukturnog podsistema;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-14/st-2/t-5",
+       "tekst": "5) nazive, adrese i identifikacione brojeve prijavljenih tela koja su sprovela postupak verifikacije u odnosu na TSI;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-14/st-2/t-6",
+       "tekst": "6) nazive, adrese i identifikacione brojeve prijavljenih tela koja su sprovela postupak verifikacije u odnosu na druge zakonske propise, ako su primenjivi;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-14/st-2/t-7",
+       "tekst": "7) nazive i adrese imenovanih tela koja su sprovela postupak verifikacije u odnosu na nacionalne železničke tehničke propise;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-14/st-2/t-8",
+       "tekst": "8) naziv i adresu tela za ocenu rizika koje je sastavilo izveštaj o oceni rizika u odnosu na primenjenu zajedničku bezbednosnu metodu (u daljem tekstu: ZBM) za ocenu i procenu rizika;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-14/st-2/t-9",
+       "tekst": "9) broj i datum izdavanja – sertifikata ili prelazne izjave o verifikaciji strukturnog podsistema;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-14/st-2/t-10",
+       "tekst": "10) sve važeće odredbe s kojima strukturni podsistem treba da bude usklađen i naročito, ako je potrebno, sva ograničenja ili uslove upotrebe;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-14/st-2/t-11",
+       "tekst": "11) naziv modula/kombinacije modula koje je podnosilac zahteva odabrao za verifikaciju strukturnog podsistema;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-14/st-2/t-12",
+       "tekst": "12) spisak dokumenta sadržanih u tehničkoj dokumentaciji koja se daje u prilogu;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-14/st-2/t-13",
+       "tekst": "13) u slučaju privremene deklaracije njen rok važenja i"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-14/st-2/t-14",
+       "tekst": "14) podatke o potpisniku (naziv, potpis i pečat)."
+      }
+     ],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-14/st-2"
+    },
+    {
+     "tekst": "Odredbe st. 1 i 2. ovog člana shodno se primenjuju i na prelaznu deklaraciju o verifikaciji.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-14/st-3"
+    },
+    {
+     "tekst": "Sadržina deklaracije o verifikaciji strukturnog podsistema i sadržina prelazne deklaracije o verifikaciji date su u Prilogu 6, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-14/st-4"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Dopuna deklaracije o verifikaciji strukturnog podsistema",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Verifikacija strukturnih podsistema",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Deklaracija o verifikaciji strukturnog podsistema može biti dopunjena u slučaju sprovedenih dodatnih verifikacija, naročito kada su dodatne verifikacije neophodne za izdavanje dodatne dozvole za korišćenje vozila.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-15/st-1"
+    },
+    {
+     "tekst": "U slučaju iz stava 1. ovog člana, oblast primene dopunske deklaracije o verifikaciji ograničena je na oblast primene dodatnih verifikacija.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-15/st-2"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Deklaracija o verifikaciji strukturnog podsistema u slučaju njegove modifikacije",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Verifikacija strukturnih podsistema",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako lice koje uvodi modifikaciju strukturnog podsistema obuhvaćenog deklaracijom o verifikaciji iz člana 14. ovog pravilnika, koja ne predstavlja zamenu u okviru održavanja, dokaže da modifikacija ne utiče na osnovne karakteristike projekta podsistema značajne za usaglašenost sa zahtevima koji se odnose na osnovne parametre, onda lice koje uvodi modifikaciju ažurira postojeću deklaraciju o verifikaciji u delu u kome se upućuje na dokumente sadržane u tehničkoj dokumentaciji i nije potrebno sastavljati novu deklaraciju o verifikaciji.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-16/st-1"
+    },
+    {
+     "tekst": "Ako lice koje uvodi modifikaciju strukturnog podsistema obuhvaćenog deklaracijom o verifikaciji iz člana 14. ovog pravilnika dokaže da modifikacija utiče na osnovne karakteristike projekta podsistema značajne za usaglašenost sa zahtevima koji se odnose na osnovne parametre, postupa se na sledeći način:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-16/st-2/t-1",
+       "tekst": "1) lice koje uvodi modifikaciju sastavlja dopunsku deklaraciju o verifikaciji sa upućivanjem na odgovarajuće osnovne parametre koji su predmet modifikacije;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-16/st-2/t-2",
+       "tekst": "2) uz dopunsku deklaraciju o verifikaciji prilaže se spisak dokumenata iz tehničke dokumentacije priložene uz osnovnu deklaraciju o verifikaciji koji više nisu važeći;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-16/st-2/t-3",
+       "tekst": "3) tehnička dokumentacija priložena uz osnovnu deklaraciju o verifikaciji dopunjava se dokazom da je uticaj modifikacije ograničen na osnovne parametre iz tačke 1) ovog stava;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-16/st-2/t-4",
+       "tekst": "4) odredbe člana 14. ovog pravilnika shodno se primenjuju na dopunsku deklaraciju o verifikaciji;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-16/st-2/t-5",
+       "tekst": "5) osnovna deklaracija o verifikaciji važi za sve parametre koji nisu obuhvaćeni modifikacijom."
+      }
+     ],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-16/st-2"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Tehnička dokumentacija koja se prilaže uz deklaraciju o verifikaciji strukturnog podsistema",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Verifikacija strukturnih podsistema",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tehničku dokumentaciju koja se prilaže uz deklaraciju o verifikaciji strukturnog podsistema kompletira telo za ocenu usaglašenosti.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-17/st-1"
+    },
+    {
+     "tekst": "Tehnička dokumentacija iz stava 1. ovog člana sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-17/st-2/t-1",
+       "tekst": "1) početnu tehničku dokumentaciju propisanu članom 12. ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-17/st-2/t-2",
+       "tekst": "2) spisak činilaca interoperabilnosti, odnosno elemenata strukturnih podsistema ugrađenih u podsistem;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-17/st-2/t-3",
+       "tekst": "3) kopije deklaracija o usaglašenosti, odnosno deklaracija o pogodnosti za upotrebu izdatih za činioce interoperabilnosti, odnosno elemente strukturnih podsistema iz tačke 2) ovog stava, zajedno sa, gde je potrebno, odgovarajućom proračunskom dokumentacijom i kopijom izveštaja o testovima i ispitivanjima koje su sprovela tela za ocenu usaglašenosti;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-17/st-2/t-4",
+       "tekst": "4) prelazne izjave o verifikaciji i deklaracije o prelaznim izjavama o verifikaciji, ako postoje, uključujući i potvrdu njihove ispravnosti izdatu od strane tela za ocenu usaglašenosti;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-17/st-2/t-5",
+       "tekst": "5) sertifikat(i) o verifikaciji strukturnog podsistema zajedno sa odgovarajućim proračunima u prilogu, potpisan od strane tela za ocenu usaglašenosti, kojim se potvrđuje da je strukturni podsistem u skladu sa TSI/nacionalnim železničkim tehničkim propisima i u kome su navedene sve rezerve zabeležene prilikom obavljanja aktivnosti, a koje nisu opozvane; uz sertifikat se prilažu i izveštaji o proverama koje je sastavilo telo za ocenu usaglašenosti u vezi sa svojim zadatkom;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-17/st-2/t-6",
+       "tekst": "6) sertifikate o verifikaciji izdatih po osnovu drugih propisa koji se primenjuju na predmetni podsistem, ako postoje i"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-17/st-2/t-7",
+       "tekst": "7) izveštaj tela za ocenu o primenjenoj ZBM za procenu i ocenu rizika, kada je potrebna potvrda bezbedne integracije strukturnog podsistema u postojeći sistem."
+      }
+     ],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-17/st-2"
+    },
+    {
+     "tekst": "Proizvođač ili naručilac mora čuvati kopiju tehničke dokumentacije iz stava 1. ovog člana tokom radnog veka strukturnog podsistema.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-17/st-3"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Tehnička usklađenost i bezbedna integracija strukturnog podsistema",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Verifikacija strukturnih podsistema",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pravilnu primenu ZBM o proceni i oceni rizika ocenjuje nezavisno telo za ocenu. Izveštaj tela za ocenu je sastavni deo tehničke dokumentacije koja se prilaže uz zahtev za izdavanje dozvole za korišćenje.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-18/st-1"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Uslovi za izdavanje dozvole za korišćenje strukturnih podsistema",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Izdavanje dozvole za korišćenje strukturnih podsistema",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uslovi za izdavanje dozvole za korišćenje strukturnog podsistema su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-19/st-1/t-1",
+       "tekst": "1) da je podnet zahtev za izdavanje dozvole za korišćenje strukturnog podsistema Direkciji za železnice;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-19/st-1/t-2",
+       "tekst": "2) da strukturni podsistem ispunjava osnovne zahteve propisane zakonima kojim se uređuju bezbednost i interoperabilnost železnice;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-19/st-1/t-3",
+       "tekst": "3) da je strukturni podsistem usklađen sa TSI, odnosno nacionalnim železničkim tehničkim propisima;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-19/st-1/t-4",
+       "tekst": "4) da strukturni podsistem ispunjava zahteve koji se odnose na tehničku usklađenost i bezbednu integraciju koji nisu pokriveni TSI i/ili nacionalnim železničkim tehničkim propisima."
+      }
+     ],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-19/st-1"
+    },
+    {
+     "tekst": "Prilikom fazne realizacije, strukturni podsistem se može pustiti u rad na osnovu dozvole za korišćenje sa rokom važenja do četiri meseci, pod sledećim uslovima:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-19/st-2/t-1",
+       "tekst": "1) da je podnet zahtev za izdavanje dozvole za korišćenje strukturnog podsistema tokom fazne realizacije;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-19/st-2/t-2",
+       "tekst": "2) da je strukturni podsistem usklađen sa nacionalnim železničkim tehničkim propisima, što se potvrđuje odgovarajućim delom sertifikata o verifikaciji iz člana 13. stav 6. i stav 7. ovog pravilnika, deklaracijom o verifikaciji iz člana 14. ovog pravilnika i za fazu realizacije, odgovarajućim delom tehničke dokumentacije iz člana 17. stav 2. tač. 1), 2), 3), 4) i 7) ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-19/st-2/t-3",
+       "tekst": "3) da su završeni svi radovi na izgradnji, ugradnji i podešavanju strukturnog podsistema, uključujući potrebna testiranja i ispitivanja, što se potvrđuje upotrebnom dozvolom izdatom od strane resornog ministarstva ili pozitivnim izveštajem Komisije za tehnički pregled, u skladu sa odredbama zakona kojim se uređuje planiranje i izgradnja;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-19/st-2/t-4",
+       "tekst": "4) da strukturni podsistem ispunjava zahteve koji se odnose na tehničku usklađenost i bezbednu integraciju strukturnog podsistema, u skladu sa članom 18. ovog pravilnika."
+      }
+     ],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-19/st-2"
+    },
+    {
+     "tekst": "Za produženje dozvole za korišćenje iz stava 2. ovog člana podnosi se deklaracija o verifikaciji strukturnog podsistema sa pratećom dokumentacijom propisanom članom 17. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-19/st-3"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": "Zahtev za izdavanje dozvole za korišćenje strukturnih podsistema",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Izdavanje dozvole za korišćenje strukturnih podsistema",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtev za izdavanje dozvole za korišćenje strukturnih podsistema sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-20/st-1/t-1",
+       "tekst": "1) naziv organa kome se zahtev podnosi;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-20/st-1/t-2",
+       "tekst": "2) poslovno ime, adresu, sedište, PIB i matični broj podnosioca zahteva;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-20/st-1/t-3",
+       "tekst": "3) izvod iz registra privrednih subjekata podnosioca zahteva;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-20/st-1/t-4",
+       "tekst": "4) predmet zahteva (naziv/kratak opis podsistema, vrstu, tip, oznaku i sl.);"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-20/st-1/t-5",
+       "tekst": "5) poslovno ime i adresu naručioca ili proizvođača podsistema i"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-20/st-1/t-6",
+       "tekst": "6) kao prilog – deklaraciju o verifikaciji podsistema sa pratećom tehničkom dokumentacijom propisanom članom 17. ovog pravilnika."
+      }
+     ],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-20/st-1"
+    },
+    {
+     "tekst": "Tehnička dokumentacija propisana stavom 1. tačka 6) ovog člana prilaže se u najmanje dva primerka.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-20/st-2"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": "Sadržina i obrazac dozvole za korišćenje strukturnih podsistema",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Izdavanje dozvole za korišćenje strukturnih podsistema",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sadržina i obrazac dozvole za korišćenje strukturnih podsistema dati su u Prilogu 7, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-21/st-1"
+    },
+    {
+     "tekst": "Prilog dozvole za korišćenje strukturnih podsistema je najmanje jedan primerak tehničke dokumentacije overen od strane Direkcije za železnice.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-21/st-2"
+    },
+    {
+     "tekst": "Primeri odobravanja strukturnih podsistema kroz faze, dati su u Prilogu 8, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-21/st-3"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": "Uslovi za izdavanje dozvole za tip vozila",
+   "deo": null,
+   "glava": null,
+   "odeljak": "5. Dozvola za korišćenje vozila",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uslovi za izdavanje dozvole za tip vozila su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-22/st-1/t-1",
+       "tekst": "1) da je podnet zahtev za izdavanje dozvole za tip vozila Direkciji za železnice;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-22/st-1/t-2",
+       "tekst": "2) da je projekat tipa vozila usaglašen sa TSI i/ili nacionalnim železničkim tehničkim propisima;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-22/st-1/t-3",
+       "tekst": "3) da tip vozila ispunjava zahteve koji se odnose na tehničku usklađenost i bezbednu integraciju, koji nisu pokriveni TSI i i/ili nacionalnim železničkim tehničkim propisima."
+      }
+     ],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-22/st-1"
+    },
+    {
+     "tekst": "Zahtev za izdavanje dozvole za tip vozila sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-22/st-2/t-1",
+       "tekst": "1) naziv organa kome se zahtev podnosi;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-22/st-2/t-2",
+       "tekst": "2) poslovno ime, adresu, sedište, PIB i matični broj podnosioca zahteva;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-22/st-2/t-3",
+       "tekst": "3) izvod iz registra privrednih subjekata podnosioca zahteva;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-22/st-2/t-4",
+       "tekst": "4) predmet zahteva (opis tipa vozila, serija i podserija);"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-22/st-2/t-5",
+       "tekst": "5) poslovno ime i adresu proizvođača vozila i"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-22/st-2/t-6",
+       "tekst": "6) tehničku dokumentaciju u četiri primerka."
+      }
+     ],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-22/st-2"
+    },
+    {
+     "tekst": "Ispunjenost uslova iz tač. 2) i 3) stava 1. ovog člana dokazuje se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-22/st-3/t-1",
+       "tekst": "1) sertifikatom o ispitivanju tipa (ako je primenjen modul SB) ili sertifikatom o ispitivanju projekta (ako je primenjen modul SH1), sa pratećom tehničkom dokumentacijom, koji izdaje:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-22/st-3/t-1/pt-1",
+         "tekst": "(1) prijavljeno telo, za usaglašenost sa TSI i"
+        },
+        {
+         "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-22/st-3/t-1/pt-2",
+         "tekst": "(2) imenovano telo, za usaglašenost sa nacionalnim železničkim tehničkim propisima i"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-22/st-3/t-2",
+       "tekst": "2) izveštajem tela za ocenu rizika, kada je to potrebno."
+      }
+     ],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-22/st-3"
+    },
+    {
+     "tekst": "Verifikacija usaglašenosti kako sa TSI tako i sa nacionalnim železničkim tehničkim propisima sprovodi se za svaki podsistem od koga se vozilo sastoji (npr. lokomotiva se sastoji od podsistema železničko vozilo i podsistema kontrola, upravljanje i signalizacija – deo na vozilima).",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-22/st-4"
+    },
+    {
+     "tekst": "Primer odobravanja tipa vozila kroz faze, dat je u Prilogu 9, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-22/st-5"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": "Tehnička dokumentacija koja se prilaže uz zahtev za izdavanje dozvole za tip vozila",
+   "deo": null,
+   "glava": null,
+   "odeljak": "5. Dozvola za korišćenje vozila",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tehnička dokumentacija koja se prilaže uz zahtev za izdavanje dozvole za tip vozila sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-23/st-1/t-1",
+       "tekst": "1) sertifikat o ispitivanju tipa (ako je primenjen modul SB), odnosno sertifikat o ispitivanju projekta (ako je primenjen modul SH1) koji je izdalo prijavljeno telo i/ili imenovano telo, sa pratećom dokumentacijom koja omogućava ocenu usaglašenosti sa zahtevima TSI, odnosno nacionalnim železničkim tehničkim propisima, propisanom modulom SB, odnosno modulom SH1 i"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-23/st-1/t-2",
+       "tekst": "2) izveštaj tela za ocenu o primenjenoj ZBM za procenu i ocenu rizika."
+      }
+     ],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-23/st-1"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": "Sadržina i obrazac dozvole za tip vozila",
+   "deo": null,
+   "glava": null,
+   "odeljak": "5. Dozvola za korišćenje vozila",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sadržina i obrazac dozvole za tip vozila dati su u Prilogu 7.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-24/st-1"
+    },
+    {
+     "tekst": "Obrazac dozvole za tip vozila namenjenih upotrebi u međunarodnom saobraćaju i na koja su primenjeni TSI, izdaje se na srpskom i na engleskom jeziku.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-24/st-2"
+    },
+    {
+     "tekst": "Prilog dozvole za tip vozila su tri primerka tehničke dokumentacije overena od strane organa koji izdaje dozvolu.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-24/st-3"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": "Izdavanje dozvole za korišćenje vozila",
+   "deo": null,
+   "glava": null,
+   "odeljak": "5. Dozvola za korišćenje vozila",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Dozvola za korišćenje vozila izdaje se ukoliko je:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-25/st-1/t-1",
+       "tekst": "1) izdata dozvola za tip vozila, na način propisan članom 22. ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-25/st-1/t-2",
+       "tekst": "2) vozilo proizvedeno u skladu sa tehničkom dokumentacijom koja prati sertifikat o ispitvivanju tipa (modul SB), odnosno sertifikat o ispitivanju projekta (modul SH1);"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-25/st-1/t-3",
+       "tekst": "3) proizvedeno vozilo prošlo konačna ispitivanja predviđena primenjenim modulima za verifikaciju podsistema;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-25/st-1/t-4",
+       "tekst": "4) svaki podsistem od koga se vozilo sastoji verifikovan primenom modula SD, SF ili SH1, što telo za ocenu usaglašenosti potvrđuje izdavanjem sertifikata o verifikaciji i"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-25/st-1/t-5",
+       "tekst": "5) nakon izdavanja sertifikata iz tačke 4) ovog stava, podnosilac zahteva sastavio deklaraciju/deklaracije o verifikaciji svakog podsistema od kojih se vozilo sastoji i deklaraciju o usaglašenosti sa odobrenim tipom vozila."
+      }
+     ],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-25/st-1"
+    },
+    {
+     "tekst": "Za izdavanje dozvole za korišćenje vozila na osnovu usaglašenosti sa odobrenim tipom vozila, podnosi se zahtev koji sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-25/st-2/t-1",
+       "tekst": "1) naziv organa kome se zahtev podnosi;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-25/st-2/t-2",
+       "tekst": "2) poslovno ime, adresu, sedište, PIB i matični broj podnosioca zahteva;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-25/st-2/t-3",
+       "tekst": "3) izvod iz registra privrednih subjekata podnosioca zahteva;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-25/st-2/t-4",
+       "tekst": "4) predmet zahteva (vrstu vozila, serija i podserija);"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-25/st-2/t-5",
+       "tekst": "5) poslovno ime i adresu proizvođača vozila;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-25/st-2/t-6",
+       "tekst": "6) tehničku dokumentaciju u četiri primerka."
+      }
+     ],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-25/st-2"
+    },
+    {
+     "tekst": "Tehnička dokumentacija koja se prilaže uz zahtev za izdavanje dozvole za korišćenje vozila sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-25/st-3/t-1",
+       "tekst": "1) dozvolu za tip vozila;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-25/st-3/t-2",
+       "tekst": "2) TSI sertifikat o verifikaciji podsistema i/ili nacionalni sertifikat o verifikaciji;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-25/st-3/t-3",
+       "tekst": "3) TSI deklaraciju o verifikaciji i/ili nacionalnu deklaraciju o verifikaciji i"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-25/st-3/t-4",
+       "tekst": "4) deklaraciju o usaglašenosti sa odobrenim tipom vozila, sa pratećom tehničkom dokumentacijom."
+      }
+     ],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-25/st-3"
+    },
+    {
+     "tekst": "Sadržina i obrazac dozvole za korišćenje vozila dati su u Prilogu 7.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-25/st-4"
+    },
+    {
+     "tekst": "Obrazac dozvole za korišćenje vozila namenjenih upotrebi u međunarodnom saobraćaju i na koja su primenjeni TSI, izdaje se na srpskom i na engleskom jeziku.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-25/st-5"
+    },
+    {
+     "tekst": "Prilog dozvole za korišćenje su tri primerka tehničke dokumentacije overena od strane organa koji izdaje dozvolu.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-25/st-6"
+    },
+    {
+     "tekst": "Primer odobravanja pojedinačnog vozila kroz faze, dat je u Prilogu 9.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-25/st-7"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": "Sadržina i obrazac deklaracije o usaglašenosti sa tipom vozila",
+   "deo": null,
+   "glava": null,
+   "odeljak": "5. Dozvola za korišćenje vozila",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sadržina i obrazac deklaracije o usaglašenosti sa tipom vozila dati su u Prilogu 6.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-26/st-1"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": "Numerisanje dozvola",
+   "deo": null,
+   "glava": null,
+   "odeljak": "5. Dozvola za korišćenje vozila",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Dozvole za korišćenje i dozvole za tip vozila propisane ovim pravilnikom numerišu se u skladu sa evropskim identifikacionim brojem, datom u Prilogu 10, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-27/st-1"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "6. Parametri koje je potrebno proveriti pre izdavanja dodatne dozvole za korišćenje vozila koje nije usaglašeno sa TSI",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pre izdavanja dozvole i dodatne dozvole za korišćenje vozila koje nije usaglašeno sa TSI potrebno je proveriti sledeće parametre:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-28/st-1/t-1",
+       "tekst": "1) opšta dokumentacija – koja obuhvata opis novog, obnovljenog ili unapređenog vozila i njegovu predviđenu upotrebu, podatke o konstrukciji, opravkama, eksploataciji i održavanju, tehničku dokumentaciju, itd.;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-28/st-1/t-2",
+       "tekst": "2) konstrukcija i mehanički delovi – mehanički integritet i interfejsi između vozila (uključujući vučno-odbojnu opremu, prelaznice), čvrstoća konstrukcije vozila i njegove opreme (npr. sedišta), granica tovarenja, pasivna bezbednost (uključujući unutrašnju i spoljašnju otpornost na udare);"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-28/st-1/t-3",
+       "tekst": "3) interfejs vozilo/kolosek i tovarni profil – mehanički interfejsi u odnosu na infrastrukturu (uključujući statičko i dinamičko ponašanje, zazore i tolerancije, tovarni profil, trčeći stroj itd.);"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-28/st-1/t-4",
+       "tekst": "4) kočiona oprema – komponente koje se odnose na kočenje (uključujući protivkliznu zaštitu, komandu za kočenje, snagu kočenja pri vožnji, u slučaju opasnosti i osiguranju od samopokretanja);"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-28/st-1/t-5",
+       "tekst": "5) komponente namenjene putnicima i prostor koji okružuje putnike (uključujući prozore i vrata putničkih kola, posebne zahteve za osobe sa smanjenom sposobnošću kretanja, itd.);"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-28/st-1/t-6",
+       "tekst": "6) uslovi životne sredine i aerodinamički efekti – uticaj životne sredine na vozilo i uticaj vozila na životnu sredinu (uključujući i aerodinamičke uslove, interfejse između vozila i pružnog dela železničkog sistema i između vozila i spoljnog okruženja);"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-28/st-1/t-7",
+       "tekst": "7) spoljašnja upozorenja, oznake, zahtevi po pitanju funkcionisanja i integriteta softvera, uključujući i prenos informacija kroz voz;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-28/st-1/t-8",
+       "tekst": "8) ugrađeni izvori napajanja energijom i kontrolni sistemi – pogonski, energetski i upravljački sistemi, interfejsi između vozila i postrojenja za snabdevanje energijom i svi vidovi elektromagnetske kompatibilnosti;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-28/st-1/t-9",
+       "tekst": "9) ugrađene instalacije, interfejsi, radni uslovi i okruženje osoblja (uključujući i upravljačnice, interfejs mašinovođa–mašina);"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-28/st-1/t-10",
+       "tekst": "10) protivpožarna zaštita i evakuacija;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-28/st-1/t-11",
+       "tekst": "11) ugrađene instalacije i interfejsi i za servisiranje;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-28/st-1/t-12",
+       "tekst": "12) kontrola, upravljanje i signalizacija na vozu – sva oprema na vozu koja služi za bezbednost, upravljanje i kontrolu kretanja voza i njen uticaji na pružni deo železničkog sistema;"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-28/st-1/t-13",
+       "tekst": "13) specifični zahtevi vezani za eksploataciju vozila (uključujući otežane uslove, otklanjanje smetnji na vozilima, i dr.);"
+      },
+      {
+       "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-28/st-1/t-14",
+       "tekst": "14) komponente vezane za robu – zahtevi i okruženje specifično za robu (uključujući komponente koje se posebno zahtevaju za opasnu robu)."
+      }
+     ],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-28/st-1"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "7. Isprave o usaglašenosti",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Isprave o usaglašenosti za činioce interoperabilnosti, elemente strukturnih podsistema i strukturne podsisteme koje izdaju tela za ocenu usaglašenosti i proizvođači, u zavisnosti od primenjenih modula, date su u Prilogu 11, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-29/st-1"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": "Započeti postupci",
+   "deo": null,
+   "glava": null,
+   "odeljak": "8. Prelazne i završne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Postupci za izdavanje dozvola za korišćenje koji su pokrenuti pre stupanja na snagu ovog pravilnika okončaće se po propisima koji su važili do dana stupanja na snagu ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-30/st-1"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": "Prestanak važenja propisa",
+   "deo": null,
+   "glava": null,
+   "odeljak": "8. Prelazne i završne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanjem na snagu ovog pravilnika prestaje da važi Pravilnik o ocenjivanju usaglašenosti činilaca interoperabilnosti i elemenata strukturnih podsistema, verifikaciji strukturnih podsistema i izdavanju dozvola za korišćenje strukturnih podsistema („Službeni glasnik RS”, broj 5/16).",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-31/st-1"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": null,
+   "odeljak": "8. Prelazne i završne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbijeˮ.",
+     "tacke": [],
+     "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-32/st-1"
+    }
+   ],
+   "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih/cl-32"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "32",
+   "tekst": [
+    "Broj 340-282/2022",
+    "U Beogradu, 11. marta 2022. godine",
+    "V.d. direktora,",
+    "Lazar Mosurović, s.r.",
+    "Prilozi",
+    "Prilog 1 - Činioci interoperabilnosti i elementi strukturnih podsistema koji podležu oceni usaglašenosti i oceni pogodnosti za upotrebu i primenjivi moduli",
+    "Prilog 2 - Moduli za ocenu usaglašenosti činilaca interoperabilnosti, odnosno elemenata strukturnih podsistema",
+    "Prilog 3 - Deklaracija usaglašenosti činioca interoperabilnosti/elemenata strukturnog podsistema",
+    "Prilog 4 - Strukturni podsistemi i moduli koji se mogu primeniti za njihovu verifikaciju",
+    "Prilog 5 - Moduli za verifikaciju strukturnih podsistema",
+    "Prilog 6 - Deklaracija o verifikaciji podsistema",
+    "Prilog 7 - Dozvola za korišćenje podsistema",
+    "Prilog 8 - Primeri odobravanja strukturnih podsistema",
+    "Prilog 9 - Odobravanje tipa vozila",
+    "Prilog 10 - Struktura i sadržaj evropskog identifikacionog broja (EIN)",
+    "Prilog 11 - Isprave o usaglašenosti"
+   ]
+  }
+ ]
+}

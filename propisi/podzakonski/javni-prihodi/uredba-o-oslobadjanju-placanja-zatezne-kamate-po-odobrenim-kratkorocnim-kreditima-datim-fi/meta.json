@@ -1,0 +1,90 @@
+{
+  "id": "uredba-o-oslobadjanju-placanja-zatezne-kamate-po-odobrenim-kratkorocnim-kreditima-datim-fi",
+  "naziv": "Uredba o oslobađanju plaćanja zatezne kamate po odobrenim kratkoročnim kreditima datim fizičkim licima za finansiranje registrovanih poljoprivrednih gazdinstava u cilju podsticanja razvoja poljoprivredne proizvodnje",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "123"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-06-30"
+    },
+    {
+      "broj": "101/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-12-29"
+    },
+    {
+      "broj": "56/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-07-29"
+    },
+    {
+      "broj": "100/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "100/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ee8b273c-c61f-4d9a-b6b0-2199d4e932d7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ee8b273c-c61f-4d9a-b6b0-2199d4e932d7?lawActId=423278",
+    "pis_guid": "ee8b273c-c61f-4d9a-b6b0-2199d4e932d7",
+    "pis_id": 423278,
+    "verzija_guid": "15DF049D-36F7-46CC-A43C-F7FC63AEC563",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2010/44/3",
+    "glasnici_u_pis": [
+      "44/2010",
+      "101/2010",
+      "56/2011",
+      "100/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "148a7dff80b3dc39eb3a47837fb6a9057ac150d59e0c61e609b8d3eba106463e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-minimalnim-tehnickim-i-sanitarno-higijenskim-uslovima-za-pruzanje-ugostiteljsk",
+  "naziv": "Pravilnik o minimalnim tehničkim i sanitarno-higijenskim uslovima za pružanje ugostiteljskih usluga u domaćoj radinosti i u seoskom turističkom domaćinstvu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar ekonomije i regionalnog razvoja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-turizmu",
+      "clanovi": [
+        "79"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "2. Turizam i ugostiteljstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-06-15"
+    },
+    {
+      "broj": "48/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-05-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3066ccbd-0f5a-4ebe-bf41-a7f5c797889b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3066ccbd-0f5a-4ebe-bf41-a7f5c797889b?lawActId=416699",
+    "pis_guid": "3066ccbd-0f5a-4ebe-bf41-a7f5c797889b",
+    "pis_id": 416699,
+    "verzija_guid": "C3818A54-06DE-4D48-86A8-675D81DA4D69",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/41/4",
+    "glasnici_u_pis": [
+      "41/2010",
+      "48/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fce8671061f416bfba55e9c4677c112ecb47a91252b54fb37cc9fe5a97b6d9c1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

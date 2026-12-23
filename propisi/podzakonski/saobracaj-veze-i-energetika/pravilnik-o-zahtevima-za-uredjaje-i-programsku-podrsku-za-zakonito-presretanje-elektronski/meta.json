@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-zahtevima-za-uredjaje-i-programsku-podrsku-za-zakonito-presretanje-elektronski",
+  "naziv": "Pravilnik o zahtevima za uređaje i programsku podršku za zakonito presretanje elektronskih komunikacija i tehničkim zahtevima za ispunjenje obaveze zadržavanja podataka o elektronskim komunikacijama",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar trgovine, turizma i telekomunikacija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-elektronskim-komunikacijama",
+      "clanovi": [
+        "127"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "88/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/39b519ca-e872-4221-bdb7-f9535aec95f3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/39b519ca-e872-4221-bdb7-f9535aec95f3?lawActId=419443",
+    "pis_guid": "39b519ca-e872-4221-bdb7-f9535aec95f3",
+    "pis_id": 419443,
+    "verzija_guid": "ACA548FE-1A8C-477A-9A82-5998B0DD516C",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2015/88/1",
+    "glasnici_u_pis": [
+      "88/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3705496e957ef304284347ab578758189f078a4ae7949c7b489e8c66441e69f6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[88/2015].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

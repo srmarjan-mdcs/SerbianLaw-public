@@ -1,0 +1,59 @@
+{
+  "id": "uredba-o-kategorizaciji-vodotoka",
+  "naziv": "Uredba o kategorizaciji vodotoka",
+  "vrsta": "uredba",
+  "donosilac": "Republičko izvršno veće",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vodama",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "2. Vode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/1968",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1968-02-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/1968",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c3c0ab9d-ef86-4626-a12c-1ca557bbc270",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c3c0ab9d-ef86-4626-a12c-1ca557bbc270?lawActId=421787",
+    "pis_guid": "c3c0ab9d-ef86-4626-a12c-1ca557bbc270",
+    "pis_id": 421787,
+    "verzija_guid": "C50EDAD3-22DE-40A0-B21E-CCED01FC83EA",
+    "eli": "/eli/rep/sgsrs/vlada/uredba/1968/5/1",
+    "glasnici_u_pis": [
+      "5/1968"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d4b7f89528950c987b143a2344b4703bd292dff1e20998f7942363b83a2b9037",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

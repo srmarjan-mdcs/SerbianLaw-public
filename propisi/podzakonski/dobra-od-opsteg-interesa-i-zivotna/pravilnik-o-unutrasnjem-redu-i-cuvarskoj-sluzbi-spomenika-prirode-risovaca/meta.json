@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-unutrasnjem-redu-i-cuvarskoj-sluzbi-spomenika-prirode-risovaca",
+  "naziv": "Pravilnik o unutrašnjem redu i čuvarskoj službi spomenika prirode „Risovača”",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Narodnog muzeja Aranđelovac",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "56"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-05-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e46d5093-47a0-49da-b669-c25fab70e73d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e46d5093-47a0-49da-b669-c25fab70e73d?lawActId=425202",
+    "pis_guid": "e46d5093-47a0-49da-b669-c25fab70e73d",
+    "pis_id": 425202,
+    "verzija_guid": "35F6B07E-F3F4-46F2-892B-8DF055A52294",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2014/49/1",
+    "glasnici_u_pis": [
+      "49/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "88231cfc7ad9a7093a11a175c156e18f383be642f93f74c137b0e21a01de37a8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

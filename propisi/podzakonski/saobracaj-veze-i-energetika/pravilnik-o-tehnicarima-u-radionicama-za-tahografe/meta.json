@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-tehnicarima-u-radionicama-za-tahografe",
+  "naziv": "Pravilnik o tehničarima u radionicama za tahografe",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Agencije za bezbednost saobraćaja",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-radnom-vremenu-posade-vozila-u-drumskom-prevozu-i-tahografima",
+      "clanovi": [
+        "40"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "89/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-09-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "89/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/77001537-fd7e-4481-a5c7-dd469b5143e4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/77001537-fd7e-4481-a5c7-dd469b5143e4?lawActId=440633",
+    "pis_guid": "77001537-fd7e-4481-a5c7-dd469b5143e4",
+    "pis_id": 440633,
+    "verzija_guid": "5a00f0ef-ffc8-4341-b50d-baed62f9eafa",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2026/89/1",
+    "glasnici_u_pis": [
+      "89/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ce7241e75bceba226cbd2d67df2c3c967ce856837670ea64bc6d6f704accfd14",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

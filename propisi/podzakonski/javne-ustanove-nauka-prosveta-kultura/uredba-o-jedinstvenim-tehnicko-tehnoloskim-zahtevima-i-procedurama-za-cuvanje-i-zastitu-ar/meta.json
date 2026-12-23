@@ -1,0 +1,84 @@
+{
+  "id": "uredba-o-jedinstvenim-tehnicko-tehnoloskim-zahtevima-i-procedurama-za-cuvanje-i-zastitu-ar",
+  "naziv": "Uredba o jedinstvenim tehničko-tehnološkim zahtevima i procedurama za čuvanje i zaštitu arhivske građe i dokumentarnog materijala u elektronskom obliku",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-arhivskoj-gradji-i-arhivskoj-delatnosti",
+      "clanovi": [
+        "11"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "13. Biblioteke, muzeji i arhivi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "107/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-11-12"
+    },
+    {
+      "broj": "94/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-08-25"
+    },
+    {
+      "broj": "116/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-12-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "116/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/360cf80b-233d-4a07-9bc8-ad8c0ee04600",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/360cf80b-233d-4a07-9bc8-ad8c0ee04600?lawActId=436627",
+    "pis_guid": "360cf80b-233d-4a07-9bc8-ad8c0ee04600",
+    "pis_id": 436627,
+    "verzija_guid": "ED1C8C5C-FDD2-4A00-8A7D-751BCD832F3E",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2021/107/1",
+    "glasnici_u_pis": [
+      "107/2021",
+      "94/2022",
+      "116/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "93f44314231adb401f1ea7574187b7b597b79e70441d85f7b654e60aea3ffcec",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

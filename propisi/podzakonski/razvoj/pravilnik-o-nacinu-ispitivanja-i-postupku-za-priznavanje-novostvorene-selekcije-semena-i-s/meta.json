@@ -1,0 +1,80 @@
+{
+  "id": "pravilnik-o-nacinu-ispitivanja-i-postupku-za-priznavanje-novostvorene-selekcije-semena-i-s",
+  "naziv": "Pravilnik o načinu ispitivanja i postupku za priznavanje novostvorene selekcije semena i sadnog materijala šumskog bilja i odobravanje uvođenja u proizvodnju strane selekcije semena i sadnog materijala šumskog bilja",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 27. stav 3. Zakona o jugoslovenskim standardima i normama kvaliteta proizvoda („Službeni list SFRJ“, br. 2/74), predsednik Saveznog komiteta za poljoprivredu propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/1977",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1977-01-14"
+    },
+    {
+      "broj": "27/1980",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/1980",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b22f4484-9f27-41a5-b925-bf7e837df047",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b22f4484-9f27-41a5-b925-bf7e837df047?lawActId=419027",
+    "pis_guid": "b22f4484-9f27-41a5-b925-bf7e837df047",
+    "pis_id": 419027,
+    "verzija_guid": "726671B9-176D-427D-BEDA-DC4E3A732585",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1977/3/1",
+    "glasnici_u_pis": [
+      "3/1977",
+      "27/1980"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c83bb6655b90ce00ca7d7bf7fd7bf3970212f718ca4b75a2c5e93cb9a46f4b56",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[27/1980].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 3/1977; registar: 3/1977, 27/1980"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

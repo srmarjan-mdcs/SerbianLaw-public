@@ -1,0 +1,1550 @@
+{
+ "akt": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze",
+ "verzija": "68/2021",
+ "uvod": [
+  "Na osnovu člana 37. stav 3. i člana 38. stav 2. Zakona o bezbednosti u železničkom saobraćaju („Službeni glasnik RS”, broj 41/18),",
+  "Vršilac dužnosti direktora Direkcije za železnice donosi",
+  "PRAVILNIK",
+  "o tehničkim uslovima i održavanju železničke telekomunikacione mreže",
+  "\"Službeni glasnik RS\", broj 68 od 7. jula 2021."
+ ],
+ "sluzbeni_glasnik": [
+  "68/2021"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet uređivanja",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se tehnički uslovi za železničke telekomunikacione mreže i način i rokovi održavanja železničke telekomunikacione mreže.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Oblast primene",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tehnički uslovi propisani ovim pravilnikom odnose se na projektovanje, izgradnju, obnovu i unapređenje železničke telekomunikacione mreže.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Značenje pojedinih izraza",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-1",
+       "tekst": "1) CEPT (European Conference of Postal and Telecommunications Administrations) je Evropska konferencija poštanskih i telekomunikacionih uprava;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-2",
+       "tekst": "2) GSM-R je globalni sistem radio komunikacija za potrebe železnice;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-3",
+       "tekst": "3) EIRENE (European Integrated Railway radio Enhanced Network) je projekat Međunarodne železničke unije u okviru kog se razvijaju specifikacije za funkcionalne i sistemske zahteve sistema GSM-R;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-4",
+       "tekst": "4) ŽAT je železnička automatska telefonija;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-5",
+       "tekst": "5) železnička telekomunikaciona mreža (u daljem tekstu: ŽTK mreža) je elektronska komunikaciona mreža sastavljena iz sistema i uređaja, koja omogućava zadovoljavanje potreba za telekomunikacionim uslugama za obezbeđivanje bezbednog i nesmetanog odvijanja železničkog saobraćaja na prugama Republike Srbije, s tim što omogućava prenos informacija i podataka za potrebe upravljanja saobraćajem i održavanja infrastrukture, prenos informacija za zaposlene i operativne službe koji učestvuju u upravljanju saobraćajem ili održavanju železničke infrastrukture, prenos informacija za potrebe poslovnih komunikacija, prenos informacija daljinskog upravljanja saobraćajem i energetskim uređajima, prenos informacija za potrebe drugih korisnika koji koriste železnički telekomunikacioni sistem za svoje poslovne aktivnosti vezane za železnički saobraćaj i druge usluge;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-6",
+       "tekst": "6) železnički telekomunikacioni sistem je deo železničke telekomunikacione mreže, koji predstavlja funkcionalnu celinu;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-7",
+       "tekst": "7) informacija je svaka poruka koja se prenosi po elektronskoj komunikacionoj mreži;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-8",
+       "tekst": "8) ITU (International Telecommunication Union) je Međunarodna unija za telekomunikacije;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-9",
+       "tekst": "9) korisnik je pravno ili fizičko lice koji koristi usluge železničke telekomunikacione mreže za potrebe svoje delatnosti;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-10",
+       "tekst": "10) MTBF je srednje vreme između kvarova;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-11",
+       "tekst": "11) MTTR je srednje vreme otklanjanja kvara;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-12",
+       "tekst": "12) kvar je tehnička neispravnost koja dovodi do ispada iz rada uređaja ili pojedinog njegovog dela;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-13",
+       "tekst": "13) pomoćni telefon je vrsta telekomunikacionog uređaja koji se koristi kada dođe do otkaza svih drugih komunikacionih veza na telekomunikacionom pultu;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-14",
+       "tekst": "14) prenosni medijum omogućava prenos informacija u cilju međusobnog povezivanja dva ili više uređaja ili sistema elektronskih komunikacija;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-15",
+       "tekst": "15) prenosni sistem je deo elektronske komunikacione mreže koji omogućava istovremeni prenos veće količine podataka preko prenosnog medijuma;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-16",
+       "tekst": "16) pružni vodovi su vrsta telekomunikacionih vodova koji se pružaju duž odseka pruge i završavaju u svim stanicama na odnosnom delu pruge;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-17",
+       "tekst": "17) radio komunikacije su način uspostavljanja komunikacije između dve ili više tačaka pri čemu se za prenos koriste elektromagnetski talasi u radio opsegu;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-18",
+       "tekst": "18) RDV su radio dispečerske veze – sistem bežične komunikacije razvijen posebno za potrebe železničkog saobraćaja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-19",
+       "tekst": "19) redundansa je povećanje pouzdanosti prenosa informacija između dve ili više tačaka koja se postiže uspostavljanjem dodatnog, nezavisnog od osnovnog prenosnog puta, ili udvajanjem vitalnih delova uređaja, sistema ili korišćenjem odgovarajućih protokola;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-20",
+       "tekst": "20) slobodni kapaciteti sistema elektronskih komunikacija su kapaciteti koji ostaju neiskorišćeni kada su zadovoljene sve trenutne i na istoj tehnologiji zasnovane predviđene potrebe za sledeći razvojni period;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-21",
+       "tekst": "21) smetnja je tehnička neispravnost uređaja koja ne ugrožava njegov dalji rad;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-22",
+       "tekst": "22) SS uređaji su signalno-sigurnosni uređaji;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-23",
+       "tekst": "23) telekomunikacioni uređaj je samostalni uređaj koji obavlja određenu telekomunikacionu uslugu ili je osnovni sastavni deo određenog sistema železničkih telekomunikacija;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-24",
+       "tekst": "24) telekomunikacioni pult je vrsta telekomunikacionog uređaja koji se ugrađuje na odgovarajućim radnim mestima i omogućava uspostavljanje svih vrsta veza koje zahteva radno mesto;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-25",
+       "tekst": "25) UKT je sistem veza u radio-frekvencijskom opsegu ultra kratkih talasa;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-26",
+       "tekst": "26) UIC je Međunarodna železnička unija;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-27",
+       "tekst": "27) UIC propisi su propisi koje donosi Međunarodna železnička unija;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1/t-28",
+       "tekst": "28) uređaj za napajanje je uređaj koji snabdeva sistem elektronskih komunikacija električnom energijom."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-1"
+    },
+    {
+     "tekst": "Drugi izrazi upotrebljeni u ovom pravilniku imaju isto značenje kao u propisima kojima se uređuju bezbednost u železničkom saobraćaju, elektronske komunikacije i izgradnja objekata.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Opšti uslovi",
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA ŽELEZNIČKU TELEKOMUNIKACIONU MREŽU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "ŽTK mreža projektuje se i gradi, koristi i održava:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-4/st-1/t-1",
+       "tekst": "1) u skladu sa tehničkim uslovima propisanim ovim pravilnikom i drugim tehničkim zahtevima;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-4/st-1/t-2",
+       "tekst": "2) u skladu sa zakonom kojim se uređuje planiranje i izgradnja i propisima kojima se uređuju zaštita životne sredine i zaštita kulturnih dobara;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-4/st-1/t-3",
+       "tekst": "3) tako da se ne izazivaju smetnje u radu drugih elektronskih komunikacionih mreža, pripadajućih sredstava i elektronske komunikacione opreme."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-4/st-1"
+    },
+    {
+     "tekst": "Uređaji u ŽTK mreži treba da ispunjavaju sledeće uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-4/st-2/t-1",
+       "tekst": "1) visoki stepen pouzdanosti u radu, modularnost i brzu zamenu pojedinih elemenata u slučaju kvara;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-4/st-2/t-2",
+       "tekst": "2) daljinsko upravljanje i nadzor i minimalni obim održavanja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-4/st-2/t-3",
+       "tekst": "3) mogućnost povezivanja sa drugim elektronskim komunikacionim mrežama i postojećim uređajima u ŽTK mreži;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-4/st-2/t-4",
+       "tekst": "4) bezbednost uređaja i ljudi;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-4/st-2/t-5",
+       "tekst": "5) otpornost na emisije i imunost na elektromagnetske smetnje."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-4/st-2"
+    },
+    {
+     "tekst": "Prilikom primene telekomunikacionih uređaja obezbeđuje se usklađenost delova ŽTK mreže i uzimaju se u obzir dostignuća savremenih elektronskih komunikacionih tehnologija za potrebe železnice i drugih dokazanih tehnoloških dostignuća u pogledu hardvera i softvera.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-4/st-3"
+    },
+    {
+     "tekst": "ŽTK mreža je bezbedna od upliva iz drugih elektronskih komunikacionih mreža i od uticaja struje vuče.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-4/st-4"
+    },
+    {
+     "tekst": "Radio-komunikacioni uređaji i sistemi rade u radio-frekvencijskim opsezima koje je nadležni organ, u skladu sa propisom kojim se utvrđuje plan namene radio-frekvencijskih opsega, dodelio na korišćenje železničkom saobraćaju.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-4/st-5"
+    },
+    {
+     "tekst": "Terminalni uređaji koji su smešteni kod krajnjih korisnika ispunjavaju potrebne ekološke i ergonomske zahteve.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-4/st-6"
+    },
+    {
+     "tekst": "Terminalni uređaji su u skladu sa standardima o bezbednosti i zaštiti od elektromagnetskog zračenja. Terminalni uređaji povezuju se sa železničkom telekomunikacionom mrežom tako da se obezbedi njihovo nesmetano i bezbedno korišćenje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-4/st-7"
+    },
+    {
+     "tekst": "Prostorije u kojima su smešteni železnički telekomunikacioni sistemi i uređaji ispunjavaju zahteve iz standarda i preporuke proizvođača u vezi sa klimatskim i drugim uslovima. Ukoliko se u istoj prostoriji smešta više vrsta telekomunikacionih uređaja sa različitim zahtevima, primenjuju se najstroži zahtevi.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-4/st-8"
+    },
+    {
+     "tekst": "Pristup železničkim telekomunikacionim sistemima (u daljem tekstu: TK sistemi) i telekomunikacionim uređajima (u daljem tekstu: TK uređaji) ima samo stručno osoblje. Pristup neovlašćenim licima je fizički onemogućen smeštanjem telekomunikacionih uređaja u zatvoren prostor koji se može obezbediti.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-4/st-9"
+    },
+    {
+     "tekst": "Prilikom izgradnje, unapređenja ili obnove kablovskih trasa uzimaju se u obzir predviđene potrebe svih sastavnih delova železničke infrastrukture i potrebe drugih zainteresovanih operatora, lokalnih zajednica i komunalnih službi.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-4/st-10"
+    },
+    {
+     "tekst": "Prilikom izgradnje, unapređenja ili obnove ŽTK mreže na postojećim stanicama ili stajalištima uzimaju se u obzir potrebe komunikacionog i energetskog povezivanja za potrebe automatske prodaje karata i zvučnog i vizuelnog obaveštavanja putnika, ukoliko je to svrsishodno u odnosu na obim i vrstu prevoznih usluga.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-4/st-11"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Funkcionalni zahtevi i korišćenje standarda",
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA ŽELEZNIČKU TELEKOMUNIKACIONU MREŽU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "ŽTK mreža projektuje se, gradi, obnavlja i unapređuje tako da omogućava pouzdano, bezbedno i nesmetano slanje, prenos i prijem svih oblika signala, znakova, pisanih saopštenja, slika, zvuka ili poruka, koje garantuju bezbedan i nesmetan železnički saobraćaj. Radi obezbeđivanja ove funkcionalnosti ŽTK mreža može se povezivati sa drugim elektronskim komunikacionim mrežama koje nisu deo železničke infrastrukture.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-5/st-1"
+    },
+    {
+     "tekst": "Na projektovanje, izgradnju, obnovu i unapređenje ŽTK mreže, osim odredaba ovog pravilnika, primenjuju se i: odredbe zakona kojim se uređuju elektronske komunikacije i zakona kojim se uređuje planiranje i izgradnja, priznata tehnička pravila struke, potvrđeni međunarodni ugovori, obavezne objave UIC, SRPS EN standardi, granski standardi i drugi tehnički propisi koji se odnose na ŽTK mreže.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-5/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Opremljenost radnih mesta",
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA ŽELEZNIČKU TELEKOMUNIKACIONU MREŽU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radna mesta koja neposredno učestvuju u upravljanju saobraćajem vozova opremaju se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-6/st-1/t-1",
+       "tekst": "1) železničkim telefonskim priključkom;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-6/st-1/t-2",
+       "tekst": "2) telekomunikacionim pultom;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-6/st-1/t-3",
+       "tekst": "3) pomoćnim telefonom;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-6/st-1/t-4",
+       "tekst": "4) opremom za prikazivanje tačnog vremena;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-6/st-1/t-5",
+       "tekst": "5) vezom na sistem za prenos podataka;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-6/st-1/t-6",
+       "tekst": "6) drugim odgovarajućim tehničkim rešenjem u skladu sa razvojem tehnologije."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-6/st-1"
+    },
+    {
+     "tekst": "Radna mesta na kojima zaposleni učestvuju u upravljanju saobraćajem na prugama opremljenim sistemom RDV, osim opreme iz stava 1. ovog člana, opremaju se odgovarajućom opremom za komuniciranje po sistemu RDV.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-6/st-2"
+    },
+    {
+     "tekst": "Minimalna opremljenost pojedinih radnih mesta telekomunikacionim uređajima bitnim za bezbedno i nesmetano odvijanje železničkog saobraćaja, određuje se prema sledećim kategorijama opremljenosti pruga:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-6/st-3/t-1",
+       "tekst": "1) pruge na kojima se u celini daljinski upravlja saobraćajem vozova iz centra za upravljanje saobraćajem i koje su opremljene sistemom RDV;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-6/st-3/t-2",
+       "tekst": "2) pruge koje su opremljene sistemom RDV, a saobraćajem se daljinski ne upravlja iz centra za upravljanje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-6/st-3/t-3",
+       "tekst": "3) pruge na kojima se daljinski ne upravlja saobraćajem, i koje nisu opremljene sistemom RDV."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-6/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Zahtevi pouzdanosti i raspoloživosti",
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA ŽELEZNIČKU TELEKOMUNIKACIONU MREŽU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "ŽTK mreža garantuje pouzdanost i raspoloživost koji se ocenjuju na osnovu prosečnog vremena između dva uzastopna kvara (MTBF) i/ili prosečnog vremena otklanjanja kvara (MTTR) i to svakog telekomunikacionog sistema i/ili uređaja. Pri svim vrstama prenosa daje se prednost saopštenjima i obaveštenjima koja se predaju u slučaju opasnosti, pri ugrožavanju bezbednosti železničkog saobraćaja i života ljudi i pri nastanku veće štete na imovini.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-7/st-1"
+    },
+    {
+     "tekst": "Pouzdanost železničkih TK sistema 1. ili 2. kategorije, obezbeđuje se uspostavljanjem redundanse. Za obezbeđivanje redundanse mogu se koristiti elektronski komunikacioni sistemi drugih imalaca u Republici Srbiji, koji obezbeđuju istu tehničku funkcionalnost kao železnički sistem za koji se redundansa uspostavlja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-7/st-2"
+    },
+    {
+     "tekst": "Redundansa železničkih TK sistema i/ili TK uređaja 1. ili 2. kategorije, obezbeđuje se i na ravni mašinske i programske opreme (hardvera i softvera) vitalnih delova pojedinih TK uređaja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-7/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Železnička automatska telefonska mreža",
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA ŽELEZNIČKU TELEKOMUNIKACIONU MREŽU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Železnička automatska telefonska mreža (u daljem tekstu: ŽAT mreža) izvodi se tako da:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-8/st-1/t-1",
+       "tekst": "1) obezbeđuje govornu komunikaciju između poslovnih korisnika i korisnika iz delokruga operativnih poslova upravljanja saobraćajem unutar železničke mreže u Republici Srbiji kao i na nivou međunarodne železničke telefonske mreže i sa korisnicima javne telefonske mreže;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-8/st-1/t-2",
+       "tekst": "2) omogućava druge telefonske usluge, kao i prenos podataka između poslovnih korisnika i korisnika iz delokruga operativnih poslova upravljanja saobraćajem unutar železničke mreže u Republici Srbiji kao i na nivou međunarodne železničke telefonske mreže i sa korisnicima javne telefonske mreže;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-8/st-1/t-3",
+       "tekst": "3) se može povezati sa drugim ŽTK sistemima i uređajima u okviru ŽTK mreže;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-8/st-1/t-4",
+       "tekst": "4) je usklađena sa postojećom tehnologijom i da obezbeđuje daljinsko upravljanje i nadzor sistema i njegovih pojedinih elemenata;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-8/st-1/t-5",
+       "tekst": "5) omogućava uspostavljanje dolaznih i odlaznih veza bez posredovanja operatera;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-8/st-1/t-6",
+       "tekst": "6) omogućava jednostavnu nadogradnju na nivou hardvera i softvera."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-8/st-1"
+    },
+    {
+     "tekst": "Šema numeracije ŽAT mreže obavlja se u skladu sa šemom numeracije propisanom u UIC objavama koje uređuju železničku telefonsku šemu numeracije i sa planom numeracije.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-8/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Dispečerski telekomunikacioni sistem",
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA ŽELEZNIČKU TELEKOMUNIKACIONU MREŽU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Dispečerski telekomunikacioni sistem koji učestvuje u vođenju saobraćaja obezbeđuje komunikacionu podršku za potrebe radnih mesta koja učestvuju u regulisanju železničkog saobraćaja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-9/st-1"
+    },
+    {
+     "tekst": "Dispečerski telekomunikacioni sistem sastoji se od:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-9/st-2/t-1",
+       "tekst": "1) centralnog uređaja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-9/st-2/t-2",
+       "tekst": "2) staničnih telekomunikacionih uređaja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-9/st-2/t-3",
+       "tekst": "3) telekomunikacionih puteva."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-9/st-2"
+    },
+    {
+     "tekst": "Dispečerski telekomunikacioni sistem koji učestvuje u vođenju saobraćaja posebno podržava i obezbeđuje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-9/st-3/t-1",
+       "tekst": "1) potpunu funkcionalnost za potrebe železničkih pružnih telefonskih veza;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-9/st-3/t-2",
+       "tekst": "2) dispečerske telefonske veze i veze za potrebe elektrovučnih podstanica;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-9/st-3/t-3",
+       "tekst": "3) povezivanje sa radio-komunikacionim uređajima, ŽAT mrežom i sistemom za automatsku najavu vozova;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-9/st-3/t-4",
+       "tekst": "4) rad terminalnih staničnih uređaja, posebno interfonskih veza, ozvučenja za službene potrebe i potrebe putnika i telefonskih veza na staničnim područjima;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-9/st-3/t-5",
+       "tekst": "5) priključenje terminalnih uređaja za prenos podataka;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-9/st-3/t-6",
+       "tekst": "6) prenos informacija za interventni poziv;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-9/st-3/t-7",
+       "tekst": "7) daljinsko upravljanje i nadzor sistema i njegovih elemenata;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-9/st-3/t-8",
+       "tekst": "8) određene ograničene funkcionalnosti telefonske centrale;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-9/st-3/t-9",
+       "tekst": "9) odgovarajući prenosnik za priključivanje uređaja za registrovanje govora;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-9/st-3/t-10",
+       "tekst": "10) prikazivanje tačnog vremena, koje se sinhronizuje sa ostalim uređajima za prikazivanje tačnog vremena."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-9/st-3"
+    },
+    {
+     "tekst": "Pristup u sistem koji učestvuje u vođenju saobraćaja iz ŽAT mreže ili javne telefonske mreže izvodi se tako da ne ugrozi bezbedno i nesmetano odvijanje železničkog saobraćaja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-9/st-4"
+    },
+    {
+     "tekst": "Ozvučenje za potrebe obaveštavanja putnika ugrađuje se na stanicama i stajalištima i služi za zvučno obaveštavanje putnika u realnom vremenu.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-9/st-5"
+    },
+    {
+     "tekst": "Kontrola ozvučenja izvodi se kao ručna, preko telekomunikacionog pulta ili automatska.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-9/st-6"
+    },
+    {
+     "tekst": "Ozvučenje se izvodi u okviru sistema koji učestvuju u vođenju saobraćaja ili kao samostalan sistem.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-9/st-7"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Pružne telefonske veze",
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA ŽELEZNIČKU TELEKOMUNIKACIONU MREŽU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružne telefonske veze omogućavaju govorno sporazumevanje između mesta u kojima se obavlja komunikacija na železničkoj pruzi i radnih mesta koja neposredno učestvuju u upravljanju saobraćajem, kao i službi za održavanje infrastrukture.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-10/st-1"
+    },
+    {
+     "tekst": "Radna mesta koja neposredno učestvuju u upravljanju saobraćajem na kojima se obezbeđuje govorna komunikacija određuju se na osnovu sledećih kriterijuma:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-10/st-2/t-1",
+       "tekst": "1) kategorije železničke pruge;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-10/st-2/t-2",
+       "tekst": "2) načina upravljanja saobraćajem;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-10/st-2/t-3",
+       "tekst": "3) opremljenosti pruge signalno-sigurnosnim uređajima."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-10/st-2"
+    },
+    {
+     "tekst": "Detaljni tehnički uslovi za sistem dispečerskih telefonskih veza i pružnih telefonskih veza dati su u Prilogu 1 – Tehnički uslovi za sistem dispečerskih telefonskih veza i pružnih telefonskih veza, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-10/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Pomoćni telefon",
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA ŽELEZNIČKU TELEKOMUNIKACIONU MREŽU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pomoćni telefon ugrađuje se na svim mestima gde je ugrađen telekomunikacioni pult.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-11/st-1"
+    },
+    {
+     "tekst": "Pomoćni telefon obezbeđuje govornu komunikaciju po pružnim telekomunikacionim vodovima između dve susedne stanice na pripadajućem odseku pruge.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-11/st-2"
+    },
+    {
+     "tekst": "Pomoćni telefoni se međusobno povezuju neposredno preko bakarnih prenosnih medijuma.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-11/st-3"
+    },
+    {
+     "tekst": "Pomoćni telefoni napajaju se lokalnim baterijama koje obezbeđuju najmanje 72 sata autonomnog rada.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-11/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Sistemi prenosa",
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA ŽELEZNIČKU TELEKOMUNIKACIONU MREŽU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sistemi prenosa koriste se za povezivanje pojedinačnih samostalnih uređaja u ŽTK mreži u funkcionalnu celinu.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-12/st-1"
+    },
+    {
+     "tekst": "Sistemi prenosa projektuju se tako da:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-12/st-2/t-1",
+       "tekst": "1) su usklađeni sa sistemima prenosa drugih železničkih uprava i sistemima prenosa drugih domaćih i stranih elektronskih komunikacionih sistema, u skladu sa odredbama zakona kojim se uređuju elektronske komunikacije;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-12/st-2/t-2",
+       "tekst": "2) obezbede pouzdanost, raspoloživost i redundansu na nivou opreme i prenosnih puteva;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-12/st-2/t-3",
+       "tekst": "3) omoguće daljinsko upravljanje i nadzor do nivoa terminalnog priključka (porta)."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-12/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Prenosni medijumi",
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA ŽELEZNIČKU TELEKOMUNIKACIONU MREŽU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pri projektovanju žičnih prenosnih puteva (bakarni ili optički) potrebno je imati u vidu vrstu, tip, kapacitet i konstrukciju bakarnih ili optičkih kablova, s obzirom na:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-13/st-1/t-1",
+       "tekst": "1) kategoriju pruge;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-13/st-1/t-2",
+       "tekst": "2) način polaganja kabla;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-13/st-1/t-3",
+       "tekst": "3) potreban broj vodova, s obzirom na kapacitet prenosa i prenosni sistem;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-13/st-1/t-4",
+       "tekst": "4) spoljašnje uticaje, posebno uticaje struje vuče i atmosferska pražnjenja."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-13/st-1"
+    },
+    {
+     "tekst": "Pri projektovanju bežičnih veza potrebno je voditi računa o osobinama prostiranja elektromagnetskih talasa i primeni propisa o elektronskim komunikacijama.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-13/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Radio-komunikacioni sistemi",
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA ŽELEZNIČKU TELEKOMUNIKACIONU MREŽU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-komunikacioni sistemi se koriste za saobraćajno operativne i druge poslove u vezi sa železničkim saobraćajem, kao i prilikom održavanja železničke infrastrukture.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-14/st-1"
+    },
+    {
+     "tekst": "Radio-komunikacione sisteme čine:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-14/st-2/t-1",
+       "tekst": "1) sistemi UKT veza;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-14/st-2/t-2",
+       "tekst": "2) sistemi RDV;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-14/st-2/t-3",
+       "tekst": "3) radio-komunikacioni sistemi razvijeni za potrebe železnice (GSM-R);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-14/st-2/t-4",
+       "tekst": "4) drugi radio-komunikacioni sistemi."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-14/st-2"
+    },
+    {
+     "tekst": "Sistem GSM-R obezbeđuje usluge prenosa govora i podataka za potrebe železnice. U tu svrhu može se povezati sa telekomunikacionim mrežama drugih železnica, javnim mobilnim ili fiksnim mrežama, specijalnim železničkim sistemima (npr. sistemima za upravljanje saobraćajem) i sistemima nadzora.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-14/st-3"
+    },
+    {
+     "tekst": "Sistem GSM-R je standardizovan sistem i mora ispunjavati funkcionalne i sistemske specifikacije EIRENE (EIRENE FRS i EIRENE SRS).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-14/st-4"
+    },
+    {
+     "tekst": "Ukoliko sistem GSM-R na nekoj pruzi ne postoji ili još nije izgrađen, u stanicama na toj pruzi za govornu komunikaciju železničkog osoblja koriste se sistemi UKT veza i RDV.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-14/st-5"
+    },
+    {
+     "tekst": "Analogni sistemi RDV omogućavaju pouzdan prenos kodiranih poruka, odnosno naloga, između mašinovođe i voznog dispečera za potrebe bezbednog i nesmetanog odvijanja železničkog saobraćaja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-14/st-6"
+    },
+    {
+     "tekst": "Neophodno je da govorno sporazumevanje između zaposlenih koji učestvuju u manevrisanju na području stanice i pri vožnji vozova na otvorenoj pruzi bude omogućeno.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-14/st-7"
+    },
+    {
+     "tekst": "Detaljni tehnički uslovi za RDV dati su u Prilogu 2 – Tehnički uslovi za radio dispečerske veze, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-14/st-8"
+    },
+    {
+     "tekst": "Sistem UKT veza može se koristiti za govornu komunikaciju železničkog osoblja na području jedne stanice i za komunikaciju osoblja za održavanje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-14/st-9"
+    },
+    {
+     "tekst": "Za pokrivanje većih staničnih područja mogu se koristiti UKT repetitorske stanice.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-14/st-10"
+    },
+    {
+     "tekst": "UKT sistemi se projektuju tako da se onemogući uticaj ometajućih signala iz drugih javnih ili privatnih radio-komunikacionih sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-14/st-11"
+    },
+    {
+     "tekst": "Pri projektovanju radio-komunikacionih sistema vodi se računa o dodeljenim kanalima unutar radio-frekvencijskih opsega za železnički saobraćaj.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-14/st-12"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Uređaji za registrovanje prenetih saopštenja",
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA ŽELEZNIČKU TELEKOMUNIKACIONU MREŽU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sva saopštenja bitna za bezbednost železničkog saobraćaja koja se prenose železničkom telekomunikacionom mrežom se registruju.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-15/st-1"
+    },
+    {
+     "tekst": "Uređaji za registrovanje prenetih saopštenja garantuju njihovo kvalitetno i dugotrajno čuvanje na odgovarajućim medijima.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-15/st-2"
+    },
+    {
+     "tekst": "Registrovana saopštenja čuvaju se najmanje 48 sati.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-15/st-3"
+    },
+    {
+     "tekst": "Uređaji za registrovanje imaju daljinsku signalizaciju radnog stanja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-15/st-4"
+    },
+    {
+     "tekst": "Uređaj ili softver sa istom funkcionalnošću koji prikazuje radno stanje uređaja za registrovanje prenetih saopštenja nalazi se na radnom mestu posednutom u režimu 24/7.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-15/st-5"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Uređaji za prenos i pokazivanje tačnog vremena",
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA ŽELEZNIČKU TELEKOMUNIKACIONU MREŽU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uređaji za pokazivanje tačnog vremena ugrađuju se na radnim mestima koja neposredno učestvuju u upravljanju saobraćajem (otpravnika vozova, voznog dispečera, dispečera vuče i dr.).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-16/st-1"
+    },
+    {
+     "tekst": "Uređaj za merenje tačnog vremena je službeni sat koji ima prikaz vremena u sekundama.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-16/st-2"
+    },
+    {
+     "tekst": "Uređaji za pokazivanje tačnog vremena koji se ugrađuju na stanicama i stajalištima imaju analogno prikazivanje vremena.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-16/st-3"
+    },
+    {
+     "tekst": "Uređaji za merenje vremena koji se koriste prilikom kontrole telekomunikacionih uređaja, signalno-sigurnosnih i elektro-energetskih uređaja sinhronizuju se sa izvorom tačnog vremena.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-16/st-4"
+    },
+    {
+     "tekst": "Za izvor tačnog vremena koristi se matični sat. Matični sat je jedinstveni izvor tačnog vremena koji se može sinhronizovati na više načina i predstavlja izvor tačnog vremena za sve korisnike.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-16/st-5"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Sistemi video nadzora",
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA ŽELEZNIČKU TELEKOMUNIKACIONU MREŽU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sistemi video nadzora mogu se ugraditi na peronima, u čekaonicama, tehničkim prostorima i drugim mestima gde postavljanje takvog sistema doprinosi povećanju pasivne bezbednosti (npr. na ukrštanju puta i pruge, na mestima gde postoji povećana opasnost od požara i sl.).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-17/st-1"
+    },
+    {
+     "tekst": "Video kamere se postavljaju tako da se potpuno pokrije prostor koji se nadzire. Pri ugradnji spoljašnjih uređaja potrebno je ispuniti zahteve u vezi sa temperaturom i otpornošću na prašinu.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-17/st-2"
+    },
+    {
+     "tekst": "Uređaj za snimanje ima kapacitet potreban za propisano vreme čuvanja podataka i daljinski pristup snimcima, kao i daljinsko upravljanje svim funkcijama uređaja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-17/st-3"
+    },
+    {
+     "tekst": "Video snimci čuvaju se najmanje 30 dana.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-17/st-4"
+    },
+    {
+     "tekst": "Sistem video nadzora osigurava se od pristupa neovlašćenih osoba.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-17/st-5"
+    },
+    {
+     "tekst": "O izvođenju video nadzora izdaje se obaveštenje, koje je na vidljivom mestu i razumljivo.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-17/st-6"
+    },
+    {
+     "tekst": "Pri ugradnji video nadzora vodi se računa o primeni odredaba propisa kojima se uređuje železnički saobraćaj, na osnovu kojih se određuje mesto ugradnje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-17/st-7"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Sistemi za vizuelno obaveštavanje putnika",
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA ŽELEZNIČKU TELEKOMUNIKACIONU MREŽU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sistemi za vizuelno obaveštavanje putnika u realnom vremenu ugrađuju se na stanicama i stajalištima i daju informacije o dolascima i odlascima vozova, njihovom kašnjenju, dolaznom/odlaznom koloseku, sastavu voza i dr.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-18/st-1"
+    },
+    {
+     "tekst": "Kontrola sistema iz stava 1. ovog člana obavlja se lokalno ili daljinski iz jednog centra.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-18/st-2"
+    },
+    {
+     "tekst": "Pri lokalnoj kontroli podaci se unose na licu mesta.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-18/st-3"
+    },
+    {
+     "tekst": "Daljinska kontrola može biti ručna ili automatska. Pri ručnoj daljinskoj kontroli podaci se unose u realnom vremenu ili iz unapred pripremljenih zapisa iz baze podataka. Pri automatskoj centralnoj kontroli saobraćajni podaci o kretanju vozova automatski se prenose iz sistema za upravljanje vožnjom vozova.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-18/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Sistem za napajanje",
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA ŽELEZNIČKU TELEKOMUNIKACIONU MREŽU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sistem za napajanje TK sistema i uređaja obuhvata:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-19/st-1/t-1",
+       "tekst": "1) redovno napajanje – priključak na napajanje iz javne elektroenergetske mreže;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-19/st-1/t-2",
+       "tekst": "2) rezervno napajanje – kontaktnu mrežu ili dizel agregat;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-19/st-1/t-3",
+       "tekst": "3) uređaje za napajanje koji pretvaraju energiju iz redovnog ili rezervnog izvora napajanja u oblik pogodan za telekomunikacione uređaje i sisteme;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-19/st-1/t-4",
+       "tekst": "4) pomoćno napajanje – baterije."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-19/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana, na lokalnim prugama kao rezervno ili pomoćno napajanje TK uređaja može se koristiti sistem solarnog napajanja, ukoliko to lokalni uslovi dozvoljavaju.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-19/st-2"
+    },
+    {
+     "tekst": "Uređaji za napajanje železničkih telekomunikacionih sistema i uređaja obezbeđuju niskonaponsko jednosmerno napajanje (U < 50V, izuzetno za uređaje koji to zahtevaju U < 60V).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-19/st-3"
+    },
+    {
+     "tekst": "Pri kvaru redovnog izvora napajanja automatski se prelazi na pomoćno napajanje, a zatim na rezervni izvor napajanja u vremenskom periodu od najviše 60 sekundi.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-19/st-4"
+    },
+    {
+     "tekst": "Ukoliko se za napajanje TK uređaja koriste pretvarači, svaki pretvarač ima i svoj rezervni pretvarač ili havarijsko prebacivanje na jedan od dostupnih izvora redovnog i rezervnog napajanja, koji se uključuje u slučaju kvara na osnovnom pretvaraču.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-19/st-5"
+    },
+    {
+     "tekst": "Za nezavisno pomoćno napajanje koriste se vrste baterija koje ne zahtevaju posebno uređenje prostora, pri čemu se ispunjavaju svi bezbednosni uslovi koji važe za rad sa opasnim materijama štetnim za zdravlje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-19/st-6"
+    },
+    {
+     "tekst": "Autonomija pomoćnog (baterijskog) napajanja TK uređaja je najmanje jedan sat.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-19/st-7"
+    },
+    {
+     "tekst": "Pri planiranju kapaciteta pomoćnog baterijskog napajanja vrši se proračun instalisane i jednovremene potrošnje uređaja uz poštovanje zahteva za energetsku efikasnost u skladu sa standardima SRPS EN 15232, SRPS EN 15500. Procedure i tehnički detalji sprovode se prema standardima SRPS EN 50126, SRPS 50128, SRPS EN 50129 i SRPS EN 50159.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-19/st-8"
+    },
+    {
+     "tekst": "Sistemi za napajanje omogućavaju nadogradnju, modularnost i daljinsko upravljanje i nadzor svih sastavnih delova, uključujući i mogućnost daljinskog uključivanja i isključivanja uređaja za napajanje i, opciono, rezervnog izvora napajanja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-19/st-9"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": "Zahtevi održavanja",
+   "deo": null,
+   "glava": "III. NAČIN I ROKOVI ODRŽAVANJA ŽTK MREŽE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Održavanjem ŽTK mreže i njenih delova obezbeđuje se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-20/st-1/t-1",
+       "tekst": "1) pouzdan i kvalitetan rad u celom životnom ciklusu;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-20/st-1/t-2",
+       "tekst": "2) smanjivanje broja kvarova i smetnji, odnosno najveća moguća raspoloživost ŽTK mreže;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-20/st-1/t-3",
+       "tekst": "3) otklanjanje kvarova i smetnji u propisanim rokovima;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-20/st-1/t-4",
+       "tekst": "4) produžavanje veka trajanja telekomunikacionih sistema i uređaja."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-20/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": "Vrste održavanja ŽTK mreže",
+   "deo": null,
+   "glava": "III. NAČIN I ROKOVI ODRŽAVANJA ŽTK MREŽE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vrste održavanja ŽTK mreže su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-21/st-1/t-1",
+       "tekst": "1) redovno održavanje, koje obuhvata sve radnje kojima se obezbeđuje nesmetan, pouzdan, neprekidan i kvalitetan rad telekomunikacionih uređaja, sistema i mreže u celini;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-21/st-1/t-2",
+       "tekst": "2) vanredno održavanje, koje se vrši radi pravovremenog otklanjanja kvarova i smetnji."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-21/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": "Dokumentacija za održavanje",
+   "deo": null,
+   "glava": "III. NAČIN I ROKOVI ODRŽAVANJA ŽTK MREŽE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Održavanje ŽTK mreže obavlja se prema dokumentaciji za održavanje, koja sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22/st-1/t-1",
+       "tekst": "1) uputstva za održavanje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22/st-1/t-2",
+       "tekst": "2) tehničku dokumentaciju za pojedine uređaje i sisteme."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22/st-1"
+    },
+    {
+     "tekst": "Uputstvom za održavanje se određuju:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22/st-2/t-1",
+       "tekst": "1) broj izvršilaca i posebna osposobljenost osoblja za određen tip železničkih uređaja ili sistema;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22/st-2/t-2",
+       "tekst": "2) potreban alat;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22/st-2/t-3",
+       "tekst": "3) potrebna merna i ispitna oprema;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22/st-2/t-4",
+       "tekst": "4) minimalan broj rezervnih delova po principu: jedan rezervni deo na x uređaja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22/st-2/t-5",
+       "tekst": "5) potrebna radna zaštitna sredstva;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22/st-2/t-6",
+       "tekst": "6) postupci rada pri redovnom održavanju (način nadzora, sadržaj pregleda);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22/st-2/t-7",
+       "tekst": "7) učestalost redovnog održavanja (pregleda);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22/st-2/t-8",
+       "tekst": "8) merenja sa navođenjem referentnih vrednosti i dozvoljena odstupanja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22/st-2/t-9",
+       "tekst": "9) način rada i osiguranja saobraćaja i zaposlenih, ako se radovi izvode pod saobraćajem, za uređaje 1. i 2. kategorije;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22/st-2/t-10",
+       "tekst": "10) uslovi skladištenja rezervnog materijala;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22/st-2/t-11",
+       "tekst": "11) način i obim vođenja evidencije o uređaju (uređajima) (knjiga izvođenja radova, izmena, pregleda, otkaza i smetnji);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22/st-2/t-12",
+       "tekst": "12) obezbeđenje odvijanja bezbednog saobraćaja kod isključivanja uređaja iz rada tokom održavanja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22/st-2/t-13",
+       "tekst": "13) postupci popravke otkaza i smetnji."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22/st-2"
+    },
+    {
+     "tekst": "Tehnička dokumentacija iz stava 1. tačka 2) ovog člana sadrži naročito:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22/st-3/t-1",
+       "tekst": "1) opis rada uređaja ili sistema;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22/st-3/t-2",
+       "tekst": "2) projekat izvedenih radova;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22/st-3/t-3",
+       "tekst": "3) dokumentaciju o izvedenim promenama i rekonstrukcijama;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22/st-3/t-4",
+       "tekst": "4) programsku opremu za uređaje i sisteme;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22/st-3/t-5",
+       "tekst": "5) uputstva proizvođača za ugradnju i korišćenje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22/st-3/t-6",
+       "tekst": "6) tehničke podatke i šeme."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": "Redovno održavanje",
+   "deo": null,
+   "glava": "III. NAČIN I ROKOVI ODRŽAVANJA ŽTK MREŽE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Redovno održavanje za uređaje u radnom veku koji je predvideo proizvođač obuhvata redovni nadzor i periodične preglede.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-23/st-1"
+    },
+    {
+     "tekst": "Periodični pregledi obuhvataju sve predviđene postupke održavanja za pojedine vrste železničkih telekomunikacionih sistema ili uređaja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-23/st-2"
+    },
+    {
+     "tekst": "S obzirom na tehničke mogućnosti pojedinih sistema ili uređaja, oni se mogu nadzirati sistemom daljinskog nadzora ili redovnim nadzorom samog uređaja na licu mesta.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-23/st-3"
+    },
+    {
+     "tekst": "Telekomunikacioni sistemi i uređaji pregledaju se u redovnim vremenskim periodima datim u Prilogu 3 – Redovni vremenski periodi između pregleda železničkih telekomunikacionih sistema i uređaja (u daljem tekstu: Prilog 3.), koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-23/st-4"
+    },
+    {
+     "tekst": "Ako je proizvođač u uputstvu za održavanje konkretne vrste TK sistema i uređaja propisao kraći vremenski period od propisanog Prilogom 3, primeniće se kraći vremenski periodi.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-23/st-5"
+    },
+    {
+     "tekst": "Telekomunikacioni sistemi i uređaji koji nisu obuhvaćeni Prilogom 3. pregledaju se u periodima određenim uputstvom o održavanju.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-23/st-6"
+    },
+    {
+     "tekst": "U knjizi praćenja radova i pregleda, koja se nalazi kod samog uređaja, upisuju se svi izvršeni pregledi, radovi i kvarovi.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-23/st-7"
+    },
+    {
+     "tekst": "Kod uređaja koji nisu nadgledani daljinski, nadzor se obavlja istovremeno sa pregledom, ukoliko organizacijom i rasporedom radova na održavanju nije drugačije predviđeno.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-23/st-8"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": "Redovno održavanje po isteku radnog veka uređaja",
+   "deo": null,
+   "glava": "III. NAČIN I ROKOVI ODRŽAVANJA ŽTK MREŽE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Po isteku radnog veka uređaja koji je predvideo proizvođač, redovno održavanje se obavlja:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-24/st-1/t-1",
+       "tekst": "1) češćim pregledima;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-24/st-1/t-2",
+       "tekst": "2) preventivnom zamenom kritičnih delova uređaja."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-24/st-1"
+    },
+    {
+     "tekst": "O stanju uređaja i njihovoj istrošenosti daje se obaveštenje najmanje šest meseci pre isteka njihovog radnog veka. Obaveštenje sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-24/st-2/t-1",
+       "tekst": "1) predlog mera za obavljanje normalnog rada uređaja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-24/st-2/t-2",
+       "tekst": "2) procenu predviđenog povećanja troškova održavanja."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-24/st-2"
+    },
+    {
+     "tekst": "Ukoliko predložene mere nisu uvedene, a uređaj bez njih ne bi omogućio bezbedno i nesmetano odvijanje železničkog saobraćaja, uređaj se isključuje iz upotrebe.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-24/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": "Pristup prostoru",
+   "deo": null,
+   "glava": "III. NAČIN I ROKOVI ODRŽAVANJA ŽTK MREŽE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zaposleni na održavanju imaju obezbeđen samostalan pristup do svih tehničkih prostora u kojima se nalaze uređaji koji se održavaju.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-25/st-1"
+    },
+    {
+     "tekst": "Uređaji koji nisu predmet održavanja, ako su smešteni u tehničkom prostoru, ne diraju se.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-25/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": "Otklanjanje kvarova i smetnji",
+   "deo": null,
+   "glava": "III. NAČIN I ROKOVI ODRŽAVANJA ŽTK MREŽE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju ustanovljenog ili prijavljenog kvara ili smetnje odmah se počinje sa aktivnostima za njihovo otklanjanje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-26/st-1"
+    },
+    {
+     "tekst": "Pri otklanjanju kvarovi imaju prednost nad smetnjama.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-26/st-2"
+    },
+    {
+     "tekst": "Pri otklanjanju kvara prednost imaju kvarovi sistema i uređaja 1. kategorije nad kvarovima sistema i uređaja 2. kategorije.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-26/st-3"
+    },
+    {
+     "tekst": "Kvarovi sistema i uređaja 1. ili 2. kategorije imaju prednost nad kvarovima sistema i uređaja 3. kategorije.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-26/st-4"
+    },
+    {
+     "tekst": "Korisnici TK sistema i uređaja prijavljuju kvarove i smetnje izvođaču radova na održavanju na unapred poznati telefonski broj, faks ili elektronsku adresu, koji su dostupni 24 sata na dan, 365 dana u godini.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-26/st-5"
+    },
+    {
+     "tekst": "Ukoliko se kvarovi i smetnje prijavljuju na telefonski broj, obezbeđuje se odgovarajući način registrovanja razgovora, što se smatra dokazanim prijavljivanjem.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-26/st-6"
+    },
+    {
+     "tekst": "Kvarovi i smetnje koji se prijavljuju na elektronsku adresu smatraju se dokazano prijavljenim.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-26/st-7"
+    },
+    {
+     "tekst": "Pored dokumenta kojim obaveštava o kvaru/smetnji, pošiljalac čuva i dokument kojim potvrđuje uspešnu predaju saopštenja, koji sadrži čas predaje, podatke o primaocu i potvrdu pravilnog prenosa saopštenja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-26/st-8"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": "Rok za otklanjanje kvara",
+   "deo": null,
+   "glava": "III. NAČIN I ROKOVI ODRŽAVANJA ŽTK MREŽE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Od trenutka kada je izvođač radova na održavanju obavešten o kvaru, kvar se otklanja u roku od:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-27/st-1/t-1",
+       "tekst": "1) tri sata – na magistralnim prugama;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-27/st-1/t-2",
+       "tekst": "2) šest sati – na regionalnim i lokalnim prugama."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-27/st-1"
+    },
+    {
+     "tekst": "Kod većih kvarova, koji su posledica prirodnih katastrofa, nesreća i nezgoda, atmosferskih pražnjenja ili drugih vanrednih situacija, rokovi za otklanjanje kvara produžuju se s obzirom na veličinu kvara.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-27/st-2"
+    },
+    {
+     "tekst": "Kvar se otklanja u najkraćem mogućem roku, bez obzira na vremenska ograničenja iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-27/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": "Rok za otklanjanje smetnji",
+   "deo": null,
+   "glava": "III. NAČIN I ROKOVI ODRŽAVANJA ŽTK MREŽE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Rok započinjanja otklanjanja smetnje od njenog ustanovljenja ili prijave iznosi najviše 72 sata.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-28/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": "Obaveštenje o otklanjanju kvara",
+   "deo": null,
+   "glava": "III. NAČIN I ROKOVI ODRŽAVANJA ŽTK MREŽE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Smatra se da je kvar otklonjen kad uređaj proradi i o tome se obavesti korisnik.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-29/st-1"
+    },
+    {
+     "tekst": "Obaveštenje o otklanjanju kvara šalje se korisniku na jedan od načina propisanih članom 26. stav 5. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-29/st-2"
+    },
+    {
+     "tekst": "Obaveštenje o otklanjanju kvara može korisniku poslati radnik održavanja lično.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-29/st-3"
+    },
+    {
+     "tekst": "Korisnik i izvođač održavanja detaljno definišu način saopštavanja o nastalim i otklonjenim kvarovima, kao i sve s tim povezane podatke i postupke.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-29/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": "Radovi na održavanju",
+   "deo": null,
+   "glava": "III. NAČIN I ROKOVI ODRŽAVANJA ŽTK MREŽE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svi radovi na održavanju planiraju se i izvode tako da se ne ugrožava bezbednost i da se ne ometa tehnološki proces odvijanja železničkog saobraćaja i drugih poslovnih funkcija.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-30/st-1"
+    },
+    {
+     "tekst": "Ukoliko radove na održavanju nije moguće organizovati u skladu sa odredbom stava 1. ovog člana, održavanje TK sistema i uređaja usklađuje se sa nadležnim službama za vođenje saobraćaja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-30/st-2"
+    },
+    {
+     "tekst": "Radovi na održavanju planiraju se i izvode, po pravilu, u vremenu:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-30/st-3/t-1",
+       "tekst": "1) zatvora pruge zbog radova na drugim objektima ili uređajima;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-30/st-3/t-2",
+       "tekst": "2) manjeg opterećenja saobraćaja ili"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-30/st-3/t-3",
+       "tekst": "3) razmaka između vožnje vozova."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-30/st-3"
+    },
+    {
+     "tekst": "Ako radove na održavanju nije moguće izvesti na način propisan st. 2. i 3. ovog člana, TK sistem ili uređaj isključuje se iz rada u trenutku održavanja. Pri tome izvođač radova na održavanju, u okviru svojih mogućnosti, preduzima mere za bezbedno odvijanje saobraćaja, a naročito pri izvođenju radova na TK sistemima i uređajima koji su svrstani u 1. ili 2. kategoriju.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-30/st-4"
+    },
+    {
+     "tekst": "Bezbedno odvijanje saobraćaja obezbeđuje se tehničkim sredstvima i odgovarajućim načinom vođenja saobraćaja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-30/st-5"
+    },
+    {
+     "tekst": "Obaveštenje o planiranim isključenjima TK sistema ili uređaja iz rada dostavlja se nadležnoj saobraćajnoj službi najmanje sedam dana ranije.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-30/st-6"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": "Staranje o dokumentaciji",
+   "deo": null,
+   "glava": "III. NAČIN I ROKOVI ODRŽAVANJA ŽTK MREŽE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom preuzimanja dokumentacije o održavanju, izvođač preuzima brigu o njoj i odgovoran je za njenu potpunost i ažurnost.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-31/st-1"
+    },
+    {
+     "tekst": "Svi radovi na uređajima upisuju se u dokumentaciju o održavanju.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-31/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": "Mere bezbednosti",
+   "deo": null,
+   "glava": "III. NAČIN I ROKOVI ODRŽAVANJA ŽTK MREŽE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radovi na održavanju organizuju se uz primenu svih potrebnih mera bezbednosti ljudi i imovine.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-32/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": "Prestanak važenja propisa",
+   "deo": null,
+   "glava": "IV. ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o tehničkim uslovima i održavanju železničke telekomunikacione mreže („Službeni glasnik RS”, broj 38/17).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-33/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": "IV. ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-34/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze/cl-34"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "34",
+   "tekst": [
+    "Broj 340-713/2021",
+    "U Beogradu, 1. jula 2021. godine",
+    "Vršilac dužnosti direktora,",
+    "Lazar Mosurović, s.r.",
+    "Prilozi",
+    "Prilog 1 - Tehnički uslovi za sistem dispečerskih telefonskih veza i pružnih telefonskih veza",
+    "Prilog 2 - Tehnički uslovi za radio dispečerske veze",
+    "Prilog 3 - Redovni vremenski periodi između pregleda železničkih telekomunikacionih sistema i uređaja"
+   ]
+  }
+ ]
+}

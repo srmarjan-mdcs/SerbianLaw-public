@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-uredjajima-i-opremi-plovila-unutrasnje-plovidbe",
+  "naziv": "Pravilnik o uređajima i opremi plovila unutrašnje plovidbe",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 28 stav 1 Zakona o utvrđivanju sposobnosti za plovidbu pomorskih brodova i plovila unutrašnje plovidbe („Službeni list SFRJ“, br 18/64 i 47/65), savezni sekretar za privredu propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/1971",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1971-02-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/1971",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d46c1081-511f-4a65-93b3-9d65f10bd7cc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d46c1081-511f-4a65-93b3-9d65f10bd7cc?lawActId=416381",
+    "pis_guid": "d46c1081-511f-4a65-93b3-9d65f10bd7cc",
+    "pis_id": 416381,
+    "verzija_guid": "BA176DB5-5FE3-4354-908F-9530E8F33CA3",
+    "eli": "/eli/rep/slsfrj/ministarstva/pravilnik/1971/10/2",
+    "glasnici_u_pis": [
+      "10/1971"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4fb5e5367b80ff070884448fabefdb4ee9cb41d0a872e7bca20727073815f105",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

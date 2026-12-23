@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-ukupnom-trajanju-vremena-upravljanja-vozilom-odmorima-vozaca-i-nacinu-rada-udv",
+  "naziv": "Pravilnik o ukupnom trajanju vremena upravljanja vozilom, odmorima vozača i načinu rada udvojenih posada na vozilima, u obimu koji utiče na bezbednost upravljanja vozilom",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osnovama-bezbednosti-saobracaja-na-putevima",
+      "clanovi": [
+        "221"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/1984",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1984-04-13"
+    },
+    {
+      "broj": "67/1985",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1985-12-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "67/1985",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a1a611bc-ed62-42a9-a846-a01d3b22bd1f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a1a611bc-ed62-42a9-a846-a01d3b22bd1f?lawActId=421968",
+    "pis_guid": "a1a611bc-ed62-42a9-a846-a01d3b22bd1f",
+    "pis_id": 421968,
+    "verzija_guid": "213671AF-6E21-4A90-BCE4-77751F49AAD8",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1984/18/1",
+    "glasnici_u_pis": [
+      "18/1984",
+      "67/1985"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9ac0a8d9d9afdf7d35dace625471ac092a29effa24f55c063047f27c4ace92d6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

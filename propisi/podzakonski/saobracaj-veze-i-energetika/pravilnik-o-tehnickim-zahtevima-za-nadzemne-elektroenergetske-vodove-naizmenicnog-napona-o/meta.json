@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-tehnickim-zahtevima-za-nadzemne-elektroenergetske-vodove-naizmenicnog-napona-o",
+  "naziv": "Pravilnik o tehničkim zahtevima za nadzemne elektroenergetske vodove naizmeničnog napona od 1 kV do 400 kV",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rudarstva i energetike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "219"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "84/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-09-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "84/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a287631c-39b8-41f0-88ed-b598eb0852ea",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a287631c-39b8-41f0-88ed-b598eb0852ea?lawActId=440604",
+    "pis_guid": "a287631c-39b8-41f0-88ed-b598eb0852ea",
+    "pis_id": 440604,
+    "verzija_guid": "86deedaf-7c84-47fc-a9e6-c4b7cce11b72",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2026/84/1",
+    "glasnici_u_pis": [
+      "84/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cd5bee33c491ca20f129086106dbb17dbbe6a62a4e15a8cfda56bffd940250b0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 10"
+    }
+  ]
+}

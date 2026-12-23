@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-nacionalnom-okviru-obrazovanja-i-vaspitanja",
+  "naziv": "Pravilnik o Nacionalnom okviru obrazovanja i vaspitanja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar prosvete, nauke i tehnološkog razvoja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 67. stav 1. Zakona o osnovama obrazovanja i vaspitanja („Službeni glasnik RS”, broj 88/17)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "1. Osnovi obrazovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "98/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-11-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "98/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bdd2180a-d8dc-4755-9e3a-e42dc08969db",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bdd2180a-d8dc-4755-9e3a-e42dc08969db?lawActId=424202",
+    "pis_guid": "bdd2180a-d8dc-4755-9e3a-e42dc08969db",
+    "pis_id": 424202,
+    "verzija_guid": "44935420-5CD4-46CD-A33E-F9EF2582AFCF",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2017/98/1",
+    "glasnici_u_pis": [
+      "98/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2e0f9cabadd648f9de7b188d0d11b67456e853ce55d1e35b8ec41eb13bc693af",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-opstinskom-savetu-roditelja",
+  "naziv": "Pravilnik o opštinskom savetu roditelja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar prosvete, nauke i tehnološkog razvoja i ministar državne uprave i lokalne samouprave",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 121. stav 3. Zakona o osnovama obrazovanja i vaspitanja („Službeni glasnik RS”, br. 88/17 i 27/18 – dr. zakon)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "1. Osnovi obrazovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-09-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "72/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d737bde9-b82c-465a-a448-21aaa28f7e0c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d737bde9-b82c-465a-a448-21aaa28f7e0c?lawActId=426732",
+    "pis_guid": "d737bde9-b82c-465a-a448-21aaa28f7e0c",
+    "pis_id": 426732,
+    "verzija_guid": "98981BC8-120C-4232-892A-FD0AA984E852",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2018/72/3",
+    "glasnici_u_pis": [
+      "72/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c760698fc1894dd3fc1a214ef81a01b4a73668e00e63061eada1ca90c53328a9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

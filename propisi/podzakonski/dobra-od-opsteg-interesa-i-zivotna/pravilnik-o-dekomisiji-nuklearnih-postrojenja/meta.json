@@ -1,0 +1,92 @@
+{
+  "id": "pravilnik-o-dekomisiji-nuklearnih-postrojenja",
+  "naziv": "Pravilnik o dekomisiji nuklearnih postrojenja",
+  "vrsta": "pravilnik",
+  "donosilac": "Odbor Direktorata za radijacionu i nuklearnu sigurnost i bezbednost Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-radijacionoj-i-nuklearnoj-sigurnosti-i-bezbednosti",
+      "clanovi": [
+        "42",
+        "38",
+        "39",
+        "22"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Statut Direktorata za radijacionu i nuklearnu sigurnost i bezbednost Srbije",
+      "pis_id": 438822,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "14. Zaštita od zračenja i nuklearna sigurnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-03-04"
+    },
+    {
+      "broj": "81/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-09-22"
+    },
+    {
+      "broj": "95/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-11-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/24cb0368-a802-4cfd-a3a1-1a0d390e7bdb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/24cb0368-a802-4cfd-a3a1-1a0d390e7bdb?lawActId=436067",
+    "pis_guid": "24cb0368-a802-4cfd-a3a1-1a0d390e7bdb",
+    "pis_id": 436067,
+    "verzija_guid": "220A94D4-8CC3-4226-9B19-B568017EBC39",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2022/30/3",
+    "glasnici_u_pis": [
+      "30/2022",
+      "81/2023",
+      "95/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6961561645c6e9217816003b921a5ad04f9a213e86b1ef5aef4df11eec1303cc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

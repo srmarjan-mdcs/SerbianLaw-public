@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-blizim-uslovima-za-utvrdjivanje-prioriteta-za-upis-dece-u-predskolsku-ustanovu",
+  "naziv": "Pravilnik o bližim uslovima za utvrđivanje prioriteta za upis dece u predškolsku ustanovu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar prosvete i nauke",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja",
+      "clanovi": [
+        "97"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "1. Osnovi obrazovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-06-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/31eb52cf-7f06-4c10-9fc2-9f73b6020464",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/31eb52cf-7f06-4c10-9fc2-9f73b6020464?lawActId=422564",
+    "pis_guid": "31eb52cf-7f06-4c10-9fc2-9f73b6020464",
+    "pis_id": 422564,
+    "verzija_guid": "3702B6A3-B858-4341-B02C-382BBCEDC593",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2011/44/1",
+    "glasnici_u_pis": [
+      "44/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0ed9b8aff632718c84452696a69e09c87998713b54f4f9004b84dab72f71aaed",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

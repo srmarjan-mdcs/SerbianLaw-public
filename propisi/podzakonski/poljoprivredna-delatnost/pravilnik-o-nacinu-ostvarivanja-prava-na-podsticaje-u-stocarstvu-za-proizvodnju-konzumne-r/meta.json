@@ -1,0 +1,81 @@
+{
+  "id": "pravilnik-o-nacinu-ostvarivanja-prava-na-podsticaje-u-stocarstvu-za-proizvodnju-konzumne-r",
+  "naziv": "Pravilnik o načinu ostvarivanja prava na podsticaje u stočarstvu za proizvodnju konzumne ribe",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-podsticajima-u-poljoprivredi-i-ruralnom-razvoju",
+      "clanovi": [
+        "20"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "7. Poljoprivreda i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "61/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-07-12"
+    },
+    {
+      "broj": "44/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-04-26"
+    },
+    {
+      "broj": "44/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-08"
+    },
+    {
+      "broj": "139/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-12-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "139/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b91dc760-caa4-44b7-bbfd-abcd83a6d658",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b91dc760-caa4-44b7-bbfd-abcd83a6d658?lawActId=434787",
+    "pis_guid": "b91dc760-caa4-44b7-bbfd-abcd83a6d658",
+    "pis_id": 434787,
+    "verzija_guid": "2DEDBF32-42D2-449B-98C0-91BEE1BEB67B",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2013/61/8",
+    "glasnici_u_pis": [
+      "61/2013",
+      "44/2014",
+      "44/2018",
+      "139/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4452e4ae9971b648f2d1eb310fadaa2d511468d9905268840d7e1304283dbda5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

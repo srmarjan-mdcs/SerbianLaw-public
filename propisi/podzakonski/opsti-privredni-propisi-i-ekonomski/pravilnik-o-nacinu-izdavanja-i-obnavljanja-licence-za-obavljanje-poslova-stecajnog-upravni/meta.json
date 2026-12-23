@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-nacinu-izdavanja-i-obnavljanja-licence-za-obavljanje-poslova-stecajnog-upravni",
+  "naziv": "Pravilnik o načinu izdavanja i obnavljanja licence za obavljanje poslova stečajnog upravnika",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar ekonomije i regionalnog razvoja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-stecaju",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "10. Stečaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "22/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-04-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "22/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/de2f3042-62ca-4fb6-aaa4-388ca62c334d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/de2f3042-62ca-4fb6-aaa4-388ca62c334d?lawActId=425357",
+    "pis_guid": "de2f3042-62ca-4fb6-aaa4-388ca62c334d",
+    "pis_id": 425357,
+    "verzija_guid": "E4F1E9B8-68BC-49C7-8DFE-8AABD8FD97DA",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/22/3",
+    "glasnici_u_pis": [
+      "22/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ed27fb3f524c18a7bd5def40656dd2c1aca41031643d499d8e1b9f0c294023fe",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

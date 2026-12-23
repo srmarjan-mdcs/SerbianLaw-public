@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-nacinu-pruzanja-ugostiteljskih-usluga-u-pokretnom-objektu-i-o-minimalnim-tehni",
+  "naziv": "Pravilnik o načinu pružanja ugostiteljskih usluga u pokretnom objektu i o minimalnim tehničkim, sanitarno-higijenskim i zdravstvenim uslovima koje mora da ispunjava pokretni objekat u kojem se pružaju ugostiteljske usluge",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar ekonomije i regionalnog razvoja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-turizmu",
+      "clanovi": [
+        "65"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "2. Turizam i ugostiteljstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-06-15"
+    },
+    {
+      "broj": "48/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-05-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/728fa007-7d4f-479c-9162-171117d7655c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/728fa007-7d4f-479c-9162-171117d7655c?lawActId=416698",
+    "pis_guid": "728fa007-7d4f-479c-9162-171117d7655c",
+    "pis_id": 416698,
+    "verzija_guid": "7FB13F5D-BEF6-4783-BA72-DE86234EEA97",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/41/5",
+    "glasnici_u_pis": [
+      "41/2010",
+      "48/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "56a9b67b2f03b43fce7d4c20c78530c384cf50a008cb6fd171fe42739f5e17c1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

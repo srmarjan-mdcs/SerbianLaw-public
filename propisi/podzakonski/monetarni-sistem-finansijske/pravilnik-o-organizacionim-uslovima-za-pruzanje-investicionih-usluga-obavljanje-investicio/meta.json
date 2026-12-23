@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-organizacionim-uslovima-za-pruzanje-investicionih-usluga-obavljanje-investicio",
+  "naziv": "Pravilnik o organizacionim uslovima za pružanje investicionih usluga, obavljanje investicionih aktivnosti i dodatnih usluga i upravljanje rizicima",
+  "vrsta": "pravilnik",
+  "donosilac": "Komisija za hartije od vrednosti",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-trzistu-kapitala",
+      "clanovi": [
+        "169",
+        "171",
+        "182",
+        "185",
+        "211",
+        "224",
+        "352"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "77/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-07-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "77/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6a504fe9-67e4-4111-97e9-dd89718f6d8c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6a504fe9-67e4-4111-97e9-dd89718f6d8c?lawActId=434210",
+    "pis_guid": "6a504fe9-67e4-4111-97e9-dd89718f6d8c",
+    "pis_id": 434210,
+    "verzija_guid": "7A50DE72-07AD-4D14-B230-B300FFCB6CBC",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2022/77/14",
+    "glasnici_u_pis": [
+      "77/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5b109d4ed8e7d0cb53e2e8972d7ebb9efdf8ad888de32a40c7840d7ffd2b6218",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

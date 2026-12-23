@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-uslovima-u-pogledu-objekata-opreme-i-strucno-osposobljenog-kadra-koje-mora-da",
+  "naziv": "Pravilnik o uslovima u pogledu objekata, opreme i stručno osposobljenog kadra koje mora da ispunjava pravno lice i preduzetnik koji se upisuje u Registar pružalaca usluga u oblasti zaštite zdravlja bilja, u zavisnosti od vrste usluga u oblasti zaštite zdravlja bilja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravlju-bilja",
+      "clanovi": [
+        "22"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-07-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "46/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a2a40a24-46f0-4abe-b2ff-f8edc2cd4cbc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a2a40a24-46f0-4abe-b2ff-f8edc2cd4cbc?lawActId=422862",
+    "pis_guid": "a2a40a24-46f0-4abe-b2ff-f8edc2cd4cbc",
+    "pis_id": 422862,
+    "verzija_guid": "A58A661B-F8AE-4FDB-9B66-276A0067E89A",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/46/6",
+    "glasnici_u_pis": [
+      "46/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "02becedd23b181913dd877a2ae355919c2cb812be854fca46e89a4fcbf01bf1a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "pravilnik-o-obrascu-arhivske-knjige",
+  "naziv": "Pravilnik o obrascu arhivske knjige",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar kulture i informisanja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-arhivskoj-gradji-i-arhivskoj-delatnosti",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "13. Biblioteke, muzeji i arhivi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "34/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-03-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "34/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/737d3708-f53a-48b0-aa9e-ff9619be41b5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/737d3708-f53a-48b0-aa9e-ff9619be41b5?lawActId=433763",
+    "pis_guid": "737d3708-f53a-48b0-aa9e-ff9619be41b5",
+    "pis_id": 433763,
+    "verzija_guid": "828E3D08-E38C-441B-9098-9C75C431F586",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2022/34/1",
+    "glasnici_u_pis": [
+      "34/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cb04feb0701f874df9d7ec3e57eaf61e31ea0d4d471c8e23ac89f7f775d317cd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

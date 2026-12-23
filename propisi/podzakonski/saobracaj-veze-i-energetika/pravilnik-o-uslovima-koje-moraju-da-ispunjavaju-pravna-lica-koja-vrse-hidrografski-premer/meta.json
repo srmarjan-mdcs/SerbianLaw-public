@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-pravna-lica-koja-vrse-hidrografski-premer",
+  "naziv": "Pravilnik o uslovima koje moraju da ispunjavaju pravna lica koja vrše hidrografski premer na unutrašnjim vodnim putevima, kao i snimanje objekata u rečnom koritu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-hidrografskoj-delatnosti",
+      "clanovi": [
+        "6"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "85/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-06-16"
+    },
+    {
+      "broj": "68/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-06-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "68/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0d19e068-98e8-4ac2-b574-c7c043563a89",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0d19e068-98e8-4ac2-b574-c7c043563a89?lawActId=434119",
+    "pis_guid": "0d19e068-98e8-4ac2-b574-c7c043563a89",
+    "pis_id": 434119,
+    "verzija_guid": "04A3680E-2325-4AEC-9E04-A282C41D00AA",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2020/85/2",
+    "glasnici_u_pis": [
+      "85/2020",
+      "68/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1b8c4aaead7f73dd4d762c5d57d5b5a3935d2ccf2ad919d876481d65a84d605d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

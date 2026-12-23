@@ -1,0 +1,82 @@
+{
+  "id": "pravilnik-o-minimalnim-luckim-tarifama",
+  "naziv": "Pravilnik o minimalnim lučkim tarifama",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Agencije za upravljanje lukama",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama",
+      "clanovi": [
+        "233"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Odluka o osnivanju Agencije za upravljanje lukama",
+      "pis_id": 416332,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "29/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-03-02"
+    },
+    {
+      "broj": "49/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-06-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e2a0d00e-4ca0-447a-8a73-f3fcc1511399",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e2a0d00e-4ca0-447a-8a73-f3fcc1511399?lawActId=438709",
+    "pis_guid": "e2a0d00e-4ca0-447a-8a73-f3fcc1511399",
+    "pis_id": 438709,
+    "verzija_guid": "ebe96340-f854-46fc-9323-2f01b3f50e62",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2022/29/1",
+    "glasnici_u_pis": [
+      "29/2022",
+      "49/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "51119af281d0d225e9d4aaccb46027e6469c2e33873688ccb6ac0d03c7b6322a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

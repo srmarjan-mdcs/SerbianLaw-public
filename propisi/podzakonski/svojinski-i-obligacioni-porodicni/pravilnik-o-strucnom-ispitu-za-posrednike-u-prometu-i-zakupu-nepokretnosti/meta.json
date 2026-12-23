@@ -1,0 +1,95 @@
+{
+  "id": "pravilnik-o-strucnom-ispitu-za-posrednike-u-prometu-i-zakupu-nepokretnosti",
+  "naziv": "Pravilnik o stručnom ispitu za posrednike u prometu i zakupu nepokretnosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar trgovine, turizma i telekomunikacija, uz prethodnu saglasnost ministra finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-posredovanju-u-prometu-i-zakupu-nepokretnosti",
+      "clanovi": [
+        "30"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "13. Promet nepokretnosti"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "75/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-07-21"
+    },
+    {
+      "broj": "39/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-04-24"
+    },
+    {
+      "broj": "70/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-09-21"
+    },
+    {
+      "broj": "98/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-07-10"
+    },
+    {
+      "broj": "135/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-12-06"
+    },
+    {
+      "broj": "70/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-08-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "70/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/371379c0-7656-43a4-bdbc-9e4a9998d7f7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/371379c0-7656-43a4-bdbc-9e4a9998d7f7?lawActId=438928",
+    "pis_guid": "371379c0-7656-43a4-bdbc-9e4a9998d7f7",
+    "pis_id": 438928,
+    "verzija_guid": "515d1a34-7079-4560-a096-bfdcc97f3b42",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2014/75/2",
+    "glasnici_u_pis": [
+      "75/2014",
+      "39/2017",
+      "70/2018",
+      "98/2020",
+      "135/2022",
+      "70/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f20c74e9950c65bba89c7f8fe29e2c793502a26646041d6c69408641823b2855",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

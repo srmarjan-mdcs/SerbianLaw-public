@@ -1,0 +1,802 @@
+{
+ "akt": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu",
+ "verzija": "124/2012",
+ "uvod": [
+  "Na osnovu člana 181. tačka 11) Zakona o državnom premeru i katastru („Službeni glasnik RS”, br. 72/09 i 18/10),",
+  "Direktor Republičkog geodetskog zavoda donosi",
+  "PRAVILNIK",
+  "o geodetsko-katastarskom informacionom sistemu",
+  "\"Službeni glasnik RS\", broj 124 od 29. decembra 2012."
+ ],
+ "sluzbeni_glasnik": [
+  "124/2012"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se sadržaj, formiranje i održavanje geodetsko-katastarskog informacionog sistema (u daljem tekstu: GKIS).",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-2/st-1/t-1",
+       "tekst": "1) „administrator baze podataka” je lice koje se stara o funkcionisanju, održavanju i zaštiti baze podataka;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-2/st-1/t-2",
+       "tekst": "2) „baza podataka (database)” je organizovana kolekcija logički povezanih podataka;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-2/st-1/t-3",
+       "tekst": "3) „bezbednost” je način na koji je sistem zaštićen od neovlašćenog pristupa ili gubitka podataka, kao i mogućnosti zlonamernih napada;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-2/st-1/t-4",
+       "tekst": "4) „geografski informacioni sistem (GIS)” je računarski sistem namenjen za prikupljanje (integraciju), obradu, upravljanje, analizu, prikaz i održavanje prostorno orijentisanih podataka;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-2/st-1/t-5",
+       "tekst": "5) „GKIS” je mrežno orijentisan modularni sistem koji omogućava kontinuirano prikupljanje, čuvanje, povezivanje, praćenje, obradu, održavanje, prezentaciju, razmenu i distribuciju podataka iz podsistema osnovnih geodetskih radova, katastra nepokretnosti, adresnog registra, registra prostornih jedinica, registra geografskih imena, katastra vodova i topografsko-kartografskih podataka, kao i drugih podataka iz delokruga Republičkog geodetskog zavoda (u daljem tekstu: Zavod);"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-2/st-1/t-6",
+       "tekst": "6) „geopodaci” su podaci sa direktnom ili indirektnom vezom sa određenom lokacijom ili geografskom oblasti;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-2/st-1/t-7",
+       "tekst": "7) „DBMS (Database Management Sustem)” je softverska aplikacija koja se koristi za kreiranje, skladištenje, održavanje i izvoz podataka iz baze podataka;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-2/st-1/t-8",
+       "tekst": "8) „digitalni topografski ključ” je skup podataka i pravila o prikazu topografskih znakova-grafičkih simbola za pojave i objekte sadržane u bazi podataka, u formi kataloga u digitalnom obliku;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-2/st-1/t-9",
+       "tekst": "9) „format rasterskog fajla” je način zapisa digitalne rasterske slike;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-2/st-1/t-10",
+       "tekst": "10) „FTP (File Transfer Protocol)” je protokol za prenos datoteka podataka između dva računara na mreži;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-2/st-1/t-11",
+       "tekst": "11) „IKT” su informaciono-komunikacione tehnologije koje obezbeđuju pristup informacijama putem telekomunikacija, a obuhvataju mreže, bežične mreže, hardver, softver, internet i druge komunikacione medije;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-2/st-1/t-12",
+       "tekst": "12) „interoperabilnost” je sposobnost informaciono-komunikacionih sistema i poslovnih procesa da podrže protok podataka i omoguće razmenu informacija i znanja;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-2/st-1/t-13",
+       "tekst": "13) „klasa” je skup objekata koji imaju iste atribute, operacije, metode, relacije i semantiku;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-2/st-1/t-14",
+       "tekst": "14) „metapodaci” su skup podataka koji opisuju, objašnjavaju, lociraju ili na drugi način čine lakšim pretraživanje, korišćenje ili upravljanje nekim izvorom informacija;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-2/st-1/t-15",
+       "tekst": "15) „proširivost ili skalabilnost” je mogućnost izmena konfiguracionih komponenti sistema radi prilagođavanja željenim proširenjima;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-2/st-1/t-16",
+       "tekst": "16) „servisi prostornih podataka” su operacije koje se mogu obaviti pozivanjem računarske aplikacije na prostornim podacima koji su sadržani u skupovima prostornih podataka ili na povezanim metapodacima;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-2/st-1/t-17",
+       "tekst": "17) „skup prostornih podataka” je kolekcija prostornih podataka koji su međusobno povezani;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-2/st-1/t-18",
+       "tekst": "18) „standard” je javno dostupan dokument, utvrđen konsenzusom i donet od priznatog tela, u kojem se za opštu i višekratnu upotrebu utvrđuju pravila, zahtevi, karakteristike, uputstva, preporuke ili smernice za aktivnosti ili njihove rezultate, radi postizanja optimalnog nivoa uređenosti u određenoj oblasti u odnosu na postojeće ili moguće probleme;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-2/st-1/t-19",
+       "tekst": "19) „Web portal” je softverska aplikacija koja je dostupna putem interneta i kojom se vrši razmena informacija između različitih softverskih sistema."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "II. SADRŽINA I FORMIRANJE GKIS-a",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "GKIS se organizuje i realizuje preko odgovarajućih podsistema, odnosno baza podataka, aplikacija i servisa, na savremenoj informaciono-komunikacionoj infrastrukturi.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-3/st-1"
+    },
+    {
+     "tekst": "Baze podataka, aplikacije, servisi i tehnička infrastruktura u okviru GKIS-a, projektuju se, realizuju i održavaju po domaćim i međunarodnim standardima iz domena geoinformacija i informaciono- komunikacionih tehnologija.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-3/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "II. SADRŽINA I FORMIRANJE GKIS-a",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U skladu sa odredbom člana 157. Zakona o državnom premeru i katastru („Službeni glasnik RS”, br. 72/09 i 18/10 – u daljem tekstu: Zakon) GKIS se sastoji od podsistema koji sadrže podatke i servise podataka:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-4/st-1/t-1",
+       "tekst": "1) osnovnih geodetskih radova;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-4/st-1/t-2",
+       "tekst": "2) katastra nepokretnosti;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-4/st-1/t-3",
+       "tekst": "3) adresnog registra;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-4/st-1/t-4",
+       "tekst": "4) registra prostornih jedinica;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-4/st-1/t-5",
+       "tekst": "5) registra geografskih imena;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-4/st-1/t-6",
+       "tekst": "6) katastra vodova;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-4/st-1/t-7",
+       "tekst": "7) topografsko-kartografskih podataka;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-4/st-1/t-8",
+       "tekst": "8) drugih podataka u skladu sa Zakonom."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "II. SADRŽINA I FORMIRANJE GKIS-a",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "GKIS omogućava i obezbeđuje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-5/st-1/t-1",
+       "tekst": "1) efikasno obavljanje poslovnih procesa i aktivnosti u okviru delatnosti Zavoda;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-5/st-1/t-2",
+       "tekst": "2) zadovoljavanje potreba korisnika geodetsko-kartografskih i drugih podataka iz nadležnosti Zavoda;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-5/st-1/t-3",
+       "tekst": "3) automatizaciju procesa prikupljanja, obrade, analize i prezentovanja informacija;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-5/st-1/t-4",
+       "tekst": "4) sigurnost, pouzdanost i integritet podataka;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-5/st-1/t-5",
+       "tekst": "5) brži i lakši pristup informacijama i dokumentima;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-5/st-1/t-6",
+       "tekst": "6) racionalno i celovito upravljanje podacima i dokumentacijom;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-5/st-1/t-7",
+       "tekst": "7) deljenje informatičkih resursa i kooperativni rad zaposlenih;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-5/st-1/t-8",
+       "tekst": "8) integraciju poslovnih procesa sa sistemima za organizaciju i upravljanje;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-5/st-1/t-9",
+       "tekst": "9) zaštitu podataka i dokumentacije."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "II. SADRŽINA I FORMIRANJE GKIS-a",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "GKIS koristi standardizovanu mrežnu i tehničku infrastrukturu, računarski hardver odgovarajućeg kvaliteta, operativne sisteme, uslužne i korisničke aplikacije i servise.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-6/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "II. SADRŽINA I FORMIRANJE GKIS-a",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U postupku formiranja GKIS-a primenjuju se međunarodni standardi i norme iz oblasti informacione tehnologije i geoinformacija, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-7/st-1/t-1",
+       "tekst": "1) za informacione tehnologije – standardi ISO/IEC JTC 1 (Information Technology Standards) Zajedničkog tehničkog komiteta 1;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-7/st-1/t-2",
+       "tekst": "2) za Web tehnologiju – preporuke i specifikacije razvijene od strane World Wide Web Consortium (W3C);"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-7/st-1/t-3",
+       "tekst": "3) za metapodatke, prostorne podatke i servise – standardi usvojeni od strane ISO (International Organisation for Standardisation), odnosno Tehničkog komiteta 211 (ISO/TC 211 Geographic Information/Geomatics), OGC (Open Geospatial Consortium) i INSPIRE (Infrastructure for Spatial Information in the European Community)."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "II. SADRŽINA I FORMIRANJE GKIS-a",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "GKIS obezbeđuje prikupljanje, upravljanje i korišćenje podataka podsistema iz člana 4. ovog pravilnika, na sledećim principima:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-8/st-1/t-1",
+       "tekst": "1) vođenje podataka na jednom referentnom mestu i omogućavanje pristupa i razmene podataka na različitim nivoima u okviru Zavoda;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-8/st-1/t-2",
+       "tekst": "2) vođenje metapodataka kao informacija o podacima i servisima koje opisuju podatke i servise podataka i omogućavaju njihovo pronalaženje;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-8/st-1/t-3",
+       "tekst": "3) omogućavanje korisnicima izvan Zavoda pristup podacima i prijem zahteva preko Web servisa;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-8/st-1/t-4",
+       "tekst": "4) izdavanja dokumenata u elektronskom ili drugom obliku;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-8/st-1/t-5",
+       "tekst": "5) obezbeđenja usluga elektronskog poslovnog prometa za korišćenje podataka i servisa koji zahtevaju novčanu naknadu;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-8/st-1/t-6",
+       "tekst": "6) obezbeđivanje mera zaštite informacionog sistema u svim fazama funkcionisanja."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-8/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "II. SADRŽINA I FORMIRANJE GKIS-a",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "GKIS se formira na bazi Web tehnologije kao modularan, fleksibilan, interoperabilan i bezbedan sistem u kojem se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-9/st-1/t-1",
+       "tekst": "1) centralna baza podataka nalazi u sedištu Zavoda;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-9/st-1/t-2",
+       "tekst": "2) DBMS sistemom podržava objektno-relacioni model podataka za skladištenje geometrije, rad sa jednostavnim i kompleksnim tipovima prostornih podataka, prostorno indeksiranje i prostorni referentni sistem;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-9/st-1/t-3",
+       "tekst": "3) replika centralne baze podataka GKIS-a koristi za distribuciju podataka spoljašnjim korisnicima putem Web portala;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-9/st-1/t-4",
+       "tekst": "4) pristup podacima u DBMS sistemu omogućava isključivo kroz aplikacije i koji je zaštićen sistemom lozinki (osim za administratore i druge korisnike sa posebnim ovlašćenjima);"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-9/st-1/t-5",
+       "tekst": "5) kompletna arhitektura servisno orijentiše (SOA-Service-Oriented Architecture);"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-9/st-1/t-6",
+       "tekst": "6) razdvaja upravljanje podacima, aplikaciona logika i korisničko okruženje (troslojnost);"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-9/st-1/t-7",
+       "tekst": "7) nalaze moduli za pisarnicu, upravljanje dokumentacijom (Document Management System), upravljanje radnim procesima (tokovima rada), elektronsko plaćanje podataka i Web pristup podacima i servisima za spoljne korisnike (Web portal);"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-9/st-1/t-8",
+       "tekst": "8) obezbeđuje pravljenje sigurnosne kopije (Backup), uravnoteženje opterećenja (Load balancing) i redundantnost sistema (Redundant system);"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-9/st-1/t-9",
+       "tekst": "9) obezbeđuje sistem:"
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-9/st-1"
+    },
+    {
+     "tekst": "– administracijom korisnika;",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-9/st-2"
+    },
+    {
+     "tekst": "– HTTPS protokolom (Hypertext Transfer Protocol Secure);",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-9/st-3"
+    },
+    {
+     "tekst": "– virtuelnom privatnom mrežom (VPN-Virtual Private Network);",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-9/st-4"
+    },
+    {
+     "tekst": "– zaštitnim zidom (Firewall);",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-9/st-5"
+    },
+    {
+     "tekst": "– zaštitom od virusa, zlonamernog koda i neovlašćenog upada u sistem;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-9/st-6/t-1",
+       "tekst": "10) omogućava uklapanje u koncept e-uprave."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-9/st-6"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "II. SADRŽINA I FORMIRANJE GKIS-a",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Infrastruktura GKIS-a obuhvata:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-10/st-1/t-1",
+       "tekst": "1) prenosive računare, mrežne radne stanice, periferne uređaje (štampače, skenere i dr.), servere, sisteme za pravljenje sigurnosne kopije, eksterne diskove i drugu hardversku opremu;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-10/st-1/t-2",
+       "tekst": "2) aktivnu mrežnu opremu (svičevi, ruteri, modemi i dr.);"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-10/st-1/t-3",
+       "tekst": "3) komunikacione veze za pristup serverima, mreži i internetu;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-10/st-1/t-4",
+       "tekst": "4) sistemske upravljačke i kontrolne servise za elektronsku poštu, korišćenje softvera, interneta, intraneta i podršku korisnicima;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-10/st-1/t-5",
+       "tekst": "5) distribuiranu računarsku i komunikacionu mrežu (WAN) i lokalnu računarsku mrežu (LAN)."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "II. SADRŽINA I FORMIRANJE GKIS-a",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sadržaj baze podataka GKIS-a definisan je u okviru svakog podsistema zasebno, u skladu sa podzakonskim aktom kojim se uređuje oblast podsistema.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-11/st-1"
+    },
+    {
+     "tekst": "Struktura i sadržaj baze podataka iz stava 1. ovog člana definiše se na osnovu specifikacije podataka za INSPIRE teme obuhvaćene GKIS-om, radi obezbeđivanja i efikasne razmene podataka u okviru Nacionalne infrastrukture geoprostornih podataka (NIGP).",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-11/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "II. SADRŽINA I FORMIRANJE GKIS-a",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Geometrija objekata baze podataka GKIS-a definisana je geometrijskim elementima primenom standarda ISO19107 Geografske informacije – Prostorna šema.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-12/st-1"
+    },
+    {
+     "tekst": "Pravila kreiranja geometrijskih i topoloških relacija između objekata propisana su modelom podataka.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-12/st-2"
+    },
+    {
+     "tekst": "Proverom ispunjenosti pravila iz stava 2. ovog člana utvrđuje se topološka, geometrijska i tematska konzistentnost sadržaja baze podataka GKIS-a.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-12/st-3"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "II. SADRŽINA I FORMIRANJE GKIS-a",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kartografski prikaz sadržaja baze podataka GKIS-a realizuje se u skladu sa podzakonskim aktima koji uređuju sadržaj baze podataka svakog podsistema GKIS-a.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "II. SADRŽINA I FORMIRANJE GKIS-a",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prostorni referentni sistem uređen je u skladu sa podzakonskim aktom kojim se uređuje oblast osnovnih geodetskih radova.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-14/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "II. SADRŽINA I FORMIRANJE GKIS-a",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Metapodaci za skupove prostornih podataka i servise opisuju skupove prostornih podataka i servise prostornih podataka i omogućavaju njihovo pronalaženje, procenu kvaliteta i korišćenje.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-15/st-1"
+    },
+    {
+     "tekst": "Za metapodatke iz stava 1. ovog člana primenjuju se standardi ISO 19115 Geographic information-Metadata (tekstualna specifikacija) i ISO 19139 Geographic Information-Metadata-XML Schema Implementation (šema).",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-15/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. MODEL PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Model podataka opisuje se jezikom za modelovanje UML (UML-Unified Modelling Language) primenom standarda ISO/TS 19103 Geografske informacije – Jezik konceptualne šeme, koji sadrži pravila i smernice za upotrebu jezika konceptualne šeme u okviru ISO 19000 serije standarda.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-16/st-1"
+    },
+    {
+     "tekst": "Modelom podataka definišu se klase, njihov prostorni prikaz (tačke, linije ili poligoni), njihovi atributi, pravila i relacije i istorija podataka tako da je omogućen efikasan pristup podacima, kao i odgovarajuće operacije nad podacima.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-16/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. FORMATI ZA RAZMENU PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Razmena podataka u okviru GKIS-a vrši se u sledećim formatima:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-17/st-1/t-1",
+       "tekst": "1) tekstualni podaci:"
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-17/st-1"
+    },
+    {
+     "tekst": "– ASCII (American Standard Code for Information Interchange);",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-17/st-2"
+    },
+    {
+     "tekst": "– CSV (Comma-Separated Values);",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-17/st-3/t-1",
+       "tekst": "2) vektorski podaci:"
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-17/st-3"
+    },
+    {
+     "tekst": "– XML (Extensible Markup Language);",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-17/st-4"
+    },
+    {
+     "tekst": "– GML (Geography Markup Language);",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-17/st-5"
+    },
+    {
+     "tekst": "– KML (Keyhole Markup Language);",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-17/st-6"
+    },
+    {
+     "tekst": "– ESRI Sharefile;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-17/st-7/t-1",
+       "tekst": "3) rasterski podaci:"
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-17/st-7"
+    },
+    {
+     "tekst": "– TIFF (Tagged Image File Format);",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-17/st-8"
+    },
+    {
+     "tekst": "– TIFF sa TFW-om (Tiff World File);",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-17/st-9"
+    },
+    {
+     "tekst": "– GeoTIFF (Geo Tagged Image File Format);",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-17/st-10/t-1",
+       "tekst": "4) metapodaci:"
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-17/st-10"
+    },
+    {
+     "tekst": "– XML (Extensible Markup Language);",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-17/st-11/t-1",
+       "tekst": "5) podaci laserskog skeniranja:"
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-17/st-11"
+    },
+    {
+     "tekst": "– LAS (Laser File Format).",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-17/st-12"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. DISTRIBUCIJA PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Distribucija podataka u okviru GKIS-a obavlja se preko:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-18/st-1/t-1",
+       "tekst": "1) analognih formi (papir, film i dr.);"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-18/st-1/t-2",
+       "tekst": "2) optičkih elektronskih medija (CD-ROM i DVD);"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-18/st-1/t-3",
+       "tekst": "3) FTP protokola za prenos datoteka;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-18/st-1/t-4",
+       "tekst": "4) Web servisa, i to:"
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-18/st-1"
+    },
+    {
+     "tekst": "– WMS (Web Map Service)-Web protokola za obezbeđivanje georeferenciranih rasterskih slika na internetu nezavisno od platforme;",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-18/st-2"
+    },
+    {
+     "tekst": "– WFS (Web Feature Service)-Web protokola za obezbeđivanje geografskih objekata i njihovih atributa na internetu, nezavisno od platforme;",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-18/st-3"
+    },
+    {
+     "tekst": "– WCS (Web Coverage Service)-Web protokola za obezbeđivanje geoprostornih informacija koje predstavljaju pojave čije su veličine prostorno promenljive kategorije, nezavisno od platforme,",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-18/st-4"
+    },
+    {
+     "tekst": "– CSW (Catalogue Service)-Web protokola sa definisanim okruženjem za otkrivanje, pretraživanje i postavljanje upita u vezi sa prostornim servisom, podacima i metapodacima, nezavisno od platforme;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-18/st-5/t-1",
+       "tekst": "5) drugih standardnih protokola."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-18/st-5"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. ADMINISTRACIJA I BEZBEDNOST",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Administracija i ostvarivanje bezbednosti GKIS-a vrše se u skladu sa sledećim nacionalnim i međunarodnim standardima:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-19/st-1/t-1",
+       "tekst": "1) SRPS ISO/IEC 27002:2010 koji uspostavlja smernice i opšte principe za otpočinjanje, implementaciju, održavanje i poboljšavanje upravljanja sigurnošću informacija;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-19/st-1/t-2",
+       "tekst": "2) SRPS ISO/IEC 27001:2011 koji specificira zahteve za uspostavljanje, implementaciju, primenu, praćenje, preispitivanje, održavanje i poboljšavanje dokumentovanog sistema menadžmenta bezbednošću informacija (ISMS-Information Security Management System);"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-19/st-1/t-3",
+       "tekst": "3) ISO standardima koje je objavio Zajednički tehnički komitet 1, Podgrupa 27, Primena tehnika sigurnosti u informacionoj tehnologiji (ISO/IEC JTC 1 SC 27 – IT SECURITY TECHNIQUES), odnosno standardima serije ISO/IEC 27000 koji daju smernice za izradu i implementaciju bezbednosnih informacionih procedura."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-19/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. KONTROLA I UPRAVLJANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sprovođenje hardverske, sistemske i komunikacione podrške GKIS-u, internet i intranet prezentacija Zavoda, kao i FTP servis vršiće se u skladu sa internom instrukcijom.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-20/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "VIII. ZAVRŠNA ODREDBA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-21/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-katastarskom-informacionom-sistemu/cl-21"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "21",
+   "tekst": [
+    "01 broj 95-180/12",
+    "U Beogradu, 3. decembra 2012. godine",
+    "Direktor,",
+    "Zoran Krejović, s.r."
+   ]
+  }
+ ]
+}

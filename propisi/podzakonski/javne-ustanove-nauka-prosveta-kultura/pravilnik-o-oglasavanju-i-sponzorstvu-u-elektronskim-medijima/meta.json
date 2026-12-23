@@ -1,0 +1,63 @@
+{
+  "id": "pravilnik-o-oglasavanju-i-sponzorstvu-u-elektronskim-medijima",
+  "naziv": "Pravilnik o oglašavanju i sponzorstvu u elektronskim medijima",
+  "vrsta": "pravilnik",
+  "donosilac": "Savet Regulatornog tela za elektronske medije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-oglasavanju",
+      "clanovi": [
+        "28",
+        "30",
+        "31",
+        "34",
+        "65"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "9. Informisanje i oglašavanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/19d44de4-d421-437b-83b0-962fe4f3705a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/19d44de4-d421-437b-83b0-962fe4f3705a?lawActId=419311",
+    "pis_guid": "19d44de4-d421-437b-83b0-962fe4f3705a",
+    "pis_id": 419311,
+    "verzija_guid": "EECB30FD-8637-42ED-9749-E1A99F4F3F40",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2016/101/1",
+    "glasnici_u_pis": [
+      "101/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0ff9c3c1af73e29369b1ddfc8dee114edff5b477d6981f22db3626cd24fd5d6f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

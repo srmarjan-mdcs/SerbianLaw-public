@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-brodskim-svetiljkama-i-sredstvima-za-davanje-optickih-i-zvucnih-signala-na-bro",
+  "naziv": "Pravilnik o brodskim svetiljkama i sredstvima za davanje optičkih i zvučnih signala na brodovima Jugoslovenske trgovačke mornarice",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 6 stav 2 i člana 12 Zakona o tehničkim merama („Službeni list SFRJ“, br 12/65), savezni sekretar za saobraćaj i veze propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/1966",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1966-12-28"
+    },
+    {
+      "broj": "7/1967",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1967-02-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/1967",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f4a9c3b6-3dba-42ca-8e0b-2f04eb225048",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f4a9c3b6-3dba-42ca-8e0b-2f04eb225048?lawActId=416383",
+    "pis_guid": "f4a9c3b6-3dba-42ca-8e0b-2f04eb225048",
+    "pis_id": 416383,
+    "verzija_guid": "317D10A1-0905-46D0-809E-E062B3E03F34",
+    "eli": "/eli/rep/slsfrj/ministarstva/pravilnik/1966/51/3",
+    "glasnici_u_pis": [
+      "51/1966",
+      "7/1967"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "73cc922d29c3886082bbb9f6a5be6bdab68fbd909466c51c34f3baab93a255b0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

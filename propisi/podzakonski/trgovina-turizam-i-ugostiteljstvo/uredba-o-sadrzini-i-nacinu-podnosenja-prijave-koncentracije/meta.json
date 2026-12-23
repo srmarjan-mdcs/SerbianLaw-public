@@ -1,0 +1,68 @@
+{
+  "id": "uredba-o-sadrzini-i-nacinu-podnosenja-prijave-koncentracije",
+  "naziv": "Uredba o sadržini i načinu podnošenja prijave koncentracije",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-konkurencije",
+      "clanovi": [
+        "63"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "3. Zaštita konkurencije i kontrola državne pomoći"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-01-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/29d6e0f1-1a28-425c-90fa-c562397fbefa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/29d6e0f1-1a28-425c-90fa-c562397fbefa?lawActId=423104",
+    "pis_guid": "29d6e0f1-1a28-425c-90fa-c562397fbefa",
+    "pis_id": 423104,
+    "verzija_guid": "EB3875A1-2C76-4B04-8D34-AA83DDFF29BC",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2016/5/1",
+    "glasnici_u_pis": [
+      "5/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8d5cf011eed94338a4e7ea39844efe74c8c354e78631d72f731e6cb75742e490",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,2898 @@
+{
+ "akt": "pravilnik-za-osnovne-geodetske-radove",
+ "verzija": "80/2018",
+ "uvod": [
+  "Na osnovu člana 181. tačka 5) Zakona o državnom premeru i katastru („Službeni glasnik RS”, br. 72/09 i 18/10),",
+  "Direktor Republičkog geodetskog zavoda donosi",
+  "PRAVILNIK",
+  "za osnovne geodetske radove",
+  "\"Službeni glasnik RS\", br. 19 od 13. marta 2012, 80 od 24. oktobra 2018."
+ ],
+ "sluzbeni_glasnik": [
+  "19/2012",
+  "80/2018"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom uređuju se osnovni geodetski radovi, odnosno svi radovi koji se odnose na definisanje, realizaciju i održavanje državnog referentnog sistema na globalnom i lokalnom nivou, u skladu sa Zakonom o državnom premeru i katastru („Službeni glasnik RS”, br. 72/09, 18/10, 65/13, 15/15 – US, 96/15, 47/17 – autentično tumačenje, 113/17 – dr. zakon, 27/18 – dr. zakon i 41/18 – dr. zakon – u daljem tekstu: Zakon).",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedine skraćenice upotrebljene u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-2/st-1/t-1",
+       "tekst": "1) UTM (Universal Transverse Mercator Projection) – Univerzalna transverzalna Merkatorova projekcija;"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-2/st-1/t-2",
+       "tekst": "2) ETRS89 (European Terrestrial Reference System 1989) – Evropski terestrički referentni sistem 1989;"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-2/st-1/t-3",
+       "tekst": "3) SRB_ETRS89 – oznaka Srpskog prostornog referentnog sistema;"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-2/st-1/t-4",
+       "tekst": "4) STRS00 – oznaka Srpskog prostornog referentnog sistema;"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-2/st-1/t-5",
+       "tekst": "5) ETRF2000 – referentni okvir za realizaciju Srpskog prostornog referentnog sistema;"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-2/st-1/t-6",
+       "tekst": "6) GNSS – globalni navigacioni satelitski sistem;"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-2/st-1/t-7",
+       "tekst": "7) IGS (International GNSS Service) – međunarodni GNSS servis;"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-2/st-1/t-8",
+       "tekst": "8) EPN (EUREF Permanent Network) – Evropska mreža permanentnih stanica;"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-2/st-1/t-9",
+       "tekst": "9) GRS80 (Geodetic Reference System 1980) – Geodetski referentni sistem epoha 1980;"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-2/st-1/t-10",
+       "tekst": "10) EUREF (European Reference Frame) – Evropski referentni okvir;"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-2/st-1/t-11",
+       "tekst": "11) SREF – Prostorna referentna mreža Republike Srbije;"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-2/st-1/t-12",
+       "tekst": "12) AGROS (Aktivna geodetska referentna osnova Srbije) – nacionalna referentna mreža permanentnih GNSS stanica;"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-2/st-1/t-13",
+       "tekst": "13) EUREF-SRBIJA – Osnovna prostorna referentna mreža Republike Srbije;"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-2/st-1/t-14",
+       "tekst": "14) SRB_VRS12 – oznaka Srpskog visinskog referentnog sistema;"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-2/st-1/t-15",
+       "tekst": "15) NVT2 – nivelman visoke tačnosti 2."
+      }
+     ],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Državni referentni sistem predstavlja koordinatni sistem čiji je geometrijski i fizički odnos prema zemljinom telu određen parametrima geodetskog datuma.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-3/st-1"
+    },
+    {
+     "tekst": "U državnom referentnom sistemu vrši se pozicioniranje, određivanje spoljašnjeg gravitacionog polja i geodinamička istraživanja za potrebe državnog premera, formiranja informacionih sistema o prostoru, izvođenja inženjersko-tehničkih radova, kao i u naučne svrhe.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-3/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U okviru državnog referentnog sistema definišu se sledeći referentni sistemi:",
+     "tacke": [
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-4/st-1/t-1",
+       "tekst": "1) prostorni referentni sistem (trodimenzionalni);"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-4/st-1/t-2",
+       "tekst": "2) referentni sistem u ravni projekcije (dvodimenzionalni);"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-4/st-1/t-3",
+       "tekst": "3) visinski referentni sistem (jednodimenzionalni);"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-4/st-1/t-4",
+       "tekst": "4) gravimetrijski referentni sistem;"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-4/st-1/t-5",
+       "tekst": "5) astronomski referentni sistem."
+      }
+     ],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radove iz člana 1. ovog pravilnika obavlja osnovna unutrašnja jedinica Republičkog geodetskog zavoda (u daljem tekstu: Zavod) za geodetske radove.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-5/st-1"
+    },
+    {
+     "tekst": "Realizaciju i održavanje državnog referentnog sistema na lokalnom nivou mogu vršiti i unutrašnje jedinice Zavoda izvan sedišta.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-5/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radovi iz člana 1. ovog pravilnika izvode se na osnovu tehničke dokumentacije.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-6/st-1"
+    },
+    {
+     "tekst": "Tehnička dokumentacija iz stava 1. ovog člana izrađuje se u skladu sa podzakonskim aktom kojim se uređuje izrada tehničke dokumentacije za izvođenje geodetskih radova.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-6/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prilozi od 1 do 5 odštampani su uz ovaj pravilnik i čine njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prostorni referentni sistem za Republiku Srbiju jeste terestrički trodimenzionalni koordinatni sistem koji se po definiciji koordinatnog početka, orijentaciji koordinatnih osa, razmeri, jedinici dužine i vremenskoj evoluciji, podudara sa Evropskim terestričkim referentnim sistemom – ETRS 89.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-8/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Oznaka za prostorni referentni sistem za Republiku Srbiju, koji se naziva Srpski prostorni referentni sistem, je SRB_ETRS89.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Položaji tačaka i objekata u prostornom referentnom sistemu izražavaju se u trodimenzionalnim, pravouglim, pravolinijskim koordinatama X, Y, Z.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Položaji tačaka i objekata u prostornom referentnom sistemu mogu se izražavati i trodimenzionalnim, pravouglim, krivolinijskim koordinatama, odnosno geodetskom širinom (B), dužinom (L) i visinom (h).",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-11/st-1"
+    },
+    {
+     "tekst": "U slučaju iz stava 1. ovog člana, koordinate se odnose na dvoosni obrtni elipsoid geodetskog referentnog sistema GRS80.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-11/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prostorni referentni sistem materijalizuje se prostornim referentnim okvirom Republike Srbije, odnosno skupom materijalizovanih geodetskih tačaka sa pridruženim trodimenzionalnim, pravolinijskim ili krivolinijskim koordinatama koje se odnose na određenu vremensku epohu.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-12/st-1"
+    },
+    {
+     "tekst": "Vremenska epoha realizacije prostornog referentnog sistema Republike Srbije je 2010,632 godina.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-12/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prostorni referentni okvir materijalizuje se stabilizacijom geodetskih tačaka i određivanjem njihovih koordinata na osnovu geodetskih merenja, odnosno uspostavljanjem državnih referentnih mreža:",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-13/st-1"
+    },
+    {
+     "tekst": "– osnovnom prostornom referentnom mrežom – EUREF – SRBIJA;",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-13/st-2"
+    },
+    {
+     "tekst": "– nacionalnom referentnom mrežom permanentnih GNSS stanica – AGROS;",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-13/st-3"
+    },
+    {
+     "tekst": "– prostornom referentnom mrežom – SREF;",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-13/st-4"
+    },
+    {
+     "tekst": "– prostornim lokalnim referentnim mrežama.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-13/st-5"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "1.1. Osnovna prostorna referentna mreža Republike Srbije",
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Osnovnu prostornu referentnu mrežu čini skup od 12 trajno stabilizovanih i pristupačnih geodetskih tačaka, ravnomerno raspoređenih po celoj teritoriji Republike Srbije na prosečnom međusobnom rastojanju od 100 km.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-14/st-1"
+    },
+    {
+     "tekst": "Najniža tačnost relativnog horizontalnog položaja tačaka osnovne prostorne referentne mreže mora biti 5 mm +1 ppm.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-14/st-2"
+    },
+    {
+     "tekst": "Najniža tačnost relativnog vertikalnog položaja tačaka osnovne prostorne referentne mreže mora biti 10 mm +1 ppm.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-14/st-3"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Merenja u osnovnoj prostornoj referentnoj mreži Republike Srbije izvode se mernim instrumentima i metodama satelitske geodezije.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-16/st-1"
+    },
+    {
+     "tekst": "Merenja se izvode etaloniranim instrumentima i priborom. Atest ne može biti stariji od dve godine računato do trenutka kada su merenja završena.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-16/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Merenja, obrada rezultata merenja, matematičko modeliranje, obezbeđenje i kontrola kvaliteta vrše se i dokumentuju na način koji dokazuje da je postignuta tačnost iz člana 14. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-17/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Merenja i obrada podataka merenja u osnovnoj prostornoj referentnoj mreži izvode se svakih pet godina u cilju osiguranja integriteta i praćenja vremenske evolucije prostornog koordinatnog referentnog sistema.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-18/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "1.2. Nacionalna referentna mreža permanentnih GNSS stanica – AGROS",
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nacionalna referentna mreža permanentnih GNSS stanica – AGROS je sistem permanentnih stanica na teritoriji Republike Srbije koji se koristi za potrebe izvođenja geodetskih radova u nadležnosti Zavoda, koga čine permanentne stanice, kontrolni centar i rezervni centar.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-19/st-1"
+    },
+    {
+     "tekst": "Mrežu permanentnih GNSS stanica mogu uspostavljati i geodetske organizacije koje poseduju odgovarajuću licencu za rad u skladu sa Zakonom.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-19/st-2"
+    },
+    {
+     "tekst": "Mreže permanentnih GNSS stanica koje su uspostavljene od strane geodetskih organizacija mogu se koristiti za potrebe izvođenja radova iz delokruga Zavoda, samo ukoliko su uspostavljene u skladu sa tehničkim normativima propisanim podzakonskim aktom kojim se uređuje oblast uspostavljanja mreža GNSS permanentnih stanica.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-19/st-3"
+    },
+    {
+     "tekst": "Permanentne stanice raspoređuju se po teritoriji Republike Srbije na prosečnom međusobnom rastojanju od 70 km.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-19/st-4"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "AGROS se realizuje kroz tri osnovna servisa, i to:",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-20/st-1"
+    },
+    {
+     "tekst": "Br.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-20/st-2"
+    },
+    {
+     "tekst": "Servis",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-20/st-3"
+    },
+    {
+     "tekst": "Tačnost (m)",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-20/st-4"
+    },
+    {
+     "tekst": "Opis",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-20/st-5"
+    },
+    {
+     "tekst": "1.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-20/st-6"
+    },
+    {
+     "tekst": "AGROS RTK",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-20/st-7"
+    },
+    {
+     "tekst": "0,02-0,03",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-20/st-8"
+    },
+    {
+     "tekst": "pozicioniranje primenom kinematičke metode",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-20/st-9"
+    },
+    {
+     "tekst": "2.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-20/st-10"
+    },
+    {
+     "tekst": "AGROS DGPS",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-20/st-11"
+    },
+    {
+     "tekst": "0,5-3,0",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-20/st-12"
+    },
+    {
+     "tekst": "pozicioniranje primenom diferencijalne metode",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-20/st-13"
+    },
+    {
+     "tekst": "3.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-20/st-14"
+    },
+    {
+     "tekst": "AGROS PP",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-20/st-15"
+    },
+    {
+     "tekst": "0,01",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-20/st-16"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": "1.3. Prostorna referentna mreža Republike Srbije",
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": "pozicioniranje primenom statičke metode",
+   "stavovi": [
+    {
+     "tekst": "Prostornu referentnu mrežu Republike Srbije čini skup trajno stabilizovanih i pristupačnih geodetskih tačaka, ravnomerno raspoređenih po celoj teritoriji Republike Srbije na prosečnom međusobnom rastojanju od 10 km.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-21/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": "pozicioniranje primenom statičke metode",
+   "stavovi": [
+    {
+     "tekst": "Trajna stabilizacija tačaka prostorne referentne mreže vrši se belegama tipa A1 ili A2, koje su date u Prilogu 1 i 2 ovog pravilnika, zavisno od reljefa, geološke stabilnosti i sastava tla.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-22/st-1"
+    },
+    {
+     "tekst": "Tačke prostorne referentne mreže Republike Srbije numerišu se kontinuirano na čitavoj teritoriji Republike Srbije, rednim brojevima od 1 pa nadalje, ispred kojih se stavlja veliko latinično slovo R.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-22/st-2"
+    },
+    {
+     "tekst": "Najniža tačnost relativnog horizontalnog položaja tačaka prostorne referentne mreže Republike Srbije mora biti 5 mm +1 ppm.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-22/st-3"
+    },
+    {
+     "tekst": "Najniža tačnost relativnog vertikalnog položaja tačaka prostorne referentne mreže Republike Srbije mora biti 10 mm +1 ppm.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-22/st-4"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": "pozicioniranje primenom statičke metode",
+   "stavovi": [
+    {
+     "tekst": "Merenja u prostornoj referentnoj mreži Republike Srbije izvode se mernim instrumentima i metodama satelitske geodezije.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-23/st-1"
+    },
+    {
+     "tekst": "Merenja se izvode etaloniranim instrumentima i priborom. Atest ne može biti stariji od dve godine računato do trenutka kada su merenja završena.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-23/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": "pozicioniranje primenom statičke metode",
+   "stavovi": [
+    {
+     "tekst": "Merenja, obrada rezultata merenja, matematičko modeliranje, obezbeđenje i kontrola kvaliteta vrše se i dokumentuju na način koji dokazuje da je postignuta tačnost iz člana 22. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-24/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": "pozicioniranje primenom statičke metode",
+   "stavovi": [
+    {
+     "tekst": "Merenja i obrada podataka merenja u prostornoj referentnoj mreži izvode se svakih 10 godina u cilju osiguranja integriteta i praćenja vremenske evolucije prostornog koordinatnog referentnog sistema.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-25/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": "1.4. Prostorna lokalna referentna mreža",
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": "pozicioniranje primenom statičke metode",
+   "stavovi": [
+    {
+     "tekst": "Prostorna lokalna referentna mreža predstavlja lokalnu realizaciju prostornog referentnog sistema na području na kome se izvode geodetski radovi iz člana 3. stav 2. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-26/st-1"
+    },
+    {
+     "tekst": "Prostorna lokalna referentna mreža predstavlja lokalnu realizaciju i horizontalnog i vertikalnog referentnog sistema geometrijskog tipa.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-26/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": "pozicioniranje primenom statičke metode",
+   "stavovi": [
+    {
+     "tekst": "Prostornu lokalnu referentnu mrežu čini skup trajno stabilizovanih, lako pristupačnih tačaka na međusobnom rastojanju 1 – 4 km, koje približno ravnomerno pokrivaju šire područje od područja radova.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-27/st-1"
+    },
+    {
+     "tekst": "Trajna stabilizacija tačaka prostorne lokalne referentne mreže vrši se belegama tipa A1 ili A2, koje su date u Prilogu 1 i 2 ovog pravilnika, zavisno od reljefa, geološke stabilnosti i sastava tla.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-27/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": "pozicioniranje primenom statičke metode",
+   "stavovi": [
+    {
+     "tekst": "Numeracija tačaka prostorne lokalne referentne mreže vrši se kontinuirano u okviru listova karte razmere 1:100000, rednim brojevima od 1 pa nadalje.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-28/st-1"
+    },
+    {
+     "tekst": "Trodimenzionalni položaji tačaka prostorne lokalne referentne mreže izražavaju se na jedan od sledećih načina:",
+     "tacke": [
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-28/st-2/t-1",
+       "tekst": "1) trodimenzionalnim, pravouglim, pravolinijskim koordinatama;"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-28/st-2/t-2",
+       "tekst": "2) trodimenzionalnim, pravouglim, krivolinijskim koordinatama, odnosno geodetskom širinom, dužinom i visinom;"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-28/st-2/t-3",
+       "tekst": "3) dvodimenzionalnim, pravouglim, pravolinijskim koordinatama u ravni projekcije."
+      }
+     ],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-28/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": "pozicioniranje primenom statičke metode",
+   "stavovi": [
+    {
+     "tekst": "Tačnost relativnog horizontalnog položaja tačaka prostorne lokalne referentne mreže mora biti viša od 5 mm + 2 ppm.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-29/st-1"
+    },
+    {
+     "tekst": "Tačnost relativnog vertikalnog položaja tačaka prostorne lokalne referentne mreže mora biti viša od 10 mm + 2 ppm.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-29/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": "pozicioniranje primenom statičke metode",
+   "stavovi": [
+    {
+     "tekst": "U prostornoj lokalnoj referentnoj mreži primenjuju se satelitske i klasične merne metode.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-30/st-1"
+    },
+    {
+     "tekst": "Bez obzira koja je metoda primenjena, broj i vrsta merenih veličina bira se tako da bude omogućeno određivanje trodimenzionalnih koordinata tačaka.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-30/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": "pozicioniranje primenom statičke metode",
+   "stavovi": [
+    {
+     "tekst": "Lokalna realizacija prostornog referentnog sistema ostvaruje se uključivanjem najmanje tri tačke državne referentne mreže koje svojim položajima obuhvataju u celini područje prostorne lokalne referentne mreže.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-31/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "1. PROSTORNI REFERENTNI SISTEM",
+   "pododeljak": "pozicioniranje primenom statičke metode",
+   "stavovi": [
+    {
+     "tekst": "Parametri koji opisuju Srpski prostorni referentni sistem prema međunarodnoj normi ISO 19111:2007 Geografske informacije – Definisanje prostora koordinatama (ISO 19111:2007 – Geographic information – Spatial referencing by coordinates) pregledno su dati u Tabeli 1.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-1"
+    },
+    {
+     "tekst": "Tabela 1. Prikaz parametara koji opisuju Srpski prostorni referentni sistem",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-2"
+    },
+    {
+     "tekst": "Opis Srpskog prostornog referentnog sistema",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-3"
+    },
+    {
+     "tekst": "Država",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-4"
+    },
+    {
+     "tekst": "Republika Srbija",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-5"
+    },
+    {
+     "tekst": "Oznaka države",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-6"
+    },
+    {
+     "tekst": "SRB",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-7"
+    },
+    {
+     "tekst": "Srpski prostorni referentni sistem",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-8"
+    },
+    {
+     "tekst": "Šifra vrste referentnog sistema",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-9"
+    },
+    {
+     "tekst": "1 (geodetski)",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-10"
+    },
+    {
+     "tekst": "Oznaka",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-11"
+    },
+    {
+     "tekst": "SRB_ETRS89",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-12"
+    },
+    {
+     "tekst": "Realizacija",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-13"
+    },
+    {
+     "tekst": "ETRF2000",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-14"
+    },
+    {
+     "tekst": "Epoha",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-15"
+    },
+    {
+     "tekst": "2010.63",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-16"
+    },
+    {
+     "tekst": "Skraćena oznaka",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-17"
+    },
+    {
+     "tekst": "STRS00",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-18"
+    },
+    {
+     "tekst": "Područje primene",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-19"
+    },
+    {
+     "tekst": "Republika Srbija",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-20"
+    },
+    {
+     "tekst": "Primena",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-21"
+    },
+    {
+     "tekst": "državni premer i kartografija za razmere krupnije od 1:500 000",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-22"
+    },
+    {
+     "tekst": "Geodetski datum",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-23"
+    },
+    {
+     "tekst": "Oznaka",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-24"
+    },
+    {
+     "tekst": "ETRS89",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-25"
+    },
+    {
+     "tekst": "Bliži opis datuma",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-26"
+    },
+    {
+     "tekst": "Evropski terestrički referentni sistem u epohi 1989.0",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-27"
+    },
+    {
+     "tekst": "Tip",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-28"
+    },
+    {
+     "tekst": "geodetski",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-29"
+    },
+    {
+     "tekst": "Koordinatni početak",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-30"
+    },
+    {
+     "tekst": "geocentar",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-31"
+    },
+    {
+     "tekst": "Epoha realizacije",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-32"
+    },
+    {
+     "tekst": "1989.0",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-33"
+    },
+    {
+     "tekst": "Područje primene",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-34"
+    },
+    {
+     "tekst": "Evropa",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-35"
+    },
+    {
+     "tekst": "Primena",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-36"
+    },
+    {
+     "tekst": "Evropski datum konzistentan sa ITRS u epohi 1989.0 i fiksiran kao stabilni deo Evroazijske ploče za potrebe georeferenciranja, Geografskog informacionog sistema i geodinamičke zadatke",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-37"
+    },
+    {
+     "tekst": "Napomene uz datum",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-38"
+    },
+    {
+     "tekst": "Vidi: Boucher, C., Altamimi, Z., 1992 The EUREF Terrestrial Reference System and its first realizations; Veröffentlichung der Bayerischen Kommission für die internationale Erdmessung , Astronomisch-Geodätische Arbeiten. Heft Nr.52, 1992",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-39"
+    },
+    {
+     "tekst": "Oznaka početnog meridijana",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-40"
+    },
+    {
+     "tekst": "Grinič (Greenwich)",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-41"
+    },
+    {
+     "tekst": "Geodetska (elipsoidna) dužina početnog meridijana",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-42"
+    },
+    {
+     "tekst": "0°",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-43"
+    },
+    {
+     "tekst": "Napomena uz početni meridijan",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-44"
+    },
+    {
+     "tekst": "Geodetske (elipsoidne) dužine pozitivne prema istoku",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-45"
+    },
+    {
+     "tekst": "Elipsoid",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-46"
+    },
+    {
+     "tekst": "Oznaka",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-47"
+    },
+    {
+     "tekst": "GRS80 (Geodetic Reference System 1980)",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-48"
+    },
+    {
+     "tekst": "Elipsoid poznat i pod imenom",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-49"
+    },
+    {
+     "tekst": "Novi internacionalni",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-50"
+    },
+    {
+     "tekst": "Oblik",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-51"
+    },
+    {
+     "tekst": "normalni",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-52"
+    },
+    {
+     "tekst": "Velika poluosa (a)",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-53"
+    },
+    {
+     "tekst": "6378137 m",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-54"
+    },
+    {
+     "tekst": "Mala poluosa ( b)",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-55"
+    },
+    {
+     "tekst": "6356752.3141 m",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-56"
+    },
+    {
+     "tekst": "f - spljoštenost",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-57"
+    },
+    {
+     "tekst": "0.00335281068118",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-58"
+    },
+    {
+     "tekst": "Inverzna spljoštenost elipsoida (1/f)",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-59"
+    },
+    {
+     "tekst": "298.257222101",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-60"
+    },
+    {
+     "tekst": "Linearni ekscentricitet (E)",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-61"
+    },
+    {
+     "tekst": "521854.0097 m",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-62"
+    },
+    {
+     "tekst": "Polarni poluprečnik krivine (c)",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-63"
+    },
+    {
+     "tekst": "6399593.6259 m",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-64"
+    },
+    {
+     "tekst": "Prvi numerički ekscentricet (e2)",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-65"
+    },
+    {
+     "tekst": "0.00669438002290",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-66"
+    },
+    {
+     "tekst": "Drugi numerički ekscentricet (e'2)",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-67"
+    },
+    {
+     "tekst": "0.00673949677548",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-68"
+    },
+    {
+     "tekst": "Napomena uz elipsoid",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-69"
+    },
+    {
+     "tekst": "Vidi: Moritz, H. 1980.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-70"
+    },
+    {
+     "tekst": "Geodetic Reference System 1980 (GRS80). Bulletin Géodésique vol.54.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-32/st-71"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "2. REFERENTNI SISTEM U RAVNI PROJEKCIJE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Položaji tačaka i objekata u referentnom sistemu u ravni projekcije izražavaju se dvodimenzionalnim, pravouglim, pravolinijskim koordinatama u ravni konformne UTM projekcije elipsoida GRS80.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-33/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "2. REFERENTNI SISTEM U RAVNI PROJEKCIJE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Oznaka za referentni sistem u ravni projekcije Republike Srbije je SRB_ETRS89/UTM.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-34/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "2. REFERENTNI SISTEM U RAVNI PROJEKCIJE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Referentni sistem u ravni projekcije materijalizuje se koordinatnim referentnim okvirom u ravni projekcije, odnosno skupom materijalizovanih geodetskih tačaka i njihovih dvodimenzionalnih, pravolinijskih koordinata koje se odnose na određenu vremensku epohu.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-35/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "2. REFERENTNI SISTEM U RAVNI PROJEKCIJE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Referentni okvir u ravni projekcije predstavljaju sve državne i lokalne referentne mreže, realizovane u prostornom referentnom sistemu sa njihovim dvodimenzionalnim, pravouglim, pravolinijskim koordinatama u ravni projekcije.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-36/st-1"
+    },
+    {
+     "tekst": "U pogledu vremenske epohe, tačnosti i realizacije primenjuju se odredbe čl. 12–24. ovog pravilnika koje se na nju odnose, kao i lokalne referentne mreže u ravni projekcije.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-36/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-36"
+  },
+  {
+   "broj": "37",
+   "naslov": "2.1. Lokalna referentna mreža u ravni projekcije",
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "2. REFERENTNI SISTEM U RAVNI PROJEKCIJE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Lokalna referentna mreža u ravni projekcije uspostavlja se ako na širem području radova nije uspostavljena prostorna lokalna referentna mreža.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-37/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-37"
+  },
+  {
+   "broj": "38",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "2. REFERENTNI SISTEM U RAVNI PROJEKCIJE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U pogledu konfiguracije, prosečnog rastojanja tačaka, stabilizacije, numeracije i tačnosti relativnog horizontalnog položaja, za lokalnu referentnu mrežu u ravni projekcije primenjuju se odredbe čl. 26–31. ovog pravilnika koje se odnose na prostornu lokalnu referentnu mrežu.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-38/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-38"
+  },
+  {
+   "broj": "39",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "2. REFERENTNI SISTEM U RAVNI PROJEKCIJE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U lokalnoj referentnoj mreži u ravni projekcije primenjuju se satelitske i klasične merne metode.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-39/st-1"
+    },
+    {
+     "tekst": "Ako se u lokalnoj referentnoj mreži u ravni projekcije izvode terestrička merenja, mora se obezbediti da broj i vrsta merenih veličina omoguće određivanje dvodimenzionalnih položaja.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-39/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-39"
+  },
+  {
+   "broj": "40",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "2. REFERENTNI SISTEM U RAVNI PROJEKCIJE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Dvodimenzionalni položaji tačaka lokalne referentne mreže u ravni projekcije izražavaju se dvodimenzionalnim, pravouglim, pravolinijskim koordinatama u ravni projekcije.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-40/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-40"
+  },
+  {
+   "broj": "41",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "2. REFERENTNI SISTEM U RAVNI PROJEKCIJE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Lokalna realizacija referentnog sistema u ravni projekcije ostvaruje se uključivanjem najmanje tri tačke državne referentne mreže, koje svojim položajima obuhvataju u celini područje lokalne referentne mreže u ravni projekcije.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-41/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-41"
+  },
+  {
+   "broj": "42",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "2. REFERENTNI SISTEM U RAVNI PROJEKCIJE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Parametri koji opisuju Srpski referentni sistem u ravni projekcije prema međunarodnoj normi ISO 19111:2007 geografske informacije – definisanje prostora koordinatama (ISO 19111:2007 – Geographic information – Spatial referencing by coordinates) pregledno su dati u Tabeli 2.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-1"
+    },
+    {
+     "tekst": "Tabela 2. Prikaz parametara koji opisuju Srpski referentni sistem u ravni projekcije",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-2"
+    },
+    {
+     "tekst": "Referentni sistem u ravni projekcije",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-3"
+    },
+    {
+     "tekst": "Oznaka koordinatnog sistema",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-4"
+    },
+    {
+     "tekst": "SRB_ETRS89/UTM",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-5"
+    },
+    {
+     "tekst": "Skraćena oznaka",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-6"
+    },
+    {
+     "tekst": "STRS00/UTM",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-7"
+    },
+    {
+     "tekst": "Tip koordinatnog sistema",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-8"
+    },
+    {
+     "tekst": "koordinatni sistem u ravni kartografske projekcije",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-9"
+    },
+    {
+     "tekst": "Dimenzija koordinatnog sistema",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-10"
+    },
+    {
+     "tekst": "2 (dvodimenzionalni)",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-11"
+    },
+    {
+     "tekst": "Ime vertikalne ose koordinatnog sistema",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-12"
+    },
+    {
+     "tekst": "N",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-13"
+    },
+    {
+     "tekst": "Smer vertikalne ose koordinatnog sistema",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-14"
+    },
+    {
+     "tekst": "sever",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-15"
+    },
+    {
+     "tekst": "Jedinica vertikalne ose koordinatnog sistema",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-16"
+    },
+    {
+     "tekst": "metar",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-17"
+    },
+    {
+     "tekst": "Ime horizontalne ose koordinatnog sistema",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-18"
+    },
+    {
+     "tekst": "E",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-19"
+    },
+    {
+     "tekst": "Smer horizontalne ose koordinatnog sistema",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-20"
+    },
+    {
+     "tekst": "istok",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-21"
+    },
+    {
+     "tekst": "Jedinica horizontalne ose koordinatnog sistema",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-22"
+    },
+    {
+     "tekst": "metar",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-23"
+    },
+    {
+     "tekst": "Identifikator projekcije",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-24"
+    },
+    {
+     "tekst": "UTM",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-25"
+    },
+    {
+     "tekst": "Područje projekcije",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-26"
+    },
+    {
+     "tekst": "Republika Srbija",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-27"
+    },
+    {
+     "tekst": "Primena projekcije",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-28"
+    },
+    {
+     "tekst": "državni premer i kartografija za razmere krupnije od 1:500 000",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-29"
+    },
+    {
+     "tekst": "Naziv projekcije",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-30"
+    },
+    {
+     "tekst": "Univerzalna transverzalna Merkatorova projekcija",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-31"
+    },
+    {
+     "tekst": "Oznaka zone",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-32"
+    },
+    {
+     "tekst": "34",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-33"
+    },
+    {
+     "tekst": "Širina zone",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-34"
+    },
+    {
+     "tekst": "6˚",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-35"
+    },
+    {
+     "tekst": "Broj parametara projekcije",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-36"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-37"
+    },
+    {
+     "tekst": "Naziv parametra projekcije",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-38"
+    },
+    {
+     "tekst": "geodetska (elipsoidna) širina koordinatnog početka",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-39"
+    },
+    {
+     "tekst": "Vrednost parametra projekcije",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-40"
+    },
+    {
+     "tekst": "0°",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-41"
+    },
+    {
+     "tekst": "Napomena o parametru projekcije",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-42"
+    },
+    {
+     "tekst": "ekvator",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-43"
+    },
+    {
+     "tekst": "Naziv parametra projekcije",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-44"
+    },
+    {
+     "tekst": "geodetska (elipsoidna) dužina koordinatnog početka",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-45"
+    },
+    {
+     "tekst": "Vrednost parametra projekcije",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-46"
+    },
+    {
+     "tekst": "21° istočno od Griniča",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-47"
+    },
+    {
+     "tekst": "Napomena o parametru projekcije",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-48"
+    },
+    {
+     "tekst": "istovremeno geodetska (elipsoidna) dužina srednjeg meridijana područja preslikavanja",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-49"
+    },
+    {
+     "tekst": "Naziv parametra projekcije",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-50"
+    },
+    {
+     "tekst": "razmera duž srednjeg meridijana",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-51"
+    },
+    {
+     "tekst": "Vrednost parametra projekcije",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-52"
+    },
+    {
+     "tekst": "0.9996",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-53"
+    },
+    {
+     "tekst": "Naziv parametra projekcije",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-54"
+    },
+    {
+     "tekst": "konstanta – pomeranje u pravcu ose E (u pravcu istoka)",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-55"
+    },
+    {
+     "tekst": "Vrednost parametra projekcije",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-56"
+    },
+    {
+     "tekst": "500 000 m",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-57"
+    },
+    {
+     "tekst": "Naziv parametra projekcije",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-58"
+    },
+    {
+     "tekst": "konstanta – pomeranje u pravcu ose N (u pravcu severa)",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-59"
+    },
+    {
+     "tekst": "Vrednost parametra projekcije",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-60"
+    },
+    {
+     "tekst": "0 m",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-42/st-61"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-42"
+  },
+  {
+   "broj": "43",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Visinski referentni sistem predstavlja jednodimenzionalni koordinatni sistem, odnosno referentnu površ u odnosu na koju se izražavaju visine.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-43/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-43"
+  },
+  {
+   "broj": "44",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Oznaka za visinski referentni sistem za Republiku Srbiju, koji se naziva Srpski visinski referentni sistem, je SRB_VRS12.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-44/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-44"
+  },
+  {
+   "broj": "45",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Visinski referentni sistem koji se zasniva na referentnoj površi definisanoj u realnom zemljinom gravitacionom polju označava se kao prirodni.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-45/st-1"
+    },
+    {
+     "tekst": "U Republici Srbiji, referentnu površ prirodnog visinskog referentnog sistema iz stava 1. ovog člana predstavlja površ kvazigeoida.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-45/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-45"
+  },
+  {
+   "broj": "46",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Površ kvazigeoida definiše se kao površ u čijoj je svakoj tački vertikalno rastojanje do referentnog dvoosnog obrtnog elipsoida geodetskog referentnog sistema GRS80, jednako rastojanju između tačke fizičke površi Zemlje i tačke na istoj normali u kojima realni i normalni potencijal zemljinog gravitacionog polja imaju istu vrednost.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-46/st-1"
+    },
+    {
+     "tekst": "Položaji tačaka i objekata u prirodnom visinskom referentnom sistemu Republike Srbije izražavaju se jednodimenzionalnim koordinatama, odnosno normalnim visinama u odnosu na površ kvazigeoida.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-46/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-46"
+  },
+  {
+   "broj": "47",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Referentna površ prirodnog visinskog referentnog sistema Republike Srbije zauzima vertikalni položaj koji se poklapa sa srednjim nivoom Jadranskog mora realizovanog mareografskim opažanjima za referentnu vremensku epohu.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-47/st-1"
+    },
+    {
+     "tekst": "Vremenska epoha realizacije mareografskih opažanja za određivanje vertikalnog položaja referentne površi prirodnog visinskog referentnog sistema Republike Srbije je 1971.0 godina.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-47/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-47"
+  },
+  {
+   "broj": "48",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Visinski referentni sistem materijalizuje se visinskim referentnim okvirom Republike Srbije, odnosno skupom materijalizovanih geodetskih tačaka i njihovih visina koje se odnose na određenu vremensku epohu.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-48/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-48"
+  },
+  {
+   "broj": "49",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Visinski referentni okvir Republike Srbije materijalizuje se stabilizacijom geodetskih tačaka i određivanjem njihovih visina na osnovu geodetskih merenja, odnosno uspostavljanjem visinskih referentnih mreža i određivanjem površi kvazigeoida.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-49/st-1"
+    },
+    {
+     "tekst": "Od visinskih referentnih mreža uspostavljaju se: referentna nivelmanska mreža Republike Srbije i lokalne nivelmanske referentne mreže.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-49/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-49"
+  },
+  {
+   "broj": "50",
+   "naslov": "3.1. Referentna nivelmanska mreža Republike Srbije",
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Referentnu nivelmansku mrežu čini sistem zatvorenih poligona, ravnomerno raspoređenih po celoj teritoriji Republike Srbije. Prosečni obim poligona je oko 115 km, sa prosečnim rastojanjem tačaka na oko 5 km.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-50/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-50"
+  },
+  {
+   "broj": "51",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tačke referentne nivelmanske mreže Republike Srbije stabilizuju se betonskim belegama tipa A3.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-51/st-1"
+    },
+    {
+     "tekst": "Oblik i dimenzije belege tipa A3 i bolcne dati su u Prilogu 3 ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-51/st-2"
+    },
+    {
+     "tekst": "Fundamentalni reperi NVT2 i tačke SREF mreže koje odgovaraju po položaju su ujedno i tačke RNM.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-51/st-3"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-51"
+  },
+  {
+   "broj": "52",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tačke referentne nivelmanske mreže numerišu se kontinuirano na čitavoj teritoriji Republike Srbije, brojevima od 0001, ispred kojih se stavljaju velika latinična slova NM.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-52/st-1"
+    },
+    {
+     "tekst": "Usvojene tačke NVT2 i SREF mreže zadržavaju svoja imena.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-52/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-52"
+  },
+  {
+   "broj": "53",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Datum referentne nivelmanske mreže definišu fundamentalni reperi mreže NVT2.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-53/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-53"
+  },
+  {
+   "broj": "54",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U referentnoj nivelmanskoj mreži mere se sledeće veličine:",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-54/st-1"
+    },
+    {
+     "tekst": "– visinske razlike;",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-54/st-2"
+    },
+    {
+     "tekst": "– razlike ubrzanja sile teže;",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-54/st-3"
+    },
+    {
+     "tekst": "– koordinate tačaka u prostornom koordinatnom sistemu.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-54/st-4"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-54"
+  },
+  {
+   "broj": "55",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Visinske razlike u referentnoj nivelmanskoj mreži mere se metodom geometrijskog nivelmana. Merenja geometrijskim nivelmanom izvode se klasičnim ili motorizovanim nivelmanom.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-55/st-1"
+    },
+    {
+     "tekst": "Metoda nivelanja je uvek „napred-nazad”.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-55/st-2"
+    },
+    {
+     "tekst": "Visinske razlike između tačaka na različitim stranama obala većih reka određuju se GPS statičkom metodom.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-55/st-3"
+    },
+    {
+     "tekst": "Merenja se izvode etaloniranim instrumentima i priborom. Atest ne može biti stariji od dve godine računato do trenutka kada su merenja završena.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-55/st-4"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-55"
+  },
+  {
+   "broj": "56",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U cilju pravilnog određivanja vrednosti normalnih visina, vrši se određivanje apsolutnih vrednosti ubrzanja sile zemljine teže na svim tačkama mreže.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-56/st-1"
+    },
+    {
+     "tekst": "Gravimetrijska merenja podrazumevaju određivanje razlike ubrzanja sile zemljine teže između tačaka referentne nivelmanske mreže.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-56/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-56"
+  },
+  {
+   "broj": "57",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na svim tačkama referentne nivelmanske mreže određuju se prostorne koordinate. Za određivanje koordinata primenjuje se metoda relativnog kinematičkog pozicioniranja – (RTK), za čiju primenu se koristi AGROS.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-57/st-1"
+    },
+    {
+     "tekst": "Usvojene tačke SREF mreže zadržavaju svoje prostorne koordinate.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-57/st-2"
+    },
+    {
+     "tekst": "Na fundamentalnim reperima, na kojima nije moguće direktno meriti prostorne koordinate, neophodno je izvršiti merenja na tačkama u neposrednoj blizini repera RTK metodom, a zatim klasičnim načinom merenja uglova i dužina, odrediti prostorne koordinate repera.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-57/st-3"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-57"
+  },
+  {
+   "broj": "58",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tačnost relativnih vertikalnih položaja tačaka referentne nivelmanske mreže je viša od 2 mm po kvadratnom korenu njihove međusobne udaljenosti izražene u kilometrima.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-58/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-58"
+  },
+  {
+   "broj": "59",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Merenja i obrada podataka merenja u referentnoj nivelmanskoj mreži izvode se svakih 20 godina u cilju osiguranja integriteta i praćenja vremenske evolucije visinskog referentnog sistema.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-59/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-59"
+  },
+  {
+   "broj": "60",
+   "naslov": "3.2. Lokalna nivelmanska referentna mreža",
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Lokalna nivelmanska referentna mreža lokalno realizuje visinski referentni sistem na području predviđenom za radove iz člana 2. ovog pravilnika i uspostavlja se u vidu lokalne nivelmanske mreže.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-60/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-60"
+  },
+  {
+   "broj": "61",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Lokalnu nivelmansku mrežu čini skup nivelmanskih linija prostorno organizovanih u vidu zatvorenih nivelmanskih poligona, sa trajno stabilizovanim i lako pristupačnim reperima na međusobnom rastojanju koje duž linija ne može biti manje od 100 m, niti veće od 1000 m.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-61/st-1"
+    },
+    {
+     "tekst": "Vertikalni položaji repera lokalne nivelmanske mreže izražavaju se normalnim visinama.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-61/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-61"
+  },
+  {
+   "broj": "62",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Reperi lokalne nivelmanske mreže stabilizuju se horizontalno ili vertikalno u čvrstoj prirodnoj ili veštačkoj podlozi, belegama tipa R1 ili R2, koje su date u Prilogu 4 i 5 ovog pravilnika zavisno od reljefa, geološke stabilnosti i sastava tla.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-62/st-1"
+    },
+    {
+     "tekst": "Numeracija repera lokalne nivelmanske mreže vrši se kontinuirano, rednim brojevima od jedan pa nadalje, u okviru listova karte razmere 1:50000.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-62/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-62"
+  },
+  {
+   "broj": "63",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U lokalnoj nivelmanskoj mreži vrši se merenje visinskih razlika metodom geometrijskog nivelmana.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-63/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-63"
+  },
+  {
+   "broj": "64",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tačnost relativnih vertikalnih položaja repera lokalne nivelmanske mreže mora biti viša od 2 mm po kvadratnom korenu njihove međusobne udaljenosti izražene u kilometrima.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-64/st-1"
+    },
+    {
+     "tekst": "Horizontalni položaj repera lokalne nivelmanske mreže mora se odrediti sa najnižom tačnošću od 50 m.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-64/st-2"
+    },
+    {
+     "tekst": "Lokalna realizacija visinskog referentnog sistema ostvaruje se povezivanjem lokalne nivelmanske mreže sa najmanje dve tačke referentne nivelmanske mreže Republike Srbije.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-64/st-3"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-64"
+  },
+  {
+   "broj": "65",
+   "naslov": "3.3. Površ kvazigeoida",
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Površ kvazigeoida određuje se za potrebe transformacije koordinata tačaka iz prostornog referentnog sistema u visinski referentni sistem.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-65/st-1"
+    },
+    {
+     "tekst": "Određivanje površi kvazigeoida vrši se jedinstveno za celu teritoriju Republike Srbije.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-65/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-65"
+  },
+  {
+   "broj": "66",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Površ kvazigeoida određuje se u vidu diskretnih vrednosti dvodimenzionalnog digitalnog modela anomalija visina u odnosu na elipsoid geodetskog referentnog sistema GRS80.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-66/st-1"
+    },
+    {
+     "tekst": "Rezolucija dvodimenzionalnog digitalnog modela iz stava 1. ovog člana mora biti viša od 1 lučnog minuta po geodetskoj širini i dužini.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-66/st-2"
+    },
+    {
+     "tekst": "Sastavni deo dvodimenzionalnog digitalnog modela površi kvazigeoida predstavlja odgovarajući interpolacioni algoritam kao metod računanja anomalija visina na proizvoljnim lokacijama.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-66/st-3"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-66"
+  },
+  {
+   "broj": "67",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Površ kvazigeoida određuje se na osnovu podataka gravimetrijskih, astronomskih, nivelmanskih i satelitskih merenja i dvodimenzionalnih digitalnih modela reljefa i gustina zemljine kore.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-67/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-67"
+  },
+  {
+   "broj": "68",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Rezolucija korišćenih dvodimenzionalnih digitalnih modela reljefa i gustina zemljine kore mora biti viša od 10 lučnih sekundi po geodetskoj širini i dužini.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-68/st-1"
+    },
+    {
+     "tekst": "Ako se u određivanju površi kvazigeoida koristi trodimenzionalni digitalni model gustina zemljine kore, promena gustine sa visinom definiše se funkcionalnom zavisnošću.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-68/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-68"
+  },
+  {
+   "broj": "69",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kvalitet i raspored podataka, kao i numerički postupak određivanja površi kvazigeoida moraju biti takvi da obezbede najnižu relativnu tačnost anomalija visina od 10mm uvećanih za 5mm po svakom kilometru njihove međusobne udaljenosti.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-69/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-69"
+  },
+  {
+   "broj": "70",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "3. VISINSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Parametri koji opisuju Srpski visinski referentni sistem pregledno su dati u Tabeli 3.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-70/st-1"
+    },
+    {
+     "tekst": "Tabela 3. Prikaz parametara koji opisuju Srpski visinski referentni sistem",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-70/st-2"
+    },
+    {
+     "tekst": "Opis Srpskog visinskog referentnog sistema",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-70/st-3"
+    },
+    {
+     "tekst": "Država",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-70/st-4"
+    },
+    {
+     "tekst": "Republika Srbija",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-70/st-5"
+    },
+    {
+     "tekst": "Oznaka države",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-70/st-6"
+    },
+    {
+     "tekst": "SRB",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-70/st-7"
+    },
+    {
+     "tekst": "Srpski vertikalni referentni sistem",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-70/st-8"
+    },
+    {
+     "tekst": "Šifra vrste referentnog sistema",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-70/st-9"
+    },
+    {
+     "tekst": "1 (geodetski)",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-70/st-10"
+    },
+    {
+     "tekst": "Oznaka",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-70/st-11"
+    },
+    {
+     "tekst": "SRB_VRS12",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-70/st-12"
+    },
+    {
+     "tekst": "Sistem visina",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-70/st-13"
+    },
+    {
+     "tekst": "normalne visine",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-70/st-14"
+    },
+    {
+     "tekst": "Realizacija",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-70/st-15"
+    },
+    {
+     "tekst": "2012",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-70/st-16"
+    },
+    {
+     "tekst": "Područje primene",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-70/st-17"
+    },
+    {
+     "tekst": "Republika Srbija",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-70/st-18"
+    },
+    {
+     "tekst": "Primena",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-70/st-19"
+    },
+    {
+     "tekst": "Državni premer i kartografija",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-70/st-20"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-70"
+  },
+  {
+   "broj": "71",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "4. GRAVIMETRIJSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Gravimetrijski referentni sistem predstavlja sistem u kojem se vrše gravimetrijska određivanja apsolutnog i relativnog ubrzanja sile zemljine teže i računanja gravimetrijskih veličina.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-71/st-1"
+    },
+    {
+     "tekst": "Gravimetrijski referentni sistem definišu sledeći referentni sistemi:",
+     "tacke": [
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-71/st-2/t-1",
+       "tekst": "1) referentni sistem gravimetrijskih određivanja;"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-71/st-2/t-2",
+       "tekst": "2) referentni sistem normalnog gravitacionog polja."
+      }
+     ],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-71/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-71"
+  },
+  {
+   "broj": "72",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "4. GRAVIMETRIJSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Referentni sistem gravimetrijskih određivanja definisan je realnim gravitacionim poljem Zemlje, odnosno svakom pojedinačno određenom vrednošću apsolutnog ubrzanja sile zemljine teže.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-72/st-1"
+    },
+    {
+     "tekst": "Za referentni sistem gravimetrijskih određivanja u Republici Srbiji usvaja se sistem međunarodne standardne gravimetrijske mreže IGSN71 (International Gravity Standardization Network 71).",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-72/st-2"
+    },
+    {
+     "tekst": "Referentni sistem gravimetrijskih određivanja materijalizuje se gravimetrijskim referentnim okvirom Republike Srbije, odnosno skupom materijalizovanih tačaka i njihovih vrednosti apsolutnog ubrzanja sile zemljine teže koje se odnose na određenu vremensku epohu.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-72/st-3"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-72"
+  },
+  {
+   "broj": "73",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "4. GRAVIMETRIJSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Referentni sistem normalnog gravitacionog polja definiše normalno telo Zemlje, koje je istovremeno i njegova realizacija.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-73/st-1"
+    },
+    {
+     "tekst": "Za normalno telo Zemlje, u Republici Srbiji usvaja se nivoski elipsoid geodetskog referentnog sistema GRS80, čija geocentrična gravitaciona konstanta (GM), dinamički faktor spljoštenosti (J2) i uglovna brzina rotacije (w) imaju sledeće numeričke vrednosti:",
+     "tacke": [
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-73/st-2/t-1",
+       "tekst": "1) GM = 398600.5x109m3s-2;"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-73/st-2/t-2",
+       "tekst": "2) J2 = 1082.63x10-6;"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-73/st-2/t-3",
+       "tekst": "3) w = 7.292115x10-5rad s-1."
+      }
+     ],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-73/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-73"
+  },
+  {
+   "broj": "74",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "4. GRAVIMETRIJSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Gravimetrijski referentni okvir Republike Srbije predstavlja referentna gravimetrijska mreža.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-74/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-74"
+  },
+  {
+   "broj": "75",
+   "naslov": "4.1. Referentna gravimetrijska mreža",
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "4. GRAVIMETRIJSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Referentnu gravimetrijsku mrežu čini sistem zatvorenih poligona, ravnomerno raspoređenih po celoj teritoriji Republike Srbije. Prosečni obim poligona je oko 120 km, sa prosečnim rastojanjem tačaka na oko 30 km.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-75/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-75"
+  },
+  {
+   "broj": "76",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "4. GRAVIMETRIJSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Datum referentne gravimetrijske mreže definišu tačke pravilno raspoređene na teritoriji Republike Srbije, na kojima se određuje apsolutna vrednost ubrzanja sile zemljine teže primenom preciznih apsolutnih gravimetrijskih instrumenata.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-76/st-1"
+    },
+    {
+     "tekst": "Na tačkama koje definišu datum referentne gravimetrijske mreže moraju se izvršiti nova apsolutna merenja najmanje jednom u deset godina.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-76/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-76"
+  },
+  {
+   "broj": "77",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "4. GRAVIMETRIJSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tačke referentne gravimetrijske mreže su tačke prostorne referentne mreže i tačke referentne nivelmanske mreže.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-77/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-77"
+  },
+  {
+   "broj": "78",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "4. GRAVIMETRIJSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tačke referentne gravimetrijske mreže koje su istovremeno i tačke prostorne referentne mreže ili tačke referentne nivelmanske mreže zadržavaju svoju numeraciju.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-78/st-1"
+    },
+    {
+     "tekst": "Nove tačke referentne gravimetrijske mreže numerišu se kontinuirano rednim brojevima od jedan pa nadalje na čitavoj teritoriji Republike Srbije sa prefiksom (veliko latinično slovo G).",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-78/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-78"
+  },
+  {
+   "broj": "79",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "4. GRAVIMETRIJSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tačnost relativnih ubrzanja sile zemljine teže između tačaka referentne gravimetrijske mreže mora biti viša od 0.1x10-5m/s2.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-79/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-79"
+  },
+  {
+   "broj": "80",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "4. GRAVIMETRIJSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U referentnoj gravimetrijskoj mreži mere se razlike ubrzanja sile Zemljine teže.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-80/st-1"
+    },
+    {
+     "tekst": "Razlike ubrzanja uvek se mere „napred-nazad”.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-80/st-2"
+    },
+    {
+     "tekst": "Merenja se izvode etaloniranim instrumentima i priborom. Atest ne može biti stariji od dve godine računato do trenutka kada su merenja završena.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-80/st-3"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-80"
+  },
+  {
+   "broj": "81",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "4. GRAVIMETRIJSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Merenja, obrada rezultata merenja, matematičko modeliranje, obezbeđenje i kontrola kvaliteta vrše se i dokumentuju na način koji dokazuje da je postignuta tačnost utvrđena članom 79. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-81/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-81"
+  },
+  {
+   "broj": "82",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "4. GRAVIMETRIJSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Merenja i obrada podataka merenja u referentnoj gravimetrijskoj mreži izvode se svakih deset godina u cilju osiguranja integriteta i praćenja vremenske evolucije gravimetrijskoj referentnog sistema.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-82/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-82"
+  },
+  {
+   "broj": "83",
+   "naslov": "4.2. Gravimetrijski premer",
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "4. GRAVIMETRIJSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Gravimetrijski premer služi za progušćenje referentne gravimetrijske mreže relativnim gravimetrijskim metodama merenja.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-83/st-1"
+    },
+    {
+     "tekst": "Tačke gravimetrijskog premera uključuju postojeće tačke SREF mreže i tačke privremenog karaktera. Tačke gravimetrijskog premera treba da omoguće gustinu rastera ne većeg od 5 x 5 km.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-83/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-83"
+  },
+  {
+   "broj": "84",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "4. GRAVIMETRIJSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Progušćenje iz člana 83. ovog pravilnika vrši se u okviru poligona referentne gravimetrijske mreže. Merenje ubrzanja sile Zemljine teže mere se jednostrano.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-84/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-84"
+  },
+  {
+   "broj": "85",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "5. ASTRONOMSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Astronomski referentni sistem je inercijalni trodimenzionalni koordinatni sistem koji se po definiciji koordinatnog početka, orijentacije koordinatnih osa, razmere, jedinice dužine i vremena, vremenske evolucije i usvojenih teorija i fundamentalnih konstanti podudara sa međunarodnim inercijalnim referentnim sistemom ICRS (International Celestial Reference System) usvojenim od strane Međunarodne geodetske asocijacije.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-85/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-85"
+  },
+  {
+   "broj": "86",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "5. ASTRONOMSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za teoriju i parametre koji određuju vezu između međunarodnog inercijalnog referentnog sistema i međunarodnog terestričkog referentnog sistema usvajaju se definicije i vrednosti koje objavljuje Međunarodna služba za zemljinu rotaciju IERS (International Earth Rotation Service).",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-86/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-86"
+  },
+  {
+   "broj": "87",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "5. ASTRONOMSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Astronomski referentni sistem materijalizuje se astronomskim referentnim okvirom, odnosno skupom ekstraterestričkih objekata i njihovih ekvatorskih koordinata koje se odnose na određenu vremensku epohu.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-87/st-1"
+    },
+    {
+     "tekst": "Astronomski referentni okvir definiše fundamentalni katalog ekstraterestričkih objekata FK5 sa referentnom vremenskom epohom J2000, koji objavljuje Međunarodna astronomska unija IAU (International Astronomic Union).",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-87/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-87"
+  },
+  {
+   "broj": "88",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "5. ASTRONOMSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U astronomskom referentnom sistemu vrše se astronomska određivanja, koja podrazumevaju određivanje astronomske širine, astronomske dužine i astronomskog azimuta.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-88/st-1"
+    },
+    {
+     "tekst": "Astronomska određivanja vrše se, po pravilu, na tačkama državne referentne mreže, za potrebe određivanja kvazigeoida i za rešavanje redukcionog zadatka.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-88/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-88"
+  },
+  {
+   "broj": "89",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJA I REALIZACIJA DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": "5. ASTRONOMSKI REFERENTNI SISTEM",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Astronomska merenja izvode se etaloniranim instrumentima i priborom.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-89/st-1"
+    },
+    {
+     "tekst": "Tačnost određivanja astronomske širine, astronomske dužine i astronomskog azimuta mora biti viša od 0.2 lučne sekunde.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-89/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-89"
+  },
+  {
+   "broj": "90",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. ODRŽAVANJE DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Održavanjem državnog referentnog sistema smatraju se radovi koji se preduzimaju u sledećim slučajevima:",
+     "tacke": [
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-90/st-1/t-1",
+       "tekst": "1) kad su belege tačaka državnih i lokalnih referentnih mreža oštećene ili potpuno uništene;"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-90/st-1/t-2",
+       "tekst": "2) kad je na području ili delovima područja Republike Srbije došlo do značajnih horizontalnih ili vertikalnih pomeranja tla prirodnog odnosno antropogenog porekla;"
+      },
+      {
+       "id": "pravilnik-za-osnovne-geodetske-radove/cl-90/st-1/t-3",
+       "tekst": "3) kad Međunarodna geodetska asocijacija zvanično usvoji nove vrednosti osnovnih konstanti i parametara, odnosno nove računske algoritme."
+      }
+     ],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-90/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-90"
+  },
+  {
+   "broj": "91",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. ODRŽAVANJE DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Fizičko stanje tačaka državnih i lokalnih referentnih mreža kontroliše se u kontinuitetu na osnovu izveštaja nadležnih jedinica Zavoda.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-91/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-91"
+  },
+  {
+   "broj": "92",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. ODRŽAVANJE DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Umesto oštećene ili uništene tačke državnih i lokalnih referentnih mreža postavlja se nova tačka.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-92/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-92"
+  },
+  {
+   "broj": "93",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. ODRŽAVANJE DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Određivanje odgovarajućih koordinata nove tačke državnih i lokalnih referentnih mreža vrši se po istom planu merenja po kome je bila određena uništena tačka.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-93/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-93"
+  },
+  {
+   "broj": "94",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. ODRŽAVANJE DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kada na teritoriji ili delu teritorije Republike Srbije dođe do značajnog pomeranja tla prirodnog ili antropogenog porekla, izvode se dodatna merenja u delovima državnih referentnih mreža i lokalnim referentnim mrežama.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-94/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-94"
+  },
+  {
+   "broj": "95",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. ODRŽAVANJE DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novi trodimenzionalni položaji, visine i apsolutna ubrzanja sile zemljine teže uvode se u službenu upotrebu samo za tačke državnih i lokalnih referentnih mreža za koje su razlike statistički značajne.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-95/st-1"
+    },
+    {
+     "tekst": "Razlike iz stava 1. ovog člana statistički su značajne ako su po apsolutnoj vrednosti veće od trostrukog kriterijuma tačnosti utvrđenog ovim pravilnikom za odgovarajuću mrežu.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-95/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-95"
+  },
+  {
+   "broj": "96",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. ODRŽAVANJE DRŽAVNOG REFERENTNOG SISTEMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novo određivanje površi kvazigeoida vrši se kada se raspolaže značajnim brojem novih gravimetrijskih, astronomskih, nivelmanskih i satelitskih podataka, digitalnim modelima reljefa i gustina zemljine kore više rezolucije, ili naučno dokazanim boljim numeričkim algoritmima.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-96/st-1"
+    },
+    {
+     "tekst": "Novi digitalni model površi kvazigeoida stavlja se u službenu upotrebu nezavisno od toga da li su razlike statistički značajne ili ne.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-96/st-2"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-96"
+  },
+  {
+   "broj": "97",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. MEĐUNARODNA SARADNJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tačke državnih referentnih mreža mogu služiti za povezivanje sa mrežama susednih zemalja.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-97/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-97"
+  },
+  {
+   "broj": "98",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. MEĐUNARODNA SARADNJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odabir tačaka, način merenja i pristup istima definisaće se međunarodnim sporazumima.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-98/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-98"
+  },
+  {
+   "broj": "99",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. PRELAZNA I ZAVRŠNA ODREDBA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik za osnovne geodetske radove („Službeni glasnik RS”, broj 46/99).",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-99/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-99"
+  },
+  {
+   "broj": "100",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. PRELAZNA I ZAVRŠNA ODREDBA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-za-osnovne-geodetske-radove/cl-100/st-1"
+    }
+   ],
+   "id": "pravilnik-za-osnovne-geodetske-radove/cl-100"
+  }
+ ],
+ "napomene_redakcije": [
+  {
+   "posle_clana": "15",
+   "tekst": "Brisan je (vidi član 5. Pravilnika - 80/2018-64)"
+  }
+ ],
+ "prilozi": [
+  {
+   "posle_clana": "100",
+   "tekst": [
+    "01 broj 95-314/2011",
+    "U Beogradu, 22. februara 2012. godine",
+    "Direktor,",
+    "Nenad Tesla, s.r."
+   ]
+  }
+ ]
+}

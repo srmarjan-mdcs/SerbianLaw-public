@@ -1,0 +1,79 @@
+{
+  "id": "pravilnik-o-odredjivanju-cena-u-javnom-avio-prevozu-unutar-zajednice",
+  "naziv": "Pravilnik o određivanju cena u javnom avio-prevozu unutar Zajednice",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "265"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-01-18"
+    },
+    {
+      "broj": "54/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-05-29"
+    },
+    {
+      "broj": "76/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-08-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "76/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/52ddbb57-2c18-4693-bc45-bbcdc65479ee",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/52ddbb57-2c18-4693-bc45-bbcdc65479ee?lawActId=413689",
+    "pis_guid": "52ddbb57-2c18-4693-bc45-bbcdc65479ee",
+    "pis_id": 413689,
+    "verzija_guid": "8F8D1234-7DB4-4CFD-AEB5-22864D19E96D",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2011/2/5",
+    "glasnici_u_pis": [
+      "2/2011",
+      "54/2012",
+      "76/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "58dac2b1091156e9ec9b4d1fba7f4869e115ac4f78ede6a4307127805fb34b7d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

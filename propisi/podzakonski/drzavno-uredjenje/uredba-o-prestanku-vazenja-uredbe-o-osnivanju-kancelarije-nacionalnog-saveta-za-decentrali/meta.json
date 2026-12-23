@@ -1,0 +1,60 @@
+{
+  "id": "uredba-o-prestanku-vazenja-uredbe-o-osnivanju-kancelarije-nacionalnog-saveta-za-decentrali",
+  "naziv": "Uredba o prestanku važenja Uredbe o osnivanju Kancelarije Nacionalnog saveta za decentralizaciju Republike Srbije",
+  "vrsta": "uredba",
+  "donosilac": "Ha osnovu člana 31. stav 1. Zakona o Vladi („Službeni glasnik PC”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US i 72/12), Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-10-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "99/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5a90da0f-85de-439f-bbc1-095c5df2c974",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5a90da0f-85de-439f-bbc1-095c5df2c974?lawActId=420303",
+    "pis_guid": "5a90da0f-85de-439f-bbc1-095c5df2c974",
+    "pis_id": 420303,
+    "verzija_guid": "B2E076BA-B8B0-4149-956B-42E9B2957DD1",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2012/99/2",
+    "glasnici_u_pis": [
+      "99/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8a770002aa1b530cdff2ab76195a387d72daadb1a735966c5a6ec68bf7d0b38e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 986 znakova"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

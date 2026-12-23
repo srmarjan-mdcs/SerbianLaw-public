@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-tehnickim-i-drugim-zahtevima-za-kotrljajne-lezaje",
+  "naziv": "Pravilnik o tehničkim i drugim zahtevima za kotrljajne ležaje",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-tehnickim-zahtevima-za-proizvode-i-ocenjivanju-usaglasenosti",
+      "clanovi": [
+        "6"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "2. Tehnički zahtevi za proizvode i ocenjivanje usaglašenosti"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "98/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-08"
+    },
+    {
+      "broj": "66/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-08-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "66/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/30040829-ab9b-4bb5-8a58-9950faa81084",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/30040829-ab9b-4bb5-8a58-9950faa81084?lawActId=426613",
+    "pis_guid": "30040829-ab9b-4bb5-8a58-9950faa81084",
+    "pis_id": 426613,
+    "verzija_guid": "6A1BE1CC-0A64-4D7F-BB05-D442F057B880",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2016/98/1",
+    "glasnici_u_pis": [
+      "98/2016",
+      "66/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "127bd1b2cf3f737a819e46ff59dd95229fcf5a41115af579b88c2db88066375c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

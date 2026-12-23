@@ -1,0 +1,733 @@
+{
+ "akt": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat",
+ "verzija": "15/2022",
+ "uvod": [
+  "Na osnovu člana 7. stav 1. tačka 2) Zakona o nacionalnoj infrastrukturi geoprostornih podataka („Službeni glasnik RS”, broj 27/18) i člana 42. stav 1. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 7/14 – US, 44/14 i 30/18 – dr. zakon),",
+  "Vlada donosi",
+  "UREDBU",
+  "o sprovedbenim pravilima za interoperabilnost skupova i servisa geoprostornih podataka nacionalne infrastrukture geoprostornih podataka",
+  "\"Službeni glasnik RS\", broj 15 od 8. februara 2022."
+ ],
+ "sluzbeni_glasnik": [
+  "15/2022"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovom uredbom uređuju se tehnička pravila za interoperabilnost i, gde je to izvodljivo, za harmonizaciju skupova i servisa geoprostornih podataka koji odgovaraju temama iz člana 10. Zakona o nacionalnoj infrastrukturi geoprostornih podataka („Službeni glasnik RS”, broj 27/18 – u daljem tekstu: Zakon).",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-1/st-1"
+    },
+    {
+     "tekst": "U sklopu nacionalne infrastrukture geoprostornih podataka koja je regulisna Zakonom subjekti nacionalne infrastrukture geoprostornih podataka (u daljem tekstu: subjekti NIGP-a) obezbeđuju skupove geoprostornih podataka iz svoje nadležnosti koji se odnose na jednu ili više tema navedenih u članu 10. Zakona, kao i odgovarajuće servise za geoprostorne podatke u skladu s tehničkim pravilima za interoperabilnost i, gde je to izvodljivo, za harmonizaciju skupova geoprostornih podataka i servisa.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-1/st-2"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovom uredbom prenosi se u nacionalno zakonodavstvo Uredba Evropske komisije broj 1089/2010 od 23. novembra 2010. godine o sprovođenju Direktive 2007/2/EZ Evropskog parlamenta i Saveta kad je reč o interoperabilnosti skupova i servisa geoprostornih podataka, Uredba Evropske komisije broj 102/2011 od 4. februara 2011. godine o izmenama Uredbe Evropske komisije broj 1089/2010 kojom se sprovodi Direktiva 2007/2/EZ Evropskog parlamenta i Saveta koja se odnosi na interoperabilnost skupova i servisa geoprostornih podataka, Uredba Evropske komisije broj 1253/2013 od 21. oktobra 2013. godine o izmenama i dopunama Uredbe Evropske komisije broj 1089/2010 o sprovođenju Direktive 2007/2/EZ koja se odnosi na interoperabilnost skupova i servisa geoprostornih podataka i Uredba Evropske komisije broj 1312/2014 od 10. decembra 2014. godine o izmenama i dopunama Uredbe Evropske komisije broj 1089/2010 o sprovođenju Direktive 2007/2/EZ Evropskog parlamenta i Saveta u vezi sa interoperabilnošću servisa geoprostornih podataka.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-2/st-1"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tehnička pravila interoperabilnosti propisana ovom uredbom obuhvataju zahteve korisnika dobijene putem istraživanja zainteresovanih strana, kao i analizom dostavljenog referentnog materijala i odgovarajućih politika zaštite životne sredine u Evropskoj uniji, kao i politika ili aktivnosti koje mogu da utiču na životnu sredinu.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-3/st-1"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radi ostvarenja tehničke interoperabilnosti uz korišćenje već postojećih rezultata korisnika i proizvođača geoprostornih podataka i servisa, tamo gde je prikladno, relevantni međunarodni standardi su integrisani u koncepte i definicije elemenata tema geoprostornih podataka navedenih u članu 10. Zakona.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-4/st-1"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radi obezbeđenja tehničke interoperabilnosti i harmonizacije između tema geoprostornih podataka, subjekti NIGP-a treba da ispune zahteve u smislu zajedničkih tipova podataka, identifikacije prostornih objekata, metapodataka za interoperabilnost, generičkog mrežnog modela, kao i drugih koncepata i pravila koja važe za sve teme geoprostornih podataka.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-5/st-1"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radi obezbeđenja tehničke interoperabilnosti i harmonizacije u okviru jedne teme geoprostornih podataka, subjekti NIGP-a treba da koriste klasifikacije i definicije prostornih objekata, njihove ključne atribute i asocijativne uloge, tipove podataka, domene vrednosti i posebna pravila koja važe za pojedine teme geoprostornih podataka.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-6/st-1"
+    },
+    {
+     "tekst": "Sastavni deo ove uredbe čine vrednosti šifarnika koje su neophodne za sprovođenje ove uredbe, a koji se nalaze u prilozima od 1 do 4 ove uredbe.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-6/st-2"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U smislu ove uredbe, pored izraza definisanih u prilozima ove uredbe, u primeni su i izrazi koji imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-1",
+       "tekst": "1) „apstraktan tip” (abstract type) je tip koji ne može da se instancira ali može da ima atribute i relacijske uloge;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-2",
+       "tekst": "2) „asocijativna uloga” (association role) je vrednost ili objekat, sa kojima je tip u relaciji, u skladu sa članom 20. stav 2. tačka 5) Zakona;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-3",
+       "tekst": "3) „atribut” (attribute) je karakteristika tipa u skladu članom 20. stav 2. tačka 6) Zakona;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-4",
+       "tekst": "4) „šifarnik” (code list) je otvorena enumeracija koja može da se proširi;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-5",
+       "tekst": "5) „tip podataka” (data type) je opisnik skupa vrednosti kojima nedostaje identitet, u skladu sa standardom ISO/TS 19103:2005;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-6",
+       "tekst": "6) „enumeracija” (enumeration) je tip podatka čije instance čine stalan spisak imenovanih doslovnih vrednosti; atributi enumerisanog tipa mogu da imaju samo vrednosti sa tog spiska;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-7",
+       "tekst": "7) „spoljni objektni identifikator” (external object identifier) je jedinstveni objektni identifikator koji objavljuje nadležno telo, a koga spoljne aplikacije mogu da koriste za upućivanje na geoprostorni objekat;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-8",
+       "tekst": "8) „identifikator” (identifier) je jezički nezavistan niz znakova kojima na jedinstven i trajan način može da se označi ono na šta se on odnosi, u skladu sa standardom EN ISO 19135:2007;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-9",
+       "tekst": "9) „instanciranje” (instantiate) znači kreirati objekat koji je u skladu sa definicijom, atributima, asocijativnim ulogama i ograničenjima utvrđenim za instancirani tip;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-10",
+       "tekst": "10) „sloj” (layer) je osnovna jedinica geografskih informacija koja može biti zahtevana od servera u obliku karte u skladu sa standardom EN ISO 19128:2008;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-11",
+       "tekst": "11) „informacije o životnom ciklusu” (life-cycle information) su niz svojstava geoprostornog objekta koja opisuju vremenske karakteristike verzije geoprostornog objekta ili promene u verzijama;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-12",
+       "tekst": "12) „element metapodataka” (metadata element) je zasebna jedinica metapodataka, u skladu sa standardom EN ISO 19115:2005/AC:2008;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-13",
+       "tekst": "13) „paket” (package) je mehanizam opšte namene za organizovanje elemenata u grupe;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-14",
+       "tekst": "14) „registar” (register) je skup datoteka sa identifikatorima koji su dodeljeni stavkama i sadrže opis povezanih stavki, u skladu sa standardom EN ISO 19135:2007;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-15",
+       "tekst": "15) „tip geoprostornog objekta” (spatial object type) je klasifikacija geoprostornih objekata;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-16",
+       "tekst": "16) „stil” (style) je kartiranje geoprostornih objekata i njihovih svojstava i ograničenja korišćenjem računarskih prilagođenih simbola koji se koriste za izradu karata;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-17",
+       "tekst": "17) „podtip” (sub-type of) je odnos između određenijeg tipa i opštijeg tipa, pri čemu je određeniji tip u potupnosti u skladu s opštijim tipom i sadrži dodatne informacije u skladu sa standardom ISO/TS 19103:2005;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-18",
+       "tekst": "18) „tip” (type) je tip geoprostornog objekta ili tip podatka;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-19",
+       "tekst": "19) „neobavezan” (voidable) znači da atribut ili relacijska uloga može imati vrednost „void” ako skupovi geoprostornih podataka ne sadrže odgovarajuću vrednost, odnosno ako odgovarajuća vrednost ne može da se izvede iz postojećih vrednosti uz razumne troškove; u tom slučaju se za vrednost „void” polje u tabeli ne ostavlja prazno već je potrebno navesti razlog „neobaveznosti” koji može biti „unpopulated” – nepopunjeno ili „unknown” – nepoznato; ako se atribut ili relacijska uloga ne tretiraju u odnosu na vrednost „neobavezni” polje u tabeli u kome se navodi razlog „neobaveznosti” ostavlja se prazno;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-20",
+       "tekst": "20) „svojstvo” (property) je atribut ili relacijska uloga;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-21",
+       "tekst": "21) „tip unije” (union type) je tip koji se sastoji od isključivo jedne od više alternativa (navedenih kao atributi članova), u skladu sa standardom ISO/TS 19103:2005;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-22",
+       "tekst": "22) „relacijska klasa” (association class) je tip koji definiše dodatna svojstva odnosa između dva druga tipa;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-23",
+       "tekst": "23) „pokrivač” (coverage) je geoprostorni objekat koji deluje kao funkcija i vraća vrednosti iz svog opsega za svaku direktnu poziciju unutar njegovog prostornog, vremenskog ili geoprostorno-vremenskog domena, u skladu sa standardom ISO 19123:2007;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-24",
+       "tekst": "24) „domen” (domain) je tačno utvrđen skup, u skladu sa standardom ISO/TS 19103:2005;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-25",
+       "tekst": "25) „opseg” (range) je skup vrednosti atributa objekata povezanih funkcijom sa elementima domena pokrivača, u skladu sa EN ISO 19123:2007;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-26",
+       "tekst": "26) „rektifikovan grid” (rectified grid) je grid za koji postoji afina transformacija između koordinata grida i koordinata koordinatnog referentnog sistema, u skladu sa EN ISO 19123:2007;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-27",
+       "tekst": "27) „referencijabilni grid” (referenceable grid) je grid povezan sa transformacijom koja se može koristiti za konvertovanje vrednosti koordinata grida u vrednosti koordinata koje upućuju na eksterni koordinatni referentni sistem, u skladu sa EN ISO 19123:2007;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-28",
+       "tekst": "28) „teselacija” (tessellation) je deljenje nekog prostora u skup susednih potprostora koji imaju iste dimenzije kao i prostor koji se deli; teselacija u 2D prostoru sastoji se od skupa nepreklapajućih poligona koji u potpunosti pokrivaju neko područje od interesa;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-29",
+       "tekst": "29) „uža vrednost” (narrower value) je vrednost koja se nalazi u hijerarhijskom odnosu sa nekom uopštenijom matičnom vrednošću;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-30",
+       "tekst": "30) „krajnja tačka” (end point) je internet adresa koja se koristi da bi se direktno pozvala neka operacija koju pruža servis geoprostornih podataka;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-31",
+       "tekst": "31) „tačka pristupa” (access point) je internet adresa koja sadrži detaljan opis servisa geoprostornih podataka uključujući spisak krajnjih tačaka kako bi se omogućilo izvršenje;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-32",
+       "tekst": "32) „Servis za pozivanje geoprostornih podataka” (Invocable spatial data service) odnosi se na sledeće:",
+       "podtacke": [
+        {
+         "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-32/pt-1",
+         "tekst": "(1) servis geoprostornih podataka sa metapodacima koji ispunjavaju zahteve definisane u Uredbi o sprovedbenim pravilima za metapodatke nacionalne infrastrukture geoprostornih podataka („Službeni glasnik RS”, broj 54/19),"
+        },
+        {
+         "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-32/pt-2",
+         "tekst": "(2) servis geoprostornih podataka sa najmanje jednim lokatorom resursa koji je tačka pristupa,"
+        },
+        {
+         "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-32/pt-3",
+         "tekst": "(3) servis geoprostornih podataka u skladu sa dokumentovanim i javno dostupnim skupom tehničkih specifikacija koje pružaju podatke neophodne za njegovo izvršenje;"
+        }
+       ]
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-33",
+       "tekst": "33) „interoperabilni servis geoprostornih podataka” je servis geoprostornih podataka koji se može pozvati i koji ispunjava zahteve iz Priloga 6 ove uredbe;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-34",
+       "tekst": "34) „harmonizovani servis geoprostornih podataka” je interoperabilni servis geoprostornih podataka koji ispunjava zahteve iz Priloga 7 ove uredbe;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-35",
+       "tekst": "35) „usklađeni skup geoprostornih podataka” je geoprostorni skup geopodataka koji ispunjava zahteve iz ove uredbe;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-36",
+       "tekst": "36) „operacija” je radnja koju podržava servis geoprostornih podataka;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1/t-37",
+       "tekst": "37) „interfejs” je imenovani skup operacija koji karakteriše ponašanje jednog entiteta kako je definisano standardom ISO 19119:2005."
+      }
+     ],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7/st-1"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tipovi koji su zajednički za više tema iz člana 10. Zakona moraju biti u skladu sa definicijama i ograničenjima, kao i da obuhvataju atribute i asocijativne uloge utvrđene u Prilogu 1 ove uredbe.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-8/st-1"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za razmenu i klasifikaciju geoprostornih objekata iz skupova geopodataka koji ispunjavaju uslove utvrđene članom 16. Zakona, subjekti NIGP-a upotrebljavaju tipove geoprostornih objekata i povezane tipove podataka, enumeracije i šifarnike definisane u prilozima 2, 3 i 4 ove uredbe za teme na koje se skupovi geopodataka odnose.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-9/st-1"
+    },
+    {
+     "tekst": "Tipovi geoprostornih objekata i tipovi podataka u skladu su sa definicijama i ograničenjima i obuhvataju atribute i asocijativne uloge utvrđene u prilozima ove uredbe.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-9/st-2"
+    },
+    {
+     "tekst": "Enumeracije koje se upotrebljavaju u atributima ili asocijativnim ulogama tipova geoprostornih objekata ili tipova podataka u skladu su sa definicijama i obuhataju vrednosti utvrđene u prilozima ove uredbe. Enumeracije i šifarnici jedinstveno se identifikuju mnemoničkim kodovima za računare koji su jezički neutralni. Vrednosti takođe mogu obuhvatati nazive svojstvene svakom jeziku koji se koristi za ljudsku interakciju.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-9/st-3"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za sve tipove koji su definisani ovom uredbom, jezički neutralni naziv za kompjutere dat je u zagradama u naslovu poglavlja u kome se navode zahtevi za dati tip. Jezički neutralan naziv koristi se za upućivanje odnosno instanciranje na odgovarajući tip u definiciji atributa ili asocijativne uloge.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-10/st-1"
+    },
+    {
+     "tekst": "Tipovi koji su podtipovi drugog tipa obuhvataju i sve atribute i asocijativne uloge tog tipa.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-10/st-2"
+    },
+    {
+     "tekst": "Apstraktni tipovi se ne instanciraju.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-10/st-3"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Šifarnici pripadaju jednom od sledećih tipova, kako je određeno u prilozima od 1 do 4 ove uredbe:",
+     "tacke": [
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-11/st-1/t-1",
+       "tekst": "1) šifarnici čije dozvoljene vrednosti obuhvataju samo vrednosti bliže određene u ovoj uredbi;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-11/st-1/t-2",
+       "tekst": "2) šifarnici čije dozvoljene vrednosti obuhvataju vrednosti bliže određene u ovoj uredbi i uže vrednosti koje definišu dobavljači podataka;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-11/st-1/t-3",
+       "tekst": "3) šifarnici čije dozvoljene vrednosti obuhvataju vrednosti bliže određene u ovoj uredbi i dodatne vrednosti na bilo kom nivou koje definišu dobavljači podataka;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-11/st-1/t-4",
+       "tekst": "4) šifarnici čije dozvoljene vrednosti obuhvataju sve vrednosti koje definišu dobavljači podataka."
+      }
+     ],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-11/st-1"
+    },
+    {
+     "tekst": "Za potrebe primene navedene u stavu 1. tač. 2), 3) i 4) ovog člana pored dozvoljenih vrednosti, dobavljači podataka mogu koristiti vrednosti bliže određene u relevantnim tehničkim smernicama INSPIRE (INSPIRE Technical Guidance) dostupnim na veb sajtu INSPIRE Zajedničkog istraživačkog centra.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-11/st-2"
+    },
+    {
+     "tekst": "Šifarnici mogu biti hijerarhijski. Vrednosti hijerarhijskih šifarnika mogu imati uopšteniju matičnu vrednost. U slučaju kada su validne vrednosti hijerarhijskog šifarnika bliže određene u tabelama iz priloga od 1 do 4 ove uredbe, matične vrednosti su navedene u poslednjoj koloni.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-11/st-3"
+    },
+    {
+     "tekst": "U slučaju da, za atribute čiji tip je šifarnik iz stava 1. tač. 2), 3) ili 4) ovog člana, dobavljač podataka dostavi vrednost koja nije navedena u ovoj uredbi, ta vrednost i njena definicija, u koliko je moguće, unose se u INSPIRE registar.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-11/st-4"
+    },
+    {
+     "tekst": "Atributi ili asocijativne uloge za tipove geoprostornih objekata ili tipove geopodataka koji imaju šifarnik (code list), mogu imati samo one vrednosti koje su dozvoljene prema tom šifarniku.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-11/st-5"
+    },
+    {
+     "tekst": "Atributi ili asocijativne uloge za tipove geoprostornih objekata ili tipove geopodataka koji imaju enumeraciju (enumaration), mogu imati samo one vrednosti koje su utvrđene za taj tip enumeracije.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-11/st-6"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svako pravilo kodiranja koje se koristi za kodiranje geoprostornih podataka treba da je u skladu sa standardom EN ISO 19118. Pravila kodiranja pre svega određuju pravila za konverzije šeme za sve tipove geoprostornih objekata i sve atribute i relacijske uloge i korišćene strukture izlaznih podataka.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-12/st-1"
+    },
+    {
+     "tekst": "Svako pravilo kodiranja koje se koristi za kodiranje geoprostornih podataka mora da bude dostupno.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-12/st-2"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Subjekti NIGP-a su dužni da redovno obezbeđuju ažurne podatke.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-13/st-1"
+    },
+    {
+     "tekst": "Sva ažuriranja rade se najranije dva meseca, odnosno najkasnije šest meseci po unošenju izmene u izvorni skup podataka, sem ako za određenu temu geoprostornih podataka u prilozima ove uredbe nije utvrđen drugi vremenski rok.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-13/st-2"
+    },
+    {
+     "tekst": "Ažurirani podaci stavljaju se na raspolaganje putem odgovarajućih servisa geoprostornih podataka u skladu sa rokom navedenim u stavu 2. ovog člana.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-13/st-3"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tip podatka Identifikator definisan u delu 2.1. Priloga 1 ove uredbe koristi se kao spoljni objektni identifikator za određeni geoprostorni objekat.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-14/st-1"
+    },
+    {
+     "tekst": "Spoljni objektni identifikator, koji jedinstveno označava geoprostorne objekte ne menja se u toku životnog ciklusa geoprostornog objekta.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-14/st-2"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Različite verzije istog geoprostornog objekta uvek su instance istog tipa geoprostornog objekta.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-15/st-1"
+    },
+    {
+     "tekst": "Atributi „namespace” i „localId” spoljnog objektnog identifikatora ostaju isti za sve verzije geoprostornog objekta.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-15/st-2"
+    },
+    {
+     "tekst": "U slučaju da se koriste atributi „beginLifespanVersion” i „endLifespanVersion”, datum koji određuje vrednost „endLifespanVersion” mora da bude vremenski kasniji od datuma koji određuje vrednost atributa „beginLifespanVersion”.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-15/st-3"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ukoliko za određenu temu geoprostornih podataka iz priloga ove uredbe nisu utvrđeni drugi vremenski referentni sistemi, koristi se zadati vremenski referentni sistem predviđen tačkom 5. Priloga 1 Uredbe o sprovedbenim pravilima za metapodatke nacionalne infrastrukture geoprostornih podataka.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-16/st-1"
+    },
+    {
+     "tekst": "Ako se upotrebljavaju drugi vremenski referentni sistemi, koji su drugačiji od onih koji su predviđeni tačkom 5. Priloga 1 uredbe iz stava 1. ovog člana, oni se navode u metapodacima za skup geopodataka.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-16/st-2"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Domen vrednosti prostornih svojstava utvrđen ovom uredbom ograničen je na prostornu šemu Simple Feature definisanu u Herring, John R. (ed.), OpenGIS® Implementation Standard for Geographic information – Simple feature access – Part 1: Common architecture, version 1.2.1, Open Geospatial Consortium, 2011, sem ako za određenu temu ili tip geoprostornih podataka nije drugačije navedeno.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-17/st-1"
+    },
+    {
+     "tekst": "Sve merne vrednosti izražavaju se SI jedinicama ili jedinicama koje ne pripadaju SI čija je upotreba prihvaćena u okviru Međunarodnog sistema jedinica, sem ako za određenu temu ili tip geoprostornih podataka nije drugačije navedeno.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-17/st-2"
+    },
+    {
+     "tekst": "U slučaju da se koriste atributi „validFrom” i „validTo”, datum koji određuje vrednost „validTo” mora da bude vremenski kasniji od datuma koji određuje vrednost „validFrom”.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-17/st-3"
+    },
+    {
+     "tekst": "Pored toga, primenjuju se svi zahtevi svojstveni određenim temama iz Priloga 2 ove uredbe.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-17/st-4"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Metapodaci koji opisuju skup geoprostornih podataka obuhvataju sledeće elemente metapodataka neophodne za interoperabilnost:",
+     "tacke": [
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-18/st-1/t-1",
+       "tekst": "1) koordinatni referentni sistem: opis koordinatnog referentnog sistema koji se koristi za skup podataka;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-18/st-1/t-2",
+       "tekst": "2) vremenski referentni sistem: opis vremenskog referentnog sistema koji se koristi za skup podataka – ovaj element obavezan je samo ako skup geoprostornih podataka sadrži vremenske informacije koje se ne odnose na zadati vremenski referentni sistem;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-18/st-1/t-3",
+       "tekst": "3) kodiranje: opis konstrukcije programskog jezika koji određuje prikaz objekata podataka u zapisu, datoteci, poruci, uređaju za čuvanje podataka ili prenosnom kanalu;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-18/st-1/t-4",
+       "tekst": "4) topološka konzistentost: ispravnost eksplicitno kodiranih topoloških karakteristika skupa geopodataka u skladu sa opisanim obuhvatom – ovaj element obavezan je samo ako skup podataka obuhvata tipove iz generičkog mrežnog modela (Generic Network Model), a mreži ne obezbeđuje topologiju srednje linije (povezanost srednjih linija) mreže;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-18/st-1/t-5",
+       "tekst": "5) kodiranje karaktera: kodiranje karaktera koji se koriste u skupu podataka – ovaj element obavezan je samo ako se koristi kodiranje koje se ne zasniva na UTF-8;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-18/st-1/t-6",
+       "tekst": "6) tip prostornog prikaza: metod koji se koristi za prostorno predstavljanje geografskih informacija."
+      }
+     ],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-18/st-1"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za prikaz skupova geoprostornih podataka pomoću servisa za pregled, obezbeđuju se:",
+     "tacke": [
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-19/st-1/t-1",
+       "tekst": "1) slojevi za temu ili teme na koje se skup geopodataka odnosi (iz Priloga 2 ove uredbe);"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-19/st-1/t-2",
+       "tekst": "2) stil prikazivanja za svaki sloj, koji sadrži minimum pripadajući naslov i jedinstveni identifikator."
+      }
+     ],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-19/st-1"
+    },
+    {
+     "tekst": "Za svaki sloj iz Priloga 2 ove uredbe utvrđuje se:",
+     "tacke": [
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-19/st-2/t-1",
+       "tekst": "1) naslov sloja prilagođen ljudskom jeziku za prikaz u korisničkom okruženju;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-19/st-2/t-2",
+       "tekst": "2) tip(ovi) geoprostornih objekata, ili njihov podskup, koji čine sadržaj sloja."
+      }
+     ],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-19/st-2"
+    },
+    {
+     "tekst": "Za tipove geoprostornih objekata čiji objekti se mogu dodatno klasifikovati pomoću vrednosti atributa navedenog u šifarniku, može se definisati više slojeva. Svaki od ovih slojeva obuhvata geoprostorne objekte koji odgovaraju jednoj konkretnoj vrednosti iz šifarnika. U definiciji takvih skupova slojeva iz priloga 2, 3 i 4 ove uredbe sledeći zahtevi moraju biti ispunjeni:",
+     "tacke": [
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-19/st-3/t-1",
+       "tekst": "1) rezervisano mesto <CodeListValue> predstavlja vrednosti relevantnog šifarnika, pri čemu se one pišu velikim prvim slovom;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-19/st-3/t-2",
+       "tekst": "2) rezervisano mesto <human-readable name> predstavlja naziv vrednosti iz šifarnika koji je prilagođen ljudskom jeziku;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-19/st-3/t-3",
+       "tekst": "3) tip geoprostornog objekta obuhvata relevantni atribut i šifarnik, u zagradi;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-19/st-3/t-4",
+       "tekst": "4) prikaz jedanog primera sloja."
+      }
+     ],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-19/st-3"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Servisi za pozivanje geoprostornih podataka koji se odnose na podatke koje sadrže najmanje jedan usklađen skup geoprostornih podataka moraju da ispune zahteve interoperabilnosti utvrđene u prilozima 5 i 6 ove uredbe i, gde je izvodljivo, zahteve harmonizacije utvrđene u Prilogu 7 ove uredbe.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-20/st-1"
+    },
+    {
+     "tekst": "Prilozi od 1 do 7 odštampani su uz ovu uredbu i čine njen sastavni deo.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-20/st-2"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ova uredba stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-21/st-1"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-interoperabilnost-skupova-i-servisa-geoprostornih-podat/cl-21"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "21",
+   "tekst": [
+    "05 broj 110-513/2022",
+    "U Beogradu, 28. januara 2022. godine",
+    "Vlada",
+    "Predsednik,",
+    "Ana Brnabić, s.r.",
+    "Prilozi",
+    "Prilog 1 - Zajednički tipovi, definicije i zahtevi",
+    "Prilog 2 - Zahtevi za teme geopodataka iz člana 10. Zakona",
+    "Prilog 3 - Zahtevi za teme geopodataka iz člana 10. Zakona",
+    "Prilog 4 - Zahtevi za teme geopodataka iz člana 10. Zakona",
+    "Prilog 5 - Sprovedbena pravila za servise geoprostornih podataka koji se mogu pozvati",
+    "Prilog 6 - Sprovedbena pravila za interoperabilnost servisa geoprostornih podataka koji se mogu pozvati",
+    "Prilog 7 - Sprovedbena pravila za harmonizaciju interoperabilnih servisa geoprostornih podataka"
+   ]
+  }
+ ]
+}

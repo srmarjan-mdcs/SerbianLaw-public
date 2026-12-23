@@ -1,0 +1,67 @@
+{
+  "id": "uredba-o-fiskalnim-pogodnostima-i-direktnim-davanjima-privrednim-subjektima-u-privatnom-se",
+  "naziv": "Uredba o fiskalnim pogodnostima i direktnim davanjima privrednim subjektima u privatnom sektoru i novčanoj pomoći građanima u cilju ublažavanja ekonomskih posledica nastalih usled bolesti COVID-19",
+  "vrsta": "uredba",
+  "donosilac": "Vlada, uz supotpis predsednika Republike",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "200"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "54/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-04-10"
+    },
+    {
+      "broj": "60/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-04-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "60/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/60c2eb29-bca8-4ec0-baf9-008efa7c46c4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/60c2eb29-bca8-4ec0-baf9-008efa7c46c4?lawActId=430305",
+    "pis_guid": "60c2eb29-bca8-4ec0-baf9-008efa7c46c4",
+    "pis_id": 430305,
+    "verzija_guid": "050C100E-7634-42DF-BB62-7CC44769DE63",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2020/54/2",
+    "glasnici_u_pis": [
+      "54/2020",
+      "60/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "43d4e7480c7ec850fb738dc3793ab958e97af36c4047757adc94d32bde0b3b4b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

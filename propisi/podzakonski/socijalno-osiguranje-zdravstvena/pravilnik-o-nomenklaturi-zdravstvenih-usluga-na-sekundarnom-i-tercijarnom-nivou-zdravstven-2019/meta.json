@@ -1,0 +1,131 @@
+{
+  "id": "pravilnik-o-nomenklaturi-zdravstvenih-usluga-na-sekundarnom-i-tercijarnom-nivou-zdravstven-2019",
+  "naziv": "Pravilnik o Nomenklaturi zdravstvenih usluga na sekundarnom i tercijarnom nivou zdravstvene zaštite",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenom-osiguranju",
+      "clanovi": [
+        "195"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "4. Zdravstveno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "70/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-10-02"
+    },
+    {
+      "broj": "154/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-12-23"
+    },
+    {
+      "broj": "77/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-07-30"
+    },
+    {
+      "broj": "110/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-09-30"
+    },
+    {
+      "broj": "52/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-06-23"
+    },
+    {
+      "broj": "42/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "89/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-11-08"
+    },
+    {
+      "broj": "48/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-06-06"
+    },
+    {
+      "broj": "118/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-26"
+    },
+    {
+      "broj": "54/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-06-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "54/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/938f2e64-20ab-47f9-b1d1-b62b2a192171",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/938f2e64-20ab-47f9-b1d1-b62b2a192171?lawActId=440251",
+    "pis_guid": "938f2e64-20ab-47f9-b1d1-b62b2a192171",
+    "pis_id": 440251,
+    "verzija_guid": "8e31438d-e9a2-4669-ab9e-39ed694dffa5",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/70/2",
+    "glasnici_u_pis": [
+      "70/2019",
+      "154/2020",
+      "77/2021",
+      "110/2022",
+      "52/2023",
+      "42/2024",
+      "89/2024",
+      "48/2025",
+      "118/2025",
+      "54/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "31885d64f6959cd9828ed592ebaa81d72b7c2b19483e60f68c2a2a0e41cee1ca",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[42/2024].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 70/2019, 154/2020, 77/2021, 110/2022, 52/2023, 89/2024, 48/2025, 118/2025, 54/2026; registar: 70/2019, 154/2020, 77/2021, 110/2022, 52/2023, 42/2024, 89/2024, 48/2025, 118/2025, 54/2026"
+    }
+  ]
+}

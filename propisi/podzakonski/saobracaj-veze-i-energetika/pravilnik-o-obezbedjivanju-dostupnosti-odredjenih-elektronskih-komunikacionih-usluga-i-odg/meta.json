@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-obezbedjivanju-dostupnosti-odredjenih-elektronskih-komunikacionih-usluga-i-odg",
+  "naziv": "Pravilnik o obezbeđivanju dostupnosti određenih elektronskih komunikacionih usluga i odgovarajuće terminalne opreme krajnjim korisnicima sa invaliditetom",
+  "vrsta": "pravilnik",
+  "donosilac": "Savet Regulatornog tela za elektronske komunikacije i poštanske usluge",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-elektronskim-komunikacijama",
+      "clanovi": [
+        "136"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "20/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-07"
+    },
+    {
+      "broj": "47/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-05-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "47/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/81515de5-ff76-4692-b71f-c066ae8cab72",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/81515de5-ff76-4692-b71f-c066ae8cab72?lawActId=440129",
+    "pis_guid": "81515de5-ff76-4692-b71f-c066ae8cab72",
+    "pis_id": 440129,
+    "verzija_guid": "959592db-eb4f-4dde-a157-4c1fa0737c1f",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2025/20/1",
+    "glasnici_u_pis": [
+      "20/2025",
+      "47/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b7bdcb20b9f10178287b192e3671939c6915a695d5a1a3ee7c1c30e9a83e786e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

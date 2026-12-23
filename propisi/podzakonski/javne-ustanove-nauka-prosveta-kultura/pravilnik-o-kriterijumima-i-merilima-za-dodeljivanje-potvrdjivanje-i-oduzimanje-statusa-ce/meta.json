@@ -1,0 +1,73 @@
+{
+  "id": "pravilnik-o-kriterijumima-i-merilima-za-dodeljivanje-potvrdjivanje-i-oduzimanje-statusa-ce",
+  "naziv": "Pravilnik o kriterijumima i merilima za dodeljivanje, potvrđivanje i oduzimanje statusa centra izuzetnih vrednosti, naučnoistraživački rad i finansiranje centra izuzetnih vrednosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Nacionalni savet za naučni i tehnološki razvoj",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-naucnoistrazivackoj-delatnosti",
+      "clanovi": [
+        "14",
+        "61"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "4. Naučnoistraživačka delatnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "60/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2008-06-13"
+    },
+    {
+      "broj": "52/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-06-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "52/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7f7e7eb1-ef42-48f5-bf3a-ece292f5f8e9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7f7e7eb1-ef42-48f5-bf3a-ece292f5f8e9?lawActId=422293",
+    "pis_guid": "7f7e7eb1-ef42-48f5-bf3a-ece292f5f8e9",
+    "pis_id": 422293,
+    "verzija_guid": "0A1E1620-63BB-4149-B13A-07C9935D697A",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2008/60/1",
+    "glasnici_u_pis": [
+      "60/2008",
+      "52/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4bb9706258951c3ab777d957ce8ca7f9150cafd64a90fe1078a55dd9d49bf816",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

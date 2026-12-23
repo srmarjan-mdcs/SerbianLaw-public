@@ -1,0 +1,71 @@
+{
+  "id": "pravilnik-o-izvestavanju-pruzaoca-usluga-povezanih-s-digitalnim-tokenima",
+  "naziv": "Pravilnik o izveštavanju pružaoca usluga povezanih s digitalnim tokenima",
+  "vrsta": "pravilnik",
+  "donosilac": "Komisija za hartije od vrednosti",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-digitalnoj-imovini",
+      "clanovi": [
+        "10",
+        "125"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-trzistu-kapitala",
+      "clanovi": [
+        "327"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-01-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/830192e8-c478-4a7c-a45f-5446dd33a6f8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/830192e8-c478-4a7c-a45f-5446dd33a6f8?lawActId=438121",
+    "pis_guid": "830192e8-c478-4a7c-a45f-5446dd33a6f8",
+    "pis_id": 438121,
+    "verzija_guid": "a6e0f6c5-8e0a-4630-bd09-f4da7d7422fb",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2025/3/1",
+    "glasnici_u_pis": [
+      "3/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e9b8659544822abd31fc07b2a69eecae937ad60447c45bf05448a53362f1c54d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

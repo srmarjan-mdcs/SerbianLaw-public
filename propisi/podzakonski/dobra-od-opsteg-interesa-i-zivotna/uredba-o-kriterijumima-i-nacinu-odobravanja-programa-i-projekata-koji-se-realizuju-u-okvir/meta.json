@@ -1,0 +1,68 @@
+{
+  "id": "uredba-o-kriterijumima-i-nacinu-odobravanja-programa-i-projekata-koji-se-realizuju-u-okvir",
+  "naziv": "Uredba o kriterijumima i načinu odobravanja programa i projekata koji se realizuju u okviru Mehanizma čistog razvoja",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-vazduha",
+      "clanovi": [
+        "50"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "3. Vazduh"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-06-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c96d3807-5ee6-4da2-ac81-f7f45169284b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c96d3807-5ee6-4da2-ac81-f7f45169284b?lawActId=422184",
+    "pis_guid": "c96d3807-5ee6-4da2-ac81-f7f45169284b",
+    "pis_id": 422184,
+    "verzija_guid": "B61E22E4-197E-4210-8CB3-9C33423EFC10",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2010/44/1",
+    "glasnici_u_pis": [
+      "44/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "58ba8b476d3492e853e672dbcd457c364e32ec064ddec19b6f94082032a902ab",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

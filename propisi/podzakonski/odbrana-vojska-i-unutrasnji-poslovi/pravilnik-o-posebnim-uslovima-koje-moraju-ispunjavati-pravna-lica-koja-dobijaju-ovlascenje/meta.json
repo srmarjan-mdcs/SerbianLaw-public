@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-posebnim-uslovima-koje-moraju-ispunjavati-pravna-lica-koja-dobijaju-ovlascenje",
+  "naziv": "Pravilnik o posebnim uslovima koje moraju ispunjavati pravna lica koja dobijaju ovlašćenje za obavljanje poslova kontrolisanja instalacija i uređaja za gašenje požara i instalacija posebnih sistema",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar unutrašnjih poslova",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-od-pozara",
+      "clanovi": [
+        "44"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "13. Zaštita od požara"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "52/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-06-17"
+    },
+    {
+      "broj": "59/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-06-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "59/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/902301bb-3752-45f8-969f-5efd149edfea",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/902301bb-3752-45f8-969f-5efd149edfea?lawActId=423401",
+    "pis_guid": "902301bb-3752-45f8-969f-5efd149edfea",
+    "pis_id": 423401,
+    "verzija_guid": "F4ACCD71-374B-423D-810B-D76F69A8086F",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2015/52/1",
+    "glasnici_u_pis": [
+      "52/2015",
+      "59/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d134a320bab80476ee97b660ee6166193960a6ef16b0cffe722b1a69f99cceda",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

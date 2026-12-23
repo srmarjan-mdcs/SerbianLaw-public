@@ -1,0 +1,77 @@
+{
+  "id": "pravilnik-o-sprovodjenju-odredaba-zakona-o-digitalnoj-imovini-koje-se-odnose-na-davanje-do",
+  "naziv": "Pravilnik o sprovođenju odredaba Zakona o digitalnoj imovini koje se odnose na davanje dozvole za pružanje usluga povezanih s digitalnim tokenima i saglasnosti Komisije za hartije od vrednosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Komisija za hartije od vrednosti",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-digitalnoj-imovini",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-trzistu-kapitala",
+      "clanovi": [
+        "241",
+        "262"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o tržištu kapitala",
+      "pis_id": 431321,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "69/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-07-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "69/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c6c5134b-2b15-46cb-8fa0-fd92a795d354",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c6c5134b-2b15-46cb-8fa0-fd92a795d354?lawActId=432501",
+    "pis_guid": "c6c5134b-2b15-46cb-8fa0-fd92a795d354",
+    "pis_id": 432501,
+    "verzija_guid": "8327FC22-6B86-412A-8657-E0972FA36F46",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2021/69/1",
+    "glasnici_u_pis": [
+      "69/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fb97b2250f31ecb12a1d243776d94009b67d872900d7679872d3c7edf703707c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

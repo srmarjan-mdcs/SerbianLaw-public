@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-odredjivanju-broja-tuzilackih-pripravnika",
+  "naziv": "Pravilnik o određivanju broja tužilačkih pripravnika",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar pravde",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnom-tuzilastvu",
+      "clanovi": [
+        "122"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "2. Tužilaštvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "108/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-12-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "108/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2c53aa0f-6054-42e4-8f7d-f313fb3d742b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2c53aa0f-6054-42e4-8f7d-f313fb3d742b?lawActId=424416",
+    "pis_guid": "2c53aa0f-6054-42e4-8f7d-f313fb3d742b",
+    "pis_id": 424416,
+    "verzija_guid": "8119AD57-341C-4345-B8F3-42AEF6ECB670",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2017/108/7",
+    "glasnici_u_pis": [
+      "108/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e1fadf9b9adaf8ce7a2180fcaeb83bb5a1ca3e3e5d61225e0638ae7c4450cf0f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

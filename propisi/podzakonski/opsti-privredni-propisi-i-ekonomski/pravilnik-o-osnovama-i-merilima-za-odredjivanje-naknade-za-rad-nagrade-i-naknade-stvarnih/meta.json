@@ -1,0 +1,95 @@
+{
+  "id": "pravilnik-o-osnovama-i-merilima-za-odredjivanje-naknade-za-rad-nagrade-i-naknade-stvarnih",
+  "naziv": "Pravilnik o osnovama i merilima za određivanje naknade za rad, nagrade i naknade stvarnih troškova poverenicima (prečišćen tekst)",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-stecaju-i-likvidaciji-banaka-i-drustava-za-osiguranje",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-agenciji-za-osiguranje-depozita",
+      "clanovi": [
+        "13"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o Agenciji za osiguranje depozita",
+      "pis_id": 423056,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Statut Agencije za osiguranje depozita",
+      "pis_id": 423877,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "126/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-10-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "126/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a747ca8a-9b6d-4d6f-9cb0-3b2ab6b9a9d5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a747ca8a-9b6d-4d6f-9cb0-3b2ab6b9a9d5?lawActId=431070",
+    "pis_guid": "a747ca8a-9b6d-4d6f-9cb0-3b2ab6b9a9d5",
+    "pis_id": 431070,
+    "verzija_guid": "F47653C5-16ED-42C2-9D30-30693700E7F0",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2020/126/1",
+    "glasnici_u_pis": [
+      "126/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0d10df37c1121ebc9cf63673ef4bdac1193459b32b1c6294b51731fae44d005d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-metodama-rada-u-oblasti-geomagnetizma-i-aeronomije",
+  "naziv": "Pravilnik o metodama rada u oblasti geomagnetizma i aeronomije",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Republičkog geodetskog zavoda",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "181"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "1. Premer i katastar"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/39684107-9c57-4bc9-887a-dd4232782818",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/39684107-9c57-4bc9-887a-dd4232782818?lawActId=421963",
+    "pis_guid": "39684107-9c57-4bc9-887a-dd4232782818",
+    "pis_id": 421963,
+    "verzija_guid": "68763DC3-AFF6-4207-AAB4-D0E73AC8172B",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2017/17/1",
+    "glasnici_u_pis": [
+      "17/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "725443265583bb38ac048df8fd0c89cb70c7d13d4ac40c95314cdd9d7bfdff0c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

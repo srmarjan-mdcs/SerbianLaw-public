@@ -1,0 +1,1881 @@
+{
+ "akt": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem",
+ "verzija": "122/2020",
+ "uvod": [
+  "Na osnovu člana 181. stav 2. tačka 17) Zakona o državnom premeru i katastru („Službeni glasnik RS”, br. 72/09, 18/10, 65/13, 15/15 – US, 96/15, 47/17 – autentično tumačenje, 113/17 – dr. zakon, 27/18 – dr. zakon, 41/18 – dr. zakon i 9/20 – dr. zakon) i člana 17. stav 4. i člana 24. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 7/14 – US, 44/14 i 30/18 – dr. zakon),",
+  "Direktor Republičkog geodetskog zavoda donosi",
+  "PRAVILNIK",
+  "o geodetsko-tehničkim normativima, metodama i načinu rada u oblasti uređenja zemljišne teritorije komasacijom",
+  "\"Službeni glasnik RS\", broj 122 od 9. oktobra 2020."
+ ],
+ "sluzbeni_glasnik": [
+  "122/2020"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "1. Predmet uređivanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se tehnički normativi, metode i način realizacije geodetsko-tehničkih radova u postupku uređenja zemljišne teritorije komasacijom.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-1/st-1"
+    },
+    {
+     "tekst": "U postupku uređenja zemljišne teritorije komasacijom primenjuju se obrasci koji su kao prilozi od 1 do 19 odštampani uz ovaj pravilnik i čine njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-1/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "2. Značenje izraza",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi i skraćenice upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-2/st-1/t-1",
+       "tekst": "1) „komasacija” obuhvata planske, organizacione, pravne, ekonomske i tehničke mere koje se sprovode u cilju ukrupnjavanja i poboljšanja prirodnih i ekoloških uslova na zemljištu, u skladu sa Zakonom o poljoprivrednom zemljištu („Službeni glasnik RS”, br. 62/06, 65/08 – dr. zakon, 41/09, 112/15, 80/17 i 95/18 – dr. zakon);"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-2/st-1/t-2",
+       "tekst": "2) „e-šalter” ili „elektronski šalter” jeste informacioni sistem koji se sastoji od tehničke opreme (servera i drugih hardverskih uređaja, komunikacijske opreme) i baza podataka i softverskih programa kao jedinstven centralni sistem za povezivanje korisnika;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-2/st-1/t-3",
+       "tekst": "3) „program komasacije” predstavlja osnovu za uređenje zemljišne teritorije komasacijom, kao i osnovu za donošenje odluke o sprovođenju programa komasacije, u skladu sa podzakonskim aktom kojim se uređuju sadržina, postupak izrade i donošenja programa komasacije;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-2/st-1/t-4",
+       "tekst": "4) „komisija za komasaciju” je komisija koja sprovodi postupak komasacije, u skladu sa Zakonom o poljoprivrednom zemljištu;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-2/st-1/t-5",
+       "tekst": "5) „potkomisija” je potkomisija za komasacionu procenu zemljišta, potkomisija za procenu vrednosti dugogodišnjih zasada i objekata i druga stručna tela za preduzimanje pojedinih radnji u postupku komasacije, u skladu sa Zakonom o poljoprivrednom zemljištu;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-2/st-1/t-6",
+       "tekst": "6) „idejni projekat” je idejni projekat geodetsko-tehničkih radova u oblasti komasacionog premera i uređenja zemljišne teritorije komasacijom izrađen na osnovu programa komasacije, koji sadrži jedno ili više idejnih rešenja za izvođenje geodetsko-tehničkih radova razrađenih do nivoa potrebnog za donošenje odluke o izboru najpovoljnijeg idejnog rešenja, u skladu sa podzakonskim aktom kojim se uređuje sadržina tehničke dokumentacije za izvođenje geodetsko-tehničkih radova (projekata) u komasaciji;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-2/st-1/t-7",
+       "tekst": "7) „glavni projekat” je glavni projekat geodetsko-tehničkih radova u oblasti komasacionog premera i uređenja zemljišne teritorije komasacijom, izrađen na osnovu programa komasacije ili idejnog projekta ukoliko je isti izrađen, u skladu sa podzakonskim aktom kojim se uređuje sadržina tehničke dokumentacije za izvođenje geodetsko-tehničkih radova (projekata) u komasaciji;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-2/st-1/t-8",
+       "tekst": "8) „ugovor” predstavlja ugovor kojim se regulišu prava i obaveze u pogledu izvođenja geodetsko-tehničkih radova na komasacionom premeru i uređenju zemljišne teritorije komasacijom, zaključen između jedinice lokalne samouprave i izvođača radova;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-2/st-1/t-9",
+       "tekst": "9) „izvođač radova” je geodetska organizacija ili nosilac ugovornog grupisanja geodetskih organizacija, koji ispunjavaju uslove za izvođenje geodetskih radova definisane Zakonom o državnom premeru i katastru („Službeni glasnik RS”, br. 72/09, 18/10, 65/13, 15/15 – US, 96/15, 47/17 – autentično tumačenje, 113/17 – dr. zakon, 27/18 – dr. zakon, 41/18 – dr. zakon i 9/20 – dr. zakon – u daljem tekstu: Zakon);"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-2/st-1/t-10",
+       "tekst": "10) „komasacioni premer” je državni premer u postupku uređenja zemljišne teritorije komasacijom, u skladu sa Zakonom;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-2/st-1/t-11",
+       "tekst": "11) „komasaciono područje” predstavlja područje na kom se izvode/vrše komasacioni premer i komasacija, a koje obuhvata površinu jedne ili više susednih katastarskih opština, deo katastarske opštine ili delove više susednih katastarskih opština;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-2/st-1/t-12",
+       "tekst": "12) „oglasna tabla” je oglasna tabla koju Republički geodetski zavod (u daljem tekstu: Zavod) uspostavlja na svojoj veb prezentaciji radi javnog saopštavanja odnosno objavljivanja svih akata koje Zavod donese u postupku uređenja zemljišne teritorije komasacijom;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-2/st-1/t-13",
+       "tekst": "13) „baza podataka katastra nepokretnosti” jeste skup geoprostornih i drugih podataka o nepokretnostima, stvarnim i određenim obligacionim pravima na njima;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-2/st-1/t-14",
+       "tekst": "14) „granica komasacionog područja” je granica područja definisanog u tački 11) ovog člana, koja je definisana u programu komasacije, odluci o usvajanju programa komasacije, odnosno u odluci o sprovođenju komasacije;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-2/st-1/t-15",
+       "tekst": "15) „učesnici komasacije” su imaoci prava na parcelama i držaoci parcela koje čine komasaciono područje za koje se izrađuje program komasacije, uključujući i lica koja imaju pravni interes na zemljištu u komasacionom području, kao i imaoci prava na parcelama koje se ne nalaze u komasacionom području, a na čije korišćenje utiču ili mogu da utiču mere sprovedene u postupku sprovođenja komasacije, u skladu sa podzakonskim aktom kojim se uređuju sadržina, postupak izrade i donošenja programa komasacije;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-2/st-1/t-16",
+       "tekst": "16) „baza podataka faktičkog stanja” jeste skup geoprostornih i drugih podataka o nepokretnostima, stvarnim i određenim obligacionim pravima na njima koja je nastala kao rezultat utvrđivanja faktičkog stanja."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "3. Način komunikacije i dostava dokumenata",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Komunikacija između Zavoda sa jedne strane i jedinice lokalne samouprave, komisije za komasaciju i izvođača radova sa druge strane, realizuje se preko e-šaltera.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-3/st-1"
+    },
+    {
+     "tekst": "Dostava podataka i dokumenata veličine preko 400 Mb vrši se putem digitalnih medija.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-3/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "4. Osnov za izvođenje geodetsko-tehničkih radova u postupku uređenja zemljišne teritorije komasacijom",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Osnov za izvođenje geodetsko-tehničkih radova u postupku uređenja zemljišne teritorije komasacijom čine:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-4/st-1/t-1",
+       "tekst": "1) odluka o izradi programa komasacije usvojena od strane skupštine jedinice lokalne samouprave, na osnovu koje se vrši podnošenje zahteva za preuzimanje podataka iz člana 5. ovog pravilnika za potrebe izrade programa komasacije;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-4/st-1/t-2",
+       "tekst": "2) ugovor o izradi programa komasacije, zaključen između jedinice lokalne samouprave i nosioca izrade programa komasacije;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-4/st-1/t-3",
+       "tekst": "3) zapisnik o preuzimanju podataka za potrebe izrade programa komasacije, u skladu sa članom 7. ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-4/st-1/t-4",
+       "tekst": "4) program komasacije, izrađen u skladu sa podzakonskim aktom kojim se uređuju sadržina, postupak izrade i donošenja programa komasacije;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-4/st-1/t-5",
+       "tekst": "5) saglasnost ministarstva nadležnog za poslove poljoprivrede sa programom komasacije iz tačke 4) ovog člana, u skladu sa Zakonom o poljoprivrednom zemljištu;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-4/st-1/t-6",
+       "tekst": "6) saglasnost ministarstva nadležnog za poslove šumarstva, a na teritoriji autonomne pokrajine saglasnost nadležnog organa autonomne pokrajine sa programom komasacije iz tačke 4) ovog člana, u skladu sa Zakonom o šumama („Službeni glasnik RS”, br. 30/10, 93/12, 89/15 i 95/18 – dr. zakon);"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-4/st-1/t-7",
+       "tekst": "7) odluka o usvajanju programa komasacije od strane skupštine jedinice lokalne samouprave, na osnovu koje se donose načela komasacije i izrađuje tehnička dokumentacija, u skladu sa Zakonom o poljoprivrednom zemljištu;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-4/st-1/t-8",
+       "tekst": "8) odluka o sprovođenju komasacije na osnovu programa komasacije, odluka o obrazovanju komisije za komasaciju, odluka o obrazovanju potkomisija, u skladu sa Zakonom o poljoprivrednom zemljištu;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-4/st-1/t-9",
+       "tekst": "9) ugovor o izradi idejnog, odnosno glavnog projekta, zaključen između jedinice lokalne samouprave i nosioca izrade idejnog, odnosno glavnog projekta;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-4/st-1/t-10",
+       "tekst": "10) zapisnik, odnosno ugovor o preuzimanju podataka za potrebe izrade idejnog, odnosno glavnog projekta, u skladu sa članom 7. ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-4/st-1/t-11",
+       "tekst": "11) idejni projekat, izrađen na osnovu usvojenog programa komasacije, a u skladu sa podzakonskim aktom kojim se uređuje sadržaj tehničke dokumentacije u postupku uređenja zemljišne teritorije komasacijom;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-4/st-1/t-12",
+       "tekst": "12) izveštaj o stručnoj kontroli idejnog projekta (ukoliko je idejni projekat izrađen), u skladu sa podzakonskim aktom kojim se uređuje sadržaj tehničke dokumentacije u postupku uređenja zemljišne teritorije komasacijom;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-4/st-1/t-13",
+       "tekst": "13) glavni projekat, izrađen na osnovu usvojenog programa komasacije ili prihvaćenog idejnog rešenja iz idejnog projekta (ukoliko je idejni projekat izrađen), a u skladu sa podzakonskim aktom kojim se uređuje sadržaj tehničke dokumentacije u postupku uređenja zemljišne teritorije komasacijom;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-4/st-1/t-14",
+       "tekst": "14) ugovor o vršenju tehničke kontrole glavnog projekta, zaključen između jedinice lokalne samouprave i vršioca tehničke kontrole glavnog projekta, u skladu sa Zakonom;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-4/st-1/t-15",
+       "tekst": "15) izveštaj o izvršenoj tehničkoj kontroli glavnog projekta, u skladu sa podzakonskim aktom kojim se uređuje sadržaj tehničke dokumentacije u postupku uređenja zemljišne teritorije komasacijom;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-4/st-1/t-16",
+       "tekst": "16) ugovor o izvođenju geodetsko-tehničkih radova zaključen između jedinice lokalne samouprave i izvođača radova."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "5. Preuzimanje podataka od Zavoda",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za potrebe izrade programa komasacije, idejnog i glavnog projekta i izvođenja radova na komasacionom premeru i uređenju zemljišne teritorije komasacijom, jedinica lokalne samouprave podnosi osnovnoj unutrašnjoj jedinici Zavoda nadležnoj za poslove katastra nepokretnosti zahtev za izdavanje podataka koji se odnose na komasaciono područje (prilozi 1 i 2).",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-5/st-1"
+    },
+    {
+     "tekst": "Zahtev iz stava 1. ovog člana obavezno sadrži naziv katastarske opštine ili katastarskih opština ukoliko je komasacionim područjem obuhvaćeno više katastarskih opština, odnosno spisak parcela dostavljen kao prilog zahtevu u csv ili txt formatu, ukoliko se komasacija sprovodi na delu jedne ili na delovima više katastarskih opština.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-5/st-2"
+    },
+    {
+     "tekst": "Zavod obezbeđuje preuzimanje traženih podataka iz stava 1. ovog člana putem digitalne platforme Geosrbija, kreiranjem naloga za pristup i korišćenje servisa za preuzimanje setova podataka sa informacijom o ažurnosti podataka, a setove podataka koji nisu dostupni na digitalnoj platformi Geosrbija, osnovna unutrašnja jedinica Zavoda nadležna za poslove katastra nepokretnosti priprema i dostavlja podnosiocu zahteva putem digitalnih medija, u roku od 15 dana od dana podnošenja zahteva iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-5/st-3"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "5. Preuzimanje podataka od Zavoda",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za potrebe izrade programa komasacije Zavod ustupa podatke iz svoje nadležnosti definisane u podzakonskom aktu kojim se uređuju sadržina, postupak izrade i donošenja programa komasacije.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-6/st-1"
+    },
+    {
+     "tekst": "Osnovna unutrašnja jedinica Zavoda nadležna za poslove stručnog nadzora vrši pregled pripremljenih podataka iz stava 1. ovog člana i priprema izveštaj o njihovoj potpunosti i kvalitetu, koji se dostavlja jedinici lokalne samouprave zajedno sa podacima.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-6/st-2"
+    },
+    {
+     "tekst": "Za potrebe izrade idejnog ili glavnog projekta Zavod ustupa skupove podataka koji se odnose na komasaciono područje, a koji obuhvataju:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-6/st-3/t-1",
+       "tekst": "1) spisak koordinata svih tačaka geodetske osnove;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-6/st-3/t-2",
+       "tekst": "2) spisak koordinata granice katastarske opštine sa zapisnicima razgraničenja katastarskih opština;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-6/st-3/t-3",
+       "tekst": "3) granice statističkih krugova;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-6/st-3/t-4",
+       "tekst": "4) podatke o granici građevinskog rejona;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-6/st-3/t-5",
+       "tekst": "5) satelitske snimke u UTM projekciji;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-6/st-3/t-6",
+       "tekst": "6) digitalni ortofoto u UTM projekciji;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-6/st-3/t-7",
+       "tekst": "7) digitalni katastarski plan;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-6/st-3/t-8",
+       "tekst": "8) katastarski plan katastra nepokretnosti u vektorskom obliku nastao digitalizacijom skeniranih i georeferenciranih podloga u UTM projekciji;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-6/st-3/t-9",
+       "tekst": "9) alfanumeričke podatke baze podataka katastra nepokretnosti;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-6/st-3/t-10",
+       "tekst": "10) plan katastra vodova;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-6/st-3/t-11",
+       "tekst": "11) adresni registar;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-6/st-3/t-12",
+       "tekst": "12) registar prostornih jedinica;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-6/st-3/t-13",
+       "tekst": "13) osnovnu državnu kartu;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-6/st-3/t-14",
+       "tekst": "14) podatke iz Registra cena nepokretnosti."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-6/st-3"
+    },
+    {
+     "tekst": "Za potrebe izvođenja radova na komasacionom premeru i uređenju zemljišne teritorije komasacijom Zavod ustupa setove podataka iz stava 3. ovog člana, sa datumom ažurnosti koji odgovara datumu odluke o obnovi katastra nepokretnosti prema podacima komasacionog premera iz člana 9. stav 1. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-6/st-4"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "5. Preuzimanje podataka od Zavoda",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "O preuzimanju podataka iz člana 6. ovog pravilnika sastavlja se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-7/st-1/t-1",
+       "tekst": "1) ugovor o pristupu i preuzimanju podataka preko servisa na digitalnoj platformi Geosrbija, koji sadrži podatke o: nazivu seta podataka, formatu svakog pojedinačnog seta podataka i podacima za pristup servisima, sa izjavom nosioca izrade idejnog i glavnog projekta i izvođača radova o prihvatanju uslova korišćenja servisa ili"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-7/st-1/t-2",
+       "tekst": "2) zapisnik o preuzimanju podataka, koji sadrži podatke o: datumu i vremenu preuzimanja, nazivu seta podataka, formatu i veličini svakog pojedinačnog seta podataka, potpisanu i overenu izjavu o preuzimanju podataka, broj kopija koje se preuzimaju."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-7/st-1"
+    },
+    {
+     "tekst": "Uz akte iz stava 1. ovog člana dostavlja se i izjava jedinice lokalne samouprave da će preuzeti podaci biti korišćeni isključivo za potrebe navedene u zahtevu iz člana 5. stav 1. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "6. Prijava radova na komasacionom području",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izvođač radova je dužan da u roku od sedam dana od dana potpisivanja ugovora o izvođenju geodetsko-tehničkih radova iz člana 4. tačka 16) ovog pravilnika radove prijavi nadležnoj službi za katastar nepokretnosti (u daljem tekstu: Služba) preko e-šaltera, pri čemu prijava radova obavezno sadrži podatke o (Prilog 3):",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-8/st-1/t-1",
+       "tekst": "1) investitoru radova;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-8/st-1/t-2",
+       "tekst": "2) izvođaču radova;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-8/st-1/t-3",
+       "tekst": "3) komasacionom području (naziv katastarske opštine ili katastarskih opština ukoliko je komasacijom obuhvaćena teritorija više susednih katastarskih opština, odnosno spisak parcela po katastarskim opštinama ukoliko se komasacija sprovodi na delu jedne ili na delovima više susednih katastarskih opština u formi priloga prijavi radova u csv ili txt formatu);"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-8/st-1/t-4",
+       "tekst": "4) datum početka i rok završetka radova;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-8/st-1/t-5",
+       "tekst": "5) ugovor o izvođenju geodetsko-tehničkih radova iz člana 4. tačka 16) ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-8/st-1/t-6",
+       "tekst": "6) glavni projekat za izvođenje geodetsko-tehničkih radova (projekata) u oblasti komasacionog premera i uređenja zemljišne teritorije komasacijom iz člana 4. tačka 13) ovog pravilnika, izrađen na osnovu usvojenog programa komasacije, odnosno idejnog projekta kada je idejni projekat izrađen, osim ukoliko je Zavod izvršio tehničku kontrolu glavnog projekta u skladu sa članom 4. tačka 15) ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-8/st-1/t-7",
+       "tekst": "7) izveštaj o tehničkoj kontroli glavnog projekta, osim ukoliko je Zavod izvršio tehničku kontrolu glavnog projekta u skladu sa članom 4. tačka 15) ovog pravilnika."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-8/st-1"
+    },
+    {
+     "tekst": "Po prijavi radova nadležna Služba iz stava 1. ovog člana prosleđuje prijavu osnovnoj unutrašnjoj jedinici Zavoda nadležnoj za poslove stručnog nadzora nad geodetsko-tehničkim radovima u oblasti uređenja zemljišne teritorije komasacijom, koja daje predlog za izradu odluke o obnovi katastra nepokretnosti putem komasacionog premera i predlog za donošenje rešenja o određivanju vršilaca stručnog nadzora.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-8/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "7. Odluka o obnovi katastra nepokretnosti prema podacima komasacionog premera",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na osnovu predloga iz člana 8. stav 2. ovog pravilnika i člana 110. stav 2. Zakona, direktor Zavoda donosi odluku o obnovi katastra nepokretnosti prema podacima komasacionog premera, najkasnije osmog radnog dana od dana prijave radova iz člana 8. stav 1. ovog pravilnika, koja se objavljuje na oglasnoj tabli Zavoda i sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-9/st-1/t-1",
+       "tekst": "1) naziv opštine ili grada;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-9/st-1/t-2",
+       "tekst": "2) naziv katastarskih opština i njihovih delova koji su obuhvaćeni komasacionim premerom;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-9/st-1/t-3",
+       "tekst": "3) površinu područja komasacionog premera;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-9/st-1/t-4",
+       "tekst": "4) spisak parcela po katastarskim opštinama, ukoliko područje komasacionog premera obuhvata deo jedne ili delove više susednih katastarskih opština;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-9/st-1/t-5",
+       "tekst": "5) planirano vreme za realizaciju komasacionog premera preuzeto iz ugovora iz člana 4. tačka 16) ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-9/st-1/t-6",
+       "tekst": "6) obrazloženje odluke, koje sadrži informacije o donetim odlukama jedinice lokalne samouprave, programu komasacije, idejnom projektu, glavnom projektu, razlozima za sprovođenje komasacije."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-9/st-1"
+    },
+    {
+     "tekst": "Danom donošenja odluke iz stava 1. ovog člana nadležna Služba:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-9/st-2/t-1",
+       "tekst": "1) uz podršku organizacione jedinice Zavoda nadležne za poslove informaciono-komunikacionih tehnologija pokreće postupak upisa zabeležbe postupka komasacije u bazi podataka katastra nepokretnosti na svim parcelama obuhvaćenim komasacionim područjem, u skladu sa članom 15. stav 1. tačka 12) Zakona o postupku upisa u katastar nepokretnosti i vodova („Službeni glasnik RS”, br. 41/18, 95/18, 31/19 i 15/20);"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-9/st-2/t-2",
+       "tekst": "2) prestaje sa provođenjem promena u bazi podataka katastra nepokretnosti na svim parcelama obuhvaćenim komasacionim područjem, odnosno provođenje promena prelazi u nadležnost komisije za komasaciju i izvođača radova, izuzev upisa zabeležbe u skladu sa članom 15. stav 1. tačka 13) Zakona o postupku upisa u katastar nepokretnosti i vodova, a na osnovu dostavljenog zapisnika o utvrđivanju faktičkog stanja iz člana 18. stav 3. tačka 5) ovog pravilnika."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-9/st-2"
+    },
+    {
+     "tekst": "Komisija za komasaciju je dužna da ažurnu bazu podataka dostavlja Zavodu svakog radnog dana po provođenju svih promena.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-9/st-3"
+    },
+    {
+     "tekst": "Zahtev za provođenje promene iz stava 2. tačka 2) ovog člana obveznici dostave dostavljaju komisiji za komasaciju preko e-šaltera.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-9/st-4"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "8. Rešenje o određivanju vršilaca stručnog nadzora",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Stručni nadzor nad realizacijom geodetsko-tehničkih radova u postupku komasacionog premera i uređenja zemljišne teritorije komasacijom vrši Zavod, u skladu sa Zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-10/st-1"
+    },
+    {
+     "tekst": "Na osnovu predloga iz člana 8. stav 2. ovog pravilnika, direktor Zavoda donosi rešenje o određivanju vršilaca stručnog nadzora, koje se dostavlja vršiocima stručnog nadzora, jedinici lokalne samouprave i izvođaču radova.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-10/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. FAZE SPROVOĐENJA KOMASACIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uređenje zemljišne teritorije komasacijom realizuje se po sledećim fazama:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-11/st-1/t-1",
+       "tekst": "1) prethodni radovi;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-11/st-1/t-2",
+       "tekst": "2) izrada projekta novog stanja;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-11/st-1/t-3",
+       "tekst": "3) izrada dokumentacije za raspodelu komasacione mase;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-11/st-1/t-4",
+       "tekst": "4) raspodela komasacione mase;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-11/st-1/t-5",
+       "tekst": "5) uvođenje u posed;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-11/st-1/t-6",
+       "tekst": "6) završni radovi."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. FAZE SPROVOĐENJA KOMASACIJE",
+   "odeljak": "1. Prethodni radovi",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prethodni radovi su faza komasacije koja se sastoji iz sledećih aktivnosti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-12/st-1/t-1",
+       "tekst": "1) identifikacija i obeležavanje granice komasacionog područja;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-12/st-1/t-2",
+       "tekst": "2) utvrđivanje faktičkog stanja;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-12/st-1/t-3",
+       "tekst": "3) geodetsko snimanje detalja na komasacionom području;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-12/st-1/t-4",
+       "tekst": "4) komasaciona procena zemljišta."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-12/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. FAZE SPROVOĐENJA KOMASACIJE",
+   "odeljak": "1. Prethodni radovi",
+   "pododeljak": "a) Identifikacija i obeležavanje granice komasacionog područja",
+   "stavovi": [
+    {
+     "tekst": "Granica komasacionog područja definisana je u programu komasacije, odluci o usvajanju programa komasacije, odnosno u odluci o sprovođenju komasacije.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-13/st-1"
+    },
+    {
+     "tekst": "Identifikacija i obeležavanje granice komasacionog područja vrši se na osnovu numeričkih podataka postojećeg premera i katastra nepokretnosti, podataka registra prostornih jedinica, registra državne granice i elaborata omeđavanja katastarske opštine.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-13/st-2"
+    },
+    {
+     "tekst": "Za potrebe identifikacije granice komasacionog područja skupština jedinice lokalne samouprave na predlog komisije za komasaciju obrazuje komisiju za identifikaciju granice komasacionog područja sastavljenu od pet članova, pri čemu:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-13/st-3/t-1",
+       "tekst": "1) jedan član komisije je geodetski stručnjak zaposlen u geodetskoj organizaciji koja je izvođač radova;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-13/st-3/t-2",
+       "tekst": "2) četiri člana se biraju iz reda stanovnika, pri čemu se, ukoliko granica komasacionog područja predstavlja granicu katastarske opštine, po dva člana biraju iz reda stanovnika naseljenih na području katastarskih opština čija granica se utvrđuje."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-13/st-3"
+    },
+    {
+     "tekst": "U slučaju kada granica komasacionog područja predstavlja granicu opštine, komisiju za identifikaciju granice komasacionog područja sporazumno obrazuju skupštine jedinica lokalnih samouprava koje se graniče i čija se granica identifikuje i obeležava.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-13/st-4"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. FAZE SPROVOĐENJA KOMASACIJE",
+   "odeljak": "1. Prethodni radovi",
+   "pododeljak": "a) Identifikacija i obeležavanje granice komasacionog područja",
+   "stavovi": [
+    {
+     "tekst": "Obeležavanje granice komasacionog područja vrši izvođač radova postavljanjem graničnih tačaka na graničnoj liniji komasacionog područja poštujući sledeća pravila:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-14/st-1/t-1",
+       "tekst": "1) granične tačke se obeležavaju belegama sa oznakom centra belege;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-14/st-1/t-2",
+       "tekst": "2) susedne belege na granici komasacionog područja se dogledaju;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-14/st-1/t-3",
+       "tekst": "3) udaljenost susednih belega na granici komasacionog područja na pravcu ne sme biti veća od 500 m;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-14/st-1/t-4",
+       "tekst": "4) kriva granična linija se obeležava nizom belega tako da najveće rastojanje te krive granične linije od duži koja spaja dve susedne belege (strela luka) ne bude veća od vrednosti dvostruke standardne devijacije horizontalnog položaja za utvrđenu klasu tačnosti za to područje (Prilog 4);"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-14/st-1/t-5",
+       "tekst": "5) nepristupačna granična tačka obeležava se pomoćnim belegama čiji položaj omogućava nedvosmisleno određivanje granične linije;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-14/st-1/t-6",
+       "tekst": "6) na mestima gde granična linija seče stalni objekat širi od 10 m (put, železnička pruga, potok, reka i dr.) postavljaju se dve belege, sa obe strane po jedna; u slučaju nepogodnosti za postavljanje na takvim mestima belege se mogu izmaći po graničnoj liniji do mesta pogodnog za postavljanje, što se unosi u izveštaj o obeležavanju granice komasacionog područja;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-14/st-1/t-7",
+       "tekst": "7) kada granična linija ide ivicom nekog stalnog objekta granične belege se postavljaju samo na početku i na kraju, a prelomi se ne obeležavaju bez obzira na dužinu i oblik objekta;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-14/st-1/t-8",
+       "tekst": "8) kada granična linija katastarske opštine ide sredinom dugačke parcele (saobraćajnica, vodotok i sl.) koja pripada obema katastarskim opštinama, obeležavanje granice se vrši tako što se sa obe strane objekta postavlja po jedna belega (dvostruka belega);"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-14/st-1/t-9",
+       "tekst": "9) kada granična linija prelazi sa jednog zajedničkog objekta na drugi zajednički objekat, granična tačka se određuje u preseku središnjih linija, a belege se postavljaju na isti način kao u tački 6) ovog člana."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-14/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. FAZE SPROVOĐENJA KOMASACIJE",
+   "odeljak": "1. Prethodni radovi",
+   "pododeljak": "a) Identifikacija i obeležavanje granice komasacionog područja",
+   "stavovi": [
+    {
+     "tekst": "Numerisanje graničnih tačaka komasacionog područja vrši se poštujući sledeća pravila:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-15/st-1/t-1",
+       "tekst": "1) granične tačke se numerišu brojevima od 1 do n u okviru katastarske opštine;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-15/st-1/t-2",
+       "tekst": "2) dvostruke granične tačke iz člana 14. tačka 8) ovog pravilnika numerišu se istim brojem;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-15/st-1/t-3",
+       "tekst": "3) granične belege koja pripadaju parovima dvostrukih belega iz člana 14. tačka 9) ovog pravilnika numerišu se brojevima obe belege razdvojenim crticom;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-15/st-1/t-4",
+       "tekst": "4) granične belege umetnute između dve postojeće belege nose brojeve u vidu razlomka, s tim što se u brojiocu nalazi broj prethodne belege (belega sa manjim brojem), a u imeniocu broj umetnute belege počevši od 1 pa nadalje;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-15/st-1/t-5",
+       "tekst": "5) ako se između već umetnutih tačaka iz tačke 4) ovog člana umetnu nove belege, tada se broju prethodne belege u imeniocu dodaju mala slova azbuke."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-15/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. FAZE SPROVOĐENJA KOMASACIJE",
+   "odeljak": "1. Prethodni radovi",
+   "pododeljak": "a) Identifikacija i obeležavanje granice komasacionog područja",
+   "stavovi": [
+    {
+     "tekst": "U slučaju postojanja spora o granici komasacionog područja, koja je istovremeno granica katastarske opštine, sporni deo granične linije se obeležava prema zahtevima strana u sporu istim belegama kao granica komasacionog područja, a numerisanje graničnih belega spornog dela granične linije vrši se između dve nesporne granične belege tako što se jedna sporna linija numeriše rimskim brojevima, a druga označava velikim slovima azbuke.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-16/st-1"
+    },
+    {
+     "tekst": "Komisija za identifikaciju granice komasacionog područja iz člana 13. stav 3. ovog pravilnika podnosi jedinici lokalne samouprave pismeni izveštaj sa skicom omeđavanja spornog dela.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-16/st-2"
+    },
+    {
+     "tekst": "O identifikaciji i obeležavanju granične linije komasacionog područja izvođač radova izrađuje elaborat obeležavanja granice komasacionog područja, koji sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-16/st-3/t-1",
+       "tekst": "1) izveštaj o obeležavanju granice komasacionog područja, koji potpisuju komisija za identifikaciju granice komasacionog područja i izvođač radova, a koji sadrži: osnovne podatke o komasacionom području, opis postupka obeležavanja graničnih tačaka, vrstu i broj belege, opis mesta gde se belega nalazi, informaciju da li je granična linija između dve susedne belege prava ili krivudava, u padu ili usponu i pored kojih posednika i kultura prolazi sa leve i sa desne strane, rastojanju između belega, postojanju spora iz stava 1. ovog člana, izveštaj komisije za identifikaciju granice komasacionog područja kojim se konstatuje da li granica katastarske opštine odgovara granici katastarske opštine definisanoj u podacima postojećeg premera i da li je granicu potrebno izmeniti ili da je identifikovana nova granica katastarske opštine (u slučaju kada je deo granice komasacionog područja istovremeno granica katastarske opštine) i potrebna objašnjenja skice obeležavanja;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-16/st-3/t-2",
+       "tekst": "2) spisak promena, u slučajevima kada granica komasacionog područja seče katastarske parcele, kada se vrši deoba tih parcela sa istom tačnošću, metodama i u postupku koji su propisani u članu 20. ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-16/st-3/t-3",
+       "tekst": "3) skicu obeležavanja granice komasacionog područja, koja sadrži:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-16/st-3/t-3/pt-1",
+         "tekst": "(1) naslov „Skica obeležavanja granice komasacionog područja”,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-16/st-3/t-3/pt-2",
+         "tekst": "(2) naziv komasacionog područja,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-16/st-3/t-3/pt-3",
+         "tekst": "(3) prikaz granične linije i graničnih belega na prelomima granične linije sa njihovim oznakama i brojevima,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-16/st-3/t-3/pt-4",
+         "tekst": "(4) zajedničke parcele kojim ide ili koje seče granična linija, u skladu sa članom 14. tač. 8) i 9) ovog pravilnika,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-16/st-3/t-3/pt-5",
+         "tekst": "(5) brojeve parcela,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-16/st-3/t-3/pt-6",
+         "tekst": "(6) prikaz i nazive glavnih saobraćajnica, vodotoka i karakterističnih objekata,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-16/st-3/t-3/pt-7",
+         "tekst": "(7) nazive naseljenih mesta,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-16/st-3/t-3/pt-8",
+         "tekst": "(8) nazive katastarskih opština koje su delom ili u potpunosti obuhvaćene komasacionim područjem, kao i nazive susednih katastarskih opština i opština kojim one pripadaju,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-16/st-3/t-3/pt-9",
+         "tekst": "(9) razmeru skice."
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-16/st-3"
+    },
+    {
+     "tekst": "Jedinica lokalne samouprave upućuje Zavodu mišljenje o postojanju spora na granici komasacionog područja koja je ujedno i granica katastarske opštine, na osnovu izveštaja iz stava 3. tačka 1) ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-16/st-4"
+    },
+    {
+     "tekst": "Izuzetno od stava 4. ovog člana, u slučaju kada je sporna granica komasacionog područja istovremeno granica jedinice lokalne samouprave, mišljenje Zavodu upućuju jedinice lokalne samouprave čija granica je označena kao sporna.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-16/st-5"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. FAZE SPROVOĐENJA KOMASACIJE",
+   "odeljak": "1. Prethodni radovi",
+   "pododeljak": "a) Identifikacija i obeležavanje granice komasacionog područja",
+   "stavovi": [
+    {
+     "tekst": "Zavod, na osnovu mišljenja jedinice lokalne samouprave iz člana 16. st. 4. i 5. ovog pravilnika, predlaže Vladi promenu granice katastarske opštine, u skladu sa članom 43. stav 2. Zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-17/st-1"
+    },
+    {
+     "tekst": "Po donošenju odluke Vlade o promeni granice katastarske opštine izvođač radova obeležava granicu katastarske opštine postavljanjem geodetskih belega.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-17/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. FAZE SPROVOĐENJA KOMASACIJE",
+   "odeljak": "1. Prethodni radovi",
+   "pododeljak": "b) Utvrđivanje faktičkog stanja",
+   "stavovi": [
+    {
+     "tekst": "Utvrđivanje faktičkog stanja podrazumeva upravne radnje na rešavanju imovinsko-pravnih odnosa i geodetsko-tehničke radove na provođenju utvrđenih promena u bazi podataka katastra nepokretnosti i na digitalnom katastarskom planu.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-18/st-1"
+    },
+    {
+     "tekst": "Upravne radnje iz stava 1. ovog člana sprovodi komisija za komasaciju (ili potkomisija za utvrđivanje faktičkog stanja ukoliko je ista osnovana u skladu sa članom 4. tačka 8) ovog pravilnika), u skladu sa odredbama zakona koji uređuje opšti upravni postupak, a geodetsko-tehničke radove iz stava 1. ovog člana izvodi izvođač radova.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-18/st-2"
+    },
+    {
+     "tekst": "Postupak utvrđivanja faktičkog stanja obuhvata sledeće aktivnosti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-18/st-3/t-1",
+       "tekst": "1) javno oglašavanje postupka utvrđivanja faktičkog stanja na oglasnoj tabli jedinice lokalne samouprave, veb portalu lokalne samouprave i u najmanje jednom mediju dostupnom na čitavoj teritoriji Republike Srbije, sa jasno definisanim datumima početka i završetka postupka;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-18/st-3/t-2",
+       "tekst": "2) pripremu materijala za usmenu raspravu, koja podrazumeva pripremu nacrta zapisnika o utvrđivanju faktičkog stanja i digitalnog katastarskog plana i obezbeđivanje organizacionih i tehničkih uslova za rad komisije za komasaciju;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-18/st-3/t-3",
+       "tekst": "3) pozivanje učesnika komasacije na usmenu raspravu u poslovnim prostorijama komisije za komasaciju (Prilog 5);"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-18/st-3/t-4",
+       "tekst": "4) dostava isprava od strane učesnika komasacije i vođenje usmene rasprave;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-18/st-3/t-5",
+       "tekst": "5) izrada zapisnika o utvrđivanju faktičkog stanja (Prilog 6) za svaki list nepokretnosti na komasacionom području, koji sadrži:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-18/st-3/t-5/pt-1",
+         "tekst": "(1) naziv opštine,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-18/st-3/t-5/pt-2",
+         "tekst": "(2) naziv katastarske opštine,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-18/st-3/t-5/pt-3",
+         "tekst": "(3) broj zapisnika o utvrđivanju faktičkog stanja,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-18/st-3/t-5/pt-4",
+         "tekst": "(4) podatke o učesniku komasacije (ime, prezime, ime roditelja, JMBG, adresu i prebivalište za fizička lica, odnosno naziv pravnog lica, matični broj i adresu sedišta za pravna lica),"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-18/st-3/t-5/pt-5",
+         "tekst": "(5) podatke o parcelama u obuhvatu komasacionog područja (broj lista nepokretnosti, broj parcele, površina, udeo u svojini, katastarska kultura i klasa, podaci o teretima i ograničenjima),"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-18/st-3/t-5/pt-6",
+         "tekst": "(6) izjave učesnika komasacije i drugih lica koja učestvuju u postupku sa njihovim potpisima,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-18/st-3/t-5/pt-7",
+         "tekst": "(7) datum, potpis predstavnika izvođača radova, učesnika komasacije i članova komisije za komasaciju;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-18/st-3/t-6",
+       "tekst": "6) dostava zapisnika iz tačke 5) ovog stava učesnicima komasacije;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-18/st-3/t-7",
+       "tekst": "7) geodetsko snimanje utvrđenih promena prema odredbama iz člana 20. ovog pravilnika na osnovu podataka iz zapisnika o utvrđivanju faktičkog stanja iz tačke 5) ovog stava i izrada elaborata geodetskog snimanja;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-18/st-3/t-8",
+       "tekst": "8) ažuriranje digitalnog katastarskog plana i formiranje baze podataka faktičkog stanja koja sadrži podatke o položaju, obliku, veličini, načinu korišćenja i katastarskoj klasi parcela, kao i podatke o imaocima prava svojine ili pravima raspolaganja i korišćenja i drugim stvarnim pravima na nepokretnostima, odnosno usaglašene grafičke i alfanumeričke podatke o nepokretnostima;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-18/st-3/t-9",
+       "tekst": "9) izrada spiska učesnika komasacije (Prilog 7) i spiska parcela komasacionog područja (Prilog 8)."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-18/st-3"
+    },
+    {
+     "tekst": "Ukoliko je za učesnika komasacije utvrđeno faktičko stanje i izrađen zapisnik iz stava 3. tačka 5) ovog člana nakon čega je došlo do promene, komisija za komasaciju izrađuje novi zapisnik o utvrđivanju faktičkog stanja, odnosno dopunu zapisnika, pri čemu ranije izrađeni zapisnik ostaje u zbirci isprava.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-18/st-4"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. FAZE SPROVOĐENJA KOMASACIJE",
+   "odeljak": "1. Prethodni radovi",
+   "pododeljak": "v) Geodetsko snimanje detalja na komasacionom području",
+   "stavovi": [
+    {
+     "tekst": "Geodetskom snimanju detalja na komasacionom području prethodi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-1/t-1",
+       "tekst": "1) utvrđivanje parcela pod stalnim objektima i višegodišnjim zasadima i izrada zapisnika, koji su u nadležnosti potkomisije za utvrđivanje vrednosti dugogodišnjih zasada i objekata, u skladu sa članom 35. stav 6. Zakona o poljoprivrednom zemljištu i usvajanje zapisnika od strane komisije za komasaciju;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-1/t-2",
+       "tekst": "2) utvrđivanje parcela pod višegodišnjim zasadima koji se krče u postupku sprovođenja komasacije i izrada zapisnika, koje je u nadležnosti potkomisije za utvrđivanje vrednosti dugogodišnjih zasada i objekata, u skladu sa članom 35. stav 6. Zakona o poljoprivrednom zemljištu i usvajanje zapisnika od strane komisije za komasaciju."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-1"
+    },
+    {
+     "tekst": "Geodetsko snimanje detalja na komasacionom području obuhvata sledeće aktivnosti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-2/t-1",
+       "tekst": "1) geodetsko snimanje detalja na komasacionom području, prema odredbama člana 20. ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-2/t-2",
+       "tekst": "2) izrada elaborata komasacionog premera od strane izvođača radova, koji sadrži:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-2/t-2/pt-1",
+         "tekst": "(1) podatke originalnih merenja i računanja,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-2/t-2/pt-2",
+         "tekst": "(2) skice premera komasacionog područja,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-2/t-2/pt-3",
+         "tekst": "(3) spisak koordinata detaljnih tačaka snimljenih u postupku premera stalnih objekata i višegodišnjih zasada."
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-2"
+    },
+    {
+     "tekst": "Po završetku aktivnosti iz stava 2. ovog člana preduzimaju se sledeće aktivnosti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-3/t-1",
+       "tekst": "1) izrada preglednog plana postojećeg stanja za područje jedne ili više katastarskih opština ili njihovih delova od strane izvođača radova, koji sadrži:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-3/t-1/pt-1",
+         "tekst": "(1) naziv,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-3/t-1/pt-2",
+         "tekst": "(2) legendu,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-3/t-1/pt-3",
+         "tekst": "(3) potpise članova komisije za komasaciju, odnosno potkomisije za utvrđivanje vrednosti dugogodišnjih zasada i objekata i izvođača radova,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-3/t-1/pt-4",
+         "tekst": "(4) granicu komasacionog područja,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-3/t-1/pt-5",
+         "tekst": "(5) granicu katastarske opštine/katastarskih opština,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-3/t-1/pt-6",
+         "tekst": "(6) nazive susednih katastarskih opština i susednih opština,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-3/t-1/pt-7",
+         "tekst": "(7) parcele pod stalnim objektima i višegodišnjim zasadima,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-3/t-1/pt-8",
+         "tekst": "(8) parcele pod višegodišnjim zasadima koji se krče u postupku komasacije,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-3/t-1/pt-9",
+         "tekst": "(9) granicu građevinskog rejona;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-3/t-2",
+       "tekst": "2) donošenje odluke o izlaganju preglednog plana postojećeg stanja iz tačke 1) ovog stava na javni uvid na nacionalnom geoportalu Geosrbija, veb portalu jedinice lokalne samouprave i oglasnoj tabli u jedinici lokalne samouprave u trajanju od 15 dana, od strane komisije za komasaciju;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-3/t-3",
+       "tekst": "3) izlaganje preglednog plana iz tačke 1) ovog stava u skladu sa odlukom iz tačke 2) ovog stava;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-3/t-4",
+       "tekst": "4) prikupljanje prigovora učesnika komasacije u postupku izlaganja iz tačke 3) ovog stava;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-3/t-5",
+       "tekst": "5) rešavanje prigovora učesnika komasacije;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-3/t-6",
+       "tekst": "6) donošenje odluke o usvajanju preglednog plana postojećeg stanja od strane komisije za komasaciju."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19/st-3"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. FAZE SPROVOĐENJA KOMASACIJE",
+   "odeljak": "1. Prethodni radovi",
+   "pododeljak": "v) Geodetsko snimanje detalja na komasacionom području",
+   "stavovi": [
+    {
+     "tekst": "Opšta pravila geodetskog merenja su da se koordinate graničnih tačaka određuju sa tačnošću saglasno klasama tačnosti prikazanim u Prilogu 4 ovog pravilnika i da se kontrola merenih vrednosti u postupku geodetskog merenja postiže dvostrukim merenjem istih tačaka, merenjem frontova između izmerenih graničnih tačaka i odmeranjem, pri čemu:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-1/t-1",
+       "tekst": "1) za krajnje tačke fronta koji je nepristupačan za merenje uzima se kontrolno poprečno odmeranje od geodetski izmerene granične tačke nepokretnosti ili se granične tačke nepristupačnog fronta mere nezavisno dva puta;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-1/t-2",
+       "tekst": "2) u postupku geodetskog merenja uzimaju se poprečna odmeranja između merenih graničnih tačaka čije je rastojanje manje od jednog metra;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-1/t-3",
+       "tekst": "3) maksimalna dozvoljena razlika između merenog fronta i fronta izračunatog iz koordinata tačaka ne sme biti veća od dvostruke vrednosti standardne devijacije za odgovarajuću klasu tačnosti prikazanu u okviru Priloga 4;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-1/t-4",
+       "tekst": "4) frontovi i odmeranja se kod strmih terena kada je nagib veći od 10% mere koso, uz obaveznu oznaku „k”, a za njihovu redukciju određuje se visinska razlika krajnjih tačaka;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-1/t-5",
+       "tekst": "5) vrši se nezavisno određivanje koordinata izabranih kontrolnih tačaka u cilju kontrole postignute tačnosti;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-1/t-6",
+       "tekst": "6) ne mere se bliske granične tačke, odnosno granične tačke nepokretnosti čije je rastojanje od geodetski izmerene granične tačke te nepokretnosti manje od dvostruke vrednosti standardne devijacije horizontalnog položaja za odgovarajuću klasu tačnosti iz Priloga 4."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-1"
+    },
+    {
+     "tekst": "Geodetsko merenje granica katastarskih opština, parcela i delova parcela vrši se primenom sledećih pravila:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-2/t-1",
+       "tekst": "1) granične tačke na granici katastarske opštine mere se jedanput sa tačnošću više klase tačnosti;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-2/t-2",
+       "tekst": "2) geodetsko merenje katastarske parcele vrši se na način da se mere granične tačke koje definišu granicu katastarske parcele;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-2/t-3",
+       "tekst": "3) geodetsko merenje krive granične linije katastarske parcele vrši se tako da najveće rastojanje krive granične linije od duži koja spaja dve susedne granične tačke (strela luka) ne bude veće od vrednosti dvostruke standardne devijacije horizontalnog položaja za utvrđenu klasu tačnosti;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-2/t-4",
+       "tekst": "4) granične tačke parcele mere se odgovarajućom geodetskom metodom merenja uz primenu utvrđene klase tačnosti;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-2/t-5",
+       "tekst": "5) granične tačke delova parcele mere se geodetskom metodom merenja ili odmeranjem od graničnih tačaka;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-2/t-6",
+       "tekst": "6) u postupku geodetskog merenja vrši se i merenje frontova kraćih od jednog metra i čeonih frontova i širina parcela na karakterističnim mestima kod uskih i dugačkih parcela, ukoliko su frontovi kraći najmanje deset puta od dužine parcele;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-2/t-7",
+       "tekst": "7) granična linija vodnog, građevinskog, šumskog ili drugog zemljišta preuzima se iz odgovarajuće dokumentacije koju je doneo nadležni organ i obeležava se na terenu;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-2/t-8",
+       "tekst": "8) geodetsko merenje vodnog zemljišta, odnosno zemljišta na kom se nalaze tekuće i stajaće vode sa priobalnim zemljištem, vrši se na način da se meri granična linija vodnog priobalnog zemljišta, granica parcele prema susednim parcelama drugog zemljišta, linija nivoa vode i granična linija nasipa."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-2"
+    },
+    {
+     "tekst": "Geodetsko merenje zgrada vrši se primenom sledećih pravila:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-3/t-1",
+       "tekst": "1) zgrade se mere po konturnoj liniji koja predstavlja liniju dodira zemljišta i spoljašnjeg najšireg gabarita zgrade, kao i deo zgrade izgrađen iznad zemljišta na stubovima i stubovi, stepeništa uz zgradu, terase i ulazi u podrume, ukoliko su po obe dimenzije veći od dvostruke vrednosti standardne devijacije horizontalnog položaja utvrđene za područje premera, kao i deo zgrade koji nije na stubovima ako je izgrađen na visini manjoj od 4 m;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-3/t-2",
+       "tekst": "2) meri se minimum ¾ graničnih tačaka zgrade na konturnoj liniji, s tim da bude izmeren neophodan broj tačaka za definisanje geometrijskog oblika zgrade, dok se preostale tačke određuju merenjem frontova od graničnih tačaka zgrade;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-3/t-3",
+       "tekst": "3) mere se svi frontovi zgrada u horizontalnoj ravni do na centimetar i upisuju se na skici, odnosno fotoskici na unutrašnjem delu zgrade, približno na sredini iznad linije fronta i paralelno sa frontom;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-3/t-4",
+       "tekst": "4) rastojanja zgrada od frontova parcela manja od jednog metra mere se i upisuju na skici premera, odnosno fotoskici."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-3"
+    },
+    {
+     "tekst": "Geodetsko merenje drugih građevinskih objekata vrši se primenom sledećih pravila:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-4/t-1",
+       "tekst": "1) putevi, ulice i železničke pruge mere se po granici parcele na kojoj su izgrađeni tako da rastojanje između dve granične tačke na pravcu ne bude veće od 500 m, a kriva granična linija objekta se meri kao poligon tako da najveće rastojanje krive granične linije od duži koja spaja dve susedne granične tačke (strela luka) ne bude veće od vrednosti dvostruke standardne devijacije horizontalnog položaja za utvrđenu klasu tačnosti za to područje;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-4/t-2",
+       "tekst": "2) prateći objekti na saobraćajnicama mere se po pravilima propisanim za zgrade;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-4/t-3",
+       "tekst": "3) kod nenatkrivenih perona, stajališta i sl. meri se osnova temelja, a kod natkrivenih perona, stajališta, benzinskih pumpi i sl. mere se stubovi koji nose krovnu konstrukciju i tačke ortogonalne projekcije krovne konstrukcije;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-4/t-4",
+       "tekst": "4) kod mosta i vijadukta meri se linija spajanja mosta, odnosno vijadukta sa saobraćajnicom, trup mosta, odnosno vijadukta po pravilima geodetskog merenja za saobraćajnice, kao i stubovi van vode, pri čemu se stubovi mere neophodnim brojem tačaka za definisanje njihove geometrije;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-4/t-5",
+       "tekst": "5) nadzemni prelazi se mere po pravilima propisanim za mostove i vijadukte."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-4"
+    },
+    {
+     "tekst": "Geodetsko merenje podzemnih objekata (podzemne garaže, skloništa, podzemni prolazi, podzemne železničke i metro stanice i tuneli) vrši se primenom sledećih pravila:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-5/t-1",
+       "tekst": "1) mere se ulaz u podzemni objekat i podzemni objekat po unutrašnjim konturama prostorija sa geodetskih referentnih tačaka koje se posebno postavljaju unutar objekta ili sa tačaka za slobodno pozicioniranje, pri čemu se debljina zidova ne meri, već se preuzima iz tehničke dokumentacije (glavnog projekta ili projekta izvedenog stanja) ukoliko postoji;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-5/t-2",
+       "tekst": "2) skiciranje detalja geodetskog merenja podzemnog objekta vrši se na dopunskim skicama premera, a slučajevi se numerišu po etažama;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-5/t-3",
+       "tekst": "3) u formatu za razmenu podataka dostavlja se geometrija unutrašnje i spoljne konture podzemnog objekta."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-5"
+    },
+    {
+     "tekst": "Geodetsko merenje posebnog dela objekta vrši se primenom sledećih pravila:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-6/t-1",
+       "tekst": "1) u posebnom delu objekta mere se dimenzije svih prostorija prema važećem standardu u oblasti izgradnje objekata;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-6/t-2",
+       "tekst": "2) izmerena površina posebnog dela objekta predstavlja površinu koja se upisuje privremeno, dok se u skladu sa zakonom ne izda upotrebna dozvola i preuzme podatak o površini iz upotrebne dozvole, odnosno uverenje nadležnog organa ili nalaz i mišljenje stalnog sudskog veštaka građevinske struke;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-6/t-3",
+       "tekst": "3) podaci merenja posebnog dela objekta prikazuju se na skici posebnog dela objekta."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20/st-6"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. FAZE SPROVOĐENJA KOMASACIJE",
+   "odeljak": "1. Prethodni radovi",
+   "pododeljak": "g) Komasaciona procena zemljišta",
+   "stavovi": [
+    {
+     "tekst": "Komasaciona procena zemljišta obuhvata određivanje vrednosti zemljišta u komasacionom području, izuzev zemljišta koja su zapisnikom iz člana 19. stav 1. tačka 1) ovog pravilnika utvrđena i usvojena kao zemljišta pod stalnim objektima i višegodišnjim zasadima, i obuhvata sledeće aktivnosti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-1",
+       "tekst": "1) orijentaciona procena vrednosti zemljišta, koju vrši potkomisija za komasacionu procenu vrednosti zemljišta, a koja obuhvata:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-1/pt-1",
+         "tekst": "(1) rekognosciranje terena u cilju odabira mesta pedoloških profila koji karakterišu pojedine vrste zemljišta,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-1/pt-2",
+         "tekst": "(2) razvrstavanje zemljišta u procembene razrede primenom: boniteta zemljišta (utvrđuje se prema: dubini, teksturi, geološkoj podlozi, strukturi, procesu, dubini humusnog horizonta, procentu humusa, podzemnoj vodi, dreniranosti, reljefu, nagibu, eroziji, zabarenosti, plavnosti, zaslanjenosti i ekspoziciji), klimatskih elemenata (srednja godišnja temperatura vazduha, srednje godišnje količine padavina, količine padavina u vegetacionom periodu, relativna vlažnost vazduha i indeks suše za period jun−avgust) i ekonomskih činilaca (prosečni prinos najzastupljenijih useva na osnovu zvaničnih statističkih podataka i ocena o prosečnim prinosima, prometna vrednost zemljišta prema zvaničnim podacima sa tržišta nepokretnosti, udaljenost od naselja i vikend naselja i udaljenost od kategorisanih puteva),"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-1/pt-3",
+         "tekst": "(3) određivanje broja procembenih razreda u zavisnosti od parametara iz podtačke (2) ove tačke,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-1/pt-4",
+         "tekst": "(4) izbor i opis uglednih zemljišta za svaki ustanovljeni procembeni razred, koja služe za utvrđivanje vrednosti putem prosečnih prinosa najzastupljenijih useva i prometne vrednosti zemljišta,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-1/pt-5",
+         "tekst": "(5) utvrđivanje prosečnih prinosa svakog procembenog razreda i njihovih međusobnih odnosa, pri čemu se prosečni prinosi prvog procembenog razreda uzimaju kao faktor za upoređenje i označavaju koeficijentom 1.00, dok se prinosi ostalih procembenih razreda stavljaju u relativan odnos prema prvom procembenom razredu,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-1/pt-6",
+         "tekst": "(6) utvrđivanje prometne vrednosti svakog procembenog razreda i njihovih međusobnih odnosa na isti način kao u podtački (5) ove tačke,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-1/pt-7",
+         "tekst": "(7) računanje koeficijenata za obračun vrednosti po procembenim razredima na osnovu vrednosti koja se dobija putem prinosa i prometne vrednosti;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-2",
+       "tekst": "2) izrada zapisnika o orijentacionoj proceni vrednosti zemljišta, koja je u nadležnosti potkomisije za komasacionu procenu vrednosti zemljišta;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-3",
+       "tekst": "3) donošenje odluke o usvajanju zapisnika o orijentacionoj proceni vrednosti zemljišta od strane komisije za komasaciju;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-4",
+       "tekst": "4) detaljna procena vrednosti zemljišta, koju vrši potkomisija za komasacionu procenu vrednosti zemljišta, a koja obuhvata:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-4/pt-1",
+         "tekst": "(1) razvrstavanje zemljišta u ustanovljene procembene razrede,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-4/pt-2",
+         "tekst": "(2) određivanje granica procembenih razreda,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-4/pt-3",
+         "tekst": "(3) geodetsko merenje granica procembenih razreda;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-5",
+       "tekst": "5) izrada zapisnika o detaljnoj proceni vrednosti zemljišta, koja je u nadležnosti potkomisije za komasacionu procenu vrednosti zemljišta;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-6",
+       "tekst": "6) donošenje odluke o usvajanju zapisnika o detaljnoj proceni vrednosti zemljišta od strane komisije za komasaciju;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-7",
+       "tekst": "7) donošenje odluke o utvrđivanju vrednosti jedne procembene jedinice (1 m2) u dinarima;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-8",
+       "tekst": "8) izrada preglednog plana komasacione procene vrednosti zemljišta starog stanja na katastarskim planovima u digitalnom obliku sa provedenim promenama nastalim u postupku utvrđivanja faktičkog stanja iz člana 18. ovog pravilnika, koji sadrži:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-8/pt-1",
+         "tekst": "(1) naziv,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-8/pt-2",
+         "tekst": "(2) legendu,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-8/pt-3",
+         "tekst": "(3) potpise članova komisije za komasaciju odnosno potkomisije za komasacionu procenu vrednosti zemljišta i izvođača radova,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-8/pt-4",
+         "tekst": "(4) granicu komasacionog područja,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-8/pt-5",
+         "tekst": "(5) granicu katastarske opštine/katastarskih opština,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-8/pt-6",
+         "tekst": "(6) nazive susednih katastarskih opština i susednih opština,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-8/pt-7",
+         "tekst": "(7) granicu građevinskog rejona,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-8/pt-8",
+         "tekst": "(8) granice i brojeve parcela,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-8/pt-9",
+         "tekst": "(9) procembene razrede obojene odgovarajućim bojama;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-9",
+       "tekst": "9) donošenje odluke o izlaganju preglednog plana iz tačke 8) ovog člana na javni uvid na nacionalnom geoportalu Geosrbija, veb portalu jedinice lokalne samouprave i oglasnoj tabli u jedinici lokalne samouprave u trajanju od 15 dana, od strane komisije za komasaciju;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-10",
+       "tekst": "10) izlaganje preglednog plana iz tačke 8) u skladu sa odlukom iz tačke 9) ovog člana;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-11",
+       "tekst": "11) prikupljanje prigovora učesnika komasacije u postupku izlaganja iz tačke 10) ovog člana;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-12",
+       "tekst": "12) priprema odgovora komisije za komasaciju po prigovorima učesnika iz tačke 11) ovog člana;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1/t-13",
+       "tekst": "13) donošenje odluke o usvajanju preglednog plana komasacione procene vrednosti zemljišta starog stanja od strane komisije za komasaciju."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. FAZE SPROVOĐENJA KOMASACIJE",
+   "odeljak": "2. Izrada projekta novog stanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izrada projekta novog stanja je faza komasacije koja se sastoji od sledećih aktivnosti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-22/st-1/t-1",
+       "tekst": "1) izmena glavnog projekta za izvođenje geodetsko-tehničkih radova u postupku komasacije od strane geodetske organizacije iz člana 4. tačka 9) ovog pravilnika, u skladu sa utvrđenim faktičkim stanjem, u slučaju kada su u fazi utvrđivanja faktičkog stanja utvrđene okolnosti koje u značajnoj meri utiču na projektno rešenje, cenu i organizaciju radova iz glavnog projekta;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-22/st-1/t-2",
+       "tekst": "2) tehnička kontrola izmenjenog glavnog projekta iz tačke 1) ovog člana, u skladu sa članom 4. tačka 14) ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-22/st-1/t-3",
+       "tekst": "3) izrada projekta putne i kanalske mreže, plana namene površina i drugih elemenata projekta novog stanja na komasacionom području, na osnovu podataka sadržanih u programu komasacije;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-22/st-1/t-4",
+       "tekst": "4) izrada preglednog plana projekta novog stanja, koji sadrži:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-22/st-1/t-4/pt-1",
+         "tekst": "(1) granicu komasacionog područja,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-22/st-1/t-4/pt-2",
+         "tekst": "(2) granicu katastarske opštine/katastarskih opština,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-22/st-1/t-4/pt-3",
+         "tekst": "(3) nazive susednih katastarskih opština i susednih opština kojim one pripadaju,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-22/st-1/t-4/pt-4",
+         "tekst": "(4) parcele pod stalnim objektima, višegodišnjim zasadima i šumama,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-22/st-1/t-4/pt-5",
+         "tekst": "(5) granicu građevinskog rejona,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-22/st-1/t-4/pt-6",
+         "tekst": "(6) projekat novog stanja iz tačke 3) ovog člana,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-22/st-1/t-4/pt-7",
+         "tekst": "(7) table i smer nadele;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-22/st-1/t-5",
+       "tekst": "5) donošenje odluke o izlaganju preglednog plana projekta novog stanja iz tačke 4) ovog člana na javni uvid;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-22/st-1/t-6",
+       "tekst": "6) izlaganje preglednog plana projekta novog stanja iz tačke 4), u skladu sa odlukom iz tačke 5) ovog člana na nacionalnom geoportalu Geosrbija, veb portalu jedinice lokalne samouprave i oglasnoj tabli u jedinici lokalne samouprave u trajanju od 15 dana, od strane komisije za komasaciju;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-22/st-1/t-7",
+       "tekst": "7) prikupljanje prigovora učesnika komasacije u postupku izlaganja iz tačke 6) ovog člana;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-22/st-1/t-8",
+       "tekst": "8) rešavanje po prigovorima iz tačke 7) ovog člana;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-22/st-1/t-9",
+       "tekst": "9) donošenje odluke o usvajanju preglednog plana projekta novog stanja od strane komisije za komasaciju."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-22/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. FAZE SPROVOĐENJA KOMASACIJE",
+   "odeljak": "3. Izrada dokumentacije za raspodelu komasacione mase",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izrada dokumentacije za raspodelu komasacione mase je faza komasacije koja se sastoji od sledećih aktivnosti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-1",
+       "tekst": "1) računanje površina parcela po procembenim razredima;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-2",
+       "tekst": "2) računanje vrednosti zemljišta starog stanja prema formuli, pri čemu je vrednost zemljišta u procembenim jedinicama, je površina zemljišta uneta u komasacionu masu, a koeficijent za obračun vrednosti iz člana 21. tačka 1) podtačka (7) ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-3",
+       "tekst": "3) izrada knjige fonda komasacione mase starog stanja (Prilog 9), koju izvođač radova sastavlja za svaku katastarsku opštinu posebno na osnovu spiska parcela i baze podataka faktičkog stanja iz člana 18. stav 3. tačka 8) ovog pravilnika, koja sadrži:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-3/pt-1",
+         "tekst": "(1) brojeve parcela navedene u rastućem nizu,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-3/pt-2",
+         "tekst": "(2) broj zapisnika o utvrđivanju faktičkog stanja,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-3/pt-3",
+         "tekst": "(3) procembene razrede i koeficijente za obračun po procembenim razredima,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-3/pt-4",
+         "tekst": "(4) površinu svake pojedinačne parcele po procembenim razredima i površinu dela parcele bez razreda (neplodno zemljište), kao i sračunatu vrednost po procembenim razredima,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-3/pt-5",
+         "tekst": "(5) ukupnu površinu parcele koja se dobija sabiranjem površina po procembenim razredima i ukupnu vrednost parcele koja se dobija sabiranjem vrednosti po svakom procembenom razredu, odnosno sabiranjem umnožaka površina po procembenim razredima sa odgovarajućim obračunskim koeficijentima,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-3/pt-6",
+         "tekst": "(6) sumu površina parcela po procembenim razredima i sumu vrednosti po procembenim razredima,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-3/pt-7",
+         "tekst": "(7) ukupnu površinu i vrednost komasacione mase, po katastarskim opštinama i za celo komasaciono područje (Vu);"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-4",
+       "tekst": "4) izrada iskaza zemljišta starog stanja (Prilog 10), koji se formiraju za svakog učesnika komasacije na osnovu baze podataka iz člana 18. stav 3. tačka 8) ovog pravilnika i koji sadrže:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-4/pt-1",
+         "tekst": "(1) broj iskaza, koji odgovara broju zapisnika o utvrđivanju faktičkog stanja,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-4/pt-2",
+         "tekst": "(2) podatke o učesniku komasacije: ime, prezime, ime roditelja, JMBG, adresa i prebivalište za fizička lica, odnosno naziv pravnog lica, matični broj i adresa sedišta za pravna lica, obim udela, oblik svojine, vrsta prava,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-4/pt-3",
+         "tekst": "(3) terete,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-4/pt-4",
+         "tekst": "(4) izjavu učesnika o grupisanju i dodeli zemljišta iz komasacione mase (želja učesnika),"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-4/pt-5",
+         "tekst": "(5) podatke o parcelama koje su obuhvaćene komasacijom (broj parcele, naziv zvanog mesta ili potesa, kulturu, površinu po procembenim razredima, procembene razrede i koeficijente za obračun vrednosti zemljišta, vrednosti po procembenim razredima),"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-4/pt-6",
+         "tekst": "(6) ukupnu površinu i ukupnu vrednost zemljišta u iskazu,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-4/pt-7",
+         "tekst": "(7) odbitak za zajedničke potrebe izražen u vrednosnim jedinicama,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-4/pt-8",
+         "tekst": "(8) vrednost zemljišta za dodelu iz komasacione mase;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-5",
+       "tekst": "5) izrada sumarnika iskaza zemljišta starog stanja (Prilog 11), koji se vodi za svaku katastarsku opštinu i u koji se upisuju zbirni podaci o površinama i vrednostima iskaza, počevši od iskaza broj 1;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-6",
+       "tekst": "6) izlaganje iskaza zemljišta starog stanja iz tačke 4) ovog člana učesnicima komasacije na uvid i prikupljanje predloga učesnika za raspodelu zemljišta;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-7",
+       "tekst": "7) izrada spiska promenjenih iskaza (Prilog 12), koji sadrži spisak svih iskaza koji su pretrpeli promenu nakon izrade sumarnika iskaza zemljišta starog stanja;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-8",
+       "tekst": "8) numerisanje novoprojektovanih tabli i objekata;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-9",
+       "tekst": "9) računanje površina i vrednosti novoprojektovanih tabli i objekata, koje se vrši nakon usvajanja preglednog plana projekta novog stanja iz člana 22. tačka 9) ovog pravilnika, a koje podrazumeva:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-9/pt-1",
+         "tekst": "(1) detaljnu analitičku razradu projekta novog stanja,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-9/pt-2",
+         "tekst": "(2) računanje površine komasacionog područja iz koordinata graničnih tačaka za svaku katastarsku opštinu ponaosob i kontrolu razlike između zbira površina procembenih razreda i površina tabli sračunatih iz koordinata,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-9/pt-3",
+         "tekst": "(3) izradu spiska površina tabli i objekata;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-10",
+       "tekst": "10) izrada knjige fonda komasacione mase novog stanja (Prilog 13), koja se formira na osnovu sračunatih površina projektovanih tabli i objekata i podataka o vrednosti zemljišta utvrđenih u knjizi fonda mase starog stanja, koja sadrži:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-10/pt-1",
+         "tekst": "(1) broj table i broj objekta,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-10/pt-2",
+         "tekst": "(2) procembene razrede i koeficijente za obračun vrednosti zemljišta po procembenim razredima,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-10/pt-3",
+         "tekst": "(3) ukupnu površinu table ili objekta,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-10/pt-4",
+         "tekst": "(4) ukupnu vrednost table ili objekta,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-10/pt-5",
+         "tekst": "(5) zbir površina svih tabli i objekata po procembenim razredima i ukupnu površinu svih tabli i objekata u komasacionom području,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-10/pt-6",
+         "tekst": "(6) zbir vrednosti tabli i objekata po procembenim razredima i ukupnu vrednost svih tabli i objekata u komasacionom području;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-11",
+       "tekst": "11) računanje koeficijenta odbitka vrednosti zemljišta, koje podrazumeva računanje koeficijenta na osam decimalnih mesta prema formuli gde je K koeficijent umanjenja, Vu ukupna vrednost komasacione mase starog stanja, a Vn ukupna vrednost komasacione mase novog stanja, i usvajanje koeficijenta od strane komisije za komasaciju;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1/t-12",
+       "tekst": "12) usvajanje koeficijenta odbitka iz tačke 11) ovog člana od strane komisije za komasaciju."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. FAZE SPROVOĐENJA KOMASACIJE",
+   "odeljak": "4. Raspodela komasacione mase i grupisanje parcela",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Raspodela komasacione mase je faza komasacije koja se sastoji od sledećih aktivnosti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-24/st-1/t-1",
+       "tekst": "1) izlaganje podataka iz iskaza zemljišta starog stanja i uzimanje izjava učesnika komasacije o nadeli zemljišta iz komasacione mase;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-24/st-1/t-2",
+       "tekst": "2) izrada knjige raspodele komasacione mase (sa skicama i dispozicijama tabli);"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-24/st-1/t-3",
+       "tekst": "3) izrada preglednog plana raspodele komasacione mase, koji podrazumeva iscrtavanje novih parcela i ispisivanje brojeva iskaza na preglednom planu novog stanja iz člana 22. tačka 9) ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-24/st-1/t-4",
+       "tekst": "4) donošenje odluke komisije za komasaciju o izlaganju preglednog plana raspodele komasacione mase iz tačke 3) ovog člana;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-24/st-1/t-5",
+       "tekst": "5) izlaganje preglednog plana raspodele komasacione mase iz tačke 3) ovog člana na javni uvid na nacionalnom geoportalu Geosrbija, veb portalu jedinice lokalne samouprave i oglasnoj tabli u jedinici lokalne samouprave u trajanju od 15 dana i prikupljanje prigovora;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-24/st-1/t-6",
+       "tekst": "6) rešavanje komisije za komasaciju po prigovorima iz tačke 5) ovog člana;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-24/st-1/t-7",
+       "tekst": "7) donošenje odluke komisije za komasaciju o usvajanju preglednog plana raspodele komasacione mase."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-24/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. FAZE SPROVOĐENJA KOMASACIJE",
+   "odeljak": "5. Uvođenje u posed",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uvođenje u posed je faza komasacije koja se sastoji od sledećih aktivnosti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-25/st-1/t-1",
+       "tekst": "1) izrada i realizacija projekta geodetskih referentnih tačaka za geodetsko obeležavanje novoprojektovanih tabli, parcela i objekata, od strane izvođača radova;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-25/st-1/t-2",
+       "tekst": "2) izrada i realizacija projekta geodetskog obeležavanja novoprojektovanih tabli, parcela i objekata od strane izvođača radova, koja podrazumeva prenos graničnih tačaka novog stanja geodetskim metodama merenja i obeležavanje belegama u skladu sa Prilogom 14, pri čemu se tačnost položaja graničnih tačaka određuje standardnom devijacijom horizontalnog i vertikalnog položaja u državnom referentnom sistemu, prema tabeli iz Priloga 4;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-25/st-1/t-3",
+       "tekst": "3) izrada skica komasacionog premera;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-25/st-1/t-4",
+       "tekst": "4) privremena primopredaja zemljišta i objekata, koju vrše predstavnik komisije za komasaciju i predstavnik izvođača radova u prisustvu učesnika komasacije, tokom kojih se učesniku fizički pokazuju granice parcela nadeljenih iz komasacione mase;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-25/st-1/t-5",
+       "tekst": "5) izrada zapisnika o privremenoj primopredaji parcela i objekata;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-25/st-1/t-6",
+       "tekst": "6) podnošenje prigovora učesnika komasacije na zapisnik iz tačke 5) ovog člana;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-25/st-1/t-7",
+       "tekst": "7) rešavanje komisije za komasaciju po prigovorima iz tačke 6) ovog člana;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-25/st-1/t-8",
+       "tekst": "8) numerisanje parcela u komasacionom području uz poštovanje sledećih pravila:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-25/st-1/t-8/pt-1",
+         "tekst": "(1) parcele se numerišu brojevima od 1 do n u okviru katastarske opštine, osim ukoliko komasaciono područje obuhvata deo katastarske opštine, kada se parcele numerišu u nastavku od poslednjeg iskorišćenog broja u toj katastarskoj opštini,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-25/st-1/t-8/pt-2",
+         "tekst": "(2) numerisanje parcela se vrši na skicama komasacionog premera,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-25/st-1/t-8/pt-3",
+         "tekst": "(3) redosled numerisanja parcela koje se ukrštaju u nivou je sledeći: vodno zemljište, zemljište na kom su izgrađene železničke pruge, zemljište na kom su izgrađeni putevi, prema klasifikaciji puteva,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-25/st-1/t-8/pt-4",
+         "tekst": "(4) pri ukrštanju prirodnog i veštačkog vodotoka prvenstvo ima prirodni vodotok i on dobija jedan parcelni broj, dok se veštački vodotok numeriše po delovima,"
+        },
+        {
+         "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-25/st-1/t-8/pt-5",
+         "tekst": "(5) ulica se numeriše jednim parcelnim brojem po celoj dužini, a ako je presečena trgom ili važnijom saobraćajnicom, numeriše se po delovima;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-25/st-1/t-9",
+       "tekst": "9) katastarsko klasiranje i bonitiranje zemljišta, koje se vrši u skladu sa podzakonskim aktima kojim se uređuju katastarsko klasiranje i bonitiranje;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-25/st-1/t-10",
+       "tekst": "10) izrada iskaza zemljišta novog stanja (Prilog 15) koji sadrži podatke o zemljištu koje učesnik dobija iz komasacione mase (broj parcele, broj table, potes, površina, način korišćenja parcele, procembeni razred i vrednost koju učesnik komasacije duguje fondu ili koju potražuje od fonda);"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-25/st-1/t-11",
+       "tekst": "11) izrada sumarnika iskaza zemljišta novog stanja (Prilog 16), na isti način kao izrada sumarnika iskaza zemljišta starog stanja iz člana 23. tačka 5) ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-25/st-1/t-12",
+       "tekst": "12) izrada i donošenje rešenja o raspodeli komasacione mase, za svakog učesnika komasacije (Prilog 17)."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-25/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. FAZE SPROVOĐENJA KOMASACIJE",
+   "odeljak": "6. Završni radovi",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Završni radovi u postupku komasacije jesu:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-26/st-1/t-1",
+       "tekst": "1) izrada baze podataka katastra nepokretnosti sa privremeno upisanim podacima o nepokretnostima i pravima na njima, koju izvođač radova izrađuje na osnovu podataka preuzetih od Zavoda u skladu sa članom 6. stav 3. ovog pravilnika i podataka iz elaborata realizacije geodetsko-tehničkih radova iz člana 27. ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-26/st-1/t-2",
+       "tekst": "2) izrada digitalnih katastarskih planova za komasaciono područje, u skladu sa propisima kojima se uređuju digitani geodetski planovi."
+      }
+     ],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-26/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. ELABORAT REALIZACIJE GEODETSKO-TEHNIČKIH RADOVA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Elaborat realizacije geodetsko-tehničkih radova u postupku komasacije je skup svih dokumenata i podataka nastalih u postupku realizacije geodetsko-tehničkih radova predviđenih glavnim projektom, koji se, zajedno sa tehničkim izveštajima o njihovoj realizaciji, dostavljaju stručnom nadzoru prema fazama komasacije iz člana 11. ovog pravilnika (Prilog 18).",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-27/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. STRUČNI NADZOR",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zavod vrši stručni nadzor nad realizacijom geodetsko-tehničkih radova u postupku komasacionog premera i uređenja zemljišne teritorije komasacijom u skladu sa fazama definisanim u članu 11. ovog pravilnika i aktivnostima na realizaciji faza prethodni radovi i uvođenje u posed, definisanim u čl. 12. i 25. ovog pravilnika, o čemu se izrađuje zapisnik o izvršenom stručnom nadzoru (Prilog 19).",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-28/st-1"
+    },
+    {
+     "tekst": "Overa privremenih situacija vrši se u skladu sa dinamikom realizacije stručnog nadzora iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-28/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Završetkom svih faza definisanih članom 11. ovog pravilnika i overom svih privremenih situacija iz člana 28. stav 2. ovog pravilnika otpočinje postupak izlaganja i obnove katastra nepokretnosti putem komasacionog premera, u skladu sa odredbama Pravilnika o katastarskom premeru, obnovi katastra i geodetskim radovima u održavanju katastra nepokretnosti („Službeni glasnik RS”, br. 7/19 i 26/20) koje se odnose na obnovu katastra nepokretnosti putem komasacionog premera.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-29/st-1"
+    },
+    {
+     "tekst": "Projekti komasacionog premera i uređenja zemljišne teritorije komasacijom koji nisu realizovani do dana stupanja na snagu ovog pravilnika realizovaće se po odredbama propisa koji su bili na snazi do dana stupanja na snagu ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-29/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika, na komasacioni premer i uređenje zemljišne teritorije komasacijom neće se primenjivati odredbe čl. 1–43., kao ni prilozi Pravilnika o katastarskom premeru, obnovi katastra i geodetskim radovima u održavanju katastra nepokretnosti („Službeni glasnik RS”, br. 7/19 i 26/20).",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-30/st-1"
+    },
+    {
+     "tekst": "Stupanjem na snagu ovog pravilnika prestaje da važi Uputstvo o načinu vršenja geodetsko-tehničkih radova i utvrđivanju vrednosti zemljišta u postupku komasacije („Službeni glasnik SRS”, broj 3/77).",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-30/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-31/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetsko-tehnickim-normativima-metodama-i-nacinu-rada-u-oblasti-uredjenja-zem/cl-31"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "31",
+   "tekst": [
+    "03 broj 95-116/2020",
+    "U Beogradu, 30. septembra 2020. godine",
+    "Direktor,",
+    "mr Borko Drašković, s.r.",
+    "Prilozi",
+    "Prilog 1 - Zahtev za preuzimanje podataka za potrebe izrade programa komasacije",
+    "Prilog 2 - Zahtev za preuzimanje podataka za potrebe izrade idejnog/glavnog projekta za izvođenje geodetsko-tehničkih radova u komasaciji",
+    "Prilog 3 - Prijava radova na komasacionom području",
+    "Prilog 4 - Klasa tačnosti graničnih tačaka nepokretnosti",
+    "Prilog 5 - Poziv za stranku",
+    "Prilog 6 - Zapisnik o utvrđivanju faktičkog stanja",
+    "Prilog 7 - Spisak učesnika",
+    "Prilog 8 - Spisak parcela",
+    "Prilog 9 - Knjiga fonda komasacione mase starog stanja",
+    "Prilog 10 - Iskaz zemljišta starog stanja",
+    "Prilog 11 - Sumarnik iskaza zemljišta starog stanja",
+    "Prilog 12 - Spisak promenjenih iskaza",
+    "Prilog 13 - Knjiga fonda komasacione mase novog stanja",
+    "Prilog 14 - Belege za granične tačke na granici katastarske opštine i granici parcele",
+    "Prilog 15 - Iskaz zemljišta novog stanja",
+    "Prilog 16 - Sumarnik iskaza zemljišta novog stanja",
+    "Prilog 17 - Rešenje o raspodeli komasacione mase",
+    "Prilog 18 - Dokumentacija koja se dostavlja stručnom nadzoru u toku uređenja zemljišne teritorije komasacijom",
+    "Prilog 19 - Zapisnik o izvršenom stručnom nadzoru"
+   ]
+  }
+ ]
+}

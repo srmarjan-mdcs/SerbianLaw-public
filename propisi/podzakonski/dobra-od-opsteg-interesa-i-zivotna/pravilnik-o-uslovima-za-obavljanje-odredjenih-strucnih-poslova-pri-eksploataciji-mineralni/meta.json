@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-uslovima-za-obavljanje-odredjenih-strucnih-poslova-pri-eksploataciji-mineralni",
+  "naziv": "Pravilnik o uslovima za obavljanje određenih stručnih poslova pri eksploataciji mineralnih sirovina",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar nadležan za poslove rudarstva",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 81. stav 3. Zakona o rudarstvu („Službeni glasnik RS”, broj 44/95)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "4. Rude i geološka istraživanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "40/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1997-09-08"
+    },
+    {
+      "broj": "32/1998",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1998-09-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "32/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/68892af2-9cb2-4e11-b2f5-f88bc6d7e9b4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/68892af2-9cb2-4e11-b2f5-f88bc6d7e9b4?lawActId=418939",
+    "pis_guid": "68892af2-9cb2-4e11-b2f5-f88bc6d7e9b4",
+    "pis_id": 418939,
+    "verzija_guid": "EFF2D663-89A8-4C2D-891B-0650267EA813",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/1997/40/2",
+    "glasnici_u_pis": [
+      "40/1997",
+      "32/1998"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "660aa697d9308d34ac669b63fb7993bd6c120e12843b46dbd29ddd6b511d5689",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

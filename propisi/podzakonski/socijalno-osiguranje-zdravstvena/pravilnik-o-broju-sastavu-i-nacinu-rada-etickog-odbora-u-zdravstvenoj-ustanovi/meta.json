@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-broju-sastavu-i-nacinu-rada-etickog-odbora-u-zdravstvenoj-ustanovi",
+  "naziv": "Pravilnik o broju, sastavu i načinu rada etičkog odbora u zdravstvenoj ustanovi",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za zdravlje",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-postupku-prekida-trudnoce-u-zdravstvenoj-ustanovi",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "7. Zaštita genetičkog i reproduktivnog zdravlja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/1995",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1995-08-07"
+    },
+    {
+      "broj": "80/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-09-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4e6c571e-3231-4864-b13f-0cac2084d1ad",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4e6c571e-3231-4864-b13f-0cac2084d1ad?lawActId=416464",
+    "pis_guid": "4e6c571e-3231-4864-b13f-0cac2084d1ad",
+    "pis_id": 416464,
+    "verzija_guid": "51BDABEE-2504-40EE-9153-54194DF7A141",
+    "eli": null,
+    "glasnici_u_pis": [
+      "30/1995",
+      "80/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fc6073fcb6bee33a0265d8e0ea55f0d5d2ce1bb4a796e6fd824035d73e9d93c0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

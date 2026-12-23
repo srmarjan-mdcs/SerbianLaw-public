@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-sluzbenoj-legitimaciji-i-nacinu-rada-lica-ovlascenih-za-vrsenje-nadzora",
+  "naziv": "Pravilnik o službenoj legitimaciji i načinu rada lica ovlašćenih za vršenje nadzora",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar pravde i državne uprave",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-tajnosti-podataka",
+      "clanovi": [
+        "97"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "85/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-09-27"
+    },
+    {
+      "broj": "71/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-07-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "71/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0f4e8412-bf5e-4d1d-af82-6797a586aa34",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0f4e8412-bf5e-4d1d-af82-6797a586aa34?lawActId=355688",
+    "pis_guid": "0f4e8412-bf5e-4d1d-af82-6797a586aa34",
+    "pis_id": 355688,
+    "verzija_guid": "8BB3AFC9-DBC7-4BAB-B936-587DD3701AE9",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2013/85/2",
+    "glasnici_u_pis": [
+      "85/2013",
+      "71/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ae7270cfbddd15ee6e3013bf2464ea8293bee76cfe4500a879cb7a56c29ecd9d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

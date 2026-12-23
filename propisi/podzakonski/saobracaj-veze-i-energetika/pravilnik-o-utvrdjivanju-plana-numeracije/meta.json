@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-utvrdjivanju-plana-numeracije",
+  "naziv": "Pravilnik o utvrđivanju Plana numeracije",
+  "vrsta": "pravilnik",
+  "donosilac": "Savet Regulatornog tela za elektronske komunikacije i poštanske usluge",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-elektronskim-komunikacijama",
+      "clanovi": [
+        "85"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-05-23"
+    },
+    {
+      "broj": "64/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-07-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "64/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/67d8789a-951e-4d76-b75d-2e6ee73e845d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/67d8789a-951e-4d76-b75d-2e6ee73e845d?lawActId=438646",
+    "pis_guid": "67d8789a-951e-4d76-b75d-2e6ee73e845d",
+    "pis_id": 438646,
+    "verzija_guid": "95303aec-a05d-4ce2-bd53-d611e43b6ee6",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2025/44/1",
+    "glasnici_u_pis": [
+      "44/2025",
+      "64/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5254db4d409eeb3cfdf7d367940b88f52cf8c780050a64b0eb53880074ce265e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

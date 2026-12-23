@@ -1,0 +1,85 @@
+{
+  "id": "pravilnik-o-zastiti-podataka-o-licnosti",
+  "naziv": "Pravilnik o zaštiti podataka o ličnosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Izvršni odbor Komore javnih izvršitelja",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-podataka-o-licnosti",
+      "clanovi": [
+        "41"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-izvrsenju-i-obezbedjenju",
+      "clanovi": [
+        "518"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Statut komore javnih izvršitelja",
+      "pis_id": 430721,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "11. Postupci u oblasti građanskog prava, upravni i ostali postupci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "98/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-10-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "98/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6225c240-383d-4a3a-b0a3-5a52a93deb8b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6225c240-383d-4a3a-b0a3-5a52a93deb8b?lawActId=432872",
+    "pis_guid": "6225c240-383d-4a3a-b0a3-5a52a93deb8b",
+    "pis_id": 432872,
+    "verzija_guid": "F7CBC928-84BB-4496-B584-57321C107B93",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2021/98/1",
+    "glasnici_u_pis": [
+      "98/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f2ee9c5ceadee3f96f74cb70fb9dfe3b184c83f93626a81bfff15204ea02c159",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

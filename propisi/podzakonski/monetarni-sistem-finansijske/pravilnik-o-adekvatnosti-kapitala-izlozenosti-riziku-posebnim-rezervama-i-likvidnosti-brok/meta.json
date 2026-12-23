@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-adekvatnosti-kapitala-izlozenosti-riziku-posebnim-rezervama-i-likvidnosti-brok",
+  "naziv": "Pravilnik o adekvatnosti kapitala, izloženosti riziku, posebnim rezervama i likvidnosti brokersko-dilerskog društva",
+  "vrsta": "pravilnik",
+  "donosilac": "Komisija za hartije od vrednosti",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu čl. 106, 110, 112. stav 3, člana 114. stav 2. i člana 118. Zakona o tržištu hartija od vrednosti i drugih finansijskih instrumenata („Službeni list SRJ”, broj 65/2002 i „Službeni glasnik RS”, broj 57/2003)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "102/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "16/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-02-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/809e721a-6005-4166-ab88-f936580a1396",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/809e721a-6005-4166-ab88-f936580a1396?lawActId=421871",
+    "pis_guid": "809e721a-6005-4166-ab88-f936580a1396",
+    "pis_id": 421871,
+    "verzija_guid": "173B72EF-B242-4403-9EC3-A0B587978DE1",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2003/102/6",
+    "glasnici_u_pis": [
+      "102/2003",
+      "16/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bd033ad9593d12235b912c8ba47c37cc5690e2b1cb4ea3d77b723e9f16b49b0b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[102/2003].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

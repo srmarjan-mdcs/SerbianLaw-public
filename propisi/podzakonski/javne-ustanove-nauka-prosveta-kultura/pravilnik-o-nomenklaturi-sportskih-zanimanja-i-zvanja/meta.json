@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-nomenklaturi-sportskih-zanimanja-i-zvanja",
+  "naziv": "Pravilnik o nomenklaturi sportskih zanimanja i zvanja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar omladine i sporta",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-sportu",
+      "clanovi": [
+        "26"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "15. Sport"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "86/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-06-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "86/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/109bd2a0-09f4-4030-86f7-38827c721a42",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/109bd2a0-09f4-4030-86f7-38827c721a42?lawActId=430559",
+    "pis_guid": "109bd2a0-09f4-4030-86f7-38827c721a42",
+    "pis_id": 430559,
+    "verzija_guid": "C99043C0-1840-403F-9E0F-D679B6AD0570",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2020/86/2",
+    "glasnici_u_pis": [
+      "86/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4a9229544214c7a0a4b2f599f462c75ab0864ef7ce6481907d3598b45a38bece",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

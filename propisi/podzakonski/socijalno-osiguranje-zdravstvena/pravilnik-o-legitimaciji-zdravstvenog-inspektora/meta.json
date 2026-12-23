@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-legitimaciji-zdravstvenog-inspektora",
+  "naziv": "Pravilnik o legitimaciji zdravstvenog inspektora",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "245"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "2. Zdravstvena zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "81/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-09-29"
+    },
+    {
+      "broj": "81/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-09-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "81/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1d785c8d-bfd9-4153-87a7-77ee6206624a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1d785c8d-bfd9-4153-87a7-77ee6206624a?lawActId=419349",
+    "pis_guid": "1d785c8d-bfd9-4153-87a7-77ee6206624a",
+    "pis_id": 419349,
+    "verzija_guid": "9E622506-6E96-4CBF-93BA-9D6738AB3EDC",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2006/81/3",
+    "glasnici_u_pis": [
+      "81/2006",
+      "81/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4d2caea38c7b7506a9a7ced7d00d1356981a7711181f33e1437463266f51ecff",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

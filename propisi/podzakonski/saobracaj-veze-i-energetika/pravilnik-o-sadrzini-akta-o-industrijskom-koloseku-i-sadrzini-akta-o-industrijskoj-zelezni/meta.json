@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-sadrzini-akta-o-industrijskom-koloseku-i-sadrzini-akta-o-industrijskoj-zelezni",
+  "naziv": "Pravilnik o sadržini akta o industrijskom koloseku i sadržini akta o industrijskoj železnici",
+  "vrsta": "pravilnik",
+  "donosilac": "Vršilac dužnosti direktora Direkcije za železnice",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zeleznici",
+      "clanovi": [
+        "77"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-07-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0009f7d8-2fff-4501-8fbc-112ea2292a83",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0009f7d8-2fff-4501-8fbc-112ea2292a83?lawActId=428718",
+    "pis_guid": "0009f7d8-2fff-4501-8fbc-112ea2292a83",
+    "pis_id": 428718,
+    "verzija_guid": "506BC4B1-2A90-4DA6-BDEE-AAD37F69C3DE",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2019/49/2",
+    "glasnici_u_pis": [
+      "49/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "05faec5fc4118192bee1bb95575dc51fc4f27aa9fc6024f39b851891c48736e4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

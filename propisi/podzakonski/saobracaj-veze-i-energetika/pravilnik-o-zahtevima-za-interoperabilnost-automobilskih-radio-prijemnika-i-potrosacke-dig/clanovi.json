@@ -1,0 +1,199 @@
+{
+ "akt": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig",
+ "verzija": "56/2024",
+ "uvod": [
+  "Na osnovu člana 119. stav 4. Zakona o elektronskim komunikacijama („Službeni glasnik RS”, broj 35/23),",
+  "Ministar informisanja i telekomunikacija donosi",
+  "PRAVILNIK",
+  "o zahtevima za interoperabilnost automobilskih radio-prijemnika i potrošačke digitalne televizijske opreme",
+  "\"Službeni glasnik RS\", broj 56 od 27. juna 2024."
+ ],
+ "sluzbeni_glasnik": [
+  "56/2024"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet primene",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se propisuju zahtevi za interoperabilnost automobilskih radio-prijemnika i potrošačke digitalne televizijske opreme.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Značenje pojedinih pojmova",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini pojmovi koji se upotrebljavaju u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-2/st-1/t-1",
+       "tekst": "1) vrsta M motornog vozila jeste vozilo koje je projektovano i konstruisano prvenstveno za prevoz lica i njihovog prtljaga;"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-2/st-1/t-2",
+       "tekst": "2) jedinstveni evropski algoritam za skremblovanje je proces koji omogućava skremblovanje digitalnih radio, televizijskih i signala podataka, kako je precizirao Evropski institut za standarde iz oblasti telekomunikacija (ETSI);"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-2/st-1/t-3",
+       "tekst": "3) kućna multimedijalna platforma (Multimedia Home Platform – MHP) je okvir koji definiše aplikativni programski interfejs (API) između interaktivnih korisničkih funkcija i opreme na kojoj se te korisničke funkcije izvršavaju;"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-2/st-1/t-4",
+       "tekst": "4) otvoreni interfejs je interfejs koji omogućava prenos digitalnog video i audio sadržaja, a istovremeno omogućava jednostavno povezivanje perifernih uređaja i može da prenosi sve informacije i podatke digitalnih radio i televizijskih signala, posebno informacije o digitalnim interaktivnim televizijskim uslugama i uslugama uslovnog pristupa digitalne televizije, koje omogućavaju kućne multimedijalne platforme;"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-2/st-1/t-5",
+       "tekst": "5) usluga distribucije medijskog sadržaja u vidu televizijskog emitovanja je elektronska komunikaciona usluga distribucije, emitovanja i/ili prijema digitalnog video i audio signala i drugih podataka, namenjenih neposrednom prijemu od strane javnosti, kao i mogućnost korišćenja interaktivne komunikacije, putem kablovske, satelitske i terestričke radiodifuzne mreže;"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-2/st-1/t-6",
+       "tekst": "6) harmonizovani standard je evropski standard koji je donet na osnovu zahteva Evropske komisije za primenu u harmonizovanom zakonodavstvu Evropske unije."
+      }
+     ],
+     "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Jedinstveni algoritam za skremblovanje i neskremblovani prijem",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sva potrošačka oprema namenjena za prijem digitalnih televizijskih signala (putem kablovske, satelitske i terestričke radiodifuzne mreže), koja se isporučuje na tržištu, prodaje ili iznajmljuje u Republici Srbiji i koja može da deskrembluje digitalne televizijske signale, mora da ima sledeće karakteristike:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-3/st-1/t-1",
+       "tekst": "1) deskremblovanje digitalnih televizijskih signala u skladu sa jedinstvenim evropskim algoritmom za skremblovanje (Common Scrammbling Algorithm – CSA) kojim upravlja ETSI, i"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-3/st-1/t-2",
+       "tekst": "2) prikazivanje digitalnih televizijskih signala koji se prenose u neskremblovanom obliku, pod uslovom da zakupac prilikom iznajmljivanja takve opreme postupa u skladu sa odgovarajućim ugovorom o zakupu."
+      }
+     ],
+     "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Interoperabilnost digitalnih televizijskih prijemnika",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svi digitalni televizijski prijemnici sa ugrađenim ekranom čija je vidljiva dijagonala veća od 30 cm, koji se isporučuju, prodaju ili iznajmljuju na tržištu Republike Srbije, moraju da imaju najmanje jedan priključak za otvoreni interfejs (kako je standardizovano od strane priznate evropske organizacije za standardizaciju ili je u skladu sa standardom koji je takva organizacija donela, ili je u skladu sa uobičajenom industrijskom specifikacijom), koji omogućava jednostavno priključenje periferne opreme i prenos svih odgovarajućih elemenata digitalnog televizijskog signala, uključujući i podatke koji se odnose na interaktivne usluge i usluge uslovnog pristupa, a koje omogućavaju kućne multimedijalne platforme (na primer jedan priključak za DVB interfejs).",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Obaveze operatora i interoperabilnost digitalne potrošačke televizijske opreme",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Operator koji pruža uslugu distribucije medijskog sadržaja u vidu televizijskog emitovanja u obavezi je, ako je to primereno, da obezbedi interoperabilnost digitalne televizijske opreme koju isporučuje krajnjim korisnicima, kako bi, ako je to tehnički moguće, digitalna televizijska oprema mogla ponovno da se upotrebi za pružanje digitalnih televizijskih usluga drugih operatora.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-5/st-1"
+    },
+    {
+     "tekst": "Operator iz stava 1. ovog člana u obavezi je da krajnjem korisniku, nakon raskida ugovora, bez naknade, omogući jednostavan postupak za vraćanje digitalne televizijske opreme, osim ako operator dokaže da je ta oprema u potpunosti interoperabilna sa uslugama drugih operatora koji pružaju uslugu distribucije medijskog sadržaja u vidu televizijskog emitovanja, uključujući i novog operatora koji pruža uslugu distribucije medijskog sadržaja u vidu televizijskog emitovanja krajnjem korisniku.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-5/st-2"
+    },
+    {
+     "tekst": "Ako je digitalna potrošačka televizijska oprema u skladu sa srpskim standardima, kojima su preuzeti odgovarajući harmonizovani standardi ili delovi tih standarda, smatra se da ta oprema ispunjava zahtev za interoperabilnost iz stava 2. ovog člana, koji je obuhvaćen tim standardima ili delovima tih standarda.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-5/st-3"
+    },
+    {
+     "tekst": "Spisak srpskih standarda kojima se preuzimaju harmonizovani standardi iz stava 3. ovog člana sastavlja i objavljuje ministar nadležan za oblast telekomunikacija u skladu sa zakonom kojim se uređuju tehnički zahtevi za proizvode i ocenjivanje usaglašenosti.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-5/st-4"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Interoperabilnost automobilskih radio-prijemnika",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svi automobilski radio-prijemnici koji su ugrađeni u nova motorna vozila vrste M, a koja se u svrhu prodaje ili iznajmljivanja stavljaju na tržište Republike Srbije od 1. jula 2025. godine, moraju da sadrže prijemnik sa mogućnošću prijema i reprodukcije minimalno digitalizovanih usluga koje se pružaju putem digitalne terestričke zvučne radio-difuzije.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-6/st-1"
+    },
+    {
+     "tekst": "Ako su automobilski radio-prijemnici iz stava 1. ovog člana u skladu sa srpskim standardima, kojima su preuzeti odgovarajući harmonizovani standardi ili delovi tih standarda, smatra se da ispunjavaju zahtev za interoperabilnost, koji je sadržan u tim standardima ili delovima tih standarda.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-6/st-2"
+    },
+    {
+     "tekst": "Spisak srpskih standarda kojima se preuzimaju harmonizovani standardi iz stava 2. ovog člana sastavlja i objavljuje ministar nadležan za oblast telekomunikacija u skladu sa zakonom kojim se uređuju tehnički zahtevi za proizvode i ocenjivanju usaglašenosti.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-6/st-3"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. jula 2025. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-interoperabilnost-automobilskih-radio-prijemnika-i-potrosacke-dig/cl-7"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "7",
+   "tekst": [
+    "Broj 1622983 2024 13460 004 003 012 001",
+    "U Beogradu, 18. juna 2024. godine",
+    "Ministar,",
+    "Dejan Ristić, s.r."
+   ]
+  }
+ ]
+}

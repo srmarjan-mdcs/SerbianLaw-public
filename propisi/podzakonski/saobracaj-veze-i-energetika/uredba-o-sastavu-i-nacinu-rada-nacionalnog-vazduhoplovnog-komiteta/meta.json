@@ -1,0 +1,68 @@
+{
+  "id": "uredba-o-sastavu-i-nacinu-rada-nacionalnog-vazduhoplovnog-komiteta",
+  "naziv": "Uredba o sastavu i načinu rada Nacionalnog vazduhoplovnog komiteta",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "108/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-12-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "108/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/22b4bed1-71a5-4f12-bb89-938178866e39",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/22b4bed1-71a5-4f12-bb89-938178866e39?lawActId=424407",
+    "pis_guid": "22b4bed1-71a5-4f12-bb89-938178866e39",
+    "pis_id": 424407,
+    "verzija_guid": "E47CA509-9ABD-4C7E-97EB-4DB908164737",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2017/108/1",
+    "glasnici_u_pis": [
+      "108/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2b3d41f70bc94d94c747122c6511acadd2e0d5981448de08496522331a26318e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-nacinu-vrsenja-nadzora-nad-strucnim-radom-organa-starateljstva",
+  "naziv": "Pravilnik o načinu vršenja nadzora nad stručnim radom organa starateljstva",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za brigu o porodici i demografiju",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "porodicni-zakon",
+      "clanovi": [
+        "14"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "15. Brak, porodica i sprečavanje nasilja u porodici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "92/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-11-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b3bf9d61-3091-489a-a134-674a0363c4af",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b3bf9d61-3091-489a-a134-674a0363c4af?lawActId=437802",
+    "pis_guid": "b3bf9d61-3091-489a-a134-674a0363c4af",
+    "pis_id": 437802,
+    "verzija_guid": "344b6330-1ff4-41c4-aa37-f758839ac925",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2024/92/1",
+    "glasnici_u_pis": [
+      "92/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2e4a4c4dcf487a5e0f16ba239983f854e3ac45311cc9fb9604ad83028b1c1446",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

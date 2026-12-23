@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-obrascu-izvestaja-u-vezi-sa-stambenim-potrebama-uslovima-stanovanja-i-programi",
+  "naziv": "Pravilnik o obrascu izveštaja u vezi sa stambenim potrebama, uslovima stanovanja i programima stambene podrške u jedinici lokalne samouprave",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-stanovanju-i-odrzavanju-zgrada",
+      "clanovi": [
+        "121"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "3. Stanovanje i održavanje stambenih zgrada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "52/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-05-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "52/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0308ce49-2401-4b72-8b26-39112a5505f3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0308ce49-2401-4b72-8b26-39112a5505f3?lawActId=423082",
+    "pis_guid": "0308ce49-2401-4b72-8b26-39112a5505f3",
+    "pis_id": 423082,
+    "verzija_guid": "2959388A-A47C-41C0-91B8-4C1B4D88FD70",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2017/52/2",
+    "glasnici_u_pis": [
+      "52/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f04ef8010fcdafa5002365ab1300346f776d0f69e0aa5784693ea22b06fe0bec",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

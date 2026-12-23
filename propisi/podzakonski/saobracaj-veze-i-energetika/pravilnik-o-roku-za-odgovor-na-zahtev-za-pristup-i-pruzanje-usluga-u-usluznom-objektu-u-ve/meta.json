@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-roku-za-odgovor-na-zahtev-za-pristup-i-pruzanje-usluga-u-usluznom-objektu-u-ve",
+  "naziv": "Pravilnik o roku za odgovor na zahtev za pristup i pružanje usluga u uslužnom objektu u vezi sa obavljanjem železničkog prevoza",
+  "vrsta": "pravilnik",
+  "donosilac": "Vršilac dužnosti direktora Direkcije za železnice",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zeleznici",
+      "clanovi": [
+        "13"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "102/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-07-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "102/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cab02c37-fdb9-4d46-94e7-66287a4c2710",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cab02c37-fdb9-4d46-94e7-66287a4c2710?lawActId=430767",
+    "pis_guid": "cab02c37-fdb9-4d46-94e7-66287a4c2710",
+    "pis_id": 430767,
+    "verzija_guid": "2DE8F5C2-784E-4D47-8E91-CFC7EE398758",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2020/102/2",
+    "glasnici_u_pis": [
+      "102/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "456d88fc6edb7a88a449b8dd7ba8bd141db13bf28259ed2c1c487091cde81f13",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

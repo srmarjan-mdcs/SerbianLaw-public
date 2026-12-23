@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-strucnom-usavrsavanju-maticara",
+  "naziv": "Pravilnik o stručnom usavršavanju matičara",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar državne uprave i lokalne samouprave",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-maticnim-knjigama",
+      "clanovi": [
+        "13",
+        "86"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "19. Matične knjige"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "105/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-26"
+    },
+    {
+      "broj": "21/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-03-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/98f3c566-d809-496e-9361-f4d807bf77d2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/98f3c566-d809-496e-9361-f4d807bf77d2?lawActId=419787",
+    "pis_guid": "98f3c566-d809-496e-9361-f4d807bf77d2",
+    "pis_id": 419787,
+    "verzija_guid": "62B8EDA9-DF9F-451E-9948-6F0663924860",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2016/105/2",
+    "glasnici_u_pis": [
+      "105/2016",
+      "21/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "81ed63b7a34894133b621cff4643e6a975259d880c111f341bdf99db716327b5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

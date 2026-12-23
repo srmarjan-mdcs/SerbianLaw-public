@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-postupku-vansudskog-resavanja-spora-po-prigovoru-korisnika-postanskih-usluga",
+  "naziv": "Pravilnik o postupku vansudskog rešavanja spora po prigovoru korisnika poštanskih usluga",
+  "vrsta": "pravilnik",
+  "donosilac": "Savet Regulatornog tela za elektronske komunikacije i poštanske usluge",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-postanskim-uslugama",
+      "clanovi": [
+        "78"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-01-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c981ed90-5e50-41d0-9c8f-8fa92534cb2b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c981ed90-5e50-41d0-9c8f-8fa92534cb2b?lawActId=439640",
+    "pis_guid": "c981ed90-5e50-41d0-9c8f-8fa92534cb2b",
+    "pis_id": 439640,
+    "verzija_guid": "b0f92502-4e15-4bdd-8a7e-ed8b54b47531",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2026/4/1",
+    "glasnici_u_pis": [
+      "4/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6f6f53f91f0dd1cd35792f9ac82e0c11ae7760a825c747940e78bc80abaeeb76",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

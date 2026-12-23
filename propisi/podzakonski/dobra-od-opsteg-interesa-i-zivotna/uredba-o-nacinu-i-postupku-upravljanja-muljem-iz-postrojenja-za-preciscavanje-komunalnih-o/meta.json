@@ -1,0 +1,79 @@
+{
+  "id": "uredba-o-nacinu-i-postupku-upravljanja-muljem-iz-postrojenja-za-preciscavanje-komunalnih-o",
+  "naziv": "Uredba o načinu i postupku upravljanja muljem iz postrojenja za prečišćavanje komunalnih otpadnih voda",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-upravljanju-otpadom",
+      "clanovi": [
+        "58b"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o upravljanju otpadom",
+      "pis_id": 435439,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "15. Upravljanje otpadom"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "103/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-11-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "103/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d812bf0d-a30d-40bb-9d4e-7f85d81f1e06",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d812bf0d-a30d-40bb-9d4e-7f85d81f1e06?lawActId=436482",
+    "pis_guid": "d812bf0d-a30d-40bb-9d4e-7f85d81f1e06",
+    "pis_id": 436482,
+    "verzija_guid": "C9841E3C-626B-4D16-96AC-8D6F2A414F2F",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2023/103/3",
+    "glasnici_u_pis": [
+      "103/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bd4f134a0b8ef351e3addf51162af297b10b49ac9fed7ae4902c42e8f2fee512",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

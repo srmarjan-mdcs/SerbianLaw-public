@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-utvrdjivanju-zahteva-koji-se-odnose-na-identifikaciju-vazduhoplova-u-okviru-na",
+  "naziv": "Pravilnik o utvrđivanju zahteva koji se odnose na identifikaciju vazduhoplova u okviru nadzora za Jedinstveno evropsko nebo",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "54",
+        "239",
+        "265"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "108/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-12-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "108/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3bfde384-25f3-4e74-92d0-8a4b8a070b16",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3bfde384-25f3-4e74-92d0-8a4b8a070b16?lawActId=413631",
+    "pis_guid": "3bfde384-25f3-4e74-92d0-8a4b8a070b16",
+    "pis_id": 413631,
+    "verzija_guid": "70AD68B6-F006-447B-BB74-83435A1A4C27",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2015/108/2",
+    "glasnici_u_pis": [
+      "108/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9862152e3c5cdd657497a48b25bf92f6cea9ddbedfab89dbb7cda5125baa9c91",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

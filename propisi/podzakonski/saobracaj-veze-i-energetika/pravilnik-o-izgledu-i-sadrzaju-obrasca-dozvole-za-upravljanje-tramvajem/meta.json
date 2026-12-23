@@ -1,0 +1,79 @@
+{
+  "id": "pravilnik-o-izgledu-i-sadrzaju-obrasca-dozvole-za-upravljanje-tramvajem",
+  "naziv": "Pravilnik o izgledu i sadržaju obrasca dozvole za upravljanje tramvajem",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Agencije za bezbednost saobraćaja",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-agencijama",
+      "clanovi": [
+        "37"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-bezbednosti-saobracaja-na-putevima",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "82/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-09-17"
+    },
+    {
+      "broj": "91/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-10-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "91/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/05f7436e-7721-4883-897c-7549d9c91d7f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/05f7436e-7721-4883-897c-7549d9c91d7f?lawActId=423464",
+    "pis_guid": "05f7436e-7721-4883-897c-7549d9c91d7f",
+    "pis_id": 423464,
+    "verzija_guid": "950D2E5A-C2AF-4EFB-842D-682438E7F130",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2013/82/2",
+    "glasnici_u_pis": [
+      "82/2013",
+      "91/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "66bb99aa635cdcfc87cf483632d7aec56b6b59bca0f276055cd21ccda2353d62",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

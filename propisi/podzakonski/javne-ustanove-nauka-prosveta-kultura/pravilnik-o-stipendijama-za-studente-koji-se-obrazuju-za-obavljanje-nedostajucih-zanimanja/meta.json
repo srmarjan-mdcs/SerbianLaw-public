@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-stipendijama-za-studente-koji-se-obrazuju-za-obavljanje-nedostajucih-zanimanja",
+  "naziv": "Pravilnik o stipendijama za studente koji se obrazuju za obavljanje nedostajućih zanimanja od naročitog značaja za određenu školsku godinu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar prosvete, nauke i tehnološkog razvoja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-ucenickom-i-studentskom-standardu",
+      "clanovi": [
+        "11"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "8. Učenički i studentski standard"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-09-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7f3fb2e6-63ed-4338-bff4-bf47f2875bda",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7f3fb2e6-63ed-4338-bff4-bf47f2875bda?lawActId=429045",
+    "pis_guid": "7f3fb2e6-63ed-4338-bff4-bf47f2875bda",
+    "pis_id": 429045,
+    "verzija_guid": "6B484153-9913-473F-A3F1-58FA809EF9F5",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/65/3",
+    "glasnici_u_pis": [
+      "65/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5a8908169e2503e22760ef81c8a9d208e3ddd7d5511be2c92457bb80dc4c10a0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

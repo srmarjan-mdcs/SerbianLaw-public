@@ -1,0 +1,71 @@
+{
+  "id": "uredba-o-sprovodjenju-internog-i-javnog-konkursa-za-popunjavanje-radnih-mesta-u-autonomnim",
+  "naziv": "Uredba o sprovođenju internog i javnog konkursa za popunjavanje radnih mesta u autonomnim pokrajinama i jedinicama lokalne samouprave",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zaposlenima-u-autonomnim-pokrajinama-i-jedinicama-lokalne-samouprave",
+      "clanovi": [
+        "101"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "2. Radni odnosi u državnim organima, autonomnim pokrajinama i jedinicama lokalne samouprave"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "107/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-12-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "107/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2e10c261-1188-4891-8db1-c8991dcce4a0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2e10c261-1188-4891-8db1-c8991dcce4a0?lawActId=436533",
+    "pis_guid": "2e10c261-1188-4891-8db1-c8991dcce4a0",
+    "pis_id": 436533,
+    "verzija_guid": "214C3940-A85A-4AAE-8ECB-13FF13D474D5",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2023/107/1",
+    "glasnici_u_pis": [
+      "107/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c98dea1a3d0ea4c68e38b3593ebe2494d5d4d7b0419d6bea5a6ba827b1198091",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "uredba-o-uslovima-i-nacinu-ispitivanja-rucnog-vatrenog-oruzja-naprava-i-municije",
+  "naziv": "Uredba o uslovima i načinu ispitivanja ručnog vatrenog oružja, naprava i municije",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 33. alineja 5. Ustavne povelje državne zajednice Srbija i Crna Gora, a radi izvršavanja Zakona o ispitivanju ručnog vatrenog oružja, naprava i municije (“Službeni list SCG”, br. 31/2004), Savet ministara donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "5. Oružje, municija, opasne i eksplozivne materije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-03-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3dcf7209-e770-4809-b3f8-7053816b960c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3dcf7209-e770-4809-b3f8-7053816b960c?lawActId=408048",
+    "pis_guid": "3dcf7209-e770-4809-b3f8-7053816b960c",
+    "pis_id": 408048,
+    "verzija_guid": "EAA47973-B752-47F2-995E-5AF5167E4F06",
+    "eli": "/eli/rep/slscg/vlada/uredba/2006/10/2",
+    "glasnici_u_pis": [
+      "10/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0b64ad32bb0e94e60b50bf440dfb0b0a2a7f94a1b37ec3ac7ac159fabc904045",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

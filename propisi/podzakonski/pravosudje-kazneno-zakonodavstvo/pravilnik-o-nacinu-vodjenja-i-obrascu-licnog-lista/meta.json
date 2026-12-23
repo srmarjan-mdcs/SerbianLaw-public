@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-nacinu-vodjenja-i-obrascu-licnog-lista",
+  "naziv": "Pravilnik o načinu vođenja i obrascu ličnog lista",
+  "vrsta": "pravilnik",
+  "donosilac": "Visoki savet sudstva",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-uredjenju-sudova",
+      "clanovi": [
+        "71",
+        "75"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "1. Sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "116/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-12-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "116/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fa8004f2-3176-420e-b67c-a20811847007",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fa8004f2-3176-420e-b67c-a20811847007?lawActId=436651",
+    "pis_guid": "fa8004f2-3176-420e-b67c-a20811847007",
+    "pis_id": 436651,
+    "verzija_guid": "69AC8734-BCE5-49A1-A8FA-500A27B6B559",
+    "eli": "/eli/rep/sgrs/pravosudje/pravilnik/2023/116/3",
+    "glasnici_u_pis": [
+      "116/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1c46ad857a7b0a7185f8a5ba113728d33677b56f9effd5983e9c1b6eff4da2ad",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "pravilnik-o-kvalitetu-i-drugim-zahtevima-za-hmelj-i-proizvode-od-hmelja",
+  "naziv": "Pravilnik o kvalitetu i drugim zahtevima za hmelj i proizvode od hmelja",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-standardizaciji",
+      "clanovi": [
+        "9",
+        "11"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "54/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "54/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/892a5789-ab03-4bea-a317-430c028ebed8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/892a5789-ab03-4bea-a317-430c028ebed8?lawActId=421326",
+    "pis_guid": "892a5789-ab03-4bea-a317-430c028ebed8",
+    "pis_id": 421326,
+    "verzija_guid": "D4042F20-3C29-415C-ADEB-6859DA7E98FA",
+    "eli": "/eli/rep/slscg/ministarstva/pravilnik/2005/54/1",
+    "glasnici_u_pis": [
+      "54/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0da90a77115d94692cfa486ad3c88d7304b1c9f1b3aa2ca0db3b74047d202357",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

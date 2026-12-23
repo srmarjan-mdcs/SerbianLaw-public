@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-evidenciji-o-posredovanju-u-prometu-i-zakupu-nepokretnosti",
+  "naziv": "Pravilnik o evidenciji o posredovanju u prometu i zakupu nepokretnosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar trgovine, turizma i telekomunikacija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-posredovanju-u-prometu-i-zakupu-nepokretnosti",
+      "clanovi": [
+        "30"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "13. Promet nepokretnosti"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "75/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-07-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "75/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/85300f9b-a966-4dfb-8563-392a1677355a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/85300f9b-a966-4dfb-8563-392a1677355a?lawActId=321029",
+    "pis_guid": "85300f9b-a966-4dfb-8563-392a1677355a",
+    "pis_id": 321029,
+    "verzija_guid": "BCC05CA7-1912-4C2B-B706-8F627D4C89BD",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2014/75/3",
+    "glasnici_u_pis": [
+      "75/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d696c21c935ce5ba2df27fd1dd089b1d303118bb1569c64a3c9cf5916fc1fd68",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

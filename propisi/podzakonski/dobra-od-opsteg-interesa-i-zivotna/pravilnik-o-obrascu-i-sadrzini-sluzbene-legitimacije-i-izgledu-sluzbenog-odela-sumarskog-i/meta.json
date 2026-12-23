@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-obrascu-i-sadrzini-sluzbene-legitimacije-i-izgledu-sluzbenog-odela-sumarskog-i",
+  "naziv": "Pravilnik o obrascu i sadržini službene legitimacije i izgledu službenog odela šumarskog inspektora, kao i načinu vođenja evidencije o izdatim službenim legitimacijama",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-sumama",
+      "clanovi": [
+        "106"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "5. Šume i šumsko zemljište"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-02-27"
+    },
+    {
+      "broj": "81/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-09-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "81/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4a795e85-9cb6-45e9-9bab-c014c6789106",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4a795e85-9cb6-45e9-9bab-c014c6789106?lawActId=416640",
+    "pis_guid": "4a795e85-9cb6-45e9-9bab-c014c6789106",
+    "pis_id": 416640,
+    "verzija_guid": "736FA58A-6D00-4D60-9455-DF479E3CFD79",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2013/19/2",
+    "glasnici_u_pis": [
+      "19/2013",
+      "81/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7a4e1a1354f4d9bb8dcb0c5b80aebdfbb6b2c5d4165d0cac7456cd6c4ea45255",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

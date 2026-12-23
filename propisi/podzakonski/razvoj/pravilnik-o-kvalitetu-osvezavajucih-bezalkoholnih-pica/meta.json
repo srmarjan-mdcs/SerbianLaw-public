@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-kvalitetu-osvezavajucih-bezalkoholnih-pica",
+  "naziv": "Pravilnik o kvalitetu osvežavajućih bezalkoholnih pića",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-hrane",
+      "clanovi": [
+        "55"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "4. Kvalitet predmeta opšte upotrebe i životnih namirnica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-09-29"
+    },
+    {
+      "broj": "124/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-10-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "124/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5140ada1-37f9-4289-8ca1-5356a22a4a1f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5140ada1-37f9-4289-8ca1-5356a22a4a1f?lawActId=431039",
+    "pis_guid": "5140ada1-37f9-4289-8ca1-5356a22a4a1f",
+    "pis_id": 431039,
+    "verzija_guid": "E3696FE3-CD47-4B5C-8340-C20159E934B5",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2017/88/2",
+    "glasnici_u_pis": [
+      "88/2017",
+      "124/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d3858f1fe989571917c23270b9bc7c901c714f88d3709a364579534c2f5b5d1d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

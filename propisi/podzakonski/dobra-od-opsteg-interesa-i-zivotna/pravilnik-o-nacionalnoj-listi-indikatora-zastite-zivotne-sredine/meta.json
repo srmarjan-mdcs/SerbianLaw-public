@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-nacionalnoj-listi-indikatora-zastite-zivotne-sredine",
+  "naziv": "Pravilnik o Nacionalnoj listi indikatora zaštite životne sredine",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar životne sredine, rudarstva i prostornog planiranja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 6. stav 2. Uredbe o sadržini i načinu vođenja informacionog sistema, metodologiji, strukturi, zajedničkim osnovama, kategorijama i nivoima sakupljanja podataka, kao i sadržini informacija o kojima se redovno i obavezno obaveštava javnost („Službeni glasnik RS”, broj 112/09)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-05-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/744a766b-afb4-46c2-b30d-7ceb61cd391b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/744a766b-afb4-46c2-b30d-7ceb61cd391b?lawActId=425140",
+    "pis_guid": "744a766b-afb4-46c2-b30d-7ceb61cd391b",
+    "pis_id": 425140,
+    "verzija_guid": "65173A60-618A-44D7-9E70-DB5D0C4C704F",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2011/37/3",
+    "glasnici_u_pis": [
+      "37/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9d01340ee44d1c9832d15cc70c17325b61c4f7535a06618cd21742fd3312ded3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

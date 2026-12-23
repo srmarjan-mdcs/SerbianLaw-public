@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-zahtevima-eko-dizajna-za-izvore-svetlosti-i-posebne-predspojne-uredjaje",
+  "naziv": "Pravilnik o zahtevima eko-dizajna za izvore svetlosti i posebne predspojne uređaje",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rudarstva i energetike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetskoj-efikasnosti-i-racionalnoj-upotrebi-energije",
+      "clanovi": [
+        "66"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "20/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "20/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/71092031-2dc8-4991-b978-4c6540ffad76",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/71092031-2dc8-4991-b978-4c6540ffad76?lawActId=438331",
+    "pis_guid": "71092031-2dc8-4991-b978-4c6540ffad76",
+    "pis_id": 438331,
+    "verzija_guid": "7d612ea2-f7f7-449b-acd7-5840672a63f3",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2025/20/2",
+    "glasnici_u_pis": [
+      "20/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a80892341c06fe9725b178bfa7adc7cac568e6e391d9250df5efab5202bdf168",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

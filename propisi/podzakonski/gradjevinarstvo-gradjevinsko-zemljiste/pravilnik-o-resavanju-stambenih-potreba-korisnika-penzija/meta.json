@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-resavanju-stambenih-potreba-korisnika-penzija",
+  "naziv": "Pravilnik o rešavanju stambenih potreba korisnika penzija",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Republičkog fonda za penzijsko i invalidsko osiguranje zaposlenih",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-stanovanju",
+      "clanovi": [
+        "29"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "3. Stanovanje i održavanje stambenih zgrada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "56/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-06-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "56/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/68a12ee6-fe3e-415b-be39-e2007c8d00b2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/68a12ee6-fe3e-415b-be39-e2007c8d00b2?lawActId=419552",
+    "pis_guid": "68a12ee6-fe3e-415b-be39-e2007c8d00b2",
+    "pis_id": 419552,
+    "verzija_guid": "AED752AB-3508-4ED2-B53D-A740D3F55296",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2006/56/1",
+    "glasnici_u_pis": [
+      "56/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "05a9b4895e74c688cb3fec3ed59d0b68e035384817d6821c3ee3b226315d716c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

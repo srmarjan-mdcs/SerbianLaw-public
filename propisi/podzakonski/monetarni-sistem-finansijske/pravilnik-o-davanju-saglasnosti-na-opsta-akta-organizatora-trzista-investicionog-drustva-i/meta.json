@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-davanju-saglasnosti-na-opsta-akta-organizatora-trzista-investicionog-drustva-i",
+  "naziv": "Pravilnik o davanju saglasnosti na opšta akta organizatora tržišta, investicionog društva i Centralnog registra, depoa i kliringa hartija od vrednosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Komisija za hartije od vrednosti",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-trzistu-kapitala",
+      "clanovi": [
+        "116",
+        "163",
+        "220"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "89/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-11-25"
+    },
+    {
+      "broj": "44/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-05-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/db680ff5-5976-4a6c-9af1-47f73a9d3289",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/db680ff5-5976-4a6c-9af1-47f73a9d3289?lawActId=421861",
+    "pis_guid": "db680ff5-5976-4a6c-9af1-47f73a9d3289",
+    "pis_id": 421861,
+    "verzija_guid": "FC2838C5-D235-49DF-8429-89B35625C59E",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2011/89/7",
+    "glasnici_u_pis": [
+      "89/2011",
+      "44/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6ea947fb23577631d6e47452fb926f12786590a3f1c26bfbd8c6954028c0eb92",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

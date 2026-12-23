@@ -1,0 +1,61 @@
+{
+  "id": "uredba-o-uslovima-i-nacinu-pribavljanja-koriscenja-odrzavanja-cuvanja-i-zastite-predmeta-u",
+  "naziv": "Uredba o uslovima i načinu pribavljanja, korišćenja, održavanja, čuvanja i zaštite predmeta umetničke i kulturne vrednosti koje koriste savezni organi",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 81. stav 3. Zakona o pravima i dužnostima saveznih organa u pogledu sredstava u društvenoj svojini koja oni korist („Službeni list SFRJ“, br. 56/80 i 64/86), Savezno izvršno veće donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "1. Oblici svojine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/1981",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1981-12-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/1981",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/aae49f69-c9de-44ab-9413-00dbf0ed66d2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/aae49f69-c9de-44ab-9413-00dbf0ed66d2?lawActId=421769",
+    "pis_guid": "aae49f69-c9de-44ab-9413-00dbf0ed66d2",
+    "pis_id": 421769,
+    "verzija_guid": "043F221F-E78B-4EA3-9961-277666D33B02",
+    "eli": "/eli/rep/slsfrj/vlada/uredba/1981/62/2",
+    "glasnici_u_pis": [
+      "62/1981"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7e4d4456bb8341f90b3c65689623f563d0633c6f6e56bbbb4063ff3be3cb073f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "pravilnik-o-oznacavanju-upakovanih-namirnica-namenjenih-za-ishranu-odojcadi-i-male-dece",
+  "naziv": "Pravilnik o označavanju upakovanih namirnica namenjenih za ishranu odojčadi i male dece",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-standardizaciji",
+      "clanovi": [
+        "9",
+        "11"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-01-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c8075054-fa4c-4702-a8a1-5266667dc874",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c8075054-fa4c-4702-a8a1-5266667dc874?lawActId=421336",
+    "pis_guid": "c8075054-fa4c-4702-a8a1-5266667dc874",
+    "pis_id": 421336,
+    "verzija_guid": "97443549-E07A-49C7-9F4E-50F5E12C7B35",
+    "eli": "/eli/rep/slscg/ministarstva/pravilnik/2005/4/1",
+    "glasnici_u_pis": [
+      "4/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b1bf5102f68b83c1ad87f6e1533b4f4f87d3c06d75a91e1ff70cd61c08a359b5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

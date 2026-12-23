@@ -1,0 +1,671 @@
+{
+ "akt": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj",
+ "verzija": "32/2021",
+ "uvod": [
+  "Na osnovu člana 94. stav 9. Zakona o bezbednosti u železničkom saobraćaju („Službeni glasnik RS”, broj 41/18),",
+  "Vršilac dužnosti direktora Direkcije za železnice donosi",
+  "PRAVILNIK",
+  "o prijavljivanju, istraživanju, evidentiranju, statističkom praćenju i objavljivanju podataka o nesrećama i nezgodama",
+  "\"Službeni glasnik RS\", broj 32 od 2. aprila 2021."
+ ],
+ "sluzbeni_glasnik": [
+  "32/2021"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet pravilnika",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se propisuje način na koji upravljač infrastrukture i železnički prevoznik prijavljuju, istražuju, evidentiraju, statistički prate i objavljuju podatke o nesrećama i nezgodama.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Značenje pojedinih izraza",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2/st-1/t-1",
+       "tekst": "1) železnički prevoznik (u daljem tekstu: prevoznik) je privredno društvo, drugo pravno lice ili preduzetnik koji obavlja prevoz putnika i/ili robe i koji obezbeđuje vuču vozova ili koji isključivo pruža uslugu vuče vozova ili manevrisanja ili koji obavlja prevoz za sopstvene potrebe;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2/st-1/t-2",
+       "tekst": "2) iskliznuće voza, manevarskog sastava ili pružnog vozila je svaki slučaj kada najmanje jedan točak voza, manevarskog sastava ili pružnog vozila spadne sa šina;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2/st-1/t-3",
+       "tekst": "3) deformacija koloseka je svaki nedostatak vezan za kontinuitet i geometriju koloseka koji zahteva zatvaranje koloseka ili trenutno smanjenje dozvoljene brzine;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2/st-1/t-4",
+       "tekst": "4) KM je kontaktna mreža;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2/st-1/t-5",
+       "tekst": "5) lom točka ili osovine je lom točka ili osovine železničkog vozila u pokretu, koji stvara rizik od nesreće (iskliznuće ili sudar);"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2/st-1/t-6",
+       "tekst": "6) nezgoda je događaj, osim nesreće i ozbiljne nesreće, koji je povezan sa saobraćajem vozova ili manevarskog sastava i negativno utiče na bezbednost saobraćaja;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2/st-1/t-7",
+       "tekst": "7) nesreća je neželjen ili neplaniran iznenadan događaj ili specifičan niz takvih događaja koji imaju štetne posledice (sudari, iskliznuća, nesreće na putnom prelazu u istom nivou, nesreće sa učešćem lica izazvane železničkim vozilima u pokretu, požari i sl.);"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2/st-1/t-8",
+       "tekst": "8) nesreća na putnom prelazu je nesreća u kojoj učestvuje najmanje jedno železničko vozilo i jedno ili više drumskih vozila koja prelaze putni prelaz u nivou, ostali korisnici prelaza, kao što su pešaci, ili predmeti koji su privremeno prisutni na koloseku ili se nalaze u blizini koloseka, ukoliko ih je izgubilo drumsko vozilo ili korisnik prelaza;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2/st-1/t-9",
+       "tekst": "9) nesreća u kojoj su stradala lica izazvana železničkim vozilima u pokretu je nesreća u kojoj je stradalo jedno ili više lica koje je udarilo železničko vozilo ili predmet koji je prikačen za vozilo ili se od njega otkačio; odnosi se i na lica koja padnu sa železničkih vozila, kao i lica koje padnu ili ih udare nepričvršćeni predmeti u toku putovanja na vozilu;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2/st-1/t-10",
+       "tekst": "10) druge nesreće su sve nesreće osim sudara, sudara voza sa preprekom unutar slobodnog profila, iskliznuća voza, nesreća na putnim prelazima, nesreća u kojima su stradala lica izazvanih železničkim vozilima u pokretu ili požara na železničkom vozilu;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2/st-1/t-11",
+       "tekst": "11) opasna tačka je mesto na koloseku koje štiti signal, čiji bi nedozvoljeni prolazak ugrozio bezbednost saobraćaja (npr. međik, skretnica, putni prelaz u nivou i sl.);"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2/st-1/t-12",
+       "tekst": "12) požar je požar ili eksplozija do koje dođe na železničkom vozilu (uključujući i njegov tovar) dok saobraća između polazne i uputne stanice, kao i kada stoji u polaznoj stanici, uputnoj stanici ili u međustanici ili tokom manevrisanja;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2/st-1/t-13",
+       "tekst": "13) putnik je svako lice koje putuje vozom izuzev voznog osoblja, uključujući i lice koje pokušava da uđe u voz ili da iz njega izađe dok je voz u pokretu;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2/st-1/t-14",
+       "tekst": "14) samopovređivanje je akt lica koje je samo sebi prouzrokovalo telesne povrede;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2/st-1/t-15",
+       "tekst": "15) samoubistvo je čin namernog samopovređivanja koji dovodi do smrti;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2/st-1/t-16",
+       "tekst": "16) poginulo lice je lice koje je poginulo na licu mesta ili je preminulo u roku od 30 dana zbog posledica nesreće, isključujući samoubistva;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2/st-1/t-17",
+       "tekst": "17) slomljena šina je svaka šina koja se izlomi na dva ili više delova, ili šina od koje se odvoji deo metala i tako na voznoj površini prouzrokuje pukotinu veću od 50 mm po dužini, odnosno 10 mm po dubini;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2/st-1/t-18",
+       "tekst": "18) sistem za zaštitu voza je sistem ugrađen na vozilu koji pomaže mašinovođi da poštuje pružnu signalizaciju i signalizaciju u upravljačnici i time osigurava zaštitu opasnih tačaka i poštovanje ograničenja brzine;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2/st-1/t-19",
+       "tekst": "19) SS i TK postrojenja su signalno-sigurnosna i telekomunikaciona postrojenja;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2/st-1/t-20",
+       "tekst": "20) sudar voza sa železničkim vozilom je udar dela jednog voza u prednji, zadnji ili bočni deo drugog voza, železničkog vozila ili manevarskog sastava;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2/st-1/t-21",
+       "tekst": "21) sudar voza sa preprekom unutar slobodnog profila je udar dela voza u objekte koji su pričvršćeni za prugu ili se privremeno nalaze na njoj ili u njenoj blizini (osim na putnim prelazima u nivou, ako su tokom prelaska ispali iz vozila ili ih je izgubio korisnik), uključujući udar u kontaktnu mrežu;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2/st-1/t-22",
+       "tekst": "22) teško povređeno lice je svako povređeno lice koje je hospitalizovano duže od 24 sata zbog posledica nesreće, isključujući pokušaj samoubistva;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2/st-1/t-23",
+       "tekst": "23) upravljač infrastrukture (u daljem tekstu: upravljač) je društvo kapitala ili preduzetnik koji je ovlašćen za upravljanje javnom železničkom infrastrukturom ili infrastrukturom industrijske železnice."
+      }
+     ],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Prijavljivanje nesreća i nezgoda",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upravljač i prevoznik bez odlaganja telefonskim putem prijavljuju nesreće i nezgode u železničkom saobraćaju Centru za istraživanje nesreća u saobraćaju (u daljem tekstu: Centar) i republičkom inspektoru za železnički saobraćaj (u daljem tekstu: inspektor).",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-1"
+    },
+    {
+     "tekst": "Prijava iz stava 1. ovog člana sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-2/t-1",
+       "tekst": "1) opis nesreće ili nezgode;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-2/t-2",
+       "tekst": "2) datum i vreme (čas i minut) nastanka nesreće ili nezgode;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-2/t-3",
+       "tekst": "3) mesto nesreće ili nezgode (naziv službenog mesta, kilometarski položaj otvorene pruge, objekat i sl.);"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-2/t-4",
+       "tekst": "4) podatke o poginulim i/ili povređenim licima i materijalnoj šteti;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-2/t-5",
+       "tekst": "5) opis ugrožavanja okoline, ako je nastalo (curenje opasnih materija i sl.);"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-2/t-6",
+       "tekst": "6) opis preduzetih mera za spasavanje, angažovanje službi hitne pomoći, policije itd.;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-2/t-7",
+       "tekst": "7) podatke o vozovima ili manevarskim sastavima;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-2/t-8",
+       "tekst": "8) opis infrastrukturnih podsistema na mestu nesreće ili nezgode;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-2/t-9",
+       "tekst": "9) opis vremenskih uslova i geografskih karakteristika terena;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-2/t-10",
+       "tekst": "10) navođenje da li je nastalo zakrčenje susednih koloseka;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-2/t-11",
+       "tekst": "11) opis preduzetih mere radi zaštite i osiguranja mesta nesreće ili nezgode;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-2/t-12",
+       "tekst": "12) podatke o železničkom osoblju i izvođačima radova koji su uključeni u nesreću ili nezgodu i prisutnim svedocima;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-2/t-13",
+       "tekst": "13) podatke o podnosiocu prijave;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-2/t-14",
+       "tekst": "14) druge relevantne podatke."
+      }
+     ],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-2"
+    },
+    {
+     "tekst": "Upravljač i prevoznik dostavljaju pisanu prijavu Centru i inspektoru elektronskim putem u roku od 24 časa od nastanka nesreće ili nezgode u železničkom saobraćaju.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-3"
+    },
+    {
+     "tekst": "Pisana prijava iz stava 3. ovog člana, pored osnovnih podataka iz stava 2. ovog člana, sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-4/t-1",
+       "tekst": "1) detaljan opis nesreće ili nezgode;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-4/t-2",
+       "tekst": "2) detaljne podatke o vozovima i njihovom sastavu (brojeve vozova, relaciju saobraćaja, individualne brojeve vučnih i vučenih vozila, tovareno/prazno, vrsta tovara);"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-4/t-3",
+       "tekst": "3) detaljan opis infrastrukturnih podsistema na mestu nesreće ili nezgode;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-4/t-4",
+       "tekst": "4) broj poginulih i/ili povređenih lica sa naznakom da li su železničko osoblje, putnici, izvođači radova ili treća lica,"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-4/t-5",
+       "tekst": "5) podatke o materijalnoj šteti (na čemu je nastala i, ako je moguće, procenu štete);"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-4/t-6",
+       "tekst": "6) podatke o prekidu saobraćaja, o zakašnjenju i otkazivanju vozova, o tome da li je nastalo zakrčenje susednih koloseka;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-4/t-7",
+       "tekst": "7) podatke o upotrebljenim sredstvima za otklanjanje posledica i pružanje pomoći nastradalima;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-4/t-8",
+       "tekst": "8) podatke o ustanovama za pružanje medicinske pomoći, policiji i drugim organima i službama koje su izašle na mesto nesreće ili nezgode;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-4/t-9",
+       "tekst": "9) detaljan opis preduzetih mera za osiguranje mesta nesreće ili nezgode;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-4/t-10",
+       "tekst": "10) druge relevantne podatke kojima se raspolaže u vezi nesreće ili nezgode."
+      }
+     ],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-4"
+    },
+    {
+     "tekst": "Upravljač i prevoznik, u skladu sa zakonom kojim se uređuje bezbednost u železničkom saobraćaju, u svom sistemu za upravljanje bezbednošću detaljno propisuju postupke za prijavljivanje nesreća i nezgoda.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3/st-5"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Nesreće i nezgode koje se istražuju",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Istraga se vrši u slučaju sledećih nesreća:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-1/t-1",
+       "tekst": "1) sudara voza sa železničkim vozilom;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-1/t-2",
+       "tekst": "2) sudara voza sa preprekom unutar slobodnog profila;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-1/t-3",
+       "tekst": "3) iskliznuća voza, manevarskog sastava ili pružnog vozila;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-1/t-4",
+       "tekst": "4) nesreće na putnom prelazu;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-1/t-5",
+       "tekst": "5) nesreće u kojoj su stradala lica, izazvane železničkim vozilima u pokretu;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-1/t-6",
+       "tekst": "6) požara;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-1/t-7",
+       "tekst": "7) drugih nesreća."
+      }
+     ],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-1"
+    },
+    {
+     "tekst": "Ako je smrt ili povređivanje posledica prirodnih uzroka, samoubistva, lokacije putnika izvan područja koja su obično namenjena za putnike i osoblje, delovanja trećeg lica, ili kada su povrede rezultat samopovređivanja, takav događaj ne smatra se nesrećom.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-2"
+    },
+    {
+     "tekst": "Istraga se vrši u slučaju sledećih nezgoda:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-3/t-1",
+       "tekst": "1) izbegnutog sudara voza, manevarskog sastava ili pružnog vozila sa železničkim vozilom;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-3/t-2",
+       "tekst": "2) izbegnutog sudara voza, manevarskog sastava ili pružnog vozila sa preprekom unutar slobodnog profila;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-3/t-3",
+       "tekst": "3) slomljenih šina;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-3/t-4",
+       "tekst": "4) izvijanja i drugih deformacija koloseka;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-3/t-5",
+       "tekst": "5) pogrešnih pokazivanja signalnih znakova;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-3/t-6",
+       "tekst": "6) prolazaka pored signala koji zabranjuje dalju vožnju uz prolazak opasne tačke;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-3/t-7",
+       "tekst": "7) prolazaka pored signala koji zabranjuje dalju vožnju bez prolaska opasne tačke;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-3/t-8",
+       "tekst": "8) slomljenih točkova na železničkim vozilima u saobraćaju;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-3/t-9",
+       "tekst": "9) slomljenih osovina na železničkim vozilima u saobraćaju;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-3/t-10",
+       "tekst": "10) ostalih nezgoda."
+      }
+     ],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-3"
+    },
+    {
+     "tekst": "Vožnjom pored signala koji zabranjuje dalju vožnju iz stava 3. tač. 6) i 7) ovog člana smatra se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-4/t-1",
+       "tekst": "1) prolazak pružnog signala koji zabranjuje dalju vožnju ili nepoštovanje naredbe za zaustavljanje kada sistem za zaštitu voza nije u funkciji;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-4/t-2",
+       "tekst": "2) prolazak kraja odobrenja za bezbedno kretanje predviđenog sistemom za zaštitu voza;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-4/t-3",
+       "tekst": "3) prolazak tačke određene putem usmenog ili pismenog naređenja izdatog u skladu sa važećim propisima;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-4/t-4",
+       "tekst": "4) prolazak oznake za zaustavljanje (osim grudobrana) ili ručnih signala."
+      }
+     ],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4/st-4"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Istraga nesreća i nezgoda",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upravljač i prevoznik istražuju sve nesreće i nezgode u cilju poboljšanja bezbednosti železničkog saobraćaja i sprečavanja nesreća i nezgoda.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-5/st-1"
+    },
+    {
+     "tekst": "Upravljač i prevoznik zajedno obavljaju istragu, angažovanjem zajedničke stručne komisije. Ukoliko uviđaj zajedničke komisije ne započne u roku od dva časa od nastanka nesreće ili nezgode, upravljač ga samostalno sprovodi.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-5/st-2"
+    },
+    {
+     "tekst": "Svaku nesreću ili nezgodu u železničkom saobraćaju upravljač i prevoznik pažljivo i detaljno istražuju, kako bi se utvrdili svi uzroci i okolnosti pod kojima su nastali. Upravljač i prevoznik preduzimaju mere da eliminišu uzroke zbog kojih je nastala nesreća ili nezgoda.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-5/st-3"
+    },
+    {
+     "tekst": "U slučaju da je uzrok nesreće ili nezgode tehničko stanje vozila, lice zaduženo za održavanje i imalac vozila učestvuju u istrazi i preduzimaju sve mere za koje su zaduženi radi eliminisanja uzroka nesreće ili nezgode.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-5/st-4"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Istražna komisija za nesreće i nezgode",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zajedničku stručnu komisiju za istraživanje nesreća i nezgoda (u daljem tekstu: istražna komisija) aktivira upravljač.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-6/st-1"
+    },
+    {
+     "tekst": "Ukupan broj članova istražne komisije je neparan, a sastoji se najmanje od predsednika i dva člana. Predsednika, njegove zamenike i članove iz redova upravljača imenuje upravljač, a članove iz redova prevoznika imenuje prevoznik.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-6/st-2"
+    },
+    {
+     "tekst": "Upravljač i prevoznik, u skladu sa zakonom kojim se uređuje bezbednost u železničkom saobraćaju, u svom sistemu za upravljanje bezbednošću detaljno određuju način imenovanja i uslove za lica koja se imenuju u istražnu komisiju.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-6/st-3"
+    },
+    {
+     "tekst": "Ako je za rad istražne komisije potrebno učešće drugih železničkih stručnjaka ili stručnjaka drugih grana privrede ili institucija (lekari, psiholozi, sociolozi, instituti, itd.), putem davanja mišljenja i objašnjenja, njih upravljač, uz saglasnost ili na predlog prevoznika, imenuje kao članove istražne komisije ili kao saradnike.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-6/st-4"
+    },
+    {
+     "tekst": "Ako postoji sumnja da je tehničko stanje vozila od uticaja na uzrok nesreće ili nezgode, u rad istražne komisije se uključuju predstavnici lica zaduženog za održavanje i/ili imaoca vozila. Predstavnike lica zaduženog za održavanje i imaoca vozila kao članove istražne komisije ili kao saradnike imenuje upravljač na predlog prevoznika.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-6/st-5"
+    },
+    {
+     "tekst": "U slučaju istraživanja nesreće ili nezgode na industrijskom koloseku, koji poslužuju radnici železničkog prevoznika, član istražne komisije je i predstavnik vlasnika (imaoca) industrijskog koloseka.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-6/st-6"
+    },
+    {
+     "tekst": "U graničnom saobraćaju, na delu pruge koji povezuje dve granične stanice, istragu nesreće ili nezgode obavljaju radnici upravljača države na čijoj teritoriji se nesreća ili nezgoda desila. Ako se ne može utvrditi u kojoj državi se desila nesreća ili nezgoda, susedni upravljači se dogovaraju koji će od njih vršiti istragu, ili će je sprovesti zajedno.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-6/st-7"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Prikupljanje podataka od strane istražne komisije",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Istražna komisija može da zahteva podatke od svih lica koja smatra relevantnim za istragu, kao i da zadrži i ispita predmete, dokumente i evidencije elektronskih medija, koje smatra relevantnim za istragu, pri čemu može da:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-7/st-1/t-1",
+       "tekst": "1) neposredno i slobodno pristupi na mesto nesreće ili nezgode i do vozila, njihovih delova, tovara, krhotine, kao i da uđe na zemljište i u objekte;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-7/st-1/t-2",
+       "tekst": "2) neposredno zadrži dokaze i nadzire uklanjanje tragova ili delova vozila za potrebe istrage;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-7/st-1/t-3",
+       "tekst": "3) neposredno preuzima zapise registrujućih uređaja na vozilima i drugih uređaja za snimanje i registrovanje, za potrebe istrage;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-7/st-1/t-4",
+       "tekst": "4) obavi razgovor sa svedocima i učesnicima;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-7/st-1/t-5",
+       "tekst": "5) pribavi sve informacije ili zapise, koje poseduju vlasnik, upravljač, prevoznik, imalac vozila, lice zaduženo za održavanje ili proizvođač sredstava, koja su bila uključena u nesreću i nezgodu."
+      }
+     ],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Izveštaj o istrazi nesreća i nezgoda",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Istražna komisija završava istragu kada nađe da je stanje stvari tokom istrage dovoljno razjašnjeno, sastavljanjem komisijskog izveštaja o istrazi (u daljem tekstu: izveštaj o istrazi).",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-8/st-1"
+    },
+    {
+     "tekst": "Istraga otpočinje u što kraćem roku, a najkasnije za 15 dana od nastanka nesreće ili nezgode.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-8/st-2"
+    },
+    {
+     "tekst": "U roku od deset dana od nastanka nesreće ili nezgode, nadležne jedinice i službe istražnoj komisiji dostavljaju procenjenu štetu i sav ostali materijal koji omogućava potpunije sagledavanje nesreće ili nezgode i utvrđivanje odgovornosti radnika koji su neposredno učestvovali u obavljanju železničkog saobraćaja.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-8/st-3"
+    },
+    {
+     "tekst": "Ako se članovi istražne komisije iz reda upravljača i prevoznika ne slože oko uzroka nesreće ili nezgode i/ili odgovornosti umešanih radnika, to se konstatuje u izveštaju o istrazi uz navođenje mišljenja jedne i druge strane.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-8/st-4"
+    },
+    {
+     "tekst": "Po jedan primerak izveštaja o istrazi, sa kompletnim materijalom prikupljenim u toku istrage, dobijaju upravljač i prevoznik.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-8/st-5"
+    },
+    {
+     "tekst": "Ako nadležni organ upravljača i prevoznika nađe da je istraga nepotpuna, može vratiti izveštaj o istrazi na dopunu i odrediti rok za dopunu istrage. Ako rok nije određen, dopuna istrage se sprovodi u roku od deset dana.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-8/st-6"
+    },
+    {
+     "tekst": "Rok za okončanje istrage je 30 dana od nastanka nesreće ili nezgode.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-8/st-7"
+    },
+    {
+     "tekst": "U slučaju da se radi o nesreći ili nezgodi u koju su uključeni akteri iz drugih država (lica zadužena za održavanje, imaoci vozila, prethodni prevoznici, punioci itd.), rok za okončanje istrage je 60 dana.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-8/st-8"
+    },
+    {
+     "tekst": "Izveštaj o istrazi dostavlja se na sve adrese na koje je dostavljena pisana prijava o nesreći ili nezgodi.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-8/st-9"
+    },
+    {
+     "tekst": "Izgled izveštaja o istrazi dat je u Prilogu 1 – IZVEŠTAJ O ISTRAZI, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-8/st-10"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Evidencije",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upravljač i prevoznik vode evidenciju o nesrećama i nezgodama u knjizi evidencije nesreća i nezgoda. Izgled knjige evidencija i nesreća dat je u Prilogu 2 – KNJIGA EVIDENCIJA NESREĆA I NEZGODA, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Statističko praćenje nesreća i nezgoda",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Statističko praćenje podataka o nesrećama i nezgodama upravljač i prevoznik vrše popunjavanjem statističkog izveštaja o nesrećama i nezgodama.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-10/st-1"
+    },
+    {
+     "tekst": "Izgled statističkog izveštaja o nesrećama i nezgodama dat je u Prilogu 3 – STATISTIČKI IZVEŠTAJ O NESREĆAMA I NEZGODAMA, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-10/st-2"
+    },
+    {
+     "tekst": "Upravljač i prevoznik dostavljaju statistički izveštaj o nesrećama i nezgodama Centru mesečno i godišnje.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-10/st-3"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Objavljivanje podataka o nesrećama i nezgodama",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upravljač i prevoznik objavljuju izveštaj o nesrećama i nezgodama za prethodnu godinu na svojim internet stranicama najkasnije do 30. juna tekuće godine.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Prestanak važenja propisa",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o istraživanju, evidentiranju, statističkom praćenju i objavljivanju podataka o nesrećama i nezgodama („Službeni glasnik RS”, broj 4/16).",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-12/st-1"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-istrazivanju-evidentiranju-statistickom-pracenju-i-objavljivanj/cl-13"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "13",
+   "tekst": [
+    "Broj 340-328/2021",
+    "U Beogradu, 29. marta 2021. godine",
+    "Vršilac dužnosti direktora,",
+    "Lazar Mosurović, s.r.",
+    "Prilozi"
+   ]
+  }
+ ]
+}

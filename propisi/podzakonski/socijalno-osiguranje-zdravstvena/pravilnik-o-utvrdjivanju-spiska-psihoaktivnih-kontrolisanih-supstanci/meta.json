@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-utvrdjivanju-spiska-psihoaktivnih-kontrolisanih-supstanci",
+  "naziv": "Pravilnik o utvrđivanju Spiska psihoaktivnih kontrolisanih supstanci",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-psihoaktivnim-kontrolisanim-supstancama",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-02-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bd02484f-0917-4fe6-8ed6-a6c911f8f1e6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bd02484f-0917-4fe6-8ed6-a6c911f8f1e6?lawActId=439715",
+    "pis_guid": "bd02484f-0917-4fe6-8ed6-a6c911f8f1e6",
+    "pis_id": 439715,
+    "verzija_guid": "fef4932d-d5a8-418e-8cd0-c42b0beb1e51",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2026/12/2",
+    "glasnici_u_pis": [
+      "12/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8641dc249337d2f3bb1c3beb752f72cfcab71962f4cd61c7ac491d323a7152b5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

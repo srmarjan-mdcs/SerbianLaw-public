@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-kvalitetu-caja-biljnog-caja-i-njihovih-proizvoda",
+  "naziv": "Pravilnik o kvalitetu čaja, biljnog čaja i njihovih proizvoda",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, trgovine, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-hrane",
+      "clanovi": [
+        "55"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "4. Kvalitet predmeta opšte upotrebe i životnih namirnica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-01-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/37e30676-8bf6-4045-9c3a-13e00615a2de",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/37e30676-8bf6-4045-9c3a-13e00615a2de?lawActId=418363",
+    "pis_guid": "37e30676-8bf6-4045-9c3a-13e00615a2de",
+    "pis_id": 418363,
+    "verzija_guid": "AECC74DC-C3B0-4A92-BFCF-AA5FAEE1DF47",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2012/4/2",
+    "glasnici_u_pis": [
+      "4/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f2ba44b210bdd31018a5e16b685b4e4e8d2e4cee770dc7c279b02a010c69c91e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

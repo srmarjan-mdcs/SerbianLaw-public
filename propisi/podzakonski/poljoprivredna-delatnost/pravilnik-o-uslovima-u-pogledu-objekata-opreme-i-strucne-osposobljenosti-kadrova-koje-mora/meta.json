@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-uslovima-u-pogledu-objekata-opreme-i-strucne-osposobljenosti-kadrova-koje-mora",
+  "naziv": "Pravilnik o uslovima u pogledu objekata, opreme i stručne osposobljenosti kadrova koje mora da ispunjava distributer, odnosno uvoznik za upis u Registar distributera i uvoznika",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, trgovine, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-sredstvima-za-zastitu-bilja",
+      "clanovi": [
+        "32"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-03-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/13242013-eda6-44a1-9425-4367a8499342",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/13242013-eda6-44a1-9425-4367a8499342?lawActId=421635",
+    "pis_guid": "13242013-eda6-44a1-9425-4367a8499342",
+    "pis_id": 421635,
+    "verzija_guid": "FDDA0203-76CC-4231-871E-46126F6BBC3D",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2012/21/7",
+    "glasnici_u_pis": [
+      "21/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ba42c1939cb02ccc24d7db68e22e37e395d54abeb5adcd208325b533b89d204f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

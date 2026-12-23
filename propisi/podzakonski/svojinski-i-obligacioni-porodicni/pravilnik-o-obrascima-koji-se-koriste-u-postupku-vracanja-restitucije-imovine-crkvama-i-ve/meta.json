@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-obrascima-koji-se-koriste-u-postupku-vracanja-restitucije-imovine-crkvama-i-ve",
+  "naziv": "Pravilnik o obrascima koji se koriste u postupku vraćanja (restitucije) imovine crkvama i verskim zajednicama",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Direkcije za restituciju",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vracanju-restituciji-imovine-crkvama-i-verskim-zajednicama",
+      "clanovi": [
+        "35"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "3. Eksproprijacija i drugi oblici ograničavanja svojine i vraćanje imovine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2008-07-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/2008",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0aeb99ef-6a88-48c1-860e-6630fe17ea10",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0aeb99ef-6a88-48c1-860e-6630fe17ea10?lawActId=392278",
+    "pis_guid": "0aeb99ef-6a88-48c1-860e-6630fe17ea10",
+    "pis_id": 392278,
+    "verzija_guid": "6322C84E-2DCB-4EFC-A25F-FDFD6663A811",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2008/65/1",
+    "glasnici_u_pis": [
+      "65/2008"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1c7d9629f6e338bd884988bb59b2d4cb58cd6364cb42a883f522fcf02c19a2b1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

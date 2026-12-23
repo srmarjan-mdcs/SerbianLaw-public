@@ -1,0 +1,76 @@
+{
+  "id": "pravilnik-o-nacinu-predaje-i-vracanja-oruzja-i-municije-u-javnom-prevozu-u-vazdusnom-saobr",
+  "naziv": "Pravilnik o načinu predaje i vraćanja oružja i municije u javnom prevozu u vazdušnom saobraćaju",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 336. Zakona o vazdušnoj plovidbi (“Službeni list SFRJ”, br. 23/78 i 20/79), u sporazumu sa predsednikom saveznog komiteta za saobraćaj i veze, savezni sekretar za unutrašnje poslove propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "40/1980",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "14/1982",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/1982",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6c341c81-5250-4f30-835a-d9cedee41db8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6c341c81-5250-4f30-835a-d9cedee41db8?lawActId=413733",
+    "pis_guid": "6c341c81-5250-4f30-835a-d9cedee41db8",
+    "pis_id": 413733,
+    "verzija_guid": "6678A5AD-55C6-428E-A920-F6362C95A5AF",
+    "eli": "/eli/rep/slsfrj/ministarstva/pravilnik/1980/40/1",
+    "glasnici_u_pis": [
+      "40/1980",
+      "14/1982"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "087307ad88fc1362dcfaeb0afc6c907bd395ea9df1f6439291c2ac17adb73657",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[40/1980].datum_objave",
+      "sluzbeni_glasnik[14/1982].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

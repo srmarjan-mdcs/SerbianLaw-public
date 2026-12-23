@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-legitimaciji-ovlascenog-radnika-saveznog-organa-uprave-nadleznog-za-poslove-sa",
+  "naziv": "Pravilnik o legitimaciji ovlašćenog radnika saveznog organa uprave nadležnog za poslove saobraćaja i veza",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 265. Zakona o vazdušnoj plovidbi (“Službeni list SFRJ”, br. 45/86), predsednik Saveznog komiteta za saobraćaj i veze propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "40/1987",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "40/1987",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9ef37035-5616-42d2-8625-273b424d3e42",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9ef37035-5616-42d2-8625-273b424d3e42?lawActId=413724",
+    "pis_guid": "9ef37035-5616-42d2-8625-273b424d3e42",
+    "pis_id": 413724,
+    "verzija_guid": "8C94A945-35B8-44CE-A18C-E61A5AC59687",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1987/40/1",
+    "glasnici_u_pis": [
+      "40/1987"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4fe243377a2567e7ca01546edce82a00a3c9d84b85c116e6aacbefe7476817f4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[40/1987].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,1775 @@
+{
+ "akt": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko",
+ "verzija": "152/2020",
+ "uvod": [
+  "Na osnovu člana 503. stav 4. Zakona o izvršenju i obezbeđenju („Službeni glasnik RS”, broj 106/15) i člana 17. stav 4. i člana 24. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 74/12 – ispravka US, 7/14 – US i 44/14),",
+  "Ministar pravde donosi",
+  "PRAVILNIK",
+  "o načinu vođenja evidencije o postupcima izvršenja i obezbeđenja i finansijskom poslovanju javnog izvršitelja, načinu izveštavanja, sadržini izveštaja o radu javnog izvršitelja i načinu postupanja sa arhivom",
+  "\"Službeni glasnik RS\", br. 37 od 9. aprila 2016, 50 od 29. juna 2018, 47 od 28. juna 2019, 6 od 24. januara 2020, 105 od 5. avgusta 2020, 152 od 18. decembra 2020."
+ ],
+ "sluzbeni_glasnik": [
+  "37/2016",
+  "50/2018",
+  "47/2019",
+  "6/2020",
+  "105/2020",
+  "152/2020"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet pravilnika",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom uređuje se način vođenja evidencije o postupcima izvršenja i obezbeđenja i finansijskom poslovanju javnog izvršitelja, način izveštavanja, sadržina izveštaja o radu javnog izvršitelja i način postupanja sa arhivom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Način vođenja evidencije",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Evidencija propisana Zakonom o izvršenju i obezbeđenju (u daljem tekstu: Zakon) vodi se u pismenom i elektronskom obliku.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-2/st-1"
+    },
+    {
+     "tekst": "Pismena evidencija vodi se kroz knjige na štampanim obrascima.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-2/st-2"
+    },
+    {
+     "tekst": "Elektronska evidencija vodi se kroz upisnike u elektronskom obliku u specijalizovanoj softverskoj aplikaciji u koju se unose svi podaci propisani ovim pravilnikom, u formi predviđenoj Obrascem za zavođenje podataka u elektronsku evidenciju javnih izvršitelja (Obrazac 17, u daljem tekstu: tehnički obrazac) koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-2/st-3"
+    },
+    {
+     "tekst": "Pismena i elektronska evidencija vode se za kalendarsku godinu.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-2/st-4"
+    },
+    {
+     "tekst": "Javni izvršitelj unosi u roku od 15 dana sve podatke iz spisa predmeta u elektronsku evidenciju u formi predviđenoj tehničkim obrascem.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-2/st-5"
+    },
+    {
+     "tekst": "Javni izvršitelj elektronsku evidenciju u csv formatu, izvod iz banke sa namenskog i posebnog računa u xml i u pdf formatu, skenirano rešenje o izvršenju i izvršnu ili verodostojnu ispravu u pdf formatu, dostavlja Ministarstvu pravde svakog radnog dana do 21.00 čas putem aplikacije eZIO.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-2/st-6"
+    },
+    {
+     "tekst": "Podaci iz elektronske evidencije moraju da budu istovetni sa podacima iz isprava za svaki predmet.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-2/st-7"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Elektronska evidencija",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Elektronska evidencija treba da obezbedi stalni pristup i nesmetani prenos podataka za potrebe ažuriranja centralnog registra podataka putem internet servisa u jedinstvenom, propisanom formatu.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-3/st-1"
+    },
+    {
+     "tekst": "Centralna baza podataka ažurira se jednom dnevno, prenosom unetih podataka iz elektronske evidencije javnog izvršitelja u centralnu bazu podataka u formi predviđenoj tehničkim obrascem.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-3/st-2"
+    },
+    {
+     "tekst": "Tehničke karakteristike elektronske evidencije bliže se uređuju Standardima profesionalnog ponašanja javnih izvršitelja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-3/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Čuvanje elektronske evidencije",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Javni izvršitelj dužan je da elektronsku evidenciju čuva u skladu sa ovim pravilnikom i propisima kojima se uređuje elektronsko poslovanje.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Vrste evidencija u pismenom obliku",
+   "deo": null,
+   "glava": "II. EVIDENCIJA U PISMENOM OBLIKU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Javni izvršitelj u pismenom obliku vodi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-5/st-1/t-1",
+       "tekst": "1) prijemnu knjigu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-5/st-1/t-2",
+       "tekst": "2) otpremnu knjigu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-5/st-1/t-3",
+       "tekst": "3) knjigu arhive."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Prijemna knjiga",
+   "deo": null,
+   "glava": "II. EVIDENCIJA U PISMENOM OBLIKU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prijemna knjiga sadrži podatke o svim aktima primljenim u kancelariji javnog izvršitelja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-6/st-1"
+    },
+    {
+     "tekst": "Obrazac prijemne knjige je odštampan uz ovaj pravilnik i čini njegov sastavni deo (Obrazac 1).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-6/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Otpremna knjiga",
+   "deo": null,
+   "glava": "II. EVIDENCIJA U PISMENOM OBLIKU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Otpremna knjiga sadrži podatke o svim aktima koji su otpremljeni iz kancelarije javnog izvršitelja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-7/st-1"
+    },
+    {
+     "tekst": "Obrazac otpremne knjige je odštampan uz ovaj pravilnik i čini njegov sastavni deo (Obrazac 2).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Knjiga arhive",
+   "deo": null,
+   "glava": "II. EVIDENCIJA U PISMENOM OBLIKU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Knjiga arhive sadrži podatke o arhiviranim predmetima javnog izvršitelja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-8/st-1"
+    },
+    {
+     "tekst": "Obrazac knjige arhive je odštampan uz ovaj pravilnik i čini njegov sastavni deo (Obrazac 3).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-8/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Vrste upisnika",
+   "deo": null,
+   "glava": "III. EVIDENCIJA U ELEKTRONSKOM OBLIKU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Javni izvršitelj u elektronskom obliku vodi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-9/st-1/t-1",
+       "tekst": "1) Upisnik o predmetima izvršenja na osnovu izvršne isprave „II”;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-9/st-1/t-2",
+       "tekst": "2) Upisnik o predmetima izvršenja na osnovu verodostojne isprave „IIV”;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-9/st-1/t-3",
+       "tekst": "3) Upisnik o predmetima izvršenja na osnovu verodostojne isprave radi namirenja novčanog potraživanja nastalog iz komunalnih usluga i srodnih delatnosti „IIVK”;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-9/st-1/t-4",
+       "tekst": "4) Upisnik o predmetima izvršenja na osnovu rešenja o izvršenju za naplatu neplaćene sudske takse „INT”;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-9/st-1/t-5",
+       "tekst": "5) Upisnik za predmete obezbeđenja – prethodne mere „OPM”;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-9/st-1/t-6",
+       "tekst": "6) Upisnik za predmete obezbeđenja – privremene mere „OPRM”;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-9/st-1/t-7",
+       "tekst": "7) Upisnike o radnjama koje javni izvršitelj preduzima po zamolnici za potrebe javnog izvršitelja koji je određen da sprovodi izvršenje ili prethodne ili privremene mere, II-ZAM”, „IIV-ZAM”, „IIVK-ZAM”, „INT-ZAM”, „OPM-ZAM” i „OPRM-ZAM”;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-9/st-1/t-8",
+       "tekst": "8) Upisnik jemstava;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-9/st-1/t-9",
+       "tekst": "9) Upisnik o podnetim pravnim lekovima;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-9/st-1/t-10",
+       "tekst": "10) Upisnik o podnetim zahtevima za otklanjanje nepravilnosti;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-9/st-1/t-11",
+       "tekst": "11) Upisnik finansijskog poslovanja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-9/st-1/t-12",
+       "tekst": "12) Upisnike dobrovoljnog namirenja novčanog potraživanja pre pokretanja izvršnog postupka „II-DOB”, „IIV-DOB” i „IIVK-DOB”;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-9/st-1/t-13",
+       "tekst": "13) Upisnike o radnjama koje javni izvršitelj preduzima po privremeno preuzetim predmetima od javnog izvršitelja kome je privremeno ili trajno prestala delatnost „II-POM”, „IIV-POM”, „IIVK-POM”, „INT-POM”, „OPM-POM” i „OPRM-POM”."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-9/st-1"
+    },
+    {
+     "tekst": "U upisnik o predmetima izvršenja na osnovu izvršne isprave „II”, javni izvršitelj upisuje i predmete izvršenja na osnovu rešenja o usvajanju predloga za protivizvršenje, rešenja o izvršenju rešenja o izrečenim sudskim penalima i rešenja o izvršenju novčane kazne i troškova njenog izricanja i izvršenja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-9/st-2"
+    },
+    {
+     "tekst": "Novoimenovani javni izvršitelj koji preuzima predmete od javnog izvršitelja kome je prestala delatnost vodi podatke na način iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-9/st-3"
+    },
+    {
+     "tekst": "Javni izvršitelj evidenciju u elektronskom obliku vodi po odvojenim rubrikama za svaki traženi podatak, u formi predviđenoj tehničkim obrascem.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-9/st-4"
+    },
+    {
+     "tekst": "Javni izvršitelj u evidenciju u elektronskom obliku unosi tražene podatke za svaki predmet.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-9/st-5"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Upisnici „II”, „IIV” i „INT”",
+   "deo": null,
+   "glava": "III. EVIDENCIJA U ELEKTRONSKOM OBLIKU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upisnici o predmetima izvršenja na osnovu izvršne isprave, verodostojne isprave, verodostojne isprave radi namirenja novčanog potraživanja nastalog iz komunalnih usluga i srodnih delatnosti i rešenja o izvršenju za naplatu neplaćene sudske takse sadrže sledeće podatke:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-1",
+       "tekst": "1) datum prijema rešenja o izvršenju (osim za upisnik o predmetima izvršenja na osnovu verodostojne isprave radi namirenja novčanog potraživanja nastalog iz komunalnih usluga i srodnih delatnosti);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-2",
+       "tekst": "2) poslovni broj predmeta javnog izvršitelja i jedinstveni identifikacioni kontrolni broj;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-3",
+       "tekst": "2a) ime, prezime i poslovni broj predmeta prethodnog javnog izvršitelja ako se postupa u slučaju promene javnog izvršitelja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-4",
+       "tekst": "3) datum kada je predlog za izvršenje podnet sudu (osim za upisnik o predmetima izvršenja na osnovu verodostojne isprave radi namirenja novčanog potraživanja nastalog iz komunalnih usluga i srodnih delatnosti i za upisnik o predmetima izvršenja na osnovu rešenja o izvršenju za naplatu neplaćene sudske takse);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-5",
+       "tekst": "4) datum donošenja, datum pravnosnažnosti, datum stavljanja klauzule pravnosnažnosti, naziv suda, ime i prezime sudije koji postupa u predmetu i sudski broj rešenja o izvršenju (osim za upisnik o predmetima izvršenja na osnovu verodostojne isprave radi namirenja novčanog potraživanja nastalog iz komunalnih usluga i srodnih delatnosti), kao i podatak da li se radi o protivizvršenju;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-6",
+       "tekst": "5) ime, prezime i jedinstveni matični broj građana ili matični broj i poreski identifikacioni broj izvršnog dužnika i izvršnog poverioca;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-7",
+       "tekst": "6) vrsta izvršnog poverioca (Republika Srbija, autonomna pokrajina ili jedinica lokalne samouprave, javno preduzeće, pravne forme privrednih društava, banke kao AD posebno navesti, preduzetnik, fizičko lice, udruženje i drugi oblici pravnog organizovanja);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-8",
+       "tekst": "7) podaci o punomoćniku, odnosno zastupniku stranke u predmetu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-9",
+       "tekst": "8) vrsta izvršnog dužnika (Republika Srbija, autonomna pokrajina ili jedinica lokalne samouprave, javno preduzeće, pravne forme privrednih društava, banke kao AD posebno navesti, preduzetnik, fizičko lice, udruženje i drugi oblici pravnog organizovanja);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-10",
+       "tekst": "8a) podaci o direktnom ili indirektnom korisniku budžetskih sredstava (naziv organa, matični broj i poreski identifikacioni broj;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-11",
+       "tekst": "9) podaci o sredstvu i predmetu izvršenja koji su određeni u rešenju o izvršenju, odnosno podatak o tome da li je predloženo izvršenje na celokupnoj imovini izvršnog dužnika (više sredstava i predmeta izvršenja, promena i dodavanje sredstava i predmeta izvršenja);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-12",
+       "tekst": "10) novčano potraživanje koje se namiruje odnosno nenovčano potraživanje koje se ostvaruje (za novčano potraživanje navesti iznos po stavkama);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-13",
+       "tekst": "10a) iznos sredstava naplaćenih u postupku pred sudom (ako je sud prethodno sprovodio postupak izvršenja), Zakon o izvršenju i obezbeđenju po kome se postupa u predmetu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-14",
+       "tekst": "11) iznos troškova postupka nastalih u postupku pred sudom koje je sud priznao izvršnom poveriocu (osim za upisnik o predmetima izvršenja na osnovu verodostojne isprave radi namirenja novčanog potraživanja nastalog iz komunalnih usluga i srodnih delatnosti);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-15",
+       "tekst": "12) opis i datum preduzimanja svake pojedinačne radnje;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-16",
+       "tekst": "13) datum otpreme, datum prijema, način dostave, opis i pošiljalac svakog pismena (podnesak, dopis, ostalo);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-17",
+       "tekst": "14) datum otpreme, opis i primalac svakog otpremljenog pismena uz navođenje načina dostavljanja (na adresu, isticanje na oglasnoj tabli) i datum prijema ili datum i razlog vraćanja pismena;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-18",
+       "tekst": "15) podaci o odlaganju izvršenja:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-18/pt-1",
+         "tekst": "(1) datum podnošenja predloga i podnosilac (odlaganje na predlog izvršnog poverioca, izvršnog dužnika, trećeg lica, sporazum stranaka o odlaganju);"
+        },
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-18/pt-2",
+         "tekst": "(2) datum donošenja rešenja;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-18/pt-3",
+         "tekst": "(3) vreme na koje se odlaže izvršenje;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-18/pt-4",
+         "tekst": "(4) nastavljanje odloženog izvršenja (po isteku ili pre isteka vremena na koje je odloženo);"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-19",
+       "tekst": "16) opis i datum donošenja rešenja i zaključaka;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-20",
+       "tekst": "17) način okončanja postupka i datum donošenja rešenja ili zaključka (obustava, zaključenje)."
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1/t-21",
+       "tekst": "18) Datum obaveštenja Ministarstva finansija o nameri podnošenja predloga za izvršenje u skladu sa članom 300. Zakona."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-1"
+    },
+    {
+     "tekst": "Upisnik o predmetima izvršenja na osnovu verodostojne isprave radi namirenja novčanog potraživanja nastalog iz komunalnih usluga i srodnih delatnosti sadrži još i podatke o:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-2/t-1",
+       "tekst": "1) datumu podnošenja predloga za izvršenje na osnovu verodostojne isprave radi namirenja novčanog potraživanja nastalog iz komunalnih usluga i srodnih delatnosti;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-2/t-2",
+       "tekst": "2) datumu donošenja rešenja o izvršenju;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-2/t-3",
+       "tekst": "3) datumu donošenja rešenja o odbacivanju odnosno rešenja o odbijanju predloga za izvršenje."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Upisnici „OPM” i „OPRM”",
+   "deo": null,
+   "glava": "III. EVIDENCIJA U ELEKTRONSKOM OBLIKU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upisnik za predmete obezbeđenja – prethodne mere i upisnik za predmete obezbeđenja – privremene mere sadrži sledeće podatke:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-11/st-1/t-1",
+       "tekst": "1) datum prijema rešenja o obezbeđenju;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-11/st-1/t-2",
+       "tekst": "2) poslovni broj predmeta javnog izvršitelja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-11/st-1/t-3",
+       "tekst": "2a) ime, prezime i poslovni broj predmeta prethodnog javnog izvršitelja ako se postupa u slučaju promene javnog izvršitelja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-11/st-1/t-4",
+       "tekst": "3) datum kada je predlog za obezbeđenje podnet sudu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-11/st-1/t-5",
+       "tekst": "4) datum donošenja, naziv suda i sudski broj rešenja o obezbeđenju;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-11/st-1/t-6",
+       "tekst": "5) vrsta prethodne ili privremene mere;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-11/st-1/t-7",
+       "tekst": "6) novčano potraživanje koje se obezbeđuje prethodnom merom odnosno novčano ili nenovčano potraživanje koje se obezbeđuje privremenom merom (ako je novčano potraživanje navesti iznos po stavkama);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-11/st-1/t-8",
+       "tekst": "7) trajanje i produženje prethodne i privremene mere;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-11/st-1/t-9",
+       "tekst": "8) nalog da se založene pokretne stvari prodaju (član 446. stav 1. Zakona);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-11/st-1/t-10",
+       "tekst": "9) nalog da se potraživanje prenese na izvršnog poverioca radi naplaćivanja (član 446. stav 3. Zakona);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-11/st-1/t-11",
+       "tekst": "10) iznos koji je dobijen prodajom pokretne stvari i naplatom potraživanja (član 446. stav 4. Zakona);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-11/st-1/t-12",
+       "tekst": "10a) iznos sredstava naplaćenih u postupku pred sudom (ako je sud prethodno sprovodio postupak izvršenja), Zakon o izvršenju i obezbeđenju po kome se postupa u predmetu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-11/st-1/t-13",
+       "tekst": "11) ime i prezime ili poslovno ime izvršnog dužnika i izvršnog poverioca;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-11/st-1/t-14",
+       "tekst": "12) podaci o punomoćniku, odnosno zastupniku stranke u predmetu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-11/st-1/t-15",
+       "tekst": "13) opis i datum preduzimanja svake pojedinačne radnje;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-11/st-1/t-16",
+       "tekst": "14) datum otpreme, datum prijema, način dostave, opis i pošiljalac svakog pismena (podnesak, dopis, ostalo);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-11/st-1/t-17",
+       "tekst": "15) datum otpreme, opis i primalac svakog otpremljenog pismena uz navođenje načina dostavljanja (na adresu, isticanje na oglasnoj tabli) i datum prijema ili datum i razlog vraćanja pismena;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-11/st-1/t-18",
+       "tekst": "16) opis i datum donošenja svakog rešenja i zaključka;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-11/st-1/t-19",
+       "tekst": "17) datum donošenja i datum prijema sudskog rešenja kojim se postupak obezbeđenja obustavlja i ukidaju prethodne ili privremene mere."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-11/st-1"
+    },
+    {
+     "tekst": "Upisnici o radnjama koje javni izvršitelj preduzima po zamolnici za potrebe javnog izvršitelja koji je određen da sprovodi izvršenje ili prethodne ili privremene mere „II-ZAM”, „IIV-ZAM”, „IIVK-ZAM”, „INT-ZAM”, „OPM-ZAM” i „OPRM-ZAM”",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-11/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. EVIDENCIJA U ELEKTRONSKOM OBLIKU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upisnici o radnjama koje javni izvršitelj preduzima po zamolnici za potrebe javnog izvršitelja koji je određen da sprovodi izvršenje ili prethodne ili privremene mere sadrže sledeće podatke:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-12/st-1/t-1",
+       "tekst": "1) datum otpreme, datum prijema zamolnice, način dostave i poslovni broj predmeta javnog izvršitelja određenog da sprovodi izvršenje ili prethodne ili privremene mere;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-12/st-1/t-2",
+       "tekst": "2) poslovni broj predmeta zaveden kod javnog izvršitelja koji postupa po zamolnici;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-12/st-1/t-3",
+       "tekst": "3) opis i datum preduzimanja pojedinačne radnje za potrebe javnog izvršitelja koji je određen da sprovodi izvršenje ili prethodne ili privremene mere;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-12/st-1/t-4",
+       "tekst": "4) datum obaveštavanja javnog izvršitelja koji je određen da sprovodi izvršenje ili prethodne ili privremene mere o preduzetim radnjama."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-12/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Upisnik jemstava",
+   "deo": null,
+   "glava": "III. EVIDENCIJA U ELEKTRONSKOM OBLIKU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upisnik jemstava sadrži sledeće podatke:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-13/st-1/t-1",
+       "tekst": "1) vrsta postupka u kojem je odlučeno o polaganju jemstva (izvršenje ili obezbeđenje);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-13/st-1/t-2",
+       "tekst": "2) datum donošenja, naziv suda i sudski broj zaključka o polaganju jemstva;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-13/st-1/t-3",
+       "tekst": "3) datum prijema sudskog zaključka o polaganju jemstva;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-13/st-1/t-4",
+       "tekst": "4) datum donošenja i poslovni broj zaključka javnog izvršitelja o polaganju jemstva;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-13/st-1/t-5",
+       "tekst": "5) zakonski razlog polaganja jemstva;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-13/st-1/t-6",
+       "tekst": "6) ime i prezime ili poslovno ime lica koje polaže jemstvo;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-13/st-1/t-7",
+       "tekst": "7) vrsta jemstva i opis:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-13/st-1/t-7/pt-1",
+         "tekst": "(1) novac u domaćoj ili stranoj valuti (navesti iznos);"
+        },
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-13/st-1/t-7/pt-2",
+         "tekst": "(2) bankarska garancija ili hartija od vrednosti;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-13/st-1/t-7/pt-3",
+         "tekst": "(3) dragocenosti ili pokretne stvari."
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-13/st-1/t-8",
+       "tekst": "8) opis i datum preduzimanja svake radnje sa položenim jemstvom;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-13/st-1/t-9",
+       "tekst": "9) datum prijema, opis i pošiljalac svakog pismena (podnesak, dopis, ostalo);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-13/st-1/t-10",
+       "tekst": "10) datum otpreme, opis i primalac svakog otpremljenog pismena uz navođenje načina dostavljanja (na adresu, isticanje na oglasnoj tabli) i datum prijema ili datum i razlog vraćanja pismena;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-13/st-1/t-11",
+       "tekst": "11) opis i datum donošenja svakog akta;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-13/st-1/t-12",
+       "tekst": "12) kako je na kraju postupljeno sa jemstvom."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Upisnik o podnetim pravnim lekovima",
+   "deo": null,
+   "glava": "III. EVIDENCIJA U ELEKTRONSKOM OBLIKU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upisnik o podnetim pravnim lekovima na rešenja javnog izvršitelja sadrži sledeće podatke:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-14/st-1/t-1",
+       "tekst": "1) ime i prezime ili poslovno ime podnosioca prigovora ili žalbe;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-14/st-1/t-2",
+       "tekst": "2) datum donošenja, poslovni broj i naziv rešenja javnog izvršitelja protiv koga je pravni lek podnet;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-14/st-1/t-3",
+       "tekst": "3) datum prijema, način dostave, datum otpremanja pravnog leka javnom izvršitelju, priloženi dokazi o postojanju prava (ako je podnet prigovor trećeg lica);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-14/st-1/t-4",
+       "tekst": "4) datum prijema pravnog leka i broj predmeta u nadležnom sudu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-14/st-1/t-5",
+       "tekst": "5) datum donošenja i datum otpremanja rešenja o pravnom leku, način dostavljanja rešenja o pravnom leku, uz navođenje datuma prijema (na adresu, isticanje na oglasnoj tabli) i datum prijema ili datum i razlog vraćanja pismena;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-14/st-1/t-6",
+       "tekst": "6) datum povlačenja pravnog leka (ako je pravni lek povučen);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-14/st-1/t-7",
+       "tekst": "7) datum prijema i opis rešenja o pravnom leku."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-14/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Upisnik o podnetim zahtevima za otklanjanje nepravilnosti",
+   "deo": null,
+   "glava": "III. EVIDENCIJA U ELEKTRONSKOM OBLIKU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upisnik o podnetim zahtevima za otklanjanje nepravilnosti sadrži sledeće podatke:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-15/st-1/t-1",
+       "tekst": "1) datum prijema zahteva za otklanjanje nepravilnosti;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-15/st-1/t-2",
+       "tekst": "2) ime i prezime ili poslovno ime podnosioca zahteva za otklanjanje nepravilnosti;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-15/st-1/t-3",
+       "tekst": "3) razlog podnošenja zahteva za otklanjanje nepravilnosti ;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-15/st-1/t-4",
+       "tekst": "4) datum donošenja, poslovni broj i datum otpremanja rešenja kojim je odlučeno o zahtevu za otklanjanje nepravilnosti, način dostavljanja (na adresu, isticanje na oglasnoj tabli) i datum prijema ili datum i razlog vraćanja pismena;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-15/st-1/t-5",
+       "tekst": "4a) datum povlačenja zahteva (ako je zahtev povučen);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-15/st-1/t-6",
+       "tekst": "5) podaci o podnetom prigovoru sudu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-15/st-1/t-7",
+       "tekst": "6) datum prijema i opis rešenja suda o prigovoru."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-15/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-15"
+  },
+  {
+   "broj": "15a",
+   "naslov": "Upisnici dobrovoljnog namirenja novčanog potraživanja pre pokretanja izvršnog postupka „II-DOB”, „IIV-DOB” i „IIVK-DOB”",
+   "deo": null,
+   "glava": "III. EVIDENCIJA U ELEKTRONSKOM OBLIKU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upisnici dobrovoljnog namirenja novčanog potraživanja pre pokretanja izvršnog postupka sadrže sledeće podatke:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-15a/st-1/t-1",
+       "tekst": "1) način dostave;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-15a/st-1/t-2",
+       "tekst": "2) datum prijema (predloga izvršnog poverioca za dobrovoljno namirenje);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-15a/st-1/t-3",
+       "tekst": "3) donosilac isprave, broj isprave, datum isprave;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-15a/st-1/t-4",
+       "tekst": "4) iznos potraživanja i dogovoreni iznos namirenja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-15a/st-1/t-5",
+       "tekst": "5) datum okončanja predmeta i način okončanja predmeta."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-15a/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-15a"
+  },
+  {
+   "broj": "16",
+   "naslov": "Upisnik finansijskog poslovanja",
+   "deo": null,
+   "glava": "III. EVIDENCIJA U ELEKTRONSKOM OBLIKU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upisnik finansijskog poslovanja sadrži sledeće podatke:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-16/st-1/t-1",
+       "tekst": "1) iznos određene naknade za rad i naknade troškova, poslovni broj predmeta javnog izvršitelja na koji se odnosi i osnov određivanja prema Javnoizvršiteljskoj tarifi (sa i bez obračunatog PDV-a);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-16/st-1/t-2",
+       "tekst": "2) podatak da li izvršni poverilac PDV koristi kao prethodni;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-16/st-1/t-3",
+       "tekst": "3) podaci o raspolaganju sredstvima ostvarenim u izvršnom postupku na namenskom računu (jednom ili više):",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-16/st-1/t-3/pt-1",
+         "tekst": "(1) datum uplate, datum prijema, visina sredstava, uplatilac i broj računa sa kojeg je uplata primljenja, sa i bez obračunatog PDV-a, poslovni broj predmeta javnog izvršitelja na koji se odnosi, broj računa poverioca, ime i prezime ili poslovno ime poverioca (ako je uplata izvršena direktno na račun poverioca), pojedinačno za svaku prispelu uplatu;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-16/st-1/t-3/pt-2",
+         "tekst": "(2) datum prenosa, visina prenetih sredstava, primalac i broj računa na koji su sredstva preneta po stavkama, poslovni broj predmeta javnog izvršitelja na koji se odnosi, podatke o uplatama koje nije moguće rasknjižiti, pojedinačno za svaki prenos."
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-16/st-1/t-4",
+       "tekst": "4) podaci o raspolaganju sredstvima na posebnom računu za uplatu naknade za rad i naknade troškova (jednom ili više): datum prijema, visina sredstava, uplatilac i broj računa sa kojeg je uplata primljena, sa i bez obračunatog PDV-a, podatak da li se dužnik zadužuje za trošak ili PDV, podatak da li se neposredni držalac nepokretnosti zadužuje za trošak, podatak da li se kupac zadužuje za predujam, poslovni broj predmeta javnog izvršitelja na koji se odnosi, pojedinačno za svaku prispelu uplatu."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-16/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-16"
+  },
+  {
+   "broj": "16a",
+   "naslov": "Podaci o nepokretnosti koji nisu upisani u katastar nepokretnosti",
+   "deo": null,
+   "glava": "III. EVIDENCIJA U ELEKTRONSKOM OBLIKU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci o nepokretnosti koji nisu upisani u katastar nepokretnosti, na kojima je u celini ili u delu određeno izvršenje na nepokretnosti koja se nalazi u vanknjižnoj svojini izvršnog dužnika, nakon sačinjavanja zapisnika o popisu nepokretnosti koje ima dejstvo kao upis zabeležbe rešenja o izvršenju u katastar nepokretnosti, zavode se putem aplikacije eZIO.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-16a/st-1"
+    },
+    {
+     "tekst": "Podaci iz stava 1. ovog člana se zavode tako što se navode podaci koji određuju parcelu: katastarska opština, mesto, opština, ulica, broj, broj parcele, podbroj parcele; podaci koji određuju objekat: katastarska opština, mesto , opština, ulica i broj, broj parcele, podbroj parcele, broj objekta; podaci koji određuju poseban deo objekta: katastarska opština, mesto, opština, ulica i broj, broj parcele, podbroj parcele, broj objekta, broj posebnog dela objekta.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-16a/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-16a"
+  },
+  {
+   "broj": "17",
+   "naslov": "Čuvanje evidencija",
+   "deo": null,
+   "glava": "III. EVIDENCIJA U ELEKTRONSKOM OBLIKU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prijemna knjiga, otpremna knjiga i knjiga arhive čuvaju se pet godina, a po isteku ovog roka predaju se Komori javnih izvršitelja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-17/st-1"
+    },
+    {
+     "tekst": "O predaji prijemne knjige, otpremne knjige i knjige arhive Komori javnih izvršitelja sastavlja se zapisnik.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-17/st-2"
+    },
+    {
+     "tekst": "Evidencije u elektronskom obliku čuvaju se trajno.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-17/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Preuzimanje predmeta i evidencija",
+   "deo": null,
+   "glava": "IV. POSTUPANJE SA PREDMETIMA I EVIDENCIJOM U SLUČAJU PRESTANKA DELATNOSTI JAVNOG IZVRŠITELJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju prestanka delatnosti javnog izvršitelja, predmete i evidenciju privremeno preuzima njegov zamenik, a ako nema zamenika drugi javni izvršitelj koji privremeno preuzima njegove poslove do imenovanja novog javnog izvršitelja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-18/st-1"
+    },
+    {
+     "tekst": "Javni izvršitelj koji preuzima predmete javnog izvršitelja kojem je prestala delatnost sastavlja zapisnik o preuzetim predmetima i evidenciji, koji dostavlja ministarstvu nadležnom za pravosuđe i Komori javnih izvršitelja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-18/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Osnivanje predmeta",
+   "deo": null,
+   "glava": "V. PREDMETI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pismena primljena u kancelariji javnog izvršitelja istovremeno se zavode u prijemnu knjigu i upisuju u odgovarajući upisnik.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-19/st-1"
+    },
+    {
+     "tekst": "Javni izvršitelj osniva predmet tako što inicijalni akt koji je upisan u odgovarajući upisnik ulaže u omot spisa, koji se potom popunjava.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-19/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": "Omot spisa",
+   "deo": null,
+   "glava": "V. PREDMETI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na prvoj spoljašnoj strani omota spisa u gornjem desnom uglu, javni izvršitelj ispisuje svoj poslovni broj predmeta, a ispod njega jedinstveni identifikacioni kontrolni broj.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-20/st-1"
+    },
+    {
+     "tekst": "Na prvoj unutrašnjoj strani omota spisa nalazi se popis svih pismena koja su združena u predmetu.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-20/st-2"
+    },
+    {
+     "tekst": "Podaci o inicijalnom aktu povodom kojeg se osniva predmet upisuju se u prvi red popisa pismena, a ostali akti ili pismena koja je javni izvršitelj doneo, sastavio ili primio u vezi sa osnovanim predmetom dalje se upisuju prema redosledu kojim su doneti, sastavljeni ili primljeni.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-20/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": "Poslovni broj predmeta javnog izvršitelja i jedinstveni identifikacioni kontrolni broj",
+   "deo": null,
+   "glava": "V. PREDMETI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Poslovni broj predmeta javnog izvršitelja sastoji se od skraćenice upisnika u koji je upisan inicijalni podnesak posle koga je osnovan predmet, rednog broja predmeta u kalendarskoj godini i poslednja dva broja kalendarske godine u kojoj je predmet osnovan (npr. II 1/16).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-21/st-1"
+    },
+    {
+     "tekst": "Jedinstveni identifikacioni kontrolni broj je broj izrađen po standardu ISO 7064, MODUL 97 i sastoji se od kontrolnog broja (dve cifre), oznake prefiksa (dve cifre), poslovnog broja predmeta javnog izvršitelja dopunjenog cifrom 0 do niza od pet cifara, poslednja dva broja kalendarske godine u kojoj je predmet osnovan i broja legitimacije javnog izvršitelja (četiri cifre).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-21/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": "Podnošenje izveštaja o poslovanju javnog izvršitelja",
+   "deo": null,
+   "glava": "VI. IZVEŠTAJ O POSLOVANJU JAVNOG IZVRŠITELJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izveštaj o poslovanju javnog izvršitelja za kalendarsku godinu (u daljem tekstu: Izveštaj) podnosi se ministarstvu nadležnom za pravosuđe i Komori javnih izvršitelja u elektronskom obliku u skladu sa propisom koji uređuje elektronski potpis.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-22/st-1"
+    },
+    {
+     "tekst": "Izveštaj se podnosi najkasnije do 1. februara tekuće godine za prethodnu godinu.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-22/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": "Sadržina izveštaja",
+   "deo": null,
+   "glava": "VI. IZVEŠTAJ O POSLOVANJU JAVNOG IZVRŠITELJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izveštaj sadrži podatke o:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-23/st-1/t-1",
+       "tekst": "1) okončanim predmetima;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-23/st-1/t-2",
+       "tekst": "2) statusu nerešenih predmeta;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-23/st-1/t-3",
+       "tekst": "3) radnjama sprovođenja prethodnih i privremenih mera;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-23/st-1/t-4",
+       "tekst": "4) odnosu ukupnog iznosa sredstava ostvarenih izvršnim radnjama i ukupnog iznosa potraživanja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-23/st-1/t-5",
+       "tekst": "5) promenama na jednom ili više namenskih i depozitnom računu za sve uplate za izveštajni period;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-23/st-1/t-6",
+       "tekst": "6) predmetima u kojima je podnet prigovor ili žalba;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-23/st-1/t-7",
+       "tekst": "7) predmetima osnovanim u skladu sa članom 547. Zakona;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-23/st-1/t-8",
+       "tekst": "8) predmetima izvršenja za naplatu neplaćene sudske takse."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-23/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": "Podaci o okončanim predmetima",
+   "deo": null,
+   "glava": "VI. IZVEŠTAJ O POSLOVANJU JAVNOG IZVRŠITELJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci o okončanim predmetima se odnose na:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-1",
+       "tekst": "1) vrstu izvršnih poverilaca:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-1/pt-1",
+         "tekst": "(1) Republika Srbija, autonomna pokrajina ili jedinica lokalne samouprave;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-1/pt-2",
+         "tekst": "(2) javno preduzeće;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-1/pt-3",
+         "tekst": "(3) privredno društvo (AD, DOO,OD, KD), osim banaka;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-1/pt-4",
+         "tekst": "(4) banka;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-1/pt-5",
+         "tekst": "(5) preduzetnik;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-1/pt-6",
+         "tekst": "(6) ostali (fondacije, udruženja i sl.);"
+        },
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-1/pt-7",
+         "tekst": "(7) fizičko lice."
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-2",
+       "tekst": "2) vrstu isprava:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-2/pt-1",
+         "tekst": "(1) izvršenje na osnovu strane izvršne isprave ili verodostojne isprave;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-2/pt-2",
+         "tekst": "(2) izvršenje na osnovu domaće izvršne isprave;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-2/pt-3",
+         "tekst": "(3) izvršenje na osnovu domaće verodostojne isprave;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-2/pt-4",
+         "tekst": "(4) izvršenje na osnovu verodostojne isprave radi namirenja novčanog potraživanja nastalog iz komunalnih usluga i srodnih delatnosti."
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-3",
+       "tekst": "3) ukupan broj okončanih predmeta zaključenjem u izveštajnom periodu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-4",
+       "tekst": "4) ukupan broj okončanih predmeta obustavom u izveštajnom periodu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-5",
+       "tekst": "5) ukupan broj okončanih predmeta rešenjem o odbacivanju ili odbijanju predloga;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-6",
+       "tekst": "6) ukupan broj okončanih predmeta u izveštajnom periodu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-7",
+       "tekst": "7) ukupan broj osnovanih predmeta po godini osnivanja predmeta;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-8",
+       "tekst": "8) ukupan broj osnovanih predmeta po svim godinama osnivanja predmeta;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-9",
+       "tekst": "9) ukupan broj okončanih predmeta u prethodnim izveštajima po svim godinama osnivanja predmeta;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-10",
+       "tekst": "10) ukupan broj predmeta u radu u izveštajnom periodu po godini osnivanja predmeta;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-11",
+       "tekst": "11) ukupan broj predmeta u radu u izveštajnom periodu po svim godinama osnivanja predmeta;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-12",
+       "tekst": "12) ukupan broj okončanih predmeta u izveštajnom periodu po godini osnivanja predmeta;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-13",
+       "tekst": "13) ukupan broj okončanih predmeta u izveštajnom periodu po svim godinama osnivanja predmeta;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-14",
+       "tekst": "14) odnos ukupno okončanih predmeta i ukupnih predmeta u radu, uporedni prikaz izražen u procentima;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-15",
+       "tekst": "15) nerešeni predmeti na kraju izveštajnog perioda po godini osnivanja predmeta;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1/t-16",
+       "tekst": "16) nerešeni predmeti na kraju izveštajnog perioda za sve godine osnivanja predmeta."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-1"
+    },
+    {
+     "tekst": "Obrasci podataka o okončanim predmetima su odštampani uz ovaj pravilnik i čine njegov sastavni deo (Obrazac 4 i 5).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": "Podaci o statusu nerešenih predmeta",
+   "deo": null,
+   "glava": "VI. IZVEŠTAJ O POSLOVANJU JAVNOG IZVRŠITELJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci o statusu nerešenih predmeta se odnose na:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-25/st-1/t-1",
+       "tekst": "1) vrstu isprave na osnovu koje se sprovodi izvršenje i ukupan broj predmeta po godini osnivanja predmeta u kojima je započeto sprovođenje izvršenja sredstvima izvršenja radi namirenja novčanog potraživanja ili sredstvima izvršenja radi ostvarivanja nenovčanog potraživanja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-25/st-1/t-2",
+       "tekst": "2) ukupan broj predmeta u kojima nije započeto sprovođenje izvršenja ni na jednom sredstvu izvršenja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-25/st-1/t-3",
+       "tekst": "3) odlaganje izvršenja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-25/st-1/t-4",
+       "tekst": "4) prekid postupka;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-25/st-1/t-5",
+       "tekst": "5) ukupan broj započetih izvršnih radnji za sva sredstva izvršenja po svim predmetima."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-25/st-1"
+    },
+    {
+     "tekst": "Obrasci podataka o statusu nerešenih predmeta po godinama osnivanja predmeta su odštampani uz ovaj pravilnik i čine njegov sastavni deo (Obrazac 6 i 7).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-25/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": "Podaci o odnosu ukupnog iznosa sredstava ostvarenih izvršnim radnjama i ukupnog iznosa novčanog potraživanja",
+   "deo": null,
+   "glava": "VI. IZVEŠTAJ O POSLOVANJU JAVNOG IZVRŠITELJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci o odnosu ukupnog iznosa sredstava ostvarenih izvršnim radnjama i ukupnog iznosa novčanog potraživanja se odnose na:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-26/st-1/t-1",
+       "tekst": "1) vrstu izvršnih poverilaca iz člana 24. stav 1. tačka 1. ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-26/st-1/t-2",
+       "tekst": "2) ukupan iznos potraživanja na ime glavnice, troškova postupka pred sudom, troškova postupka pred javnim izvršiteljem i kamate po vrsti izvršnih poverilaca;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-26/st-1/t-3",
+       "tekst": "3) ukupan iznos sredstava ostvarenih izvršenjem na ime glavnice, troškova postupka pred sudom, troškova postupka pred javnim izvršiteljem i kamate po vrsti izvršnih poverilaca;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-26/st-1/t-4",
+       "tekst": "4) odnos ukupnog iznosa sredstava ostvarenih izvršnim radnjama i ukupnog iznosa potraživanja na ime glavnice, troškova postupka pred sudom, troškova postupka pred javnim izvršiteljem i kamate po vrsti izvršnih poverilaca;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-26/st-1/t-5",
+       "tekst": "5) vrstu isprava na osnovu koje se sprovodi izvršenje iz člana 24. stav 1. tačka 2. ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-26/st-1/t-6",
+       "tekst": "6) ukupan iznos potraživanja na ime glavnice, troškova postupka pred sudom, troškova postupka pred javnim izvršiteljem i kamate po vrsti isprava na osnovu kojih se sprovodi izvršenje;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-26/st-1/t-7",
+       "tekst": "7) ukupan iznos sredstava ostvarenih izvršenjem na ime glavnice, troškova postupka pred sudom, troškova postupka pred javnim izvršiteljem i kamate po vrsti isprava na osnovu kojih se sprovodi izvršenje;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-26/st-1/t-8",
+       "tekst": "8) odnos ukupnog iznosa sredstava ostvarenih izvršnim radnjama i ukupnog iznosa potraživanja na ime glavnice, troškova postupka pred sudom, troškova postupka pred javnim izvršiteljem i kamate po vrsti isprava na osnovu kojih se sprovodi izvršenje;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-26/st-1/t-9",
+       "tekst": "9) ukupan broj predmeta u kojima su evidentirane uplate."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-26/st-1"
+    },
+    {
+     "tekst": "Obrasci podataka o odnosu ukupnog iznosa sredstava ostvarenih izvršnim radnjama i ukupnog iznosa novčanog potraživanja su odštampani uz ovaj pravilnik i čine njegov sastavni deo (Obrazac 8 i 9).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-26/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": "Podaci o radnjama sprovođenja prethodnih i privremenih mera",
+   "deo": null,
+   "glava": "VI. IZVEŠTAJ O POSLOVANJU JAVNOG IZVRŠITELJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci o radnjama sprovođenja prethodnih i privremenih mera se odnose na:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-27/st-1/t-1",
+       "tekst": "1) podnosioca predloga;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-27/st-1/t-2",
+       "tekst": "2) ukupan broj predloga za određivanje prethodne mere;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-27/st-1/t-3",
+       "tekst": "3) ukupan broj predloga za određivanje privremene mere;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-27/st-1/t-4",
+       "tekst": "4) ukupan broj sprovedenih rešenja o obezbeđenju – prethodne mere;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-27/st-1/t-5",
+       "tekst": "5) ukupan broj sprovedenih rešenja o obezbeđenju – privremene mere."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-27/st-1"
+    },
+    {
+     "tekst": "Obrazac podataka o radnjama sprovođenja prethodnih i privremenih mera je odštampan uz ovaj pravilnik i čini njegov sastavni deo (Obrazac 10).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-27/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": "Podaci o promenama na jednom ili više namenskih i depozitnom računu",
+   "deo": null,
+   "glava": "VI. IZVEŠTAJ O POSLOVANJU JAVNOG IZVRŠITELJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci o promenama na jednom ili više namenskih i depozitnom računu za sve uplate za izveštajni period se odnose na:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-28/st-1/t-1",
+       "tekst": "1) iznos primljenih sredstava u izveštajnom periodu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-28/st-1/t-2",
+       "tekst": "2) iznos sredstava prenetih sa jednog ili više namenskih računa javnog izvršitelja na račun izvršnog poverioca, njegovog zastupnika ili na račun koji je naznačen od strane izvršnog poverioca kao račun za uplatu odnosno na račun drugih poverilaca ili lica prema redosledu namirenja u izveštajnom periodu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-28/st-1/t-3",
+       "tekst": "3) iznos sredstava prenetih sa depozitnog računa na račun izvršnog poverioca, izvršnog dužnika ili drugog lica u izveštajnom periodu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-28/st-1/t-4",
+       "tekst": "4) iznos sredstava na jednom ili više namenskih računa;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-28/st-1/t-5",
+       "tekst": "5) ukupan broj uplata koje su u izveštajnom periodu uplaćene na jednom ili više namenskih računa i visina sredstava uplaćena po pojedinačnoj uplati na depozitni račun javnog izvršitelja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-28/st-1/t-6",
+       "tekst": "6) ukupan broj prenosa izvršenih sa jednog ili više namenskih računa javnog izvršitelja na račun izvršnog poverioca, njegovog zastupnika ili račun koji je predlogom naznačen od strane izvršnog poverioca kao račun za uplatu odnosno na račun drugih poverilaca ili lica prema redosledu namirenja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-28/st-1/t-7",
+       "tekst": "7) ukupna visina prenetih sredstava sa depozitnog računa na račun izvršnog poverioca, izvršnog dužnika ili drugog lica u izveštajnom periodu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-28/st-1/t-8",
+       "tekst": "8) ukupan broj uplata starijih od tri dana u sredstvima koja nisu preneta sa jednog ili više namenskih računa;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-28/st-1/t-9",
+       "tekst": "9) ukupan broj dana zadržavanja sredstava na depozitnom računu javnog izvršitelja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-28/st-1/t-10",
+       "tekst": "10) datum uplate sredstava na jednom ili više namenskih računa i depozitnom računu javnog izvršitelja i datum prenosa sredstava;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-28/st-1/t-11",
+       "tekst": "11) broj računa sa kojeg su sredstva uplaćena i broj računa na koji su sredstva preneta;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-28/st-1/t-12",
+       "tekst": "12) komentare o spornim uplatama."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-28/st-1"
+    },
+    {
+     "tekst": "Obrasci podataka o promenama na jednom ili više namenskih računa i depozitnom računu su odštampani uz ovaj pravilnik i čine njegov sastavni deo (Obrazac 11, 12 i 13).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-28/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": "Podaci o predmetima u kojima je podnet prigovor ili žalba",
+   "deo": null,
+   "glava": "VI. IZVEŠTAJ O POSLOVANJU JAVNOG IZVRŠITELJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci o predmetima u kojima je podnet prigovor ili žalba se odnose na:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-29/st-1/t-1",
+       "tekst": "1) ukupan broj podnetih prigovora;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-29/st-1/t-2",
+       "tekst": "2) ukupan broj podnetih žalbi;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-29/st-1/t-3",
+       "tekst": "3) ukupan broj predmeta u kojima je po podnetom prigovoru ili žalbi doneta odluka;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-29/st-1/t-4",
+       "tekst": "4) ukupan broj predmeta u kojima nije doneta odluka o prigovoru ili žalbi;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-29/st-1/t-5",
+       "tekst": "5) prosečno vreme od dana prijema prigovora ili žalbe do dana kada je sud doneo odluku;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-29/st-1/t-6",
+       "tekst": "6) prosečno vreme od dana otpremanja odluke o prigovoru ili žalbi do dana kada je odluku primio javni izvršitelj."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-29/st-1"
+    },
+    {
+     "tekst": "Obrazac podataka o predmetima u kojima je podnet prigovor ili žalba je odštampan uz ovaj pravilnik i čini njegov sastavni deo (Obrazac 14).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-29/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": "Podaci o predmetima osnovanim u skladu sa članom 547. Zakona",
+   "deo": null,
+   "glava": "VI. IZVEŠTAJ O POSLOVANJU JAVNOG IZVRŠITELJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci o predmetima osnovanim u skladu sa članom 547. Zakona se odnose na:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-30/st-1/t-1",
+       "tekst": "1) postupke pred sudom i to:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-30/st-1/t-1/pt-1",
+         "tekst": "(1) ukupan broj osnovanih predmeta;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-30/st-1/t-1/pt-2",
+         "tekst": "(2) visinu inicijalnog glavnog duga;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-30/st-1/t-1/pt-3",
+         "tekst": "(3) troškove postupka nastalih u sudu;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-30/st-1/t-1/pt-4",
+         "tekst": "(4) prosečnu starost osnovanih predmeta;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-30/st-1/t-1/pt-5",
+         "tekst": "(5) visinu sredstava naplaćenih u postupku pred sudom."
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-30/st-1/t-2",
+       "tekst": "2) postupke pred javnim izvršiteljem i to:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-30/st-1/t-2/pt-1",
+         "tekst": "(1) troškove nastale u postupku pred javnim izvršiteljem;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-30/st-1/t-2/pt-2",
+         "tekst": "(2) ukupno naplaćeno;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-30/st-1/t-2/pt-3",
+         "tekst": "(3) rešeno zaključenjem;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-30/st-1/t-2/pt-4",
+         "tekst": "(4) rešeno obustavom;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-30/st-1/t-2/pt-5",
+         "tekst": "(5) prosečno vreme za rešene predmete;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-30/st-1/t-2/pt-6",
+         "tekst": "(6) u radu."
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-30/st-1"
+    },
+    {
+     "tekst": "Obrazac podataka o predmetima osnovanim u skladu sa članom 547. Zakona je odštampan uz ovaj pravilnik i čini njegov sastavni deo (Obrazac 15).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-30/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": "Podaci o predmetima izvršenja za naplatu neplaćene sudske takse",
+   "deo": null,
+   "glava": "VI. IZVEŠTAJ O POSLOVANJU JAVNOG IZVRŠITELJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci o predmetima izvršenja za naplatu neplaćene sudske takse se odnose na:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-31/st-1/t-1",
+       "tekst": "1) godinu osnivanja predmeta;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-31/st-1/t-2",
+       "tekst": "2) ukupan broj osnovanih predmeta po godini osnivanja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-31/st-1/t-3",
+       "tekst": "3) iznos neplaćene sudske takse i kaznene takse;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-31/st-1/t-4",
+       "tekst": "4) iznos naknade za rad i naknade troškova određenih prema Javnoizvršiteljskoj tarifi;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-31/st-1/t-5",
+       "tekst": "5) ukupan naplaćeni iznos;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-31/st-1/t-6",
+       "tekst": "6) ukupan naplaćeni iznos na ime naknade za rad i naknade troškova."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-31/st-1"
+    },
+    {
+     "tekst": "Obrazac podataka o predmetima izvršenja za naplatu neplaćene sudske takse je odštampan uz ovaj pravilik i čini njegov sastavni deo (Obrazac 16).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-31/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": "Način arhiviranja",
+   "deo": null,
+   "glava": "VII. ARHIVIRANJE PREDMETA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Predmet u kojem je izvršni postupak ili postupak obezbeđenja okončan se arhivira.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-32/st-1"
+    },
+    {
+     "tekst": "Javni izvršitelj donosi odluku o arhiviranju predmeta.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-32/st-2"
+    },
+    {
+     "tekst": "Pre arhviranja, javni izvršitelj obezbeđuje da akti iz predmeta budu poređani po hronološkom redu, da se u spisima predmeta ne nalaze akti koje treba vratiti strankama, učesnicima u postupku ili trećim licima i da se u spisima predmeta nalazi odluka o arhiviranju predmeta.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-32/st-3"
+    },
+    {
+     "tekst": "Arhivirani predmeti se čuvaju u posebnim omotima smeštenim u odgovarajuće police ili ormane, u podesnim, suvim i svetlim prostorijama osiguranim od nestajanja, vlage i drugih oštećenja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-32/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": "Popunjavanje omota",
+   "deo": null,
+   "glava": "VII. ARHIVIRANJE PREDMETA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na posebnim omotima se upisuju podaci o godini arhiviranja predmeta, roku čuvanja arhiviranih predmeta i rednom broju pod kojim je predmet upisan u knjigu arhive.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-33/st-1"
+    },
+    {
+     "tekst": "Arhivirani predmeti čuvaju se u arhivi prema rednim brojevima iz knjige arhive.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-33/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": "Čuvanje arhive",
+   "deo": null,
+   "glava": "VII. ARHIVIRANJE PREDMETA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Arhivirani predmeti se čuvaju pet godina, a po isteku ovog roka predaju se nadležnom organu u skladu sa propisima o arhivskoj građi.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-34/st-1"
+    },
+    {
+     "tekst": "O predaji arhive nadležnom organu sastavlja se zapisnik.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-34/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": "Prestanak ranijih propisa",
+   "deo": null,
+   "glava": "VIII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom početka primene ovog Pravilnika, prestaje da važi Pravilnik o načinu vođenja evidencije predmeta po kojima postupa izvršitelj, načinu pristupa evidenciji i postupanju sa evidencijom u slučaju smrti, razrešenja ili prestanka obavljanja delatnosti izvršitelja („Službeni glasnik RS”, broj 46/12) i Pravilnik o načinu izveštavanja i sadržini izveštaja o poslovanju izvršitelja („Službeni glasnik RS”, broj 35/12).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-35/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": "VIII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. jula 2016. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-36/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/cl-36"
+  },
+  {
+   "broj": "10",
+   "samostalni_clan": {
+    "naslov": "Pravilnik o izmenama i dopunama Pravilnika o načinu vođenja evidencije o postupcima izvršenja i obezbeđenja i finansijskom poslovanju javnog izvršitelja, načinu izveštavanja, sadržini izveštaja o radu javnog izvršitelja i načinu postupanja sa arhivom",
+    "sluzbeni_glasnik": [
+     "6/2020"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Izmenjeni Obrazac za zavođenje podataka u elektronsku evidenciju javnih izvršitelja odštampan je uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/izm-6-2020/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/izm-6-2020/cl-10"
+  },
+  {
+   "broj": "11",
+   "samostalni_clan": {
+    "naslov": "Pravilnik o izmenama i dopunama Pravilnika o načinu vođenja evidencije o postupcima izvršenja i obezbeđenja i finansijskom poslovanju javnog izvršitelja, načinu izveštavanja, sadržini izveštaja o radu javnog izvršitelja i načinu postupanja sa arhivom",
+    "sluzbeni_glasnik": [
+     "6/2020"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/izm-6-2020/cl-11/st-1"
+    },
+    {
+     "tekst": "Prilozi",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/izm-6-2020/cl-11/st-2"
+    },
+    {
+     "tekst": "Pravilnikom o izmenama i dopunama Pravilnika o načinu vođenja evidencije o postupcima izvršenja i obezbeđenja i finansijskom poslovanju javnog izvršitelja, načinu izveštavanja, sadržini izveštaja o radu javnog izvršitelja i načinu postupanja sa arhivom (\"Službeni glasnik RS\", broj 50/2018) dodat je Obrazac za zavođenje podataka u elektronsku evidenciju javnih izvršitelja (vidi član 1. Pravilnika - 50/2018-71).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/izm-6-2020/cl-11/st-3"
+    },
+    {
+     "tekst": "Pravilnikom o izmenama i dopunama Pravilnika o načinu vođenja evidencije o postupcima izvršenja i obezbeđenja i finansijskom poslovanju javnog izvršitelja, načinu izveštavanja, sadržini izveštaja o radu javnog izvršitelja i načinu postupanja sa arhivom (\"Službeni glasnik RS\", broj 6/2020-45) dodati su obrasci 5a i 15a i zamenjen je Obrazac 17 (vidi član 10. Pravilnika - 6/2020-45).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/izm-6-2020/cl-11/st-4"
+    },
+    {
+     "tekst": "Obrazac prijemne knjige - Obrazac broj 1",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/izm-6-2020/cl-11/st-5"
+    },
+    {
+     "tekst": "Obrazac otpremne knjige - Obrazac broj 2",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/izm-6-2020/cl-11/st-6"
+    },
+    {
+     "tekst": "Obrazac knjige arhive - Obrazac broj 3",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/izm-6-2020/cl-11/st-7"
+    },
+    {
+     "tekst": "Podaci o okončanim predmetima - Obrasci br. 4 i 5",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/izm-6-2020/cl-11/st-8"
+    },
+    {
+     "tekst": "Obrazac podataka o predmetima izvršenja za dobrovoljno namirenje novčanog potraživanja - Obrazac 5a",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/izm-6-2020/cl-11/st-9"
+    },
+    {
+     "tekst": "Podaci o statusu nerešenih predmeta - Obrasci br. 6 i 7",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/izm-6-2020/cl-11/st-10"
+    },
+    {
+     "tekst": "Podaci o odnosu ukupnog iznosa sredstava ostvarenih izvršnim radnjama i ukupnog iznosa novčanog potraživanja - Obrasci br. 8 i 9",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/izm-6-2020/cl-11/st-11"
+    },
+    {
+     "tekst": "Obrazac podataka o radnjama sprovođenja prethodnih i privremenih mera - Obrazac broj 10",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/izm-6-2020/cl-11/st-12"
+    },
+    {
+     "tekst": "Obrasci podataka o promenama na jednom ili više namenskih računa i depozitnom računu - Obrasci br. 11, 12 i 13",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/izm-6-2020/cl-11/st-13"
+    },
+    {
+     "tekst": "Obrazac podataka o predmetima u kojima je podnet prigovor ili žalba - Obrazac broj 14",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/izm-6-2020/cl-11/st-14"
+    },
+    {
+     "tekst": "Obrazac podataka o predmetima osnovanim u skladu sa članom 547. Zakona - Obrazac broj 15",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/izm-6-2020/cl-11/st-15"
+    },
+    {
+     "tekst": "Obrazac podataka o predmetima preuzetim od suda koji se nastavljaju pred javnim izvršiteljem - Obrazac 15a",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/izm-6-2020/cl-11/st-16"
+    },
+    {
+     "tekst": "Obrazac podataka o predmetima izvršenja za naplatu neplaćene sudske takse - Obrazac broj 16",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/izm-6-2020/cl-11/st-17"
+    },
+    {
+     "tekst": "Obrazac za zavođenje podataka u elektronsku evidenciju javnih izvršitelja - Obrazac broj 17",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/izm-6-2020/cl-11/st-18"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-postupcima-izvrsenja-i-obezbedjenja-i-finansijsko/izm-6-2020/cl-11"
+  }
+ ],
+ "napomene_redakcije": [
+  {
+   "posle_clana": "11",
+   "tekst": "NAPOMENA IZDAVAČA:"
+  }
+ ]
+}

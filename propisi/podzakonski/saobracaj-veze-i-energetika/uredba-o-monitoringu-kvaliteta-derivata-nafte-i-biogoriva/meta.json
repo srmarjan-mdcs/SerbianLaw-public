@@ -1,0 +1,120 @@
+{
+  "id": "uredba-o-monitoringu-kvaliteta-derivata-nafte-i-biogoriva",
+  "naziv": "Uredba o monitoringu kvaliteta derivata nafte i biogoriva",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "338"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "97/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-11-28"
+    },
+    {
+      "broj": "5/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "8/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-02-03"
+    },
+    {
+      "broj": "119/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-29"
+    },
+    {
+      "broj": "102/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-21"
+    },
+    {
+      "broj": "8/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-02-03"
+    },
+    {
+      "broj": "60/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-07-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "60/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4c019aca-4df0-4f9b-bffc-818817b93bd3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4c019aca-4df0-4f9b-bffc-818817b93bd3?lawActId=435765",
+    "pis_guid": "4c019aca-4df0-4f9b-bffc-818817b93bd3",
+    "pis_id": 435765,
+    "verzija_guid": "71BE51F8-0AFC-4A3E-8218-D790F60F9C1F",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2015/97/1",
+    "glasnici_u_pis": [
+      "97/2015",
+      "5/2017",
+      "8/2017",
+      "119/2017",
+      "102/2018",
+      "8/2023",
+      "60/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "aea5e1959b79998c574b7508de42f3bb772c510fca7412d5ff8dfb871a9434d7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[5/2017].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 97/2015, 8/2017, 119/2017, 102/2018, 8/2023, 60/2023; registar: 97/2015, 5/2017, 8/2017, 119/2017, 102/2018, 8/2023, 60/2023"
+    }
+  ]
+}

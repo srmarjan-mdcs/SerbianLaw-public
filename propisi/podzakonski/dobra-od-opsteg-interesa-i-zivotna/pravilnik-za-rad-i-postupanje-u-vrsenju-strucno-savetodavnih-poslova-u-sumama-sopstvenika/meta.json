@@ -1,0 +1,126 @@
+{
+  "id": "pravilnik-za-rad-i-postupanje-u-vrsenju-strucno-savetodavnih-poslova-u-sumama-sopstvenika",
+  "naziv": "Pravilnik za rad i postupanje u vršenju stručno-savetodavnih poslova u šumama sopstvenika",
+  "vrsta": "pravilnik",
+  "donosilac": "Nadzorni odbor Javnog preduzeća za gazdovanje šumama „Srbijašume”",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osnovama-svojinskopravnih-odnosa",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-sumama",
+      "clanovi": [
+        "39"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-poljoprivrednom-zemljistu",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-preduzecima",
+      "clanovi": [
+        "22"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Pravilnik o načinu i vremenu vršenja doznake, dodeljivanju, obliku i sadržini doznačnog žiga i žiga za šumsku krivicu, obrascu doznačne knjige, odnosno knjige šumske krivice, kao i o uslovima i načinu seče u šumama",
+      "pis_id": 416642,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Pravilnik o obliku i sadržini šumskog žiga, obrascu propratnice, odnosno otpremnice, uslovima i načinu žigosanja posečenog drveta, načinu vođenja evidencije i načinu žigosanja, odnosno obeležavanja četinarskih stabala namenjenih za novogodišnje i druge praznike",
+      "pis_id": 418696,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Pravilnik o šumskom redu",
+      "pis_id": 432713,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "5. Šume i šumsko zemljište"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "40/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-04-27"
+    },
+    {
+      "broj": "98/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-10-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "98/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bcc82e73-c944-4095-8708-5f43de72241b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bcc82e73-c944-4095-8708-5f43de72241b?lawActId=432868",
+    "pis_guid": "bcc82e73-c944-4095-8708-5f43de72241b",
+    "pis_id": 432868,
+    "verzija_guid": "A2C819BB-F95D-4486-94B0-07793E0AA524",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2017/40/1",
+    "glasnici_u_pis": [
+      "40/2017",
+      "98/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "26ed8a73ddbab7364b4d50d74a84c97ac8ac049509d97fea8d4d5280b221aa96",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

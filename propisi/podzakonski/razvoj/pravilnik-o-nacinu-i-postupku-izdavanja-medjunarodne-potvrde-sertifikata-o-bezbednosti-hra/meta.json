@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-nacinu-i-postupku-izdavanja-medjunarodne-potvrde-sertifikata-o-bezbednosti-hra",
+  "naziv": "Pravilnik o načinu i postupku izdavanja međunarodne potvrde (sertifikata) o bezbednosti hrane koja se izvozi, kao i evidenciji o izdatim potvrdama",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-hrane",
+      "clanovi": [
+        "26"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "4. Kvalitet predmeta opšte upotrebe i životnih namirnica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "66/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-06-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "66/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0fdd0b4d-6a41-44af-9449-5f42647e1d60",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0fdd0b4d-6a41-44af-9449-5f42647e1d60?lawActId=432432",
+    "pis_guid": "0fdd0b4d-6a41-44af-9449-5f42647e1d60",
+    "pis_id": 432432,
+    "verzija_guid": "70F6AF4B-E632-48E2-B848-91FC6DF4AF57",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2021/66/3",
+    "glasnici_u_pis": [
+      "66/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "689d0b45f00b3b506eb750e554204380719948c41cb6684b6a913c8f7dce50e7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

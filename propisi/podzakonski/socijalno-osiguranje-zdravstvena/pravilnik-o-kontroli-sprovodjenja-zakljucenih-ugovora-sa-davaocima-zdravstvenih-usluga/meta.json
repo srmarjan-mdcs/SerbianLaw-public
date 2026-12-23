@@ -1,0 +1,73 @@
+{
+  "id": "pravilnik-o-kontroli-sprovodjenja-zakljucenih-ugovora-sa-davaocima-zdravstvenih-usluga",
+  "naziv": "Pravilnik o kontroli sprovođenja zaključenih ugovora sa davaocima zdravstvenih usluga",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Republičkog fonda za zdravstveno osiguranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenom-osiguranju",
+      "clanovi": [
+        "187",
+        "221"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "4. Zdravstveno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-08-14"
+    },
+    {
+      "broj": "84/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-11-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "84/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/69221a73-8f68-4ddd-8c96-0feb52e073ab",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/69221a73-8f68-4ddd-8c96-0feb52e073ab?lawActId=426943",
+    "pis_guid": "69221a73-8f68-4ddd-8c96-0feb52e073ab",
+    "pis_id": 426943,
+    "verzija_guid": "ED342D95-E76D-474D-8575-EBBCB81918FE",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2013/72/1",
+    "glasnici_u_pis": [
+      "72/2013",
+      "84/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5e8b1f2c58257d27ab6190d074b0743c122dfd0e8b1d98e1f0e8094a6fba6493",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

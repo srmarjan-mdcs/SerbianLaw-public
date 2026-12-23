@@ -1,0 +1,71 @@
+{
+  "id": "uredba-o-upravljanju-vazdusnim-prostorom",
+  "naziv": "Uredba o upravljanju vazdušnim prostorom",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "30",
+        "31"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-05-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/13297580-9a63-4df5-804d-5c426ee074f0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/13297580-9a63-4df5-804d-5c426ee074f0?lawActId=440140",
+    "pis_guid": "13297580-9a63-4df5-804d-5c426ee074f0",
+    "pis_id": 440140,
+    "verzija_guid": "b89a21ba-92d8-44cd-b10b-9ee39d3f4aac",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2026/48/5",
+    "glasnici_u_pis": [
+      "48/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "57c3815442fffe612f16833a702aff4600ee1778922402c7a19105575f139866",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

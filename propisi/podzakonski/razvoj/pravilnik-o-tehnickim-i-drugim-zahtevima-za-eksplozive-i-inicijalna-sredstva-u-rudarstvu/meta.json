@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-tehnickim-i-drugim-zahtevima-za-eksplozive-i-inicijalna-sredstva-u-rudarstvu",
+  "naziv": "Pravilnik o tehničkim i drugim zahtevima za eksplozive i inicijalna sredstva u rudarstvu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rudarstva i energetike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-tehnickim-zahtevima-za-proizvode-i-ocenjivanju-usaglasenosti",
+      "clanovi": [
+        "6"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "2. Tehnički zahtevi za proizvode i ocenjivanje usaglašenosti"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-07-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "50/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a9c85ff0-86ad-400a-b29d-68ad077f7062",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a9c85ff0-86ad-400a-b29d-68ad077f7062?lawActId=419095",
+    "pis_guid": "a9c85ff0-86ad-400a-b29d-68ad077f7062",
+    "pis_id": 419095,
+    "verzija_guid": "ED855B0D-E3FF-4CE2-8FD5-A4DF61FC2CBF",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2009/50/1",
+    "glasnici_u_pis": [
+      "50/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bbdf05325ae9d23ddaee5d9d071de26f9749bf2f8c3595e1ea44fbeab0dbd82a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

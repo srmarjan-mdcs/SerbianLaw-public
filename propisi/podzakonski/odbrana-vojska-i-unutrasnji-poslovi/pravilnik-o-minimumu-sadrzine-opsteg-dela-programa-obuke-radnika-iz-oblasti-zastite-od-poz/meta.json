@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-minimumu-sadrzine-opsteg-dela-programa-obuke-radnika-iz-oblasti-zastite-od-poz",
+  "naziv": "Pravilnik o minimumu sadržine opšteg dela programa obuke radnika iz oblasti zaštite od požara",
+  "vrsta": "pravilnik",
+  "donosilac": "Republički sekretar za unutrašnje poslove",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-od-pozara",
+      "clanovi": [
+        "24"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "13. Zaštita od požara"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "40/1990",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1990-07-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "40/1990",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d81d93f4-0da5-4c91-be68-1eb08d398b63",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d81d93f4-0da5-4c91-be68-1eb08d398b63?lawActId=423413",
+    "pis_guid": "d81d93f4-0da5-4c91-be68-1eb08d398b63",
+    "pis_id": 423413,
+    "verzija_guid": "4ACD3C78-8786-446A-8518-007C53CDB1F9",
+    "eli": "/eli/rep/sgsrs/ministarstva/pravilnik/1990/40/1",
+    "glasnici_u_pis": [
+      "40/1990"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6b278f6819c9a5bc3d0f9d1f84d9075e17438a42a6852a6b665ea82793a8e4d2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

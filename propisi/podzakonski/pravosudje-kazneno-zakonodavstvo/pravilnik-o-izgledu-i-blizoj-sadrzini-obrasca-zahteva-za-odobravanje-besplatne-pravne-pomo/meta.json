@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-izgledu-i-blizoj-sadrzini-obrasca-zahteva-za-odobravanje-besplatne-pravne-pomo",
+  "naziv": "Pravilnik o izgledu i bližoj sadržini obrasca zahteva za odobravanje besplatne pravne pomoći",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar pravde",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-besplatnoj-pravnoj-pomoci",
+      "clanovi": [
+        "28"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "4. Advokatura, javno beležništvo i besplatna pravna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "68/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-09-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "68/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1231d60c-09dc-4672-afdf-5ba6d169dcdc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1231d60c-09dc-4672-afdf-5ba6d169dcdc?lawActId=429092",
+    "pis_guid": "1231d60c-09dc-4672-afdf-5ba6d169dcdc",
+    "pis_id": 429092,
+    "verzija_guid": "73855406-8A7C-4124-AD8B-8353739C59B1",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/68/11",
+    "glasnici_u_pis": [
+      "68/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4826a8bca764dac15f897293dd526be437ed5d7f8bb2df8b55ad33f23b697262",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

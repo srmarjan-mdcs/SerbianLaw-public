@@ -1,0 +1,82 @@
+{
+  "id": "uredba-o-uslovima-i-postupku-uspostavljanja-rezima-probnog-rada-radi-odvijanja-drumskog-sa",
+  "naziv": "Uredba o uslovima i postupku uspostavljanja režima probnog rada radi odvijanja drumskog saobraćaja na državnim putevima",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "123"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "1. Planiranje i izgradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-12-20"
+    },
+    {
+      "broj": "54/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-06-21"
+    },
+    {
+      "broj": "70/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-08-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "70/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7da176c5-f686-4b47-aa2c-be9329bf9d95",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7da176c5-f686-4b47-aa2c-be9329bf9d95?lawActId=438771",
+    "pis_guid": "7da176c5-f686-4b47-aa2c-be9329bf9d95",
+    "pis_id": 438771,
+    "verzija_guid": "d592e177-3451-4485-9fba-0de3e579788f",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2024/101/9",
+    "glasnici_u_pis": [
+      "101/2024",
+      "54/2025",
+      "70/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bd2509b1553144acf0ad99331a79ebf3b1a0eec61bda791d69149ea27ba7777b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

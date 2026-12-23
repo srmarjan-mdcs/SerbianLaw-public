@@ -1,0 +1,86 @@
+{
+  "id": "pravilnik-o-tehnickim-normativima-za-elektroenergetska-postrojenja-nazivnog-napona-iznad-1",
+  "naziv": "Pravilnik o tehničkim normativima za elektroenergetska postrojenja nazivnog napona iznad 1000 V",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 6. st. 1. i 4. Zakona o tehničkim normativima (\"Službeni list SFRJ\", br. 12/65, 55/69 i 13/73), u saglasnosti sa saveznim sekretarom za rad i socijalnu politiku",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/1974",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1974-01-24"
+    },
+    {
+      "broj": "13/1978",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1978-03-17"
+    },
+    {
+      "broj": "61/1995",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1995-12-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "61/1995",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/581cf0b8-6ba0-4da7-853e-1f5afc2ad97d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/581cf0b8-6ba0-4da7-853e-1f5afc2ad97d?lawActId=421464",
+    "pis_guid": "581cf0b8-6ba0-4da7-853e-1f5afc2ad97d",
+    "pis_id": 421464,
+    "verzija_guid": "3131F9BE-9C1C-4F51-8EBD-B907808A71CA",
+    "eli": "/eli/rep/slsfrj/ministarstva/pravilnik/1974/4/1",
+    "glasnici_u_pis": [
+      "4/1974",
+      "13/1978",
+      "61/1995"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "85faa5b110b4563132eba528d8a0269db9d105b5a9e9af3580930e8548af9c36",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 90 brojeva članova: 66, 67, 68, 69, 70, 71, 72, 73, 74, 75 …"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

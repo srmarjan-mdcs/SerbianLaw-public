@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-sadrzini-i-podacima-registra-geneticki-modifikovanih-organizama-i-proizvoda-od",
+  "naziv": "Pravilnik o sadržini i podacima Registra genetički modifikovanih organizama i proizvoda od genetički modifikovanih organizama",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-geneticki-modifikovanim-organizmima",
+      "clanovi": [
+        "11"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "4. Kvalitet predmeta opšte upotrebe i životnih namirnica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "66/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-11-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "66/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/99ed6f2b-9167-4ece-8778-6ad3ca793064",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/99ed6f2b-9167-4ece-8778-6ad3ca793064?lawActId=425271",
+    "pis_guid": "99ed6f2b-9167-4ece-8778-6ad3ca793064",
+    "pis_id": 425271,
+    "verzija_guid": "669F3000-8D76-4476-828E-96FC42FCD8E9",
+    "eli": "/eli/rep/slsrj/ministarstva/pravilnik/2002/66/1",
+    "glasnici_u_pis": [
+      "66/2002"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eeb01b3d760aa641212520f9d7ea52838f4b17ace89cea615f043d10e21cfd52",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,415 @@
+{
+ "akt": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata",
+ "verzija": "104/2024",
+ "uvod": [
+  "Na osnovu člana 5. stav 11. Uredbe o kapitalnim projektima („Službeni glasnik RSˮ, broj 79/23),",
+  "Ministar finansija donosi",
+  "PRAVILNIK",
+  "o Centralizovanoj bazi kapitalnih projekata",
+  "\"Službeni glasnik RS\", broj 104 od 25. decembra 2024."
+ ],
+ "sluzbeni_glasnik": [
+  "104/2024"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet regulisanja",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se propisuje sadržaj Centralizovane baze kapitalnih projekata (Public Investment Management Information System – u daljem tekstu: PIMIS), kao i uslovi, način pristupanja i korišćenja PIMIS-a od strane učesnika u projektnom ciklusu kapitalnog projekta.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Pojam PIMIS-a",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "PIMIS predstavlja informacioni sistem za unos projektne dokumentacije u svim fazama projektnog ciklusa, a radi identifikacije i evidencije, ocenjivanja, odabira i praćenja kapitalnih projekata na način propisan Uredbom o kapitalnim projektima („Službeni glasnik RSˮ, broj 79/23 – u daljem tekstu: Uredba).",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Uspostavljanje i upravljanje PIMIS-om",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo nadležno za poslove finansija (u daljem tekstu: Ministarstvo finansija) uspostavlja i upravlja PIMIS-om.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-3/st-1"
+    },
+    {
+     "tekst": "Ministarstvo finansija daje mogućnost pristupa i korišćenja PIMIS-a učesnicima projektnog ciklusa, u skladu sa njihovim ovlašćenjima i dužnostima propisanim Uredbom.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-3/st-2"
+    }
+   ],
+   "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Pojam Korisničke dokumentacije",
+   "deo": null,
+   "glava": "II. KORISNIČKA DOKUMENTACIJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Korisnička dokumentacija predstavlja uputstvo za pristup i korišćenje PIMIS-a, namenjena korisnicima, s ciljem nesmetanog sprovođenja projektnog ciklusa definisanog Uredbom.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-4/st-1"
+    },
+    {
+     "tekst": "Korisnička dokumentacija sadrži objašnjenje svih stručnih, tehničkih i dugih aspekata potrebnih za pristup i korišćenje PIMIS-a.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-4/st-2"
+    },
+    {
+     "tekst": "Nakon svake promene stručnih, tehničkih i drugih aspekata potrebnih za pristup i korišćenje PIMIS-a, Ministarstvo finansija je u obavezi da u skladu sa tim promenama izmeni i korisničku dokumentaciju.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-4/st-3"
+    }
+   ],
+   "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Objavljivanje Korisničke dokumentacije",
+   "deo": null,
+   "glava": "II. KORISNIČKA DOKUMENTACIJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo finansija je u obavezi da korisničku dokumentaciju objavi na zvaničnoj internet prezentaciji ministarstva.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-5/st-1"
+    },
+    {
+     "tekst": "U slučaju iz člana 4. stav 3. ovog pravilnika, Ministarstvo finansija je dužno da izmenjenu korisničku dokumentaciju objavi na zvaničnoj internet prezentaciji u roku od pet radnih dana od dana njene izmene.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-5/st-2"
+    }
+   ],
+   "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Tehnički uslovi",
+   "deo": null,
+   "glava": "II. KORISNIČKA DOKUMENTACIJA",
+   "odeljak": "III. PRISTUPANJE, KORIŠĆENJE I SADRŽINA PIMIS-a",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Učesnici u projektnom ciklusu koji pristupaju PIMIS-u dužni su da obezbede tehničke uslove za pristupanje i korišćenje PIMIS-a putem interneta.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-6/st-1"
+    },
+    {
+     "tekst": "Tehnički uslovi za pristupanje i korišćenje PIMIS-a bliže se određuju u korisničkoj dokumentaciji iz člana 4. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-6/st-2"
+    }
+   ],
+   "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Pristupanje PIMIS-u",
+   "deo": null,
+   "glava": "II. KORISNIČKA DOKUMENTACIJA",
+   "odeljak": "III. PRISTUPANJE, KORIŠĆENJE I SADRŽINA PIMIS-a",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo finansija daje učesniku u projektnom ciklusu pristup PIMIS-u nakon sprovedenog postupka registracije.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-7/st-1"
+    },
+    {
+     "tekst": "Postupak registracije podrazumeva popunjavanje registracione prijave i dostavljanje propisane dokumentacije Ministarstvu finansija od strane ovlašćenog lica učesnika u projektnom ciklusu.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-7/st-2"
+    },
+    {
+     "tekst": "Nakon sprovedenog postupka registracije, učesnik u projektnom ciklusu stiče korisnički nalog koji mu omogućava korišćenje PIMIS-a.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-7/st-3"
+    },
+    {
+     "tekst": "Postupak registracije, sadržina registracione prijave, kao i dokumentacija potrebna za registraciju, bliže se određuju u korisničkoj dokumentaciji iz člana 4. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-7/st-4"
+    }
+   ],
+   "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Lokalni administrator",
+   "deo": null,
+   "glava": "II. KORISNIČKA DOKUMENTACIJA",
+   "odeljak": "III. PRISTUPANJE, KORIŠĆENJE I SADRŽINA PIMIS-a",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovlašćeni predlagači definisani članom 10. stav 2. Uredbe (u daljem tekstu: ovlašćeni predlagač) dužni su da iz reda zaposlenih imenuju lokalnog administratora ovlašćenog za unos podataka u PIMIS i kreiranje korisničkih naloga, kao i da podatke o lokalnom administratoru dostave Ministarstvu finansija.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-8/st-1"
+    },
+    {
+     "tekst": "Status lokalnog administratora iz stava 1. ovog člana omogućava ovlašćenom licu da upravlja korisničkim nalogom.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-8/st-2"
+    },
+    {
+     "tekst": "Upravljanje korisničkim nalogom iz stava 2. ovog člana predstavlja pravo lokalnog administratora da u okviru korisničkog naloga delegira ovlašćenja i dužnosti drugim ovlašćenim licima, kao i da drugom ovlašćenom licu dodeli status lokalnog administratora.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-8/st-3"
+    },
+    {
+     "tekst": "Stručni, tehnički i drugi aspekti koji se odnose na upravljanje korisničkim nalogom, bliže se određuju u korisničkoj dokumentaciji iz člana 4. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-8/st-4"
+    }
+   ],
+   "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Lokalni korisnik",
+   "deo": null,
+   "glava": "II. KORISNIČKA DOKUMENTACIJA",
+   "odeljak": "III. PRISTUPANJE, KORIŠĆENJE I SADRŽINA PIMIS-a",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Lokalni korisnik je lice koje je lokalni administrator ovlastio za unos podataka i dokumentacije u PIMIS, u okviru korisničkog naloga.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Kreiranje kapitalnog projekta",
+   "deo": null,
+   "glava": "II. KORISNIČKA DOKUMENTACIJA",
+   "odeljak": "III. PRISTUPANJE, KORIŠĆENJE I SADRŽINA PIMIS-a",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kreiranjem kapitalnog projekta u PIMIS-u ovlašćeni predlagač započinje sprovođenje projektnog ciklusa definisanog članom 8. Uredbe.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-10/st-1"
+    },
+    {
+     "tekst": "Ovlašćeni predlagač u okviru svog korisničkog naloga samostalno kreira kapitalni projekat popunjavanjem obrasca koji sadrži osnovne podatke o kapitalnom projektu.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-10/st-2"
+    },
+    {
+     "tekst": "Ovlašćeni predlagač ima uvid u kapitalne projekte iz stava 1. ovog člana, samo u okviru sopstvenog korisničkog naloga.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-10/st-3"
+    }
+   ],
+   "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Projektna dokumentacija",
+   "deo": null,
+   "glava": "II. KORISNIČKA DOKUMENTACIJA",
+   "odeljak": "III. PRISTUPANJE, KORIŠĆENJE I SADRŽINA PIMIS-a",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radi sprovođenja projektnog ciklusa kapitalnog projekta, ovlašćeni predlagač popunjava u PIMIS-u projektnu dokumentaciju definisanu članom 11. Uredbe, koja obuhvata:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-11/st-1/t-1",
+       "tekst": "1) obrazac za preliminarnu ocenu projektnih ideja;"
+      },
+      {
+       "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-11/st-1/t-2",
+       "tekst": "2) obrazac za ocenu predloga projekta;"
+      },
+      {
+       "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-11/st-1/t-3",
+       "tekst": "3) izveštaj o spremnosti kapitalnog projekta;"
+      },
+      {
+       "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-11/st-1/t-4",
+       "tekst": "4) obrazac za evidenciju projekta od posebnog značaja;"
+      },
+      {
+       "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-11/st-1/t-5",
+       "tekst": "5) plan realizacije kapitalnog projekta;"
+      },
+      {
+       "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-11/st-1/t-6",
+       "tekst": "6) izveštaj o napretku realizacije kapitalnog projekta;"
+      },
+      {
+       "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-11/st-1/t-7",
+       "tekst": "7) završni izveštaj o sprovedenom kapitalnom projektu;"
+      },
+      {
+       "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-11/st-1/t-8",
+       "tekst": "8) izveštaj o efektima kapitalnog projekta;"
+      },
+      {
+       "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-11/st-1/t-9",
+       "tekst": "9) izveštaj o gašenju kapitalnog projekta."
+      }
+     ],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-11/st-1"
+    },
+    {
+     "tekst": "Obrasci projektne dokumentacije iz stava 1. ovog člana popunjavaju se linearno, u zavisnosti od faze projektnog ciklusa u kojoj se kapitalni projekat nalazi.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-11/st-2"
+    },
+    {
+     "tekst": "Ovlašćeni predlagač popunjava obrasce projektne dokumentacije iz stava 1. ovog člana unosom podataka u definisana polja obrasca i dostavljanjem propisane dokumentacije u okviru prostora predviđenog za prilaganje dokumentacije.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-11/st-3"
+    },
+    {
+     "tekst": "Ovlašćeni predlagač je odgovoran za tačnost podataka i dokumentacije koji su u skladu sa st. 2. i 3. ovog člana uneti u PIMIS.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-11/st-4"
+    },
+    {
+     "tekst": "Stručni, tehnički i drugi aspekti koji se odnose na popunjavanje obrazaca projektne dokumentacije, bliže se određuju u korisničkoj dokumentaciji iz člana 4. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-11/st-5"
+    }
+   ],
+   "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Odobrenje i potvrda podataka",
+   "deo": null,
+   "glava": "II. KORISNIČKA DOKUMENTACIJA",
+   "odeljak": "III. PRISTUPANJE, KORIŠĆENJE I SADRŽINA PIMIS-a",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odobrenje podataka i dokumentacije koji su u skladu sa članom 11. st. 2. i 3. ovog pravilnika uneti u obrazac projektne dokumentacije, u okviru korisničkog naloga, vrši lokalni administrator ovlašćenog predlagača.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-12/st-1"
+    },
+    {
+     "tekst": "Obrazac projektne dokumentacije, koji je u skladu sa stavom 1. ovog člana odobrio lokalni administrator, dostavlja se Ministarstvu finansija.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-12/st-2"
+    },
+    {
+     "tekst": "Ministarstvo finansija potvrđuje prijem obrasca projektne dokumentacije iz stava 2. ovog člana koji je popunjen u skladu sa Uredbom.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-12/st-3"
+    },
+    {
+     "tekst": "Nakon potvrde prijema obrasca u skladu sa stavom 3. ovog člana, sadržina obrasca projektne dokumentacije ne može se promeniti.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-12/st-4"
+    },
+    {
+     "tekst": "Ministarstvo finansija će vratiti na ponovno postupanje ovlašćenom predlagaču obrazac iz stava 2. ovog člana koji nije popunjen u skladu sa odredbama Uredbe.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-12/st-5"
+    },
+    {
+     "tekst": "Stručni, tehnički i drugi aspekti koji se odnose na odobrenje i potvrdu prijema obrazaca projektne dokumentacije, bliže se određuju u korisničkoj dokumentaciji iz člana 4. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-12/st-6"
+    }
+   ],
+   "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Objavljivanje korisničke dokumentacije",
+   "deo": null,
+   "glava": "IV. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Korisničku dokumentaciju iz člana 4. ovog pravilnika, Ministarstvo finansija je dužno da objavi na zvaničnoj internet prezentaciji ministarstva, u roku od 30 dana od dana stupanja na snagu ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Prestanak važenja",
+   "deo": null,
+   "glava": "IV. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o sadržaju baze kapitalnih projekata („Službeni glasnik RS”, broj 87/19).",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-14/st-1"
+    }
+   ],
+   "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Stupanje pravilnika na snagu",
+   "deo": null,
+   "glava": "IV. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-15/st-1"
+    }
+   ],
+   "id": "pravilnik-o-centralizovanoj-bazi-kapitalnih-projekata/cl-15"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "15",
+   "tekst": [
+    "Broj 003530735 2024 10520 040 003 012 001",
+    "U Beogradu, 20. decembra 2024. godine",
+    "Ministar,",
+    "Siniša Mali, s.r."
+   ]
+  }
+ ]
+}

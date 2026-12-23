@@ -1,0 +1,63 @@
+{
+  "id": "pravilnik-o-kapitalu-drustva-za-upravljanje-alternativnim-investicionim-fondovima",
+  "naziv": "Pravilnik o kapitalu društva za upravljanje alternativnim investicionim fondovima",
+  "vrsta": "pravilnik",
+  "donosilac": "Komisija za hartije od vrednosti",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-alternativnim-investicionim-fondovima",
+      "clanovi": [
+        "21",
+        "22",
+        "23",
+        "265"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "61/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-04-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "61/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/945e2ec4-6b5c-47b5-9910-cf3b0f1474cd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/945e2ec4-6b5c-47b5-9910-cf3b0f1474cd?lawActId=430320",
+    "pis_guid": "945e2ec4-6b5c-47b5-9910-cf3b0f1474cd",
+    "pis_id": 430320,
+    "verzija_guid": "1660027C-E25F-4281-BF33-7D48F775146D",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2020/61/5",
+    "glasnici_u_pis": [
+      "61/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fb87f79de7d8b268b8a76dc87cfa94dad1d727d2d97bf3fc6b9b3a07126dced7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

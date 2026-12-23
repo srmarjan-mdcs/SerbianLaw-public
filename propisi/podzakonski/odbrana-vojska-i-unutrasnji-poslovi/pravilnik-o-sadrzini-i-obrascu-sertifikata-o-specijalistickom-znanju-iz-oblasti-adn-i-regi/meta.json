@@ -1,0 +1,78 @@
+{
+  "id": "pravilnik-o-sadrzini-i-obrascu-sertifikata-o-specijalistickom-znanju-iz-oblasti-adn-i-regi",
+  "naziv": "Pravilnik o sadržini i obrascu sertifikata o specijalističkom znanju iz oblasti ADN i Registru izdatih sertifikata o specijalističkom znanju iz oblasti ADN",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-transportu-opasne-robe",
+      "clanovi": [
+        "57"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "5. Oružje, municija, opasne i eksplozivne materije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "66/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-07-05"
+    },
+    {
+      "broj": "51/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-04-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c60e3c10-5921-4c5c-b0a5-1be401f01956",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c60e3c10-5921-4c5c-b0a5-1be401f01956?lawActId=433937",
+    "pis_guid": "c60e3c10-5921-4c5c-b0a5-1be401f01956",
+    "pis_id": 433937,
+    "verzija_guid": "0C0491F4-22FE-4940-AAF4-6490DCF9D675",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2017/66/1",
+    "glasnici_u_pis": [
+      "66/2017",
+      "51/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cf69ec5935edb13554cbe84e6a7acde613486dda2a826da6f1eeaf0673ff1b8b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

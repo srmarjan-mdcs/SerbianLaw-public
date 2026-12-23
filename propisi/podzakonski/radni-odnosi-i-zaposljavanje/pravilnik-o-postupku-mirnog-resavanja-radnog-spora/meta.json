@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-postupku-mirnog-resavanja-radnog-spora",
+  "naziv": "Pravilnik o postupku mirnog rešavanja radnog spora",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rada, zapošljavanja i socijalne politike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-mirnom-resavanju-radnih-sporova",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-02-08"
+    },
+    {
+      "broj": "84/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-10-04"
+    },
+    {
+      "broj": "1/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-01-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ad00e2dd-2a8d-498c-bce6-7458bed769e2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ad00e2dd-2a8d-498c-bce6-7458bed769e2?lawActId=427647",
+    "pis_guid": "ad00e2dd-2a8d-498c-bce6-7458bed769e2",
+    "pis_id": 427647,
+    "verzija_guid": "0B1219A5-A8DD-428E-9647-2738C66A9283",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2005/12/1",
+    "glasnici_u_pis": [
+      "12/2005",
+      "84/2005",
+      "1/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "92a37aebf95f1bda6cd633e142b8ba9ecea32f9460a3ad028ff8d84b37b6b0ef",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

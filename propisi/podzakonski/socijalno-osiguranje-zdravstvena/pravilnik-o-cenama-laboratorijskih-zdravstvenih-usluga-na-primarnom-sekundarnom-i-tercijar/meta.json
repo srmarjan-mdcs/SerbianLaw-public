@@ -1,0 +1,123 @@
+{
+  "id": "pravilnik-o-cenama-laboratorijskih-zdravstvenih-usluga-na-primarnom-sekundarnom-i-tercijar",
+  "naziv": "Pravilnik o cenama laboratorijskih zdravstvenih usluga na primarnom, sekundarnom i tercijarnom nivou zdravstvene zaštite",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Republičkog fonda za zdravstveno osiguranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenom-osiguranju",
+      "clanovi": [
+        "196",
+        "241"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "4. Zdravstveno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "132/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-12-30"
+    },
+    {
+      "broj": "134/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-12-02"
+    },
+    {
+      "broj": "16/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-02-27"
+    },
+    {
+      "broj": "44/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-05-31"
+    },
+    {
+      "broj": "54/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-06-30"
+    },
+    {
+      "broj": "71/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-08-25"
+    },
+    {
+      "broj": "96/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-11-02"
+    },
+    {
+      "broj": "21/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-03-06"
+    },
+    {
+      "broj": "112/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "112/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f168090d-1883-4a50-9524-ea9089104cff",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f168090d-1883-4a50-9524-ea9089104cff?lawActId=440863",
+    "pis_guid": "f168090d-1883-4a50-9524-ea9089104cff",
+    "pis_id": 440863,
+    "verzija_guid": "bc9a30f8-b572-453b-a5a0-2d4f2e4927d3",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2021/132/2",
+    "glasnici_u_pis": [
+      "132/2021",
+      "134/2022",
+      "16/2023",
+      "44/2023",
+      "54/2023",
+      "71/2023",
+      "96/2023",
+      "21/2026",
+      "112/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "661051dbddd40a6c32a38db2ff52b85c8ab6a8ffc50d9186f1381dd527550241",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

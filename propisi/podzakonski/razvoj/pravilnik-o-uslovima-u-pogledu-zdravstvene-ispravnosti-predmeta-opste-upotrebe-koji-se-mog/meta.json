@@ -1,0 +1,120 @@
+{
+  "id": "pravilnik-o-uslovima-u-pogledu-zdravstvene-ispravnosti-predmeta-opste-upotrebe-koji-se-mog",
+  "naziv": "Pravilnik o uslovima u pogledu zdravstvene ispravnosti predmeta opšte upotrebe koji se mogu stavljati u promet",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 36. stav 1. tačka 2. Zakona o zdravstvenoj ispravnosti životnih namirnica i predmeta opšte upotrebe (“Službeni list SFRJ”, br. 55/78), Savezni komitet za rad, zdravstvo i socijalnu zaštitu propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "4. Kvalitet predmeta opšte upotrebe i životnih namirnica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/1983",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1983-05-27"
+    },
+    {
+      "broj": "61/1984",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1984-11-23"
+    },
+    {
+      "broj": "56/1986",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1986-10-17"
+    },
+    {
+      "broj": "50/1989",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1989-08-25"
+    },
+    {
+      "broj": "18/1991",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1991-03-15"
+    },
+    {
+      "broj": "60/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-08-28"
+    },
+    {
+      "broj": "78/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-11-01"
+    },
+    {
+      "broj": "73/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "73/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/62b19fac-65bf-4c8c-9c6b-a6c2ec8250e9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/62b19fac-65bf-4c8c-9c6b-a6c2ec8250e9?lawActId=440472",
+    "pis_guid": "62b19fac-65bf-4c8c-9c6b-a6c2ec8250e9",
+    "pis_id": 440472,
+    "verzija_guid": "7aeb872f-c725-43ee-b27f-c1de3a424069",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1983/26/1",
+    "glasnici_u_pis": [
+      "26/1983",
+      "61/1984",
+      "56/1986",
+      "50/1989",
+      "18/1991",
+      "60/2019",
+      "78/2019",
+      "73/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2b89be1f0fe81072c2ac6c9cdac938a035fe043df9b0921becfa97d1877baef7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 110 brojeva članova: 4, 5, 6, 7, 8, 9, 10, 11, 12, 13 …"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

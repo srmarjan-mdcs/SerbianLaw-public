@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-pripravnickom-stazu-i-ispitu-za-licencu-u-socijalnoj-zastiti",
+  "naziv": "Pravilnik o pripravničkom stažu i ispitu za licencu u socijalnoj zaštiti",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za rad, zapošljavanje, boračka i socijalna pitanja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-socijalnoj-zastiti",
+      "clanovi": [
+        "142"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "10. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "85/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "85/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/91f9457f-cd4e-4ad1-91a3-e5354e61ef7e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/91f9457f-cd4e-4ad1-91a3-e5354e61ef7e?lawActId=416756",
+    "pis_guid": "91f9457f-cd4e-4ad1-91a3-e5354e61ef7e",
+    "pis_id": 416756,
+    "verzija_guid": "9341382C-4B06-4A87-A96C-89C9FDF91611",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2016/85/1",
+    "glasnici_u_pis": [
+      "85/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b3161cb643b63fe7c4190b60968920809974cd33a122c863e3d9c1987c66f162",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[85/2016].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 84/2016; registar: 85/2016"
+    }
+  ]
+}

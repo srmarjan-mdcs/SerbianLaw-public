@@ -1,0 +1,68 @@
+{
+  "id": "uredba-komisije-eu-o-sprovodjenju-broj-454-2014-od-29-aprila-2014-godine-kojom-se-stavlja",
+  "naziv": "Uredba Komisije (EU) o sprovođenju broj 454/2014 od 29. aprila 2014. godine kojom se stavlja van snage Uredba Komisije (EU) o sprovođenju broj 1066/2010 u vezi sa svrstavanjem određene robe",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "8. Propisi Evropske unije",
+    "8.13 Propisi objavljeni u 2014. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "78/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-07-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "78/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8d472ab3-6e8d-4a5a-b714-65e8565dc321",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8d472ab3-6e8d-4a5a-b714-65e8565dc321?lawActId=417201",
+    "pis_guid": "8d472ab3-6e8d-4a5a-b714-65e8565dc321",
+    "pis_id": 417201,
+    "verzija_guid": "5051F8BD-83B4-4D26-99AC-32F95C45B506",
+    "eli": "/eli/rep/sgrs/ministarstva/uredba/2014/78/2",
+    "glasnici_u_pis": [
+      "78/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a480c466038e40d379472418fa3edbd4ad55c1d450a76f62cbe16287df138d81",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

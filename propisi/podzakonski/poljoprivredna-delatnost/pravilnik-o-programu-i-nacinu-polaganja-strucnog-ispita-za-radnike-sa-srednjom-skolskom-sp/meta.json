@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-programu-i-nacinu-polaganja-strucnog-ispita-za-radnike-sa-srednjom-skolskom-sp",
+  "naziv": "Pravilnik o programu i načinu polaganja stručnog ispita za radnike sa srednjom školskom spremom koji rade u veterinarskim organizacijama na poslovima zdravstvene zaštite životinja",
+  "vrsta": "pravilnik",
+  "donosilac": "Republički komitet za poljoprivredu, šumarstvo i vodoprivredu, po predhodno pribavljenom mišljenju Privredne komore Srbije i Veterinarskog fakulteta Beograd",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 51b. stav 2. Zakona o izmenama i dopunama o zdravstvenoj zaštiti životinja („Službeni glasnik SRS”, broj 5/84)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "2. Zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "39/1984",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "39/1984",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8b8d0dc4-6b39-4b1d-9331-9b16375fd6d3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8b8d0dc4-6b39-4b1d-9331-9b16375fd6d3?lawActId=425790",
+    "pis_guid": "8b8d0dc4-6b39-4b1d-9331-9b16375fd6d3",
+    "pis_id": 425790,
+    "verzija_guid": "46BF8041-F083-45A0-95F1-F633AA983C6E",
+    "eli": "/eli/rep/sgsrs/drugidrzavniorganiorganizacije/pravilnik/1984/39/2",
+    "glasnici_u_pis": [
+      "39/1984"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "667322be7155dbd18dc0ea16145780539affa139a5c389a9552799d99c1380e5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[39/1984].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-sastavu-i-radu-komisije-za-naknadu-stete-na-osnovu-odluke-ustavnog-suda-kojom",
+  "naziv": "Pravilnik o sastavu i radu Komisije za naknadu štete na osnovu odluke Ustavnog suda kojom je usvojena ustavna žalba",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar pravde",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-ustavnom-sudu",
+      "clanovi": [
+        "90"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "9. Ustavni sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2008-03-17"
+    },
+    {
+      "broj": "23/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-04-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "23/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7793b4b1-c4dd-4c68-a103-6456a5ceba1d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7793b4b1-c4dd-4c68-a103-6456a5ceba1d?lawActId=305106",
+    "pis_guid": "7793b4b1-c4dd-4c68-a103-6456a5ceba1d",
+    "pis_id": 305106,
+    "verzija_guid": "45F77F9B-88B4-48AC-96FD-66A076A1B3EB",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2008/27/2",
+    "glasnici_u_pis": [
+      "27/2008",
+      "23/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fbbe1edda05b727e74309fdb4535be2a337c736e5a0f0fceb4ecbaf56371cf73",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

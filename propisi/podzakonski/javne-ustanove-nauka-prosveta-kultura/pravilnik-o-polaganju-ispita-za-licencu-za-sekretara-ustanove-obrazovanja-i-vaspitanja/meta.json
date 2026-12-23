@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-polaganju-ispita-za-licencu-za-sekretara-ustanove-obrazovanja-i-vaspitanja",
+  "naziv": "Pravilnik o polaganju ispita za licencu za sekretara ustanove obrazovanja i vaspitanja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar prosvete",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja",
+      "clanovi": [
+        "132"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "1. Osnovi obrazovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "96/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-11-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "96/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/258a2f41-3164-4627-aed3-4582ff684aff",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/258a2f41-3164-4627-aed3-4582ff684aff?lawActId=436400",
+    "pis_guid": "258a2f41-3164-4627-aed3-4582ff684aff",
+    "pis_id": 436400,
+    "verzija_guid": "E40E3D33-1E2E-406A-8DBE-59F5A2264818",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2023/96/10",
+    "glasnici_u_pis": [
+      "96/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9696bcbea5323f602f2343cf75b98249eae6e1418a2ea6fb563dacdeb1a90f03",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

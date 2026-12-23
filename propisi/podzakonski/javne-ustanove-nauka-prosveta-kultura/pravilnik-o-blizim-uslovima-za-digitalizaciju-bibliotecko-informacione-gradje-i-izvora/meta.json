@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-bibliotecko-informacione-gradje-i-izvora",
+  "naziv": "Pravilnik o bližim uslovima za digitalizaciju bibliotečko-informacione građe i izvora",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar kulture i informisanja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bibliotecko-informacionoj-delatnosti",
+      "clanovi": [
+        "44"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "13. Biblioteke, muzeji i arhivi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "102/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-11-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "102/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d994d9c6-02b8-44fc-ac35-3c1213476510",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d994d9c6-02b8-44fc-ac35-3c1213476510?lawActId=424313",
+    "pis_guid": "d994d9c6-02b8-44fc-ac35-3c1213476510",
+    "pis_id": 424313,
+    "verzija_guid": "0F458FF1-7386-4345-B9EA-04F151DBC5D6",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2017/102/1",
+    "glasnici_u_pis": [
+      "102/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1cdee6d37b68f6464abe65d5ee3e7e370d72990a16740a374a20f5834588c38e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-uslovima-i-postupku-usaglasavanja-predloga-redova-voznje-u-medjumesnom-prevozu",
+  "naziv": "Pravilnik o uslovima i postupku usaglašavanja predloga redova vožnje u međumesnom prevozu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-prevozu-putnika-u-drumskom-saobracaju",
+      "clanovi": [
+        "66"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "16/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-03-02"
+    },
+    {
+      "broj": "4/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-01-20"
+    },
+    {
+      "broj": "107/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "107/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9956d445-1722-4992-8461-7be0fe26e1bf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9956d445-1722-4992-8461-7be0fe26e1bf?lawActId=438091",
+    "pis_guid": "9956d445-1722-4992-8461-7be0fe26e1bf",
+    "pis_id": 438091,
+    "verzija_guid": "d33e3fd7-4e25-4420-b0dc-4bb1df17eda5",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2017/16/3",
+    "glasnici_u_pis": [
+      "16/2017",
+      "4/2021",
+      "107/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "06419cf3ab2de720b6e8685eb98a73ccd468ac5270e744492396ae82da253f58",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

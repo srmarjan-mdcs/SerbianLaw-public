@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-tehnickim-standardima-planiranja-projektovanja-i-izgradnje-objekata-kojima-se",
+  "naziv": "Pravilnik o tehničkim standardima planiranja, projektovanja i izgradnje objekata, kojima se osigurava nesmetano kretanje i pristup osobama sa invaliditetom, deci i starim osobama",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "201"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "1. Planiranje i izgradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "22/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-02-27"
+    },
+    {
+      "broj": "10/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-01-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/512f4f2c-4bc4-4c31-a335-409673b7fac5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/512f4f2c-4bc4-4c31-a335-409673b7fac5?lawActId=439676",
+    "pis_guid": "512f4f2c-4bc4-4c31-a335-409673b7fac5",
+    "pis_id": 439676,
+    "verzija_guid": "af678b61-8cda-4138-a62d-d26e110dd49f",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2015/22/4",
+    "glasnici_u_pis": [
+      "22/2015",
+      "10/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8cfc959fee95995f493b4656a464602516bff1bc01b98a29543fbf83828451bd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

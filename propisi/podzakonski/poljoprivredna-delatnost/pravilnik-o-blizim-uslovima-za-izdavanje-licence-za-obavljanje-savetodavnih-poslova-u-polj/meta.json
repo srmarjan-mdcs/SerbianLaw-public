@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-blizim-uslovima-za-izdavanje-licence-za-obavljanje-savetodavnih-poslova-u-polj",
+  "naziv": "Pravilnik o bližim uslovima za izdavanje licence za obavljanje savetodavnih poslova u poljoprivredi",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede i zaštite životne sredine",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-obavljanju-savetodavnih-i-strucnih-poslova-u-oblasti-poljoprivrede",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "7. Poljoprivreda i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "80/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-07-30"
+    },
+    {
+      "broj": "86/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-08-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "86/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/754bfc49-a78b-45b1-9baa-b04ae1201d56",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/754bfc49-a78b-45b1-9baa-b04ae1201d56?lawActId=422683",
+    "pis_guid": "754bfc49-a78b-45b1-9baa-b04ae1201d56",
+    "pis_id": 422683,
+    "verzija_guid": "F2C2158E-2D5F-4560-AE6E-F9FC72D59C9B",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2014/80/1",
+    "glasnici_u_pis": [
+      "80/2014",
+      "86/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0e6b8e295f9c185e304aa1f5918d15a3d152def4141c804d1367a9ce0a0153e0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

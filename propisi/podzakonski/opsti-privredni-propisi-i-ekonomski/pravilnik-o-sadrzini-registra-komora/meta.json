@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-sadrzini-registra-komora",
+  "naziv": "Pravilnik o sadržini Registra komora",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija i privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-postupku-registracije-u-agenciji-za-privredne-registre",
+      "clanovi": [
+        "44"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "11. Registracija privrednih subjekata"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "122/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-12-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "122/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2cb4a255-2272-470b-900c-092cf3732ef3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2cb4a255-2272-470b-900c-092cf3732ef3?lawActId=425994",
+    "pis_guid": "2cb4a255-2272-470b-900c-092cf3732ef3",
+    "pis_id": 425994,
+    "verzija_guid": "A4416594-BAC8-4441-A7E2-657AC5BD77C9",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2012/122/1",
+    "glasnici_u_pis": [
+      "122/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eb0185c44a7ed0e345a570537e83882f8fa1f470f3f475e34373537dfc53ecc8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

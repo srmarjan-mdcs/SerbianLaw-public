@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-sadrzini-izvestaja-o-bezbednosnoj-istrazi-sadrzini-obavestenja-sadrzini-i-naci",
+  "naziv": "Pravilnik o sadržini izveštaja o bezbednosnoj istrazi, sadržini obaveštenja, sadržini i načinu vođenja baze podataka o bezbednosnoj istrazi nesreća i nezgoda u vodnom saobraćaju",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-istrazivanju-nesreca-u-vazdusnom-zeleznickom-i-vodnom-saobracaju",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "5. Istraživanje nesreća u saobraćaju, Transportna zajednica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-03-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "26/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6e5c9b28-b431-4d88-b9c9-33e50cedf757",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6e5c9b28-b431-4d88-b9c9-33e50cedf757?lawActId=405307",
+    "pis_guid": "6e5c9b28-b431-4d88-b9c9-33e50cedf757",
+    "pis_id": 405307,
+    "verzija_guid": "6AF06DF2-CFE5-4EE0-A9A5-251361CBEF70",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2016/26/1",
+    "glasnici_u_pis": [
+      "26/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5d9b2d6cd2b3424c01669cf37d1f27170f9692c8bd23f3a58a23261974e98e99",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

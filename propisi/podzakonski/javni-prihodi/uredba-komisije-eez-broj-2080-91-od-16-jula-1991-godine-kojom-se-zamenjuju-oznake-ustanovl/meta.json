@@ -1,0 +1,68 @@
+{
+  "id": "uredba-komisije-eez-broj-2080-91-od-16-jula-1991-godine-kojom-se-zamenjuju-oznake-ustanovl",
+  "naziv": "Uredba Komisije (EEZ) broj 2080/91 od 16. jula 1991. godine, kojom se zamenjuju oznake ustanovljene na osnovu nomenklature Zajedničke carinske tarife koja važi od 31. decembra 1987. godine, oznakama koje su ustanovljene na osnovu Kombinovane nomenklature",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "8. Propisi Evropske unije",
+    "8.14 Propisi objavljeni u 2013. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "84/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-09-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "84/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ccfcb747-f8fe-4820-b980-4e62a3c514e9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ccfcb747-f8fe-4820-b980-4e62a3c514e9?lawActId=417280",
+    "pis_guid": "ccfcb747-f8fe-4820-b980-4e62a3c514e9",
+    "pis_id": 417280,
+    "verzija_guid": "70CEDD7E-82D8-41AB-8AB1-3ACFC3B2C4E0",
+    "eli": "/eli/rep/sgrs/ministarstva/uredba/2013/84/11",
+    "glasnici_u_pis": [
+      "84/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bb0b80a7831bd0a44a03afbd97e60702de363d2a932251b30c1665ee98077ee2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

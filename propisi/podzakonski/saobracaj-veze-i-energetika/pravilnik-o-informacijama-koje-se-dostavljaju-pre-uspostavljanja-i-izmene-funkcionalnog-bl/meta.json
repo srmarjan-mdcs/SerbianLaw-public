@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-informacijama-koje-se-dostavljaju-pre-uspostavljanja-i-izmene-funkcionalnog-bl",
+  "naziv": "Pravilnik o informacijama koje se dostavljaju pre uspostavljanja i izmene funkcionalnog bloka vazdušnog prostora",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "239",
+        "265"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-01-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b05f14a9-14e8-451d-a382-81a8eaad2845",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b05f14a9-14e8-451d-a382-81a8eaad2845?lawActId=424680",
+    "pis_guid": "b05f14a9-14e8-451d-a382-81a8eaad2845",
+    "pis_id": 424680,
+    "verzija_guid": "62DC5A90-3A47-414F-83F8-F66F303737C7",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2018/1/1",
+    "glasnici_u_pis": [
+      "1/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "647a63b51ccb0f48032a7a830768198740da917147b299057e9aa5fc57f95c75",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

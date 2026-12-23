@@ -1,0 +1,426 @@
+{
+ "akt": "pravilnik-o-detektorima-jonizujuceg-zracenja",
+ "verzija": "4/2017",
+ "uvod": [
+  "Na osnovu člana 20. stav 2, člana 23. stav 7. i člana 25. stav 3. Zakona o metrologiji („Službeni glasnik RS”, broj 15/16),",
+  "Ministar privrede donosi",
+  "PRAVILNIK",
+  "o detektorima jonizujućeg zračenja",
+  "\"Službeni glasnik RS\", broj 4 od 20. januara 2017."
+ ],
+ "sluzbeni_glasnik": [
+  "4/2017"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se zahtevi za detektore jonizujućeg zračenja koji se koriste u funkciji zaštite zdravlja i opšte bezbednosti i zaštiti životne sredine (u daljem tekstu: detektori), tehnička dokumentacija, natpisi i oznake, način utvrđivanja ispunjenosti zahteva za detektore, karakteristike opreme za utvrđivanje ispunjenosti zahteva, metode merenja, kao i načini i uslovi overavanja detektora.",
+     "tacke": [],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik primenjuje se na:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-2/st-1/t-1",
+       "tekst": "1) poluprovodničke detektore – spektrometre gama zračenja;"
+      },
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-2/st-1/t-2",
+       "tekst": "2) poluprovodničke detektore – spektrometre alfa zračenja;"
+      },
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-2/st-1/t-3",
+       "tekst": "3) scintilacione detektore – spektrometre gama zračenja;"
+      },
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-2/st-1/t-4",
+       "tekst": "4) scintilacione detektore – spektrometre alfa zračenja;"
+      },
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-2/st-1/t-5",
+       "tekst": "5) plastične scintilacione brojače;"
+      },
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-2/st-1/t-6",
+       "tekst": "6) tečne scintilacione brojače;"
+      },
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-2/st-1/t-7",
+       "tekst": "7) proporcionalne brojače."
+      }
+     ],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Značenje pojedinih izraza",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi koji se upotrebljavaju u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-3/st-1/t-1",
+       "tekst": "1) detektor je aktivni uređaj za otkrivanje radioaktivnih zračenja i merenje njihovih karakteristika;"
+      },
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-3/st-1/t-2",
+       "tekst": "2) razlaganje sistema je veličina koja kod određene energije karakteriše mogućnost aparature da razdvoji energije detektovanih fotona i definisana je kao izmerena širina na polovini visine pika u funkciji energije;"
+      },
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-3/st-1/t-3",
+       "tekst": "3) širina na polovini visine pika (FWHM) je rastojanje između apscise dve tačke na krivoj čije su ordinate na polovini ordinate maksimuma pika;"
+      },
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-3/st-1/t-4",
+       "tekst": "4) položaj pika je energija ili redni broj kanala koji odgovara sredini pika u spektru visine impulsa;"
+      },
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-3/st-1/t-5",
+       "tekst": "5) površina pika je ukupan broj impulsa koji se nalaze ispod pika u spektru visine impulsa, korigovan na fon;"
+      },
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-3/st-1/t-6",
+       "tekst": "6) efikasnost detekcije je odnos broja detektovanih fotona i broja fotona koje emituje izvor;"
+      },
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-3/st-1/t-7",
+       "tekst": "7) poluprovodnički detektor – spektrometar gama zračenja je uređaj za merenje aktivnosti i analizu spektara energija gama-emitera proizvodnjom i pomeranjem slobodnih nosilaca naelektrisanja proizvedenih apsorpcijom upadnog gama zračenja u detektoru;"
+      },
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-3/st-1/t-8",
+       "tekst": "8) poluprovodnički detektor – spektrometar alfa zračenja je uređaj za analizu spektra energija i merenje intenziteta emisije alfa – zračenja proizvodnjom i pomeranjem slobodnih nosilaca naelektrisanja proizvedenih apsorpcijom zračenja upadnih alfa čestica u detektoru;"
+      },
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-3/st-1/t-9",
+       "tekst": "9) scintilacioni detektor – spektrometar gama zračenja je uređaj za merenje aktivnosti i analizu spektara energija gama-emitera kod koga usled interakcije gama-zračenja s materijalom detektora dolazi do emisije svetlosti koja se, posredstvom fotomultiplikatora optički povezanog sa scintilatorom, pretvara u električni impuls;"
+      },
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-3/st-1/t-10",
+       "tekst": "10) scintilacioni detektor – spektrometar alfa zračenja je uređaj za merenje aktivnosti i analizu spektara energija alfa-emitera kod koga usled interakcije alfa-zračenja s materijalom detektora dolazi do emisije svetlosti koja se, posredstvom fotomultiplikatora optički povezanog sa scintilatorom, pretvara u električni impuls;"
+      },
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-3/st-1/t-11",
+       "tekst": "11) plastični scintilacioni brojač je uređaj za merenje aktivnosti beta-emitera maksimalnih energija od 155 keV do 2,3 MeV, kod koga usled interakcije beta-čestica sa plastičnim scintilatorom dolazi do emisije svetlosti koja se, posredstvom fotomultiplikatora, pretvara u električni impuls;"
+      },
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-3/st-1/t-12",
+       "tekst": "12) tečni scintilacioni brojač je uređaj za merenje aktivnosti niskoenergetskih beta-emitera (prvenstveno 3N i 14S), kod koga usled interakcije beta-čestica sa tečnim scintilatorom dolazi do emisije svetlosti koja se, posredstvom foto-multiplikatora, pretvara u električni impuls;"
+      },
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-3/st-1/t-13",
+       "tekst": "13) proporcionalni brojač je protočni proporcionalni brojač koji meri u prostornom uglu 2 π ili 4 π koji je namenjen za merenje ukupne alfa i beta-aktivnosti uzoraka."
+      }
+     ],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-3/st-1"
+    },
+    {
+     "tekst": "Drugi izrazi upotrebljeni u ovom pravilniku koji nisu definisani u stavu 1. ovog člana imaju značenje definisano zakonima kojima se uređuje metrologija i standardizacija.",
+     "tacke": [],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-3/st-2"
+    }
+   ],
+   "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Zahtevi",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtevi za poluprovodničke detektore – spektrometre gama zračenja, kao i način utvrđivanja ispunjenosti tih zahteva, dati su u Prilogu 1 – Poluprovodnički detektor – spektrometar gama zračenja, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-4/st-1"
+    },
+    {
+     "tekst": "Zahtevi za poluprovodničke detektore – spektrometre alfa zračenja, kao i način utvrđivanja ispunjenosti tih zahteva, dati su u Prilogu 2 – Poluprovodnički detektor – spektrometar alfa zračenja, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-4/st-2"
+    },
+    {
+     "tekst": "Zahtevi za scintilacione detektore – spektrometre gama zračenja, kao i način utvrđivanja ispunjenosti tih zahteva, dati su u Prilogu 3 – Scintilacioni detektor – spektrometar gama zračenja, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-4/st-3"
+    },
+    {
+     "tekst": "Zahtevi za scintilacione detektore – spektrometre alfa zračenja, kao i način utvrđivanja ispunjenosti tih zahteva, dati su u Prilogu 4 – Scintilacioni detektor – spektrometar alfa zračenja, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-4/st-4"
+    },
+    {
+     "tekst": "Zahtevi za plastične scintilacione brojače, kao i način utvrđivanja ispunjenosti tih zahteva, dati su u Prilogu 5 – Plastični scintilacioni brojač, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-4/st-5"
+    },
+    {
+     "tekst": "Zahtevi za tečne scintilacione brojače, kao i način utvrđivanja ispunjenosti tih zahteva, dati su u Prilogu 6 – Tečni scintilacioni brojač, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-4/st-6"
+    },
+    {
+     "tekst": "Zahtevi za proporcionalne brojače, kao i način utvrđivanja ispunjenosti tih zahteva dati su u Prilogu 7 – Proporcionalni brojač, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-4/st-7"
+    }
+   ],
+   "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Tehnička dokumentacija",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Proizvođač detektora sačinjava tehničku dokumentaciju.",
+     "tacke": [],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Natpisi i oznake",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na detektor se postavljaju sledeći natpisi i oznake:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-6/st-1/t-1",
+       "tekst": "1) poslovno ime, odnosno naziv proizvođača;"
+      },
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-6/st-1/t-2",
+       "tekst": "2) serijski broj detektora;"
+      },
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-6/st-1/t-3",
+       "tekst": "3) žig."
+      }
+     ],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-6/st-1"
+    },
+    {
+     "tekst": "Ukoliko se detektor sastoji od nekoliko odvojenih jedinica, svaka jedinica označava se u skladu sa stavom 1. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-6/st-2"
+    },
+    {
+     "tekst": "Natpisi i oznake iz st. 1. i 2. ovog člana postavljaju se tako da budu vidljive, čitljive i neizbrisive, odnosno da ih nije moguće ukloniti bez trajnog oštećenja.",
+     "tacke": [],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-6/st-3"
+    }
+   ],
+   "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Detektor se overava u skladu sa propisom kojim se uređuju vrste merila za koje je obavezno overavanje i vremenski intervali njihovog periodičnog overavanja.",
+     "tacke": [],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-7/st-1"
+    },
+    {
+     "tekst": "Overavanje detektora može biti prvo, periodično ili vanredno, u skladu sa zakonom kojim se uređuje metrologija.",
+     "tacke": [],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Overavanje merila",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prvo, periodično i vanredno overavanje detektora obuhvata:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-8/st-1/t-1",
+       "tekst": "1) vizuelni pregled i proveru funkcionalnosti;"
+      },
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-8/st-1/t-2",
+       "tekst": "2) proveru metroloških svojstava."
+      }
+     ],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-8/st-1"
+    },
+    {
+     "tekst": "Detektori se overavaju pojedinačno. Vizuelnim pregledom i proverom funkcionalnosti iz stava 1. tačka 1) ovog člana, proverava se da li je detektor u potpunosti u skladu sa uputstvom proizvođača, odnosno da nema oštećenja pokaznog uređaja ili drugih delova koji mogu uticati na funkcionalnost detektora.",
+     "tacke": [],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-8/st-2"
+    }
+   ],
+   "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Referentni uslovi za proveru metroloških svojstava su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-9/st-1/t-1",
+       "tekst": "1) temperatura okoline: 20,0 °C;"
+      },
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-9/st-1/t-2",
+       "tekst": "2) relativna vlažnost vazduha: 50%;"
+      },
+      {
+       "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-9/st-1/t-3",
+       "tekst": "3) atmosferski pritisak: 1013,25 mbar."
+      }
+     ],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-9/st-1"
+    },
+    {
+     "tekst": "Tokom svakog ispitivanja, temperatura i relativna vlažnost vazduha ne mogu da variraju za više od ± 5 °C, odnosno ± 30%, od pomenutih referentnih uslova.",
+     "tacke": [],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-9/st-2"
+    }
+   ],
+   "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ukoliko se vizuelnim pregledom, proverom funkcionalnosti i ispitivanjem tačnosti utvrdi da detektor ispunjava propisane metrološke zahteve, na isti se stavlja žig u skladu sa zakonom kojim se uređuje metrologija i propisima donetim na osnovu tog zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Klauzula o uzajamnom priznavanju",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtevi ovog propisa se ne primenjuju na detektor koji je zakonito stavljen na tržište ostalih zemalja Evropske unije ili Turske, odnosno zakonito proizveden u državi potpisnici EFTA Sporazuma.",
+     "tacke": [],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-11/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana, može se ograničiti stavljanje na tržište ili povući sa tržišta detektor iz stava 1. ovog člana, ukoliko se posle sprovedenog postupka iz Uredbe EZ br. 764/2008, utvrdi da takav detektor ne može da ispuni zahteve ekvivalentne zahtevima koji su propisani ovim propisom.",
+     "tacke": [],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-11/st-2"
+    }
+   ],
+   "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Prelazne i završne odredbe",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaju da važe Pravilnik o metrološkim uslovima za poluprovodničke detektore – spektrometre alfa-zračenja („Službeni list SRJ”, broj 26/92), Pravilnik o metrološkim uslovima za scintilacione detektore – spektrometre gama-zračenja („Službeni list SRJ”, br. 31/93, 42/93 i 44/93), Pravilnik o metrološkim uslovima za scintilacione detektore alfa-zračenja („Službeni list SRJ”, broj 56/94), Pravilnik o metrološkim uslovima za 4πβ proporcionalne brojače („Službeni list SRJ”, broj 35/95), Metrološko uputstvo za pregled poluprovodničkih detektora – spektrometara alfa-zračenja („Glasnik SZMDM”, broj 3/92), Metrološko uputstvo za pregled scintilacionih detektora – spektrometara gama-zračenja („Glasnik SZMDM”, broj 3/93), Metrološko uputstvo za pregled scintilacionih detektora alfa-zračenja („Glasnik SZMDM”, broj 3/94) i Metrološko uputstvo za pregled 4πβ proporcionalnih brojača („Glasnik SZMDM”, broj 3/95).",
+     "tacke": [],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-12/st-1"
+    }
+   ],
+   "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a član 11. se primenjuje danom pristupanja Republike Srbije Evropskoj uniji.",
+     "tacke": [],
+     "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-detektorima-jonizujuceg-zracenja/cl-13"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "13",
+   "tekst": [
+    "Broj 110-00-259/2015-07",
+    "U Beogradu, 17. januara 2017. godine",
+    "Ministar,",
+    "Goran Knežević, s.r.",
+    "Prilozi",
+    "Prilog 1 - Poluprovodnički detektor - spektrometar gama zračenja",
+    "Prilog 2 - Poluprovodnički detektor - spektrometar alfa zračenja",
+    "Prilog 3 - Scintilacioni detektor - spektrometar gama zračenja",
+    "Prilog 4 - Scintilacioni detektor - spektrometar alfa zračenja",
+    "Prilog 5 - Plastični scintilacioni brojač",
+    "Prilog 6 - Tečni scintilacioni brojač",
+    "Prilog 7 - Proporcionalni brojač"
+   ]
+  }
+ ]
+}

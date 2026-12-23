@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-recnim-informacionim-servisima",
+  "naziv": "Pravilnik o rečnim informacionim servisima",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama",
+      "clanovi": [
+        "180"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-07-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/38882b0e-54d7-4170-a2cd-b37a4af97fe3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/38882b0e-54d7-4170-a2cd-b37a4af97fe3?lawActId=416338",
+    "pis_guid": "38882b0e-54d7-4170-a2cd-b37a4af97fe3",
+    "pis_id": 416338,
+    "verzija_guid": "C1DF9932-EF91-46C3-AB64-49FB8CF7D6BB",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2015/63/1",
+    "glasnici_u_pis": [
+      "63/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "23bd728806688adf390ffeea03c80c99c8521a7d7a86f17dc1bfe6bbe6035398",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

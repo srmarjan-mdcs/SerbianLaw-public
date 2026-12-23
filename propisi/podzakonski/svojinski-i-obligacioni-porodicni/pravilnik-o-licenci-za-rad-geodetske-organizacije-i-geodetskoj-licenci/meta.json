@@ -1,0 +1,82 @@
+{
+  "id": "pravilnik-o-licenci-za-rad-geodetske-organizacije-i-geodetskoj-licenci",
+  "naziv": "Pravilnik o licenci za rad geodetske organizacije i geodetskoj licenci",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Republičkog geodetskog zavoda",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "181"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "1. Premer i katastar"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-05-18"
+    },
+    {
+      "broj": "2/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-01-09"
+    },
+    {
+      "broj": "69/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-08-18"
+    },
+    {
+      "broj": "21/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-03-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ae8019d9-2912-4d16-849a-fdb3edab2387",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ae8019d9-2912-4d16-849a-fdb3edab2387?lawActId=437012",
+    "pis_guid": "ae8019d9-2912-4d16-849a-fdb3edab2387",
+    "pis_id": 437012,
+    "verzija_guid": "03a2b89e-24d2-4389-a736-63b60656ea4e",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/33/6",
+    "glasnici_u_pis": [
+      "33/2010",
+      "2/2015",
+      "69/2023",
+      "21/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f7a9dc759035f865f592036686544f04608df9d6c77555ece47c0209ca344d71",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

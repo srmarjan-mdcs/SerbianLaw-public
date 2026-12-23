@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-uslovima-i-kriterijumima-za-dodelu-i-koriscenje-sredstava-za-finansiranje-izvo",
+  "naziv": "Pravilnik o uslovima i kriterijumima za dodelu i korišćenje sredstava za finansiranje izvođenja radova na zaštiti, korišćenju i uređenju poljoprivrednog zemljišta",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-poljoprivrednom-zemljistu",
+      "clanovi": [
+        "53a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "1. Zemljište"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "60/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1997-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "60/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/93499081-9aef-46c4-b8b2-38a43144c461",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/93499081-9aef-46c4-b8b2-38a43144c461?lawActId=418674",
+    "pis_guid": "93499081-9aef-46c4-b8b2-38a43144c461",
+    "pis_id": 418674,
+    "verzija_guid": "AC260C61-5CF6-488C-A14F-84FDA9F90089",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/1997/60/1",
+    "glasnici_u_pis": [
+      "60/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9dee7418b554d7870695fc4c6784314f11089b19302740a69497fe3b2ca75179",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

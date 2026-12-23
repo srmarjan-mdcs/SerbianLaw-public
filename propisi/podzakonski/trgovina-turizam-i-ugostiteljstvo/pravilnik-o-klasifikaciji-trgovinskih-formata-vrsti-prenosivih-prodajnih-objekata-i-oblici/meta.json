@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-klasifikaciji-trgovinskih-formata-vrsti-prenosivih-prodajnih-objekata-i-oblici",
+  "naziv": "Pravilnik o klasifikaciji trgovinskih formata, vrsti prenosivih prodajnih objekata i oblicima trgovine sa pokretnih sredstava i opreme",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar trgovine, turizma i telekomunikacija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-trgovini",
+      "clanovi": [
+        "14"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina, javne nabavke i zaštita potrošača"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "39/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-04-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "39/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a77577a6-712f-4fd9-8455-f7cc6292c862",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a77577a6-712f-4fd9-8455-f7cc6292c862?lawActId=432065",
+    "pis_guid": "a77577a6-712f-4fd9-8455-f7cc6292c862",
+    "pis_id": 432065,
+    "verzija_guid": "43CEF3B0-466B-46D4-8646-92A0C5D8C6AE",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2021/39/3",
+    "glasnici_u_pis": [
+      "39/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "01af8afb3d1cc7440aa6ae23ae942f3c93828715014b4545597b6a77b0f32833",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

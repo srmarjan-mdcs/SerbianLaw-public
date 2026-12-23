@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-uslovima-za-izradu-galenskih-lekova",
+  "naziv": "Pravilnik o uslovima za izradu galenskih lekova",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-lekovima-i-medicinskim-sredstvima",
+      "clanovi": [
+        "24"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-02-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8167ca93-85e8-4e95-9730-65af42fea1d5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8167ca93-85e8-4e95-9730-65af42fea1d5?lawActId=410361",
+    "pis_guid": "8167ca93-85e8-4e95-9730-65af42fea1d5",
+    "pis_id": 410361,
+    "verzija_guid": "3610B15B-91DA-4EDF-B751-3AA5A62E52B7",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2012/10/1",
+    "glasnici_u_pis": [
+      "10/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6ed38009841529b0a19a8c7917a5783d83e6c0f9cf70a35ce08ff7e70067c19d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "pravilnik-o-opstim-standardima-postignuca-za-predmet-srpski-kao-strani-jezik-za-kraj-prvog",
+  "naziv": "Pravilnik o Opštim standardima postignuća za predmet Srpski kao strani jezik za kraj prvog i drugog ciklusa obaveznog obrazovanja, opšteg srednjeg obrazovanja i osnovnog obrazovanja odraslih",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja",
+      "clanovi": [
+        "49"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "PROPISI IZ OBLASTI PROSVETE",
+    "I OSNOVI OBRAZOVANjA I VASPITANjA, UDžBENICI",
+    "1. Obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6a52343d-13a5-4490-9dd1-0bd732319fc7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6a52343d-13a5-4490-9dd1-0bd732319fc7?lawActId=428912",
+    "pis_guid": "6a52343d-13a5-4490-9dd1-0bd732319fc7",
+    "pis_id": 428912,
+    "verzija_guid": "630D93AF-640F-4C8A-AFE4-57F296FAB53C",
+    "eli": "/eli/rep/pg/ministarstva/pravilnik/2019/11/4",
+    "glasnici_u_pis": [
+      "11/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c0d049cda44df53fa07628097172d4bbbed8cd4f23ad59053470bb03196754a4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[11/2019].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

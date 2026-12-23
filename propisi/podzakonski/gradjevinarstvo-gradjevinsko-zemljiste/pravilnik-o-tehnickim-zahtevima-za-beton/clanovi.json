@@ -1,0 +1,1822 @@
+{
+ "akt": "pravilnik-o-tehnickim-zahtevima-za-beton",
+ "verzija": "78/2024",
+ "uvod": [
+  "Na osnovu člana 21. stav 1. i člana 30. stav 5. Zakona o građevinskim proizvodima („Službeni glasnik RS”, broj 83/18),",
+  "Ministar građevinarstva, saobraćaja i infrastrukture donosi",
+  "PRAVILNIK",
+  "o tehničkim zahtevima za beton",
+  "\"Službeni glasnik RS\", br. 48 od 9. juna 2023, 78 od 27. septembra 2024."
+ ],
+ "sluzbeni_glasnik": [
+  "48/2023",
+  "78/2024"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet pravilnika",
+   "deo": null,
+   "glava": "I. OPŠTE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se propisuju tehnički zahtevi za beton koji se ugrađuje u: betonske, armiranobetonske, prethodno napregnute i spregnute konstrukcije; zahtevi za: komponente za spravljanje betona, sastav betona, sveži i očvrsli beton; zahtevi za beton izložen agresivnom dejstvu sredine; zahtevi za označavanje, isporuku, transport, preuzimanje, način sprovođenja ocenjivanja i verifikacije stalnosti performansi betona; deklaracija o performansama i znak usaglašenosti i zahtevi za imenovanje sertifikacionog tela za fabričku kontrolu proizvodnje betona.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Primena",
+   "deo": null,
+   "glava": "I. OPŠTE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik primenjuje se na beton koji se ugrađuje u nove konstrukcije ili upotrebljava pri sanaciji i rekonstrukciji postojećih konstrukcija.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-2/st-1"
+    },
+    {
+     "tekst": "Beton iz stava 1. ovog člana je:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-2/st-2"
+    },
+    {
+     "tekst": "– beton normalne težine, teški beton i laki beton;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-2/st-3"
+    },
+    {
+     "tekst": "– beton spravljen na mestu ugradnje, isporučeni beton ili beton proizveden u postrojenju za izradu prefabrikovanih betonskih proizvoda i elemenata;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-2/st-4"
+    },
+    {
+     "tekst": "– beton koji je zbijen ili samougrađujući, tako da ne sadrži značajnu količinu zaostalog vazduha, osim uvučenog vazduha.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-2/st-5"
+    },
+    {
+     "tekst": "Ovaj pravilnik se ne primenjuju na: ćelijasti beton, penobeton, beton zapreminske mase manje od 800 kg/m3 i vatrostalni beton.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-2/st-6"
+    },
+    {
+     "tekst": "Odredbe ovog pravilnika se ne primenjuju na beton koji se ugrađuje u betonsku konstrukciju koja je:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-2/st-7"
+    },
+    {
+     "tekst": "– pri uobičajenim uslovima upotrebe objekta izložena temperaturi višoj od 100 °C,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-2/st-8"
+    },
+    {
+     "tekst": "– armirana krutom čeličnom armaturom.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-2/st-9"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Pojmovi, simboli i skraćenice",
+   "deo": null,
+   "glava": "I. OPŠTE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini pojmovi, simboli i skraćenice korišćeni u ovom pravilniku imaju značenje utvrđeno propisima kojima se uređuje oblast izgradnje, propisima kojima se uređuje oblast građevinskih proizvoda i standardima SRPS EN 206:2021 i SRPS U.M1.206:2023.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Specifikacija betona",
+   "deo": null,
+   "glava": "I. OPŠTE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Beton se prema specifikaciji betona proizvodi kao:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-4/st-1/t-1",
+       "tekst": "1) Beton projektovanih svojstava, za koji su zahtevane karakteristike definisane u skladu sa standardima SRPS EN 206:2021, tačka 6.2 i SRPS U.M1.206:2023, tačka 4.2.2."
+      },
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-4/st-1/t-2",
+       "tekst": "2) Beton propisanog sastava, za koji su sastav betona i komponente od kojih se spravlja definisani u skladu sa standardima SRPS EN 206:2021, tačka 6.3 i SRPS U.M1.206 2023, tačka 4.2.3."
+      },
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-4/st-1/t-3",
+       "tekst": "3) Standardizovani beton propisanog sastava, čiji je sastav definisan u standardu SRPS U.M1.206:2023, tačka 4.2.4, a u skladu sa zahtevima utvrđenim u standardu SRPS EN 206:2021, tačka 6.4."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-4/st-1"
+    },
+    {
+     "tekst": "Beton iz stava 1. tačka 3) ovog člana, proizvodi se do klase čvrstoće C16/20.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-4/st-2"
+    },
+    {
+     "tekst": "Specifikaciju betona kao skup dokumentovanih tehničkih zahteva za beton u vidu performansi ili sastava betona utvrđuje specifikator.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-4/st-3"
+    },
+    {
+     "tekst": "Specifikator može biti projektant, izvođač ili proizvođač betona.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-4/st-4"
+    },
+    {
+     "tekst": "Proizvođačem betona, u smislu ovog pravilnika, smatra se privredni subjekt koji proizvodi beton:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-4/st-5/t-1",
+       "tekst": "1) van gradilišta za isporuku u svežem stanju korisnicima,"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-4/st-5/t-2",
+       "tekst": "2) na gradilištu, za isporuku u svežem stanju korisniku,"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-4/st-5/t-3",
+       "tekst": "3) van gradilišta za svoje potrebe i"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-4/st-5/t-4",
+       "tekst": "4) na gradilištu za svoje potrebe."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-4/st-5"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Opšti zahtevi za komponente betona",
+   "deo": null,
+   "glava": "II. ZAHTEVI ZA KOMPONENTE I SASTAV BETONA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za spravljanje betona čija je upotreba utvrđena ovim pravilnikom, koriste se sledeći komponente:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-5/st-1/t-1",
+       "tekst": "1) Cement opšte namene i cement za specijalnu namenu, usaglašen sa odgovarajućom srpskom tehničkom specifikacijom ili tehničkim propisom;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-5/st-1/t-2",
+       "tekst": "2) Cement veoma niske toplote hidratacije usaglašen sa standardom SRPS EN 14216:2016 i supersulfatni cement usaglašen sa standardom SRPS EN 15743:2016;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-5/st-1/t-3",
+       "tekst": "3) Agregati za beton usaglašeni sa odgovarajućom srpskom tehničkom specifikacijom ili tehničkim propisom;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-5/st-1/t-4",
+       "tekst": "4) Voda za spravljanje betona usaglašena sa zahtevima utvrđenim standardom SRPS EN 1008:2010;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-5/st-1/t-5",
+       "tekst": "5) Hemijski dodaci za beton usaglašeni sa odgovarajućom srpskom tehničkom specifikacijom ili tehničkim propisom;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-5/st-1/t-6",
+       "tekst": "6) Mineralni dodaci (uključujući mineralne praškaste punioce i pigmente) i to:"
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-5/st-1"
+    },
+    {
+     "tekst": "(6.1) Agregati za beton koji ispunjavaju zahteve za praškaste punioce utvrđene standardom SRPS EN 12620:2010 ili SRPS EN 13055-1:2007 ili SRPS EN 13055-2:2009;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-5/st-2"
+    },
+    {
+     "tekst": "(6.2) Pigmenti za bojenje građevinskih materijala na bazi cementa i/ili kreča usaglašeni sa standardom SRPS EN 12878:2014; pigmenti za armirani beton moraju da ispunjavaju dodatne zahteve za pigmente kategorije B, utvrđene standardom SRPS EN 12878:2014;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-5/st-3"
+    },
+    {
+     "tekst": "(6.3) Leteći pepeo za beton usaglašen sa standardom SRPS EN 450-1:2014;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-5/st-4"
+    },
+    {
+     "tekst": "(6.4) Silikatna prašina za beton usaglašena sa standardom SRPS EN 13263-1:2010;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-5/st-5"
+    },
+    {
+     "tekst": "(6.5) Mlevena granulisana zgura iz visokih peći za upotrebu u betonu usaglašena sa standardom SRPS EN 15167-1:2010.",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-5/st-6/t-1",
+       "tekst": "7) Vlakna i to: čelična vlakna usaglašena sa standardom SRPS EN 14889-1:2010 i polimerna vlakna usaglašena sa standardom SRPS EN 14889-2:2010."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-5/st-6"
+    },
+    {
+     "tekst": "Usaglašenost proizvoda iz stava 1. tač. 1) do 7) ovog člana potvrđuje se odgovarajućim dokumentom o sprovedenom ocenjivanju i verifikaciji stalnosti performansi građevinskog proizvoda u skladu sa propisom kojim je uređena oblast građevinskih proizvoda.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-5/st-7"
+    },
+    {
+     "tekst": "Kada su zahtevi za komponente za spravljanje betona utvrđeni srpskim dokumentom za ocenjivanje, usaglašenost komponente betona se potvrđuje odgovarajućom srpskom tehničkom ocenom i odgovarajućim dokumentom o sprovedenom ocenjivanju i verifikaciji stalnosti performansi građevinskog proizvoda izdatim u skladu sa propisom kojim je uređena oblast građevinskih proizvoda.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-5/st-8"
+    },
+    {
+     "tekst": "Komponente betona iz stava 1. tač. 1)–7) ovog člana ne smeju da sadrže supstance koje mogu da budu štetne za trajnost betona ili da prouzrokuju koroziju armature, kako je utvrđeno u članu 7. stav 2. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-5/st-9"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Dodatni zahtevi za komponente betona",
+   "deo": null,
+   "glava": "II. ZAHTEVI ZA KOMPONENTE I SASTAV BETONA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Voda za spravljanje betona mora pored opštih zahteva utvrđenih članom 5. ovog pravilnika da ispunjava i dodatne zahteve utvrđene standardom SRPS U.M1.206:2023, tačka 4.1.2.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-6/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Zahtevi za sastav betona",
+   "deo": null,
+   "glava": "II. ZAHTEVI ZA KOMPONENTE I SASTAV BETONA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtevi za sastav betona utvrđeni su standardom SRPS EN 206:2021, tačkama od 5.2.1 do 5.2.7 i standardom SRPS U.M1.206:2023, tačka 4.2.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-7/st-1"
+    },
+    {
+     "tekst": "Sadržaj hlorida u betonu, izražen kao procenat hloridnih jona u odnosu na masu cementa, mora da zadovolji vrednost koje su za odgovarajuću klasu sadržaja hlorida date u standardu SRPS EN 206:2021, tačka 5.2.8.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Klase izloženosti koje se odnose na dejstva sredine",
+   "deo": null,
+   "glava": "III. TEHNIČKI ZAHTEVI ZA BETON IZLOŽEN AGRESIVNOM DEJSTVU SREDINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uslovi sredine na mestu upotrebe betona iskazuju se klasom izloženosti skladu sa standardima SRPS EN 206:2021, tačka 4.1 i SRPS U.M1.206:2023 tačka 5.1.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-1"
+    },
+    {
+     "tekst": "Beton može biti izložen dejstvu sredine koje se iskazuje kao kombinacija dve ili više klasa izloženosti.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-2"
+    },
+    {
+     "tekst": "Bitne karakteristike betona u zavisnosti od izloženosti dejstvu sredina različitih klasa i stepena, utvrđenih u skladu sa stavom 1. ovog člana, odgovarajuće metode ispitivanja i zahtevane klase otpornosti betona, utvrđene su u Tabeli 1 ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-3"
+    },
+    {
+     "tekst": "Za beton izložen dejstvu sredine koje se iskazuje kao kombinacija dve ili više klasa izloženosti, obim ispitivanja obuhvata ispitivanja svih bitnih karakteristika utvrđenih u Tabeli 1 tako da je ponaosob obuhvaćena svaka klasa izloženosti koja je definisana u kombinaciji klasa izloženosti.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-4"
+    },
+    {
+     "tekst": "Kriterijumi za utvrđivanje otpornosti betona na agresivno dejstvo sredine, definisani su standardom SRPS U.M1.206:2023, tačka 5.3 i čl. od 9. do 13. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-5"
+    },
+    {
+     "tekst": "Tabela 1 – Bitne karakteristike betona izloženog agresivnom dejstvu sredine sa odgovarajućim metodama ispitivanja i zahtevanim klasama otpornosti",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-6"
+    },
+    {
+     "tekst": "Klasa1), 3)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-7"
+    },
+    {
+     "tekst": "Bitna karakteristika",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-8"
+    },
+    {
+     "tekst": "Vodo-nepropustljivost",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-9"
+    },
+    {
+     "tekst": "Otpornost na dejstvo mraza",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-10"
+    },
+    {
+     "tekst": "Otpornost na dejstvo mraza i soli za odmrzavanje",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-11"
+    },
+    {
+     "tekst": "Otpornost na prodiranje hlorida",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-12"
+    },
+    {
+     "tekst": "Otpornost na dejstvo hlorida i sulfata",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-13"
+    },
+    {
+     "tekst": "Habanje",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-14"
+    },
+    {
+     "tekst": "SRPS EN",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-15"
+    },
+    {
+     "tekst": "12390-8:2019",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-16"
+    },
+    {
+     "tekst": "SRPS U.M1.206:2023,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-17"
+    },
+    {
+     "tekst": "Prilog D7)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-18"
+    },
+    {
+     "tekst": "SRPS CEN/TS 12390-9:2017, tačka 5.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-19"
+    },
+    {
+     "tekst": "SRPS EN",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-20"
+    },
+    {
+     "tekst": "12390-18:2021",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-21"
+    },
+    {
+     "tekst": "SRPS CEN/TR 15697:2014, tačka 2.2.1 (metoda po Koch Steinegger-u",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-22"
+    },
+    {
+     "tekst": "SRPS EN 14157:2017",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-23"
+    },
+    {
+     "tekst": "metoda B",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-24"
+    },
+    {
+     "tekst": "(po Bohmeu)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-25"
+    },
+    {
+     "tekst": "X0",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-26"
+    },
+    {
+     "tekst": "XC16)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-27"
+    },
+    {
+     "tekst": "XC26)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-28"
+    },
+    {
+     "tekst": "XC36)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-29"
+    },
+    {
+     "tekst": "XC46)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-30"
+    },
+    {
+     "tekst": "XD1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-31"
+    },
+    {
+     "tekst": "CL-1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-32"
+    },
+    {
+     "tekst": "XD2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-33"
+    },
+    {
+     "tekst": "CL-2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-34"
+    },
+    {
+     "tekst": "XD3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-35"
+    },
+    {
+     "tekst": "CL-3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-36"
+    },
+    {
+     "tekst": "XF1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-37"
+    },
+    {
+     "tekst": "M-1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-38"
+    },
+    {
+     "tekst": "XF2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-39"
+    },
+    {
+     "tekst": "MS-1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-40"
+    },
+    {
+     "tekst": "XF3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-41"
+    },
+    {
+     "tekst": "M-2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-42"
+    },
+    {
+     "tekst": "XF4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-43"
+    },
+    {
+     "tekst": "MS-2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-44"
+    },
+    {
+     "tekst": "XA12)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-45"
+    },
+    {
+     "tekst": "V-1 4)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-46"
+    },
+    {
+     "tekst": "+ 5)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-47"
+    },
+    {
+     "tekst": "XA22)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-48"
+    },
+    {
+     "tekst": "V-2 4)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-49"
+    },
+    {
+     "tekst": "+ 5)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-50"
+    },
+    {
+     "tekst": "XA32)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-51"
+    },
+    {
+     "tekst": "V-3 4)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-52"
+    },
+    {
+     "tekst": "+ 5)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-53"
+    },
+    {
+     "tekst": "XM1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-54"
+    },
+    {
+     "tekst": "H-1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-55"
+    },
+    {
+     "tekst": "XM2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-56"
+    },
+    {
+     "tekst": "H-2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-57"
+    },
+    {
+     "tekst": "XM3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-58"
+    },
+    {
+     "tekst": "H-3",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-59/t-1",
+       "tekst": "1) Oznaka klase i stepena izloženosti;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-59/t-2",
+       "tekst": "2) Poreklo agresivnog dejstva koje je obuhvaćeno klasom izloženosti HA; isključivo se odnosi na hemijske uticaje iz zemljišta i podzemnih voda, čije su hemijske karakteristike (vrsta i granične vrednosti parametara) utvrđene standardom SRPS EN 206:2021, Tabela 2;"
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-59"
+    },
+    {
+     "tekst": "Ako su granične vrednosti za klasu XA3 prekoračene ili ako su prisutne druge agresivne hemikalije (podzemna voda ili zemljište su hemijski zagađeni) ili postoji kombinacija vode velike brzine i hemikalija (supstanci) iz standarda SRPS EN 206:2021, Tabela 2, važe zahtevi i način potvrđivanja upotrebljivosti betona kako je definisano projektom konstrukcije u okviru programa kontrole i osiguranja kvaliteta;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-60/t-1",
+       "tekst": "3) Informativni primeri elemenata različitih tipova betonskih konstrukcija izloženih agresivnom dejstvu sredine različitih klasa i stepena dati su u Prilogu I – Informativni primeri elemenata različitih tipova betonskih konstrukcija izloženih uticajima agresivnog dejstva sredine različitih klasa i stepena ovog pravilnika, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-60/t-2",
+       "tekst": "4) Metoda ispitivanja otpornosti betona na prodor vode pod pritiskom, utvrđena standardom SRPS EN 12390-8:2019, primenjuje se u cilju potvrđivanja otpornosti betona na hemijsku agresiju (svi stepeni klase XA);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-60/t-3",
+       "tekst": "5) Metoda po Koch Steinegger-u iz standarda SRPS CEN/TR 15697:2014, tačka 2.2.1 se može koristiti kao dodatna metoda ispitivanja kojom se mogu, ukoliko za to postoji potreba, utvrditi otpornosti na sulfate ili hloride;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-60/t-4",
+       "tekst": "6) Za klase izloženosti XC ne propisuju se klase otpornosti. Otpornost betona na karbonatizaciju obezbeđuje se poštovanjem uslova za sastav i karakteristike betona datih u standardu SRPS U.M1.206:2023;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-60/t-5",
+       "tekst": "7) Prilog D – Ispitivanje otpornosti betona na dejstvo mraza destruktivnim ispitivanjem."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8/st-60"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Zahtevi za beton izložen agresivnom dejstvu sredine klase izloženosti XC",
+   "deo": null,
+   "glava": "III. TEHNIČKI ZAHTEVI ZA BETON IZLOŽEN AGRESIVNOM DEJSTVU SREDINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Beton izložen dejstvu sredine klase izloženosti XC, koji sadrži armaturu ili drugi ugrađeni metal, mora da bude otporan na karbonatizaciju.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-9/st-1"
+    },
+    {
+     "tekst": "Beton je otporan na karbonatizaciju ako ispunjava zahteve za sastav i karakteristike betona iz standarda SRPS U.M1.206:2023, Tabela V.1, Prilog V – Granične vrednosti parametara za sastav svežeg betona po klasama izloženosti, i ako je određena najmanja debljina zaštitnog sloja u skladu sa propisima kojima se uređuju tehnička karakteristike građevinskih konstrukcija.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-9/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Zahtevi za beton izložen agresivnom dejstvu sredine klase izloženosti XD",
+   "deo": null,
+   "glava": "III. TEHNIČKI ZAHTEVI ZA BETON IZLOŽEN AGRESIVNOM DEJSTVU SREDINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Beton izložen dejstvu sredine klase izloženosti XD, koji sadrži armaturu ili drugi ugrađeni metal, mora da bude otporan na prodiranje hlorida.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-10/st-1"
+    },
+    {
+     "tekst": "Otpornost na prodiranje hlorida se ispituje metodom utvrđenom standardom SRPS EN12390-18:2021.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-10/st-2"
+    },
+    {
+     "tekst": "Beton izložen agresivnom dejstvu sredine klase izloženosti XD, stepena XD1, XD2 ili XD3, mora da ima klasu otpornosti na prodiranje hlorida CL-1, CL-2 ili CL-3, sukcesivno, utvrđenu u skladu standardom SRPS U.M1.206:2023, tačka 5.3.2.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-10/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Zahtevi za beton izložen agresivnom dejstvu sredine klase izloženosti XF",
+   "deo": null,
+   "glava": "III. TEHNIČKI ZAHTEVI ZA BETON IZLOŽEN AGRESIVNOM DEJSTVU SREDINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Beton izložen agresivnom dejstvu sredine klasa izloženosti HF, stepena XF1 ili XF3 mora da bude otporan na dejstvo mraza, a stepena XF2 ili XF4 mora da bude otporan na dejstvo mraza i soli za odmrzavanje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-11/st-1"
+    },
+    {
+     "tekst": "Za beton izložen agresivnom dejstvu sredine stepena izloženosti XF1 i XF3, otpornost betona na dejstvo mraza ispituje se prema metodi utvrđenoj u standardu SRPS U.M1.206:2023, Prilog D – Ispitivanje otpornosti betona na dejstvo mraza destruktivnim ispitivanjem.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-11/st-2"
+    },
+    {
+     "tekst": "Beton izložen agresivnom dejstvu sredine stepena izloženosti XF1 mora da ima klasu otpornosti na zamrzavanje/odmrzavanje M-1, utvrđenu u skladu sa standardom SRPS U.M1.206:2023, tačka 5.3.3.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-11/st-3"
+    },
+    {
+     "tekst": "Beton izložen agresivnom dejstvu sredine stepena izloženosti XF3 mora da ima klasu otpornosti na zamrzavanje/odmrzavanje M-2, utvrđenu u skladu sa standardom SRPS U.M1.206:2023, tačka 5.3.3.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-11/st-4"
+    },
+    {
+     "tekst": "Za beton izložen agresivnom dejstvu sredine stepena izloženosti XF2 i XF4, otpornost betona na zamrzavanje i odmrzavanje u prisustvu soli za odmrzavanje, ispituje se prema metodi utvrđenoj u standardu SRPS CEN/TS 12390-9:2017, tačka 5. („Slab test”).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-11/st-5"
+    },
+    {
+     "tekst": "Beton izložen agresivnom dejstvu sredine stepena izloženosti XF2 mora da ima klasu otpornosti betona na zamrzavanje i odmrzavanje uz prisustvo soli MS-1, utvrđenu u skladu sa standardom SRPS U.M1.206:2023, tačka 5.3.4.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-11/st-6"
+    },
+    {
+     "tekst": "Beton izložen agresivnom dejstvu sredine stepena izloženosti XF4 mora da ima klasu otpornosti betona na zamrzavanje i odmrzavanje uz prisustvo soli MS-2, utvrđenu u u skladu sa standardom SRPS U.M1.206:2023, tačka 5.3.4.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-11/st-7"
+    },
+    {
+     "tekst": "Beton izložen agresivnom dejstvu sredine stepena izloženosti XF1, XF2, XF3 i XF4, po potrebi može da bude aeriran. U tom slučaju količina uvučenog vazduha, određena prema standardu SRPS EN 12350-7:2019 i SRPS EN 12350-7:2019/AC:2022, mora da zadovolji zahteve standarda SRPS U.M1.206:2023, tačka 5.2.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-11/st-8"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Zahtevi za beton izložen agresivnom dejstvu sredine klase izloženosti XA",
+   "deo": null,
+   "glava": "III. TEHNIČKI ZAHTEVI ZA BETON IZLOŽEN AGRESIVNOM DEJSTVU SREDINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Beton izložen agresivnom dejstvu sredine klase izloženosti HA mora da bude otporan na dejstvo agresivnih hemikalija.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-12/st-1"
+    },
+    {
+     "tekst": "Otpornost betona na dejstvo agresivnih hemikalija utvrđuje se ispitivanjem prodiranja vode pod pritiskom prema metodi utvrđenoj u standardu SRPS EN 12390-8:2019.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-12/st-2"
+    },
+    {
+     "tekst": "Beton izložen dejstvu sredine stepena izloženosti HA1 mora da ima klasu vodonepropustljivosti V-1, beton izložen dejstvu sredine stepena izloženosti HA2 mora da ima klasu vodonepropustljivosti V-2, a beton izložen dejstvu sredine stepena izloženosti HA3 mora da ima klasu vodonepropustljivosti V-3, utvrđenu standardom SRPS U.M1.206:2023, tačka 5.3.5.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-12/st-3"
+    },
+    {
+     "tekst": "U slučaju potrebe, kao dodatna metoda za ispitivanje otpornosti betona na dejstvo sulfata ili hlorida može da se koristi metoda po Koch Steinegger-u utvrđena u standardu SRPS CEN/TR 15697:2014, tačka 2.2.1.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-12/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Zahtevi za beton izložen agresivnom dejstvu sredine klase izloženosti HM",
+   "deo": null,
+   "glava": "III. TEHNIČKI ZAHTEVI ZA BETON IZLOŽEN AGRESIVNOM DEJSTVU SREDINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Beton izložen agresivnom dejstvu sredine klase izloženosti HM, mora da bude otporan na habanje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-13/st-1"
+    },
+    {
+     "tekst": "Otpornost betona na habanje ispituje se primenom metode B (po Bohmeu) utvrđene u standardu SRPS EN 14157:2017.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-13/st-2"
+    },
+    {
+     "tekst": "Beton izložen agresivnom dejstvu sredine stepena izloženosti HM1 mora da ima klasu otpornosti na habanje H-1, beton izložen dejstvu sredine stpepena izloženosti HM2 mora da ima klasu otpornosti na habanje H-2, a beton izložen dejstvu sredine stepena izloženosti HM3 mora da ima klasu otpornosti na habanje H-3, utvrđenu u skladu sa standardom SRPS U.M1.206:2023, tačka 5.3.6.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-13/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Učestalost ispitivanja bitnih karakteristika očvrslog betona izloženog agresivnom dejstvu sredine",
+   "deo": null,
+   "glava": "III. TEHNIČKI ZAHTEVI ZA BETON IZLOŽEN AGRESIVNOM DEJSTVU SREDINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ispitivanja bitnih karakteristika očvrslog betona izloženog agresivnom dejstvu sredine iz čl. od 9. do 13. ovog pravilnika, sprovode se u okviru:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-14/st-1"
+    },
+    {
+     "tekst": "– ocenjivanja performansi na osnovu rezultata ispitivanja betona (uključujući uzimanje uzoraka) betona, od strane proizvođača betona ili specifikatora, u skladu sa standardima SRPS EN 206:2021, Prilog A – Početno ispitivanje, i SRPS U.M1.206:2023, tačka 6.1.1;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-14/st-2"
+    },
+    {
+     "tekst": "– daljeg ispitivanje uzoraka betona iz proizvodnog pogona, u okviru fabričke kontrole proizvodnje, od strane proizvođača betona, u skladu sa standardima SRPS EN 206:2021, Tabela 29 i SRPS U.M1.206:2023, tač. 6.1.2, sa učestalošću utvrđenom ovim pravilnikom;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-14/st-3"
+    },
+    {
+     "tekst": "– kontrolnog ispitivanja uzoraka uzetih u proizvodnom pogonu od strane predstavnika imenovanog sertifikacionog tela za fabričku kontrolu proizvodnje, u skladu sa zahtevima utvrđenim standardom SRPS U.M1.206:2023, tačka 6.2.3;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-14/st-4"
+    },
+    {
+     "tekst": "– identifikacionog ispitivanja, od strane izvođača, u skladu sa standardom SRPS EN 206:2021, Prilog V – Identifikaciono ispitivanje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-14/st-5"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Granične vrednosti za sastav betona",
+   "deo": null,
+   "glava": "III. TEHNIČKI ZAHTEVI ZA BETON IZLOŽEN AGRESIVNOM DEJSTVU SREDINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Postupak za utvrđivanje otpornosti na dejstva sredine, u pogledu uspostavljenih parametara i graničnih vrednosti sastava betona mora biti usaglašen sa zahtevima utvrđenim standardima SRPS EN 206:2021, tačka 5.3.2 i SRPS U.M1.206:2023, tačka 5.2 i odredbama ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-15/st-1"
+    },
+    {
+     "tekst": "Preporučene granične vrednosti parametara za sastav svežeg betona po klasama izloženosti, izražene kao maksimalni vodocementni faktor, (w/c)max, minimalna količina cementa klase 42,5 i najniža klasa čvrstoće pri pritisku, koji se zbija na tradicionalan način, utvrđene su standardu SRPS U.M1.206:2023, Prilog V – Granične vrednosti parametara za sastav svežeg betona po klasama izloženosti.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-15/st-2"
+    },
+    {
+     "tekst": "Granične vrednosti parametara za sastav svežeg betona koji je izložen dejstvu sredine koje se iskazuje kao kombinacija dve ili više klasa izloženosti, moraju da zadovolje zahteve utvrđene za onu pojedinačnu klasu izloženosti koja ima najstrožije utvrđene granične vrednosti parametara, utvrđene u standardu SRPS U.M1.206:2023, Prilog V – Granične vrednosti parametara za sastav svežeg betona po klasama izloženosti.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-15/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Bitne karakteristike svežeg betona",
+   "deo": null,
+   "glava": "IV. TEHNIČKI ZAHTEVI ZA SVEŽ I OČVRSLI BETON",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Bitne karakteristike svežeg betona: konzistencija, viskozitet, sposobnost prolaska kroz prepreke i otpornost na segregaciju, ispituju se u skladu sa metodama utvrđenim u standardu SRPS EN 206:2021, tačka 5.4.1.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-16/st-1"
+    },
+    {
+     "tekst": "Svež beton ispunjava zahteve utvrđene ovim pravilnikom ako rezultati ispitivanja bitnih karakteristika svežeg betona iz stava 1. ovog člana ispunjavaju kriterijume za klase, utvrđene u standardu SRPS EN 206:2021, tačka 4.2.1 ili 4.2.2, i kriterijume za zadate vrednosti utvrđene u standardu SRPS EN 206:2021, Tabela 23.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-16/st-2"
+    },
+    {
+     "tekst": "Pored zahteva utvrđenih stavom 2. ovog člana, temperatura svežeg betona u vreme isporuke na mesto ugradnje ne sme da bude:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-16/st-3"
+    },
+    {
+     "tekst": "– niža od +5 0C ako je temperatura vazduha iznad -3 0C,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-16/st-4"
+    },
+    {
+     "tekst": "– niža od +10 0C ako je temperatura vazduha ispod -3 0C,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-16/st-5"
+    },
+    {
+     "tekst": "– viša od +32 0C.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-16/st-6"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. TEHNIČKI ZAHTEVI ZA SVEŽ I OČVRSLI BETON",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Bitna karakteristika: sadržaj vazduha u svežem betonu ispituje se primenom metode utvrđene u standardu SRPS EN 206:2021, tačka 5.4.3.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-17/st-1"
+    },
+    {
+     "tekst": "Svež beton ispunjava zahteve utvrđene ovim pravilnikom ako rezultati ispitivanja sadržaja vazduha u svežem betonu ispunjavaju odgovarajuće kriterijume date u standardu SRPS EN 206:2021, Tabela 21.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-17/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. TEHNIČKI ZAHTEVI ZA SVEŽ I OČVRSLI BETON",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Bitna karakteristika: količina cementa i vodocementni faktor svežeg betona moraju da budu određeni u skladu sa standardom SRPS EN 206:2021, tačka 5.4.2.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-18/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. TEHNIČKI ZAHTEVI ZA SVEŽ I OČVRSLI BETON",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Bitna karakteristika: sadaržaj vlakana u svežem betonu određuje se u skladu sa standardom SRPS EN 206:2021, tačka 5.4.4.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-19/st-1"
+    },
+    {
+     "tekst": "Svež beton ispunjava zahteve utvrđene ovim pravilnikom ako rezultati ispitivanja sadržaja vlakana ispunjavaju tolerancije utvrđene u standardu SRPS EN 206:2021, Tabela 22.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-19/st-2"
+    },
+    {
+     "tekst": "U slučaju kada se vlakna dodaju u automešalicu, ispitivanje homogenosti distribucije vlakana u svežem betonu sprovodi se u skladu sa standardom SRPS EN 206:2021, Tabela 21.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-19/st-3"
+    },
+    {
+     "tekst": "Smatra se da svež beton ispunjava zahtev za homogenost distribucije vlakana ako rezultati ispitivanja ispunjavaju odgovarajuće tolerancije date u standardu SRPS EN 206:2021, Tabela V.2, Prilog V.5 – Kriterijum identifikacije za količinu vlakana i homogenost svežeg betona.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-19/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": "Bitne karakteristike očvrslog betona",
+   "deo": null,
+   "glava": "IV. TEHNIČKI ZAHTEVI ZA SVEŽ I OČVRSLI BETON",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Bitna karakteristika: čvrstoća pri pritisku očvrslog betona ispituje se na uzorcima betona uzetim u skladu sa standardom SRPS EN 12350-1:2019, izrađenim i negovanim u skladu sa standardom SRPS EN 12390-2:2019, primenom metode utvrđene standardom SRPS EN 12390-3:2019 u skladu sa zahtevima iz standarda SRPS EN 206:2021, tačka 5.5.1.2.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-20/st-1"
+    },
+    {
+     "tekst": "Minimalna učestalost uzorkovanja i ispitivanja betona normalne težine i teškog betona određuje se tako da obezbedi najveći broj uzoraka i to:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-20/st-2"
+    },
+    {
+     "tekst": "‒ u početnoj proizvodnji, dok se ne dobije najmanje 35 rezultata ispitivanja: tri uzorka za prvih 50 m3 proizvodnje betona i nakon toga: ili jedan uzorak na 200 m3 proizvodnje betona ili jedan uzorak na tri proizvodna dana;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-20/st-3"
+    },
+    {
+     "tekst": "‒ u kontinuiranoj proizvodnji, kada je na raspolaganju najmanje 35 rezultata ispitivanja:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-20/st-4"
+    },
+    {
+     "tekst": "‒ jedan uzorak na 400 m3 proizvodnje betona ili",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-20/st-5"
+    },
+    {
+     "tekst": "‒ jedan uzorak na 5 proizvodnih dana ili",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-20/st-6"
+    },
+    {
+     "tekst": "‒ jedan uzorak u kalendarskoj nedelji ako ima više od 5 proizvodnih dana u 7 uzastopnih kalendarskih dana ili",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-20/st-7"
+    },
+    {
+     "tekst": "‒ jedan uzorak na mesec dana.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-20/st-8"
+    },
+    {
+     "tekst": "Ocenjivanje rezultata ispitivanja čvrstoće pri pritisku betona iz stava 2. ovog člana sprovodi se u skladu sa standardom SRPS EN 206:2021, tačka 8.2.1.3.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-20/st-9"
+    },
+    {
+     "tekst": "Minimalna učestalost uzorkovanja i ispitivanja betona visoke čvrstoće odnosno betona klase čvrstoće pri pritisku C55/67 ili više i lakog betona je:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-20/st-10"
+    },
+    {
+     "tekst": "‒ u početnoj proizvodnji, dok se ne dobije najmanje 35 rezultata ispitivanja: tri uzorka za prvih 50 m3 proizvodnje betona i nakon toga: jedan uzorak na 100 m3 ili 1 uzorak na dan;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-20/st-11"
+    },
+    {
+     "tekst": "‒ u kontinuiranoj proizvodnji: 1 na 200 m3 ili dva uzorka na proizvodnu nedelju.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-20/st-12"
+    },
+    {
+     "tekst": "Ocenjivanje rezultata ispitivanja čvrstoće pri pritisku betona iz stava 4. ovog člana sprovodi se u skladu sa standardom SRPS EN 206:2021, tačka 8.2.1.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-20/st-13"
+    },
+    {
+     "tekst": "Kriterijumi za ocenjivanje rezultata ispitivanja čvrstoće pri pritisku za beton iz stava 4. ovog člana su:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-20/st-14"
+    },
+    {
+     "tekst": "‒ za početnu proizvodnju:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-20/st-15"
+    },
+    {
+     "tekst": "‒ kriterijum 1: ƒcm ≥ ƒck + 5,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-20/st-16"
+    },
+    {
+     "tekst": "‒ kriterijum 2: ƒct ≥ ƒck ‒ 5;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-20/st-17"
+    },
+    {
+     "tekst": "‒ za kontinuiranu proizvodnju:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-20/st-18"
+    },
+    {
+     "tekst": "‒ kriterijum 1: ƒcm ≥ ƒck + 1,48σ i σ ≥ 5,0 N/mm2,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-20/st-19"
+    },
+    {
+     "tekst": "– kriterijum 2: ƒci ≥ 0,9 ƒck.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-20/st-20"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. TEHNIČKI ZAHTEVI ZA SVEŽ I OČVRSLI BETON",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Bitna karakteristika: čvrstoća pri zatezanju putem cepanja očvrslog betona ispituje se primenom metode utvrđene standardom SRPS EN 12390-6:2012 i zahteva utvrđenih u standardu SRPS EN 206:2021, tačka 5.5.1.3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-21/st-1"
+    },
+    {
+     "tekst": "Ocenjivanje rezultata ispitivanja čvrstoće pri zatezanju putem cepanja očvrslog betona sprovodi se u skladu sa standardom SRPS EN 206:2021, tačka 8.2.2.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-21/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. TEHNIČKI ZAHTEVI ZA SVEŽ I OČVRSLI BETON",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Bitna karakteristika: čvrstoća pri savijanju očvrslog betona ispituje se primenom metode utvrđene standardom SRPS EN 12390-5:2019 i zahteva utvrđenih u standardu SRPS EN 206:2021, tačka 5.5.1.3.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-22/st-1"
+    },
+    {
+     "tekst": "Ocenjivanje rezultata ispitivanja čvrstoće pri savijanju očvrslog betona sprovodi se u skladu sa standardom SRPS EN 206:2021, tačka 8.2.2.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-22/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. TEHNIČKI ZAHTEVI ZA SVEŽ I OČVRSLI BETON",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Bitna karakteristika: zapreminska masa očvrslog betona ispituje se primenom metode utvrđene standardom SRPS EN 12390-7:2019 i SRPS EN 12390-7:2019/AC:2021 i zahteva utvrđenih u standardu SRPS EN 206:2021, tačka 5.5.2.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-23/st-1"
+    },
+    {
+     "tekst": "Ocenjivanje rezultata ispitivanja zapreminske mase očvrslog betona sprovodi se u skladu sa standardom SRPS EN 206:2021, tačka 8.2.3.3.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-23/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": "Učestalost ispitivanja bitnih karakteristika svežeg i očvrslog betona",
+   "deo": null,
+   "glava": "IV. TEHNIČKI ZAHTEVI ZA SVEŽ I OČVRSLI BETON",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ispitivanja bitnih karakteristika svežeg i očvrslog betona iz čl. od 16. do 23. ovog pravilnika, sprovode se u okviru:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-24/st-1"
+    },
+    {
+     "tekst": "– ocenjivanja performansi na osnovu rezultata ispitivanja betona (uključujući uzimanje uzoraka), od strane proizvođača betona ili specifikatora, u skladu sa utvrđenim u standardima SRPS EN 206:2021, Prilog A – Početno ispitivanje i SRPS U.M1.206:2023, tačka 6.1.1;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-24/st-2"
+    },
+    {
+     "tekst": "– daljeg ispitivanje uzoraka betona iz proizvodnog pogona, u okviru fabričke kontrole proizvodnje, od strane proizvođača betona, u skladu sa standardima SRPS EN 206:2021, Tabela 29 i SRPS U.M1.206:2023, tačka 6.1.2, sa učestalošću utvrđenom ovim pravilnikom;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-24/st-3"
+    },
+    {
+     "tekst": "– kontrolnog ispitivanja uzoraka uzetih u proizvodnom pogonu od strane predstavnika imenovanog sertifikacionog tela za fabričku kontrolu proizvodnje, u skladu sa zahtevima utvrđenim u standardu SRPS U.M1.206:2023, tačka 6.2.3;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-24/st-4"
+    },
+    {
+     "tekst": "– u okviru identifikacionog ispitivanja, od strane izvođača, u skladu sa standardom SRPS EN 206:2021, Prilog V – Identifikaciono ispitivanje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-24/st-5"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": "Označavanje betona",
+   "deo": null,
+   "glava": "V. OZNAČAVANJE, ISPORUKA, TRANSPORT I PREUZIMANJE BETONA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Proizvođač betona obezbeđuje da beton projektovanih svojstava bude označen u obimu i formatu utvrđenom u standardu SRPS EN 206:2021, tačka 11.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-25/st-1"
+    },
+    {
+     "tekst": "Proizvođač betona obezbeđuje da beton propisanog sastava bude označen u obimu utvrđenom u tački 6.3 standarda SRPS EN 206:2021 i formatu utvrđenom u tački 11. standarda SRPS EN 206:2021.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-25/st-2"
+    },
+    {
+     "tekst": "Proizvođač betona obezbeđuje da standardizovani beton propisanog sastava bude označen u skladu sa tačkom 4.2.4 standarda SRPS U.M1.206:2023 i formatu utvrđenom u tački 11. standarda SRPS EN 206:2021.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-25/st-3"
+    },
+    {
+     "tekst": "Pri označavanju betona u skladu sa st. 1. do 3. ovog člana, umesto pozivanja na standard SRPS EN 206:2021 navodi se naziv ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-25/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": "Isporuka betona",
+   "deo": null,
+   "glava": "V. OZNAČAVANJE, ISPORUKA, TRANSPORT I PREUZIMANJE BETONA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Proizvođač betona obezbeđuje da svaka isporuka betona bude praćena otpremnicom čija je sadržina utvrđena u standardu SRPS EN 206:2021, tačka 7.3.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-26/st-1"
+    },
+    {
+     "tekst": "Za beton projektovanih svojstava, proizvođač na zahtev korisnika, odnosno izvođača, dostavlja i informacije utvrđene u standardu SRPS EN 206:2021, tačka 7.2.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-26/st-2"
+    },
+    {
+     "tekst": "Beton koji se proizvodi na gradilištu, kada je gradilište veliko odnosno kada postoji više vrsta betona ili kada lice koje proizvodi beton nije istovremeno i lice koje je odgovorno za ugradnju betona, mora biti praćen otpremnicom iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-26/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. OZNAČAVANJE, ISPORUKA, TRANSPORT I PREUZIMANJE BETONA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podešavanje mešavine nakon procesa glavnog mešanja pre isporuke betona vrši se u skladu sa standardom SRPS EN 206:2021, tačka 7.5.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-27/st-1"
+    },
+    {
+     "tekst": "Superplastifikator koji se dodaje betonu na gradilištu mora biti kompatibilan sa dodacima koji su već u betonu i mora ga odobriti proizvođač betona.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-27/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": "Transport betona",
+   "deo": null,
+   "glava": "V. OZNAČAVANJE, ISPORUKA, TRANSPORT I PREUZIMANJE BETONA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svež beton mora da se transportuje u automatskim mešalicama ili vozilima sa agitovanjem betona. Neposredno pre ugradnje mora se snažno promešati još jednom. Tradicionalnim kamionima može da se transportuje samo beton čvrste konzistencije (S1, V0, C0, F1).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-28/st-1"
+    },
+    {
+     "tekst": "Ako tehničkom dokumentacijom fabričke kontrole proizvodnje nije definisano poštovanje vremenskih uslova i/ili drugačija upotreba dodataka za ubrzavanje ili usporavanje vezivanja, automatska mešalica mora potpuno da se isprazni najkasnije 90 minuta od prvog kontakta cementa sa vodom u postrojenju za izradu betona, a prevozna sredstva bez agitovanja betona za prevoz betona sa čvrstom konzistencijom najkasnije posle 45 minuta.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-28/st-2"
+    },
+    {
+     "tekst": "Ako je temperatura vazduha i betona ispod 15 0C, automatska mešalica mora da se isprazni najkasnije 120 minuta od prvog kontakta cementa sa vodom u postrojenju za izradu betona, a prevozno sredstvo bez agitovanja betona najkasnije 90 minuta od prvog kontakta cementa sa vodom u postrojenju za izradu betona.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-28/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": "Preuzimanje betona",
+   "deo": null,
+   "glava": "V. OZNAČAVANJE, ISPORUKA, TRANSPORT I PREUZIMANJE BETONA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Način i uslovi za preuzimanje betona iz člana 4. ovog pravilnika, njegovu ugradnju i održavanje, utvrđeni su posebnim propisom kojim se uređuje projektovanje, izvođenje i održavanje građevinskih konstrukcija.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-29/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": "Opšte",
+   "deo": null,
+   "glava": "VI. POSTUPAK OCENJIVANJA I VERIFIKACIJE STALNOSTI PERFORMANSI BETONA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ocenjivanje i verifikacija stalnosti performansi betona u vezi sa njegovim bitnim karakteristikama sprovodi se za beton iz člana 4. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-30/st-1"
+    },
+    {
+     "tekst": "Ocenjivanje i verifikacija stalnosti performansi betona u vezi sa njegovim bitnim karakteristikama sprovodi se po Sistemu 2+ u skladu sa posebnim propisom kojim se uređuje način sprovođenja ocenjivanja i verifikacije stalnosti performansi građevinskih proizvoda.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-30/st-2"
+    },
+    {
+     "tekst": "Pored radnji u okviru sistema 2+ iz stava 1. ovog člana imenovano sertifikaciono telo za fabričku kontrolu proizvodnje sprovodi i kontrolno ispitivanje uzoraka uključujući i uzorkovanje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-30/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": "Radnje koje sprovodi proizvođač",
+   "deo": null,
+   "glava": "VI. POSTUPAK OCENJIVANJA I VERIFIKACIJE STALNOSTI PERFORMANSI BETONA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ocenjivanje performansi na osnovu rezultata ispitivanja (uključujući uzorkovanje) sprovodi se u skladu sa standardima SRPS EN 206:2021, Prilog A – Početno ispitivanje i SRPS U.M1.206:2023, tačka 6.1.1 i ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-31/st-1"
+    },
+    {
+     "tekst": "Ocenjivanje performansi betona na osnovu rezultata ispitivanja iz stava 1. ovog člana sprovodi proizvođač betona za beton projektovanih svojstava, a specifikator ili proizvođač za beton propisanog sastava.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-31/st-2"
+    },
+    {
+     "tekst": "Ocenjivanje performansi betona na osnovu rezultata ispitivanja iz stava 1. ovog člana sprovodi se pre početka proizvodnje novog betona ili familije betona ili ako dođe do značajnih promena u komponentama za spravljanje betona ili utvrđenim zahtevima za beton, kako je definisano u standardu SRPS EN 206:2021, tačka 9.5, na kojima je ocenjivanje performansi betona iz stava 1. ovog člana bilo sprovedeno.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-31/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. POSTUPAK OCENJIVANJA I VERIFIKACIJE STALNOSTI PERFORMANSI BETONA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Proizvođač uspostavlja i sprovodi fabričku kontrolu proizvodnje, kao sistem stalne kontrole u fabrici betona, koji podrazumeva uspostavljanje i primenu odgovarajućih mera neophodnih za održavanje performansi betona u skladu sa utvrđenim zahtevima, u skladu sa standardima SRPS EN 206:2021, tačka 9. i SRPS U.M1.206:2023, tačka 6.1.2.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-32/st-1"
+    },
+    {
+     "tekst": "Fabrička kontrola proizvodnje betona obuhvata proizvodnju, transport do tačke isporuke i isporuku betona.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-32/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. POSTUPAK OCENJIVANJA I VERIFIKACIJE STALNOSTI PERFORMANSI BETONA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Proizvođač sprovodi dalje ispitivanje uzoraka iz proizvodnog pogona u skladu sa propisanim planom uzorkovanja i ispitivanja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-33/st-1"
+    },
+    {
+     "tekst": "Plan uzorkovanja i ispitivanja iz stava 1. ovog člana sačinjava se u skladu sa zahtevima standarda SRPS EN 206:2021, tačke 8.2. i 8.3 i Tabela 29. i SRPS U.M1.206:2023, tačka 6.1.2, sa učestalošću utvrđenom ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-33/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": "Radnje koje sprovodi imenovano sertifikaciono telo za fabričku kontrolu proizvodnje",
+   "deo": null,
+   "glava": "VI. POSTUPAK OCENJIVANJA I VERIFIKACIJE STALNOSTI PERFORMANSI BETONA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sertifikaciono telo za fabričku kontrolu proizvodnje sprovodi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-34/st-1/t-1",
+       "tekst": "1) početni pregled proizvodnog pogona i fabričke kontrole proizvodnje betona, u skladu sa standardom SRPS U.M1.206:2023, tačka 6.2.1 i ovim pravilnikom;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-34/st-1/t-2",
+       "tekst": "2) stalni nadzor, ocenjivanje i vrednovanje fabričke kontrole proizvodnje betona u skladu sa standardom SRPS U.M1.206:2023, tačka 6.2.2 i ovim pravilnikom;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-34/st-1/t-3",
+       "tekst": "3) kontrolno ispitivanje uzoraka uzetih u proizvodnom pogonu od strane predstavnika imenovanog sertifikacionog tela, u skladu sa standardom SRPS U.M1.206:2023, tačka 6.2.3 i ovim pravilnikom."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-34/st-1"
+    },
+    {
+     "tekst": "Imenovano sertifikaciono telo za fabričku kontrolu proizvodnje može, u posebnim slučajevima kako je definisano standardom SRPS U.M1.206:2023, tačka 6.2.4., da sprovede vanredni nadzor fabričke kontrole proizvodnje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-34/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. POSTUPAK OCENJIVANJA I VERIFIKACIJE STALNOSTI PERFORMANSI BETONA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Imenovano sertifikaciono telo za fabričku kontrolu proizvodnje sačinjava sertifikat o usaglašenosti fabričke kontrole proizvodnje ako:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-35/st-1/t-1",
+       "tekst": "1) su sprovedene i/ili ako se sprovode sve radnje u okviru postupka ocenjivanja i verifikacije stalnosti performansi betona utvrđene čl. 31. do 33. i članom 34. stav 1. tačka 1) ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-35/st-1/t-2",
+       "tekst": "2) su pozitivni rezultati svih radnji sprovedenih u okviru postupka ocenjivanja i verifikacije stalnosti performansi betona, utvrđenih čl. 31. do 33. i članom 34. stav 1. tačka 1) ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-35/st-1/t-3",
+       "tekst": "3) je utvrđeno da beton ispunjava zahteve utvrđene standardima SRPS EN 206:2021 i SRPS U.M1.206:2023 i ovim pravilnikom."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-35/st-1"
+    },
+    {
+     "tekst": "Sastavni deo sertifikata fabričke kontrole proizvodnje je prilog u kome su navedene sve vrste betona za koje je proizvođač obezbedio dokaze o usaglašenosti sa zahtevima ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-35/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. POSTUPAK OCENJIVANJA I VERIFIKACIJE STALNOSTI PERFORMANSI BETONA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Imenovano sertifikaciono telo za fabričku kontrolu proizvodnje jednom godišnje donosi odluku o produženju ili ograničenju važenja, obustavljanju ili povlačenju sertifikata o usaglašenosti fabričke kontrole proizvodnje iz člana 35. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-36/st-1"
+    },
+    {
+     "tekst": "Odluku o produženju važnosti sertifikata o usaglašenosti fabričke kontrole u pisanoj formi, imenovano sertifikaciono telo donosi u slučaju ako:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-36/st-2"
+    },
+    {
+     "tekst": "– su sprovedene i/ili ako se sprovode sve radnje u okviru postupka ocenjivanja i verifikacije stalnosti performansi građevinskog proizvoda utvrđene čl. 32, 33. i 34. stav 1. tač. 2) i 3) ovog pravilnika;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-36/st-3"
+    },
+    {
+     "tekst": "– su pozitivni rezultati svih radnji sprovedenih u okviru postupka ocenjivanja i verifikacije stalnosti performansi betona, utvrđene čl. 32, 33. i 34. stav 1. tač. 2) i 3) ovog pravilnika;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-36/st-4"
+    },
+    {
+     "tekst": "– je utvrđeno da beton ispunjava zahteve utvrđene standardima SRPS EN 206:2021 i SRPS U.M1.206:2023 i ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-36/st-5"
+    },
+    {
+     "tekst": "Odluka iz stava 1. ovog člana sastavni je deo sertifikata fabričke kontrole proizvodnje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-36/st-6"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-36"
+  },
+  {
+   "broj": "37",
+   "naslov": "Neusaglašenost sa zahtevima",
+   "deo": null,
+   "glava": "VI. POSTUPAK OCENJIVANJA I VERIFIKACIJE STALNOSTI PERFORMANSI BETONA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju neusaglašenosti, proizvođač preduzima korektivne radnje u skladu sa standardom SRPS EN 206:2021, tačka 8.4. i zakonom kojim se uređuju građevinski proizvodi.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-37/st-1"
+    },
+    {
+     "tekst": "Ako imenovano sertifikaciono telo za fabričku kontrolu proizvodnje, tokom sprovođenja radnji početnog pregleda, ustanovi da proizvođač nije zadovoljio zahteve ovog pravilnika kojima se obezbeđuje stalnost performansi betona, ne izdaje sertifikat o usaglašenosti fabričke kontrole proizvodnje do preduzimanja odgovarajuće korektivne radnje od strane proizvođača.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-37/st-2"
+    },
+    {
+     "tekst": "Ako imenovano sertifikaciono telo za fabričku kontrolu proizvodnje, tokom obavljanja stalnog nadzora, u skladu sa zakonom kojim se uređuju građevinski proizvodi ustanovi da beton nema performanse utvrđene specifikacijom betona, ograničava važenje, ne izdaje ili povlači sertifikat o usaglašenosti fabričke kontrole proizvodnje, ukoliko proizvođač ne preduzme odgovarajuće korektivne mere.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-37/st-3"
+    },
+    {
+     "tekst": "Ako korektivne mere iz st. 2. i 3. ovog člana nisu preduzete ili nemaju potreban učinak, imenovano sertifikaciono telo za fabričku kontrolu proizvodnje ograničava važenje, obustavlja ili povlači sertifikat o usaglašenosti fabričke kontrole proizvodnje u skladu sa zakonom kojim se uređuju građevinski proizvodi.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-37/st-4"
+    },
+    {
+     "tekst": "U slučaju neusaglašenosti koje se odnose na rezultate koje je imenovano sertifikaciono telo za fabričku kontrolu proizvodnje dobilo kontrolnim ispitivanjem uzoraka betona uzetih u proizvodnom pogonu, imenovano sertifikaciono telo za fabričku kontrolu proizvodnje uklanja vrste betona za koju je neusaglašenost utvrđena sa spiska sadržanog u prilogu koji prati sertifikat o usaglašenosti fabričke kontrole proizvodnje iz člana 35. stav 2. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-37/st-5"
+    },
+    {
+     "tekst": "U slučaju kada imenovano sertifikaciono telo za fabričku kontrolu proizvodnje nije u mogućnosti da za određenu vrstu betona uzme odgovarajući broj uzoraka za kontrolna ispitivanja, kako je utvrđeno u standardu SRPS U.M1.206:2023, tačka 6.2.3, uklanja te vrste betona sa spiska sadržanog u prilogu koji prati sertifikat o usaglašenosti fabričke kontrole proizvodnje iz člana 35. stav 2. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-37/st-6"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-37"
+  },
+  {
+   "broj": "38",
+   "naslov": "Uspostavljanje proizvodnje nove vrste betona",
+   "deo": null,
+   "glava": "VI. POSTUPAK OCENJIVANJA I VERIFIKACIJE STALNOSTI PERFORMANSI BETONA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ukoliko proizvođač betona uspostavlja proizvodnju nove vrste betona, u proizvodnom pogonu za koji je već izdat sertifikat o usaglašenosti fabričke kontrole proizvodnje, imenovano sertifikaciono telo za fabričku kontrolu proizvodnje na osnovu razmatranja informacija o promenama koje se odnose na fabričku kontrolu proizvodnje i opremu (proizvodnu i ispitnu) koje će proizvodnja nove vrste betona zahtevati, donosi odluku o potrebi za sprovođenjem početnog pregleda proizvodnog pogona i fabričke kontrole proizvodnje u postupku proširenja spiska sadržanog u prilogu koji prati sertifikat o usaglašenosti fabričke kontrole proizvodnje iz člana 35. stav 2. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-38/st-1"
+    },
+    {
+     "tekst": "Za novu vrstu betona proizvođač i imenovano sertifikaciono telo za fabričku kontrolu proizvodnje sprovode sve ostale radnje u okviru postupka ocenjivanja i verifikacije stalnosti performansi utvrđene čl. 31. do 37. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-38/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-38"
+  },
+  {
+   "broj": "39",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. DEKLARACIJA O PERFORMANSAMA I ZNAK USAGLAŠENOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Proizvođač sačinjava deklaraciju o performansama betona kojom se izjavljuju performanse betona u vezi sa njegovim bitnim karakteristikama utvrđene ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-39/st-1"
+    },
+    {
+     "tekst": "Sadržina deklaracije o performansama utvrđena je posebnim propisom kojim je propisana sadržina i način izrade deklaracije o performansama građevinskog proizvoda.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-39/st-2"
+    },
+    {
+     "tekst": "Primeri sadržine deklaracije o performansama betona dati su u Prilogu II – Primer sadržina deklaracije o preformansama betona ovog pravilnika, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-39/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-39"
+  },
+  {
+   "broj": "40",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. DEKLARACIJA O PERFORMANSAMA I ZNAK USAGLAŠENOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Srpski znak usaglašenosti stavlja se na dokumentaciju koja prati beton za koji je proizvođač sačinio deklaraciju o performansama u skladu sa članom 39. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-40/st-1"
+    },
+    {
+     "tekst": "Ako proizvođač nije sačinio deklaraciju o performansama betona u skladu sa članom 39. ovog pravilnika, na dokumentaciju koja prati beton ne može biti stavljen srpski znak usaglašenosti.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-40/st-2"
+    },
+    {
+     "tekst": "Izgled i način stavljanja srpskog znaka usaglašenosti utvrđeni su posebnim propisom kojim je uređena oblast građevinskih proizvoda.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-40/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-40"
+  },
+  {
+   "broj": "41",
+   "naslov": null,
+   "deo": null,
+   "glava": "VIII. ZAHTEVI ZA IMENOVANJE SERTIFIKACIONOG TELA ZA FABRIČKU KONTROLU PROIZVODNJE BETONA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sertifikaciono telo za fabričku kontrolu proizvodnje betona imenuje se u skladu sa zahtevima utvrđenim zakonom kojim je uređena oblast građevinskih proizvoda.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-41/st-1"
+    },
+    {
+     "tekst": "Dodatno, za sprovođenje radnji utvrđenih čl. 34. do 38. ovog pravilnika, potrebno je da sertifikaciono telo za fabričku kontrolu proizvodnje ispunjava zahteve utvrđene srpskim standardom SRPS EN ISO/IEC 17025 za više od 50% metoda ispitivanja kojima se verifikuje stalnost performansi betona, utvrđenih članom 34. stav 1. tačka 3) ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-41/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-41"
+  },
+  {
+   "broj": "42",
+   "naslov": null,
+   "deo": null,
+   "glava": "IX. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Isprava o usaglašenosti izdata na osnovu propisa iz člana 43. ovog pravilnika važi do isteka roka važenja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-42/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-42"
+  },
+  {
+   "broj": "43",
+   "naslov": null,
+   "deo": null,
+   "glava": "IX. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom početka primene ovog pravilnika prestaju da važe odredbe Pravilnika o tehničkim normativima za beton i armirani beton („Službeni list SFRJ”, broj 11/87) koje se odnose na proizvodnju betona.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-43/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-43"
+  },
+  {
+   "broj": "44",
+   "naslov": null,
+   "deo": null,
+   "glava": "IX. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se po isteku godinu dana od dana stupanja na snagu.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-44/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-zahtevima-za-beton/cl-44"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "44",
+   "tekst": [
+    "Broj 35-00-00016/2019-08",
+    "U Beogradu, 29. maja 2023. godine",
+    "Ministar,",
+    "Goran Vesić, s.r.",
+    "PRILOG II",
+    "PRIMER SADRŽINE DEKLARACIJE O PREFORMANSAMA BETONA",
+    "II-A Primer izgleda deklaracije o preformansama za beton projektovanih svojstava",
+    "DEKLARACIJA O PERFORMANSAMA broj: ...",
+    "1. Naziv i oznaka tipa građevinskog proizvoda:",
+    "Beton projektovanih svojstava: C30/37 XC4/XF1 Cl 0,20 Dmax32 S4; Pravilnik o tehničkim zahtevima za beton, „Službeni glasnik RS”, br. …",
+    "1.a naziv/oznaka projekta betona kojim se utvrđuje specifikacija betona ...",
+    "2. Predviđena upotreba građevinskog proizvoda u skladu sa odgovarajućom srpskom tehničkom specifikacijom ili tehničkim propisom:",
+    "2.a) ...............................................................",
+    "2b) Namenjen za ugradnju u …….….…….",
+    "3. Ime i adresa proizvođača: …….....…….",
+    "4. Ime i adresa zastupnika: ……........…….",
+    "5. Sistem ocenjivanja i verifikacije stalnosti performansi građevinskog proizvoda (AVCP): član 30. Pravilnika o tehničkim zahtevima za beton, „Službeni glasnik RS”, br. …",
+    "6. Primenjeni tehnički propis:",
+    "Pravilnik o tehničkim zahtevima za beton, „Službeni glasnik RS”, br. …",
+    "Imenovano telo za ocenjivanje i verifikaciju stalnosti performansi:",
+    "Imenovano sertifikaciono telo za fabričku kontrolu proizvodnje, (naziv i sedište imenovanog tela), broj ...",
+    "7. Spisak bitnih karakteristika i performanse bitnih karakteristika:",
+    "Bitne karakteristike1)",
+    "Performansa",
+    "Nivo/klasa",
+    "Srpska tehnička specifikacija ili tehnički propis",
+    "Očvrsli beton:",
+    "Čvrstoća pri pritisku",
+    "C30/37",
+    "Pravilnik o tehničkim zahtevima za beton („Sl. glasnik RS” br.: ...)",
+    "Otpornost na dejstvo mraza",
+    "M-1",
+    "Sveži beton:",
+    "Konzistencija",
+    "S4",
+    "Pravilnik o tehničkim zahtevima za beton („Sl. glasnik RS” br. ….)",
+    "w/c faktor",
+    "0,5",
+    "Najveće zrno agregata",
+    "Dmax 32",
+    "Maksimalni sadržaj Cl– po masi cementa, %",
+    "0,20",
+    "Izradom ove deklaracije o performansama, proizvođač preuzima odgovornost za usaglašenost građevinskog proizvoda sa performansama navedenim u ovoj deklaraciji o performansama, saglasno Zakonu o građevinskim proizvodima („Službeni glasnik RS”, broj 83/18).",
+    "PROIZVOĐAČ:",
+    "[ime] ........................................................",
+    "U [mesto] ........................................................",
+    "Dana: [datum izdavanja] ....................................",
+    "[potpis] ........................................................",
+    "––––––––––––––",
+    "1) Spisak bitnih karakteristika i performanse bitnih karakteristika koje se navode su:",
+    "– definisane specifikaciom korisnika (u slučaju kada korisnik betona nije proizvođač) ili",
+    "– definisane specifikaciom proizvođača (u slučaju kada je proizvođač betona u isto vremem i specifikator).",
+    "II-B Primer sadržine deklaracije o preformansama za beton propisanog sastava",
+    "DEKLARACIJA O PERFORMANSAMA broj: ...",
+    "1. Naziv i oznaka oznaka tipa građevinskog proizvoda:",
+    "Beton propisanog sastava: X0; S3; Cl 0,15; Dmax32; CEM II/B-M 32,5N, 290 kg/m³, Pravilnik o tehničkim zahtevima za beton, „Službeni glasnik RS”, br. …",
+    "1.a naziv/oznaka projekta betona kojim se utvrđuje specifikacija betona ...",
+    "2. Predviđena upotreba građevinskog proizvoda u skladu sa odgovarajućom srpskom tehničkom specifikacijom ili tehničkim propisom:",
+    "2.a) ....................................................................",
+    "2b) Namenjen za ugradnju u ………....……….",
+    "3. Ime i adresa proizvođača: ............................",
+    "4. Ime i adresa zastupnika: ...............................",
+    "5. Sistem ocenjivanja i verifikacije stalnosti performansi građevinskog proizvoda (AVCP): član 30. Pravilnika o tehničkim zahtevima za beton, „Službeni glasnik RS”, br. …",
+    "6. Primenjeni tehnički propis:",
+    "Pravilnik o tehničkim zahtevima za beton („Službeni glasnik RS”, br. ...)",
+    "Imenovano telo za ocenjivanje i verifikaciju stalnosti performansi:",
+    "Imenovano sertifikaciono telo za fabričku kontrolu proizvodnje, (naziv i sedište imenovanog tela), broj ...",
+    "7. Spisak bitnih karakteristika i performanse bitnih karakteristika:",
+    "Bitne karakteristike1)",
+    "Performansa",
+    "Nivo/klasa",
+    "Srpska tehnička specifikacija ili tehnički propis",
+    "Tip cementa i klasa čvrstoće",
+    "CEM II/B-M 32,5N",
+    "Pravilnik o tehničkim zahtevima za beton („Sl. glasnik RS“ br. ...)",
+    "Količina cementa",
+    "290 kg",
+    "w/c faktor",
+    "NPD – performansa nije određena",
+    "Konzistencija",
+    "S3",
+    "Maksimalan sadržaj hlorida u agregatima",
+    "≤ 0,15",
+    "Najveće zrno agregata",
+    "Dmax 32",
+    "Vrsta i količina hemijskih dodataka",
+    "NPD – performansa nije određena",
+    "Izradom ove deklaracije o performansama, proizvođač preuzima odgovornost za usaglašenost građevinskog proizvoda sa performansama navedenim u ovoj deklaraciji o performansama, saglasno Zakonu o građevinskim proizvodima („Službeni glasnik RS”, broj 83/18).",
+    "PROIZVOĐAČ:",
+    "[ime] ........................................................",
+    "U [mesto] ........................................................",
+    "Dana: [datum izdavanja] ....................................",
+    "[potpis] ........................................................",
+    "––––––––––––––",
+    "1) Spisak bitnih karakteristika i performanse bitnih karakteristika koje se navode su:",
+    "– definisane specifikaciom korisnika (u slučaju kada korisnik betona nije proizvođač) ili",
+    "– definisane specifikaciom proizvođača (u slučaju kada je proizvođač betona u isto vremem i specifikator).",
+    "II-V Primer sadržine deklaracije o preformansama za standardizovani beton propisanog sastava",
+    "DEKLARACIJA O PERFORMANSAMA broj: ...",
+    "1. Naziv i oznaka oznaka tipa građevinskog proizvoda: Standardizovani beton propisanog sastava: STB-2 (X0; Cl 0,15; Dmax32; CEM II/B-M 32,5N, 290 kg/m³), Pravilnik o tehničkim zahtevima za beton, „Službeni glasnik RS”, br. …",
+    "2. Predviđena upotreba građevinskog proizvoda u skladu sa odgovarajućom srpskom tehničkom specifikacijom ili tehničkim propisom:",
+    "..............................................................",
+    "3. Ime i adresa proizvođača: …………",
+    "4. Ime i adresa zastupnika: ..................",
+    "5. Sistem ocenjivanja i verifikacije stalnosti performansi građevinskog proizvoda (AVCP): član 30. Pravilnika o tehničkim zahtevima za beton, „Službeni glasnik RS”, br. …",
+    "6. Primenjeni tehnički propis:",
+    "Pravilnik o tehničkim zahtevima za beton („Službeni glasnik RS”, br. …)",
+    "Imenovano telo za za ocenjivanje i verifikaciju stalnosti performansi:",
+    "Imenovano sertifikaciono telo za fabričku kontrolu proizvodnje, (naziv i sedište imenovanog tela), broj ...",
+    "7. Spisak bitnih karakteristika i performanse bitnih karakteristika:",
+    "Bitne karakteristike1)",
+    "Performansa",
+    "Nivo/klasa",
+    "Srpska tehnička specifikacija ili tehnički propis",
+    "Tip cementa i klasa čvrstoće",
+    "CEM II/B-M 32,5N",
+    "Pravilnik o tehničkim zahtevima za beton („Službeni glasnik RS”, br. ...)",
+    "Količina cementa",
+    "290 kg",
+    "w/c faktor",
+    "NPD – performansa nije određena",
+    "Konzistencija",
+    "NPD – performansa nije određena",
+    "Maksimalan sadržaj hlorida u agregatima",
+    "≤ 0,15",
+    "Najveće zrno agregata",
+    "Dmax 32",
+    "Odnos zapreminskih udela cementa i prirodnog agregata",
+    "1:4",
+    "Izradom ove deklaracije o performansama, proizvođač preuzima odgovornost za usaglašenost građevinskog proizvoda sa performansama navedenim u ovoj deklaraciji o performansama, saglasno Zakonu o građevinskim proizvodima („Službeni glasnik RS”, broj 83/18).",
+    "PROIZVOĐAČ:",
+    "[ime] ........................................................",
+    "U [mesto] ........................................................",
+    "Dana: [datum izdavanja] ....................................",
+    "[potpis] ........................................................",
+    "––––––––––––––",
+    "1) Spisak bitnih karakteristika i performanse bitnih karakteristika koje se navode su definisane tačkom 4.2.4 standarda SRPS U.M1.206:2023."
+   ]
+  }
+ ]
+}

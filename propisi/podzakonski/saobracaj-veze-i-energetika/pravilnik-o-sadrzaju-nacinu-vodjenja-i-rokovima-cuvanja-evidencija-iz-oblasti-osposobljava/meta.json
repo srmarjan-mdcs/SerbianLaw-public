@@ -1,0 +1,116 @@
+{
+  "id": "pravilnik-o-sadrzaju-nacinu-vodjenja-i-rokovima-cuvanja-evidencija-iz-oblasti-osposobljava",
+  "naziv": "Pravilnik o sadržaju, načinu vođenja i rokovima čuvanja evidencija iz oblasti osposobljavanja kandidata za vozače",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar unutrašnjih poslova",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-saobracaja-na-putevima",
+      "clanovi": [
+        "211"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-10-25"
+    },
+    {
+      "broj": "116/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-12-26"
+    },
+    {
+      "broj": "108/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-10-10"
+    },
+    {
+      "broj": "36/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-04-21"
+    },
+    {
+      "broj": "51/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-06-12"
+    },
+    {
+      "broj": "77/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-09-14"
+    },
+    {
+      "broj": "63/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-06-28"
+    },
+    {
+      "broj": "112/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "112/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/10cdeb0d-9ae0-4883-bb92-06fb48ec89ca",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/10cdeb0d-9ae0-4883-bb92-06fb48ec89ca?lawActId=424473",
+    "pis_guid": "10cdeb0d-9ae0-4883-bb92-06fb48ec89ca",
+    "pis_id": 424473,
+    "verzija_guid": "1E4E75ED-18CB-42E0-8B58-2901D7E64841",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2013/93/4",
+    "glasnici_u_pis": [
+      "93/2013",
+      "116/2013",
+      "108/2014",
+      "36/2015",
+      "51/2015",
+      "77/2016",
+      "63/2017",
+      "112/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0f5b38c9853e2104f65dfa3dcaedf5f4dafe873a5bbb7485ecd7b89501ea760e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[112/2017].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 93/2013, 116/2013, 108/2014, 36/2015, 51/2015, 77/2016, 63/2017; registar: 93/2013, 116/2013, 108/2014, 36/2015, 51/2015, 77/2016, 63/2017, 112/2017"
+    }
+  ]
+}

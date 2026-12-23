@@ -1,0 +1,560 @@
+{
+ "akt": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike",
+ "verzija": "121/2026",
+ "uvod": [
+  "Direktor Republičkog zavoda za statistiku, u skladu sa članom 10. stav 1. tačka 9. Zakona o zvaničnoj statistici („Službeni glasnik RS”, broj 109/25), na osnovu predloga Nacionalnog koordinacionog odbora zvanične statistike utvrđenog u skladu sa članom 30. stav 6. tačka 6. istog zakona, uz saglasnost Vlade Republike Srbije, donosi",
+  "PRAVILNIK",
+  "o postupku provere statusa odgovornih proizvođača zvanične statistike",
+  "\"Službeni glasnik RS\", broj 114 od 19. novembra 2026, 121 od 4. decembra 2026 - ispravka"
+ ],
+ "sluzbeni_glasnik": [
+  "114/2026",
+  "121/2026"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zakonom o zvaničnoj statistici uređuju se sistem zvanične statistike Republike Srbije, koordinacija tog sistema, osnovni principi i kvalitet, kao i postupak provere statusa odgovornog proizvođača zvanične statistike (u daljem tekstu: OPZS).",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-1/st-1"
+    },
+    {
+     "tekst": "Postupak provere statusa OPZS je postupak u kome se vrši provera usaglašenosti proizvodnje i diseminacije rezultata zvanične statistike OPZS utvrđenog važećim Programom zvanične statistike sa principima Zakona o zvaničnoj statistici i Kodeksom prakse zvanične statistike Republike Srbije.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-1/st-2"
+    },
+    {
+     "tekst": "Ovim postupkom obezbeđuje se unapređenje kvaliteta zvanične statistike, jačanje poverenja javnosti u statističke rezultate i dalji razvoj sistema zvanične statistike.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-1/st-3"
+    }
+   ],
+   "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Skraćenice i definicije osnovnih pojmova",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U smislu ovog pravilnika, pojedini pojmovi imaju sledeće značenje:",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-2/st-1"
+    },
+    {
+     "tekst": "– Zakon – Zakon o zvaničnoj statistici",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-2/st-2"
+    },
+    {
+     "tekst": "– Kodeks prakse − Kodeks prakse zvanične statistike Republike Srbije;",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-2/st-3"
+    },
+    {
+     "tekst": "– Zavod − Republički zavod za statistiku;",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-2/st-4"
+    },
+    {
+     "tekst": "– Zvanična statistika − skup kvantitativnih i kvalitativnih podataka i informacija koje opisuju ekonomske, demografske, društvene pojave, kao i pojave iz oblasti životne sredine, u skladu sa propisima kojima se uređuje zvanična statistika i međunarodnim statističkim standardima;",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-2/st-5"
+    },
+    {
+     "tekst": "– Svrha zvanične statistike − kontinuirana proizvodnja i diseminacija rezultata zvanične statistike, kao i razvoj sistema zvanične statistike u skladu sa principima utvrđenim Zakonom o zvaničnoj statistici, Osnovnim principima zvanične statistike Ujedinjenih nacija i Kodeksom prakse evropske statistike;",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-2/st-6"
+    },
+    {
+     "tekst": "– Razvoj zvanične statistike − aktivnosti kojima se uvode i unapređuju statistički standardi koji se koriste za proizvodnju i diseminaciju rezultata zvanične statistike;",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-2/st-7"
+    },
+    {
+     "tekst": "– Program – Program zvanične statistike kojim se utvrđuju redovne aktivnosti zvanične statistike za period od pet godina, a koji usvaja Narodna skupština;",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-2/st-8"
+    },
+    {
+     "tekst": "– Plan – Plan zvanične statistike kojim se utvrđuju redovne aktivnosti zvanične statistike za period od godinu dana, a koji usvaja Vlada;",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-2/st-9"
+    },
+    {
+     "tekst": "– OPZS – Odgovorni proizvođač zvanične statistike, odnosno organ ili organizacija Republike Srbije, autonomne pokrajine i jedinice lokalne samouprava, kao i drugo pravno lice koje obavlja aktivnosti zvanične statistike i koje je odgovorno za razvoj, proizvodnju i diseminaciju zvanične statistike;",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-2/st-10"
+    },
+    {
+     "tekst": "– Komisija – telo koje sprovodi postupak provere statusa OPZS;",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-2/st-11"
+    },
+    {
+     "tekst": "– Predstavnik - Predstavnik OPZS koji se nalazi u postupku provere statusa OPZS zadužen za saradnju sa Komisijom;",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-2/st-12"
+    },
+    {
+     "tekst": "– Upitnik 1 – obrazac sa pitanjima na osnovu kojeg se vrši provera ispunjenosti kriterijuma iz člana 3.1. ovog Pravilnika;",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-2/st-13"
+    },
+    {
+     "tekst": "– Upitnik 2 – obrazac sa pitanjima na osnovu kojeg se vrši provera ispunjenosti kriterijuma iz člana 3.2. ovog Pravilnika;",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-2/st-14"
+    },
+    {
+     "tekst": "– Koordinacioni odbor − Nacionalni koordinacioni odbor zvanične statistike je koordinaciono telo Sistema zvanične statistike, koje čine odgovorni proizvođači zvanične statistike;",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-2/st-15"
+    },
+    {
+     "tekst": "– Član Koordinacionog odbora − predstavnik OPZS u Koordinacionom odboru.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-2/st-16"
+    }
+   ],
+   "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Kriterijumi za proveru statusa OPZS",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "3.1. Osnovni kriterijum čija se ispunjenost utvrđuje na osnovu Upitnika 1 u postupku provere statusa OPZS, kome je taj status utvrđen važećim Programom zvanične statistike, je:",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-3/st-1"
+    },
+    {
+     "tekst": "– Proizvodnja i diseminacija zvanične statistike u skladu sa Programom/Planom, primenom metodologija i standarda usklađenih se nacionalnim i međunarodnim standardima i praksom, koja se diseminira bez dodatne obrade.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-3/st-2"
+    },
+    {
+     "tekst": "3.2. Kod OPZS kome je u postupku provere statusa utvrđeno da ispunjava kriterijum iz tačke 3.1. ovog člana vrši se provera usaglašenosti proizvodnje i diseminacije OPZS sa principima Zakona i principima Kodeksa prakse. Provera usaglašenosti sa vrši na osnovu Upitnika 2.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-3/st-3"
+    },
+    {
+     "tekst": "Obrasci Upitnika 1 i Upitnika 2 čine sastavni deo ovog Pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-3/st-4"
+    }
+   ],
+   "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Faze postupka provere statusa OPZS",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Postupak provere statusa OPZS obuhvata:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-4/st-1/t-1",
+       "tekst": "1. proveru ispunjenosti kriterijuma iz člana 3.1. ovog Pravilnika koju prolaze svi OPZS u skladu sa važećim Programom zvanične statistike, osim Narodne banke Srbije;"
+      },
+      {
+       "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-4/st-1/t-2",
+       "tekst": "2. izradu izveštaja o ispunjenosti kriterijuma iz člana 3.1. ovog Pravilnika sa odgovarajućom preporukom direktoru Zavoda kada se utvrdi da OPZS ne ispunjava isti;"
+      },
+      {
+       "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-4/st-1/t-3",
+       "tekst": "3. proveru ispunjenosti kriterijuma iz člana 3.2. ovog Pravilnika koju prolaze svi OPZS kojima se u postupku provere statusa utvrdi da ispunjavaju kriterijum člana 3.1. ovog Pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-4/st-1/t-4",
+       "tekst": "4. izradu izveštaja o usaglašenosti OPZS sa principima Zakona i Kodeksom prakse, sa odgovarajućom preporukom direktoru Zavoda;"
+      },
+      {
+       "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-4/st-1/t-5",
+       "tekst": "5. donošenje odluke o statusu OPZS od strane direktora Zavoda."
+      }
+     ],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Komisija za proveru statusa OPZS",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Direktor Zavoda donosi rešenje o obrazovanju Komisije za proveru statusa OPZS (u daljem tekstu: Komisija), sa zadatkom sprovođenja postupka provere ispunjenosti kriterijuma iz člana 3. ovog Pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-5/st-1"
+    },
+    {
+     "tekst": "Komisija je stručno telo, koje poverene poslove od strane direktora Zavoda obavlja na transparentan način, uz puno poštovanje kriterijuma utvrđenih ovim Pravilnikom i koja svoje izveštaje i preporuke sačinjava na osnovu objektivne procene zasnovane na dokumentaciji koju OPZS dostavi u postupku provere statusa OPZS i drugim nedvosmisleno utvrđenim činjenicama u postupku. Komisija je odgovorna za zaštitu poverljivosti tokom postupka provere statusa OPZS.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-5/st-2"
+    },
+    {
+     "tekst": "Za svaki postupak provere statusa OPZS obrazuje se posebna Komisija.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-5/st-3"
+    },
+    {
+     "tekst": "Komisija ima pet članova, i čine je tri predstavnika Zavoda i dva predstavnika drugih OPZS – članova Koordinacionog odbora.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-5/st-4"
+    },
+    {
+     "tekst": "Predsednik Komisije je predstavnik Zavoda koga imenuje direktor Zavoda rešenjem o obrazovanju Komisije.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-5/st-5"
+    },
+    {
+     "tekst": "Rešenje o obrazovanju Komisije pored podataka o članovima Komisije, sadrži i rokove za postupanje i dostavu izveštaja o usaglašenosti odgovornog proizvođača zvanične statistike sa principima Zakona o zvaničnoj statistici i Kodeksom prakse.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-5/st-6"
+    },
+    {
+     "tekst": "Predsednik Komisije rukovodi radom Komisije, saziva sednice Komisije, vodi sednice Komisije, odgovoran je za sačinjavanje zapisnika sa sednica Komisije i koordinaciju svih radnji u postupku provere statusa OPZS.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-5/st-7"
+    },
+    {
+     "tekst": "Kada je predesednik Komisije sprečen da obavlja svoje dužnosti, odrediće svog zamenika.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-5/st-8"
+    },
+    {
+     "tekst": "Izuzetno, umesto jednog predstavnika Zavoda, u rad Komisije može biti imenovan spoljni stručnjak, kada je to potrebno zbog prirode posla ili specifičnih stručnih znanja.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-5/st-9"
+    },
+    {
+     "tekst": "Moguće je sprovoditi više postupaka provere statusa OPZS u isto vreme.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-5/st-10"
+    }
+   ],
+   "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Postupanje Komisije",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "6.1. Komisija je u obavezi da prvi sastanak održi u roku od osam dana od dana prijema rešenja o njenom obrazovanju. Na prvom sastanku Komisija usvaja plan rada sa rokovima za postupanje u postupku provere statusa OPZS. Plan rada, zajedno sa Upitnikom 1, Upitnikom 2 i pozivom za određivanje Predstavnika, dostavlja se tom OPZS preko imenovanog člana Koordinacionog odbora.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-6/st-1"
+    },
+    {
+     "tekst": "6.2. Nakon prijema popunjenog Upitnika 1 sa odgovarajućom dokumentacijom kao dokazom o činjenicama navedenim od strane OPZS u istom upitniku, Komisija razmatra primljenu dokumentaciju sa aspekta ispunjenosti kriterijuma utvrđenog člana 3.1. ovog Pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-6/st-2"
+    },
+    {
+     "tekst": "6.2.1. Kada Komisija oceni da OPZS ne ispunjava kriterijum utvrđen člana 3.1. ovog Pravilnika, odmah pristupa sačinjavanju izveštaja sa preporukom direktoru Zavoda za donošenje odluke kojom se utvrđuje prestanak statusa OPZS.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-6/st-3"
+    },
+    {
+     "tekst": "Pre dostavljanja izveštaja direktoru Zavoda, Komisija dostavlja nacrt izveštaja OPZS radi izjašnjenja u roku od 15 dana. Komisija je obavezna da razmotri sve prigovore OPZS na nacrt izveštaja i o istima se izjasni u izveštaju koji dostavlja direktoru Zavoda.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-6/st-4"
+    },
+    {
+     "tekst": "6.2.2. Ukoliko Komisija konstatuje da OPZS ispunjava kriterijum utvrđen člana 3.1. ovog Pravilnika, OPZS se poziva da dostavi popunjen Upitnik 2 sa odgovarajućom dokumentacijom kao dokazom o navodima iz Upitnika 2.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-6/st-5"
+    },
+    {
+     "tekst": "6.3. Nakon prijema popunjenog Upitnika 2 sa odgovarajućom dokumentacijom kao dokazom o činjenicama navedenim od strane OPZS u istom upitniku, Komisija razmatra primljenu dokumentaciju sa aspekta ispunjenosti kriterijuma utvrđenih člana 3.2. ovog Pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-6/st-6"
+    },
+    {
+     "tekst": "6.3.1. Ukoliko Komisija oceni da na osnovu popunjenog Upitnika 2 i priložene dokumentacije OPZS ispunjava utvrđene kriterijume, sačinjava Izveštaj o usaglašenosti OPZS sa principima Zakona i Kodeksom prakse, sa preporukom direktoru Zavoda za donošenje odluke kojom se potvrđuje status OPZS odnosnom subjektu.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-6/st-7"
+    },
+    {
+     "tekst": "6.3.2. Po potrebi, Komisija nakon razmatranja popunjenog Upitnika 2 i priložene dokumentacije OPZS može sprovesti dodatne razgovore sa rukovodstvom odnosnog OPZS i zaposlenima koji obavljaju statističke poslove, te nakon toga sačiniti Izveštaj o usaglašenosti odgovornog proizvođača zvanične statistike sa principima ovog zakona i Kodeksom prakse, sa preporukom direktoru Zavoda za donošenje odgovarajuće odluke.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-6/st-8"
+    }
+   ],
+   "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Predstavnik OPZS koji je u postupku provere statusa",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Institucija nad kojom se sprovodi postupak provere statusa OPZS imenuje Predstavnika.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-7/st-1"
+    },
+    {
+     "tekst": "Predstavnik obezbeđuje dostavljanje tražene dokumentacije i drugih informacija neophodnih za sprovođenje postupka, koordinira saradnju između Komisije i institucije, organizuje učešće zaposlenih u intervjuima i drugim aktivnostima Komisije i pruža administrativnu podršku postupku provere.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-7/st-2"
+    },
+    {
+     "tekst": "Predstavnik nije član Komisije i ne učestvuje u oceni usaglašenosti niti u donošenju nalaza i preporuka.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-7/st-3"
+    }
+   ],
+   "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Izveštaj o usaglašenosti OPZS sa principima ovog zakona i Kodeksom prakse",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izveštaj o usaglašenosti OPZS sa principima Zakona i Kodeksom prakse (u daljem tekstu: Izveštaj) sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-8/st-1/t-1",
+       "tekst": "1. Ocenu da je OPZS usaglašen, kada je utvrđeni procenat ispunjenosti kriterijuma iz člana 3.2. ovog Pravilnika najmanje 70% – sa preporukom direktoru Zavoda za donošenje odluke kojm se potvrđuje status OPZS;"
+      },
+      {
+       "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-8/st-1/t-2",
+       "tekst": "2. Ocenu da je OPZS delimično usaglašen, kada je utvrđeni procenat ispunjenosti kriterijuma iz člana 3.2. ovog Pravilnika od 30 do 69% – sa preporukom direktoru Zavoda za donošenje odluke o vanrednoj proveri statusa OPZS u roku od dve godine od donošenja odluke u skladu sa članom 9 stav 1. tačka 2 ovog Pravilnika. U istom izveštaju Komisija predlaže utvrđivanje preporuka za otklanjanje utvrđenih nedostataka i unapređenje rada, preporuke za unapređenje proizvodnje i diseminacije rezultata zvanične statistike i povećanja usaglašenosti sa principima Kodeksa prakse, koje bi OPZS trebalo da primeni do sprovođenja ponovne provere statusa."
+      },
+      {
+       "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-8/st-1/t-3",
+       "tekst": "3. Ocenu da OPZS nije usaglašen, kada je utvrđeni procenat ispunjenosti kriterijuma iz člana 3.2. ovog Pravilnika manji od 30% – sa preporukom direktoru za donošenje odluke o prestanku statusa OPZS."
+      }
+     ],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-8/st-1"
+    },
+    {
+     "tekst": "Pre dostavljanja izveštaja direktoru Zavoda, Komisija dostavlja nacrt izveštaja OPZS radi izjašnjenja u roku od 15 dana. Komisija je obavezna da razmotri sve prigovore OPZS na nacrt izveštaja i o istima se izjasni u izveštaju koji dostavlja direktoru Zavoda.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-8/st-2"
+    }
+   ],
+   "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Odluka o statusu OPZS",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na osnovu izveštaja Komisije direktor Zavoda donosi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-9/st-1/t-1",
+       "tekst": "1. Na osnovu izveštaja iz člana 8. stav 1. tačka 1. – odluku o potvrdi statusa OPZS u roku od osam dana od dana prijema Izveštaja;"
+      },
+      {
+       "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-9/st-1/t-2",
+       "tekst": "2. Na osnovu izveštaja iz člana 8. stav 1. tačka 2. – odluku o vanrednoj proveri statusa OPZS sa preporukama za otklanjanje utvrđenih nedostataka u roku od 8 dana od dana prijema Izveštaja;"
+      },
+      {
+       "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-9/st-1/t-3",
+       "tekst": "3. Na osnovu izveštaja iz člana 6.2.1. i člana 8. stav 1. tačka 3. – odluku o prestanku statusa OPZS u roku od osam dana od dana prijema Izveštaja."
+      }
+     ],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-9/st-1"
+    },
+    {
+     "tekst": "Direktor zavoda dostavlja OPZS čiji je status bio predmet provere i Komisiji, Odluku o statusu OPZS u roku od osam dana od dana donošenja iste.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-9/st-2"
+    }
+   ],
+   "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Izrada plana za realizaciju preporuka",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na osnovu primljene Odluke o vanrednoj proveri statusa, OPZS u roku od 30 dana od dana prijema iste, priprema i dostavlja Komisiji plan aktivnosti za realizaciju preporuka za otklanjanje nedostataka.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-10/st-1"
+    },
+    {
+     "tekst": "Plan sadrži mere, rokove i odgovorna lica za sprovođenje preporuka.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-10/st-2"
+    },
+    {
+     "tekst": "Komisija pruža stručnu i metodološku podršku OPZS.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-10/st-3"
+    }
+   ],
+   "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Objavljivanje rešenja i ažuriranje spiska OPZS",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odluka doneta u postupku provere statusa OPZS objavljuje se, u roku od osam dana od dana donošenja, na zajedničkoj internet stranici odgovornih proizvođača zvanične statistike, radi obezbeđivanja transparentnosti i javnosti rada.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-11/st-1"
+    },
+    {
+     "tekst": "Spisak odgovornih proizvođača zvanične statistike ažurira se u roku od osam dana od dana donošenja odluke o potvrđivanju ili prestanku statusa OPZS.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-11/st-2"
+    }
+   ],
+   "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Novi OPZS",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kada se ukaže potreba utvrđivanja novog OPZS obrazložen predlog u tom smislu direktoru Zavoda mogu podneti organi ili organizacije Republike Srbije, autonomnih pokrajina i jedinica lokalnih samouprava i Nacionalni koordinacioni odbor.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-12/st-1"
+    },
+    {
+     "tekst": "Obrazloženje predloga mora sadržati jasne razloge i planirane statističke aktivnosti koje bi novi OPZS realizovao, a koje bi trebalo da budu obuhvaćene narednim Programom.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-12/st-2"
+    },
+    {
+     "tekst": "Obrazloženi predlog dostavlja se direktoru Zavoda najkasnije godinu dana pre isteka važenja važećeg Programa, kako bi se blagovremeno mogao sprovesti postupak provere, koji u slučaju novog OPZS obuhvata proveru:",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-12/st-3"
+    },
+    {
+     "tekst": "– vršenja javnih ovlašćenja koje je neposredno ili posredno zasnovano na zakonu ili drugom propisu;",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-12/st-4"
+    },
+    {
+     "tekst": "– proizvodnja statistike primenom metodologija i standarda usklađenih sa nacionalnim i međunarodnim standardima i praksom koja se diseminira bez dodatne obrade.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-12/st-5"
+    },
+    {
+     "tekst": "Postupak provere sprovodi Komisija koju formira direktor Zavoda u skladu sa ovim Pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-12/st-6"
+    },
+    {
+     "tekst": "Postupak se sprovodi po skraćenoj proceduri, u direktnoj saradnji sa odnosnim subjektom, gde se vrši provera samo kriterijuma utvrđenih ovim članom.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-12/st-7"
+    },
+    {
+     "tekst": "Ukoliko Komisija proceni da su kriterijumi zadovoljeni, novi OPZS može dobiti status OPZS i biti utvrđen kao OPZS u narednom Programu, uz obavezu da najkasnije šest meseci pre isteka važenja tog Programa prođe redovan postupak provere statusa OPZS u skladu sa prethodnim članovima ovog Pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-12/st-8"
+    }
+   ],
+   "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Završne odredbe",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "OPZS prolazi kroz postupak provere statusa OPZS jednom u pet godina, osim u situaciji regulisanoj člana 8. stav 1. tačka 2. ovog Pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-13/st-1"
+    },
+    {
+     "tekst": "Statističke aktivnosti u Programu/Planu mogu predlagati institucije koje imaju status OPZS.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-13/st-2"
+    }
+   ],
+   "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-14/st-1"
+    }
+   ],
+   "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike/cl-14"
+  }
+ ],
+ "napomene_redakcije": [
+  {
+   "posle_clana": "14",
+   "tekst": "NAPOMENA IZDAVAČA: Ispravkom Pravilnika o postupku provere statusa odgovornih proizvođača zvanične statistike (\"Službeni glasnik RS\", broj 121/2026) objavljeni su obrasci UPITNIK 1 (Provera ispunjenosti kriterijuma iz člana 3.1. Pravilnika o postupku provere statusa OPZS) i UPITNIK 2 (Provera ispunjenosti kriterijuma iz člana 3.2. Pravilnika o postupku provere statusa OPZS) (vidi Ispravku - 121/2026-73)."
+  }
+ ],
+ "prilozi": [
+  {
+   "posle_clana": "14",
+   "tekst": [
+    "06 broj 010-1032",
+    "U Beogradu, 12. oktobra 2026. godine",
+    "Republički zavod za statistiku",
+    "V.d. direktora,",
+    "Branko Josipović, s.r."
+   ]
+  }
+ ]
+}

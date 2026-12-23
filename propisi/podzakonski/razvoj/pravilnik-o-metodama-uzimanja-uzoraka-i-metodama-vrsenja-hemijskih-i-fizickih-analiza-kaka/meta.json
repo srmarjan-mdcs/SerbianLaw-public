@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-metodama-uzimanja-uzoraka-i-metodama-vrsenja-hemijskih-i-fizickih-analiza-kaka",
+  "naziv": "Pravilnik o metodama uzimanja uzoraka i metodama vršenja hemijskih i fizičkih analiza kakao-zrna, kakao-proizvoda, proizvoda sličnih čokoladi, bombonskih proizvoda, krem-proizvoda, keksa i proizvoda srodnih keksu",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-standardizaciji",
+      "clanovi": [
+        "32"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/1987",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1987-06-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "41/1987",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ead2c5c6-6b9e-4b4b-be29-d5c6317abc3b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ead2c5c6-6b9e-4b4b-be29-d5c6317abc3b?lawActId=421421",
+    "pis_guid": "ead2c5c6-6b9e-4b4b-be29-d5c6317abc3b",
+    "pis_id": 421421,
+    "verzija_guid": "F28AD817-6DFE-4A5C-A9A9-C361D02CECDA",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1987/41/3",
+    "glasnici_u_pis": [
+      "41/1987"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cdf6e34e7760fa49bc4696c20bf31a0ba3be90bb82a5832d4cb62f8a287cd329",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

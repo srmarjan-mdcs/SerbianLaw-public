@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-visini-i-uslovima-koriscenja-naknade-za-ishranu-i-smestaj-za-vreme-putovanja-i",
+  "naziv": "Pravilnik o visini i uslovima korišćenja naknade za ishranu i smeštaj za vreme putovanja i boravka u drugom mestu",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 103. Zakona o osnovnim pravima boraca, vojnih invalida i porodica palih boraca (“Službeni list SRJ”, br. 24/98 i 29/98), savezni ministar za rad, zdravstvo i ocijalnu politiku propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "11. Boračka zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-07-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9cc8099f-5c02-489f-8aaf-23ed102ecc2a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9cc8099f-5c02-489f-8aaf-23ed102ecc2a?lawActId=423533",
+    "pis_guid": "9cc8099f-5c02-489f-8aaf-23ed102ecc2a",
+    "pis_id": 423533,
+    "verzija_guid": "F9AB2952-4A58-4E15-A665-CB785A47F6DB",
+    "eli": "/eli/rep/slsrj/ministarstva/pravilnik/1998/37/11",
+    "glasnici_u_pis": [
+      "37/1998"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9c68172ba22119b419667bbcebb8da4da83af9009a269548d1e37fe7863d4fbb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

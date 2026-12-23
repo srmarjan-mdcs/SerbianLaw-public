@@ -1,0 +1,90 @@
+{
+  "id": "pravilnik-o-vodjenju-evidencije-o-korisnicima-i-dokumentacije-o-strucnom-radu-u-ustanovama",
+  "naziv": "Pravilnik o vođenju evidencije o korisnicima i dokumentacije o stručnom radu u ustanovama socijalne zaštite",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za rad boračka i socijalna pitanja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-socijalnoj-zastiti",
+      "clanovi": [
+        "50",
+        "62",
+        "70"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "10. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/1993",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1993-08-17"
+    },
+    {
+      "broj": "10/2006",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2006-02-03"
+    },
+    {
+      "broj": "36/2008",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "59/2008",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2008-06-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "59/2008",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/89b6de5a-877c-4543-ac3d-07a61cc1e961",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/89b6de5a-877c-4543-ac3d-07a61cc1e961?lawActId=416779",
+    "pis_guid": "89b6de5a-877c-4543-ac3d-07a61cc1e961",
+    "pis_id": 416779,
+    "verzija_guid": "3653E4BF-940E-4592-BBB9-10B1692C36DD",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/1993/63/2",
+    "glasnici_u_pis": [
+      "63/1993",
+      "10/2006",
+      "36/2008",
+      "59/2008"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cf0050c02588b80332ad039a26d0d15491d04aeb20c16cadff3795930e37ab81",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[36/2008].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 63/1993, 10/2006, 59/2008; registar: 63/1993, 10/2006, 36/2008, 59/2008"
+    }
+  ]
+}

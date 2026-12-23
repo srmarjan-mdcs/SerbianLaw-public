@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-unutrasnjem-redu-i-cuvarskoj-sluzbi-specijalnog-rezervata-prirode-bagremara",
+  "naziv": "Pravilnik o unutrašnjem redu i čuvarskoj službi Specijalnog rezervata prirode „Bagremara”",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Javnog preduzeća „Vojvodinašume”",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "56"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-02-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7f3aec75-6bc2-4c01-a1ae-534aa6f7a64c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7f3aec75-6bc2-4c01-a1ae-534aa6f7a64c?lawActId=390791",
+    "pis_guid": "7f3aec75-6bc2-4c01-a1ae-534aa6f7a64c",
+    "pis_id": 390791,
+    "verzija_guid": "7D0E3F6A-BEC0-4A81-9627-868F3A1D2115",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2016/10/5",
+    "glasnici_u_pis": [
+      "10/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cbf7874aa20ba4acf29984b6115936a52be5de6aec47aa35f3abf86c10e7d2a2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

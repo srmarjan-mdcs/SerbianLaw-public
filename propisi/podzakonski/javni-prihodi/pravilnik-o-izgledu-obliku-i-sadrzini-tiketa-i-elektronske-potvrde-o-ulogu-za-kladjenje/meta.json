@@ -1,0 +1,61 @@
+{
+  "id": "pravilnik-o-izgledu-obliku-i-sadrzini-tiketa-i-elektronske-potvrde-o-ulogu-za-kladjenje",
+  "naziv": "Pravilnik o izgledu, obliku i sadržini tiketa i elektronske potvrde o ulogu za klađenje",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-igrama-na-srecu",
+      "clanovi": [
+        "88",
+        "102a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "7. Igre na sreću"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "58/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-07-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "58/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/edb12632-aa45-468e-89d9-addb9f7ec52a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/edb12632-aa45-468e-89d9-addb9f7ec52a?lawActId=438797",
+    "pis_guid": "edb12632-aa45-468e-89d9-addb9f7ec52a",
+    "pis_id": 438797,
+    "verzija_guid": "61c8db0b-1dd8-46a5-9a9a-c5e1f181a010",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2025/58/1",
+    "glasnici_u_pis": [
+      "58/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "371c3f6b6f4e559725e2dbeaa7c9717ad88bdb8f25dfc5adbd65993f628e5c2c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

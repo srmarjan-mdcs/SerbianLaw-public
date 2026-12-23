@@ -1,0 +1,776 @@
+{
+ "akt": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete",
+ "verzija": "81/2019",
+ "uvod": [
+  "Na osnovu člana 175. stav 6. Zakona o osnovama sistema obrazovanja i vaspitanja („Službeni glasnik RS”, br. 88/17, 27/18 – dr. zakon i 10/19) i člana 114. stav 4. Zakona o visokom obrazovanju („Službeni glasnik RS”, br. 88/17, 27/18 – dr. zakon, 73/18 i 67/19),",
+  "Ministar prosvete, nauke i tehnološkog razvoja donosi",
+  "PRAVILNIK",
+  "o Jedinstvenom informacionom sistemu prosvete",
+  "\"Službeni glasnik RS\", brojs 81 od 15. novembra 2019."
+ ],
+ "sluzbeni_glasnik": [
+  "81/2019"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se bliži uslovi i način uspostavljanja Jedinstvenog informacionog sistema prosvete, registara ustanova, akreditovanih visokoškolskih ustanova, akreditovanih studijskih programa, zaposlenih u ustanovama i visokoškolskim ustanovama, dece, učenika, odraslih i studenata, vođenja, prikupljanja, unosa, ažuriranja i dostupnosti podataka koji se unose u registre, kao i vrste statističkih izveštaja na osnovu podataka iz registara.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Jedinstveni informacioni sistem prosvete (u daljem tekstu: JISP) uspostavlja i njime upravlja ministarstvo nadležno za poslove obrazovanja i vaspitanja (u daljem tekstu: Ministarstvo).",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-2/st-1"
+    },
+    {
+     "tekst": "Ministarstvo obezbeđuje uslove za bezbednost i sigurnost tehničke opreme i softvera, kao i potrebne resurse za funkcionisanje JISP-a.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-2/st-2"
+    },
+    {
+     "tekst": "Tehničku podršku za poslove iz stava 2. ovog člana Ministarstvu pruža Kancelarija za informacione tehnologije i elektronsku upravu (u daljem tekstu: Kancelarija).",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-2/st-3"
+    },
+    {
+     "tekst": "Poslove iz stava 2. ovog člana Kancelarija obavlja u skladu sa zakonom kojima se uređuje zaštita podataka o ličnosti i dužna je da kao tajnu čuva sve podatke koje sazna tokom obavljanja tih poslova, osim ako je drugačije propisano.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-2/st-4"
+    },
+    {
+     "tekst": "Ministarstvo obezbeđuje i tehničke uslove u ustanovama za bezbedan, siguran, zaštićen, autentifikovan i autorizovan pristup JISP-u.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-2/st-5"
+    },
+    {
+     "tekst": "Ovlašćeno lice Ministarstva (u daljem tekstu: Administrator) obavlja poslove administriranja sistema, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-2/st-6"
+    },
+    {
+     "tekst": "Podaci iz JISP-a dostupni su isključivo u svrhu propisanu zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-2/st-7"
+    },
+    {
+     "tekst": "Administratoru je dozvoljen pristup podacima u JISP-u isključivo u svrhu administriranja sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-2/st-8"
+    },
+    {
+     "tekst": "Administrator je dužan da, u skladu sa zakonom kojima se uređuje zaštita podataka o ličnosti, kao tajnu čuva sve podatke koje sazna tokom obavljanja svojih dužnosti, osim ako je drugačije propisano.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-2/st-9"
+    },
+    {
+     "tekst": "Dužnost iz stava 9. ovog člana traje i nakon prestanka statusa Administratora, kao i po prestanku radnog angažovanja u Ministarstvu.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-2/st-10"
+    }
+   ],
+   "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Predškolska ustanova, osnovna i srednja škola i ustanova učeničkog standarda, (u daljem tekstu: ustanova), vode propisanu evidenciju na osnovu zakona kojim se uređuju osnove sistema obrazovanja i vaspitanja (u daljem tekstu: Zakon) i posebnih zakona kojima se uređuju predškolsko vaspitanje i obrazovanje, osnovno obrazovanje i vaspitanje, srednje obrazovanje i vaspitanje i učenički i studentski standard (u daljem tekstu: posebni zakon), a visokoškolska ustanova na osnovu zakona kojim se uređuje visoko obrazovanje.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-3/st-1"
+    },
+    {
+     "tekst": "Ministarstvo vodi registre:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-3/st-2/t-1",
+       "tekst": "1) ustanova i akreditovanih visokoškolskih ustanova;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-3/st-2/t-2",
+       "tekst": "2) akreditovanih studijskih programa;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-3/st-2/t-3",
+       "tekst": "3) zaposlenih u ustanovama i visokoškolskim ustanovama;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-3/st-2/t-4",
+       "tekst": "4) dece, učenika, odraslih i studenata."
+      }
+     ],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-3/st-2"
+    },
+    {
+     "tekst": "Ustanova, odnosno visokoškolska ustanova iz stava 1. ovog člana je dužna da obezbedi unos i ažuriranje podataka u registre, u skladu sa Zakonom, posebnim zakonom, odnosno zakonom kojim se uređuje visoko obrazovanje.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-3/st-3"
+    }
+   ],
+   "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtev za upis u registar iz člana 3. stav 2. tačka 1) ovog pravilnika Ministarstvu podnosi direktor ustanove, odnosno organ poslovođenja visokoškolske ustanove.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-4/st-1"
+    },
+    {
+     "tekst": "Zahtev iz stava 1. ovog člana podnosi se u pismenom obliku ili elektronski, sa dokazom o pravnom statusu ustanove, odnosno visokoškolske ustanove.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-4/st-2"
+    },
+    {
+     "tekst": "Kada se zahtev podnosi elektronski, potvrđuje se kvalifikovanim elektronskim sertifikatom ovlašćenog lica ustanove, odnosno visokoškolske ustanove.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-4/st-3"
+    },
+    {
+     "tekst": "Na osnovu zahteva iz stava 1. ovog člana Ministarstvo otvara pristupni nalog za ustanovu, odnosno visokoškolsku ustanovu, kao i za zaposlenog naznačenog u zahtevu kao lice ovlašćeno za unos podataka.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-4/st-4"
+    },
+    {
+     "tekst": "Direktor ustanove, odnosno organ poslovođenja visokoškolske ustanove, kao i imenovani zaposleni ustanove, putem pristupnog naloga, unosi u registar podatke iz člana 3. stav 2. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-4/st-5"
+    },
+    {
+     "tekst": "Direktor ustanove, odnosno organ poslovođenja visokoškolske ustanove, kao i imenovani zaposleni ustanove može da kreira i druge naloge i da određuje zaposlene odgovorne za unos i ažuriranje podataka u registru.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-4/st-6"
+    },
+    {
+     "tekst": "Direktor ustanove, odnosno organ poslovođenja visokoškolske ustanove, kao i zaposleni iz stava 6. ovog člana pristupa JISP-u upotrebom kvalifikovanog elektronskog sertifikata.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-4/st-7"
+    }
+   ],
+   "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Registar ustanova u sistemu obrazovanja i vaspitanja i učeničkog standarda",
+   "deo": null,
+   "glava": "II. REGISTRI",
+   "odeljak": "1. Registar ustanova",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Registar ustanova sadrži opšte podatke o ustanovi u sistemu obrazovanja i vaspitanja, i to o:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-5/st-1/t-1",
+       "tekst": "1) pravnom statusu: naziv i sedište ustanove, opština, grad i okrug; osnivač, broj i datum osnivačkog akta, broj i datum rešenja o verifikaciji, datum početka rada ustanove; matični broj, registarski broj i PIB; kontakt telefon, elektronska pošta i veb adresa; bankarski računi (za svaki račun: tip/namena, banka, broj računa);"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-5/st-1/t-2",
+       "tekst": "2) statusu ustanove u sistemu: predškolske ustanove, osnovne škole, osnovne škole za obrazovanje odraslih, osnovne muzičke škole, osnovne baletske, osnovne škole za obrazovanje i vaspitanje učenika sa smetnjama u razvoju i invaliditetom, srednje škole sa ili bez doma učenika (gimnazije, stručne škole, umetničke škole, mešovite škole, škole za učenike sa smetnjama u razvoju i invaliditetom, obrazovno-vaspitnog centra, ustanove vežbaonice, model ustanove, resursni centar, ustanove od posebnog interesa za Republiku Srbiju, ustanove od nacionalnog značaja za Republiku Srbiju), doma učenika, učeničkog centra, učeničkog odmarališta i učeničkog kulturnog centra;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-5/st-1/t-3",
+       "tekst": "3) programima: predškolskog vaspitanja i obrazovanja i pripremnom predškolskom programu; planovima i programima nastave i učenja u osnovnom i srednjem obrazovanju i vaspitanju, individualnim obrazovnim planovima, programima specijalističkog i majstorskog obrazovanja, programima obrazovanja za rad, stručno osposobljavanje i obuke; vaspitnog rada u ustanovama učeničkog standarda;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-5/st-1/t-4",
+       "tekst": "4) modelu obrazovanja – dualnom obrazovanju;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-5/st-1/t-5",
+       "tekst": "5) jeziku na kome se ostvaruje program – na srpskom jeziku, na jeziku nacionalne manjine, dvojezično – na srpskom jeziku i jeziku nacionalne manjine ili na srpskom jeziku i stranom jeziku, na stranom jeziku, na znakovnom jeziku, odnosno posebnom pismu ili tehničkom rešenju;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-5/st-1/t-6",
+       "tekst": "6) broju dece po uzrastu, učenika i odraslih po razredima, po vrsti programa obrazovanja i vaspitanja, odnosno obrazovnim profilima;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-5/st-1/t-7",
+       "tekst": "7) objektima – na osnovu građevinskog projekta ili projekta izvedenog stanja sa nomenklaturom i opisom prostora zgrada u sedištu i u izdvojenim objektima predškolske ustanove, odnosno izdvojenim odeljenjima škole, radnim jedinicama i izdvojenim objektima ustanova učeničkog standarda, njihovoj strukturi i kvadraturi, opremljenosti kabineta, laboratorija, radionica i biblioteke;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-5/st-1/t-8",
+       "tekst": "8) aktima ustanove: osnivačkom aktu, opštim aktima – statutu i svim pravilnicima sa tačnim nazivom, organom i datumom donošenja i stupanja na snagu, planskim aktima – predškolskom, školskom programu, odnosno programu vaspitnog rada, razvojnom planu, godišnjem planu rada, finansijskom planu, planu stručnog usavršavanja, sa datumima donošenja i važenja;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-5/st-1/t-9",
+       "tekst": "9) organima ustanove – organu upravljanja, odnosno privremenom organu upravljanja sa datumom imenovanja i trajanja mandata, imenima članova i predsednika, direktoru, odnosno vršiocu dužnosti direktora – broju i datumu rešenja o imenovanju, datumu stupanja na dužnost i trajanju mandata; nazivima savetodavnog i svih stručnih organa i timova;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-5/st-1/t-10",
+       "tekst": "10) rezultatima spoljašnjeg vrednovanja ustanove i kategorizacije ustanove učeničkog standarda;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-5/st-1/t-11",
+       "tekst": "11) finansijskim sredstvima koja su opredeljena u budžetu Republike Srbije, odnosno autonomne pokrajine i jedinice lokalne samouprave i o podacima o prihodima od proširene delatnosti i učeničke zadruge, i iz drugih izvora finansiranja u skladu sa zakonom, kao i njihovom trošenju;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-5/st-1/t-12",
+       "tekst": "12) drugi podaci od značaja za razvoj sistema obrazovanja i vaspitanja."
+      }
+     ],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-5/st-1"
+    },
+    {
+     "tekst": "Podaci iz registra ustanova su otvoreni podaci, javno dostupni na zvaničnoj internet stranici Ministarstva u mašinski obradivom obliku, osim podataka o finansijskim sredstvima koja se stiču iz budžeta Republike Srbije, odnosno autonomne pokrajine i jedinice lokalne samouprave i podataka o prihodima od proširene delatnosti i njihovom trošenju.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-5/st-2"
+    }
+   ],
+   "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Opšti i posebni podaci o objektima",
+   "deo": null,
+   "glava": "II. REGISTRI",
+   "odeljak": "1. Registar ustanova",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Opšti podaci iz člana 5. stav 1. tačka 7) jesu: naziv objekta, kratak opis objekta, njegov tip i namena u sedištu ustanove ili izdvojenom objektu predškolske ustanove, odnosno izdvojenom odeljenju škole i udaljenost u kilometrima od matične ustanove, adresa, poštanski broj, mesto, opština, grad i okrug, kontakt telefon; godina izgradnje, otvaranja, brojevi i datumi dozvola za izgradnju i upotrebu, tip vlasništva, broj katastarske parcele (sa prilogom prepisa liste nepokretnosti i kopije plana); korišćenje objekta za aktivnosti predškolskog vaspitanja i obrazovanja, odnosno za nastavu, smeštaj, ishranu, rad vaspitnih grupa, za vannastavne aktivnosti, administrativne i tehničke poslove, ostale namene, kao i napomene.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-6/st-1"
+    },
+    {
+     "tekst": "Posebni podaci iz člana 5. stav 1. tačka 7) odnose se na korišćenje objekata, i to na: korisnu površinu, njihov kapacitet, veličinu i broj nastavnih, vannastavnih, pratećih prostora, prostora namenjenih sportu i rekreaciji, otvorenih i zatvorenih, smeštajnih kapaciteta; na broj smena u radu; na broj, ukupni kapacitet i površinu restorana, kapacitet obroka dnevno, kapacitet užina dnevno, broj knjiga u bibliotečkom fondu, broj medija u medijateci, površina i broj mesta u čitaonici, smeštajne kapacitete.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-6/st-2"
+    },
+    {
+     "tekst": "Posebni podaci iz člana 5. stav 1. tačka 7) odnose se na infrastrukturu, i to: na elektro, vodovodni i kanalizacioni sistem – vrsta priključka, godine uvođenja, poslednjeg remonta i stanja, napomena; na sistem grejanja – vrsta priključka, glavni energent, alternativni energent, godine uvođenja i poslednjeg remonta, razvedeno po objektu, ukupna površina koja se greje, stanje, lokacija kotlarnice, napomena; na gromobrane – vrsta, godina uvođenja, godina poslednje kontrole, stanje, napomena; na protivpožarnu zaštitu – postojanje sistema detekcije i protivpožarnog sistema, nazivi i vrste sistema, godine uvođenja i poslednjih kontrola, broj protivpožarnih aparata i njihovo stanje i napomena; na pristupačnost objekta za lica sa smetnjama u razvoju i invaliditetom – platforma za pristup invalidskih kolica, lift, toaleti, asistivne tehnologije kojima ustanova raspolaže itd.; na muzičke instrumente – broj instrumenta po vrstama, tipu i starosti (pijanino-klavir, duvački instrumenti, gudački instrumenti i sl.); na podatke o računarima i računarskoj mreži – priključcima na Internet, tipu priključka i kapacitet, postojanje računarske mreže u objektu, da li je ceo objekat umrežen, broj računara u objektu (posebno računari stariji od dve godine, računari starosti od šest meseci do dve godine i računari stari do šest meseci), broj računara na računarskoj mreži, broj računara sa pristupom Internetu.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-6/st-3"
+    }
+   ],
+   "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Registar ustanova u sistemu visokog obrazovanja i studentskog standarda",
+   "deo": null,
+   "glava": "II. REGISTRI",
+   "odeljak": "1. Registar ustanova",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Registar visokoškolskih ustanova sadrži opšte podatke o visokoškolskoj ustanovi, i to o:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-7/st-1/t-1",
+       "tekst": "1) pravnom statusu: naziv i sedište visokoškolske ustanove; osnivač, broj i datum osnivačkog akta, broj i datum dozvole za rad, broj i datum uverenja o akreditaciji, datum početka rada visokoškolske ustanove; matični broj, registarski broj i PIB; kontakt telefon, elektronska pošta i veb adresa; tekući račun budžetskih/sopstvenih sredstava;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-7/st-1/t-2",
+       "tekst": "2) statusu visokoškolske ustanove u sistemu visokog obrazovanja: univerzitet, fakultet, umetnička akademija, akademija strukovnih studija, visoka škola, visoka škola strukovnih studija, kao i posebnom statusu – visokoškolske ustanove od nacionalnog značaja, studentski centar, odmaralište i studentski kulturni centar;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-7/st-1/t-3",
+       "tekst": "3) studijskim programima: naziv, vrsta, stepen, obim, oblast studija, akreditovani broj studenata; broj i datum uverenja o akreditaciji, odluka stručnog organa samostalne visokoškolske ustanove o ukidanju studijskog programa;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-7/st-1/t-4",
+       "tekst": "4) realizovanim kratkim programima studija i izdatim sertifikatima: naziv, obim, oblast; broj i datum akta o evidenciji od strane Nacionalnog akreditacionog tela;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-7/st-1/t-5",
+       "tekst": "5) školarini: merila za utvrđivanje visine školarine, visina školarine, redovne usluge u okviru ostvarivanja studijskog programa za jednu godinu studija;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-7/st-1/t-6",
+       "tekst": "6) sedmičnom fondu časova po studijskom programu za svaku godinu za predavanje i vežbe;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-7/st-1/t-7",
+       "tekst": "7) jeziku na kome se izvodi studijski program;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-7/st-1/t-8",
+       "tekst": "8) broju budžetskih i samofinansirajućih studenata po studijskom programu i po godini studija;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-7/st-1/t-9",
+       "tekst": "9) objektima u sedištu i van sedišta: opis strukture i kvadrature, opremljenosti, broj laboratorija i bibliotečkih jedinica, radnim jedinicama ustanova studentskog standarda i njihove kategorizacije;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-7/st-1/t-10",
+       "tekst": "10) aktima visokoškolske ustanove: osnivački akt i statut;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-7/st-1/t-11",
+       "tekst": "11) organima visokoškolske ustanove: organ upravljanja (datum imenovanja, trajanje mandata, sastav i imena članova i predsednika) i organ poslovođenja (ime i prezime, datum imenovanja, trajanja mandata);"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-7/st-1/t-12",
+       "tekst": "12) akreditaciji visokoškolske ustanove i rezultatima spoljašnjeg vrednovanja visokoškolske ustanove;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-7/st-1/t-13",
+       "tekst": "13) finansijskim sredstvima: iz budžeta Republike Srbije, odnosno autonomne pokrajine i sopstveni prihodi i njihovo trošenje;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-7/st-1/t-14",
+       "tekst": "14) drugi podaci od značaja za razvoj sistema visokog obrazovanja i za uključivanje u evropski prostor visokog obrazovanja."
+      }
+     ],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-7/st-1"
+    },
+    {
+     "tekst": "Podaci iz registra iz stava 1. ovog člana su otvoreni podaci, osim podataka o sopstvenim prihodima i njihovom trošenju, javno su dostupni na zvaničnoj internet stranici Ministarstva, u mašinski obradivom obliku za korišćenje i dalje objavljivanje.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. REGISTRI",
+   "odeljak": "2. Registar akreditovanih studijskih programa",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U Registar akreditovanih studijskih programa visokoškolska ustanova unosi i ažurira podatke o:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-8/st-1/t-1",
+       "tekst": "1) akreditovanom studijskom programu, akreditaciji, vrsti studija, ustanovi na kojoj se realizuje, naučno, odnosno umetničko polje i oblast, jezik na kojem se izvodi, školarini, broj studenata koji se finansira iz budžeta po godinama studija, broju studenata koji se sami finansiraju po godinama studija, broj studenata koji su završili studijski program i ostali podaci od značaja za praćenje realizacije studijskog programa;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-8/st-1/t-2",
+       "tekst": "2) kratkim programima studija: naziv, obim, oblast; broj i datum akta o evidenciji od strane Nacionalnog akreditacionog tela;"
+      }
+     ],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-8/st-1"
+    },
+    {
+     "tekst": "Podaci iz registra iz stava 1. ovog člana su otvoreni podaci, javno dostupni na zvaničnoj internet stranici Ministarstva, u mašinski obradivom obliku za korišćenje i dalje objavljivanje.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-8/st-2"
+    }
+   ],
+   "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Registar zaposlenih u sistemu obrazovanja i vaspitanja i ustanovama učeničkog standarda",
+   "deo": null,
+   "glava": "II. REGISTRI",
+   "odeljak": "3. Registar zaposlenih",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U registar zaposlenih, ustanova unosi i ažurira podatke o identitetu i profesionalnom statusu zaposlenih.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-9/st-1"
+    },
+    {
+     "tekst": "Podaci o identitetu jesu: ime, prezime, ime jednog roditelja, jedinstveni matični broj građana (u daljem tekstu: JMBG), pol, datum, mesto i država rođenja, državljanstvo, mesto, opština i država stanovanja sa adresom, kontakt telefon i adresa elektronske pošte.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-9/st-2"
+    },
+    {
+     "tekst": "Podaci o profesionalnom statusu jesu:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-9/st-3/t-1",
+       "tekst": "1) nivo, odnosno stepen i vrsta stečenog obrazovanja prema Nacionalnom okviru kvalifikacija Republike Srbije, naziv i sedište škole, odnosno visokoškolske ustanove u kojoj je stečen najviši stepen obrazovanja i jezik na kome je stečeno osnovno, srednje i visoko obrazovanje;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-9/st-3/t-2",
+       "tekst": "2) naziv ustanove:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-9/st-3/t-2/pt-1",
+         "tekst": "(1) u kojoj je u radnom odnosu na osnovu ugovora o radu (broj i datum ugovora) – radni odnos u jednoj ili više ustanova sa punim ili nepunim radnim vremenom (procenat radnog vremena), na neodređeno ili određeno vreme (period trajanja radnog odnosa), u svojstvu pripravnika i na probnom radu;"
+        },
+        {
+         "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-9/st-3/t-2/pt-2",
+         "tekst": "(2) iz koje je zaposleni upućen na rad u inostranstvo – broj i datum rešenja ministra nadležnog za poslove obrazovanja i vaspitanja (u daljem tekstu: ministar), država, mesto, ustanova i period na koje se upućuje;"
+        },
+        {
+         "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-9/st-3/t-2/pt-3",
+         "tekst": "(3) radno angažovan van radnog odnosa na osnovu ugovora: o izvođenju nastave ili za polaganje ispita, o stručnom usavršavanju sa pripravnikom-stažistom, o delu, o privremenim i povremenim poslovima, o zastupanju ili posredovanju;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-9/st-3/t-3",
+       "tekst": "3) radni staž za svaki prethodni radni odnos u obrazovanju i vaspitanju: datum početka i završetka rada, naziv i sedište svake ustanove u kojoj je imao svojstvo zaposlenog;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-9/st-3/t-4",
+       "tekst": "4) datum položenog ispita i broj dozvole za rad nastavnika, vaspitača i stručnog saradnika (u daljem tekstu: licenca); datum položenog ispita za sekretara i broj dozvole za rad sekretara (u daljem tekstu: licenca za sekretara), odnosno naziv organa, broj i datum uverenja o položenom pravosudnom ili stručnom ispitu za zaposlene u organima državne uprave ili državnom stručnom ispitu koji se smatra licencom za sekretara; datum položenog ispita za direktora i broj dozvole za rad direktora (u daljem tekstu: licenca za direktora); broj i datum rešenja ministra o suspenziji ili oduzimanju licence nastavnika, vaspitača i stručnog saradnika, broj i datum rešenja ministra o oduzimanju licence za direktora;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-9/st-3/t-5",
+       "tekst": "5) stručno usavršavanje pohađanjem: odobrenih programa obuka, domaćih ili stranih stručnih skupova – kongresa, sabora, susreta, dana, konferencija, savetovanja, simpozijuma, okruglog stola, tribine, vebinera, letnje ili zimske škole, stručnog i studijskog putovanja i projekta mobilnosti, ostvarivanjem mentorstva u okviru studentske prakse koja ima status ustanove vežbaonice; sa brojem bodova za petogodišnji period;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-9/st-3/t-6",
+       "tekst": "6) karijerno napredovanje: sticanje zvanja pedagoškog savetnika, samostalnog pedagoškog savetnika, višeg pedagoškog savetnika i visokog pedagoškog savetnika – zvanje, broj i datum rešenja direktora ustanove; izbor za savetnika – spoljnog saradnika, broj i datum rešenja ministra o stavljanju na listu, broj i datum rešenja o isključenju sa liste;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-9/st-3/t-7",
+       "tekst": "7) kretanje u službi – mentor pripravnika, mentor na studentskoj praksi, pomoćnik direktora, vršilac dužnosti direktora, zamenik direktora, direktor."
+      }
+     ],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-9/st-3"
+    },
+    {
+     "tekst": "Ustanova čiji je osnivač Republika Srbija, autonomna pokrajina i jedinica lokalne samouprave unosi u registar zaposlenih podatke o plati i podacima za njen obračun i isplatu, kao i podatak o karijernom napredovanju sticanjem zvanja u okviru odobrenog broja.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-9/st-4"
+    },
+    {
+     "tekst": "Podaci iz stava 4. ovog člana za obračun i isplatu plate, odnosno naknade plate i njen iznos jesu podaci koji se odnose na zaposlenog (propisani osnovni i dodatni koeficijent, koeficijent za odeljensko starešinstvo, dodatak za minuli rad, obim radnog vremena u odnosu na normu časova) i podaci koji se odnose na obračun bruto plate, odnosno naknade (bruto osnovica za obračun, broj sati – za redovan rad, za plaćeno odsustvo na teret poslodavca, za rad na državni praznik, za noćni rad, za odsustva na teret fondova, neplaćenog odsustva i prekovremenog rada i procenat prekonormnog rada, bruto naknada za neraspoređenog zaposlenog, bruto iznos zarade iz ostalih i sopstvenih izvora ustanove, propisana osnovica za doprinose, minimalna cena rada i stope poreza na zarade, iznos neoporezivog dela zarade i doprinosi na teret zaposlenog i na teret poslodavca).",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-9/st-5"
+    },
+    {
+     "tekst": "Od podataka iz registra zaposlenih dostupni su javnosti: ime i prezime, stepen i vrsta obrazovanja, ustanova u kojoj je angažovan, podaci o stručnom ispitu, odnosno licenci i karijernom napredovanju.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-9/st-6"
+    }
+   ],
+   "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Registar zaposlenih u sistemu visokog obrazovanja",
+   "deo": null,
+   "glava": "II. REGISTRI",
+   "odeljak": "3. Registar zaposlenih",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U Registar zaposlenih u sistemu visokog obrazovanja visokoškolska ustanova ustanova unosi i ažurira podatke o:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-10/st-1/t-1",
+       "tekst": "1) identitetu: ime i prezime, ime jednog roditelja, pol, JMBG, državljanstvo, broj pasoša za strane državljane, datum i mesto rođenja, država stalnog stanovanja, nacionalna pripadnost u skladu sa zakonom, službeni kontakt telefon i e-mail adresa;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-10/st-1/t-2",
+       "tekst": "2) stečenom obrazovanju: nivo, odnosno stepen i vrsta stečenog obrazovanja prema Nacionalnom okviru kvalifikacija Republike Srbije, jezik na kome je stečeno osnovno i srednje obrazovanje, godina, država, mesto i ustanova na kojoj je stečen najviši stepen obrazovanja;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-10/st-1/t-3",
+       "tekst": "3) radno-pravnom statusu nastavnog i nenastavnog osoblja zaposlenog u visokoškolskoj ustanovi, nastavno-naučno, nastavno-umetničko, odnosno saradničko zvanje, godina i visokoškolska ustanova izbora u nastavno-naučno, nastavno-umetničko, odnosno saradničko zvanje, vrsta ugovora o angažovanju, procenat radnog angažovanja u visokoškolskoj ustanovi, vrsta i procenat angažovanja u drugoj visokoškolskoj ustanovi u Republici Srbiji ili inostranstvu, naziv radnog mesta i drugi podaci u skladu sa zakonom;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-10/st-1/t-4",
+       "tekst": "4) zaposlenima za visokoškolske ustanove čiji je osnivač Republika Srbija, koeficijent na osnovu kojeg se vrši obračun plate, u skladu sa zakonom."
+      }
+     ],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-10/st-1"
+    },
+    {
+     "tekst": "Podaci iz stava 1. ovog člana o imenu i prezimenu, mestu i ustanovi na kojoj je stečen najviši stepen obrazovanja, trenutno nastavno-naučno, nastavno-umetničko, odnosno saradničko zvanje i godina i visokoškolska ustanova izbora u nastavno-naučno, nastavno-umetničko, odnosno saradničko zvanje i radno mesto su otvoreni podaci, javno dostupni na zvaničnoj internet stranici Ministarstva u mašinski obradivom obliku za korišćenje i dalje objavljivanje.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-10/st-2"
+    }
+   ],
+   "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Registar zaposlenih u sistemu studentskog standarda",
+   "deo": null,
+   "glava": "II. REGISTRI",
+   "odeljak": "3. Registar zaposlenih",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U Registar zaposlenih u sistemu studentskog standarda, ustanova studentskog standarda unosi i ažurira podatke o:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-11/st-1/t-1",
+       "tekst": "1) identitetu: ime i prezime, ime jednog roditelja, pol, JMBG, državljanstvo, broj pasoša za strane državljane, datum i mesto rođenja, država stalnog stanovanja, nacionalna pripadnost u skladu sa zakonom, službeni kontakt telefon i e-mail adresa;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-11/st-1/t-2",
+       "tekst": "2) stečenom obrazovanju: nivo, odnosno stepen i vrsta stečenog obrazovanja prema Nacionalnom okviru kvalifikacija Republike Srbije, jezik na kome je stečeno osnovno i srednje obrazovanje, godina, država, mesto i ustanova na kojoj je stečen najviši stepen obrazovanja;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-11/st-1/t-3",
+       "tekst": "3) radno-pravnim statusu:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-11/st-1/t-3/pt-1",
+         "tekst": "(1) u radnom odnosu na osnovu ugovora o radu (broj i datum ugovora) – radni odnos u jednoj ili više ustanova sa punim ili nepunim radnim vremenom (procenat radnog vremena), na neodređeno ili određeno vreme (period trajanja radnog odnosa), u svojstvu pripravnika i na probnom radu;"
+        },
+        {
+         "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-11/st-1/t-3/pt-2",
+         "tekst": "(2) radno angažovan van radnog odnosa na osnovu ugovora: o stručnom usavršavanju sa pripravnikom-stažistom, o delu, o privremenim i povremenim poslovima, o autorskom delu, preko omladinske ili studentske zadruge, o zastupanju ili posredovanju;"
+        },
+        {
+         "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-11/st-1/t-3/pt-3",
+         "tekst": "(3) radni staž za svaki prethodni radni odnos (u sistemu obrazovanja i vaspitanja) datum početka i završetka rada, naziv i sedište svake ustanove u kojoj je imao svojstvo zaposlenog;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-11/st-1/t-4",
+       "tekst": "4) zaposlenima u ustanovama studentskog standarda čiji je osnivač Republika Srbija: koeficijent na osnovu kojeg se vrši obračun plate u skladu sa zakonom."
+      }
+     ],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Registar dece, učenika i odraslih",
+   "deo": null,
+   "glava": "II. REGISTRI",
+   "odeljak": "4. Registar dece, učenika i odraslih i registar studenata",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ustanova unosi podatke u Registar dece, učenika i odraslih i ažurira ih preko svog pristupnog naloga.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-12/st-1"
+    },
+    {
+     "tekst": "Ustanova unosi u Registar podatke za određivanje identiteta, obrazovnog, socijalnog i funkcionalnog statusa dece, učenika i odraslih, na osnovu evidencija koje vodi i čiji je rukovalac.",
+     "tacke": [
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-12/st-2/t-1",
+       "tekst": "1) Podaci za određivanje identiteta deteta, učenika i odraslog su: jedinstveni obrazovni broj (u daljem tekstu: JOB), pol, datum, mesto i država rođenja, mesto i država stanovanja, kontakt telefon, nacionalna pripadnost (izjašnjavanje o nacionalnoj pripadnosti nije obavezno)."
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-12/st-2/t-2",
+       "tekst": "2) Podaci za određivanje obrazovnog statusa:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-12/st-2/t-2/pt-1",
+         "tekst": "(1) deteta u predškolskom vaspitanju i obrazovanju jesu podaci o: vrsti ustanove, vrsti i trajanju predškolskog programa, vaspitnoj, odnosno razvojnoj grupi u koju je upisano dete, jeziku na kojem se izvodi vaspitno-obrazovni rad, individualnom vaspitno-obrazovnom planu, maternjem jeziku i nacionalnoj pripadnosti (izjašnjavanje o nacionalnoj pripadnosti nije obavezno);"
+        },
+        {
+         "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-12/st-2/t-2/pt-2",
+         "tekst": "(2) učenika i odraslog u osnovnom obrazovanju i vaspitanju jesu podaci o: prethodno završenom nivou vaspitanja i obrazovanja i jeziku na kome je završen (pripremni predškolski program); vrsti škole, grupi, odeljenju, razredu u koji je upisan, trajanju osnovnog obrazovanja i vaspitanja, jeziku na kojem se izvodi obrazovno-vaspitni rad, maternjem jeziku, nacionalnoj pripadnosti (izjašnjavanje nije obavezno); organizaciji obrazovno-vaspitnog rada, obaveznim predmetima i izbornim programima i aktivnostima, stranim jezicima, individualnom obrazovnom planu, dopunskoj i dodatnoj nastavi, celodnevnoj nastavi i produženom boravku, boravku u ustanovi učeničkog standarda, vannastavnim aktivnostima za koje se opredelio i drugim oblastima školskog programa u kojima učestvuje; učešću na takmičenjima, pohvalama i nagradama; ocenama, položenim ispitima, izostancima, vladanju – izrečenim vaspitnim i vaspitno-disciplinskim merama na kraju prvog i drugog polugodišta; učešću u radu organa škole i opredeljenju za nastavak obrazovanja; izdatim javnim ispravama;"
+        },
+        {
+         "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-12/st-2/t-2/pt-3",
+         "tekst": "(3) učenika u srednjem obrazovanju i vaspitanju jesu podaci o: prethodno završenom programu obrazovanja i vaspitanja, odnosno nivou obrazovanja i jeziku na kojem je završen prethodni nivo obrazovanja i vaspitanja; školi, području rada, obrazovnom profilu, smeru, grupi, razredu u koji je upisan, trajanju obrazovanja i vaspitanja; svojstvu redovnog, odnosno vanrednog učenika, maternjem jeziku, jeziku na kojem se izvodi obrazovno-vaspitni rad, obaveznim predmetima i izbornim programima, individualnom obrazovnom planu; ocenama, položenim ispitima, izostancima, vladanju - izrečenim vaspitnim i vaspitno-disciplinskim merama na kraju prvog i drugog polugodišta, pohvalama i nagradama stečenim tokom obrazovanja, izdatim javnim ispravama, boravku u ustanovi učeničkog standarda."
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-12/st-2/t-3",
+       "tekst": "3) Podaci za određivanje socijalnog statusa deteta, učenika i odraslog jesu: pripadnost socijalno ugroženim kategorijama stanovništva – o primanju novčane socijalne pomoći, mogućnost obezbeđivanja udžbenika, knjiga, pribora i opreme za učenje, užine; uslovi stanovanja i stanje porodice – broj članova porodičnog domaćinstva, stanovanje u stanu, kući, porodičnoj kući, podstanarstvo ili drugi oblici stanovanja, stanovanje u domu, korišćenje učeničkog kredita i stipendije i stipendije za izuzetno nadarene učenike, korišćenje svoje sobe, udaljenost domaćinstva od ustanove; socijalni status roditelja – stečen nivo obrazovanja, zanimanje i oblik zaposlenja."
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-12/st-2/t-4",
+       "tekst": "4) Podaci za određivanje funkcionalnog statusa deteta, učenika i odraslog: podaci dobijeni na osnovu procene potreba za pružanjem dodatne obrazovne, zdravstvene i socijalne podrške koju utvrđuje interresorna komisija, odnosno ustanova i unose se u registar kao podatak o postojanju funkcionalnih poteškoća u domenu vida, sluha, grube ili fine motorike, intelektualnih poteškoća, poteškoća sa komunikacijom, sa ponašanjem i socijalizacijom i podaci za ostvarivanje prava na smeštaj ili oporavak u ustanovi učeničkog standarda."
+      }
+     ],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-12/st-2"
+    },
+    {
+     "tekst": "Ustanova unosi i ažurira podatke iz stava 2, ovog člana preko svog pristupnog naloga preko JOB-a.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-12/st-3"
+    }
+   ],
+   "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Registar studenata",
+   "deo": null,
+   "glava": "II. REGISTRI",
+   "odeljak": "4. Registar dece, učenika i odraslih i registar studenata",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U Registar studenata visokoškolska ustanova unosi i ažurira podatke:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-13/st-1/t-1",
+       "tekst": "1) o studentu: godište, mesto i država rođenja, mesto i država stalnog stanovanja, nacionalna pripadnost u skladu sa zakonom, bračni status;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-13/st-1/t-2",
+       "tekst": "2) za određivanje obrazovnog statusa studenata: prethodno završeno obrazovanje, jezik na kojem je stečeno osnovno i srednje obrazovanje, upisani studijski program, vrsta studija, godina studija i godina prvog upisa na studijski program, godina završetka studijskog programa, prosečna ocena u toku studija, jezik na kome se izvodi studijski program, podaci o ostvarenim ESPB bodovima, i izdatim javnim ispravama;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-13/st-1/t-3",
+       "tekst": "3) za određivanje socijalnog statusa studenata: način finansiranja studija, način izdržavanja tokom studija, korišćenje studentskog kredita i stipendije i stipendije za izuzetno nadarene studente, radni status studenta tokom studiranja, najviše stečeni nivo obrazovanja roditelja ili izdržavaoca;"
+      },
+      {
+       "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-13/st-1/t-4",
+       "tekst": "4) za određivanje zdravstvenog statusa studenata, odnosno potreba za pružanjem dodatne podrške prilikom obavljanja svakodnevnih aktivnosti na visokoškolskoj ustanovi, podaci za ostvarivanje prava na smeštaj ili oporavak u ustanovi studentskog standarda."
+      }
+     ],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-13/st-1"
+    },
+    {
+     "tekst": "Visokoškolska ustanova unosi i ažurira podatke iz stava 1. ovog člana preko svog pristupnog naloga preko JOB-a.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-13/st-2"
+    },
+    {
+     "tekst": "Rukovalac podacima iz stava 1. ovog člana je Ministarstvo.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-13/st-3"
+    }
+   ],
+   "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Odnos evidencije i registara",
+   "deo": null,
+   "glava": "II. REGISTRI",
+   "odeljak": "4. Registar dece, učenika i odraslih i registar studenata",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ustanova vodi evidencije o detetu, učeniku i odraslom, uspehu i ispitima, obrazovno-vaspitnom radu, elektronski ili na propisanom obrascu.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-14/st-1"
+    },
+    {
+     "tekst": "Podaci iz evidencije iz stava 1. ovog člana unose se u automatizovanom postupku u odgovarajući registar zaposlenih, dece, učenika i odraslih, a ako ih ustanova vodi na propisanim obrascima – unose se ručno.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-14/st-2"
+    },
+    {
+     "tekst": "Visokoškolska ustanova vodi propisanu evidenciju u štampanom i elektronskom obliku, u skladu sa zakonom kojim se uređuje visoko obrazovanje.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-14/st-3"
+    },
+    {
+     "tekst": "Ustanova studentskog standarda vodi propisanu evidenciju u štampanom ili elektronskom obliku, u skladu sa zakonom kojim se uređuje studentski standard.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-14/st-4"
+    },
+    {
+     "tekst": "Podaci iz evidencije iz stava 3. ovog člana unose se u automatizovanom postupku u odgovarajući registar, a ako ih visokoškolska ustanova vodi u štampanom obliku, unose se ručno.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-14/st-5"
+    }
+   ],
+   "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Unos i ažuriranje podataka",
+   "deo": null,
+   "glava": "III. UNOS, AŽURIRANJE, PRISTUP PODACIMA U REGISTRIMA I STATISTIČKI IZVEŠTAJI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Direktor ustanove, odnosno organ poslovođenja visokoškolske ustanove odgovoran je za tačan unos podataka iz člana 3. stav 2. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-15/st-1"
+    },
+    {
+     "tekst": "Podaci koje u evidencijama ustanova vodi elektronski, unose se u automatizovanom postupku u odgovarajuće registre.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-15/st-2"
+    },
+    {
+     "tekst": "U ustanovama u kojima se evidencije vode na propisanim obrascima, direktor ustanove odnosno organ poslovođenja visokoškolske ustanove ovlašćuje zaposleno, za unos i ažuriranje podataka u odgovarajuće registre, a ukoliko je potrebno može ovlastiti i veći broj zaposlenih.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-15/st-3"
+    },
+    {
+     "tekst": "Ključ za unos podataka u Registar dece, učenika, odraslih i studenata jeste JOB.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-15/st-4"
+    },
+    {
+     "tekst": "Unos podataka u registre i ažuriranje podataka u registrima ustanova obavlja u skladu sa rokovima koji su propisani zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-15/st-5"
+    }
+   ],
+   "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Pristup podacima i statistički izveštaji",
+   "deo": null,
+   "glava": "III. UNOS, AŽURIRANJE, PRISTUP PODACIMA U REGISTRIMA I STATISTIČKI IZVEŠTAJI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Statistički izveštaji izrađuju se na osnovu javno dostupnih podataka u registrima iz člana 3. stav 2. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-16/st-1"
+    },
+    {
+     "tekst": "Statistički izveštaji za čiju izradu se koriste i podaci koji nisu javno dostupni, moraju biti u agregiranom obliku koji obezbeđuje zaštitu podataka o identitetu ličnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-16/st-2"
+    }
+   ],
+   "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Završne odredbe",
+   "deo": null,
+   "glava": "III. UNOS, AŽURIRANJE, PRISTUP PODACIMA U REGISTRIMA I STATISTIČKI IZVEŠTAJI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-17/st-1"
+    }
+   ],
+   "id": "pravilnik-o-jedinstvenom-informacionom-sistemu-prosvete/cl-17"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "17",
+   "tekst": [
+    "Broj 110-00-00180/2019-04",
+    "U Beogradu, 29. oktobra 2019. godine",
+    "Ministar,",
+    "Mladen Šarčević, s.r."
+   ]
+  }
+ ]
+}

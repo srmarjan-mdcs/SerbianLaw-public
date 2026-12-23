@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-utvrdjivanju-visine-i-nacina-obracuna-naknada-za-koriscenje-prirodnih-vrednost",
+  "naziv": "Pravilnik o utvrđivanju visine i načina obračuna naknada za korišćenje prirodnih vrednosti i usluga u Parku prirode Golija",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Javnog preduzeća za gazdovanje šumama „Srbijašume”",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-sumama",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zastiti-zivotne-sredine",
+      "clanovi": [
+        "55"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-06-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ac2e5e6f-6826-45a7-9de0-6f8f92862520",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ac2e5e6f-6826-45a7-9de0-6f8f92862520?lawActId=425169",
+    "pis_guid": "ac2e5e6f-6826-45a7-9de0-6f8f92862520",
+    "pis_id": 425169,
+    "verzija_guid": "DF74216D-F669-4F54-80AF-1A751DB3531F",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2003/63/2",
+    "glasnici_u_pis": [
+      "63/2003"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d15f3e52da4bd3bb417ea1c19c9b7951fc49cddec089fc25e758bcf275301e31",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

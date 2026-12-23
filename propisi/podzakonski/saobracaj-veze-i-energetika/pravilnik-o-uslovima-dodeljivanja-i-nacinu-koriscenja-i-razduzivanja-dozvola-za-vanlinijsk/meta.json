@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-uslovima-dodeljivanja-i-nacinu-koriscenja-i-razduzivanja-dozvola-za-vanlinijsk",
+  "naziv": "Pravilnik o uslovima dodeljivanja i načinu korišćenja i razduživanja dozvola za vanlinijski prevoz putnika",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-prevozu-putnika-u-drumskom-saobracaju",
+      "clanovi": [
+        "132"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "82/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-09-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "82/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3e78cd9b-d3d5-4a5a-b194-39d13d7f0f6f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3e78cd9b-d3d5-4a5a-b194-39d13d7f0f6f?lawActId=423798",
+    "pis_guid": "3e78cd9b-d3d5-4a5a-b194-39d13d7f0f6f",
+    "pis_id": 423798,
+    "verzija_guid": "493C30A0-F151-4C70-9D5D-3CA02AA61896",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2017/82/3",
+    "glasnici_u_pis": [
+      "82/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c9e0508c1163860f84a03235f9337bb80468dd6afd9dbda218e2db2085cb6b22",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

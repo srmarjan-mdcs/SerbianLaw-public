@@ -1,0 +1,2232 @@
+{
+ "akt": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn",
+ "verzija": "30/2024",
+ "uvod": [
+  "Na osnovu člana 76. stav 12. Zakona o elektronskim komunikacijama („Službeni glasnik RS”, broj 35/23),",
+  "Savet Regulatornog tela za elektronske komunikacije i poštanske usluge na 35. sednici četvrtog saziva održanoj 29. marta 2024. godine, donosi",
+  "PRAVILNIK",
+  "o primeni troškovnog principa i izveštavanju od strane privrednog subjekta sa značajnom tržišnom snagom u oblasti elektronskih komunikacija",
+  "\"Službeni glasnik RS\", broj 30 od 5. aprila 2024."
+ ],
+ "sluzbeni_glasnik": [
+  "30/2024"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "1. Predmet",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pravilnikom o primeni troškovnog principa i izveštavanju od strane privrednog subjekta sa značajnom tržišnom snagom u oblasti elektronskih komunikacija uređuju se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-1/st-1/t-1",
+       "tekst": "1) načela, modeli i osnovna metodologija obračuna troškova i učinaka sa kalkulacijom cena tržišnih usluga privrednog subjekta sa značajnom tržišnom snagom (u daljem tekstu: privredni subjekt sa ZTS) u oblasti elektronskih komunikacija primenom modela istorijskih troškova, modela tekućih troškova i modela dugoročnih inkrementalnih troškova;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-1/st-1/t-2",
+       "tekst": "2) načela i pravila za primenu odvojenih računa prihoda, rashoda, dobitka ili gubitka, imovine i obaveza po vrstama tržišnih usluga, u delu koji uslugama neposredno pripadaju ili se na njih mogu alocirati (računovodstvo po segmentima);"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-1/st-1/t-3",
+       "tekst": "3) načela i pravila za obračun troškova kapitala po vrstama tržišnih usluga (konačnih učinaka) i formiranje predloga prodajnih cena privrednog subjekta sa ZTS;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-1/st-1/t-4",
+       "tekst": "4) način prikupljanja podataka od privrednog subjekta sa ZTS na relevantnom tržištu za primenu modela dugoročnih inkrementalnih troškova i utvrđivanje troškovno zasnovanih cena regulisanih veleprodajnih usluga privrednog subjekta sa ZTS;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-1/st-1/t-5",
+       "tekst": "5) materijalna i formalna sadržina, način i rokovi dostavljanja zvaničnih i internih regulatornih finansijskih izveštaja privrednog subjekta sa ZTS Regulatornom telu za elektronske komunikacije i poštanske usluge (u daljem tekstu: Regulator)."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "2. Ciljevi",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ciljevi ovog pravilnika su da se njegovom primenom, za potrebe Regulatora i privrednih subjekata obezbedi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-2/st-1/t-1",
+       "tekst": "1) odgovarajuća poslovno-finansijska informaciona podloga za planiranje i kontrolu aktivnosti usmerenih na stvaranje i očuvanje odnosa na tržištu usluga elektronskih komunikacija;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-2/st-1/t-2",
+       "tekst": "2) pouzdane informacije o troškovima, prihodima, dobicima (ili gubicima) i imovini (angažovanom kapitalu) po svim vrstama tržišnih usluga privrednog subjekta sa ZTS na način kao da te usluge proizvode i prodaju posebna pravna lica, a u svrhu utvrđivanja posebnog tarifnog režima za usluge pod isključivom poslovnom nadležnošću privrednog subjekta sa ZTS po metodu „troškovi plus”, odnosno jedinični troškovi takvih usluga uvećani za odgovarajući prinos na kapital angažovan u proizvodnji i prodaji usluga, uz uvažavanje opravdanih poslovnih interesa privrednog subjekta sa ZTS, zaštitu interesa korisnika usluga i sprečavanje troškovnog ili cenovnog subvencionisanja između regulisanih usluga i neregulisanih usluga;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-2/st-1/t-3",
+       "tekst": "3) potpuni sistem pouzdanih, proverljivih i transparentnih kalkulacija delimičnih učinaka (internih usluga) centara troškova, odnosno vrsta ili grupa aktivnosti čiji se troškovi interno realociraju i konačnih učinaka (tržišnih usluga) privrednog subjekta sa ZTS;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-2/st-1/t-4",
+       "tekst": "4) obaveza formiranja odgovarajućeg internog obračunskog sistema, pre svega Obračuna troškova i učinaka (klasa 9 Kontnog okvira), ali i odgovarajućih analitičkih aspekata (odvajanja računa imovine i obaveza, odnosno angažovanog kapitala) u Finansijskom računovodstvu privrednog subjekta sa ZTS, kao i obaveza usaglašavanja tog sistema sa Regulatorom i njegova dostupnost Regulatoru;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-2/st-1/t-5",
+       "tekst": "5) pouzdane informacije o uslugama, strukturi mreže i troškovima mrežnih elemenata koji se koriste za pružanje usluga od strane privrednog subjekta sa ZTS, u svrhu utvrđivanja posebnog tarifnog režima za regulisane veleprodajne usluge po modelu dugoročnih inkrementalnih troškova, uz uvažavanje opravdanih poslovnih procesa privrednog subjekta sa ZTS, zaštitu interesa korisnika usluga i sprečavanje troškovnog ili cenovnog subvencionisanja između regulisanih i neregulisanih usluga."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "3. Načela i modeli obračuna troškova i učinaka sa kalkulacijom",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Obračun troškova i učinaka sa kalkulacijom, odnosno primena troškovnog principa i odvojenih računa po vrstama usluga elektronskih komunikacija kod privrednog subjekta sa ZTS koji pruža više vrsta usluga zasniva se na sledećim načelima:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-3/st-1/t-1",
+       "tekst": "1) načelo potpunosti, koje se odnosi na obračun i izveštajno iskazivanje svih primarnih i sekundarnih troškova i priznatih učinaka po svim centrima (mestima) troškova, odnosno po svim aktivnostima ili grupama aktivnosti, kao i po svim nosiocima troškova (tržišnim uslugama), u smislu obuhvatanja i izveštajnog iskazivanja prihoda, rashoda i rezultata po svim tržišnim uslugama ili/i po geografskim područjima i u smislu obuhvatanja i izveštajnog iskazivanja angažovanog kapitala, merenog vrednošću angažovane imovine, po svim vrstama tržišnih usluga, iskazujući i nealocirane iznose i ukupne iznose za privrednog subjekta sa ZTS;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-3/st-1/t-2",
+       "tekst": "2) načelo korelacije, koje se odnosi na stavljanje u odnos prihoda ostvarenih prodajom tržišnih usluga (fakturisane realizacije) s pripadajućim rashodima u istom periodu;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-3/st-1/t-3",
+       "tekst": "3) načelo uzročnosti, koje se odnosi na zaračunavanje troškova nosiocima troškova, odnosno tržišnim uslugama privrednog subjekta sa ZTS koje su ih izazvale, bilo neposredno (direktni troškovi konačnih učinaka), bilo posredno preko mesta troškova, odnosno aktivnosti ili grupa aktivnosti (opšti troškovi sa stanovišta nosilaca troškova, odnosno tržišnih usluga privrednog subjekta sa ZTS), što podrazumeva uzročnu alokaciju primarnih troškova ove vrste po mestima troškova, odnosno aktivnostima ili grupama aktivnosti, neposredno kada je pripadnost troškova tim obračunskim jedinicama poznata ili posredno pomoću odgovarajućih ključeva, kao i uzročnu realokaciju sekundarnih troškova (vrednosti internih učinaka, odnosno usluga) između mesta troškova, odnosno aktivnosti ili grupa aktivnosti;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-3/st-1/t-4",
+       "tekst": "4) načelo dugoročnosti, koje podrazumeva dovoljno dug period analize troškova tokom kojeg se svi troškovi posmatraju kao varijabilni u pogledu promene obima pruženih usluga, tako da troškovi mogu biti izbegnuti ukoliko privredni subjekt sa ZTS prestane da pruža određenu uslugu;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-3/st-1/t-5",
+       "tekst": "5) načelo procene budućih aktivnosti, koje podrazumeva promenu troškovne osnovice tako da se ne uzima u obzir istorijski trošak imovine, već njena tekuća vrednost kako bi se eliminisalo neefikasno korišćenje infrastrukture, odnosno uzimaju se u obzir tekući troškovi kao troškovi koji bi nastali danas ukoliko bi se gradila mreža koja bi zadovoljila buduću tražnju za uslugama uzimajući u obzir promene cena predviđenih osnovnih sredstava;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-3/st-1/t-6",
+       "tekst": "6) načelo konzistentnosti, koje se odnosi na vremenski doslednu primenu odabranih procedura obračuna troškova i učinaka, kako bi bila obezbeđena međuperiodična uporedivost podataka i pouzdano zaključivanje na osnovu njih, što ne isključuje otvorenost sistema za izvodljive i obračunske inovacije usaglašene između privrednog subjekta sa ZTS i Regulatora;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-3/st-1/t-7",
+       "tekst": "7) načelo transparentnosti, koje se odnosi na periodično izveštavanje Regulatora od strane privrednog subjekta sa ZTS o anagažovanom kapitalu, prihodima, rashodima i rezultatima po vrstama tržišnih usluga pružajući Regulatoru mogućnost blagovremenog sprečavanja eventualnih pojava zloupotrebe značajne tržišne snage pri formiranju cena, kao i uvida u poslovanje privrednog subjekta sa ZTS radi preduzimanja aktivnosti u cilju podsticanja razvoja delatnosti privrednog subjekta sa ZTS;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-3/st-1/t-8",
+       "tekst": "8) načelo proverljivosti podataka, koje se odnosi na zasnovanost svih izveštaja i podataka privrednog subjekta sa ZTS za potrebe Regulatora na primenjenom sistemu upravljanja mrežom i primenjenom računovodstvenom informacionom sistemu privrednog subjekta sa ZTS, uključujući verodostojne dokumentacione osnove i zaštićena softverska rešenja, uz mogućnost pristupa stručnih službi Regulatora ovim sistemima u kontrolne svrhe;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-3/st-1/t-9",
+       "tekst": "9) načelo izvodljivosti, koje se odnosi na postupno uvođenje mogućih modela i procedura obračuna troškova i učinaka u računovodstveni informacioni sistem privrednog subjekta sa ZTS, vodeći računa o obimnosti i složenosti takvog poduhvata;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-3/st-1/t-10",
+       "tekst": "10) načelo multiciljnosti, koje se odnosi na postavljanje modela i procedura primene troškovnog principa i izveštavanja po segmentima (vrstama usluga) kao rešenja istovremeno usmerenog na informacione potrebe Regulatora i menadžmenta multiservisnog privrednog subjekta sa ZTS;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-3/st-1/t-11",
+       "tekst": "11) načelo poverljivosti informacija, koje se odnosi na obavezu Regulatora da podatke pribavljene putem izveštaja o troškovima, kalkulacije cena usluga i izveštaja o angažovanom kapitalu, prihodima, rashodima i rezultatima po vrstama usluga koristi samo u cilju obezbeđivanja delotvorne konkurencije na tržištu, kao i da podatke pribavljene radi primene modela dugoročnih inkrementalnih troškova od strane Regulatora koristi samo za potrebe obavljanja regulatornih aktivnosti u skladu sa zakonom;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-3/st-1/t-12",
+       "tekst": "12) načelo kooperativnosti, koje se odnosi na potpuno poverenje, otvorenost i saradnju privrednog subjekta sa ZTS i Regulatora u primeni troškovnog principa privrednog subjekta sa ZTS po vrstama prodajnih usluga, kao i u primeni obračuna troškovno zasnovanih cena po modelu dugoročnih inkrementalnih troškova."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "4. Definicije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini pojmovi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-1",
+       "tekst": "1) aktivnosti su analitičke deskripcije poslova privrednog subjekta sa ZTS koje se koriste za potrebe ustrojstva obračuna troškova po aktivnostima;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-2",
+       "tekst": "2) godišnji kapitalni troškovi su troškovi ulaganja u imovinu, koji se odnose na ulaganja privrednog subjekta sa ZTS u nabavku opreme i/ili dizajn i izgradnju mrežne infrastrukture u poslovnoj godini;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-3",
+       "tekst": "3) godišnji operativni troškovi su troškovi koji nastaju kao rezultat redovnog poslovanja u poslovnoj godini;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-4",
+       "tekst": "4) grupa aktivnosti je skup srodnih aktivnosti formiran po kriterijumu homogenosti opštih troškova u smislu mogućnosti pronalaženja zajedničkog ključa za dalju alokaciju troškova;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-5",
+       "tekst": "5) delimični učinci su rezultati poslovnih aktivnosti organizacionih delova privrednog društva namenjeni neposredno konačnim učincima ili drugim organizacionim delovima za potrošnju u periodu njihovog stvaranja (interni učinci);"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-6",
+       "tekst": "6) direktna imovina je ona poslovna imovina za koju se pouzdano zna za koju vrstu nosilaca troškova (proizvoda i usluga) je angažovana, te se, u razdvajanju računa stanja po uslugama kao da ih obavljaju posebna pravna lica, za njih neposredno vezuje;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-7",
+       "tekst": "7) direktni troškovi su oni primarni troškovi za koje se pouzdano zna kojim nosiocima troškova (proizvodima i uslugama) pripadaju i za njih se na osnovu dokumenta o nastanku troška neposredno vezuju;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-8",
+       "tekst": "8) efikasni operator je prosečni hipotetički privredni subjekt koji bi imao slične uslove i cene koje ima privredni subjekt sa ZTS na relevantnom tržištu;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-9",
+       "tekst": "9) zajednički troškovi su indirektni troškovi koji se ne mogu vezati samo za jednu uslugu ili jednu grupu usluga, već učestvuju u pružanju celog skupa usluga koje pruža privredni subjekt sa ZTS;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-10",
+       "tekst": "10) združeni troškovi su indirektni troškovi koji se ne mogu pripisati samo jednoj usluzi, već jednoj grupi usluga i imaju jasan uzročno-posledični odnos sa određenom grupom usluga;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-11",
+       "tekst": "11) imovina je poslovna (operativna) imovina po osnovu koje nastaju poslovni (operativni) troškovi i po osnovu koje privredni subjekt sa ZTS ostvaruje poslovne (operativne) prihode;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-12",
+       "tekst": "12) indirektna imovina je ona poslovna imovina koja je zajednička za dva ili više nosilaca troškova (proizvoda i usluga), te se, prilikom odvajanja računa imovine po vrstama usluga, na njih raspoređuje pomoću odabranih ključeva;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-13",
+       "tekst": "13) inkrementalni troškovi su dodatni troškovi (fiksni i varijabilni troškovi) koji bi se izbegli u slučaju da se ne pruža određena usluga, odnosno dodatni troškovi koji nastaju pružanjem određene usluge;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-14",
+       "tekst": "14) kalkulacija je jedinični obračun troškova konačnih i delimičnih učinaka;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-15",
+       "tekst": "15) kapital je zbir sopstvenog kapitala i pozajmljenog kapitala;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-16",
+       "tekst": "16) konačna mesta troškova su mesta troškova koja u celini ili prevashodno daju svoje učinke (usluge) konačnim učincima privrednog subjekta sa ZTS (nosiocima troškova), s tim što mogu deo svojih učinaka davati drugim mestima troškova kao interne učinke (usluge);"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-17",
+       "tekst": "17) konačni učinci su proizvodi i usluge privrednog subjekta sa ZTS namenjeni eksternom tržištu ili aktiviranju (uključivanju u imovinu) i potrošnji u samom privrednom društvu za potrebe stvaranja budućih učinaka;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-18",
+       "tekst": "18) konvencionalni (funkcionalni) pristup obračunu troškova je dvostepeni obračun po kome se u prvom stepenu vrši izbor mesta troškova, direktni troškovi dodeljuju nosiocima troškova, opšti troškovi dodeljuju mestima troškova, vrši interna realokacija troškova prethodnih mesta troškova i utvrđivanje kvota (stopa) troškova konačnih mesta po njihovim jedinicama učinaka (ključevima), a u drugom stepenu troškovi ovih poslednjih mesta troškova dodeljuju konačnim učincima (proizvodima i uslugama) privrednog subjekta sa ZTS primenom kvota (stopa) troškova konačnih mesta troškova na količinu utrošenih učinaka (ključeva) od strane pojedinih nosilaca troškova (proizvoda i usluga);"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-19",
+       "tekst": "19) koncept očuvanja finansijskog kapitala (engl. Financial Capital Maintenance – FCM) je koncept koji podrazumeva održanje realne vrednosti (opšte kupovne moći) vlasničkog kapitala privrednog društva sa ciljem nesmetanog nastavka finansiranja poslovanja, pri čemu je kapital očuvan ako su vrednosti kapitala vlasnika akcija ili udela na kraju posmatranog perioda ostale iste u realnom iznosu kao i na početku posmatranog perioda, što podrazumeva da se na ovaj način profit ostvaruje samo ako je realna vrednost (opšta kupovna moć) uporedive neto imovine na kraju perioda veća od njene realne vrednosti (opšte kupovne moći) na početku perioda;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-20",
+       "tekst": "20) core mreža je jezgro mreže, odnosno upravljačko-komutacioni deo mreže;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-21",
+       "tekst": "21) mesto troškova je centar troškova koji čini skup srodnih, odnosno homogenih poslova objedinjenih kao uži organizacioni deo privrednog subjekta sa ZTS, sektora, funkcije, geografskog područja i sl. za koji se obračunavaju troškovi i delimični učinci u cilju pouzdanosti kalkulacija konačnih učinaka privrednog subjekta sa ZTS (nosilaca troškova), kontrole troškova i odvajanja računa uspeha po vrstama usluga;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-22",
+       "tekst": "22) mrežni elementi su logički elementi elektronske komunikacione mreže koji su funkcionalno integrisani;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-23",
+       "tekst": "23) mrežne komponente su određene mrežne funkcije, sastavljene od nekoliko homogenih troškovnih kategorija koje se mogu direktno vezati za određenu uslugu;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-24",
+       "tekst": "24) nekretnine, postrojenja i oprema su sva materijalna sredstva koja se koriste za proizvodnju proizvoda ili pružanje usluga, za iznajmljivanje drugima ili u administrativne svrhe i koja se koriste više od jedne godine;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-25",
+       "tekst": "25) nosioci troškova ili objekti troškova su konačni učinci privrednog subjekta sa ZTS;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-26",
+       "tekst": "26) obračun troškova i učinaka je deo računovodstvenog informacionog sistema koji se odnosi na analitičko praćenje troškova, prihoda i uspeha u cilju obezbeđenja pouzdanih osnova za kalkulacije cena učinaka, kontrolu troškova i odvajanje računa uspeha po vrstama usluga i po potrebi geografskim područjima;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-27",
+       "tekst": "27) obračun troškova po aktivnostima (engl. Activity Based Costing – ABC) je dvostepeni obračun troškova po kome se u prvom stepenu identifikuju aktivnosti, direktni troškovi dodeljuju nosiocima troškova, opšti troškovi dodeljuju aktivnostima, srodne aktivnosti povezuju u grupe aktivnosti, formiraju homogeni pulovi opštih troškova i obračunavaju kvote (stope) pulova opštih troškova po jedinici učinka (ključu), a u drugom stepenu zaračunavaju opšti troškovi nosiocima troškova (proizvodima i uslugama privrednog subjekta sa ZTS) primenom kvota (stopa) troškova pojedinih pulova na količinu utrošenih resursa (učinaka, ključeva) od strane pojedinih proizvoda i usluga, i sve to u cilju preciznijih kalkulacija proizvoda i usluga privrednog subjekta sa ZTS, s obzirom na veći broj aktivnosti od broja mesta troškova i upotrebu većeg broja ključeva u odnosu na konvencionalni obračun troškova;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-28",
+       "tekst": "28) opšti troškovi su oni primarni troškovi koji su zajednički za dva ili više nosilaca troškova, te se u cilju njihove konačne alokacije na nosioce troškova moraju prethodno obračunavati po mestima troškova ili aktivnostima, odnosno grupama aktivnosti, s tim što se za njih mogu vezivati neposredno (direktno) ili posredno (indirektno) pomoću ključeva;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-29",
+       "tekst": "29) period najintenzivnijeg saobraćaja je period od 60 minuta glavnog opterećenja u kojem je zabeleženo najveće saobraćajno opterećenje u toku perioda od 24 sata;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-30",
+       "tekst": "30) pozajmljeni kapital su dugovi, odnosno ukupne obaveze privrednog subjekta sa ZTS sa kamatama;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-31",
+       "tekst": "31) ponderisani prosečni troškovi kapitala (engl. Weighted Average Cost of Capital – WACC) su prosečni troškovi sopstvenog kapitala i dugova ponderisani učešćem sopstvenog kapitala i dugova u ukupnom kapitalu;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-32",
+       "tekst": "32) potpuno alocirani troškovi (engl. Fully Allocated Costs – FAC) je vrednosni koncept koji zahteva da svi troškovi privrednog subjekta sa ZTS za obračunski period budu raspoređeni (ukalkulisani u cenu) po svim nosiocima troškova (proizvodima i uslugama), kako onim koji idu na eksterno tržište prodaje, tako i onim koji podležu obavezi aktiviranja za sopstvene potrebe;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-33",
+       "tekst": "33) prethodna mesta troškova su ona mesta troškova koja u celini ili prevashodno daju svoje učinke (interne usluge) drugim mestima troškova koja ih troše u istom periodu, s tim što mogu imati nosioce troškova ako proizvode učinke koji se aktiviraju za sopstvene potrebe privrednog subjekta sa ZTS;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-34",
+       "tekst": "34) primarni troškovi su novčani izraz trošenja svih materijalnih i nematerijalnih činilaca poslovnog procesa privrednog subjekta sa ZTS, kao i obavezni porezi i doprinosi nezavisni od njegovog rezultata, koji se obuhvataju i iskazuju po vrstama utrošenih resursa za privrednog subjekta sa ZTS u celini u cilju obezbeđenja podataka za izradu bilansa uspeha, za analitički obračun troškova i učinaka sa kalkulacijom i za odvajanje računa uspeha po vrstama proizvedenih i prodatih usluga;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-35",
+       "tekst": "35) pristup „odozdo prema gore” je pristup koji podrazumeva razvoj inženjersko-ekonomskih modela za obračun troškova mrežnih elemenata kroz kreiranje hipotetičke mreže koju bi koristio efikasni operator pri pružanju elektronskih komunikacionih usluga odgovarajućeg kvaliteta;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-36",
+       "tekst": "36) računovodstvo tekućih troškova (engl. Current Cost Accounting – CCA) je računovodstveni sistem vrednovanja imovine i kapitala i obračuna troškova i dobitaka zasnovan na tekućim troškovima;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-37",
+       "tekst": "37) rezervna amortizacija je propuštena kumulativna amortizacija zasnovana na njenoj prethodnoj revalorizaciji, odnosno vrednovanju po tekućim troškovima, u odnosu na potrebnu kumulativnu amortizaciju po tekućim troškovima na dan nove procene;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-38",
+       "tekst": "38) sekundarni troškovi su novčani izraz trošenja internih učinaka (usluga) prethodnih mesta troškova ili aktivnosti, odnosno grupa aktivnosti, od strane drugih mesta troškova ili aktivnosti, odnosno grupa aktivnosti;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-39",
+       "tekst": "39) sopstveni kapital je zbir osnovnog kapitala, rezervi, revalorizacionih rezervi, emisione premije i neraspoređenog dobitka, umanjen za upisani a neuplaćeni kapital, otkupljene sopstvene akcije i eventualni gubitak;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-40",
+       "tekst": "40) stopa prinosa na nerizična ulaganja je kamatna stopa za koju se pretpostavlja da može biti ostvarena investiranjem u finansijske instrumente bez rizika, uobičajeno državne dugovne hartije od vrednosti;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-41",
+       "tekst": "41) troškovi kapitala su zbir razumnog ciljnog prinosa (dobitka) na sopstveni kapital i neto finansijskih rashoda (finansijski rashodi umanjeni za finansijske prihode, po isključenju učešća u dobitku i gubitku povezanih pravnih lica i zajedničkih ulaganja, kao i pripadajućih rashoda finansiranja učešća u kapitalu tih subjekata);"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-42",
+       "tekst": "42) troškovna kriva je odnos troška i obima pružene usluge koji prikazuje kretanje pojedinačnog troška zavisno od promene obima pružene usluge (uzročnika troška);"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-43",
+       "tekst": "43) učinci su rezultati poslovnih aktivnosti privrednog subjekta sa ZTS i njegovih delova;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-44",
+       "tekst": "44) faktor rutiranja je pokazatelj koliko je intenzivno svaki od mrežnih elemenata uključen u pružanje usluga, odnosno pokazuje iskorišćenost individualnih mrežnih elemenata prilikom pružanja elektronskih komunikacionih usluga;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-45",
+       "tekst": "45) faktor prioriteta je specifični kvalitatitivni parametar koji zahteva određena usluga i ima uticaj na iskorišćenost mrežnih resursa;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1/t-46",
+       "tekst": "46) homogena troškovna kategorija je skup troškova koji imaju iste uzročnike i isti odnos troška i obima pružene usluge (troškovnu krivu), a sastavljeni su od troškova opreme i pratećih aktivnosti za svaki mrežni element."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "5. Modeli obračuna troškova i učinaka",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Polazeći od međunarodne prakse i obračunske sposobnosti privrednog subjekta sa ZTS, Regulator, u zavisnosti od ispunjenosti odgovarajućih uslova, kontroliše primenu tri modela obračuna troškova i učinaka, odnosno troškovnog principa, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-5/st-1/t-1",
+       "tekst": "1) model istorijskih (stvarnih) troškova,"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-5/st-1/t-2",
+       "tekst": "2) model tekućih troškova i"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-5/st-1/t-3",
+       "tekst": "3) model dugoročnih inkrementalnih troškova."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. MODEL ISTORIJSKIH (STVARNIH) TROŠKOVA",
+   "odeljak": "6. Osnove modela",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Osnovu za obračun po modelu istorijskih (stvarnih) troškova predstavljaju stvarno nastali primarni troškovi privrednog subjekta sa ZTS u toku obračunskog perioda, izmereni i obuhvaćeni u Finansijskom računovodstvu privrednog subjekta sa ZTS na računima Klase 5 – Rashodi, prema zvaničnom Kontnom okviru i na njemu zasnovanom Kontnom planu privrednog društva („top-down” metod).",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-6/st-1"
+    },
+    {
+     "tekst": "Za potrebe preuzimanja stvarno nastalih primarnih troškova i rashoda iz Finansijskog računovodstva privrednog subjekta sa ZTS u Obračun troškova i učinaka i njihov dalji obračunski tretman razlikuju se njihove četiri grupe, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-6/st-2/t-1",
+       "tekst": "1) nabavna vrednost prodate robe (grupa računa 50);"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-6/st-2/t-2",
+       "tekst": "2) troškovi poslovanja (operativni troškovi), koji sadrže: troškove materijala, troškove zarada sa naknadama zarada i drugim ličnim troškovima, troškove proizvodnih usluga, troškove amortizacije, troškove rezervisanja i nematerijalne troškove (grupe računa 51–55);"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-6/st-2/t-3",
+       "tekst": "3) finansijski rashodi (grupa računa 56);"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-6/st-2/t-4",
+       "tekst": "4) drugi rashodi, koji uključuju: ostale rashode, rashode po osnovu obezvređenja imovine i gubitak poslovanja koje se obustavlja (grupe računa 57–59)."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-6/st-2"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. MODEL ISTORIJSKIH (STVARNIH) TROŠKOVA",
+   "odeljak": "6. Osnove modela",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Razlikovanje grupa troškova i rashoda iz člana 6. ovog pravilnika uslovljeno je informacionim potrebama kalkulacije prodajnih cena usluga i analize i internog regulatornog izveštavanja Regulatora i organa upravljanja privrednog subjekta sa ZTS o dobitnosti prodatih usluga i privrednog društva u celini, odnosno razdvajanja računa po vrstama usluga kao da ih pružaju posebna pravna lica.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. MODEL ISTORIJSKIH (STVARNIH) TROŠKOVA",
+   "odeljak": "6. Osnove modela",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kalkulacija prodajnih cena usluga privrednog subjekta sa ZTS iz člana 6. ovog pravilnika uključuje operativne troškove usluga i pripadajuće ponderisane prosečne troškove kapitala, koji se sastoje od troškova sopstvenog kapitala i troškova pozajmljenog kapitala obračunatih na način koji je utvrđen ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-8/st-1"
+    },
+    {
+     "tekst": "Nabavna vrednost prodate trgovačke robe ima svoje posebne prihode od prodaje robe i ne uključuje se u operativne troškove mesta troškova, odnosno aktivnosti ili grupa aktivnosti, niti u kalkulaciju prodajnih cena usluga elektronskih komunikacija.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-8/st-2"
+    },
+    {
+     "tekst": "Finansijski rashodi se uključuju u kalkulaciju cena usluga elektronskih komunikacija putem troškova pozajmljenog kapitala, te u svrhu formiranja prodajnih cena usluga ne mogu biti uključeni u operativne troškove.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-8/st-3"
+    },
+    {
+     "tekst": "Drugi rashodi, odnosno ostali rashodi, rashodi po osnovu obezvređenja imovine i gubitak poslovanja koje se obustavlja ne pripadaju operativnim troškovima, te ih privredni subjekt sa ZTS može, delimično ili u celini, uključiti u kalkulaciju prodajnih cena usluga kao posebne rashodne stavke ako oni nisu, kao poslovno-finansijski rizici, uključeni u kalkulativne troškove sopstvenog (vlasničkog) kapitala i ako je za takav postupak prethodno dobijena saglasnost Regulatora.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-8/st-4"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. MODEL ISTORIJSKIH (STVARNIH) TROŠKOVA",
+   "odeljak": "6. Osnove modela",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U internom regulatornom finansijskom izveštaju o dobitnosti (ostvarenom uspehu) usluga i privrednog društva u celini, odnosno internom bilansu uspeha iz člana 8. ovog pravilnika obezbeđuju se odvojeni podaci o:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-9/st-1/t-1",
+       "tekst": "1) bruto dobitku ili gubitku privrednog subjekta sa ZTS po osnovu prometa trgovačke robe, odnosno ostvarenoj trgovačkoj marži u trgovinskoj delatnosti privrednog subjekta sa ZTS;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-9/st-1/t-2",
+       "tekst": "2) poslovnom dobitku ili gubitku trgovinske delatnosti, pojedinih usluga elektronskih komunikacija i privrednog društva u celini, po pokriću pripadajućih operativnih troškova iz prihoda od prodaje robe i usluga;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-9/st-1/t-3",
+       "tekst": "3) redovnom dobitku ili gubitku trgovinske delatnosti, pojedinih usluga elektronskih komunikacija i privrednog društva u celini po pokriću stvarnih neto finansijskih rashoda, odnosno po uključivanju finansijskih rashoda i finansijskih prihoda u obračun periodičnog rezultata (uspeha);"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-9/st-1/t-4",
+       "tekst": "4) neto dobitku ili gubitku privrednog društva po pokriću drugih rashoda (ostalih rashoda, rashoda po osnovu obezvređenja imovine i gubitka poslovanja koje se obustavlja) ili/i po pojedinim uslugama ukoliko se ti rashodi, delimično ili u celini, alociraju na prodate usluge."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. MODEL ISTORIJSKIH (STVARNIH) TROŠKOVA",
+   "odeljak": "6. Osnove modela",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U skladu sa ciljevima obezbeđenja informacionih podloga za kalkulacije prodajnih cena i kontrolu ostvarenja utvrđene politike prodajnih cena i razdvajanja računa po vrstama usluga, odnosno analize i izveštavanja Regulatora i menadžmenta privrednog subjekta sa ZTS, integralna primena troškovnog principa podrazumeva:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-10/st-1/t-1",
+       "tekst": "1) odgovarajuće raščlanjavanje prihoda po vrstama usluga;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-10/st-1/t-2",
+       "tekst": "2) neposredno vezivanje direktnih troškova, odnosno rashoda za trgovinske aktivnosti, pojedine vrste usluga i ostale aktivnosti privrednog subjekta sa ZTS;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-10/st-1/t-3",
+       "tekst": "3) odgovarajuću alokaciju opštih primarnih troškova, odnosno rashoda privrednog subjekta sa ZTS;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-10/st-1/t-4",
+       "tekst": "4) internu realokaciju troškova između mesta troškova, odnosno aktivnosti ili grupa aktivnosti (obračun sekundarnih troškova, tj. obračun učinaka prethodnih mesta troškova, odnosno aktivnosti ili grupa aktivnosti realokacijom njihovih troškova na konačna mesta troškova, odnosno aktivnosti ili grupe aktivnosti);"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-10/st-1/t-5",
+       "tekst": "5) alokaciju troškova konačnih mesta troškova, odnosno aktivnosti ili grupa aktivnosti po vrstama tržišnih usluga, odnosno konačni obračun nosilaca (objekata) troškova;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-10/st-1/t-6",
+       "tekst": "6) izradu kalkulacija jediničnih troškova (cena koštanja po jedinici) tržišnih usluga;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-10/st-1/t-7",
+       "tekst": "7) obračun ponderisanih prosečnih troškova kapitala i njihovu alokaciju (zaračunavanje) po vrstama tržišnih usluga, sa formiranjem ciljnih prodajnih cena tih usluga."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. MODEL ISTORIJSKIH (STVARNIH) TROŠKOVA",
+   "odeljak": "7. Alokacija prihoda",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prihodi privrednog subjekta sa ZTS se raščlanjavaju po grupama i vrstama prihoda onako kako je to predviđeno propisanim Kontnim okvirom za privredna društva i Kontnim planom privrednog društva, razvijenim na način da se obezbedi odvajanje računa po vrstama usluga kao da ih pružaju posebna pravna lica.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-11/st-1"
+    },
+    {
+     "tekst": "U okviru poslovnih prihoda:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-11/st-2/t-1",
+       "tekst": "1) prihodi od prodaje robe predstavljaju direktne prihode trgovinskih aktivnosti privrednog subjekta sa ZTS i za njih se neposredno vezuju;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-11/st-2/t-2",
+       "tekst": "2) prihodi od prodaje proizvoda i usluga predstavljaju direktne prihode pojedinih tržišnih usluga privrednog subjekta sa ZTS i za njih se neposredno vezuju;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-11/st-2/t-3",
+       "tekst": "3) prihodi od aktiviranja robe i učinaka predstavljaju direktne prihode trgovinskih aktivnosti privrednog subjekta sa ZTS i pojedinih usluga privrednog subjekta sa ZTS i za njih se neposredno vezuju;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-11/st-2/t-4",
+       "tekst": "4) prihodi od premija, subvencija, dotacija, donacija i drugi poslovni prihodi se:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-11/st-2/t-4/pt-1",
+         "tekst": "(1) neposredno vezuju za trgovinske aktivnosti privrednog subjekta sa ZTS i pojedine usluge elektronskih komunikacija ako predstavljaju njihove direktne prihode;"
+        },
+        {
+         "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-11/st-2/t-4/pt-2",
+         "tekst": "(2) alociraju na trgovinske aktivnosti privrednog subjekta sa ZTS i pojedine usluge elektronskih komunikacija pomoću odgovarajućih ključeva, ako su njima zajednički uslovljeni;"
+        },
+        {
+         "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-11/st-2/t-4/pt-3",
+         "tekst": "(3) ostaju nealocirani prihodi privrednog subjekta sa ZTS, ako su uslovljeni drugim aktivnostima privrednog društva."
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-11/st-2"
+    },
+    {
+     "tekst": "Finansijski prihodi predstavljaju prihode privrednog subjekta sa ZTS kao celine i ostaju među nealociranim prihodima, osim u slučaju pojave posebnih finansijskih prihoda trgovinskih aktivnosti i pojedinih usluga elektronskih komunikacija koji bi bili na njih alocirani.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-11/st-3"
+    },
+    {
+     "tekst": "Drugi prihodi, odnosno ostali prihodi, prihodi od usklađivanja vrednosti imovine i dobitak poslovanja koje se obustavlja, predstavljaju prihode privrednog subjekta sa ZTS kao celine i ostaju nealocirani, osim ako se među njima pojave posebni prihodi trgovinskih aktivnosti i pojedinih usluga elektronskih komunikacija koji bi bili na njih alocirani.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-11/st-4"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. MODEL ISTORIJSKIH (STVARNIH) TROŠKOVA",
+   "odeljak": "8. Alokacija primarnih troškova, odnosno rashoda",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Alokacija primarnih troškova, odnosno rashoda privrednog subjekta sa ZTS izmerenih i obuhvaćenih prethodno u Finansijskom računovodstvu privrednog subjekta sa ZTS vrši se preuzimanjem troškova, odnosno rashoda u Obračun troškova i učinaka, poštujući pri tom načelo potpunosti i načelo uzročnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-12/st-1"
+    },
+    {
+     "tekst": "Nabavna vrednost prodate robe predstavlja direktni rashod trgovinskih aktivnosti privrednog subjekta sa ZTS, odnosno prodate trgovačke robe i za nju se neposredno vezuje.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-12/st-2"
+    },
+    {
+     "tekst": "Operativni troškovi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-12/st-3/t-1",
+       "tekst": "1) vezuju se neposredno za nosioce troškova, odnosno trgovinske aktivnosti, pojedine usluge elektronskih komunikacija privrednog subjekta sa ZTS i druge aktivnosti, u delovima u kojima predstavljaju njihove direktne troškove;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-12/st-3/t-2",
+       "tekst": "2) prethodno se vezuju za mesta troškova (u uslovima funkcionalnog pristupa obračunu troškova), odnosno aktivnosti ili grupe aktivnosti (u uslovima primene obračuna troškova po aktivnostima, odnosno Activity Based Costing – ABC), u delovima u kojima predstavljaju opšte troškove sa stanovišta nosilaca troškova, odnosno trgovinskih aktivnosti i pojedinih usluga elektronskih komunikacija, kojima se, pomoću odabranih i sa Regulatorom prethodno usaglašenih ključeva, zaračunavaju u fazi konačnog obračuna nosilaca troškova;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-12/st-3/t-3",
+       "tekst": "3) ostaju i iskazuju se kao nealocirani operativni troškovi privrednog subjekta sa ZTS, u delovima u kojima se neposredno ili po odgovarajućim ključevima odnose na druge opšte aktivnosti privrednog subjekta sa ZTS (npr. aktivnosti vezane za upravno-administrativne i druge aktivnosti iz odnosa sa zavisnim društvima)."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-12/st-3"
+    },
+    {
+     "tekst": "Finansijski rashodi, kao posebna grupa rashoda, odnosno troškova:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-12/st-4/t-1",
+       "tekst": "1) vezuju se neposredno za trgovinske aktivnosti i pojedine usluge elektronskih komunikacija privrednog subjekta sa ZTS u delovima u kojima predstavljaju direktne rashode (troškove) finansiranja;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-12/st-4/t-2",
+       "tekst": "2) alociraju se na trgovinske aktivnosti i pojedine usluge elektronskih komunikacija privrednog subjekta sa ZTS po ključu angažovane imovine (sredstava, odnosno kapitala), koji se koristi pri obračunu ponderisanih prosečnih troškova kapitala za potrebe formiranja prodajnih cena usluga privrednog subjekta sa ZTS;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-12/st-4/t-3",
+       "tekst": "3) ostaju i iskazuju se kao nealocirani finansijski rashodi (troškovi) u delu u kome se odnose na finansiranje drugih aktivnosti privrednog subjekta sa ZTS (aktivnosti nepovezane sa nabavkom i prodajom trgovinske robe i proizvodnjom i prodajom usluga elektronskih komunikacija) iz pozajmljenih izvora finansiranja."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-12/st-4"
+    },
+    {
+     "tekst": "Drugi rashodi, odnosno ostali rashodi, rashodi po osnovu obezvređenja imovine i gubitak poslovanja koje se obustavlja:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-12/st-5/t-1",
+       "tekst": "1) vezuju se neposredno za trgovinske aktivnosti i pojedine usluge elektronskih komunikacija u delovima u kojima predstavljaju direktne rashode;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-12/st-5/t-2",
+       "tekst": "2) alociraju se po unapred utvrđenim ključevima na trgovinske aktivnosti i pojedine usluge elektronskih komunikacija ukoliko su zajednički njima uslovljeni;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-12/st-5/t-3",
+       "tekst": "3) ostaju i iskazuju se kao nealocirani rashodi u preostalim njihovim delovima."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-12/st-5"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. MODEL ISTORIJSKIH (STVARNIH) TROŠKOVA",
+   "odeljak": "9. Interna realokacija operativnih troškova",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Konačni izazivači operativnih troškova su konačni učinci privrednog subjekta sa ZTS (nosioci troškova), odnosno trgovinske aktivnosti, usluga elektronskih komunikacija i druge aktivnosti privrednog subjekta sa ZTS kao celine.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-13/st-1"
+    },
+    {
+     "tekst": "Direktni operativni troškovi nosilaca troškova se neposredno vezuju za trgovinske aktivnosti, pojedine usluge elektronskih komunikacija i druge aktivnosti privrednog subjekta sa ZTS.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-13/st-2"
+    },
+    {
+     "tekst": "Indirektni (opšti) operativni troškovi sa stanovišta nosilaca prethodno se vezuju za mesta troškova, odnosno aktivnosti ili grupe aktivnosti, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-13/st-3/t-1",
+       "tekst": "1) kao njihovi direktni troškovi neposrednim vezivanjem, ili"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-13/st-3/t-2",
+       "tekst": "2) kao njihovi indirektni (opšti) troškovi pomoću ključeva prethodno odabranih i usaglašenih sa Regulatorom."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-13/st-3"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. MODEL ISTORIJSKIH (STVARNIH) TROŠKOVA",
+   "odeljak": "9. Interna realokacija operativnih troškova",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Mesta troškova, odnosno aktivnosti ili grupe aktivnosti privrednog subjekta sa ZTS, sa stanovišta odnosa prema nosiocima troškova, dele se na:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-14/st-1/t-1",
+       "tekst": "1) pomoćna (prethodna) mesta troškova, odnosno aktivnosti ili grupe aktivnosti;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-14/st-1/t-2",
+       "tekst": "2) konačna mesta troškova, odnosno aktivnosti ili grupe aktivnosti čiji se učinci prevashodno odnose na nosioce troškova (povezane aktivnosti sa nosiocima troškova), ali i na druga konačna mesta troškova, odnosno aktivnosti ili grupe aktivnosti (na primer na mesta troškova, odnosno aktivnosti elemenata mreže);"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-14/st-1/t-3",
+       "tekst": "3) konačna mesta troškova, odnosno aktivnosti ili grupe aktivnosti čiji se učinci odnose isključivo na nosioce troškova kao konačne učinke privrednog subjekta sa ZTS (na primer mesta troškova, odnosno aktivnosti elemenata mreže)."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-14/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. MODEL ISTORIJSKIH (STVARNIH) TROŠKOVA",
+   "odeljak": "9. Interna realokacija operativnih troškova",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Interna realokacija operativnih troškova mesta troškova, odnosno aktivnosti ili grupa aktivnosti vrši se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-15/st-1/t-1",
+       "tekst": "1) prenosom ostvarenih učinaka pomoćnih (prethodnih) mesta troškova, odnosno aktivnosti ili grupa aktivnosti po ceni koštanja (jediničnim operativnim troškovima) tih učinaka na druga pomoćna mesta troškova ili aktivnosti, ukoliko postoji obračunska potreba za tim i na konačna mesta troškova, odnosno aktivnosti, ili samo na ova poslednja ako to ne protivureči načelu uzročnosti, a u skladu je s načelom izvodljivosti (racionalnosti) obračuna troškova;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-15/st-1/t-2",
+       "tekst": "2) prenosom dela učinaka konačnih mesta troškova, odnosno aktivnosti ili grupa aktivnosti na druga konačna mesta troškova po ceni koštanja (jediničnim operativnim troškovima) tih učinaka, ukoliko ima interne razmene učinaka između konačnih mesta troškova, odnosno aktivnosti ili grupa aktivnosti."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-15/st-1"
+    },
+    {
+     "tekst": "Za jedinicu mere učinka mesta troškova, odnosno aktivnosti ili grupe aktivnosti u smislu ovog člana može biti odabrana bilo koja podobna fizička jedinica mere ili jedinica odabranog ključa za internu realokaciju opštih operativnih troškova, što je predmet prethodnog utvrđivanja i usaglašavanja sa Regulatorom i dosledne primene, kao i eventualno usaglašene promene u cilju unapređenja interne realokacije operativnih troškova.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-15/st-2"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. MODEL ISTORIJSKIH (STVARNIH) TROŠKOVA",
+   "odeljak": "10. Alokacija opštih operativnih troškova na nosioce troškova",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nosioci troškova, odnosno konačni učinci privrednog subjekta sa ZTS su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-16/st-1/t-1",
+       "tekst": "1) trgovinske aktivnosti ukoliko postoje;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-16/st-1/t-2",
+       "tekst": "2) usluge elektronskih komunikacija namenjene tržištu slobodne konkurencije;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-16/st-1/t-3",
+       "tekst": "3) usluge elektronskih komunikacija pod kontrolom Regulatora, odnosno regulisane usluge;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-16/st-1/t-4",
+       "tekst": "4) druge aktivnosti privrednog subjekta sa ZTS, koje predstavljaju aktivnosti iz odnosa sa zavisnim društvima, razne druge aktivnosti koje nisu uslovljene pomenutim identifikovanim nosiocima troškova i sl. čiji se prihodi, operativni troškovi i rashodi tretiraju nealociranim na trgovinske aktivnosti i pojedine usluge elektronskih komunikacija."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-16/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. MODEL ISTORIJSKIH (STVARNIH) TROŠKOVA",
+   "odeljak": "10. Alokacija opštih operativnih troškova na nosioce troškova",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U fazi alokacije primarnih operativnih troškova direktni operativni troškovi su neposredno vezani za nosioce troškova kojima pripadaju, a njihovi zajednički troškovi su alocirani na mesta troškova, odnosno aktivnosti ili grupe aktivnosti u cilju njihovog što tačnijeg konačnog vezivanja za odgovarajuće nosioce troškova (konačne učinke privrednog subjekta sa ZTS).",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-17/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. MODEL ISTORIJSKIH (STVARNIH) TROŠKOVA",
+   "odeljak": "10. Alokacija opštih operativnih troškova na nosioce troškova",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U fazi interne realokacije operativnih troškova ukupni iznos opštih operativnih troškova nalazi se na konačnim mestima troškova, odnosno aktivnostima ili grupama aktivnosti, odakle se alociraju na nosioce troškova, odnosno na trgovinske aktivnosti privrednog subjekta sa ZTS, pojedine usluge elektronskih komunikacija i druge aktivnosti privrednog subjekta sa ZTS, što je konačni obračun nosilaca troškova po operativnim troškovima.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-18/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. MODEL ISTORIJSKIH (STVARNIH) TROŠKOVA",
+   "odeljak": "10. Alokacija opštih operativnih troškova na nosioce troškova",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Alokacija opštih operativnih troškova sa konačnih mesta troškova, odnosno aktivnosti ili grupa aktivnosti na nosioce troškova vrši se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-19/st-1/t-1",
+       "tekst": "1) neposrednim vezivanjem za pojedine nosioce troškova ukoliko se učinci konačnog mesta troškova (uključujući i operativne troškove), odnosno aktivnosti ili grupe aktivnosti odnose samo na jedan konačni učinak privrednog subjekta sa ZTS (tržišnu uslugu);"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-19/st-1/t-2",
+       "tekst": "2) posrednim vezivanjem pomoću ključeva unapred odabranih i sa Regulatorom usaglašenih ukoliko su učinci konačnog i s tržišnim uslugama povezanog mesta troškova (uključujući i operativne troškove), odnosno aktivnosti ili grupe aktivnosti zajednički (opšti) troškovi za više nosilaca troškova (konačnih tržišnih učinaka, odnosno usluga privrednog subjekta sa ZTS)."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-19/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. MODEL ISTORIJSKIH (STVARNIH) TROŠKOVA",
+   "odeljak": "10. Alokacija opštih operativnih troškova na nosioce troškova",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Konačni obračun nosilaca troškova po operativnim troškovima rezultuje ukupnom cenom koštanja po vrstama konačnih učinaka (tržišnih usluga) privrednog subjekta sa ZTS, sa dve najvažnije informacione namene, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-20/st-1/t-1",
+       "tekst": "1) da se u okviru Obračuna troškova i učinaka, prenosom punih (i direktnih i opštih) operativnih troškova nosilaca troškova na odgovarajuće račune rashoda prodatih usluga, predviđene propisanim Kontnim okvirom za privredna društva i Kontnim planom privrednog društva, obezbede odgovarajuće informacione podloge za razdvajanje računa uspeha (prihoda, rashoda i dobitka ili gubitka) po vrstama usluga kao da ih proizvode posebna pravna lica, kako je to određeno ovim pravilnikom na osnovu odgovarajućeg međunarodnog i domaćeg pravnog okvira;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-20/st-1/t-2",
+       "tekst": "2) da se u okviru Obračuna troškova i učinaka obezbede informacione podloge za kalkulacije jediničnih cena koštanja za svaku vrstu tržišnih usluga privrednog subjekta sa ZTS."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-20/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. MODEL ISTORIJSKIH (STVARNIH) TROŠKOVA",
+   "odeljak": "11. Kalkulacija jediničnih troškova usluga elektronskih komunikacija",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kako su kalkulacije jediničnih troškova usluga elektronskih komunikacija privrednog subjekta sa ZTS od posebnog informacionog značaja za Regulatora i menadžment privrednog subjekta sa ZTS, s obzirom da obezbeđuju glavne informacione podloge za formulisanje politike prodajnih cena i njihovo operativno formiranje, neophodno je da one budu zasnovane na dovoljno razuđenom (analitičkom) i sa Regulatorom usaglašenom obračunu troškova i učinaka, odnosno u najvećoj racionalnoj meri u saglasnosti sa načelom uzročnosti u povezivanju troškova sa konačnim učincima (tržišnim uslugama).",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-21/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. MODEL ISTORIJSKIH (STVARNIH) TROŠKOVA",
+   "odeljak": "11. Kalkulacija jediničnih troškova usluga elektronskih komunikacija",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Privredni subjekt sa ZTS je u obavezi da pripremi i Regulatoru u rokovima određenim ovim pravilnikom dostavi kalkulacije jediničnih troškova za sve tržišne usluge, s ciljem obezbeđenja potpunih i pouzdanih informacionih podloga, odnosno neophodnih dokaza da privredni subjekt sa ZTS ne vrši troškovno subvencionisanje jednih na račun drugih usluga elektronskih komunikacija.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-22/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. MODEL ISTORIJSKIH (STVARNIH) TROŠKOVA",
+   "odeljak": "11. Kalkulacija jediničnih troškova usluga elektronskih komunikacija",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Predmet kalkulacija jediničnih troškova usluga elektronskih komunikacija su operativni troškovi iskazani po vrstama primarnih troškova privrednog subjekta sa ZTS predviđenim zvaničnim Kontnim okvirom za privredna društva ili detaljnije prema Kontnom planu privrednog društva u delu za obuhvatanje primarnih troškova (Klasa 5) ili po drukčije grupisanim operativnim troškovima u saglasnosti sa Regulatorom, uvek u ukupnom iznosu i po jedinici konačnog učinka (usluge elektronskih komunikacija), pri čemu zbir ukupnih operativnih troškova iz svih kalkulacija konačnih učinaka (tržišnih usluga) privrednog subjekta sa ZTS treba da odgovara ukupnim operativnim troškovima zaračunatim svim uslugama elektronskih komunikacija kao nosiocima troškova, kao i uvek označeni, odnosno raščlanjeni kao direktni i opšti troškovi.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-23/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana u kalkulacije jediničnih troškova usluga elektronskih komunikacija mogu biti uključeni delovi drugih rashoda koji se odnose na pojedine usluge, pod uslovom da nisu putem stope na ime poslovno-finansijskih rizika uključeni u ponderisane prosečne troškove kapitala i da je takav kalkulacioni postupak usaglašen sa Regulatorom.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-23/st-2"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. MODEL TEKUĆIH TROŠKOVA",
+   "odeljak": "12. Osnove modela",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Model tekućih troškova predstavlja računovodstveni metod vrednovanja imovine i kapitala i obračuna troškova i dobitka privrednog društva baziran na tekućim troškovima.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-24/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. MODEL TEKUĆIH TROŠKOVA",
+   "odeljak": "13. Vrednovanje imovine po tekućim troškovima",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vrednovanje imovine po tekućim troškovima odnosi se na nekretnine, postrojenja i opremu (u daljem tekstu: NPO) i nematerijalna ulaganja, ukoliko postoje.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-25/st-1"
+    },
+    {
+     "tekst": "Ostale grupe imovine, kao što su dugoročni i kratkoročni finansijski plasmani, potraživanja, gotovina i slično, su već izraženi u finansijskim izveštajima po tekućim troškovima i nisu potrebne dodatne korekcije.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-25/st-2"
+    },
+    {
+     "tekst": "Zalihe se vrednuju po istorijskim troškovima s obzirom da one u većini slučajeva nemaju materijalni uticaj na visinu aktive u bilansu stanja kod privrednog subjekta sa ZTS koji obavlja delatnost elektronskih komunikacija.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-25/st-3"
+    },
+    {
+     "tekst": "Vrednovanje NPO po modelu tekućih troškova obavezno je praćeno istim takvim vrednovanjem troškova amortizacije.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-25/st-4"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. MODEL TEKUĆIH TROŠKOVA",
+   "odeljak": "13. Vrednovanje imovine po tekućim troškovima",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tekući trošak predstavlja niži iznos između neto troška zamene sredstva i njegovog nadoknadivog iznosa.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-26/st-1"
+    },
+    {
+     "tekst": "Neto trošak zamene predstavlja iznos koji treba platiti za nabavku novog sredstva iste funkcionalnosti i kapaciteta kao kod postojeće imovine.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-26/st-2"
+    },
+    {
+     "tekst": "Nadoknadivi iznos predstavlja veću vrednost između neto prodajne vrednosti i ekonomske vrednosti.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-26/st-3"
+    },
+    {
+     "tekst": "Neto prodajna vrednost je iznos koji se dobija u postupku prodaje umanjen za troškove prodaje.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-26/st-4"
+    },
+    {
+     "tekst": "Ekonomska vrednost predstavlja neto sadašnju vrednost budućih tokova gotovine koje bi NPO generisali tokom svog ekonomskog veka trajanja.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-26/st-5"
+    },
+    {
+     "tekst": "NPO i nematerijalna ulaganja, kao stalna imovina, koja je predmet vrednovanja po tekućim troškovima, služi za obavljanje osnovne delatnosti privrednog subjekta sa ZTS, te se isključuje mogućnost njenog vrednovanja po neto prodajnoj vrednosti, a izuzetak predstavljaju sredstva namenjena prodaji umesto daljeg korišćenja, sredstva koja pripadaju poslovanju koje se obustavlja i koja se u finansijskom knjigovodstvu, za potrebe finansijskih izveštaja opšte namene, prenose na posebne pozicije.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-26/st-6"
+    },
+    {
+     "tekst": "Prilikom vrednovanja NPO ne primenjuje se ekonomska vrednost, već se tekući trošak izračunava samo na bazi neto troška zamene.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-26/st-7"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. MODEL TEKUĆIH TROŠKOVA",
+   "odeljak": "13. Vrednovanje imovine po tekućim troškovima",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Metod troškova zamene je baziran na tekućim tržišnim cenama i tekućoj tehnologiji.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-27/st-1"
+    },
+    {
+     "tekst": "Kako određene grupe sredstava podležu brzim tehnološkim promenama, što znači da postojeću imovinu u nekim slučajevima nije moguće zameniti identičnom imovinom, u ovakvim situacijama trošak zamene odgovara trošku zamene modernog ekvivalentna imovine koja je predmet procene vrednosti i neophodna su određena usklađivanja vrednosti imovine kako bi moderni ekvivalent imovine prema kapacitetu i funkcionalnosti odgovarao postojećoj imovini, a naročito su važna usklađivanja koja su vezana za dodatni kapacitet nove opreme, dodatnu funkcionalnost nove opreme, uštede u operativnim troškovima u odnosu na postojeću opremu i sl.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-27/st-2"
+    },
+    {
+     "tekst": "Za izračunavanje neto troška zamene, bruto trošak zamene se koriguje za kumulativnu amortizaciju po tekućim troškovima do dana procene.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-27/st-3"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. MODEL TEKUĆIH TROŠKOVA",
+   "odeljak": "14. Metodologija procene vrednosti stalne imovine",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Procena vrednosti stalne imovine može se vršiti po metodu istorijskog troška, indeksiranja i sveobuhvatne procene vrednosti.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-28/st-1"
+    },
+    {
+     "tekst": "Privredni subjekt sa ZTS primenjuje sve tri metode procene vrednosti u zavisnosti od vrste i karakteristika sredstava koja su predmet procene.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-28/st-2"
+    },
+    {
+     "tekst": "Vrednovanje NPO prema istorijskom trošku iz bilansa stanja se primenjuje na one grupe NPO čija vrednost nije značajnije promenjena od dana nabavke i koje imaju kratak vek trajanja, a istorijski trošak se koristi i za vrednovanje novo nabavljenih NPO u toku godine, s obzirom da njihova nabavna vrednost ne može značajno da odstupa od vrednosti po tekućim troškovima, i nematerijalna ulaganja, ukoliko postoje, vrednuju se po istorijskom trošku.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-28/st-3"
+    },
+    {
+     "tekst": "Indeksiranje predstavlja vrednovanje NPO primenom godišnjeg indeksa rasta cena i ovaj metod se koristi za NPO koja nisu podložna brzim tehnološkim promenama, ali su zato promene cena značajne, gde najčešće spadaju nekretnine i zemljište, pri čemu se za primenu metoda indeksiranja koristi indeks potrošačkih cena u Republici Srbiji.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-28/st-4"
+    },
+    {
+     "tekst": "Sveobuhvatna procena vrednosti podrazumeva da se za svaku pojedinačnu stavku NPO iz registra sredstava određuje tekući trošak zamene ili moderni ekvivalent imovine za ona sredstva koja nije moguće zameniti identičnim sredstvima, a koristi se za procenu opreme za obavljanje delatnosti elektronskih komunikacija koja je podložna tehnološkim promenama i nije homogena u pogledu cena, kao što su: kablovska kanalizacija, centrale, oprema za prenos, oprema za napajanje i sl.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-28/st-5"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. MODEL TEKUĆIH TROŠKOVA",
+   "odeljak": "14. Metodologija procene vrednosti stalne imovine",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U cilju racionalizacije vremena potrebnog za izradu procene vrednosti, kao i troškova koje ona uslovljava, Regulator i privredni subjekt sa ZTS dogovorom utvrđuju granicu materijalnosti (imovinskog značaja) sredstava koja su predmet procene i u ovom slučaju se ne vrši procena vrednosti svih NPO iz registra sredstava privrednog subjekta sa ZTS, već samo sredstava koja po vrednosti prelaze utvrđenu granicu.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-29/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. MODEL TEKUĆIH TROŠKOVA",
+   "odeljak": "14. Metodologija procene vrednosti stalne imovine",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za obračun amortizacije prihvata se metod računovodstvene amortizacije koji se koristi pri obračunu amortizacije za svrhe finansijskog izveštavanja opšte namene i u ovom slučaju koristi se isti vek trajanja NPO kao u finansijskom računovodstvu, a razlika je u tome što se amortizacija obračunava na bruto vrednost NPO po tekućim troškovima, umesto po istorijskim troškovima.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-30/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. MODEL TEKUĆIH TROŠKOVA",
+   "odeljak": "15. Koncept očuvanja kapitala",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Koncept očuvanja kapitala je koncept koji ima za svrhu da pokaže da li je vrednost imovine ili vlasničkog kapitala na kraju posmatranog perioda održana u odnosu na vrednost sa početka perioda zbog dejstva različitih faktora kao što su: inflacija, tehnološke promene i sl.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-31/st-1"
+    },
+    {
+     "tekst": "Za potrebe modela tekućih troškova koristi se koncept očuvanja finansijskog kapitala.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-31/st-2"
+    },
+    {
+     "tekst": "Koncept očuvanja finansijskog kapitala podrazumeva održanje opšte kupovne moći vlasničkog kapitala privrednog društva sa ciljem nesmetanog nastavka finansiranja poslovanja.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-31/st-3"
+    },
+    {
+     "tekst": "Primenom koncepta očuvanja finansijskog kapitala, u smislu ovog pravilnika, nastaju kapitalni dobici ili gubici zbog promena u cenama sredstava, odnosno u neto troškovima zamene sredstava koja su predmet procene na jednoj strani i usklađivanja vrednosti vlasničkog kapitala na drugoj strani.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-31/st-4"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. MODEL TEKUĆIH TROŠKOVA",
+   "odeljak": "16. Obračun troškova kapitala i formiranje predloga prodajnih cena elektronskih komunikacionih usluga",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Cene regulisanih usluga formiraju se doslednom primenom troškovnog principa: dopunjenog rezultatima analiza cena u zemlji i okruženju sa ciljem postepenog otklanjanja dispariteta cena na domaćem tržištu u odnosu na zemlje u okruženju, za uporedive usluge, polazeći od usaglašene politike cena između Regulatora i privrednog subjekta sa ZTS zasnovane na zahtevima zaštite interesa korisnika usluga i obezbeđenja materijalne podloge razvoja privrednog subjekta sa ZTS.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-32/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. MODEL TEKUĆIH TROŠKOVA",
+   "odeljak": "16. Obračun troškova kapitala i formiranje predloga prodajnih cena elektronskih komunikacionih usluga",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Primena troškovnog principa u formiranju cena usluga elektronskih komunikacija pod posebnim tarifnim režimom, odnosno regulisanih usluga u delatnosti elektronskih komunikacija od strane Regulatora po modelu tekućih troškova polazi od kalkulacija jediničnih troškova (bez amortizacije) za protekli izveštajni period, proisteklih iz integralnog sistema kalkulacija svih tržišnih usluga privrednog subjekta sa ZTS kako je to određeno ovim pravilnikom, na šta se zatim dodaju troškovi amortizacije zasnovani na tekućim troškovima, rezervna amortizacija (engl. basklog depreciation), pripadajući ponderisani prosečni troškovi kapitala, obračunati u razumnoj meri, i na kraju se oduzima kapitalni dobitak odnosno dodaje se kapitalni gubitak kao rezultat promene bruto vrednosti sredstava koja su predmet procene.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-33/st-1"
+    },
+    {
+     "tekst": "Formiranje cena regulisanih usluga prema modelu tekućih troškova iz stav 1. ovog člana vrši se prema sledećem obrascu:",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-33/st-2"
+    },
+    {
+     "tekst": "R = O + Dcca + BD + (V – D) r ± HG/L",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-33/st-3"
+    },
+    {
+     "tekst": "u kome simboli imaju sledeće značenje:",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-33/st-4"
+    },
+    {
+     "tekst": "R = ciljni prihod;",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-33/st-5"
+    },
+    {
+     "tekst": "O = operativni troškovi (ne uključujući amortizaciju);",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-33/st-6"
+    },
+    {
+     "tekst": "Dcca = amortizacija zasnovana na tekućim troškovima;",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-33/st-7"
+    },
+    {
+     "tekst": "BD = rezervna amortizacija (engl. backlog depreciation);",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-33/st-8"
+    },
+    {
+     "tekst": "V = bruto vrednost ukupne angažovane imovine (sredstava);",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-33/st-9"
+    },
+    {
+     "tekst": "D = akumulirana amortizacija stalne imovine zasnovana na tekućim troškovima;",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-33/st-10"
+    },
+    {
+     "tekst": "V – D = angažovana ukupna imovina umanjena za dotadašnju amortizaciju (investiciona osnova za primenu stope prinosa, odnosno stope troškova kapitala);",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-33/st-11"
+    },
+    {
+     "tekst": "r = stopa prinosa na angažovanu imovinu (stopa troškova kapitala);",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-33/st-12"
+    },
+    {
+     "tekst": "HG/L = kapitalni dobici/gubici.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-33/st-13"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. MODEL TEKUĆIH TROŠKOVA",
+   "odeljak": "16. Obračun troškova kapitala i formiranje predloga prodajnih cena elektronskih komunikacionih usluga",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Amortizacija zasnovana na tekućim troškovima izračunava se primenom izabrane stope amortizacije za grupe NPO na bruto procenjene vrednosti sredstava, zasnovane na tekućem trošku.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-34/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. MODEL TEKUĆIH TROŠKOVA",
+   "odeljak": "16. Obračun troškova kapitala i formiranje predloga prodajnih cena elektronskih komunikacionih usluga",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Rezervna amortizacija predstavlja korekciju akumulirane amortizacije iz prethodnog perioda s ciljem njenog izjednačavanja sa tekućom bruto vrednošću sredstava koja su predmet procene na bilansni dan (dan nove procene).",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-35/st-1"
+    },
+    {
+     "tekst": "U slučaju kada je bruto vrednost sredstava povećana u poređenju sa prethodnom poslovnom godinom, nastaje kapitalni dobitak koji treba da bude delom amortizovan i rezervna amortizacija treba da bude zaračunata.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-35/st-2"
+    },
+    {
+     "tekst": "U slučaju kapitalnog gubitka bruto vrednost sredstava je smanjena, što znači da je prethodno obračunata amortizacija prevelika i treba da se smanji kroz negativnu rezervnu amortizaciju.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-35/st-3"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. MODEL TEKUĆIH TROŠKOVA",
+   "odeljak": "16. Obračun troškova kapitala i formiranje predloga prodajnih cena elektronskih komunikacionih usluga",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kapitalni dobici odnosno gubici nastaju kao rezultat procene vrednosti NPO na bazi tekućih troškova.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-36/st-1"
+    },
+    {
+     "tekst": "Kada se bruto vrednost NPO s početka perioda kao rezultat procene vrednosti po tekućim troškovima poveća nastaje kapitalni dobitak kao odbitna korektivna stavka u formuli po tekućim troškovima.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-36/st-2"
+    },
+    {
+     "tekst": "Ukoliko se vrednost NPO smanji nastaje kapitalni gubitak kao dodatna korektivna stavka u obrascu iz člana 33. stav 2. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-36/st-3"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-36"
+  },
+  {
+   "broj": "37",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. MODEL TEKUĆIH TROŠKOVA",
+   "odeljak": "16. Obračun troškova kapitala i formiranje predloga prodajnih cena elektronskih komunikacionih usluga",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Rezervna amortizacija i kapitalni dobici ili gubici uključuju se u bilans uspeha za potrebe regulatornog izveštavanja kao korekcije rezultata iz poslovanja.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-37/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-37"
+  },
+  {
+   "broj": "38",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. MODEL TEKUĆIH TROŠKOVA",
+   "odeljak": "16. Obračun troškova kapitala i formiranje predloga prodajnih cena elektronskih komunikacionih usluga",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Dodatne korekcije za inflaciju ne uključuju se u kapital, odnosno u obračun angažovanog kapitala, za potrebe primene ponderisane prosečne stope troškova kapitala (engl. Weighted Average Cost of Capital – WACC), s obzirom da je korigovana vrednost sopstvenog kapitala na bazi tekućih troškova već uključena u ponderisanu prosečnu cenu kapitala preko stope troškova sopstvenog kapitala.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-38/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-38"
+  },
+  {
+   "broj": "39",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. MODEL TEKUĆIH TROŠKOVA",
+   "odeljak": "16. Obračun troškova kapitala i formiranje predloga prodajnih cena elektronskih komunikacionih usluga",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Formiranje cena regulisanih usluga prema modelu istorijskih troškova vrši se prema sledećem obrascu:",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-39/st-1"
+    },
+    {
+     "tekst": "R = O + (V – D) r",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-39/st-2"
+    },
+    {
+     "tekst": "u kome simboli imaju sledeće značenje:",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-39/st-3"
+    },
+    {
+     "tekst": "R = ciljni prihod;",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-39/st-4"
+    },
+    {
+     "tekst": "O = operativni troškovi;",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-39/st-5"
+    },
+    {
+     "tekst": "V = bruto vrednost ukupne angažovane imovine (sredstava);",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-39/st-6"
+    },
+    {
+     "tekst": "D = kumulativna amortizacija stalne imovine;",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-39/st-7"
+    },
+    {
+     "tekst": "V – D = angažovana ukupna imovina umanjena za dotadašnju amortizaciju (investiciona osnova za primenu stope prinosa, odnosno stope troškova kapitala);",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-39/st-8"
+    },
+    {
+     "tekst": "r = stopa prinosa na angažovanu imovinu (stopa troškova kapitala).",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-39/st-9"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-39"
+  },
+  {
+   "broj": "40",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. MODEL TEKUĆIH TROŠKOVA",
+   "odeljak": "16. Obračun troškova kapitala i formiranje predloga prodajnih cena elektronskih komunikacionih usluga",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Stopa prinosa na angažovanu imovinu (kapital) predstavlja ponderisane prosečne troškove kapitala privrednog subjekta sa ZTS obračunate primenom obrasca:",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-40/st-1"
+    },
+    {
+     "tekst": "u kome simboli imaju sledeće značenje:",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-40/st-2"
+    },
+    {
+     "tekst": "RE = stopa troškova sopstvenog kapitala;",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-40/st-3"
+    },
+    {
+     "tekst": "RD = stopa troškova pozajmljenog kapitala;",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-40/st-4"
+    },
+    {
+     "tekst": "D = pozajmljeni kapital (dug);",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-40/st-5"
+    },
+    {
+     "tekst": "E = sopstveni kapital (engl. equitu);",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-40/st-6"
+    },
+    {
+     "tekst": "T = stopa poreza na dobit.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-40/st-7"
+    },
+    {
+     "tekst": "Trošak sopstvenog kapitala predstavlja očekivani prinos vlasnika i određuje se primenom modela vrednovanja kapitalne aktive (engl. Capital Asset Pricing Model – CAPM), prema obrascu:",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-40/st-8"
+    },
+    {
+     "tekst": "RE = RFR + β * ERP",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-40/st-9"
+    },
+    {
+     "tekst": "pri čemu je:",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-40/st-10"
+    },
+    {
+     "tekst": "RFR = stopa prinosa na nerizična ulaganja (engl. Risk-Free Rate);",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-40/st-11"
+    },
+    {
+     "tekst": "β = beta koeficijent;",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-40/st-12"
+    },
+    {
+     "tekst": "ERP = premija za tržišni rizik (engl. Equity Risk Premium).",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-40/st-13"
+    },
+    {
+     "tekst": "Trošak pozajmljenog kapitala može biti meren kamatnom stopom koju privredni subjekt sa ZTS plaća kreditorima ili nerizičnom stopom prinosa uvećanom za kreditnu premiju.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-40/st-14"
+    },
+    {
+     "tekst": "Privredni subjekt sa ZTS je dužan da primenjuje stopu ponderisanih prosečnih troškova kapitala koju Regulator određuje u skladu sa međunarodno priznatom metodologijom.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-40/st-15"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-40"
+  },
+  {
+   "broj": "41",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. MODEL TEKUĆIH TROŠKOVA",
+   "odeljak": "16. Obračun troškova kapitala i formiranje predloga prodajnih cena elektronskih komunikacionih usluga",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pripadajući troškovi kapitala svakoj regulisanoj usluzi privrednog subjekta sa ZTS obračunavaju se primenom ponderisane prosečne cene (stope troškova) kapitala iz člana 40. ovog pravilnika na angažovanu ukupnu trajnu imovinu (kapital) u proizvodnji i prodaji tih usluga.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-41/st-1"
+    },
+    {
+     "tekst": "Imovinu u smislu stava 1. ovog člana čine:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-41/st-2/t-1",
+       "tekst": "1) stalna imovina bez dugoročnih finansijskih plasmana, odnosno pripadajuća nematerijalna ulaganja i NPO po neto vrednosti zasnovanoj na tekućem trošku (bruto vrednost umanjena za kumulativnu amortizaciju, odnosno ispravke vrednosti) do kraja izveštajnog perioda;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-41/st-2/t-2",
+       "tekst": "2) obrtna imovina bez kratkoročnih finansijskih plasmana umanjena za kratkoročne obaveze."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-41/st-2"
+    },
+    {
+     "tekst": "U skladu sa zahtevom podvajanja računa po svim vrstama elektronskih komunikacionih usluga kao da ih pružaju posebna pravna lica, angažovana imovina iz stava 2. ovog člana obračunava se i u izveštajima iskazuje po svim vrstama aktivnosti privrednog subjekta sa ZTS (trgovinske aktivnosti, pojedine vrste usluga elektronskih komunikacija i druge aktivnosti privrednog subjekta sa ZTS, odnosno nealocirana imovina sa nivoa privrednog društva):",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-41/st-3/t-1",
+       "tekst": "1) kao direktna imovina angažovana u obavljanju navedenih aktivnosti;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-41/st-3/t-2",
+       "tekst": "2) kao indirektna imovina alocirana na navedene aktivnosti pomoću ključeva alokacije."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-41/st-3"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-41"
+  },
+  {
+   "broj": "42",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. MODEL DUGOROČNIH INKREMENTALNIH TROŠKOVA",
+   "odeljak": "17. Osnove modela",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Model dugoročnih inkrementalnih troškova (engl. Long Run Incremental Cost, u daljem tekstu: LRIC model) predstavlja model obračuna troškovno zasnovanih cena regulisanih veleprodajnih usluga privrednog subjekta sa ZTS (u daljem tekstu: regulisane usluge) koje se pružaju preko javne fiksne i javne mobilne komunikacione mreže, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-42/st-1/t-1",
+       "tekst": "1) cena terminacije poziva u javnoj fiksnoj i javnoj mobilnoj komunikacionoj mreži;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-42/st-1/t-2",
+       "tekst": "2) cena veleprodajnih usluga širokopojasnog pristupa;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-42/st-1/t-3",
+       "tekst": "3) cena veleprodajnih usluga pristupa infrastrukturi."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-42/st-1"
+    },
+    {
+     "tekst": "Regulator za potrebe primene LRIC modela koristi pristup „odozdo prema gore”.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-42/st-2"
+    },
+    {
+     "tekst": "LRIC modelom obračunavaju se cene regulisanih usluga zasnovane na troškovima koji bi nastali ulaskom novog efikasnog operatora na relevantno tržište pod pretpostavkom da se mreža dimenzionira tako da zadovolji tekuću i buduću tražnju.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-42/st-3"
+    },
+    {
+     "tekst": "Regulator može za efikasnog operatora uzeti i hipotetičkog novog privrednog subjekta čijim se ulaskom na relevantno tržište ne bi menjao ukupan obim saobraćaja već bi samo došlo do preraspodele tržišnih učešća kod postojećih privrednih subjekata.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-42/st-4"
+    },
+    {
+     "tekst": "LRIC model je zasnovan na tekućim troškovima i obuhvata samo troškove mreže nastale povećanjem kapaciteta mreže radi pružanja regulisane usluge čija se cena obračunava (tzv. inkrementalne troškove), odnosno samo one troškove koji ne bi postojali kada privredni subjekt sa ZTS ne bi pružao tu uslugu, čime se isključuju troškovi privrednog subjekta sa ZTS nastali zbog neefikasnog korišćenja mreže.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-42/st-5"
+    },
+    {
+     "tekst": "Inkrementalni troškovi regulisanih usluga dobijaju se kao razlika između svih troškova mreže koji nastaju kada privredni subjekt sa ZTS pruža sve usluge i troškova mreže koji nastaju kada privredni subjekt sa ZTS pruža sve usluge, izuzev regulisane usluge čija se cena obračunava.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-42/st-6"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-42"
+  },
+  {
+   "broj": "43",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. MODEL DUGOROČNIH INKREMENTALNIH TROŠKOVA",
+   "odeljak": "17. Osnove modela",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vrste LRIC modela su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-43/st-1/t-1",
+       "tekst": "1) Čist LRIC model, koji uključuje samo troškove vezane za mrežne komponente koje se koriste za pružanje jedne regulisane usluge čija se cena obračunava, tako da u obračun troška ulaze samo troškovi koji se mogu direktno dodeliti toj usluzi;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-43/st-1/t-2",
+       "tekst": "2) LRIC model, koji uključuje samo troškove vezane za mrežne komponente koje se koriste za pružanje određene grupe usluga, što omogućava da deo združenih troškova grupe usluga postane inkrementalni trošak;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-43/st-1/t-3",
+       "tekst": "3) LRIC+ model, koji uključuje iste troškove obuhvaćene LRIC modelom uvećane za zajedničke troškove."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-43/st-1"
+    },
+    {
+     "tekst": "Obračun inkrementalnog troška regulisanih usluga korišćenjem čistog LRIC modela vrši se tako što se identifikuju samo fiksni i varijabilni troškovi koji bi se izbegli ukoliko privredni subjekt sa ZTS ne bi pružao određenu regulisanu uslugu.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-43/st-2"
+    },
+    {
+     "tekst": "Inkrementalni troškovi iz prethodnog stava ovog člana obračunavaju se tako što se identifikuju ukupni dugoročni troškovi privrednog subjekta sa ZTS u slučaju kada pruža sve usluge, kao i dugoročni troškovi istog privrednog subjekta sa ZTS kada pruža sve usluge izuzev regulisane usluge čija se cena određuje, a oduzimanjem potonjih od prvih troškova dobija se definisani inkrement.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-43/st-3"
+    },
+    {
+     "tekst": "Obračun inkrementalnog troška regulisanih usluga korišćenjem LRIC modela vrši se tako što se identifikuju samo fiksni i varijabilni troškovi, koji bi se izbegli ukoliko privredni subjekt sa ZTS ne bi pružao određenu grupu usluga drugim privrednim subjektima na određenom veleprodajnom tržištu elektronskih komunikacija, niti pretplatnicima na povezanom maloprodajnom tržištu.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-43/st-4"
+    },
+    {
+     "tekst": "Inkrementalni troškovi iz prethodnog stava ovog člana obračunavaju se tako što se identifikuju ukupni dugoročni troškovi privrednog subjekta sa ZTS u slučaju kada pruža sve usluge i dugoročni troškovi istog privrednog subjekta sa ZTS kada ne pruža određenu grupu usluga, a oduzimanjem potonjih od prvih troškova dobija se definisani inkrement.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-43/st-5"
+    },
+    {
+     "tekst": "Obračun inkrementalnog troška korišćenjem LRIC+ modela vrši se tako što se na trošak obračunat LRIC modelom dodaje margina kako bi se pokrili zajednički i združeni troškovi neophodni za pružanje svih usluga zajedno.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-43/st-6"
+    },
+    {
+     "tekst": "Regulator primenjuje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-43/st-7/t-1",
+       "tekst": "1) čist LRIC model za obračun cena terminacije poziva u javnoj fiksnoj i javnoj mobilnoj komunikacionoj mreži;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-43/st-7/t-2",
+       "tekst": "2) LRIC+ model za obračun cena veleprodajnih usluga širokopojasnog pristupa;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-43/st-7/t-3",
+       "tekst": "3) LRIC+ model za obračun cena veleprodajnih usluga pristupa infrastrukturi."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-43/st-7"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-43"
+  },
+  {
+   "broj": "44",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. MODEL DUGOROČNIH INKREMENTALNIH TROŠKOVA",
+   "odeljak": "18. Način primene modela",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Primena LRIC modela za određivanje troškovno zasnovanih cena regulisanih usluga koje se pružaju preko javne fiksne i javne mobilne komunikacione mreže podrazumeva:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-44/st-1/t-1",
+       "tekst": "1) određivanje mrežne tražnje, kojim se utvrđuju usluge za koje se modeluje hipotetička mreža efikasnog operatora i prikupljaju podaci o tražnji za istima;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-44/st-1/t-2",
+       "tekst": "2) dimenzioniranje hipotetičke mreže, kojim se definiše kapacitet mreže koja se koristi za pružanje usluga iz tačke 1) ovog člana, odnosno koja zadovoljava prethodno definisanu mrežnu tražnju;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-44/st-1/t-3",
+       "tekst": "3) procenu vrednosti dimenzionirane mreže, kojom se određuju godišnji kapitalni i operativni troškovi dimenzionirane mreže;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-44/st-1/t-4",
+       "tekst": "4) obračun jediničnog troška usluge, kojim se vrši alokacija troškova dimenzionirane mreže iz tačke 2) ovog člana uz pomoć ključeva alokacije i faktora rutiranja."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-44/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-44"
+  },
+  {
+   "broj": "45",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. MODEL DUGOROČNIH INKREMENTALNIH TROŠKOVA",
+   "odeljak": "18. Način primene modela",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Određivanje mrežne tražnje vrši se za regulisane usluge za koje se prikupljaju i obračunavaju statistički i tehnički parametri i određuju faktori rutiranja i faktori prioriteta.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-45/st-1"
+    },
+    {
+     "tekst": "Mrežna tražnja određuje se tako da mreža može da zadovolji period najintenzivnijeg saobraćaja u toku godine.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-45/st-2"
+    },
+    {
+     "tekst": "Za obračun mrežne tražnje polazi se od pretpostavke da tehnološki efikasan operator koristi mrežu nove generacije uz korišćenje tehnologije i topologije koja se najbolje uklapa u nacionalne okolnosti, kao i da sve usluge pruža preko IP core mreže.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-45/st-3"
+    },
+    {
+     "tekst": "Prilikom obračuna mrežne tražnje za regulisanim uslugama identifikuju se neophodni mrežni elementi koji mogu da zadovolje tekuću i buduću tražnju za tim uslugama, a zatim se obračunava tražnja po svakom mrežnom elementu.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-45/st-4"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-45"
+  },
+  {
+   "broj": "46",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. MODEL DUGOROČNIH INKREMENTALNIH TROŠKOVA",
+   "odeljak": "18. Način primene modela",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Dimenzioniranje hipotetičke mreže podrazumeva određivanje vrste i broja mrežnih elemenata neophodnih da se zadovolji tekuća i buduća tražnja za definisanim skupom regulisanih usluga, pri čemu je potrebno uzeti u obzir i period potreban za nabavku i instalaciju novih mrežnih elemenata.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-46/st-1"
+    },
+    {
+     "tekst": "Dimenzioniranje mrežnih elemenata podrazumeva određivanje neophodne mrežne opreme koja bi podržala obim definisanog skupa usluga tokom perioda najintenzivnijeg saobraćaja, uzimajući u obzir modularnu prirodu mrežne opreme kako bi se identifikovale pojedinačne komponente u okviru svakog definisanog mrežnog elementa.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-46/st-2"
+    },
+    {
+     "tekst": "Analiza tokova saobraćaja kroz mrežne elemente vrši se na osnovu hijerarhijske strukture mreže, a varijabilni troškovi utvrđuju se za svaki mrežni element pojedinačno.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-46/st-3"
+    },
+    {
+     "tekst": "Za potrebe obračuna troškova usluga interkonekcije uzimaju se u obzir pojedinačni mrežni elementi core fiksne mreže i mobilne mreže, dok se elementi ostalih delova mreže grupišu po funkcionalnosti i posmatraju kao jedna celina.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-46/st-4"
+    },
+    {
+     "tekst": "Za potrebe određivanja pokrivenosti teritorije dimenzioniranom hipotetičkom mrežom, odnosno za potrebe određivanja topologije dimenzionirane hipotetičke mreže koriste se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-46/st-5/t-1",
+       "tekst": "1) scorched earth princip, koji podrazumeva da se optimalno dimenzionirani mrežni elementi postavljaju na najbolje moguće lokacije (nezavisno od postojeće mreže) kako bi se postigla mrežna pokrivenost cele teritorije, a ovaj princip koristi se za dimenzioniranje mobilne mreže za pristup i u slučaju da informacije koje pruža privredni subjekt sa ZTS nisu dovoljne za kreiranje modela i"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-46/st-5/t-2",
+       "tekst": "2) scorched node princip, koji podrazumeva da se optimalno dimenzionirani mrežni elementi postavljaju na postojeće lokacije pristupnih čvorova privrednog subjekta sa ZTS, a ovaj princip koristi se za dimenzioniranje fiksne mreže za pristup i core fiksne mreže i core mobilne mreže."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-46/st-5"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-46"
+  },
+  {
+   "broj": "47",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. MODEL DUGOROČNIH INKREMENTALNIH TROŠKOVA",
+   "odeljak": "18. Način primene modela",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Procena vrednosti dimenzionirane mreže podrazumeva procenu vrednosti neophodne mrežne opreme utvrđene prilikom dimenzioniranja hipotetičke mreže i vrši se po modelu tekućih troškova, u skladu sa načelom procene budućih aktivnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-47/st-1"
+    },
+    {
+     "tekst": "Za mrežne elemente koji su deo pasivne mrežne infrastrukture koristi se metod indeksa maloprodajnih cena za njihovu ponovnu procenu, koji za osnovicu koristi istorijski trošak.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-47/st-2"
+    },
+    {
+     "tekst": "Obračun troškova mrežnih elemenata podrazumeva da se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-47/st-3/t-1",
+       "tekst": "1) direktni kapitalni trošak mrežnih elemenata obračuna na osnovu tehničkih parametara dimenzionirane mreže;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-47/st-3/t-2",
+       "tekst": "2) margina za kapitalni trošak mrežnih elemenata obračuna na osnovu računovodstvenih podataka privrednog subjekta sa ZTS, kao stopa kapitalnih troškova u odnosu na trošak mreže;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-47/st-3/t-3",
+       "tekst": "3) trošak mrežnih elemenata koji ne učestvuju u pružanju regulisanih usluga ne obračunava."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-47/st-3"
+    },
+    {
+     "tekst": "Mrežni elementi koji imaju iste uzročnike troškova, isto kretanje cena i iste troškovne krive grupišu se u homogene troškovne kategorije.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-47/st-4"
+    },
+    {
+     "tekst": "Prilikom obračuna troška kapitala koristi se stopa ponderisanih prosečnih troškova kapitala (WACC) koju objavljuje Regulator.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-47/st-5"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-47"
+  },
+  {
+   "broj": "48",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. MODEL DUGOROČNIH INKREMENTALNIH TROŠKOVA",
+   "odeljak": "18. Način primene modela",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Inkrementalni trošak regulisanih usluga obračunava se na sledeći način:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-1/t-1",
+       "tekst": "1) obračunava se ukupan trošak mrežne komponente za dimenzioniranu mrežu;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-1/t-2",
+       "tekst": "2) ukupan saobraćaj preko dimenzionirane mreže se umanjuje za saobraćaj usluge za koju se vrši obračun;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-1/t-3",
+       "tekst": "3) redimenzionira se mreža na osnovu novog umanjenog saobraćaja i ponovo se obračunava trošak mrežne komponente;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-1/t-4",
+       "tekst": "4) razlika između ukupnog troška mrežne komponente kada privredni subjekt sa ZTS pruža sve usluge i troška mrežne komponente kada privredni subjekt sa ZTS pruža sve usluge izuzev regulisane usluge daje inkrementalni trošak mrežne komponente;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-1/t-5",
+       "tekst": "5) dobijeni inkrementalni trošak se deli sa obimom saobraćaja usluge za koju se vrši obračun."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-1"
+    },
+    {
+     "tekst": "Inkrementalni trošak po čistom LRIC modelu obračunava se po sledećoj formuli:",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-2"
+    },
+    {
+     "tekst": "u kome simboli imaju sledeće značenje:",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-3"
+    },
+    {
+     "tekst": "U – inkrementalni trošak;",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-4"
+    },
+    {
+     "tekst": "NC(1) – troškovi planirane mreže u skladu sa tražnjom za sve usluge bez usluge za koje se vrši obračun V(1);",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-5"
+    },
+    {
+     "tekst": "NC(2) – troškovi planirane mreže u skladu sa tražnjom za količinu svih usluga V(2);",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-6"
+    },
+    {
+     "tekst": "NC(2) – NC(1) – inkrementalni troškovi mreže za uslugu za koju se vrši obračun;",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-7"
+    },
+    {
+     "tekst": "V(2 ) – ukupna količina svih usluga;",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-8"
+    },
+    {
+     "tekst": "V(1) – ukupna količina usluge bez usluge za koju se vrši obračun;",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-9"
+    },
+    {
+     "tekst": "V(2) – V(1) – količina usluge za koju se vrši obračun.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-10"
+    },
+    {
+     "tekst": "Inkrementalni trošak po LRIC modelu obračunava se po sledećoj formuli:",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-11"
+    },
+    {
+     "tekst": "u kome simboli imaju sledeće značenje:",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-12"
+    },
+    {
+     "tekst": "U – inkrementalni trošak;",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-13"
+    },
+    {
+     "tekst": "NCg(1) – troškovi planirane mreže u skladu sa tražnjom za sve usluge bez grupe usluga za koje se vrši obračun V(1);",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-14"
+    },
+    {
+     "tekst": "NC(2) – troškovi planirane mreže u skladu sa tražnjom za količinu svih usluga V(2);",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-15"
+    },
+    {
+     "tekst": "NC(2) – NCg(1) – inkrementalni troškovi mreže za grupu usluga za koju se vrši obračun;",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-16"
+    },
+    {
+     "tekst": "V(2) – ukupna količina svih usluga;",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-17"
+    },
+    {
+     "tekst": "Vg(1) – ukupna količina usluga bez grupe usluga za koje se vrši obračun;",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-18"
+    },
+    {
+     "tekst": "V(2) – Vg(1) – količina grupe usluga za koju vrši obračun.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-19"
+    },
+    {
+     "tekst": "Obračun inkrementalnog troška korišćenjem LRIC+ modela vrši se tako što se na trošak obračunat LRIC metodom dodaje margina za kapitalni trošak mrežnih elemenata, kako bi se pokrili zajednički i združeni troškovi neophodni za pružanje svih usluga zajedno.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48/st-20"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-48"
+  },
+  {
+   "broj": "49",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. MODEL DUGOROČNIH INKREMENTALNIH TROŠKOVA",
+   "odeljak": "18. Način primene modela",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Obračun jediničnog troška usluge vrši se na sledeći način:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-49/st-1/t-1",
+       "tekst": "1) alokacija troškova, što podrazumeva da se troškovi grupisani po homogenim troškovnim kategorijama alociraju na mrežne komponente, a zatim se troškovi mrežnih komponenti alociraju na usluge;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-49/st-1/t-2",
+       "tekst": "2) određivanje dodatka za zajedničke troškove;"
+      },
+      {
+       "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-49/st-1/t-3",
+       "tekst": "3) obračun jediničnog troška usluge."
+      }
+     ],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-49/st-1"
+    },
+    {
+     "tekst": "Jedinični trošak usluge obračunava se kao linearna kombinacija jediničnih troškova komponenti mreže po sledećoj formuli:",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-49/st-2"
+    },
+    {
+     "tekst": "u kome simboli imaju sledeće značenje:",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-49/st-3"
+    },
+    {
+     "tekst": "RFi – faktor rutiranja za i-ti element mreže;",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-49/st-4"
+    },
+    {
+     "tekst": "NEi – jedinični trošak i-tog elementa mreže.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-49/st-5"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-49"
+  },
+  {
+   "broj": "50",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. FINANSIJSKO IZVEŠTAVANJE REGULATORA OD STRANE PRIVREDNOG SUBJEKTA SA ZTS",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Privredni subjekt sa ZTS izveštava Regulatora o primeni troškovnog principa i razdvajanju (divizionalizaciji) računa uspeha i angažovane imovine (kapitala) putem internih regulatornih izveštaja.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-50/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-50"
+  },
+  {
+   "broj": "51",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. FINANSIJSKO IZVEŠTAVANJE REGULATORA OD STRANE PRIVREDNOG SUBJEKTA SA ZTS",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Interno regulatorno finansijsko izveštavanje Regulatora od strane privrednog subjekta sa ZTS po modelu tekućih troškova vrši se najmanje jednom godišnje putem internih regulatornih izveštaja utvrđenih ovim pravilnikom i njegovim prilozima, odnosno datim tabelama u osnovnom formatu i napomenama o mogućim usaglašenim prilagođavanjima, koji su odštampani uz ovaj pravilnik i čine njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-51/st-1"
+    },
+    {
+     "tekst": "Uz popunjene priloge, privredni subjekt sa ZTS je u obavezi da Regulatoru dostavi i izveštaj o proceni vrednosti sredstava (NPO i nematerijalnih ulaganja ukoliko postoje), sa detaljnim obrazloženjima metoda korišćenih u proceni vrednosti, kao i izveštaj sa detaljno opisanom metodologijom alokacije i ključevima za alokaciju prihoda, operativnih troškova, imovine i obaveza na sve usluge koje privredni subjekt sa ZTS pruža i cenovnike svih usluga privrednog subjekta sa ZTS, uključujući i transferne cene, odnosno interne naknade za usluge između različitih segmenata poslovanja, odnosno ogranaka u okviru privrednog subjekta sa ZTS.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-51/st-2"
+    },
+    {
+     "tekst": "Privredni subjekt sa ZTS dužan je da, na zahtev Regulatora, dostavi i analitičku evidenciju (bruto bilans odnosno zaključni list) kao sastavni deo internih regulatornih finansijskih izveštaja.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-51/st-3"
+    },
+    {
+     "tekst": "Zavisno od informacionih potreba, u slučaju hitnog preduzimanja mera na sprečavanju neregularnog ponašanja privrednog subjekta sa ZTS, Regulator može zahtevati i kratkoročnije interno regulatorno finansijsko izveštavanje.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-51/st-4"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-51"
+  },
+  {
+   "broj": "52",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. FINANSIJSKO IZVEŠTAVANJE REGULATORA OD STRANE PRIVREDNOG SUBJEKTA SA ZTS",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Privredni subjekt sa ZTS može da angažuje nezavisnog revizora da izvrši reviziju internih regulatornih izveštaja i oceni ispravnost celokupnog obračuna po modelu tekućih troškova i primenjenih ključeva alokacije, pri čemu se mišljenje ovlašćenog revizora dostavlja Regulatoru uz interni regulatorni izveštaj u rokovima predviđenim ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-52/st-1"
+    },
+    {
+     "tekst": "Nezavisni revizor angažovan od strane privrednog subjekta sa ZTS vrši reviziju internih regulatornih izveštaja uvidom u osnove i primenu modela troškova iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-52/st-2"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-52"
+  },
+  {
+   "broj": "53",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. FINANSIJSKO IZVEŠTAVANJE REGULATORA OD STRANE PRIVREDNOG SUBJEKTA SA ZTS",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Privredni subjekt sa ZTS je dužan da, na zahtev Regulatora, dostavi sve neophodne podatke za primenu LRIC modela u određivanju cena regulisanih usluga.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-53/st-1"
+    },
+    {
+     "tekst": "Regulator vrši prikupljanje podataka u formi upitnika koje dostavlja privrednom subjektu sa ZTS sa uputstvom za njihovo popunjavanje.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-53/st-2"
+    },
+    {
+     "tekst": "Rok za dostavljanje popunjenih upitnika iz stava 2. ovog člana određuje Regulator, pri čemu isti ne može biti kraći od 45 dana od dana dostavljanja upitnika od strane Regulatora privrednom subjektu sa ZTS.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-53/st-3"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-53"
+  },
+  {
+   "broj": "54",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. FINANSIJSKO IZVEŠTAVANJE REGULATORA OD STRANE PRIVREDNOG SUBJEKTA SA ZTS",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Regulator angažuje nezavisnog revizora, koji u skladu sa važećim propisima i standardima vrši verifikaciju internih regulatornih izveštaja i računovodstvenih razdvajanja kod privrednog subjekta sa ZTS, a privredni subjekt sa ZTS je dužan da omogući pristup i uvid u svu raspoloživu dokumentaciju.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-54/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-54"
+  },
+  {
+   "broj": "55",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. UTVRĐIVANJE TROŠKOVNO ZASNOVANIH CENA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Regulator, saglasno odredbama zakona kojim se uređuje opšti upravni postupak, donosi rešenje kojim se primenom LRIC modela utvrđuju troškovno zasnovane cene regulisanih usluga koje pružaju privredni subjekti sa ZTS na relevantnim tržištima.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-55/st-1"
+    },
+    {
+     "tekst": "Regulator može rešenjem iz stava 1. ovog člana utvrditi faznu primenu troškovno zasnovanih cena u cilju očuvanja odnosa na tržištu elektronskih komunikacija.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-55/st-2"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-55"
+  },
+  {
+   "broj": "56",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. UTVRĐIVANJE TROŠKOVNO ZASNOVANIH CENA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako Regulator utvrdi da troškovno zasnovane cene prema LRIC modelu značajno odstupaju od cena na uporedivim tržištima, on može primeniti metod upoređivanja cena za obračun cena terminacije poziva u javnoj fiksnoj i javnoj mobilnoj komunikacionoj mreži, odnosno metod upoređivanja cena ili model tekućih troškova za obračun cena veleprodajnih usluga širokopojasnog pristupa i veleprodajnih usluga pristupa infrastrukturi.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-56/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-56"
+  },
+  {
+   "broj": "57",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. PRELAZNA I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Privredni subjekt sa ZTS, kome je određena obaveza kontrole cena i primene troškovnog računovodstva primenom modela tekućih troškova, u obavezi je da Regulatoru dostavi, najkasnije do 30. juna tekuće godine za prethodnu poslovnu godinu, izveštaje iz člana 52. ovog pravilnika i popunjene priloge u elektronskom obliku.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-57/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-57"
+  },
+  {
+   "broj": "58",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. PRELAZNA I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o primeni troškovnog principa, odvojenih računa i izveštavanju od strane operatora sa značajnom tržišnom snagom u oblasti elektronskih komunikacija („Službeni glasnik RS”, br. 52/11 i 53/21).",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-58/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-58"
+  },
+  {
+   "broj": "59",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. PRELAZNA I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-59/st-1"
+    }
+   ],
+   "id": "pravilnik-o-primeni-troskovnog-principa-i-izvestavanju-od-strane-privrednog-subjekta-sa-zn/cl-59"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "59",
+   "tekst": [
+    "Broj 1-03-3400-16/23-4",
+    "U Beogradu, 29. marta 2024. godine",
+    "Predsednik Saveta,",
+    "Dragan Kovačević, s.r.",
+    "Prilozi",
+    "Prilog 1 - Interni bilans uspeha za period od __do__",
+    "Prilog 2 - Alokacija prihoda za period od __do__",
+    "Prilog 3 - Raspored opšteg prihoda ___za period od __ do___ po ključu ___",
+    "Prilog 4 - Alokacija primarnih operativnih (poslovnih) troškova za period od ___do___20__ godine",
+    "Prilog 5 - Pregled primarnih opštih (poslovnih) troškova vezanih za mesta troškova (MT) ili grupe aktivnosti (GA)",
+    "Prilog 6 - Interna relokacija operativnih (poslovnih) troškova (učinaka) prethodnog (pomićnog) MT ili GA ____za peiod od ___ do___ po ključu ___",
+    "Prilog 7 - Alokacija operativnih (poslovnih) troškova (učinaka) konačnog MT ili GA ___ na druga konačna MT ili GA ____za peiod od ___ do___ po ključu ___",
+    "Prilog 8 - Alokacija operativnih (poslovnih) troškova (učinaka) konačnog MT ili GA ___ na nosioce troškova za peiod od ___ do___ po ključu ___",
+    "Prilog 9 - Kalkulacija jediničnih troškova (cene koštanja) tržišne usluge ___ za period od__ do ___",
+    "Prilog 10 - Obračun stope troškova pozajmljenog kapitala za period od ___do__",
+    "Prilog 11 - Obračun angažovanog kaptala (investicione osnove) za primenu ponderisanih prosečnih troškova (WACC) po modelu istorijskih troškova na dan 31.12",
+    "Prilog 12- Obračun angažovanog kaptala (investicione osnove) za primenu ponderisanih prosečnih troškova (WACC) po modelu tekućih troškova na dan 31.12.",
+    "Prilog 13 - Zbirna tabela obračuna angažovanog kapilata investicione osnove za primenu ponderisanih prosečnih troškova (WACC) po modelu istorijskih troškova i tekućih troškova na dan 31.12 u dinarima",
+    "Prilog 14 - Vrednost nekretnina, postrojenja i opreme po modelu tekućih troškova na dan 31.12",
+    "Prilog 15 - Korigovan bilans uspeha za period od 01.01. do 31.12",
+    "Prilog 16 - Bilans stanja na dan 31.12"
+   ]
+  }
+ ]
+}

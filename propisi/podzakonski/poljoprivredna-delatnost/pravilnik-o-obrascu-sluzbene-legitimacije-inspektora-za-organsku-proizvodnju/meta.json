@@ -1,0 +1,76 @@
+{
+  "id": "pravilnik-o-obrascu-sluzbene-legitimacije-inspektora-za-organsku-proizvodnju",
+  "naziv": "Pravilnik o obrascu službene legitimacije inspektora za organsku proizvodnju",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-organskoj-proizvodnji",
+      "clanovi": [
+        "29"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "7. Poljoprivreda i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "61/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2008-06-20"
+    },
+    {
+      "broj": "81/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-09-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "81/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/30100566-f92f-45cf-83e8-3b997212b181",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/30100566-f92f-45cf-83e8-3b997212b181?lawActId=417933",
+    "pis_guid": "30100566-f92f-45cf-83e8-3b997212b181",
+    "pis_id": 417933,
+    "verzija_guid": "67BCDB33-0548-4066-9BD2-57A164DF66B1",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2008/61/1",
+    "glasnici_u_pis": [
+      "61/2008",
+      "81/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4be0c2fca4fd2401776b3ef59b93256b9567ff7934489f4ed254eed7a2316a60",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

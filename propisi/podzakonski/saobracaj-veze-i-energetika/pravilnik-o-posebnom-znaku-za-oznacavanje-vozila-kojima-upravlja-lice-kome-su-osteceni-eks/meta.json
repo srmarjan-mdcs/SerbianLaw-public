@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-posebnom-znaku-za-oznacavanje-vozila-kojima-upravlja-lice-kome-su-osteceni-eks",
+  "naziv": "Pravilnik o posebnom znaku za označavanje vozila kojima upravlja lice kome su oštećeni ekstremiteti bitni za upravljanje vozilom",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osnovama-bezbednosti-saobracaja-na-putevima",
+      "clanovi": [
+        "221"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/1983",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1983-01-14"
+    },
+    {
+      "broj": "64/1986",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1986-11-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "64/1986",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/61fad5be-04ec-4893-bfa9-fb55c3be5ec3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/61fad5be-04ec-4893-bfa9-fb55c3be5ec3?lawActId=421969",
+    "pis_guid": "61fad5be-04ec-4893-bfa9-fb55c3be5ec3",
+    "pis_id": 421969,
+    "verzija_guid": "82D14860-2BAA-4AC7-A9ED-A46550ED6176",
+    "eli": null,
+    "glasnici_u_pis": [
+      "2/1983",
+      "64/1986"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "95524b0d4ec25f54853d2ca56bbe5a81a7ef90e8ec63f4bf2500c1db5a444a42",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

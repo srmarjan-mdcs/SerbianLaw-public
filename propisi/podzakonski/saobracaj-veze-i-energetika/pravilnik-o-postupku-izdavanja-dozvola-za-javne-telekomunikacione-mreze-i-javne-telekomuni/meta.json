@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-postupku-izdavanja-dozvola-za-javne-telekomunikacione-mreze-i-javne-telekomuni",
+  "naziv": "Pravilnik o postupku izdavanja dozvola za javne telekomunikacione mreže i javne telekomunikacione usluge i vođenju registra",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Republičke agencije za telekomunikacije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu čl. 36. i 38. Zakona o telekomunikacijama („Službeni glasnik RS”, broj 44/03) i člana 18. tačka 11. Statuta Republičke agencije za telekomunikacije („Službeni glasnik RS”, broj 78/05)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "29/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-04-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "29/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/458ea08e-51c3-4162-a1c3-a343784fa0f7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/458ea08e-51c3-4162-a1c3-a343784fa0f7?lawActId=419484",
+    "pis_guid": "458ea08e-51c3-4162-a1c3-a343784fa0f7",
+    "pis_id": 419484,
+    "verzija_guid": "47B178EB-5031-40F2-8694-E6F72DB22F94",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2006/29/1",
+    "glasnici_u_pis": [
+      "29/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2e645a50d923c48a76b0923f4aab04a32a2fcc659c531deb103bcf7bb842b6e0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

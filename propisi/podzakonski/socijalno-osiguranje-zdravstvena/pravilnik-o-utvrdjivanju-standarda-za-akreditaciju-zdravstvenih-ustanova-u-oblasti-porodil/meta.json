@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-utvrdjivanju-standarda-za-akreditaciju-zdravstvenih-ustanova-u-oblasti-porodil",
+  "naziv": "Pravilnik o utvrđivanju Standarda za akreditaciju zdravstvenih ustanova u oblasti porodilišta i neonatološke zdravstvene zaštite",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Agencije za akreditaciju zdravstvenih ustanova Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "215"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-agencijama",
+      "clanovi": [
+        "37"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "2. Zdravstvena zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/845220be-277d-46d2-bc08-d924e68335c7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/845220be-277d-46d2-bc08-d924e68335c7?lawActId=419336",
+    "pis_guid": "845220be-277d-46d2-bc08-d924e68335c7",
+    "pis_id": 419336,
+    "verzija_guid": "2AB92F41-CB6D-4137-85E0-77DA2C1A931F",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2016/101/2",
+    "glasnici_u_pis": [
+      "101/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ac0609634557368f6ec2a17bbca384415ca9c489ab093abfdc17d17975042f5a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-obrascu-izjave-o-pristanku-za-doniranje-organa-odnosno-tkiva-u-slucaju-mozdane",
+  "naziv": "Pravilnik o obrascu izjave o pristanku za doniranje organa, odnosno tkiva u slučaju moždane smrti",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 51. stav 2. Zakona o transplantaciji organa („Službeni glasnik RS”, broj 72/09) i člana 57. stav 2. Zakona o transplantaciji ćelija i tkiva („Službeni glasnik RS”, broj 72/09)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "6. Transplantacije i transfuziološka delatnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "89/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-09-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "89/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a67cd897-8886-4e41-b794-b9d38fd2d803",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a67cd897-8886-4e41-b794-b9d38fd2d803?lawActId=422651",
+    "pis_guid": "a67cd897-8886-4e41-b794-b9d38fd2d803",
+    "pis_id": 422651,
+    "verzija_guid": "ACB72822-F650-4072-AF0F-C4A5172F60C8",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2012/89/3",
+    "glasnici_u_pis": [
+      "89/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "934d6e125053c935c9fe453344c38451b7a0064d42ddb2702fdca9dbdba9fd83",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 974 znakova"
+    }
+  ]
+}

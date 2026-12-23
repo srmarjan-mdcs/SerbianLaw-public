@@ -1,0 +1,1147 @@
+{
+ "akt": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa",
+ "verzija": "45/2025",
+ "uvod": [
+  "Na osnovu člana 35. stav 2, člana 42. stav 13, člana 46. stav 4. i člana 47. stav 7. Zakona o zdravstvenoj dokumentaciji i evidencijama u oblasti zdravstva („Službeni glasnik RS”, broj 92/23),",
+  "Ministar zdravlja donosi",
+  "PRAVILNIK",
+  "o e-kartonu, ličnom zdravstvenom broju i dostavljanju podataka na lični zahtev pacijenta",
+  "\"Službeni glasnik RS\", broj 45 od 28. maja 2025."
+ ],
+ "sluzbeni_glasnik": [
+  "45/2025"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet uređivanja",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom uređuje se bliža sadržina podataka, uključujući i podatke o ličnosti, koji se vode u elektronskom medicinskom dosijeu (u daljem tekstu: e-karton), način i postupak preuzimanja podataka, određivanje i korišćenje ličnog zdravstvenog broja, bliže uslove i način dostavljanja podataka na lični zahtev pacijenta, kao i druga pitanja od značaja za uspostavljanje i korišćenje podataka.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Uspostavljanje e-kartona",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "E-karton kao jedinstveni i centralizovani registar koji čini skup podataka i dokumenata iz obavezne medicinske dokumentacije koja se o pacijentu vodi u elektronskom obliku, a koji se koriste u pružanju zdravstvene zaštite, u postupku ostvarivanja prava iz obaveznog zdravstvenog osiguranja, za analitiku, izveštavanje i planiranje zdravstvene zaštite i u svrhe naučnog istraživanja, uspostavlja se preuzimanjem podataka iz softverskih rešenja zdravstvene ustanove, privatne prakse i drugog pravnog lica, odnosno registara kojima upravlja ministarstvo nadležno za poslove zdravlja (u daljem tekstu: Ministarstvo) u skladu sa stručno-metodološkim uputstvima zavoda za javno zdravlje osnovanog za teritoriju Republike Srbije.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-2/st-1"
+    },
+    {
+     "tekst": "Pri uspostavljanju e-kartona, radi obezbeđivanja tačnih i ažurnih podataka u registru, preuzimaju se i podaci iz evidencija, odnosno registara kojima upravljaju drugi organi u čijim registrima se izvorno nalaze podaci od značaja za e-karton, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-2/st-2"
+    },
+    {
+     "tekst": "Zdravstvena ustanova, privatna praksa i drugo pravno lice iz stava 1. ovog člana prenose podatke elektronskim putem u e-karton, u skladu sa propisima kojima se uređuje elektronska uprava.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-2/st-3"
+    }
+   ],
+   "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Upis osnovnih podataka o pacijentu u e-karton",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U e-karton se najpre prenose podaci o pacijentu iz softverskih rešenja zdravstvene ustanove, privatne prakse i drugog pravnog lica, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-1/t-1",
+       "tekst": "1. Identifikacioni podaci:"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-1/t-2",
+       "tekst": "1) Jedinstveni matični broj građana (JMBG) / Evidencijski broj stranca (EBS),"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-1/t-3",
+       "tekst": "2) Lični broj osiguranika,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-1/t-4",
+       "tekst": "3) Državljanstvo,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-1/t-5",
+       "tekst": "4) Kontakt podaci:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-1/t-5/pt-1",
+         "tekst": "(1) Broj telefona,"
+        },
+        {
+         "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-1/t-5/pt-2",
+         "tekst": "(2) Adresa elektronske pošte;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-1/t-6",
+       "tekst": "2. Podaci o kartonima:"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-1/t-7",
+       "tekst": "1) Broj zdravstvenog kartona,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-1/t-8",
+       "tekst": "2) Broj stomatološkog kartona,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-1/t-9",
+       "tekst": "3) Broj kartona imunizacije;"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-1/t-10",
+       "tekst": "3. Podaci o izabranom lekaru i zdravstvenoj ustanovi:"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-1/t-11",
+       "tekst": "1) Ime i prezime,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-1/t-12",
+       "tekst": "2) Uloga/specijalizacija,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-1/t-13",
+       "tekst": "3) JMBG, odnosno EBS,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-1/t-14",
+       "tekst": "4) Matični broj zdravstvene ustanove izabranog lekara;"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-1/t-15",
+       "tekst": "4. Podatak o donorskoj kartici."
+      }
+     ],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-1"
+    },
+    {
+     "tekst": "Prenos podataka iz stava 1. ovog člana vrši se po JMBG ili EBS.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-2"
+    },
+    {
+     "tekst": "Nakon prenosa podataka iz stava 1. ovog člana, u e-kartonu se pacijentu automatizovano dodeljuje lični zdravstveni broj (u daljem tekstu: LZB).",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-3"
+    },
+    {
+     "tekst": "Pored podataka iz stava 1. ovog člana, na osnovu JMBG-a, odnosno EBS-a, u e-karton se prenose i ažuriraju podaci o pacijentu iz Centralnog registra stanovništva i drugih centralizovanih softverskih rešenja Republičkog integrisanog zdravstvenog informacionog sistema (u daljem tekstu: RIZIS), i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-4/t-1",
+       "tekst": "1) prezime,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-4/t-2",
+       "tekst": "2) ime,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-4/t-3",
+       "tekst": "3) pol,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-4/t-4",
+       "tekst": "4) dan, mesec i godina rođenja,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-4/t-5",
+       "tekst": "5) mesto rođenja, odnosno država rođenja ako je pacijent rođen izvan Republike Srbije,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-4/t-6",
+       "tekst": "6) JMBG, odnosno EBS majke,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-4/t-7",
+       "tekst": "7) prezime majke,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-4/t-8",
+       "tekst": "8) ime majke,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-4/t-9",
+       "tekst": "9) JMBG, odnosno EBS oca,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-4/t-10",
+       "tekst": "10) prezime oca,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-4/t-11",
+       "tekst": "11) ime oca,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-4/t-12",
+       "tekst": "12) bračno stanje,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-4/t-13",
+       "tekst": "13) podaci o adresi prebivališta, odnosno boravišta, i to: mesto, opština, ulica, kućni broj, podbroj,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-4/t-14",
+       "tekst": "14) zanimanje,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-4/t-15",
+       "tekst": "15) podaci o zdravstvenom osiguranju, i to: status osiguranja, osnov osiguranja i datum osiguranja."
+      }
+     ],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3/st-4"
+    }
+   ],
+   "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Skup podataka i dokumenata iz obavezne medicinske dokumentacije u e-kartonu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U e-karton se prenose i podaci iz obavezne medicinske dokumentacije i evidencija o pružanju zdravstvenih usluga i zdravstvenom stanju pacijenta, utvrđeni članom 13. Zakona o zdravstvenoj dokumentaciji i evidencijama u oblasti zdravstva, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-1",
+       "tekst": "1. Osnovni zdravstveni podaci:"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-2",
+       "tekst": "1) Matični broj pravnog lica,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-3",
+       "tekst": "2) Organizaciona jedinica,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-4",
+       "tekst": "3) Naselje organizacione jedinice,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-5",
+       "tekst": "4) Punkt – adresa organizacione jedinice,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-6",
+       "tekst": "5) Punkt – adresa iz adresnog registra,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-7",
+       "tekst": "6) JMBG/EBS zdravstvenog radnika,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-8",
+       "tekst": "7) JMBG/EBS/alternativni identifikator pacijenta,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-9",
+       "tekst": "8) Tip lečenja,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-10",
+       "tekst": "9) Datum pružanja usluge,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-11",
+       "tekst": "10) Dijagnoza/Dijagnoze,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-12",
+       "tekst": "11) Dužina/visina,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-13",
+       "tekst": "12) Težina,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-14",
+       "tekst": "13) Usluga/procedura,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-15",
+       "tekst": "14) Zub – oznaka,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-16",
+       "tekst": "15) Zub – status,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-17",
+       "tekst": "16) Zub – sanacija,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-18",
+       "tekst": "17) Uslugu pružio,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-19",
+       "tekst": "18) Usluga na terenu,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-20",
+       "tekst": "19) Usluga pružena invalidnom licu;"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-21",
+       "tekst": "2. Alergijska reakcija"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-22",
+       "tekst": "1) Matični broj pravnog lica,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-23",
+       "tekst": "2) JMBG/EBS zdravstvenog radnika,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-24",
+       "tekst": "3) JMBG/EBS/alternativni identifikator pacijenta,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-25",
+       "tekst": "4) Agens,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-26",
+       "tekst": "5) Šifra leka – ATC,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-27",
+       "tekst": "6) Naziv leka – INN,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-28",
+       "tekst": "7) Oblik alergijske reakcije,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-29",
+       "tekst": "8) Alergen,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-30",
+       "tekst": "9) Vrsta alergijske reakcije,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1/t-31",
+       "tekst": "10) Datum alergijske reakcije."
+      }
+     ],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-1"
+    },
+    {
+     "tekst": "U karton se upisuju podaci i iz centralizovanih evidencija podataka:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-1",
+       "tekst": "1. Registar resursa"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-2",
+       "tekst": "1) Matični broj pravnog lica,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-3",
+       "tekst": "2) Naziv pravnog lica,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-4",
+       "tekst": "3) Adresa,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-5",
+       "tekst": "4) JMBG/EBS zdravstvenog radnika,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-6",
+       "tekst": "5) Ime,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-7",
+       "tekst": "6) Prezime,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-8",
+       "tekst": "7) Pol,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-9",
+       "tekst": "8) Vrsta licence,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-10",
+       "tekst": "9) Broj licence,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-11",
+       "tekst": "10) Datum sticanja/obnavljanja licence,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-12",
+       "tekst": "11) Status licence,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-13",
+       "tekst": "12) Datum važenja licence,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-14",
+       "tekst": "13) Specijalizacija,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-15",
+       "tekst": "14) Uža specijalizacija,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-16",
+       "tekst": "15) Adresa elektronske pošte,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-17",
+       "tekst": "16) Kontakt telefon;"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-18",
+       "tekst": "2. Elektronski recept"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-19",
+       "tekst": "1) JMBG/EBS/alternativni identifikator pacijenta,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-20",
+       "tekst": "2) Propisivanje – Matični broj pravnog lica,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-21",
+       "tekst": "3) Propisivanje – JMBG/EBS zdravstvenog radnika,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-22",
+       "tekst": "4) Propisivanje – datum,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-23",
+       "tekst": "5) Propisivanje – dijagnoza,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-24",
+       "tekst": "6) Propisivanje – ime leka,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-25",
+       "tekst": "7) Propisivanje – farmaceutski oblik leka – pakovanje,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-26",
+       "tekst": "8) Propisivanje – jačina leka,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-27",
+       "tekst": "9) Propisivanje – količina leka,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-28",
+       "tekst": "10) Propisivanje – šifra leka,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-29",
+       "tekst": "11) Propisivanje – jedinstvena klasifikacija leka,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-30",
+       "tekst": "12) Propisivanje – Anatomsko-terapijsko-hemijska (ATC) klasifikacija leka,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-31",
+       "tekst": "13) Realizacija – Matični broj pravnog lica,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-32",
+       "tekst": "14) Realizacija – JMBG/EBS zdravstvenog radnika,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-33",
+       "tekst": "15) Realizacija – datum,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-34",
+       "tekst": "16) Realizacija – količina leka,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-35",
+       "tekst": "17) Realizacija – doziranje – način upotrebe,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-36",
+       "tekst": "18) Realizacija – šifra izdatog leka,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-37",
+       "tekst": "19) Realizacija – jedinstvena klasifikacija leka,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-38",
+       "tekst": "20) Realizacija – Anatomsko-terapijsko-hemijska (ATC) klasifikacija leka,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-39",
+       "tekst": "21) Oznaka za obnovljiv recept,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-40",
+       "tekst": "22) Oznaka za zamenljivost,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-41",
+       "tekst": "23) Oznaka za hitnost;"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-42",
+       "tekst": "3. Elektronski izveštaj o hospitalizaciji"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-43",
+       "tekst": "1) Matični broj pravnog lica,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-44",
+       "tekst": "2) Organizaciona jedinica na prijemu,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-45",
+       "tekst": "3) Datum prijema,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-46",
+       "tekst": "4) Organizaciona jedinica na otpustu,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-47",
+       "tekst": "5) Datum otpusta,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-48",
+       "tekst": "6) JMBG/EBS/alternativni identifikator pacijenta,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-49",
+       "tekst": "7) Osnovni uzrok hospitalizacije,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-50",
+       "tekst": "8) Osnovna procedura,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-51",
+       "tekst": "9) Uputna dijagnoza,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-52",
+       "tekst": "10) Dijagnoza spoljašnjeg uzroka povrede,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-53",
+       "tekst": "11) Prateće dijagnoze,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-54",
+       "tekst": "12) Prateće procedure,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-55",
+       "tekst": "13) Tip otpusta;"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-56",
+       "tekst": "4. Registar imunizovanih lica"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-57",
+       "tekst": "1) Matični broj pravnog lica,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-58",
+       "tekst": "2) JMBG/EBS zdravstvenog radnika,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-59",
+       "tekst": "3) JMBG/EBS/alternativni identifikator pacijenta,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-60",
+       "tekst": "4) Bolest protiv koje je izvršena imunizacija,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-61",
+       "tekst": "5) Vakcina – skraćeni naziv,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-62",
+       "tekst": "6) Vakcina – zaštićeni naziv,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-63",
+       "tekst": "7) Vakcina – serijski broj,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-64",
+       "tekst": "8) Datum imunizacije;"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-65",
+       "tekst": "5. Registar bolesti od većeg javnozdravstvenog značaja"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-66",
+       "tekst": "1) Matični broj pravnog lica,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-67",
+       "tekst": "2) JMBG/EBS zdravstvenog radnika,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-68",
+       "tekst": "3) JMBG/EBS/,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-69",
+       "tekst": "4) Dijagnoza,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-70",
+       "tekst": "5) Orfa kod (za retke bolesti),"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-71",
+       "tekst": "6) Datum dijagnoze;"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-72",
+       "tekst": "6. Registar radioloških snimaka/medicinske dokumentacije/laboratorijskih rezultata"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-73",
+       "tekst": "1) Matični broj pravnog lica,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-74",
+       "tekst": "2) Organizaciona jedinica,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-75",
+       "tekst": "3) Datum,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-76",
+       "tekst": "4) JMBG/EBS zdravstvenog radnika,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-77",
+       "tekst": "5) Tip dokumenta/snimka,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-78",
+       "tekst": "6) Status,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-79",
+       "tekst": "7) Link ka izvornom dokumentu/snimku,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-80",
+       "tekst": "8) Identifikator elektronskog uputa;"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-81",
+       "tekst": "7. Elektronska potvrda o smrti"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-82",
+       "tekst": "1) Datum smrti,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-83",
+       "tekst": "2) Vreme smrti,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-84",
+       "tekst": "3) Dijagnoza (Osnovni uzrok smrt uzrok smrti);"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-85",
+       "tekst": "8. Registar laboratorijskih nalaza"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-86",
+       "tekst": "1) Matični broj pravnog lica,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-87",
+       "tekst": "2) Organizaciona jedinica,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-88",
+       "tekst": "3) JMBG/EBS zdravstvenog radnika koji je verifikovao rezultat,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-89",
+       "tekst": "4) Grupa analiza,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-90",
+       "tekst": "5) Naziv analize,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-91",
+       "tekst": "6) Rezultat analize,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-92",
+       "tekst": "7) Jedinica mere,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-93",
+       "tekst": "8) Referentne vrednosti,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-94",
+       "tekst": "9) Datum uzorkovanja,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-95",
+       "tekst": "10) Datum ispitivanja,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-96",
+       "tekst": "11) Datum izdavanja;"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-97",
+       "tekst": "9. Portal pacijenta"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-98",
+       "tekst": "1) JMBG/EBS/alternativni identifikator pacijenta,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-99",
+       "tekst": "2) Adresa elektronske pošte,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2/t-100",
+       "tekst": "3) Kontakt telefon."
+      }
+     ],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-2"
+    },
+    {
+     "tekst": "Osim podataka iz st. 1. i 2. ovog člana e-karton sadrži medicinsku dokumentaciju pacijenta u izvornom obliku nastalu u postupcima dijagnostike i lečenja (potvrde, upute, terapije, rezultate laboratorijskih analiza, specijalističke nalaze, otpusne liste, snimke, rezultate genetičkih analiza i drugu medicinsku dokumentaciju).",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-3"
+    },
+    {
+     "tekst": "Podaci iz stava 1. ovog člana se prenose iz softverskih rešenja zdravstvene ustanove, privatne prakse i drugog pravnog lica koji vode obaveznu medicinsku dokumentaciju u elektronskom obliku, kao i drugih centralizovanih softverskih rešenja i e servisa.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4/st-4"
+    }
+   ],
+   "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Prenos podataka iz softverskih rešenja zdravstvene ustanove, privatne prakse i drugog pravnog lica",
+   "deo": null,
+   "glava": null,
+   "odeljak": "Način korišćenja podataka iz e-kartona nakon njegovog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zdravstvena ustanova, privatna praksa i drugo pravno lice podatke iz člana 4. ovog pravilnika čine dostupnim sistemu e-kartona kreirajući odgovarajuće elektronske servise.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-5/st-1"
+    },
+    {
+     "tekst": "Kancelarija za informacione tehnologije i elektronsku upravu (u daljem tekstu: Kancelarija) pruža tehničku podršku obezbeđujući okruženje za prenos podataka u e-karton, koristeći resurse opredeljene za oblast zdravstva u skladu sa propisima kojim se uređuje elektronska uprava.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-5/st-2"
+    },
+    {
+     "tekst": "Zdravstvena ustanova, privatna praksa i drugo pravno lice iz stava 1. ovog člana imenuje lice za vršenje kontrole i pružanje tehničke podrške u obezbeđivanju nesmetanog rada sistema za razmenu poruka i komunikaciju sa e-kartonom – administratora za e-karton.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-5/st-3"
+    },
+    {
+     "tekst": "Podaci o administratoru za e-karton, i to: JMBG/EBS, ime, prezime, adresa elektronske pošte, naziv zdravstvene ustanove, privatne prakse i drugog pravnog lica koje je imenovalo administratora za e-karton, dostavljaju se Ministarstvu i zavodu za javno zdravlje osnovanom za teritoriju Republike Srbije, u skladu sa propisima kojima se uređuje elektronska uprava.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-5/st-4"
+    }
+   ],
+   "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Identifikacija pacijenta i ažuriranje podataka u e-kartonu",
+   "deo": null,
+   "glava": null,
+   "odeljak": "Način korišćenja podataka iz e-kartona nakon njegovog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zdravstvena ustanova, privatna praksa i drugo pravno lice koje u svojim softverskim rešenjima vodi podatke iz člana 4. ovog pravilnika, bez odlaganja, a najkasnije u roku od 24 sata od pružanja zdravstvene usluge i promene zdravstvenog stanja pacijenta, preko elektronskih servisa automatizovano prenosi u e-karton svaku promenu podataka u evidenciji.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-6/st-1"
+    },
+    {
+     "tekst": "Centralni servis ima nezavisnu komponentu koja konvertuje JMBG/EBS u LZB – Sistem za upravljanje LZB-om. Sistem za upravljanje LZB-om ne prihvata i ne obrađuje nijedan medicinski podatak u procesu konverzije JMBG/EBS u LZB i obrnuto.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-6/st-2"
+    },
+    {
+     "tekst": "Evidentiranje, ažuriranje i povezivanje medicinskih podataka u e-kartonu vrši se na osnovu LZB-a, a izuzetno po JMBG-u ili EBS-u, ako pacijentu nije dodeljen LZB.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-6/st-3"
+    },
+    {
+     "tekst": "Sve promene u podacima iz člana 3. stav 4. ovog pravilnika iz Centralnog registra stanovništva prenose se jednom dnevno u e-karton.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-6/st-4"
+    },
+    {
+     "tekst": "E-karton registruje svaku promenu iz st. 1. i 3. ovog člana kreirajući zapis o promeni, kao i o datumu i vremenu kada je promena nastala.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-6/st-5"
+    }
+   ],
+   "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Upis novog pacijenta u e-karton",
+   "deo": null,
+   "glava": null,
+   "odeljak": "Način korišćenja podataka iz e-kartona nakon njegovog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zdravstvena ustanova, privatna praksa i drugo pravno lice, prilikom pružanja zdravstvene usluge, u zdravstvenu dokumentaciju koju vodi, unosi JMBG ili EBS na osnovu kojih se podaci o pacijentu putem e servisa prenose u e-karton.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-7/st-1"
+    },
+    {
+     "tekst": "Ako je pacijent evidentiran u e-kartonu, podaci iz člana 3. stav 4. ovog pravilnika, koji se vode u e-kartonu, čine se dostupnim zdravstvenoj ustanovi, privatnoj praksi i drugom pravnom licu iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-7/st-2"
+    },
+    {
+     "tekst": "Ako pacijent nije evidentiran u e-kartonu, pacijentu se prethodno dodeljuje LZB, a zatim se upisuju podaci u skladu sa članom 3. stav 4. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-7/st-3"
+    }
+   ],
+   "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Način prenosa podataka u e-karton",
+   "deo": null,
+   "glava": null,
+   "odeljak": "Način korišćenja podataka iz e-kartona nakon njegovog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Informacioni sistemi zdravstvenih ustanova privatne prakse i drugih pravnih lica, podatke iz člana 4. ovog pravilnika prenose u e-karton korišćenje e servisa.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-8/st-1"
+    },
+    {
+     "tekst": "E-karton preuzima podatke iz centralizovanih softverskih rešenja korišćenjem e servisa.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-8/st-2"
+    }
+   ],
+   "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "E servisi za prenos podataka",
+   "deo": null,
+   "glava": null,
+   "odeljak": "Način korišćenja podataka iz e-kartona nakon njegovog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za prenos podataka koriste se e servisi definisani u Tehničkoj dokumentaciji, usaglašenoj između Ministarstva, Kancelarije, i zavoda za javno zdravlje osnovanog za teritoriju Republike Srbije.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-9/st-1"
+    },
+    {
+     "tekst": "Pre početka elektronske razmene podataka, učesnici razmene iz stava 1. ovog člana razmenjuju sredstva za autentifikaciju kojima se omogućava pristup podacima, kao i druge podatke neophodne za uspostavljanje veze u skladu sa propisima kojima se uređuje informaciona bezbednost i elektronska uprava.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-9/st-2"
+    }
+   ],
+   "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Prekid rada e servisa",
+   "deo": null,
+   "glava": null,
+   "odeljak": "Način korišćenja podataka iz e-kartona nakon njegovog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju planiranog prekida rada e servisa zdravstvene ustanove, privatne prakse i drugog pravnog lica zbog održavanja i unapređenja servisa, odnosno neplaniranog prekida rada e servisa zbog više sile, kvarova koji ometaju nesmetano funkcionisanje e servisa i drugo, administrator za e-karton, u najkraćem roku, obaveštava Kancelariju, Ministarstvo i zavod za javno zdravlje osnovan za teritoriju Republike Srbije o prirodi problema i planiranom terminu ponovnog uspostavljanja e servisa.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-10/st-1"
+    },
+    {
+     "tekst": "U slučaju prekida rada e servisa iz stava 1. ovog člana, Kancelarija, Ministarstvo, odnosno zdravstvena ustanova, privatna praksa i drugo pravno lice o tome obaveštava korisnika usluga.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-10/st-2"
+    },
+    {
+     "tekst": "U slučaju planiranog prekida rada e-kartona iz razloga navedenih u stavu 1. ovog člana, Kancelarija obaveštava Ministarstvo i zavod za javno zdravlje osnovan za teritoriju Republike Srbije.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-10/st-3"
+    }
+   ],
+   "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Način pristupa podacima iz e-kartona",
+   "deo": null,
+   "glava": null,
+   "odeljak": "Način korišćenja podataka iz e-kartona nakon njegovog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zdravstvena ustanova, privatna praksa i drugo pravno lice, pristupaju podacima iz e-kartona korišćenjem e servisa u okviru RIZIS-a, a, u skladu sa propisom kojim se uređuje način na koji organi vrše uvid, pribavljaju, obrađuju i ustupaju, odnosno dostavljaju podatke o činjenicama o kojima se vodi službena evidencija iz registara u elektronskom obliku.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Način pristupa pacijenta podacima iz e-kartona i podnošenja zahteva za ispravku",
+   "deo": null,
+   "glava": null,
+   "odeljak": "Način korišćenja podataka iz e-kartona nakon njegovog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pacijent čiji se podaci nalaze u e-kartonu vrši pristup podacima i podnosi zahtev za ispravku podataka elektronskim putem preko veb portala ili mobilne aplikacije kojom upravlja Ministarstvo.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-12/st-1"
+    },
+    {
+     "tekst": "Veb portal, odnosno mobilna aplikacija iz stava 1. ovog člana omogućava pacijentu pregled istorije pristupa podacima u e-kartonu.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-12/st-2"
+    },
+    {
+     "tekst": "Za pacijenta do 15 godina starosti pristup podacima i zahtev za ispravku podataka koji se nalaze u e-kartonu podnosi roditelj, odnosno staratelj.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-12/st-3"
+    },
+    {
+     "tekst": "Zahtev iz stava 1. ovog člana sadrži: ime i prezime, JMBG/EBS, svrhu i podatak koji se smatra netačnim, uz navođenje podatka koji smatra tačnim.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-12/st-4"
+    },
+    {
+     "tekst": "Pristup podacima i zahtev za ispravku uočenih netačnih podataka u e-kartonu lice može podneti i u papirnom obliku, u skladu sa propisom kojim se uređuje opšti upravni postupak.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-12/st-5"
+    },
+    {
+     "tekst": "Zdravstvena ustanova, privatna praksa i drugo pravno lice nakon sprovedenog postupka u kojem je utvrđena nepravilnost, u najkraćem roku vrši ispravku podataka i čini ih dostupnim radi prenosa u e-karton.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-12/st-6"
+    }
+   ],
+   "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Zaštita podataka koji se nalaze u e-kartonu",
+   "deo": null,
+   "glava": null,
+   "odeljak": "Način korišćenja podataka iz e-kartona nakon njegovog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zaštita podataka koji se vode u e-kartonu obezbeđuje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-13/st-1/t-1",
+       "tekst": "1) očuvanje poverljivosti podataka, čime se onemogućava neautorizovan pristup podacima i korišćenje podataka iz e-kartona,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-13/st-1/t-2",
+       "tekst": "2) zaštitu integriteta podataka, čime se onemogućava izmena podataka i garantuje autentičnost podataka,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-13/st-1/t-3",
+       "tekst": "3) očuvanje raspoloživosti podataka, čime se omogućava rekonstrukcija podataka u slučaju njihovog namernog ili nenamernog oštećenja."
+      }
+     ],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-13/st-1"
+    },
+    {
+     "tekst": "Zaštita podataka iz stava 1. ovog člana obezbeđuje se kroz zaštitu pristupa računarskoj opremi i mreži, koja se realizuje na mrežnom nivou kroz specijalizovane hardverske komponente i uz upotrebu protokola zaštite, kao i kroz zaštitu pristupa podacima u skladu sa propisima kojima se uređuje elektronska uprava i informaciona bezbednost.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-13/st-2"
+    }
+   ],
+   "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Mere zaštite pristupa e-kartonu",
+   "deo": null,
+   "glava": null,
+   "odeljak": "Način korišćenja podataka iz e-kartona nakon njegovog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Mere zaštite pristupa e-kartonu su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-14/st-1/t-1",
+       "tekst": "1) autentikacija, odnosno proces provere identiteta lica, odnosno softverskih rešenja, koje zahteva pristup e-kartonu,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-14/st-1/t-2",
+       "tekst": "2) autorizacija, odnosno dodeljivanje prava pristupa i dozvoljenih operacija za autentikovano lice,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-14/st-1/t-3",
+       "tekst": "3) zaštita podataka u cilju sprečavanja neovlašćenog pristupa podacima,"
+      },
+      {
+       "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-14/st-1/t-4",
+       "tekst": "4) neporicanje odgovornosti, odnosno obezbeđivanje dokaza da je neko izvršio određenu radnju, odnosno transakciju."
+      }
+     ],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-14/st-1"
+    },
+    {
+     "tekst": "Softversko rešenje zdravstvene ustanove, privatne prakse i drugog pravnog lica obezbeđuje mere zaštite pristupa iz stava 1. tačka 1) ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-14/st-2"
+    },
+    {
+     "tekst": "Autentikacija softverskih rešenja zdravstvene ustanove, privatne prakse i drugog pravnog lica vrši se razmenom podataka koji na jedinstven način identifikuju softversko rešenje, kao i lica – korisnika tog softverskog rešenja, odnosno putem klijentskih i korisničkih tokena.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-14/st-3"
+    },
+    {
+     "tekst": "Mere zaštite pristupa iz stava 1. tačka 2) ovog člana, obezbeđuje softversko rešenje e-karton u skladu sa zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-14/st-4"
+    },
+    {
+     "tekst": "Mere zaštite pristupa iz stava 1. tačka 4) ovog člana, obezbeđuje softversko rešenje e-karton, putem evidencije pristupa koja beleži podatke u skladu sa propisima o elektronskoj upravi.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-14/st-5"
+    },
+    {
+     "tekst": "Lica čiji se podaci nalaze u e-kartonu, koji imaju pravo pristupa ličnim podacima, mogu pristupiti svojim podacima iz e-kartona putem Portala Ministarstva korišćenjem Portala za elektronsku indentifikaciju eID.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-14/st-6"
+    }
+   ],
+   "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Pristup podacima pacijenta u e-kartonu",
+   "deo": null,
+   "glava": null,
+   "odeljak": "Način korišćenja podataka iz e-kartona nakon njegovog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pristup podacima pacijenata u e-kartonu obezbeđuje se zdravstvenim radnicima i saradnicima, kao i drugim ovlašćenim licima autorizovanim od strane zdravstvene ustanove, privatne prakse i drugog pravnog lica u skladu sa Zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-15/st-1"
+    },
+    {
+     "tekst": "Ministarstvo upravlja korisničkim nalozima i pravima pristupa e-kartonu kroz RIZIS u kojem se vode podaci o zdravstvenim radnicima i saradnicima, i to: JMBG/EBS, ime i prezime, broj licence, status i datum važenja licence, specijalizacija, šifra specijalizacije, uža specijalizacija, šifra uže specijalizacije, kao i podaci o zdravstvenoj ustanovi: matični broj ustanove, naziv zdravstvene ustanove, naziv organizacione jedinice, adresa zdravstvene ustanove.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-15/st-2"
+    },
+    {
+     "tekst": "Ministarstvo obezbeđuje pristup podacima u okviru e-kartona autentifikovanim softverskim rešenjima iz člana 6. ovog pravilnika, odnosno ovlašćenim licima zdravstvene ustanove, privatne prakse i drugog pravnog lica.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-15/st-3"
+    },
+    {
+     "tekst": "O saznanjima u vezi sa pokušajima neovlašćenog pristupa e-kartonu, administrator za e-karton obaveštava Ministarstvo.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-15/st-4"
+    }
+   ],
+   "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Završna odredba",
+   "deo": null,
+   "glava": null,
+   "odeljak": "Način korišćenja podataka iz e-kartona nakon njegovog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. januara 2026. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-16/st-1"
+    }
+   ],
+   "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa/cl-16"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "16",
+   "tekst": [
+    "Broj 110-00-00069/2025-05",
+    "U Beogradu, 21. maja 2025. godine",
+    "Ministar,",
+    "dr Zlatibor Lončar, s.r."
+   ]
+  }
+ ]
+}

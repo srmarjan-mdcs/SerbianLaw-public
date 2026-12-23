@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-unutrasnjem-redu-i-cuvarskoj-sluzbi-spomenika-prirode-lisine",
+  "naziv": "Pravilnik o unutrašnjem redu i čuvarskoj službi spomenika prirode „Lisine”",
+  "vrsta": "pravilnik",
+  "donosilac": "Nadzorni odbor Javnog preduzeća za zaštitu prirode, razvoj turizma i ugostiteljstvo „Resavska pećina”, Despotovac",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "56"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-07-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/11105804-f1b9-4a9c-90b6-a48ff7ad6e46",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/11105804-f1b9-4a9c-90b6-a48ff7ad6e46?lawActId=425195",
+    "pis_guid": "11105804-f1b9-4a9c-90b6-a48ff7ad6e46",
+    "pis_id": 425195,
+    "verzija_guid": "77C1042F-E319-465A-B291-C945F8E8443D",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2015/65/2",
+    "glasnici_u_pis": [
+      "65/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a728ee656de334ca79d215b128ff099623044f02aad43d0182ab62dfc3bad385",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

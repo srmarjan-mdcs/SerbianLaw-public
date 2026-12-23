@@ -1,0 +1,810 @@
+{
+ "akt": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana",
+ "verzija": "28/2025",
+ "uvod": [
+  "Na osnovu člana 63. stav 3. Zakona o energetskoj efikasnosti i racionalnoj upotrebi energije („Službeni glasnik RS”, broj 40/21),",
+  "Ministar rudarstva i energetike donosi",
+  "PRAVILNIK",
+  "o označavanju energetske efikasnosti elektronskih ekrana",
+  "\"Službeni glasnik RS\", broj 92 od 22. septembra 2021, 28 od 28. marta 2025."
+ ],
+ "sluzbeni_glasnik": [
+  "92/2021",
+  "28/2025"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se zahtevi u pogledu energetskog označavanja elektronskih ekrana, i to: obaveze isporučilaca i prodavaca elektronskih ekrana, merne metode, postupak provere usaglašenosti elektronskih ekrana sa zahtevima energetskog označavanja u svrhu tržišnog nadzora, postupak određivanja klase energetske efikasnosti, izgled, dizajn i format energetske oznake, lista sa podacima, sadržaj tehničke dokumentacije, informacije koje je potrebno obezbediti prilikom vizuelnog oglašavanja u tehničkim i promotivnim materijalima prilikom prodaje na daljinu i u telemarketingu, informacije koje je potrebno obezbediti u slučaju prodaje na daljinu preko interneta, kao i drugi zahtevi u vezi sa energetskim označavanjem elektronskih ekrana.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Izuzeci od primene ovog pravilnika",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik se ne primenjuje na:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-1",
+       "tekst": "1) elektronske ekrane koji imaju površinu ekrana 100 kvadratnih centimetara ili manju;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-2",
+       "tekst": "2) projektore;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-3",
+       "tekst": "3) integrisane videokonferencijske sisteme;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-4",
+       "tekst": "4) ekrane medicinskih uređaja;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-5",
+       "tekst": "5) naočare za virtuelnu stvarnost;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-6",
+       "tekst": "6) emisione ekrane;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-7",
+       "tekst": "7) ekrane za sigurnosnu upotrebu;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-8",
+       "tekst": "8) digitalne interaktivne ekranske ploče;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-9",
+       "tekst": "9) digitalne ramove za fotografije;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-10",
+       "tekst": "10) digitalne natpisne ekrane koji imaju jednu od sledećih osobina:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-10/pt-1",
+         "tekst": "(1) projektovani su i izrađeni kao moduli za prikaz koji će biti integrisani kao deo područja slike u sklopu većeg područja prikaza slike na ekranu i nisu namenjeni za upotrebu kao samostalni uređaji za prikaz;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-10/pt-2",
+         "tekst": "(2) distribuiraju se kao samostalne jedinice u kućištu za trajnu upotrebu na otvorenom;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-10/pt-3",
+         "tekst": "(3) distribuiraju se kao samostalne jedinice u kućištu sa površinom ekrana koja je manja od 30 dm2 ili veća od 130 dm2;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-10/pt-4",
+         "tekst": "(4) gustina piksela ekrana manja je od 230 piksela/cm2 ili veća od 3025 piksela/cm2;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-10/pt-5",
+         "tekst": "(5) vršno belo osvetljenje u načinu rada sa standardnim dinamičkim rasponom (SDR) je najmanje 1000 cd/m2;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-10/pt-6",
+         "tekst": "(6) nemaju ulazni interfejs za video signal i upravljački sklop ekrana kojim bi se omogućio ispravan prikaz standardizovanih dinamičkih ispitnih videosekvenci za potrebe merenja snage;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-11",
+       "tekst": "11) ekrane za prikaz stanja;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-12",
+       "tekst": "12) upravljačke ploče;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-13",
+       "tekst": "13) opremu koja je potrebna za zaštitu bitnih bezbednosnih interesa Republike Srbije, uključujući oružje, municiju i vojne materijale namenjene za posebne vojne svrhe;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-14",
+       "tekst": "14) opremu dizajniranu za slanje u svemir;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-15",
+       "tekst": "15) velike stacionirane industrijske alate;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-16",
+       "tekst": "16) velika fiksna postrojenja, osim opreme koja nije posebno dizajnirana i instalisana kao deo tih postrojenja;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-17",
+       "tekst": "17) putnička ili teretna prevozna sredstva, isključujući električna vozila na dva točka koja nisu homologizovana;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-18",
+       "tekst": "18) necestovne pokretne mašine koje su raspoložive isključivo za profesionalnu upotrebu;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-19",
+       "tekst": "19) opremu koja je posebno i isključivo dizajnirana za primenu u istraživanju i razvoju i koja je raspoloživa samo na osnovu poslovne saradnje;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1/t-20",
+       "tekst": "20) medicinske proizvode i in vitro dijagnostičke medicinske proizvode, ako se očekuje da će pre kraja životnog ciklusa biti infektivni, kao i na aktivne medicinske proizvode za ugradnju."
+      }
+     ],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Značenje izraza",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-1",
+       "tekst": "1) „elektronski ekran” je sklop ekrana i elektronike čija je primarna funkcija prikazivanje vizuelnih informacija iz žičano ili bežično povezanih izvora;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-2",
+       "tekst": "2) „televizor” je elektronski ekran namenjen prvenstveno za prikazivanje i prijem audiovizuelnih signala, koji se sastoji od elektronskog ekrana i jednog ili više tjunera/prijemnika;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-3",
+       "tekst": "3) „tjuner/prijemnik” je elektronski sklop koji detektuje televizijski radiodifuzioni signal, kao što su zemaljski digitalni ili satelitski signali, izuzimajući internetski jednoodredišni signal, i omogućuje izbor jednog televizijskog kanala iz grupe emitovanih kanala;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-4",
+       "tekst": "4) „monitor”, ili „računarski monitor”, ili „računarski ekran” je elektronski ekran namenjen jednoj osobi za gledanje izbliza, kao što je desktop računar;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-5",
+       "tekst": "5) „digitalni ram za fotografije” je elektronski ekran koji prikazuje isključivo nepomične vizuelne informacije;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-6",
+       "tekst": "6) „projektor” je optički uređaj za obradu analognih ili digitalnih videozapisa bilo kog formata, radi modulacije izvora svetlosti i projektovanja dobijene slike na spoljnu površinu;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-7",
+       "tekst": "7) „ekran za prikaz stanja” je ekran koji prikazuje jednostavne, ali promenljive informacije kao što su odabrani kanal, vreme ili potrošnja energije. Jednostavan svetlosni indikator ne smatra se ekranom za prikaz stanja;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-8",
+       "tekst": "8) „upravljački panel” je elektronski ekran čija je glavna funkcija prikazivanje slika povezanih sa operativnim statusom proizvoda i koji omogućava upravljanje radom proizvoda kroz interakciju putem dodira ili drugim sredstvom. Može da bude integrisan u proizvod, ili se posebno proizvodi i stavlja na tržište za korišćenje isključivo uz proizvod;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-9",
+       "tekst": "9) „integrisani videokonferencijski sistem” je namenski sistem za videokonferencije, integrisan u jednom kućištu, čije specifikacije uključuju sledeće karakteristike:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-9/pt-1",
+         "tekst": "(1) podršku za posebni videokonferencijski protokol ITU-T X.323 ili IETF SIP kako ga je isporučio proizvođač;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-9/pt-2",
+         "tekst": "(2) jednu ili više kamera, mogućnost prikaza i obrade podataka za dvosmerni videoprikaz u realnom vremenu, uključujući otpornost na gubitak paketa;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-9/pt-3",
+         "tekst": "(3) mogućnosti za zvučnike i obradu zvučnog signala za dvosmernu bezručnu audio komunikaciju u realnom vremenu, uključujući smanjenje odjeka;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-9/pt-4",
+         "tekst": "(4) funkciju šifrovanja;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-9/pt-5",
+         "tekst": "(5) funkciju HiNA;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-10",
+       "tekst": "10) „HiNA” je visoka mrežna raspoloživost (eng: High Network Availability);"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-11",
+       "tekst": "11) „emisioni ekran” je elektronski ekran za profesionalnu upotrebu u radiotelevizijskim i videoprodukcijskim kućama za potrebe izrade video sadržaja, koji ima sledeće karakteristike:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-11/pt-1",
+         "tekst": "(1) funkciju kalibracije boja;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-11/pt-2",
+         "tekst": "(2) funkciju analize ulaznog signala za praćenje ulaznog signala i otkrivanje grešaka, kao što je monitor talasnog oblika/vektroskop, ograničavanje na RGB, funkcija provere statusa video signala na trenutnoj rezoluciji piksela, prikaz slike u isprepletenom načinu rada i marker ekrana;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-11/pt-3",
+         "tekst": "(3) serijsko digitalni interfejs (SDI) ili protokol za videozapis putem interneta (VoIP) integrisan s proizvodom;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-11/pt-4",
+         "tekst": "(4) nije namenjen za korišćenje u javnom prostoru;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-12",
+       "tekst": "12) „digitalna interaktivna tabla” je elektronski ekran koji omogućava neposrednu interakciju korisnika s prikazanom slikom. Digitalna interaktivna tabla je namenjena prvenstveno za prezentacije, nastavu ili sastanke na daljinu, uključujući prenos zvučnih i video signala. Njene specifikacije obuhvataju sledeće karakteristike:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-12/pt-1",
+         "tekst": "(1) projektovana je da visi na zidu, montira se na stalak, postavi na policu ili sto, ili pričvrsti za fizičku strukturu kako bi se sadržaj prikazao većem broju ljudi;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-12/pt-2",
+         "tekst": "(2) za upravljanje sadržajem i interakciju koristi se softver sa posebnim funkcijama;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-12/pt-3",
+         "tekst": "(3) integrisana je ili se posebno koristi sa računarom za upravljanje softverom iz podtačke (2) ove tačke;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-12/pt-4",
+         "tekst": "(4) ima površinu ekrana veću od 40 dm2;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-12/pt-5",
+         "tekst": "(5) interakciju sa korisnikom dodirom prsta ili olovke, ili na drugi način, kao što je pokret ruke ili glas;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-13",
+       "tekst": "13) „sigurnosni ekran” je elektronski ekran čije specifikacije uključuju sledeće karakteristike:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-13/pt-1",
+         "tekst": "(1) funkciju samo-praćenja koja može slati barem jednu od sledećih informacija udaljenom serveru: stanje u pogledu potrebne snage, unutrašnju temperaturu koju meri toplotni senzor za sprečavanje preopterećenja, videoizvor, audioizvor i podatke o zvuku (jačina/isključen zvuk), model i verziju integrisanog softvera;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-13/pt-2",
+         "tekst": "(2) posebni format koji specificira korisnik radi lakše ugradnje ekrana u kućišta ili konzole za profesionalno korišćenje;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-14",
+       "tekst": "14) „digitalni natpisni ekran” je elektronski ekran namenjen prvenstveno za prikazivanje sadržaja većem broju ljudi u okruženju koje nije predviđeno za individualno gledanje sadržaja i koje nije kućno okruženje. Njegove specifikacije imaju sledeće karakteristike:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-14/pt-1",
+         "tekst": "(1) jedinstvenu identifikacionu oznaku koja omogućava komunikaciju sa ekranom;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-14/pt-2",
+         "tekst": "(2) funkciju za onemogućivanje neovlašćenog pristupa postavkama ekrana i prikazanoj slici;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-14/pt-3",
+         "tekst": "(3) mrežnu vezu (što obuhvata žičani ili bežični interfejs) za kontrolu, praćenje ili primanje informacija za prikazivanje koje se emituju iz daljinskih jednoodredišnih ili više odredišnih izvora, izuzimajući neusmerene izvore;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-14/pt-4",
+         "tekst": "(4) projektovan je da visi na zidu ili da se pričvrsti za fizičku strukturu kako bi se sadržaj prikazao većem broju ljudi i ne stavlja se na tržište opremljen stalkom;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-14/pt-5",
+         "tekst": "(5) ne uključuje birač kanala za prikazivanje emitovanih signala;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-15",
+       "tekst": "15) „integrisan” se odnosi na elektronski ekran koji je deo drugog proizvoda kao funkcionalna komponenta, koji ne može da radi nezavisno od tog proizvoda i od njega zavisi u pogledu obavljanja svojih funkcija, uključujući napajanje;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-16",
+       "tekst": "16) „površina ekrana” je vidljiva površina elektronskog ekrana izračunata množenjem maksimalne širine sa maksimalnom visinom vidljive slike duž površine panela (ravnog ili zakrivljenog);"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-17",
+       "tekst": "17) „naočare za virtuelnu stvarnost” su uređaji koji se nose na glavi i korisniku omogućuju imerzivnu virtualnu stvarnost prikazivanjem stereoskopskih slika za svako oko s funkcijama praćenja pokreta glave;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-18",
+       "tekst": "18) „prodajno mesto” je prodajni objekat ili drugo mesto van prodajnog objekta na kojem je predviđeno i odobreno obavljanje trgovine, u skladu sa zakonom i drugim propisima;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-19",
+       "tekst": "19) „indeks energetske efikasnosti” (EEI) je indeks relativne energetske efikasnosti elektronskog ekrana, kako je navedeno u tački 1 Priloga 1 – Klase energetske efikasnosti, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo (u daljem tekstu: Prilog 1);"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-20",
+       "tekst": "20) „visoki dinamički opseg (HDR)” je metoda za povećanje odnosa kontrasta slike elektronskog ekrana upotrebom metapodataka koji su generisani tokom izrade video materijala, koje hardver za upravljanje ekranom interpretira kako bi se dobili odnos kontrasta i prikaz boje koji su za ljudsko oko realističniji od onih koji se postižu ekranima koji nisu HDR kompatibilni;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-21",
+       "tekst": "21) „odnos kontrasta” je razlika između vršnog osvetljenja i zatamnjenja slike;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-22",
+       "tekst": "22) „luminacija” je fotometrijska veličina za jačinu svetlosti po jedinici površine u određenom smeru, izražena u kandelama po metru kvadratnom [cd/m2]. Izraz sjajnost često se upotrebljava za subjektivan opis luminacije elektronskog ekrana;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-23",
+       "tekst": "23) „automatska regulacija sjajnosti (ABC)” je automatski mehanizam koji, kad je uključen, reguliše sjajnost elektronskog ekrana u zavisnosti od osvetljenja okoline koje osvetljava prednji deo ekrana;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-24",
+       "tekst": "24) „zadato” predstavlja fabrički podešenu vrednost neke veličine koja je dostupna kada kupac prvi put upotrebljava proizvod, kao i posle aktiviranja funkcije „vraćanje na fabrička podešavanja”, ako to proizvod omogućava;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-25",
+       "tekst": "25) „piksel (element slike)” je površina najmanjeg elementa slike koji je moguće razlikovati od susednih elemenata;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-26",
+       "tekst": "26) „uključeno stanje” ili „aktivno stanje” je stanje u kojem je elektronski ekran priključen na izvor napajanja, aktiviran je i obavlja barem jednu od svojih funkcija prikaza;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-27",
+       "tekst": "27) „obavezni meni” je poseban meni koji se pojavljuje pri prvom uključivanju elektronskog ekrana ili nakon vraćanja na fabrička podešavanja, koji nudi niz postavki ekrana prethodno definisanih od isporučioca;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-28",
+       "tekst": "28) „uobičajena konfiguracija” je postavka ekrana iz početnog menija koju isporučilac preporučuje krajnjem korisniku, ili fabričko podešavanje elektronskog ekrana za predviđenu upotrebu proizvoda. Ona pruža optimalni kvalitet krajnjem korisniku u predviđenom okruženju i za predviđenu upotrebu. Uobičajena konfiguracija je stanje u kojem se mere vrednosti za isključeno stanje, stanje pripravnosti, umreženo stanje pripravnosti i uključeno stanje;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-29",
+       "tekst": "29) „konfiguracija najsjajnijeg prikaza u uključenom stanju” je konfiguracija elektronskog ekrana prethodno definisana od isporučioca, u kojoj je slika prihvatljiva pri najvećoj izmerenoj luminaciji;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-30",
+       "tekst": "30) „konfiguracija za prodavnice” je konfiguracija posebno namenjena za demonstraciju elektronskog ekrana, na primer u uslovima jakog osvetljenja (u maloprodaji), kada se ekran, u odsustvu aktivnosti ili prisutnosti korisnika, ne isključuje automatski;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-31",
+       "tekst": "31) „senzor prisustva u prostoriji” ili „senzor za otkrivanje pokreta” ili „senzor prisustva” je senzor koji prati kretanje u prostoru oko proizvoda i čiji signal može reagovati i prebacititi elektronski ekran u uključeno stanje. U odsustvu detektovanog kretanja u predefinisanom vremenski periodu, elektronski ekran se može prebaciti u stanje pripravnosti ili umreženo stanje;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-32",
+       "tekst": "32) „isključeno stanje” je stanje u kojem je elektronski ekran priključen na izvor napajanja iz električne mreže, ali ne obavlja nikakvu funkciju; isključenim stanjem smatraju se i:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-32/pt-1",
+         "tekst": "(1) uslovi koji obezbeđuju samo indikaciju isključenog stanja;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-32/pt-2",
+         "tekst": "(2) stanja u kojima su raspoložive samo funkcionalnosti koje obezbeđuju elektromagnetsku kompatibilnost;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-33",
+       "tekst": "33) „stanje pripravnosti” je stanje u kojem je elektronski ekran priključen na izvor napajanja iz električne mreže ili izvor jednosmerne struje, zavisi od ulazne energije iz tog izvora za pravilan rad i pruža samo sledeće funkcije, koje mogu trajati neodređeno vreme:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-33/pt-1",
+         "tekst": "(1) funkciju ponovnog uključenja ili funkciju ponovnog uključenja i samo indikaciju omogućene funkcije ponovnog uključenja, i/ili"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-33/pt-2",
+         "tekst": "(2) prikaz određene informacije ili statusa;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-34",
+       "tekst": "34) „funkcija ponovnog uključenja” je funkcija koja putem daljinskog prekidača, daljinskog upravljača, unutrašnjeg senzora, merača vremena ili, za umrežene ekrane u umreženom stanju pripravnosti, putem mreže, obezbeđuje prebacivanje iz stanja pripravnosti ili umreženog stanja pripravnosti u način rada koji omogućava dodatne funkcije a nije isključeno stanje;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-35",
+       "tekst": "35) „prikazni uređaj” je svaki ekran, uključujući ekran na dodir, ili druga vizuelna tehnologija koja se koristi za prikazivanje sadržaja sa interneta korisnicima;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-36",
+       "tekst": "36) „umetnuti displej” je vizuelni interfejs, kod koga se skupu slika ili podataka pristupa klikom miša, kretanjem miša ili širenjem ekrana na dodir na drugi skup slika ili podataka;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-37",
+       "tekst": "37) „ekran na dodir” je ekran koji reaguje na dodir, poput ekrana tablet računara, ili pametnog telefona;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-38",
+       "tekst": "38) „alternativni tekst” je tekst koji kao alternativa grafičkom prikazu omogućava prikaz podataka u negrafičkom obliku kada uređaji za prikaz ne mogu da iscrtaju grafičke elemente, ili služi za pristupačnost, kao npr. ulazni podatak u aplikacijama za sintezu glasa;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-39",
+       "tekst": "39) „EPREL” je Evropska baza podataka o proizvodima koji su označeni oznakom energetske efikasnosti, u kojoj isporučioci registruju proizvode (unose podatke o proizvodima za koje je potrebno označavanje energetske efikasnosti) pre nego što ih stave na tržište Evropske unije;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-40",
+       "tekst": "40) „QR kod” je matrični bar kod na oznaci energetske efikasnosti modela proizvoda koji povezuje informacije o tom modelu u javno dostupnom delu EPREL baze podataka”;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-41",
+       "tekst": "41) „mreža” je komunikaciona infrastruktura koju čine: topologija linkova, arhitektura, uključujući i fizičke sastavne delove, principi organizacije, komunikacione procedure i formati (protokoli);"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-42",
+       "tekst": "42) „mrežni interfejs” je žičani ili bežični fizički mrežni priključak koji obezbeđuje vezu sa mrežom, putem kojeg je moguće daljinsko aktiviranje elektronskog ekrana i primanje ili slanje podataka. Interfejsi za ulazne podatke kao što su video i audio signali, koji ne potiču iz mrežnog izvora i ne primenjuju mrežnu adresu, ne smatraju se mrežnim interfejsom;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-43",
+       "tekst": "43) „mrežna raspoloživost” je sposobnost elektronskog ekrana da aktivira funkcije nakon što se na mrežnom interfejsu detektuje daljinski pobuđen aktivator;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-44",
+       "tekst": "44) „umreženi ekran” je elektronski ekran koji može da se poveže sa mrežom putem jednog od svojih mrežnih inerfejsa, ako je to omogućeno;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-45",
+       "tekst": "45) „umreženo stanje pripravnosti” je stanje u kojem elektronski ekran može da nastavi da obavlja neku funkciju aktiviranu daljinskim aktivatorom iz mrežnog interfejsa."
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-46",
+       "tekst": "46) „deklarisane vrednosti” su vrednosti za navedene, izračunate ili izmerene tehničke parametre koje je dostavio isporučilac u tehničkoj dokumentaciji u skladu sa ovim pravilnikom, za potrebe provere usklađenosti elektronskog ekrana sa zahtevima ovog pravilnika u svrhu tržišnog nadzora;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1/t-47",
+       "tekst": "47) „garancija” je svaka izjava kojom njen davalac daje obećanje u vezi sa elektronskim ekranom; pravno je obavezujuća pod uslovima datim u izjavi, kao i oglašavanju u vezi sa tim elektronskim ekranom."
+      }
+     ],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Zahtevi koje obezbeđuje isporučilac",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Isporučilac koji stavlja na tržište i/ili u upotrebu elektronske ekrane u pogledu oznake energetske efikasnosti (u daljem tekstu: oznaka), liste sa podacima i tehničke dokumentacije, obezbeđuje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-4/st-1/t-1",
+       "tekst": "1) da svaki elektronski ekran koji je u skladu sa klasama energetske efikasnosti iz tačke 1. Priloga 1 ima štampanu oznaku čija je sadržina u skladu sa Prilogom 2 – Oznaka za elektronske ekrane, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo (u daljem tekstu: Prilog 2), a čiji su izgled i dizajn dati u tački 2. Priloga 2; oznaka se štampa na ambalaži elektronskog ekrana ili je pričvršćena za ambalažu;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-4/st-1/t-2",
+       "tekst": "2) dostupnost liste sa podacima koja je u skladu sa Prilogom 4 – Lista sa podacima, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo (u daljem tekstu: Prilog 4);"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-4/st-1/t-3",
+       "tekst": "3) da tehnička dokumentacija o proizvodu koja je u skladu sa Prilogom 5 – Tehnička dokumentacija, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo (u daljem tekstu: Prilog 5) bude dostupna na zahtev nadležnim organima Republike Srbije;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-4/st-1/t-4",
+       "tekst": "4) da svaka vizuelna oglasna poruka za određeni model elektronskog ekrana, uključujući oglašavanje putem interneta, sadrži i klasu energetske efikasnosti i raspon mogućih klasa energetske efikasnosti u skladu sa Prilogom 6 – Podaci koji se navode u vizulenim oglasnim porukama, prilikom drugog oglašavanja i prilikom prodaje na daljinu, osim prilikom prodaje putem interneta, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo (u daljem tekstu: Prilog 6) i sa Prilogom 7 – Podaci koji se navode prilikom prodaje na daljinu putem interneta (u daljem tekstu: Prilog 7);"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-4/st-1/t-5",
+       "tekst": "5) da svako drugo oglašavanje određenog modela elektronskog ekrana, uključujući oglašavanje putem interneta, u kojem se navode specifični tehnički parametri, sadrži i klasu energetske efikasnosti tog modela i raspon mogućih klasa energetske efikasnosti iz oznake, u skladu sa Prilogom 7;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-4/st-1/t-6",
+       "tekst": "6) da oznaka u elektronskom obliku, čiji su izgled i sadržaj u skladu sa Prilogom 2, bude dostupna prodavcima za svaki model elektronskog ekrana;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-4/st-1/t-7",
+       "tekst": "7) da lista sa podacima u elektronskom obliku u skladu sa Prilogom 4, bude dostupna prodavcima za svaki model elektronskog ekrana."
+      }
+     ],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-4/st-1"
+    },
+    {
+     "tekst": "Klasa energetske efikasnosti elektronskog ekrana izražava se preko indeksa energetske efikasnosti u skladu sa Prilogom 1.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-4/st-2"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Zahtevi koje obezbeđuje prodavac",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prodavac obezbeđuje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-5/st-1/t-1",
+       "tekst": "1) da svaki elektronski ekran na prodajnom mestu, uključujući i one koji se prodaju na sajmovima, ima oznaku koju obezbeđuje isporučilac u skladu sa članom 4. stav 1. tačka 1. ovog pravilnika, koja je jasno vidljiva na prednjoj strani elektronskog ekrana ili okačena na njega, ili postavljena na drugi način tako da je jasno vidljiva i da nedvosmisleno upućuje na određeni model elektronskog ekrana; ako je elektronski ekran izložen na prodajnom mestu u uključenom stanju, oznaka u elektronskom obliku prikazana na ekranu, u skladu sa članom 4. stav 1. tačka 6) ovog pravilnika, može da zameni štampanu oznaku;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-5/st-1/t-2",
+       "tekst": "2) da kada je model elektronskog ekrana izložen na prodajnom mestu tako da nijedna jedinica modela nije izvađena iz ambalaže, oznaka štampana na ambalaži ili pričvršćena na njoj bude vidljiva;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-5/st-1/t-3",
+       "tekst": "3) da u slučaju prodaje na daljinu oznaka i lista sa podacima budu u skladu sa Prilogom 6, a u slučaju prodaje preko interneta, da oznaka i lista sa podacima budu u skladu sa Prilogom 7;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-5/st-1/t-4",
+       "tekst": "4) da svaka vizuelna oglasna poruka za određeni model elektronskog ekrana, uključujući oglase na internetu, sadrži i klasu energetske efikasnosti i raspon mogućih klasa energetske efikasnosti u skladu sa Prilogom 6;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-5/st-1/t-5",
+       "tekst": "5) da svako drugo oglašavanje određenog modela elektronskog ekrana, uključujući oglašavanje putem interneta, u kojem se navode specifični tehnički parametri, sadrži i klasu energetske efikasnosti tog modela i raspon mogućih klasa energetske efikasnosti iz oznake, u skladu sa Prilogom 7."
+      }
+     ],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Oznaka",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izgled i dizajn oznake elektronskog ekrana, kao i sadržina podataka na oznaci dati su u Prilogu 2.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-6/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Lista sa podacima",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Lista sa podacima o elektronskom ekranu sadrži podatke navedene u Prilogu 4.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Tehnička dokumentacija",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tehnička dokumentacija za elektronski ekran sadrži podatke navedene u Prilogu 5.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-8/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Podaci koji se navode prilikom prodaje na daljinu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prilikom prodaje na daljinu prodavac elektronskog ekrana obezbeđuje podatke u skladu sa Prilogom 6.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Podaci koji se navode prilikom prodaje preko interneta",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prilikom prodaje preko interneta prodavac elektronskog ekrana obezbeđuje podatke u skladu sa Prilogom 7.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Metode merenja",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Da bi se omogućila ocena tačnosti podataka sadržanih u čl. 6–8. ovog pravilnika obavljaju se merenja primenom pouzdanih, tačnih i ponovljivih postupaka merenja, uz poštovanje najsavremenijih opšte priznatih metoda merenja, uključujući metode sadržane u srpskim standardima kojima su preuzeti odgovarajući harmonizovani standardi, na način iz Priloga 3 – Metode merenja i proračuni, koji je odštaman uz ovaj pravilnik i čini njegov sastavni deo (u daljem tekstu: Prilog 3).",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Postupak provere u svrhu tržišnog nadzora",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju provere usklađenosti elektronskih ekrana sa zahtevima ovog pravilnika za potrebe tržišnog nadzora primenjuje se postupak provere utvrđen u Prilogu 8 – Postupak provere u svrhu tržišnog nadzora, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-12/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Metodologija određivanja klase energetske efikasnosti",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Metodologija određivanja klase energetske efikasnosti elektronskog ekrana bliže je uređena u Prilogu 1.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Usklađivanje sa propisima Evropske unije",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik je usklađen sa svim načelima i bitnim zahtevima iz Delegirane uredbe Komisije (EU) 2019/2013 od 11. marta 2019. godine o dopuni Uredbe (EU) 2017/1369 Evropskog parlamenta i Saveta u pogledu označavanja energetske efikasnosti elektronskih ekrana i stavljanju van snage Delegirane uredbe Komisije (EU) 1062/2010, kao i Delegirane uredbe Komisije (EU) 2021/340 od 17. decembra 2020. godine o izmenama delegiranih uredbi (EU) 2019/2013, (EU) 2019/2014, (EU) 2019/2015, (EU) 2019/2016, EU 2019/2017 i (EU) 2019/2018 u pogledu zahteva za označavanje energetske efikasnoti elektronskih ekrana, mašina za pranje veša u domaćinstvau i mašina za pranje i sušenje veša u domaćinstvu, izvora svetlosti, rashladnih uređaja, mašina za pranje sudova u domaćinstvu i rashladnih uređaja sa funkcijom direktne prodaje.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-14/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Prelazne odredbe",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Isporučioci će obezbediti zahteve iz člana 4. ovog pravilnika za elektronske ekrane koji su isporučeni na tržište u roku od tri meseca od stupanja na snagu ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-15/st-1"
+    },
+    {
+     "tekst": "Prodavci će obezbediti zahteve iz člana 5. ovog pravilnika za elektronske ekrane koji su isporučeni na tržište u roku od četiri meseca od stupanja na snagu ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-15/st-2"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o označavanju energetske efikasnosti televizora („Službeni glasnik RS”, broj 24/14), osim čl. 3. i 4. koji se primenjuju na označavanje televizora:",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-16/st-1"
+    },
+    {
+     "tekst": "– koji su isporučeni na tržište nakon stupanja na snagu ovog pravilnika u periodu dok isporučioci i prodavci ne obezbede zahteve ovog pravilnika, a najduže u roku od tri meseca za isporučioca i četiri meseca za prodavce, od dana stupanja na snagu ovog pravilnika;",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-16/st-2"
+    },
+    {
+     "tekst": "– koji su isporučeni na tržište do dana stupanja na snagu ovog pravilnika, dok postoje zalihe na prodajnom mestu;",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-16/st-3"
+    },
+    {
+     "tekst": "– u slučaju kada isporučilac nije obezbedio nove oznake, a prestao je da postoji pre isteka tri meseca od dana stupanja na snagu ovog pravilnika, dok postoje zalihe na prodajnom mestu;",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-16/st-4"
+    },
+    {
+     "tekst": "– kada je za određivanje klase energetske efikasnosti potrebno sprovesti drukčija merenja od merenja predviđenih ovim pravilnikom, dok postoje zalihe na prodajnom mestu.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-16/st-5"
+    },
+    {
+     "tekst": "Prodavac kod televizora koji su nakon stupanja na snagu ovog pravilnika označeni u skladu sa Pravilnikom o označavanju energetske efikasnosti televizora, pored oznake, ističe uočljivo obaveštenje: „po prethodnoj klasifikaciji”, u veličini slova koja je ista kao veličina slova na oznaci.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-16/st-6"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Završna odredba",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-17/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-elektronskih-ekrana/cl-17"
+  }
+ ],
+ "napomene_redakcije": [
+  {
+   "posle_clana": "17",
+   "tekst": "NAPOMENA IZDAVAČA: Pravilnikom o izmeni Pravilnika o označavanju energetske efikasnosti elektronskih ekrana (\"Službeni glasnik RS\", broj 28/2025) izvršena je izmena formule u Prilog 1 (vidi član 1. Pravilnika - 28/2025-99)."
+  }
+ ],
+ "prilozi": [
+  {
+   "posle_clana": "17",
+   "tekst": [
+    "Broj 110-00-00066/2021-06",
+    "U Beogradu, 1. septembra 2021. godine",
+    "Ministar,",
+    "prof. dr Zorana Mihajlović, s.r.",
+    "Prilozi",
+    "Prilog 1 - Klase energetske efikasnosti",
+    "Prilog 2 - Oznaka za elektronske ekrane",
+    "Prilog 3 - Metode merenja i proračuni",
+    "Prilog 4 - Lista sa podacima",
+    "Prilog 5 - Tehnička dokumentacija",
+    "Prilog 6 - Podaci koji se navode u vizuelnim oglasnim porukama, prilikom drugog oglašavanja i prilikom prodaje na daljinu, osim prilikom prodaje putem interneta",
+    "Prilog 7 - Podaci koji se navode prilikom prodaje na daljinu putem interneta",
+    "Prilog 8 - Postupak provere u svrhu tržišnog nadzora"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "pravilnik-o-programu-strucne-mature-i-zavrsnog-ispita",
+  "naziv": "Pravilnik o Programu stručne mature i završnog ispita",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-srednjem-obrazovanju-i-vaspitanju",
+      "clanovi": [
+        "62",
+        "65"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "PROPISI IZ OBLASTI PROSVETE",
+    "I OSNOVI OBRAZOVANjA I VASPITANjA, UDžBENICI",
+    "1. Obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fbac61c1-d90d-4261-8c4d-55eedd64ae82",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fbac61c1-d90d-4261-8c4d-55eedd64ae82?lawActId=424739",
+    "pis_guid": "fbac61c1-d90d-4261-8c4d-55eedd64ae82",
+    "pis_id": 424739,
+    "verzija_guid": "26E6E2AC-6DFD-4B23-8E5D-2F9BBFD3EF62",
+    "eli": "/eli/rep/pg/ministarstva/pravilnik/2018/1/5",
+    "glasnici_u_pis": [
+      "1/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "373025c2f0b6eb6d83118b2152e0a2d7c015a218bdc27f826181adedfa19692e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[1/2018].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

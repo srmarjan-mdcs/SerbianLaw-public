@@ -1,0 +1,71 @@
+{
+  "id": "pravilnik-o-strukturi-sadrzini-i-nacinu-izrade-godisnjeg-programa-rada-ustanova-socijalne",
+  "naziv": "Pravilnik o strukturi, sadržini i načinu izrade godišnjeg programa rada ustanova socijalne zaštite",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za rad, zapošljavanje, boračka i socijalna pitanja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-socijalnoj-zastiti",
+      "clanovi": [
+        "206"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "10. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-03-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4d522441-6aff-412f-a8a0-5e23bf6147aa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4d522441-6aff-412f-a8a0-5e23bf6147aa?lawActId=436977",
+    "pis_guid": "4d522441-6aff-412f-a8a0-5e23bf6147aa",
+    "pis_id": 436977,
+    "verzija_guid": "dc009a77-047c-4ba0-b9dd-a3dba4840953",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2024/18/9",
+    "glasnici_u_pis": [
+      "18/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5d0db5ee9ead1c7efd7c4b29800782f9d18a356e766f4e224b6998301a4b142a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

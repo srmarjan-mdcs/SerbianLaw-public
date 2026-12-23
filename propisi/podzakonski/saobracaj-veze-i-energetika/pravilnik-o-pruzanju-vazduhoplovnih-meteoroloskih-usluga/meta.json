@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-pruzanju-vazduhoplovnih-meteoroloskih-usluga",
+  "naziv": "Pravilnik o pružanju vazduhoplovnih meteoroloških usluga",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "55",
+        "58",
+        "239"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "79/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-09-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "79/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/329fcf5b-7fa8-488a-a71d-994ac48d6bd4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/329fcf5b-7fa8-488a-a71d-994ac48d6bd4?lawActId=413622",
+    "pis_guid": "329fcf5b-7fa8-488a-a71d-994ac48d6bd4",
+    "pis_id": 413622,
+    "verzija_guid": "0955ACDF-C4E8-4483-A966-55D3826E23B2",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2016/79/1",
+    "glasnici_u_pis": [
+      "79/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "feae9d5069bf3e39b92e40e18b09ddc04c120e26e75502923390ca05833b593e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

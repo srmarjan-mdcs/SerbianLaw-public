@@ -1,0 +1,649 @@
+{
+ "akt": "pravilnik-o-merilima-brzine-vozila-u-saobracaju",
+ "verzija": "26/2023",
+ "uvod": [
+  "Na osnovu člana 22. stav 8, člana 23. stav 7. i člana 25. stav 3. Zakona o metrologiji („Službeni glasnik RS”, broj 15/16),",
+  "Ministar privrede donosi",
+  "PRAVILNIK",
+  "o merilima brzine vozila u saobraćaju",
+  "\"Službeni glasnik RS\", broj 26 od 6. aprila 2023."
+ ],
+ "sluzbeni_glasnik": [
+  "26/2023"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se zahtevi za merila brzine vozila u saobraćaju (u daljem tekstu: merila), način utvrđivanja ispunjenosti tih zahteva, označavanje merila, način ispitivanja tipa merila, metode merenja, kao i način i uslovi overavanja tih merila.",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Primena",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik primenjuje se na merila koja se koriste u funkciji kontrole i bezbednosti u drumskom saobraćaju.",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Značenje pojedinih izraza",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi koji se upotrebljavaju u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-3/st-1/t-1",
+       "tekst": "1) merilo brzine vozila u saobraćaju je uređaj kojim se meri i prikazuje brzina vozila u drumskom saobraćaju i koje se koristi u svrhe kontrole i bezbednosti saobraćaja;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-3/st-1/t-2",
+       "tekst": "2) kontrolisano vozilo je vozilo u saobraćaju čija se brzina meri;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-3/st-1/t-3",
+       "tekst": "3) radarska merila su merila koja brzinu kontrolisanog vozila određuju na osnovu Doplerovog efekta, detektovanjem razlike frekvencije mikrotalasnog zračenja koju radarsko merilo emituje i frekvencije zračenja reflektovanog od kontrolisanog vozila;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-3/st-1/t-4",
+       "tekst": "4) laserska merila su merila koja rastojanje i brzinu kontrolisanog vozila određuju na osnovu merenja vremena prostiranja laserskih impulsa reflektovanih od kontrolisanog vozila;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-3/st-1/t-5",
+       "tekst": "5) senzorska merila su merila koja brzinu kontrolisanog vozila određuju po principu pređenog puta u vremenu, odnosno na osnovu merenja vremena prolaska kontrolisanog vozila između dva ili više polja za detekciju koja se nalaze na deonicama fiksne poznate dužine;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-3/st-1/t-6",
+       "tekst": "6) stacionarno merenje brzine vozila je merenje koje se vrši pomoću merila stabilno postavljenog na stalak ili na prikladan pribor za njegovo učvršćivanje na podlogu ili u vozilo koje se ne kreće, odnosno pomoću merila čvrsto ugrađenog u, iznad ili pored puta;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-3/st-1/t-7",
+       "tekst": "7) merenje brzine vozila u pokretu je merenje koje se vrši merilima koja su postavljena ili ugrađena u vozila koja se kreću, tj. koriste se iz vozila u pokretu;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-3/st-1/t-8",
+       "tekst": "8) prenosna merila brzine su merila koja se mogu pomerati na različite lokacije između dva merenja;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-3/st-1/t-9",
+       "tekst": "9) deonica je deo puta od ulaznog do izlaznog polja detekcije, tj. od ulazne do izlazne tačke;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-3/st-1/t-10",
+       "tekst": "10) dužina deonice je dužina koja se meri u metrima, od središne linije polja detekcije na ulaznoj tački do središne linije polja detekcije na izlaznoj tački deonice;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-3/st-1/t-11",
+       "tekst": "11) polje detekcije je prostor na kojem se vrši detekcija/otkrivanje vozila koje prolazi kroz deonicu;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-3/st-1/t-12",
+       "tekst": "12) senzor je deo merila koji može biti ugrađen u put, postavljen pored ili iznad puta i služi za detekciju vozila koje prolazi kroz ulaznu ili izlaznu tačku deonice, u svrhu određivanja vremena za koje kontrolisano vozilo prođe rastojanje između unapred određenih mernih tačaka;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-3/st-1/t-13",
+       "tekst": "13) vreme pređenog puta je vreme potrebno vozilu da prođe deonicu od ulaza do izlaza, pri čemu merenje vremena započinje kada senzor detektuje vozilo na ulaznoj tački i zaustavlja se kada senzor detektuje vozilo na izlaznoj tački deonice;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-3/st-1/t-14",
+       "tekst": "14) rukovalac merila je službeno lice koje koristi merilo u skladu sa uputstvom proizvođača za upotrebu, a na način kojim se obezbeđuje propisana tačnost merenja i tehnička ispravnost merila, u skladu sa zakonom kojim se uređuje metrologija;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-3/st-1/t-15",
+       "tekst": "15) automatski režim rada je režim rada u kome merilo automatski vrši merenja brzine vozila u saobraćaju;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-3/st-1/t-16",
+       "tekst": "16) manuelni ili ručni režim rada je režim rada u kome rukovalac merila pokreće merenja brzine vozila u saobraćaju;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-3/st-1/t-17",
+       "tekst": "17) evidencioni fajl je kompjuterski fajl koji sadrži sve bitne podatke koji se odnose na merenje brzine;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-3/st-1/t-18",
+       "tekst": "18) korisnički interfejs je interfejs koji omogućava razmenu informacija između operatera i merila ili njegovih hardverskih ili softverskih komponenti, npr. prekidači, tastatura, miš, ekran, monitor, štampač, ekran osetljiv na dodir, prozor na ekranu uključujući softver koji ga generiše;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-3/st-1/t-19",
+       "tekst": "19) simulatori signala su uređaji koji generišu impulse ili odgovarajuće signale za testove simulacije brzine, rastojanja ili neke druge veličine;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-3/st-1/t-20",
+       "tekst": "20) kosinusni efekat je odstupanje između brzine kojom se kontrolisano vozilo kreće i brzine izmerene merilom koje se nalazi pod uglom u odnosu na pravac kretanja kontrolisanog vozila;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-3/st-1/t-21",
+       "tekst": "21) zakonski relevantan softver čine programi, podaci i parametri koji su sastavni deo merila i koji određuju ili izvršavaju funkcije koje su predmet zakonske kontrole merila."
+      }
+     ],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-3/st-1"
+    },
+    {
+     "tekst": "Drugi izrazi koji se upotrebljavaju u ovom pravilniku, a nisu definisani u stavu 1. ovog člana, imaju značenje definisano zakonima kojima se uređuju metrologija, standardizacija i bezbednost saobraćaja.",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-3/st-2"
+    }
+   ],
+   "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Vrste merila",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odredbe ovog pravilnika primenjuju se na sledeće vrste merila:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-4/st-1/t-1",
+       "tekst": "1) radarska merila;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-4/st-1/t-2",
+       "tekst": "2) laserska merila;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-4/st-1/t-3",
+       "tekst": "3) senzorska merila."
+      }
+     ],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-4/st-1"
+    },
+    {
+     "tekst": "Prema mestu upotrebe merila mogu biti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-4/st-2/t-1",
+       "tekst": "1) prenosna merila;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-4/st-2/t-2",
+       "tekst": "2) merila ugrađena u, iznad ili pored puta;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-4/st-2/t-3",
+       "tekst": "3) merila ugrađena u vozila."
+      }
+     ],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-4/st-2"
+    },
+    {
+     "tekst": "Radarska i laserska merila koja se mogu koristiti iz ruke (ručna merila) spadaju u prenosna merila.",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-4/st-3"
+    }
+   ],
+   "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Metode merenja",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Merenje brzine vozila u saobraćaju vrši se primenom jedne od sledećih metoda merenja:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-5/st-1/t-1",
+       "tekst": "1) metoda stacionarnog merenja, koja se koristi za radarska, laserska i senzorska merila;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-5/st-1/t-2",
+       "tekst": "2) metoda merenja u pokretu, koja se koristi za radarska merila."
+      }
+     ],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Prenosna merila",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pri merenju brzine vozila u saobraćaju metodom stacionarnog merenja prenosna merila se postavljaju na stalak ili prikladan pribor ili na odgovarajući nosač u unutrašnjosti vozila koje se ne kreće ili na drugi pogodan način predviđen uputstvom proizvođača, tako da se ta merila ne pomeraju tokom merenja.",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-6/st-1"
+    },
+    {
+     "tekst": "Merila iz stava 1. ovog člana mogu se koristiti i iz ruke ukoliko je to predviđeno uputstvom proizvođača tog merila i ukoliko rukovalac merila obezbedi da se to merilo tokom merenja ne pomera.",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-6/st-2"
+    },
+    {
+     "tekst": "Merila iz stava 1. ovog člana mogu meriti brzinu vozila u automatskom ili manuelnom režimu rada.",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-6/st-3"
+    }
+   ],
+   "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Merila ugrađena u, iznad ili pored puta",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Merila ugrađena u, iznad ili pored puta mere brzinu vozila metodom stacionarnog merenja u automatskom režimu rada, sa ili bez nadzora.",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Radarska merila ugrađena u vozilo",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radarska merila ugrađena u vozilo mogu meriti brzinu kontrolisanog vozila:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-8/st-1/t-1",
+       "tekst": "1) metodom stacionarnog merenja, kada vozila u koja su ugrađena miruju;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-8/st-1/t-2",
+       "tekst": "2) metodom merenja u pokretu, kada se vozila u koja su ugrađena kreću."
+      }
+     ],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-8/st-1"
+    }
+   ],
+   "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Zahtevi",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtevi za merila dati su u Prilogu 1 – Zahtevi, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Merne jedinice",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svi rezultati merenja izražavaju se u jedinicama SI sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-10/st-1"
+    },
+    {
+     "tekst": "Rezultat merenja merilom brzine vozila u saobraćaju izražava se u kilometrima na čas (km/h).",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-10/st-2"
+    }
+   ],
+   "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Označavanje",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na merilo se postavljaju sledeći natpisi i oznake:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-11/st-1/t-1",
+       "tekst": "1) poslovno ime, odnosno naziv proizvođača;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-11/st-1/t-2",
+       "tekst": "2) oznaka osnovnog tipa, odnosno modela merila;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-11/st-1/t-3",
+       "tekst": "3) službena oznaka tipa merila;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-11/st-1/t-4",
+       "tekst": "4) serijski broj merila;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-11/st-1/t-5",
+       "tekst": "5) godina proizvodnje;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-11/st-1/t-6",
+       "tekst": "6) opseg merenja brzine vozila;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-11/st-1/t-7",
+       "tekst": "7) opseg temperature u radnim uslovima."
+      }
+     ],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-11/st-1"
+    },
+    {
+     "tekst": "Ukoliko se merilo sastoji od nekoliko sastavnih delova, svaki deo se označava najmanje oznakama iz stava 1. tač. 1), 2) i 4) ovog člana. Glavna jedinica, vidljiva korisniku, treba da sadrži sve oznake.",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-11/st-2"
+    },
+    {
+     "tekst": "Natpisi i oznake iz st. 1. i 2. ovog člana postavljaju se tako da budu vidljivi, čitljivi i da ih nije moguće ukloniti bez trajnog oštećenja.",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-11/st-3"
+    }
+   ],
+   "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Tehnička dokumentacija",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Proizvođač merila sačinjava korisničko uputstvo za upotrebu merila i drugu tehničku dokumentaciju koja omogućava utvrđivanje ispunjenosti zahteva iz člana 9. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-12/st-1"
+    },
+    {
+     "tekst": "Korisničko uputstvo za upotrebu merila mora biti lako razumljivo i napisano na srpskom jeziku. Ono se isporučuje korisniku uz svako merilo i sadrži naročito:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-12/st-2/t-1",
+       "tekst": "1) uputstva za postavljanje merila;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-12/st-2/t-2",
+       "tekst": "2) uputstva o rukovanju;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-12/st-2/t-3",
+       "tekst": "3) postupke mehanizma samoispitivanja;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-12/st-2/t-4",
+       "tekst": "4) maksimalne i minimalne temperature skladištenja;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-12/st-2/t-5",
+       "tekst": "5) deklarisane radne uslove;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-12/st-2/t-6",
+       "tekst": "6) mehaničke i elektromagnetne klase okruženja;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-12/st-2/t-7",
+       "tekst": "7) sigurnosne i zaštitne uslove;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-12/st-2/t-8",
+       "tekst": "8) sve ostale podatke značajne za ispravno postavljanje, rukovanje i održavanje merila brzine."
+      }
+     ],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-12/st-2"
+    }
+   ],
+   "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Način utvrđivanja ispunjenosti zahteva",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ispunjenost metroloških i tehničkih zahteva utvrđuje se ispitivanjem tipa merila koje obuhvata:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-13/st-1/t-1",
+       "tekst": "1) vizuelni pregled i ispitivanje funkcionalnosti merila;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-13/st-1/t-2",
+       "tekst": "2) ispitivanje uticaja promene uslova okoline;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-13/st-1/t-3",
+       "tekst": "3) ispitivanje na ambijentalne smetnje;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-13/st-1/t-4",
+       "tekst": "4) ispitivanje karakteristika radarskog snopa;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-13/st-1/t-5",
+       "tekst": "5) ispitivanje karakteristika laserskog snopa;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-13/st-1/t-6",
+       "tekst": "6) ispitivanje merenja brzine;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-13/st-1/t-7",
+       "tekst": "7) ispitivanje merenja rastojanja, ukoliko je primenjivo;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-13/st-1/t-8",
+       "tekst": "8) proveru registrovanja podataka."
+      }
+     ],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-13/st-1"
+    },
+    {
+     "tekst": "Način ispitivanja tipa merila iz stava 1. ovog člana dat je u Prilogu 2 – Ispitivanje tipa merila, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-13/st-2"
+    }
+   ],
+   "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Overavanje",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za merila koja poseduju odobrenje tipa merila, ispunjenost metroloških i tehničkih zahteva merila utvrđuje se overavanjem merila, u skladu sa propisom kojim se uređuju vrste merila koja podležu zakonskoj kontroli.",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-14/st-1"
+    },
+    {
+     "tekst": "Overavanje merila može biti prvo, periodično ili vanredno, u skladu sa zakonom kojim se uređuje metrologija.",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-14/st-2"
+    },
+    {
+     "tekst": "Overavanje merila obuhvata:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-14/st-3/t-1",
+       "tekst": "1) vizuelni pregled i proveru funkcionalnosti;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-14/st-3/t-2",
+       "tekst": "2) ispitivanje karakteristika radarskog snopa;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-14/st-3/t-3",
+       "tekst": "3) ispitivanje karakteristika laserskog snopa;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-14/st-3/t-4",
+       "tekst": "4) ispitivanje merenja brzine;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-14/st-3/t-5",
+       "tekst": "5) ispitivanje merenja rastojanja, ukoliko je primenjivo;"
+      },
+      {
+       "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-14/st-3/t-6",
+       "tekst": "6) proveru registrovanja podataka."
+      }
+     ],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-14/st-3"
+    },
+    {
+     "tekst": "Merila se overavaju pojedinačno.",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-14/st-4"
+    },
+    {
+     "tekst": "Način i uslovi overavanja iz stava 1. ovog člana dati su u Prilogu 3 – Overavanje merila, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-14/st-5"
+    }
+   ],
+   "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Klauzula o jedinstvenom tržištu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtevi ovog propisa za stavljanje na tržište merila brzine vozila u saobraćaju se ne primenjuju na merila brzine vozila u saobraćaju koja su zakonito stavljena na tržište ostalih zemalja Evropske unije ili Turske, odnosno zakonito proizvedene u državi potpisnici EFTA Sporazuma.",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-15/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana, može se ograničiti stavljanje na tržište ili povući sa tržišta merilo brzine vozila u saobraćaju iz stava 1. ovog člana, ukoliko se posle sprovedenog postupka iz Uredbe EU broj 2019/515, utvrdi da merilo brzine vozila u saobraćaju iz stava 1. ovog člana ne može da ispuni zahteve ekvivalentne zahtevima koji su propisani ovim propisom.",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-15/st-2"
+    }
+   ],
+   "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Prelazne i završne odredbe",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o merilima brzine vozila u saobraćaju („Službeni glasnik RS”, br. 119/14, 111/15, 117/17 i 50/19).",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-16/st-1"
+    }
+   ],
+   "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Merila koja na dan stupanja na snagu ovog pravilnika imaju važeće uverenje o odobrenju tipa merila, mogu se podnositi na prvo overavanje ako u pogledu zahteva za overavanje ispunjavaju odredbe ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-17/st-1"
+    },
+    {
+     "tekst": "Merila koja su u upotrebi na dan stupanja na snagu ovog pravilnika, mogu se podnositi na periodično i vanredno overavanje sve dok zadovoljavaju odredbe propisa na osnovu kojeg su stavljena u upotrebu.",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-17/st-2"
+    }
+   ],
+   "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, osim odredbe člana 15. koja se primenjuje danom pristupanja Republike Srbije Evropskoj uniji.",
+     "tacke": [],
+     "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-18/st-1"
+    }
+   ],
+   "id": "pravilnik-o-merilima-brzine-vozila-u-saobracaju/cl-18"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "18",
+   "tekst": [
+    "Broj 110-00-220/2022-07",
+    "U Beogradu, 21. marta 2023. godine",
+    "Ministar,",
+    "Rade Basta, s.r.",
+    "Prilozi",
+    "Prilog 1 – Zahtevi",
+    "Prilog 2 – Ispitivanje tipa merila",
+    "Prilog 3 – Overavanje merila"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "pravilnik-o-sistemima-bespilotnih-vazduhoplova-i-dodacima-za-daljinsku-identifikaciju",
+  "naziv": "Pravilnik o sistemima bespilotnih vazduhoplova i dodacima za daljinsku identifikaciju",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-tehnickim-zahtevima-za-proizvode-i-ocenjivanju-usaglasenosti",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "152a",
+        "239"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "117/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-24"
+    },
+    {
+      "broj": "43/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-05-08"
+    },
+    {
+      "broj": "82/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-09-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "82/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9aae8224-2523-47d1-978d-77677f0c2f2e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9aae8224-2523-47d1-978d-77677f0c2f2e?lawActId=440594",
+    "pis_guid": "9aae8224-2523-47d1-978d-77677f0c2f2e",
+    "pis_id": 440594,
+    "verzija_guid": "c6f2cbc6-6078-4c31-847a-2e66c151e760",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2025/117/2",
+    "glasnici_u_pis": [
+      "117/2025",
+      "43/2026",
+      "82/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a2cbf7b489608268e050181ff0914259b2442fef6bd5e815fdfde981e656aead",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,414 @@
+{
+ "akt": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p",
+ "verzija": "58/2025",
+ "uvod": [
+  "Na osnovu člana 95. stav 8. Zakona o igrama na sreću („Službeni glasnik RSˮ, broj 18/20),",
+  "Ministar finansija donosi",
+  "PRAVILNIK",
+  "o informaciono-komunikacionom sistemu za priređivanje posebnih igara na sreću preko sredstava elektronske komunikacije",
+  "\"Službeni glasnik RS\", br. 152 od 18. decembra 2020, 58 od 3. jula 2025."
+ ],
+ "sluzbeni_glasnik": [
+  "152/2020",
+  "58/2025"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "1. Predmet uređivanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se propisuju tehničke i funkcionalne karakteristike informaciono-komunikacionog sistema (u daljem tekstu: IKS) za priređivanje posebnih igara na sreću preko sredstava elektronske komunikacije, način i postupak ispitivanja ispunjenosti tehničkih i funkcionalnih karakteristika IKS, bliži uslovi čuvanja, arhiviranja i načina razmene podataka sa Upravom za igre na sreću (u daljem tekstu: Uprava).",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Tehničke i funkcionalne karakteristike informaciono-komunikacionog sistema za priređivanje posebnih igara na sreću preko sredstava elektronske komunikacije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Priređivač je dužan da koristi IKS za priređivanje posebnih igara na sreću preko sredstava elektronske komunikacije, koji omogućava, čuvanje arhiviranje i razmenu podataka elektronskim putem sa softverskim rešenjem Uprave u svrhu vršenja nadzora u realnom vremenu.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-2/st-1"
+    },
+    {
+     "tekst": "IKS priređivača čine resursi informaciono-komunikacionih tehnologija koji su namenjeni za priređivanje igara na sreću preko sredstava elektronske komunikacije.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-2/st-2"
+    },
+    {
+     "tekst": "IKS iz stava 2. ovog člana mora da ispunjava sledeće uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-2/st-3/t-1",
+       "tekst": "1) zakonito nabavljen softver odgovarajućih performansi za kvalitetnu i bezbednu razmenu podataka elektronskim putem sa softverskim rešenjem Uprave u svrhu vršenja nadzora;"
+      },
+      {
+       "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-2/st-3/t-2",
+       "tekst": "2) omogućava odgovarajući kapacitet – brzinu odziva i raspoloživost sistema za razmenu podataka elektronskim putem sa softverskim rešenjem Uprave u svrhu vršenja nadzora;"
+      },
+      {
+       "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-2/st-3/t-3",
+       "tekst": "3) omogućava direktnu i bezbednu razmenu podataka sa softverskim rešenjem Uprave;"
+      },
+      {
+       "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-2/st-3/t-4",
+       "tekst": "4) poseduje sistem zaštite od neovlašćene upotrebe IKS i gubitka podataka;"
+      },
+      {
+       "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-2/st-3/t-5",
+       "tekst": "5) osigurava bezbednosne mehanizme slanja dobijenog jedinstvenog tajnog ključa koji mora da se šalje pri svakom zahtevu za upis transakcije, kroz zaglavlje za autorizaciju transakcionog Aplikativnog programibilnog interfejsa (u daljem tekstu: API) zahteva;"
+      },
+      {
+       "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-2/st-3/t-6",
+       "tekst": "6) sadrži bazu podataka priređivača o svim informacijama o kojima se Uprava izveštava u skladu sa Zakonom o igrama na sreću („Službeni glasnik RSˮ, br. 18/20 i 94/24 – u daljem tekstu: Zakon), koja se mora nalaziti na teritoriji Republike Srbije, bilo kao produkciona baza ili kao replika te baze (npr. mirror ili replica servera)."
+      }
+     ],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-2/st-3"
+    }
+   ],
+   "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Tehničke i funkcionalne karakteristike informaciono-komunikacionog sistema za priređivanje posebnih igara na sreću preko sredstava elektronske komunikacije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Priređivač je obavezan da ima IKS koji, prilikom procesa registracije igrača i kreiranja naloga, omogućava precizno vođenje evidencije o svim uplatama i isplatama na kreiranom nalogu.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-3/st-1"
+    },
+    {
+     "tekst": "Priređivač je obavezan da vodi evidenciju o igračima u skladu sa propisima kojima se uređuje sprečavanje pranja novca i finansiranja terorizma.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-3/st-2"
+    },
+    {
+     "tekst": "Proces završetka registracije naloga i tačnost unetih podataka iz stava 1. ovog člana kompletira se potvrđivanjem igrača da je punoletno lice i da prihvata uslove korišćenja naloga u IKS.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-3/st-3"
+    },
+    {
+     "tekst": "Neovlašćena upotreba naloga podrazumeva korišćenje naloga u IKS od strane lica koje nije vlasnik naloga.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-3/st-4"
+    },
+    {
+     "tekst": "Priređivač je obavezan da obezbedi poverljivost IKS, odnosno da onemogući pristup sistemu licu koje nije vlasnik naloga, omogućavanjem autentifikacije, odnosno proverom i potvrdom korisničkog identiteta (lozinka i sl.), prilikom korišćenja naloga u sistemu.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-3/st-5"
+    }
+   ],
+   "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Tehničke i funkcionalne karakteristike informaciono-komunikacionog sistema za priređivanje posebnih igara na sreću preko sredstava elektronske komunikacije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Priređivač je obavezan da za svakog igrača ponaosob vodi jedinstveni evidencioni račun iz člana 3. stav 1. ovog pravilnika. Račun je jedinstven za svakog igrača i otvara ga priređivač u svom IKS prilikom uspešne registracije igrača. Na računu se vodi evidencija o svim transakcijama igrača (uplate i isplate) bez obzira na način plaćanja.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-4/st-1"
+    },
+    {
+     "tekst": "Igraču su u svakom trenutku dostupne sve informacije o transakcijama na njegovom računu za poslednja tri meseca. Ranije transakcije ne starije od pet godina su dostupne na zahtev igrača i dostavljaju mu se u roku od pet dana od dana podnošenja zahteva.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-4/st-2"
+    },
+    {
+     "tekst": "Igrač može pisanim ili elektronskim putem ograničiti najviši iznos koji može uplatiti u okviru određenog vremenskog perioda, ograničiti najviši iznos gubitka koji može pretrpeti u određenom vremenskom periodu i uključiti zabranu pristupa IKS (samoisključenje) na određeni vremenski period ili trajno. Priređivač je dužan da odmah po prijemu zahteva za samoisključenje onemogući pristup za dati nalog.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-4/st-3"
+    },
+    {
+     "tekst": "Ograničenja i zabrana iz stava 3. ovog člana deo su elaborata o sprečavanju neželjenog uticaja igara na sreću preko sredstava elektronske komunikacije na učesnike u igrama na sreću iz člana 96. stav 2. tačka 1) Zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-4/st-4"
+    }
+   ],
+   "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Način i postupak ispitivanja ispunjenosti tehničkih i funkcionalnih karakteristika informaciono-komunikacionog sistema",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ispitivanje ispunjenosti tehničkih i funkcionalnih karakteristika IKS obavlja laboratorija ovlašćena od strane ministra finansija, na osnovu kontrole, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-5/st-1/t-1",
+       "tekst": "1) licence operativnog sistema;"
+      },
+      {
+       "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-5/st-1/t-2",
+       "tekst": "2) opreme namenjene za priređivanje posebnih igara na sreću preko sredstava elektronske komunikacije (softver, specifikacija hardvera);"
+      },
+      {
+       "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-5/st-1/t-3",
+       "tekst": "3) baze podataka (mere zaštite od neovlašćene upotrebe informacionog sistema, kao i gubitka i povrata podataka, adresa lokacije baze podataka);"
+      },
+      {
+       "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-5/st-1/t-4",
+       "tekst": "4) podataka o ovlašćenim licima iz člana 7. stav 2. tačka 5) ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-5/st-1/t-5",
+       "tekst": "5) sistema bezbednosti integriteta podataka transakcija u slučaju prekida komunikacione veze (interneta);"
+      },
+      {
+       "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-5/st-1/t-6",
+       "tekst": "6) komunikacione veze između softvera za priređivanje posebnih igara na sreću preko sredstava elektronske komunikacije i softvera koji prima, obrađuje i šalje podatke;"
+      },
+      {
+       "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-5/st-1/t-7",
+       "tekst": "7) komunikacione veze između softvera koji prima, obrađuje i šalje podatke i API koji prosleđuje podatke Upravi;"
+      },
+      {
+       "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-5/st-1/t-8",
+       "tekst": "8) dostupnosti preko jedne veb prezentacije, odnosno platforme na kojoj se koristi isključivo jedan logotip, žig, trgovačka marka ili znak priređivača."
+      }
+     ],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-5/st-1"
+    },
+    {
+     "tekst": "Na osnovu obavljene kontrole, laboratorija iz stava 1. ovog člana izdaje uverenje o ispunjenosti tehničkih i funkcionalnih karakteristika IKS, koje je priređivač obavezan da dostavi Upravi pre stavljanja u upotrebu IKS.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-5/st-2"
+    },
+    {
+     "tekst": "Za svaku promenu karakteristika IKS, priređivač je dužan da Upravi dostavi dopunsko uverenje o ispunjenosti tehničkih i funkcionalnih karakteristika IKS.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-5/st-3"
+    },
+    {
+     "tekst": "Troškove ispitivanja ispunjenosti IKS snosi priređivač.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-5/st-4"
+    },
+    {
+     "tekst": "Laboratorija iz stava 1. ovog člana objavljuje ažuran cenovnik koji je javno dostupan na veb prezentaciji laboratorije.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-5/st-5"
+    }
+   ],
+   "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Uslovi čuvanja i arhiviranja podataka",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Priređivač je dužan da sve transakcije u sistemu podataka čuva najmanje deset godina od dana izvršene transakcije u skladu sa propisima kojima se uređuje sprečavanje pranja novca i finansiranja terorizma, nakon čega ih priređivač može arhivirati, s tim što ih na zahtev Uprave mora dostaviti u izvornom obliku u roku od pet dana od dana prijema zahteva.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-6/st-1"
+    },
+    {
+     "tekst": "Priređivač je dužan da omogući Upravi stalan uvid u sve podatke koji se odnose na vrstu transakcije, vreme kada je izvršena i visinu transakcije.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-6/st-2"
+    }
+   ],
+   "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "5. Način razmene podataka sa Upravom",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Komunikacije između priređivača i Uprave, u svrhu elektronskog izveštavanja, realizuje se širokopojasnom žičnom vezom (engl. broadband), kablovske ili optičke tehnologije.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-7/st-1"
+    },
+    {
+     "tekst": "Priređivač je u obavezi da:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-7/st-2/t-1",
+       "tekst": "1) obezbedi vezu sa jedne stalne (statičke) IP adrese sa koje se vrši isključivo razmena podataka sa IKS, čija brzina prenosa zadovoljava potrebe očekivanog saobraćaja i koja ne sme biti manja od 50 Mb/s;"
+      },
+      {
+       "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-7/st-2/t-2",
+       "tekst": "2) obezbedi potrebne metode i organizuje i održava privatnu komunikacionu mrežu (engl. VPN);"
+      },
+      {
+       "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-7/st-2/t-3",
+       "tekst": "3) svu svoju računarsku opremu i lokalnu računarsku mrežu zaštiti od neovlašćene upotrebe trećih lica;"
+      },
+      {
+       "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-7/st-2/t-4",
+       "tekst": "4) obezbedi slanje proverenih sigurnih podataka koji ne smeju ugroziti softversko rešenje Uprave;"
+      },
+      {
+       "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-7/st-2/t-5",
+       "tekst": "5) ovlasti i prijavi Upravi dva odgovorna lica za izveštavanje Uprave."
+      }
+     ],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-7/st-2"
+    },
+    {
+     "tekst": "Priređivač je dužan da obezbedi integritet IKS, zaštitu podataka, informacija i procesa od neovlašćenog ili nepredviđenog menjanja, onemogućavanjem povlašćenog pristupa informacionom sistemu.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-7/st-3"
+    },
+    {
+     "tekst": "Priređivač je dužan da u svim slučajevima prekida veze obezbedi skladištenje podataka od trenutka prekida veze do trenutka uspostavljanja veze i da te podatke dostavi Upravi odmah po uspostavljanju veze.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-7/st-4"
+    },
+    {
+     "tekst": "Priređivač je dužan da omogući Upravi udaljeni pristup IKS putem privatne komunikacione mreže (engl. VPN).",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-7/st-5"
+    }
+   ],
+   "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "5. Način razmene podataka sa Upravom",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Elektronska transakcija jeste svaka pojedinačna uplata i isplata zabeležena na softveru za priređivanje posebnih igara na sreću preko sredstava elektronske komunikacije, koja je evidentirana elektronskim putem u okviru IKS priređivača.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-8/st-1"
+    },
+    {
+     "tekst": "Pojedinačna elektronska transakcija se istovremeno, odnosno u realnom vremenu (engl. real time) šalje ka IKS priređivača obezbeđenim sigurnim protokolima.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-8/st-2"
+    },
+    {
+     "tekst": "Integritet podataka u slučaju gubitka ili degradacije komunikacione veze između softvera za priređivanje posebnih igara na sreću preko sredstava elektronske komunikacije i IKS priređivača, mora da se obezbedi sistemima skladištenja podataka rezervnih kopija na medijumu za čuvanje i skladištenje podataka.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-8/st-3"
+    },
+    {
+     "tekst": "Pojedinačna transakcija iz stava 1. ovog člana se upisuje u softversko rešenje Uprave istovremeno, odnosno u realnom vremenu (engl. real time) generisanjem zahteva za upis transakcije.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-8/st-4"
+    },
+    {
+     "tekst": "Zahtev za upis transakcije u softversko rešenje Uprave se sastoji od API zaglavlja za autorizaciju prosleđenog enkripcionim zaštitama sertifikata (SSL), dok se detalji transakcije šalju u telu poruke.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-8/st-5"
+    },
+    {
+     "tekst": "Softversko rešenje Uprave šalje povratnu informaciju u IKS priređivača kojom potvrđuje uspešnost upisa transakcije u svoj sistem.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-8/st-6"
+    },
+    {
+     "tekst": "Detalje transakcije iz stava 5. ovog člana i detalje slanja informacije iz stava 6. ovog člana daje Uprava odgovarajućim uputstvom.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-8/st-7"
+    },
+    {
+     "tekst": "Priređivač je dužan da Upravi dostavlja mesečne izveštaje do petog dana u mesecu za prethodni mesec, elektronskim putem povezivanjem na veb servis Uprave.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-8/st-8"
+    }
+   ],
+   "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "5. Način razmene podataka sa Upravom",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Priređivač je dužan da Upravi omogući pristup bazi podatka iz člana 2. stav 3. tačka 6) ovog pravilnika, radi provere podataka koji se Upravi dostavljaju u skladu sa Zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-9/st-1"
+    },
+    {
+     "tekst": "Detalje procedura, kao i skup informacija iz stava 1. ovog člana daje Uprava odgovarajućim uputstvom.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-9/st-2"
+    }
+   ],
+   "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "6. Završne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom početka primene ovog pravilnika prestaje da važi Pravilnik o informatičkim karakteristikama opreme za priređivanje igara na sreću preko sredstava elektronske komunikacije, uslovima zadovoljavanja i načinu njihovog ispitivanja („Službeni glasnik RSˮ, broj 75/13).",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "6. Završne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 11. jula 2021. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p/cl-11"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "11",
+   "tekst": [
+    "Broj 110-00-00487/2020-01",
+    "U Beogradu, 11. decembra 2020. godine",
+    "Ministar,",
+    "Siniša Mali, s.r."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "uredba-o-nacinu-izdavanja-uverenja-i-overavanju-isprava-koje-prate-robu-pri-izvozu-ili-uvo",
+  "naziv": "Uredba o načinu izdavanja uverenja i overavanju isprava koje prate robu pri izvozu ili uvozu za čije izdavanje ili overu nije propisana nadležnost",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnotrgovinskom-poslovanju",
+      "clanovi": [
+        "24"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "7. Spoljnotrgovinsko poslovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-02-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a70f0a18-3832-4949-9ffc-b41ed5f3d33e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a70f0a18-3832-4949-9ffc-b41ed5f3d33e?lawActId=424650",
+    "pis_guid": "a70f0a18-3832-4949-9ffc-b41ed5f3d33e",
+    "pis_id": 424650,
+    "verzija_guid": "7AFD2C21-7A92-4627-A401-9B517C91193B",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2010/7/3",
+    "glasnici_u_pis": [
+      "7/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2ba381824e760f1150d73851028f463850863f7c9d3afb64b6dc105891fd21a8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-za-osnovne-geodetske-radove",
+  "naziv": "Pravilnik za osnovne geodetske radove",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Republičkog geodetskog zavoda",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "181"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "1. Premer i katastar"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-03-13"
+    },
+    {
+      "broj": "80/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-10-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/44ad59fc-a83a-4913-81cf-f658209f392f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/44ad59fc-a83a-4913-81cf-f658209f392f?lawActId=426874",
+    "pis_guid": "44ad59fc-a83a-4913-81cf-f658209f392f",
+    "pis_id": 426874,
+    "verzija_guid": "B135BC6B-1241-4017-811E-81133AD668EE",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2012/19/1",
+    "glasnici_u_pis": [
+      "19/2012",
+      "80/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "539f312540a2a6e27e6f193285b6d6d2581efb82df5c2137405b170462ffc33a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

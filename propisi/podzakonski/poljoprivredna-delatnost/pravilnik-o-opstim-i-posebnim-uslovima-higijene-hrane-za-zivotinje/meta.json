@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-opstim-i-posebnim-uslovima-higijene-hrane-za-zivotinje",
+  "naziv": "Pravilnik o opštim i posebnim uslovima higijene hrane za životinje",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-veterinarstvu",
+      "clanovi": [
+        "111"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "2. Zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "78/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-10-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "78/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3f291836-d8f4-4b80-88a7-67e9ebf6b846",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3f291836-d8f4-4b80-88a7-67e9ebf6b846?lawActId=422480",
+    "pis_guid": "3f291836-d8f4-4b80-88a7-67e9ebf6b846",
+    "pis_id": 422480,
+    "verzija_guid": "0AE12D89-C8D2-4F8F-AA28-156C1C031BF8",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/78/1",
+    "glasnici_u_pis": [
+      "78/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7fae26f18b367596d9257a97dccf5070065d22b6c18502e94ba7c181e315d06f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

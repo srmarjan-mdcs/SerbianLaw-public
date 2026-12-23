@@ -1,0 +1,3268 @@
+{
+ "akt": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform",
+ "verzija": "37/1995",
+ "uvod": [
+  "Na osnovu člana 30. st. 1. i 5. Zakona o standardizaciji (\"Službeni list SFRJ\", br. 38/77), u saglasnosti sa saveznim sekretarom za unutrašnje poslove i predsednikom Saveznog komiteta za energetiku i industriju, direktor Jugoslovenskog zavoda za standardizaciju propisuje",
+  "PRAVILNIK",
+  "o tehničkim normativima za zaštitu niskonaponskih mreža i pripadajućih transformatorskih stanica",
+  "\"Službeni list SFRJ\", broj 13 od 17. marta 1978, \"Službeni list SRJ\", broj 37 od 11. avgusta 1995."
+ ],
+ "sluzbeni_glasnik": [
+  "13/1978",
+  "37/1995"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OPŠTE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se tehnički normativi za zaštitu niskonaponskih mreža za napajanje i razvod električne energije i pripadajućih transformatorskih stanica visoki/niski napon (u daljem tekstu: trafostanice) od previsokog napona dodira, strujnog preopterećenja, od požara i mehaničkih i dinamičkih naprezanja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OPŠTE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odredbe ovog pravilnika ne primenjuju se na elektroenergetska postrojenja i niskonaponski razvod u podzemnim rudnicima, u elektrohemijskoj industriji, na nadzemna mesta ugrožena od eksplozivnih smeša, na električne železnice, uključujući i uređaje na vozilima i kontaktne vodove, kao i na elektroenergetska postrojenja za posebne namene kao što su: postrojenja za napajanje antenskih uređaja na planinskim vrhovima, postrojenja elektrofiltera, i slično.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OPŠTE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Niže navedeni izrazi, u smislu ovog pravilnika, imaju sledeća značenja, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-1",
+       "tekst": "1) zemlja je pojam za opštu masu tla svake vrste, kao i za tekuće i stajaće vode;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-2",
+       "tekst": "2) uzemljiti znači ostvariti električnu provodnu vezu između metalnog dela postrojenja i zemlje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-3",
+       "tekst": "3) uzemljenje je skup međusobno provodno povezanih uzemljivača, zemljovoda i sabirnih zemljovoda;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-4",
+       "tekst": "4) zaštitno uzemljenje je uzemljenje metalnih delova električnih postrojenja koji ne pripadaju strujnom kolu, radi zaštite ljudi od previsokog napona dodira i napona koraka;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-5",
+       "tekst": "5) radno (pogonsko) uzemljenje je uzemljenje metalnih delova koji pripadaju strujnom kolu električnog postrojenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-6",
+       "tekst": "6) združeno uzemljenje, u smislu ovog pravilnika, je uzemljenje koje se postiže spajanjem radnog i zaštitnog uzemljenja u trafostanici, ili kada se isto uzemljenje koristi kao radno i kao zaštitno;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-7",
+       "tekst": "7) uzemljivači su metalni delovi koji se nalaze u zemlji i ostvaruju električnu provodnu vezu uzemljenih delova postrojenja sa zemljom, kao i neizolovani provodnici koji služe za spajanje postrojenja sa zemljom na delu u kome su položeni u zemlji;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-8",
+       "tekst": "8) otpornost rasprostiranja uzemljivača je otpornost zemlje između uzemljivača i referentne zemlje; pod referentnom zemljom podrazumeva se područje zemljišta, a naročito njegova površina, koje je od pripadajućeg uzemljivača udaljeno toliko da se između ma kojih tačaka tog područja ne pojavljuju značajnije potencijalne razlike;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-9",
+       "tekst": "9) otpornost uzemljenja je zbir otpornosti rasprostiranja uzemljivača i otpornosti zemljovoda;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-10",
+       "tekst": "10) temeljni uzemljivač (uzemljivač u temelju) je uzemljivač od pocinkovane čelične trake ili okruglog gvožđa koji se ugrađuje u sloj betona u temelju objekta (zgrade); armiranobetonska konstrukcija objekta (zgrade) može i sama da se koristi kao temeljni uzemljivač pod uslovom da su elementi ove konstrukcije međusobno galvanski povezani (npr. zavarivanjem);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-11",
+       "tekst": "11) oblikovanje potencijala je postupak pri rasporedu uzemljivača kojim se utiče na raspodelu potencijala, da bi se smanjio napon dodira i napon koraka;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-12",
+       "tekst": "12) napon uzemljenja je napon koji pri struji zemljospoja nastaje između uzemljenja i referentne zemlje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-13",
+       "tekst": "13) napon dodira je deo napona uzemljenja koji čovek može premostiti dodirom;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-14",
+       "tekst": "14) napon koraka je deo napona uzemljenja koji čovek može premostiti korakom dužine 1 m;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-15",
+       "tekst": "15) napon prema zemlji je pri uzemljenoj nultoj tački napon između faznog provodnika i uzemljene nulte tačke (neutralnog provodnika);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-16",
+       "tekst": "16) napon greške je napon koji se pri kvaru pojavljuje između provodnih delova koji normalno nisu nad naponom, ili između tih metalnih delova i referentne zemlje (koja ima potencijal približno jednak nuli);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-17",
+       "tekst": "17) naponski levak je prostorna raspodela potencijala oko uzemljivača prikazana dijagramom;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-18",
+       "tekst": "18) struja greške je struja koja protiče kroz oštećenu izolaciju;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-19",
+       "tekst": "19) struja zemljospoja je struja koja teče u zemlju na mestu zemljospoja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-20",
+       "tekst": "20) kapacitivna struja zemljospoja je struja koja nastaje pri zemljospoju u elektroenergetskoj mreži koja nije uzemljena;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-21",
+       "tekst": "21) struja dozemnog kratkog spoja je struja zemljospoja u mrežama sa direktnim uzemljenjem ili uzemljenjem preko dopunske otpornosti za ograničenje struje zemljospoja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-22",
+       "tekst": "22) dozemni kratak spoj je zemljospoj u elektroenergetskoj mreži uzemljenoj direktno ili preko dopunske otpornosti za ograničenje struje zemljospoja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-23",
+       "tekst": "23) izjednačavanje potencijala je mera koja se postiže galvanskim povezivanjem vodovodnih i drugih instalacija (grejanje, instalacije za gas, metalna kanalizacija, lift, gromobranska instalacija, itd.) sa uzemljenjem objekta (zgrade);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-24",
+       "tekst": "24) zaštitno izolovanje je dopunsko izolovanje metalnih delova pogonskog uređaja koji ne pripadaju pogonskom strujnom kolu, a mogu se dodirnuti;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-25",
+       "tekst": "25) zaštita pomoću uzemljenja je neposredno uzemljenje provodnih delova koji normalno nisu pod naponom, radi zaštite od previsokog napona dodira;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-26",
+       "tekst": "26) nulovanje je zaštita od previsokog napona dodira koja se postiže povezivanjem provodnih delova koji mogu usled kvara doći pod napon sa nultim provodnikom;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-27",
+       "tekst": "27) zaštita pomoću naponske zaštitne sklopke (ZN sklopka) je zaštitna mera pri kojoj sklopka neposredno ili posredno isključuje sve provodnike električnog uređaja čiji su provodni delovi, koji ne pripadaju strujnom kolu, došli pod previsoki napon dodira;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-28",
+       "tekst": "28) zaštita pomoću strujne zaštitne sklopke (ZS sklopka) je zaštitna mera pri kojoj zaštitna sklopka isključuje sve provodnike električnog uređaja na način opisan u tački 27 ovog člana, kad se pojavi struja greške koja odgovara struji isključenja te sklopke;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-29",
+       "tekst": "29) neutralni provodnik je provodnik niskonaponske mreže koji je u trofaznom sistemu priključen na neutralnu tačku transformatora snage;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-30",
+       "tekst": "30) nulti provodnik je direktno uzemljen neutralni provodnik u mrežama u kojima se, kao zaštitni sistem protiv opasnog napona dodira, primenjuje nulovanje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-31",
+       "tekst": "31) niskonaponski vod je vod čiji nazivni napon ne prelazi 1000 V;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-32",
+       "tekst": "32) visokonaponski vod je vod čiji je nazivni napon veći od 1000 V;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-33",
+       "tekst": "33) nadzemni vod je skup svih delova koji služi za nadzemno vođenje provodnika koji prenose i razvode električnu energiju, kojim su obuhvaćeni: provodnici (goli ili izolovani) stubovi, izolatori, konzole, zaštitna užad, uzemljivači, zemljovodi i temelji;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-34",
+       "tekst": "34) mešoviti vod u smislu ovog provodnika je vod u kome se na istim stubovima nalaze visokonaponski i niskonaponski vod;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-35",
+       "tekst": "35) samonosivi kablovski vod je nadzemni vod čiji su provodnici izolovani sintetičkim materijalom i složeni u obliku snopa;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-36",
+       "tekst": "36) električne pogonske prostorije su prostorije u zgradama ili otvoreni prostori određeni prvenstveno za smeštaj i pogon postrojenja u kojima je dozvoljen pristup samo licima koja održavaju takva postrojenja ili njima rukuju; ostalim licima pristup u takve prostorije može biti dozvoljen samo pod stručnim nadzorom;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1/t-37",
+       "tekst": "37) zatvorene električne pogonske prostorije su prostorije u zgradama ili otvoreni prostori, određeni isključivo za smeštaj i pogon električnih postrojenja, koji su u toku pogona tih postrojenja zaključani i u njima je povremeno pristup dozvoljen samo za to ovlašćenim licima."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "1. Zaštita od previsokog napona dodira",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Previsok (opasan) napon dodira je napon dodira koji je veći od dozvoljenog napona dodira (Udoz ), čije su vrednosti date u članu 5 ovog pravilnika.*",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "1. Zaštita od previsokog napona dodira",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Dozvoljeni napon (Udoz ) dodira, u zavisnosti od vremena (t) trajanja zemljospoja (kvara), računaju se prema sledećim izrazima:*",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-5/st-1"
+    },
+    {
+     "tekst": "Udoz = 1000 V za t ≤ 0,075 s*",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-5/st-2"
+    },
+    {
+     "tekst": "75",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-5/st-3"
+    },
+    {
+     "tekst": "Udoz = --------- V za 0,075 s ≤t ≤ 1,153 s*",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-5/st-4"
+    },
+    {
+     "tekst": "t",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-5/st-5"
+    },
+    {
+     "tekst": "Udoz = 65 V za t > 1,153 s*",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-5/st-6"
+    },
+    {
+     "tekst": "Vreme trajanja zemljospoja t u sekundama određuje se za uslove normalnog delovanja zaštitnih uređaja i prekidača. U slučaju uzastopnog uspostavljanja struje zemljospoja (na primer: zbog automatskog ponovnog uključenja), vreme t se dobija kao zbir pojedinačnih vremena trajanja zemljospojeva ako pauze između ponovnih uspostavljanja struja nisu duže od 0,5 s. Ako su te pauze duže od 0,5 s, uzima se vreme trajanja t jednog zemljospoja.*",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-5/st-7"
+    },
+    {
+     "tekst": "*Službeni list SFRJ, broj 37/1995",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-5/st-8"
+    },
+    {
+     "tekst": "Ilan 6",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-5/st-9"
+    },
+    {
+     "tekst": "Uslovi za dimenzionisanje uzemljenja transformatorske stanice prema naponima dodira određeni su vrstom uzemljenja neutralne tačke mreže i vrstom primenjene zemljospojne zaštite.*",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-5/st-10"
+    },
+    {
+     "tekst": "Pri zemljospoju u transformatorskoj stanici naponi dodira koji se javljaju unutar i izvan transformatorske stanice, u niskonaponskoj mreži i instalacijama potrošača (na primer: iznošenjem potencijala preko neutralnog provodnika niskonaponske mreže), ne smeju da budu veći od dozvoljenih napona dodira.*",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-5/st-11"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-5"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "1. Zaštita od previsokog napona dodira",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radi sprečavanja nastanka i održavanja previsokog napona dodira, pri izgradnji i rekonstrukciji trafostanica i niskonaponskih mreža moraju se upotrebljavati samo naprave, uređaji, vodovi i ostali elementi koji su izrađeni u skladu sa važećim propisima.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-7/st-1"
+    },
+    {
+     "tekst": "Električne instalacije u objektima (zgradama), koje se priključuju na niskonaponsku mrežu moraju takođe biti izvedene u skladu s važećim propisima, i zajedno sa trošilima moraju se pravilno i redovno održavati.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "1. Zaštita od previsokog napona dodira",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radi sprečavanja pojave previsokih napona dodira u instalacijama objekata (zgrada), usled unošenja opasnih potencijala, potrebno je u objektima (zgradama) sprovesti mere izjednačavanja potencijala.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-8/st-1"
+    },
+    {
+     "tekst": "Efikasnost mera izjednačavanja potencijala proverava se merenjem. Izjednačavanje potencijala je uspešno sprovedeno ako se merenjem otpornosti između zaštitnog kontakta električne instalacije i metalnih delova drugih instalacija dobije vrednost manja od 2 Ω u ma kojoj prostoriji objekta (zgrade). Za veće objekte (zgrade) dovoljno je izvršiti merenja u prostorijama koje su najudaljenije od mesta gde je izvršeno galvansko povezivanje, na primer merenjem na poslednjem spratu objekta (zgrade). Pri merenju otpornosti U/1 metodom, napon merenja ne sme da pređe 65 V, pri čemu struja merenja treba da bude veća od 5 A.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-8/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "1. Zaštita od previsokog napona dodira",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kao zaštitne mere od previsokog napona dodira u niskonaponskoj mreži primenjuju se:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-9/st-1"
+    },
+    {
+     "tekst": "- nulovanje,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-9/st-2"
+    },
+    {
+     "tekst": "- zaštitno uzemljenje,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-9/st-3"
+    },
+    {
+     "tekst": "- zaštitno izolovanje,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-9/st-4"
+    },
+    {
+     "tekst": "- zaštitne strujne sklopke ili",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-9/st-5"
+    },
+    {
+     "tekst": "- zaštitne naponske sklopke.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-9/st-6"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "2. Opšti uslovi za nulovanje u niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nulovanje se postiže povezivanjem provodnih delova štićenog uređaja, koji normalno nisu pod naponom, a usled neke greške ili kvarova mogu doći pod napon, sa nultim provodnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "2. Opšti uslovi za nulovanje u niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Osnovni uslov za nulovanje je da struja greške (Ik ) koja nastaje pri potpunom kratkom spoju faznog provodnika sa nultim provodnikom ili sa delom naprave, odnosno instalacije, koja je nulovanjem zaštićena, bude veća ili bar jednaka struji isključenja (Ii ) pripadajućeg instalacionog osigurača, automatskog osigurača, odnosno zaštitnog prekidača:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Ik ³ Ii",
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "2. Opšti uslovi za nulovanje u niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pri određivanju struje greške (Ik ) uzima se impendansa cele petlje kratkog spoja zajedno sa prelaznim otpornostima. Impendansa petlje treba da zadovolji uslove:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-12/st-1"
+    },
+    {
+     "tekst": "Uf Uf",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-12/st-2"
+    },
+    {
+     "tekst": "Zk ≤ ---------- = ------------",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-12/st-3"
+    },
+    {
+     "tekst": "Ii KIa",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-12/st-4"
+    },
+    {
+     "tekst": "gde je:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-12/st-5"
+    },
+    {
+     "tekst": "Zk = impendansa (Ω )",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-12/st-6"
+    },
+    {
+     "tekst": "Uf = napon faznog provodnika prema zemlji (V)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-12/st-7"
+    },
+    {
+     "tekst": "Ii = kIn - struja isključenja (A)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-12/st-8"
+    },
+    {
+     "tekst": "In = nominalna struja osigurača (topljivog ili automatskog) ili podešena struja okidača automatskog prekidača (A).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-12/st-9"
+    },
+    {
+     "tekst": "Struja isključenja (Ii ) zaštitnog uređaja treba da obezbedi dovoljno brzo isključenje kvara.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-12/st-10"
+    },
+    {
+     "tekst": "Faktor (k) odnosi se na spoljne vodove (vazdušne i kablovske), uključujući kućni priključak i instalacione osigurače glavnih razvodnih vodova u glavnom razvodnom ormanu, i ima vrednosti:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-12/st-11"
+    },
+    {
+     "tekst": "- k ≥ 1,25 za automatske prekidače sa elektromagnetnim okidačima,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-12/st-12"
+    },
+    {
+     "tekst": "- k ≥ 2,5 za osigurače (topljive ili automatske).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-12/st-13"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "2. Opšti uslovi za nulovanje u niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Granična dužina niskonaponskog voda do koje je zaštita nulovanjem efikasna može da se orijentaciono proceni iz uslova:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-1"
+    },
+    {
+     "tekst": "Uf",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-2"
+    },
+    {
+     "tekst": "L ≤ --------------------------------- • 102",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-3"
+    },
+    {
+     "tekst": "A A",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-4"
+    },
+    {
+     "tekst": "kIo (------- + --------)2 + B",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-5"
+    },
+    {
+     "tekst": "Sf So",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-6"
+    },
+    {
+     "tekst": "gde je:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-7"
+    },
+    {
+     "tekst": "L = granična dužina voda (m)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-8"
+    },
+    {
+     "tekst": "Uf = napon faznog provodnika prema zemlji (V)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-9"
+    },
+    {
+     "tekst": "Ii = kIo = struja isključena u smislu člana 12 (A)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-10"
+    },
+    {
+     "tekst": "Sf i So = preseci faznog, odnosno nultog provodnika (mm2)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-11"
+    },
+    {
+     "tekst": "A i B = parametri koji imaju vrednosti prema tabeli br. 1.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-12"
+    },
+    {
+     "tekst": "Tabela br. 1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-13"
+    },
+    {
+     "tekst": "Kablovski vod",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-14"
+    },
+    {
+     "tekst": "Nadzemni vod",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-15"
+    },
+    {
+     "tekst": "Bakarni provodnici",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-16"
+    },
+    {
+     "tekst": "(Cu)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-17"
+    },
+    {
+     "tekst": "Aluminijumski provodnici",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-18"
+    },
+    {
+     "tekst": "(Al)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-19"
+    },
+    {
+     "tekst": "Bakarni provodnici",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-20"
+    },
+    {
+     "tekst": "(Cu)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-21"
+    },
+    {
+     "tekst": "Aluminijumski provodnici",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-22"
+    },
+    {
+     "tekst": "(Al)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-23"
+    },
+    {
+     "tekst": "Sf ≤ 35 mm2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-24"
+    },
+    {
+     "tekst": "Sf > 35 mm2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-25"
+    },
+    {
+     "tekst": "Sf ≤ 35 mm2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-26"
+    },
+    {
+     "tekst": "Sf > 35 mm2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-27"
+    },
+    {
+     "tekst": "A 19",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-28"
+    },
+    {
+     "tekst": "32",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-29"
+    },
+    {
+     "tekst": "19",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-30"
+    },
+    {
+     "tekst": "19",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-31"
+    },
+    {
+     "tekst": "32",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-32"
+    },
+    {
+     "tekst": "32",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-33"
+    },
+    {
+     "tekst": "B 0,01",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-34"
+    },
+    {
+     "tekst": "0,01",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-35"
+    },
+    {
+     "tekst": "0,45",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-36"
+    },
+    {
+     "tekst": "0,34",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13/st-37"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "0,34",
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "2. Opšti uslovi za nulovanje u niskonaponskoj mreži",
+   "pododeljak": "0,45",
+   "stavovi": [
+    {
+     "tekst": "Proveru osnovnog uslova za primenu nulovanja treba izvršiti merenjem impendanse petlje (Zk ) na mestu priključenja nulovanih objekata, bez obzira na veličinu procenjene granične dužine (L) niskonaponskog voda proračunate prema uslovu iz člana 13 ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-14/st-1"
+    },
+    {
+     "tekst": "Ova provera vrši se na objektima koji su najviše udaljeni od trafostanice.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-14/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "2. Opšti uslovi za nulovanje u niskonaponskoj mreži",
+   "pododeljak": "0,45",
+   "stavovi": [
+    {
+     "tekst": "Nulti provodnik niskonaponske mreže treba obavezno uzemljiti kod napojne trafostanice i na više mesta u niskonaponskoj mreži.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-15/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "2. Opšti uslovi za nulovanje u niskonaponskoj mreži",
+   "pododeljak": "0,45",
+   "stavovi": [
+    {
+     "tekst": "Svaki novi objekat (zgrada) treba, po pravilu, da ima temeljni uzemljivač sa kojim se povezuje nulti provodnik niskonaponske mreže, čime se dobija mala ukupna otpornost uzemljenja i pri nepovoljnim električnim karakteristikama tla.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-16/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "2. Opšti uslovi za nulovanje u niskonaponskoj mreži",
+   "pododeljak": "0,45",
+   "stavovi": [
+    {
+     "tekst": "Dozvoljeno je povezivanje nultih provodnika susednih niskonaponskih izvoda iste trafostanice, kao i povezivanje nultih provodnika niskonaponskih mreža susednih trafostanica, pod uslovom da su preseci nultih provodnika jednaki, ili da imaju vrednosti dva susedna standardna preseka.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-17/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "2. Opšti uslovi za nulovanje u niskonaponskoj mreži",
+   "pododeljak": "0,45",
+   "stavovi": [
+    {
+     "tekst": "Izbor minimalnog preseka nultog provodnika niskonaponskog voda u odnosu na presek faznog provodnika vrši se u skladu s važećim propisima o izvođenju elektroenergetskih instalacija u zgradama.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-18/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "2. Opšti uslovi za nulovanje u niskonaponskoj mreži",
+   "pododeljak": "0,45",
+   "stavovi": [],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "2. Opšti uslovi za nulovanje u niskonaponskoj mreži",
+   "pododeljak": "0,45",
+   "stavovi": [
+    {
+     "tekst": "U napojnoj trafostanici i u glavnim razvodnim ormanima potrošača treba staviti vidno upozorenje da je kao zaštitna mera primenjeno nulovanje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-20/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "3. Posebni uslovi za nulovanje u kablovskoj niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nulti provodnik kablovske niskonaponske mreže vezuje se za združeno uzemljenje trafostanice, odnosno za radno uzemljenje, ako ono mora da bude odvojeno od zaštitnog uzemljenja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-21/st-1"
+    },
+    {
+     "tekst": "Za nulti provodnik vezuju se i svi uzemljivači objekata (zgrada) nulovane niskonaponske mreže. Raspored ovih uzemljivača u odnosu na uzemljivač trafostanice, kao i vrednost njihovih otpornosti rasprostiranja nisu strogo ograničeni. Izuzetak su samo objekti (zgrade) koji se nalaze na kraju nekog voda sa jednostranim napajanjem nultog provodnika, a koji nemaju izvedene temeljne uzemljivače i sprovedene mere izjednačavanja potencijala, i čija otpornost uzemljenja pojedinačno ne sme biti veća od 10 Ω .",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-21/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "3. Posebni uslovi za nulovanje u kablovskoj niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U kablovskoj niskonaponskoj mreži nuluju se:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-22/st-1"
+    },
+    {
+     "tekst": "- metalni kablovski razvodni ormani van zgrade ili u zgradi i priključne kutije,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-22/st-2"
+    },
+    {
+     "tekst": "- metalni i armiranobetonski stubovi javnog osvetljenja i saobraćajne signalizacije,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-22/st-3"
+    },
+    {
+     "tekst": "- metalni plaštovi i armature kablova i metalne kablovske glave.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-22/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "3. Posebni uslovi za nulovanje u kablovskoj niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nadzemna niskonaponska mreža izvedena sa samonosivim kablovima treba da zadovolji iste uslove za nulovanje kao i podzemna kablovska mreža.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-23/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "4. Posebni uslovi za nulovanje u nadzemnoj niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nulti provodnik nadzemne niskonaponske mreže uzemljuje se kod trafostanice i na svakom radijalnom ogranku dužem od 200 m. Pri tome ukupna otpornost uzemljenja nultog provodnika niskonaponske mreže, merena u trafostanici bez odvajanja uzemljenja trafostanice, ne sme biti veća od 5 Ω .",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-24/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "4. Posebni uslovi za nulovanje u nadzemnoj niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uzemljenje svakog radijalnog ogranka mreže dužeg od 200 m izvodi se pomoću jednog uzemljivača na kraju ogranka, ili sa više uzemljivača raspoređenih na dužini od najviše 200 m, gledano od kraja ogranka. Pri tome ukupna otpornost uzemljenja ovih uzemljivača ne sme biti veća od 10 Ω .",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-25/st-1"
+    },
+    {
+     "tekst": "Izuzetno, otpornost uzemljenja iz stava 1 ovog člana može biti i veća od 10 Ω ako se na krajevima radijalnih ogranaka nalaze objekti (zgrade) u kojima su izvedeni temeljni uzemljivači i ako je sprovedena mera izjednačavanja potencijala.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-25/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "4. Posebni uslovi za nulovanje u nadzemnoj niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako u jednom delu niskonaponske mreže nisu ispunjeni uslovi za nulovanje, tada se u ovoj mreži može primeniti nulovanje ako su u objektima na pomenutom delu mreže primenjene zaštitne strujne ili zaštitne naponske sklopke.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-26/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "4. Posebni uslovi za nulovanje u nadzemnoj niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Raspored provodnika na glavi stuba treba da je takav da nulti provodnik bude u istoj ravni ili ispod faznih provodnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-27/st-1"
+    },
+    {
+     "tekst": "Isti raspored provodnika i isti položaj neutralnog provodnika na glavi stuba treba da bude i kod nenulovanih niskonaponskih mreža.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-27/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "4. Posebni uslovi za nulovanje u nadzemnoj niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Gde god je to moguće, provodnici opšte potrošnje i javnog osvetljenja vode se na istim stubovima pri čemu se upotrebljava zajednički nulti provodnik.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-28/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "4. Posebni uslovi za nulovanje u nadzemnoj niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Metalni stubovi niskonaponske mreže, priključne kutije i kablovske glave na kablovskim priključcima na nadzemnu mrežu, ne nuluju se, niti se primenjuju druge zaštitne mere. Isto važi i u slučaju da se u niskonaponskoj mreži i instalacijama potrošača primenjuje zaštitno uzemljenje pomoću pojedinačnih uzemljivača.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-29/st-1"
+    },
+    {
+     "tekst": "Izuzetno, ako se elementi niskonaponske mreže navedeni u stavu 1 ovog člana nalaze na površinama kao što su kupališta, igrališta, školska dvorišta, kampovi, i sl. primenjuje se jedna od sledećih zaštitnih mera:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-29/st-2"
+    },
+    {
+     "tekst": "- zaštitno izolovanje (korišćenjem kablovskih priključnih kutija, kablovskih glava i sl. sa sintetičkom izolacijom),",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-29/st-3"
+    },
+    {
+     "tekst": "- izolovanje stajališta širine najmanje 1,25 m (asfaltiranjem ili posipanjem krupnim slabo provodnim šljunkom),",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-29/st-4"
+    },
+    {
+     "tekst": "- oblikovanje potencijala (polaganjem uzemljivača na razdaljini od 1 m i na dubini od 0,5 m),",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-29/st-5"
+    },
+    {
+     "tekst": "- vezivanje za neki bliski zajednički uzemljivač,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-29/st-6"
+    },
+    {
+     "tekst": "- zaštita pomoću strujnih zaštitnih sklopki na delu niskonaponskog voda u kome se nalaze ovi elementi.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-29/st-7"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "4. Posebni uslovi za nulovanje u nadzemnoj niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako se na istim stubovima nalaze provodnici visokog i niskog napona, zaštitne mere od previsokog napona dodira i koraka primenjuju se u skladu s važećim propisima o tehničkim normativima za izgradnju nadzemnih elektroenergetskih vodova tretirajući stubove kao delove visokonaponskog voda, bez obzira da li je u niskonaponskoj mreži primenjeno nulovanje ili neka druga zaštitna mera.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-30/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "5. Primena zaštitnog uzemljenja u niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zaštitno uzemljenje se izvodi spajanjem svih provodnih delova objekata, koje treba zaštiti od previsokog napona dodira, sa zaštitnim uzemljivačem, odnosno uzemljivačima.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-31/st-1"
+    },
+    {
+     "tekst": "U napojnoj trafostanici mora se uzemljiti neutralni provodnik niskonaponske mreže.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-31/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "5. Primena zaštitnog uzemljenja u niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zaštitno uzemljenje se izvodi kao:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-32/st-1"
+    },
+    {
+     "tekst": "- uzemljenje pomoću zajedničkog uzemljivača,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-32/st-2"
+    },
+    {
+     "tekst": "- uzemljenje pomoću pojedinačnih uzemljivača.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-32/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "5. Primena zaštitnog uzemljenja u niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uzemljivanje pomoću zajedničkog uzemljivača ostvaruje se direktnom vezom zaštitnog uzemljivača objekta i radnog uzemljenja trafostanice namenski izvedenim spojem.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-33/st-1"
+    },
+    {
+     "tekst": "Kao zajednički uzemljivač upotrebljava se:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-33/st-2"
+    },
+    {
+     "tekst": "- metalni cevovod (vodovod),",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-33/st-3"
+    },
+    {
+     "tekst": "- posebno položen uzemljivač,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-33/st-4"
+    },
+    {
+     "tekst": "- metalni plašt kabla.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-33/st-5"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "5. Primena zaštitnog uzemljenja u niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju primene zaštitnog uzemljenja pomoću zajedničkog uzemljivača, zaštita treba da obezbedi brzo isključenje struje dozemnih kvarova u zaštićenom objektu.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-34/st-1"
+    },
+    {
+     "tekst": "Osnovni uslov za primenu ove zaštitne mere je da struja greške (Ik ) bude veća ili jednaka struji isključenja (Ii ) pripadajućeg instalacionog osigurača, automatskog osigurača odnosno zaštitne sklopke:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-34/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": "Ik ³ Ii",
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "5. Primena zaštitnog uzemljenja u niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako se objekti niskonaponske mreže štite zapštitnim uzemljenjem pomoću pojedinačnih uzemljivača treba da budu ispunjeni sledeći uslovi:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-35/st-1"
+    },
+    {
+     "tekst": "65",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-35/st-2"
+    },
+    {
+     "tekst": "Ru ≤ --------",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-35/st-3"
+    },
+    {
+     "tekst": "Ii",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-35/st-4"
+    },
+    {
+     "tekst": "65",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-35/st-5"
+    },
+    {
+     "tekst": "Ro ≤ ------------",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-35/st-6"
+    },
+    {
+     "tekst": "Ii max",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-35/st-7"
+    },
+    {
+     "tekst": "gde je: Ru - otpornost zaštitnog uzemljenja pojedinačnog uzemljivača (Ω ),",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-35/st-8"
+    },
+    {
+     "tekst": "Ii - k • Ik - struja isključenja (A), u smislu člana 12 ovog pravilnika,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-35/st-9"
+    },
+    {
+     "tekst": "Ro - ukupna otpornost radnog (pogonskog) uzemljenja (Ω ),",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-35/st-10"
+    },
+    {
+     "tekst": "Ii = - najveća od struja isključenja štićenih objekata u niskonaponskoj mreži (A).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-35/st-11"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "5. Primena zaštitnog uzemljenja u niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kablovski razvodni ormani, kablovske priključne kutije, stubovi javnog osvetljenja i saobraćajne signalizacije, ne mogu se uspešno zaštititi zaštitnim uzemljenjem pomoću pojedinačnih uzemljivača. Zato se za ove elemente niskonaponske mreže primenjuje jedna od zaštitnih mera predviđenih odredbama člana 29 stav 2 ovog pravilnika, bez obzira na mesto ugradnje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-36/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-36"
+  },
+  {
+   "broj": "37",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "6. Primena ostalih zaštitnih mera u niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zaštitno izolovanje elemenata niskonaponske mreže, kao i korišćenje strujnih zaštitnih i naponskih zaštitnih sklopki, vrši se prema važećim propisima za izvođenje elektroenergetskih instalacija u zgradama.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-37/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-37"
+  },
+  {
+   "broj": "38",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "7. Uslovi primene nulovanja i zaštitnog uzemljenja u istoj niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U istoj niskonaponskoj mreži dozvoljen je rad objekata štićenih nulovanjem i objekata štićenih zaštitnim uzemljenjem, pod uslovom da se pri dozemnom spoju u bilo kojem objektu štićenom zaštitnim uzemljenjem na nultom provodniku niskonaponske mreže ne pojavi napon veći od 65 V, a ako se pojavi da će se održati samo najkraće vreme, tj. do isključenja strujnog kola delovanjem osigurača (topljivog ili automatskog) ili zaštitnog prekidača.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-38/st-1"
+    },
+    {
+     "tekst": "Uslovi iz stava 1 ovog člana važe za niskonaponske mreže nazivnog napona 3 X 360/220 V.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-38/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-38"
+  },
+  {
+   "broj": "39",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "7. Uslovi primene nulovanja i zaštitnog uzemljenja u istoj niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U istoj niskonaponskoj mreži dozvoljen je rad objekata štićenih nulovanjem i objekata štićenih zaštitnim uzemljenjem pomoću zajedničkog uzemljivača.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-39/st-1"
+    },
+    {
+     "tekst": "Ako su u jednom transformatorskom rejonu niskonaponske mreže objekti štićeni nulovanjem, a u susednom transformatorskom rejonu objekti štićeni zaštitnim uzemljenjem pomoću zajedničkog uzemljivača, nulti i neutralni provodnik ova dva transformatorska rejona se mogu međusobno povezati, ukoliko su njihovi preseci jednaki ili imaju vrednosti dva susedna standardna preseka.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-39/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-39"
+  },
+  {
+   "broj": "40",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "7. Uslovi primene nulovanja i zaštitnog uzemljenja u istoj niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U istoj niskonaponskoj mreži dozvoljen je rad objekata štićenih nulovanjem i objekata štićenih uzemljenjem pomoću pojedinačnih uzemljivača ako je ispunjen uslov:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-40/st-1"
+    },
+    {
+     "tekst": "Rumin",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-40/st-2"
+    },
+    {
+     "tekst": "Ro ≤------------ = 0,4 Rumin",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-40/st-3"
+    },
+    {
+     "tekst": "2,5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-40/st-4"
+    },
+    {
+     "tekst": "gde je: Ro = ukupna otpornost uzemljenja nultog provodnika celokupne niskonaponske mreže, zajedno sa uzemljivačima transformatorskih stanica i svim ostalim uzemljivačima koji se vezuju na nulti provodnik;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-40/st-5"
+    },
+    {
+     "tekst": "Rumin = najmanja od svih otpornosti uzemljenja objekata štićenih pomoću pojedinačnih uzemljivača.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-40/st-6"
+    },
+    {
+     "tekst": "Ako su u jednom transformatorskom rejonu niskonaponske mreže objekti štićeni nulovanjem, a u susednom transformatorskom rejonu objekti štićeni zaštitnim uzemljenjem pomoću pojedinačnih uzemljivača, nulti i neutralni provodnik ova dva rejona se mogu međusobno povezati, ako je ispunjen uslov iz stava 1 ovog člana. Ovaj uslov mora biti ispunjen pre povezivanja nultog i neutralnog provodnika na granici transformatorskih rejona, pri čemu preseci nultog i neutralnog provodnika treba da budu jednaki ili da imaju vrednosti dva susedna standardna preseka.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-40/st-7"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-40"
+  },
+  {
+   "broj": "41",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "7. Uslovi primene nulovanja i zaštitnog uzemljenja u istoj niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako ukupna otpornost uzemljenja nultog provodnika iznosi Ro ≤ 0,20 Ω , u istoj niskonaponskoj mreži dozvoljen je rad objekata štićenih nulovanjem i objekata štićenih zaštitnim uzemljenjem pomoću pojedinačnih uzemljivača bez provere veličine otpornosti uzemljenja pojedinačnih uzemljivača.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-41/st-1"
+    },
+    {
+     "tekst": "Ako su u jednom transformatorskom rejonu niskonaponske mreže objekti štićeni nulovanjem, a ukupna otpornost uzemljenja nultog provodnika iznosi Ro ≤ 0,20 Ω , ovaj nulti provodnik može se vezati za neutralne (nulte) provodnike susednih transformatorskih rejona nezavisno od toga kakav je sistem zaštite u njima primenjen, ako su preseci nultih (neutralnih) provodnika jednaki ili imaju vrednost dva susedna standardna preseka.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-41/st-2"
+    },
+    {
+     "tekst": "Uslov Ro ≤ 0,20 Ω mora biti ispunjen pre povezivanja nultog provodnika sa neutralnim (nultim) provodnicima susednih transformatorskih rejona.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-41/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-41"
+  },
+  {
+   "broj": "42",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "7. Uslovi primene nulovanja i zaštitnog uzemljenja u istoj niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako su u jednoj niskonaponskoj mreži objekti štićeni zaštitnim uzemljenjem pomoću pojedinačnih uzemljivača, onda se na istu mrežu mogu pojedinačno priključiti objekti u kojima je zaštita izvedena nulovanjem, ako svaki nulovani objekat ispunjava sledeće uslove:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-42/st-1"
+    },
+    {
+     "tekst": "- da je instalacija u svakom nulovanom objektu izvedena sa posebnim zaštitnim provodnikom,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-42/st-2"
+    },
+    {
+     "tekst": "- da svaki nulovani objekat ima temeljni uzemljivač na koji se vezuje nulti provodnik, i da je sprovedena mera izjednačavanja potencijala.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-42/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-42"
+  },
+  {
+   "broj": "43",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "7. Uslovi primene nulovanja i zaštitnog uzemljenja u istoj niskonaponskoj mreži",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako nije ispunjen ni jedan od uslova navedenih u čl. 40, 41 i 42 ovog pravilnika, tada se u niskonaponskoj mreži i instalacijama potrošača u kojima je sprovedeno nulovanje, zabranjuje upotreba zaštitnog uzemljenja pomoću pojedinačnih uzemljivača bez spoja nultog provodnika sa tim zaštitnim uzemljenjem.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-43/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-43"
+  },
+  {
+   "broj": "44",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "8. Primena zaštitnih mera u trafostanicama",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izbor uzemljenja i uzemljivača, kao i njihovo dimenzionisanje, vrši se zavisno od parametara visokonaponske i niskonaponske mreže, vodeći računa o termičkoj stabilnosti uzemljivača i o zaštiti od previsokih napona dodira u trafostanicama, niskonaponskoj mreži i instalacijama potrošača.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-44/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-44"
+  },
+  {
+   "broj": "45",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "8. Primena zaštitnih mera u trafostanicama",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uzemljivači trafostanica treba termički da podnesu struje različitih kratkih spojeva u visokonaponskoj i niskonaponskoj mreži, zavisno od vrste uzemljenja neutralne tačke visokonaponske mreže, i zavisno od načina izvođenja uzemljenja trafostanica.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-45/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-45"
+  },
+  {
+   "broj": "46",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "8. Primena zaštitnih mera u trafostanicama",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Računska provera i dimenzionisanje uzemljivača prema termičkim naprezanjima vrši se za slučaj pojave dvostrukog zemljospoja (koji je moguć jedino u visokonaponskoj mreži čija je neutralna tačka izolovana ili je primenjena kompenzacija struje zemljospoja), u sledećim slučajevima:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-46/st-1"
+    },
+    {
+     "tekst": "- ako vreme trajanja jednostrukog zemljospoja nije ograničeno na najviše 2 h,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-46/st-2"
+    },
+    {
+     "tekst": "- ako se svaki dvostruki zemljospoj ne isključuje delovanjem zaštite bez vremenskog odlaganja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-46/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-46"
+  },
+  {
+   "broj": "47",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "8. Primena zaštitnih mera u trafostanicama",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Proračun uzemljivača trafostanice prema termičkom naprezanju u slučajevima navedenim u članu 46 ovog pravilnika vrši se prema veličini dela struje dvostrukog zemljospoja koji prolazi kroz uzemljivač trafostanice i zemlju. Ovaj deo struje se dobija množenjem ukupne struje dvostrukog zemljospoja sa redukcionim faktorom, kojim se obuhvata uticaj metalnih plaštova visokonaponskih kablova i ostalih metalnih delova koji se vezuju na uzemljenje trafostanice, na raspodelu struje kvara u trafostanici.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-47/st-1"
+    },
+    {
+     "tekst": "Za nadzemne visokonaponske vodove bez zaštitnog užeta redukcioni faktor iznosi r = 1. Za kablovske vodove i nadzemne vodove za zaštitnim užetom je r < 1. Tačna vrednost redukcionog faktora određuje se merenjem. Za proračun redukcionog faktora kablova mogu se uzeti i podaci proizvođača kablova, kao i rezultati merenja izvršenih u sličnim uslovima.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-47/st-2"
+    },
+    {
+     "tekst": "Kao ukupna struja dvostrukog zemljospoja, u smislu ovog pravilnika, uzima se vrednost struje koja je jednaka 80% od struje tropolnog kratkog spoja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-47/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-47"
+  },
+  {
+   "broj": "48",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "8. Primena zaštitnih mera u trafostanicama",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U trafostanici se, po pravilu, izvodi združeno uzemljenje. Izuzetno, radno i zaštitno uzemljenje izvode se kao posebna uzemljenja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-48/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-48"
+  },
+  {
+   "broj": "49",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "8. Primena zaštitnih mera u trafostanicama",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako su ispunjeni uslovi za korišćenje združenog uzemljenja onda se, po pravilu, u trafostanici izvodi samo zaštitno uzemljenje i na njega priključuje neutralni (nulti) provodnik.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-49/st-1"
+    },
+    {
+     "tekst": "Izuzetno, u trafostanicama sa nadzemnim vodovima visokog i niskog napona (na primer: trafostanice u obliku \"kule\" ili na stubu), radno i zaštitno uzemljenje izvode se posebno i naknadno međusobno povežu, ako postoje uslovi za korišćenje združenog uzemljenja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-49/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-49"
+  },
+  {
+   "broj": "50",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "8. Primena zaštitnih mera u trafostanicama",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zaštitno uzemljenje trafostanice sastoji se od uzemljivača zaštitnog uzemljenja na koji se vezuju:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-50/st-1"
+    },
+    {
+     "tekst": "- svi metalni delovi visokonaponskih i niskonaponskih naprava i kućišta transformatora snage,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-50/st-2"
+    },
+    {
+     "tekst": "- metalni plaštevi i ekrani energetskih kablova,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-50/st-3"
+    },
+    {
+     "tekst": "- sekundarna strujna kola mernih transformatora,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-50/st-4"
+    },
+    {
+     "tekst": "- uzemljenje visokonaponskih namotaja jednopolno izolovanih naponskih transformatora,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-50/st-5"
+    },
+    {
+     "tekst": "- ventilni odvodnici prenapona,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-50/st-6"
+    },
+    {
+     "tekst": "- neutralni (nulti) provodnik niskonaponske mreže, ako se zaštitno uzemljenje koristi kao združeno uzemljenje,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-50/st-7"
+    },
+    {
+     "tekst": "- ostali uzemljivači koji mogu da utiču na smanjenje ukupne otpornosti zaštitnog uzemljenja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-50/st-8"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-50"
+  },
+  {
+   "broj": "51",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "8. Primena zaštitnih mera u trafostanicama",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako se trafostanica izvodi kao poseban slobodno postavljeni objekat, onda se uzemljivač zaštitnog (združenog) uzemljenja, po pravilu, izvodi sa jednom ili dve pravougaone konture i cevnim uzemljivačima (sondama) na uglovima spoljne konture. Umesto unutrašnje konture, u trafostanicama sa armiranobetonskim ili metalnim spoljnim zidovima može se upotrebljavati uzemljivač u temelju trafostanice.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-51/st-1"
+    },
+    {
+     "tekst": "Ako iz tehničkih i ekonomskih razloga nije opravdano postavljanje cevnih uzemljivača (sondi) iz stava 1 ovog člana (na primer: na kraškom zemljištu), uzemljivač zaštitnog (združenog) uzemljenja izvodi se na način koji najviše odgovara lokalnim uslovima.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-51/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-51"
+  },
+  {
+   "broj": "52",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "8. Primena zaštitnih mera u trafostanicama",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako se trafostanica izvodi u sklopu nekog drugog objekta (zgrade), uzemljivač zaštitnog (združenog) uzemljenja se izvodi u zavisnosti od lokalnih uslova, raspoloživog prostora i ekonomičnosti gradnje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-52/st-1"
+    },
+    {
+     "tekst": "Ako objekat (zgrada) u koji se smešta trafostanica ima izveden temeljni uzemljivač, onda se taj uzemljivač koristi i za zaštitno (združeno) uzemljenje trafostanice.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-52/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-52"
+  },
+  {
+   "broj": "53",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "8. Primena zaštitnih mera u trafostanicama",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako se trafostanica napaja pomoću visokonaponskih kablova sa metalnim plaštovima provodnim prema zemlji, pri proračunu otpornosti zaštitnog (združenog) uzemljenja treba uzeti u obzir ulogu ovih plaštova kao uzemljivača. Za proračun može se koristiti analogija sa trakastim uzemljivačima, uzimajući da metalni plašt kabla ima oko dva puta veću otpornost rasprostiranja od otpornosti rasprostiranja trakastog uzemljivača iste dužine. U tom slučaju vodi se računa o pravcima polaganja kablova, kao i činjenici da se uticaj kabla kao uzemljivača ispoljava na dužini od najviše 500 m od trafostanice.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-53/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-53"
+  },
+  {
+   "broj": "54",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "8. Primena zaštitnih mera u trafostanicama",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U niskonaponskoj mreži nazivnog napona 3 X 380/220 V neutralnu tačku mreže treba direktno uzemljiti spajanjem sa radnim uzemljenjem.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-54/st-1"
+    },
+    {
+     "tekst": "Radno uzemljenje se, po pravilu, povezuje sa zaštitnim uzemljenjem (združeno uzemljenje), a izuzetno se izvodi kao posebno uzemljenje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-54/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-54"
+  },
+  {
+   "broj": "55",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "8. Primena zaštitnih mera u trafostanicama",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako je odvajanje radnog i zaštitnog uzemljenja uslov za sprečavanje pojave i održavanja opasnih napona dodira u trafostanici i niskonaponskoj mreži, onda nije dovoljno samo fizičko odvajanje ovih uzemljenja, već treba merenjem utvrditi da između njih ne dolazi do prenošenja električnog potencijala.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-55/st-1"
+    },
+    {
+     "tekst": "Smatra se da su radno i zaštitno uzemljenje efikasno razdvojeni ako se na jednom uzemljenju ne može pojaviti potencijal veći od 40% potencijala drugog uzemljenja, s tim što uzemljivači ova dva uzemljenja treba da budu međusobno udaljeni najmanje 20 m. Pored toga moraju biti ispunjeni i sledeći uslovi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-55/st-2/t-1",
+       "tekst": "1) niskonaponski kablovski priključci iz trafostanice do prvog stuba, odnosno priključne kutije, moraju biti izvedeni sa kablovima sa izolovanim plaštom, a kablovske glave na ovim priključcima u trafostanici moraju biti od izolacionog materijala;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-55/st-2/t-2",
+       "tekst": "2) u instalaciji za sopstvene potrebe trafostanice ne sme se primeniti nulovanje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-55/st-2/t-3",
+       "tekst": "3) neutralni provodnik u trafostanici mora biti postavljen izolovano u odnosu na metalne delove vezane na zaštitno uzemljenje."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-55/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-55"
+  },
+  {
+   "broj": "56",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "8. Primena zaštitnih mera u trafostanicama",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako radno uzemljenje treba da bude odvojeno od zaštitnog uzemljenja (iz čl. 59 i 64 ovog pravilnika), tada se radno uzemljenje, po pravilu, izvodi:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-56/st-1"
+    },
+    {
+     "tekst": "- pomoću jednog posebnog uzemljivača (npr. u vidu trougla sa sondama u temenima trougla) koji se pomoću kabla sa izolovanim plaštom spaja sa neutralnim provodnikom na niskonaponskoj razvodnoj tabli u trafostanici, ili",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-56/st-2"
+    },
+    {
+     "tekst": "- pomoću uzemljivača kod stubova ili objekata niskonaponske mreže u području prečnika 200 m oko trafostanice.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-56/st-3"
+    },
+    {
+     "tekst": "Dimenzionisanje uzemljivača radnog uzemljenja vrši se saglasno čl. 10 do 35 ovog pravilnika, a u posebnim uslovima rada visokonaponske mreže navedenim u članu 64 ovog pravilnika mora biti ispunjen i uslov iz stava 2 tog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-56/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-56"
+  },
+  {
+   "broj": "57",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "9. Dimenzionisanje uzemljenja trafostanica ako je neutralna tačka visokonaponske mreže uzemljenja preko male otpornosti",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako je neutralna tačka visokonaponske mreže na koju je priključena transformatorska stanica uzemljena preko male otpornosti, u transformatorskoj stanici se, po pravilu, izvodi združeno uzemljenje.*",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-57/st-1"
+    },
+    {
+     "tekst": "Ukupna otpornost združenog uzemljenja (Rzdr ), uključujući i uticaj kablova kao uzemljivača, kao i uticaj uzemljivača susednih transformatorskih stanica i objekata (zgrada) koji su vezani za neutralni provodnik niskonaponske mreže, mora da iznosi:*",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-57/st-2"
+    },
+    {
+     "tekst": "kd • Udoz",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-57/st-3"
+    },
+    {
+     "tekst": "Rzdr ≤ -------------------",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-57/st-4"
+    },
+    {
+     "tekst": "r • lk",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-57/st-5"
+    },
+    {
+     "tekst": "gde je:*",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-57/st-6"
+    },
+    {
+     "tekst": "Udoz = dozvoljeni napon dodira, u V;*",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-57/st-7"
+    },
+    {
+     "tekst": "r = redukcioni faktor visokonaponskog voda koji napaja transformatorsku stanicu;*",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-57/st-8"
+    },
+    {
+     "tekst": "lk = ukupna struja zemljospoja, u A;*",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-57/st-9"
+    },
+    {
+     "tekst": "kd = sačinilac koji određuje odnos napona uzemljenja transformatorske stanice i napona dodira na mestu dodira, i ima vrednost: kd = 2.*",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-57/st-10"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-57"
+  },
+  {
+   "broj": "58",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "9. Dimenzionisanje uzemljenja trafostanica ako je neutralna tačka visokonaponske mreže uzemljenja preko male otpornosti",
+   "pododeljak": null,
+   "stavovi": [],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-58"
+  },
+  {
+   "broj": "59",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "9. Dimenzionisanje uzemljenja trafostanica ako je neutralna tačka visokonaponske mreže uzemljenja preko male otpornosti",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako u nekoj trafostanici nije moguće ispuniti uslov iz člana 57 ovog pravilnika, radno uzemljenje treba izvesti posebno i razdvojeno od zaštitnog uzemljenja, saglasno čl. 55 i 56 ovog pravilnika. U tom slučaju se dimenzionisanje ovih uzemljenja vrši na sledeći način:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-59/st-1"
+    },
+    {
+     "tekst": "- ukupna otpornost radnog uzemljenja (Ro ), merena u trafostanici bez odvajanja neutralnog (nultog) provodnika niskonaponske mreže od uzemljivača radnog uzemljenja zajedno sa svim uzemljivačima objekata (zgrada) i ostalim uzemljivačima koji se vezuju za neutralni (nulti) provodnik niskonaponske mreže, treba da zadovolji uslove primenjene zaštite od previsokih napona dodira u niskonaponskoj mreži i instalacijama potrošača;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-59/st-2"
+    },
+    {
+     "tekst": "- ukupna otpornost zaštitnog uzemljenja (Rs ), merena u trafostanici bez odvajanja uzemljivača zaštitnog uzemljenja od drugih uzemljivača koji su vezani na njega, treba da zadovolji uslov da se pri dozemnom kratkom spoju u visokonaponskom delu trafostanice na zaštitnom uzemljenju ne može pojaviti, napon veći od 60% ispitnog napona izolacije elemenata niskonaponskog dela trafostanice i priključnih vodova, odnosno treba da bude ispunjen uslov:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-59/st-3"
+    },
+    {
+     "tekst": "1200 1200",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-59/st-4"
+    },
+    {
+     "tekst": "Rs ≤------------ = -------------",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-59/st-5"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-59"
+  },
+  {
+   "broj": "60",
+   "naslov": "Is r • Is",
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "9. Dimenzionisanje uzemljenja trafostanica ako je neutralna tačka visokonaponske mreže uzemljenja preko male otpornosti",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pored ispunjenja uslova iz člana 59, moraju se u slučaju odvajanja radnog i zaštitnog uzemljenja preduzeti i posebne zaštitne mere u transformatorskoj stanici i oko nje, tako da vrednosti napona dodira ne budu veće od dozvoljenih napona dodira.*",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-60/st-1"
+    },
+    {
+     "tekst": "Smatra se da su ti uslovi zadovoljeni, ako je u trafostanici sa metalnim ili armiranobetonskim spoljnim zidovima položen uzemljivač u temelju, na koji su priključeni svi metalni delovi konstrukcije i aparata u trafostanici, kao i spoljni uzemljivač zaštitnog uzemljenja. Ako nije izveden uzemljivač u temelju trafostanice, u trafostanici mora biti sprovedena jedna od sledećih dodatnih zaštitnih mera:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-60/st-2"
+    },
+    {
+     "tekst": "- stajališta za rukovanje treba da su od metala i da se povežu sa ostalim provodljivim delovima, pri čemu pristup do stajališta treba da bude omogućen izolovanom stazom širine najmanje 1,25 m, ili",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-60/st-3"
+    },
+    {
+     "tekst": "- stajališta za rukovanje uređajima treba da se izoluju za najmanje dvostruki napon uzemljenja, pri čemu svi metalni delovi koji se mogu dohvatiti sa mesta za rukovanje treba da budu međusobno povezani.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-60/st-4"
+    },
+    {
+     "tekst": "Oko trafostanice sa metalnim ili armiranobetonskim spoljnim zidovima izvodi se jedna od sledećih dodatnih zaštitnih mera:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-60/st-5"
+    },
+    {
+     "tekst": "- izolovanje tla širine 1,25 m oko trafostanice (asfaltiranjem ili posipanjem krupnim slabo provodnim šljunkom), ili",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-60/st-6"
+    },
+    {
+     "tekst": "- oblikovanje potencijala (poleganjem uzemljivača na razdaljini od 1 m od zida na dubini od 0,5 m).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-60/st-7"
+    },
+    {
+     "tekst": "Izolovanje tla oko trafostanice ili oblikovanje potencijala je obavezno i u slučaju da je izveden uzemljivač u temelju.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-60/st-8"
+    },
+    {
+     "tekst": "Kod stubnih trafostanica uzemljivač se postavlja na razdaljini od 1 m od stuba i na dubini od 0,5 m i povezuje se sa svim metalnim delovima koji mogu da se dohvate sa mesta za rukovanje, kao i sa zaštitnim uzemljivačem trafostanice.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-60/st-9"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-60"
+  },
+  {
+   "broj": "61",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "9. Dimenzionisanje uzemljenja trafostanica ako je neutralna tačka visokonaponske mreže uzemljenja preko male otpornosti",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako se trafostanica nalazi na području urbanizovanog dela naselja, gde nije moguće izvršiti efikasno odvajanje radnog i zaštitnog uzemljenja zbog velike gustine metalnih podzemnih instalacija (cevovodi, uzemljivači zgrada, kablovi sa provodnim plaštom, itd.), u trafostanici se izvodi združeno uzemljenje. Ako nije moguće izvesti uzemljenje prema članu 57 ovog pravilnika, moraju se preduzeti mere tako da se u visokonaponskoj mreži struja dozemnog kratkog spoja ograniči na nižu vrednost. U suprotnom, trafostanica se ne može priključiti na visokonaponsku mrežu koja je uzemljena preko male otpornosti.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-61/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-61"
+  },
+  {
+   "broj": "62",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "10. Dimenzionisanje uzemljenja trafostanice ako je visokonaponska mreža sa izolovanom neutralnom tačkom ili sa kompenzovanom strujom zemljospoja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako visokonaponska mreža na koju se priključuje transformatorska stanica radi sa izolovanom neutralnom tačkom ili sa kompenzovanom strujom zemljospoja, a zemljospoj se isključuje najkasnije za 2 h, u transformatorskoj stanici se, po pravilu, izvodi združeno uzemljenje.*",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-62/st-1"
+    },
+    {
+     "tekst": "Ukupna otpornost združenog uzemljenja (Rzdr ), uključujući i uticaj kablova kao uzemljivača, kao i uticaj uzemljivača susednih transformatorskih stanica i objekata (zgrada) koji su vezani za neutralni provodnik niskonaponske mreže, mora da iznosi:*",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-62/st-2"
+    },
+    {
+     "tekst": "*",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-62/st-3"
+    },
+    {
+     "tekst": "kd • Udoz",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-62/st-4"
+    },
+    {
+     "tekst": "Rzdr ≤ ---------------------",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-62/st-5"
+    },
+    {
+     "tekst": "Iz",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-62/st-6"
+    },
+    {
+     "tekst": "gde je:*",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-62/st-7"
+    },
+    {
+     "tekst": "Udoz = dozvoljeni napon dodira, u V;*",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-62/st-8"
+    },
+    {
+     "tekst": "Iz = ukupna kapacitivna struja zemljospoja galvanski povezane visokonaponske mreže sa izolovanom neutralnom tačkom, odnosno preostala struja zemljospoja visokonaponske mreže sa kompenzovanom strujom zemljospoja, u A;*",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-62/st-9"
+    },
+    {
+     "tekst": "kd = sačinilac koji određuje odnos napona uzemljenja transformatorske stanice i napona dodira na mestu dodira, i ima vrednost: kd = 2.*",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-62/st-10"
+    },
+    {
+     "tekst": "Izuzetno, ako vreme isključenja zemljospoja u visokonaponskoj mreži prelazi 3 s, a u električnim instalacijama niskog napona se paralelno koristi TN i TT sistem ili se koristi samo TN sistem pri čemu pojedine zgrade nemaju izveden temeljni uzemljivač i sprovedene mere izjednačavanja potencijala prema propisima za električne instalacije niskog napona, sačinilac kd ima vrednost: kd = 1.*",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-62/st-11"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-62"
+  },
+  {
+   "broj": "63",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "10. Dimenzionisanje uzemljenja trafostanice ako je visokonaponska mreža sa izolovanom neutralnom tačkom ili sa kompenzovanom strujom zemljospoja",
+   "pododeljak": null,
+   "stavovi": [],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-63"
+  },
+  {
+   "broj": "64",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "10. Dimenzionisanje uzemljenja trafostanice ako je visokonaponska mreža sa izolovanom neutralnom tačkom ili sa kompenzovanom strujom zemljospoja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako zemljospoj u visokonaponskoj mreži traje duže od 2 časa, smatra se da su stvoreni uslovi za pojavu dvostrukog zemljospoja, koji može izazvati velika termička naprezanja uzemljivača trafostanica i veoma visoke napone dodira.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-64/st-1"
+    },
+    {
+     "tekst": "U slučaju iz stava 1 ovog člana treba izvršiti odvajanje radnog i zaštitnog uzemljenja, pri čemu moraju biti ispunjeni sledeći uslovi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-64/st-2/t-1",
+       "tekst": "1) zaštitno uzemljenje mora se izvesti kao uzemljenje u teškim uslovima, saglasno članu 60 ovog pravilnika. Ako se dvostruki zemljospoj ne isključuje delovanjem zaštite bez vremenskog odlaganja, mora se izvršiti računska provera preseka elemenata zaštitnog uzemljenja u odnosu na termička naprezanja, na način propisan ovim pravilnikom;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-64/st-2/t-2",
+       "tekst": "2) radno uzemljenje treba da zadovolji uslove primenjene zaštite od opasnih napona dodira u niskonaponskoj mreži i instalacijama potrošača. Pored toga, ukupna otpornost radnog uzemljenja, merena u trafostanici bez odvajanja neutralnog (nultog) provodnika od uzemljivača radnog uzemljenja i ostalih uzemljivača u niskonaponskoj mreži, treba da ima vrednost koja obezbeđuje da se, u slučaju proboja izolacije visokog napona prema radnom uzemljenju, na tom uzemljenju ne može pojaviti i održati napon od 65 V, odnosno mora da bude ispunjen i uslov:"
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-64/st-2"
+    },
+    {
+     "tekst": "65",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-64/st-3"
+    },
+    {
+     "tekst": "Ro ≤ ---------",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-64/st-4"
+    },
+    {
+     "tekst": "Is",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-64/st-5"
+    },
+    {
+     "tekst": "gde je Is = ukupna kapacitivna, odnosno preostala struja zemljospoja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-64/st-6"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-64"
+  },
+  {
+   "broj": "65",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "10. Dimenzionisanje uzemljenja trafostanice ako je visokonaponska mreža sa izolovanom neutralnom tačkom ili sa kompenzovanom strujom zemljospoja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako se trafostanica nalazi na području urbanizovanog dela naselja gde nije moguće izvršiti odvajanje radnog i zaštitnog uzemljenja, izvodi se združeno uzemljenje, a ova trafostanica se može priključiti samo na visokonaponsku mrežu u kojoj je trajanje zemljospoja ograničeno na najviše 2 časa.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-65/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-65"
+  },
+  {
+   "broj": "66",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "11. Zaštita od dodira delova naprava i vodova pod naponom u trafostanici",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zaštita od dodira delova naprava i vodova koji su pod naponom u trafostanici, mora biti ostvarena pogodnom konstrukcijom kao: izolovanjem, zatvorenim kućištima, pregradama, zidovima, limovima, pločama i sl.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-66/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-66"
+  },
+  {
+   "broj": "67",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "11. Zaštita od dodira delova naprava i vodova pod naponom u trafostanici",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Metalni delovi pod naponom, koji su postavljeni na razvodnoj niskonaponskoj tabli ili u ormanu, moraju biti zaštićeni od slučajnog dodira, pomoću prečaga, mreža, zidova, vrata i sl. ako postoji posebna opasnost od takvog dodira.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-67/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-67"
+  },
+  {
+   "broj": "68",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "11. Zaštita od dodira delova naprava i vodova pod naponom u trafostanici",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Razmak između pregrada (prečaga, mreža, pregrada od lima) i delova koji su postavljeni iza tih pregrada, a nalaze se pod niskim naponom, mora iznositi najmanje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-68/st-1/t-1",
+       "tekst": "1) 200 mm, ako se koriste prečage;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-68/st-1/t-2",
+       "tekst": "2) 100 mm, ako se koriste mreže otvora 20 do 60 mm;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-68/st-1/t-3",
+       "tekst": "3) 40 mm, ako se koriste krute mreže otvora do 20 mm sa prečnikom žice od najmanje 2 mm;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-68/st-1/t-4",
+       "tekst": "4) 15 mm, ako se koristi puni lim debljine najmanje 1 mm."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-68/st-1"
+    },
+    {
+     "tekst": "Izuzetno, dozvoljeni su i manji razmaci u prefabrikovanim postrojenjima, čija su izolaciona svojstva ispitana i zadovoljavaju propisane uslove.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-68/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-68"
+  },
+  {
+   "broj": "69",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "11. Zaštita od dodira delova naprava i vodova pod naponom u trafostanici",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prečage se mogu koristiti kao zaštita od slučajnog dodira samo u električnim pogonskim i zatvorenim električnim pogonskim prostorijama.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-69/st-1"
+    },
+    {
+     "tekst": "Prečage koje se mogu ukloniti bez upotrebe alata, moraju biti od izolacionog materijala.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-69/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-69"
+  },
+  {
+   "broj": "70",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "11. Zaštita od dodira delova naprava i vodova pod naponom u trafostanici",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Razmak između metalnih delova pod niskim naponom i delova koji nisu pod naponom (npr. zidovi, metalne cevi, delovi metalne konstrukcije i sl.) mora iznositi najmanje 15 mm.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-70/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-70"
+  },
+  {
+   "broj": "71",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "11. Zaštita od dodira delova naprava i vodova pod naponom u trafostanici",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na ulazima i prilazima u zatvorene električne pogonske prostorije moraju se postaviti natpisi koji upozoravaju na opasnost od električne struje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-71/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-71"
+  },
+  {
+   "broj": "72",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "11. Zaštita od dodira delova naprava i vodova pod naponom u trafostanici",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ulaz u zatvorene električne pogonske prostorije dozvoljen je samo kroz vrata koja se zaključavaju.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-72/st-1"
+    },
+    {
+     "tekst": "Vrata se moraju otvarati u pravcu izlaza, a brava mora biti ugrađena tako da se onemogući ulaz neovlašćenim licima, i da se istovremeno obezbedi nesmetan izlaz licima koja se nalaze u toj prostoriji.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-72/st-2"
+    },
+    {
+     "tekst": "Otvaranje vrata sa unutrašnje strane mora biti lako izvodljivo, bez upotrebe ključa ili alata.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-72/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-72"
+  },
+  {
+   "broj": "73",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "12. Zaštita od strujnog preopterećenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zaštita od strujnog preopterećenja uređaja i opreme u trafostanici, kao i zaštita od strujnog preopterećenja vodova niskonaponske mreže (nadzemnih i kablovskih), izvodi se u skladu sa važećim propisima i standardima, i lokalnim uslovima na mestu primene.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-73/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-73"
+  },
+  {
+   "broj": "74",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "13. Zaštita transformatora snage od strujnog preopterećenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uređaji za automatsku zaštitu transformatora snage od električnog preopterećenja i od unutrašnjih ili spoljašnjih kvarova treba da budu u skladu sa veličinom transformatora i njegovim značajem.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-74/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-74"
+  },
+  {
+   "broj": "75",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "13. Zaštita transformatora snage od strujnog preopterećenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za zaštitu transformatora snage od kratkih spojeva i dozemnih kratkih spojeva služe:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-75/st-1"
+    },
+    {
+     "tekst": "- visokoučinski osigurači koji se, po pravilu, postavljaju na visokonaponskoj strani transformatora snage, ili",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-75/st-2"
+    },
+    {
+     "tekst": "- primarni ili sekundarni prekostrujni releji.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-75/st-3"
+    },
+    {
+     "tekst": "Izuzetno, transformator snage može biti i bez navedenih zaštitnih uređaja ako je obuhvaćen nekom efikasnom zaštitom na visokonaponskom izvodu preko koga se napaja trafostanica.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-75/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-75"
+  },
+  {
+   "broj": "76",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "13. Zaštita transformatora snage od strujnog preopterećenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nazivna struja visokonaponskih osigurača ili releja treba da bude veća od nazivne struje transformatora, da ne bi došlo do isključenja transformatora iz rada i pri dozvoljenim preopterećenjima i kratkotrajnim strujnim udarima (npr. pri uključenju).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-76/st-1"
+    },
+    {
+     "tekst": "Nazivna struja zaštitnog uređaja odabira se tako da zaštita deluje i u slučaju kratkog spoja na sabirnicama niskog napona u trafostanici.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-76/st-2"
+    },
+    {
+     "tekst": "Vreme isključenja zaštitnog uređaja mora biti kraće od vremena dozvoljenog trajanja kratkog spoja posle trajnog opterećenja nazivnom strujom transformatora snage u tabeli br. 2 prema jugoslovenskom standardu N.H1.010.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-76/st-3"
+    },
+    {
+     "tekst": "Tabela br. 2",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-76/st-4/t-1",
+       "tekst": "1. Napon kratkog spoja, uk (%)"
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-76/st-4"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-76/st-5"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-76/st-6"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-76/st-7"
+    },
+    {
+     "tekst": "7",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-76/st-8/t-1",
+       "tekst": "2. Trajna struja kratkog spoja (A) Ik"
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-76/st-8"
+    },
+    {
+     "tekst": "25",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-76/st-9"
+    },
+    {
+     "tekst": "20",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-76/st-10"
+    },
+    {
+     "tekst": "16,7",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-76/st-11"
+    },
+    {
+     "tekst": "14",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-76/st-12"
+    },
+    {
+     "tekst": "Nazivna struja (A) Ia",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-76/st-13/t-1",
+       "tekst": "3. Dozvoljeno trajanje kratkog"
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-76/st-13"
+    },
+    {
+     "tekst": "spoja, tk (s)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-76/st-14"
+    },
+    {
+     "tekst": "1,8",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-76/st-15"
+    },
+    {
+     "tekst": "2,8",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-76/st-16"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-76"
+  },
+  {
+   "broj": "77",
+   "naslov": "5,5",
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "13. Zaštita transformatora snage od strujnog preopterećenja",
+   "pododeljak": "4,0",
+   "stavovi": [
+    {
+     "tekst": "Zaštita transformatora snage od preopterećenja treba da upozori na nastanak preopterećenja, i da isključi transformator snage ako preopterećenje po veličini i trajanju prelazi dozvoljenu granicu. Za ovu zaštitu primenjuje se jedan od sledećih zaštitnih uređaja:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-77/st-1"
+    },
+    {
+     "tekst": "a) kontaktni termometar;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-77/st-2"
+    },
+    {
+     "tekst": "b) bimetalni releji, ili tromi topljivi osigurači;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-77/st-3"
+    },
+    {
+     "tekst": "v) uređaj za termičko preslikavanje (termički relej ili termička slika).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-77/st-4"
+    },
+    {
+     "tekst": "Pri izboru uređaja za zaštitu transformatora snage od preopterećenja treba voditi računa o njihovoj stvarnoj efikasnosti u realnim pogonskim uslovima, kao i o ekonomičnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-77/st-5"
+    },
+    {
+     "tekst": "Smatra se da je zaštita od preopterećenja efikasna, ako omogućuje maksimalno iskorišćenje snage transformatora bez bitnog uticaja na skraćenje njegovog veka trajanja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-77/st-6"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-77"
+  },
+  {
+   "broj": "78",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "13. Zaštita transformatora snage od strujnog preopterećenja",
+   "pododeljak": "4,0",
+   "stavovi": [
+    {
+     "tekst": "Primena uređaja za zaštitu transformatora snage od preopterećenja nije obavezna za svaki transformator, ako se u toku eksploatacije preduzimaju mere kojima se sprečava preopterećenje transformatora snage, kao što je precizno planiranje i kontinualno praćenje razvoja dela potrošnje koji se napaja iz trafostanice.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-78/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-78"
+  },
+  {
+   "broj": "79",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "13. Zaštita transformatora snage od strujnog preopterećenja",
+   "pododeljak": "4,0",
+   "stavovi": [
+    {
+     "tekst": "Transformatori snage koji u pogonu treba da rade paralelno sa drugim transformatorima, moraju ispunjavati uslove za takav pogon (odnosi transformacije, sprege, naponi kratkih spojeva, odnosi snaga).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-79/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-79"
+  },
+  {
+   "broj": "80",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "14. Zaštita niskonaponskih vodova od strujnog preopterećenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za zaštitu niskonaponskih vodova od strujnog preopterećenja i kratkotrajnog strujnog opterećenja u slučaju kratkog spoja, upotrebljavaju se topljivi osigurači ili automatski zaštitni prekidači.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-80/st-1"
+    },
+    {
+     "tekst": "Zaštita niskonaponskih vodova od strujnog preopterećenja izvodi se na odvodima u trafostanici, a po potrebi, i u niskonaponskoj mreži (na primer: na mestima promene preseka, na kućnim priključcima i sl).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-80/st-2"
+    },
+    {
+     "tekst": "Svi odvodi niskonaponskih vodova treba da budu obeleženi odgovarajućim nazivima u razvodnom ormanu, sa oznakama preseka.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-80/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-80"
+  },
+  {
+   "broj": "81",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "14. Zaštita niskonaponskih vodova od strujnog preopterećenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pri izboru karakteristika niskonaponskih osigurača ili automatskih prekidača treba voditi računa o trajnom dozvoljenom strujom opterećenju provodnika voda, termičkoj čvrstoći provodnika pri kratkom spoju, uslovima odvođenja toplote, kao i o uslovima primenjene zaštite od previsokog napona dodira.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-81/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-81"
+  },
+  {
+   "broj": "82",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "14. Zaštita niskonaponskih vodova od strujnog preopterećenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Trajno dozvoljeno opterećenje strujom golih provodnika nadzemnih vodova uzima se prema tabeli 3, uzimajući u obzir dozvoljenu temperaturu provodnika od 80oC, pri maksimalnoj temperaturi mirnog vazduha od +40oC.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-1"
+    },
+    {
+     "tekst": "Tabela br. 3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-2"
+    },
+    {
+     "tekst": "Presek",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-3"
+    },
+    {
+     "tekst": "mm2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-4"
+    },
+    {
+     "tekst": "Bakar",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-5"
+    },
+    {
+     "tekst": "A",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-6"
+    },
+    {
+     "tekst": "Aluminijum A",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-7"
+    },
+    {
+     "tekst": "Alučelnik 6:1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-8"
+    },
+    {
+     "tekst": "mm2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-9"
+    },
+    {
+     "tekst": "A",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-10"
+    },
+    {
+     "tekst": "16",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-11"
+    },
+    {
+     "tekst": "115",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-12"
+    },
+    {
+     "tekst": "92",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-13"
+    },
+    {
+     "tekst": "16/2,5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-14"
+    },
+    {
+     "tekst": "90",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-15"
+    },
+    {
+     "tekst": "25",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-16"
+    },
+    {
+     "tekst": "151",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-17"
+    },
+    {
+     "tekst": "121",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-18"
+    },
+    {
+     "tekst": "25/4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-19"
+    },
+    {
+     "tekst": "125",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-20"
+    },
+    {
+     "tekst": "35",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-21"
+    },
+    {
+     "tekst": "174",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-22"
+    },
+    {
+     "tekst": "149",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-23"
+    },
+    {
+     "tekst": "35/6",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-24"
+    },
+    {
+     "tekst": "145",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-25"
+    },
+    {
+     "tekst": "50",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-26"
+    },
+    {
+     "tekst": "231",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-27"
+    },
+    {
+     "tekst": "185",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-28"
+    },
+    {
+     "tekst": "50/8",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-29"
+    },
+    {
+     "tekst": "170",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-30"
+    },
+    {
+     "tekst": "70",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-31"
+    },
+    {
+     "tekst": "282",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-32"
+    },
+    {
+     "tekst": "226",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-33"
+    },
+    {
+     "tekst": "70/12",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-34"
+    },
+    {
+     "tekst": "235",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-35"
+    },
+    {
+     "tekst": "95",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-36"
+    },
+    {
+     "tekst": "357",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-37"
+    },
+    {
+     "tekst": "283",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-38"
+    },
+    {
+     "tekst": "95/15",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-39"
+    },
+    {
+     "tekst": "290",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-40"
+    },
+    {
+     "tekst": "120",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-41"
+    },
+    {
+     "tekst": "411",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-42"
+    },
+    {
+     "tekst": "329",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-43"
+    },
+    {
+     "tekst": "120/21",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-44"
+    },
+    {
+     "tekst": "345",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-45"
+    },
+    {
+     "tekst": "150",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-46"
+    },
+    {
+     "tekst": "477",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-47"
+    },
+    {
+     "tekst": "382",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-48"
+    },
+    {
+     "tekst": "150/25",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-49"
+    },
+    {
+     "tekst": "400",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-50"
+    },
+    {
+     "tekst": "185",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-51"
+    },
+    {
+     "tekst": "544",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-52"
+    },
+    {
+     "tekst": "435",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-53"
+    },
+    {
+     "tekst": "185/32",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-54"
+    },
+    {
+     "tekst": "450",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-55"
+    },
+    {
+     "tekst": "Ako je temperatura vazduha niža od + 40oC, dozvoljeno je opterećenje provodnika veće od vrednosti navedenih u tabeli br. 3. Ove vrednosti dozvoljenih opterećenja golih provodnika nadzemnih vodova dobijaju se tako što se odgovarajuće vrednosti iz tabele br. 3 pomnože koeficijentom \"k\" prema tabeli br. 4:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-56"
+    },
+    {
+     "tekst": "Tabela br. 4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-57"
+    },
+    {
+     "tekst": "Temperatura mirnog vazduha oC",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-58"
+    },
+    {
+     "tekst": "30",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-59"
+    },
+    {
+     "tekst": "20",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-60"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-61"
+    },
+    {
+     "tekst": "0",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-62"
+    },
+    {
+     "tekst": "Koeficijent k",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-63"
+    },
+    {
+     "tekst": "1,12",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-64"
+    },
+    {
+     "tekst": "1,22",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82/st-65"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-82"
+  },
+  {
+   "broj": "83",
+   "naslov": "1,41",
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "14. Zaštita niskonaponskih vodova od strujnog preopterećenja",
+   "pododeljak": "1,30",
+   "stavovi": [
+    {
+     "tekst": "Trajno dozvoljeno opterećenje strujom golih provodnika nadzemnih vodova može se povećati za 8% u odnosu na vrednosti iz tabela br. 3 i 4, ako se na osnovu meteoroloških podataka može pouzdano zaključiti da će u vreme najvećeg opterećenja strujom brzina vetra iznositi najmanje 0,6 m/s.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-83/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-83"
+  },
+  {
+   "broj": "84",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "14. Zaštita niskonaponskih vodova od strujnog preopterećenja",
+   "pododeljak": "1,30",
+   "stavovi": [
+    {
+     "tekst": "Ako je odvod od niskonaponskog razvodnog ormana do zateznih izolatora izveden pomoću izolovanih provodnika ili kablova, ove provodnike, odnosno kablove, treba tako dimenzionisati da njihovo trajno dozvoljeno strujno opterećenje odgovara dozvoljenom opterećenju nadzemnog voda navedenog odvoda.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-84/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-84"
+  },
+  {
+   "broj": "85",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "14. Zaštita niskonaponskih vodova od strujnog preopterećenja",
+   "pododeljak": "1,30",
+   "stavovi": [
+    {
+     "tekst": "Trajno dozvoljeno opterećenje strujom provodnika niskonaponskih kablovskih vodova bira se zavisno od konstrukcije kabla (vrsta izolacije i provodnika, broj i raspored provodnika u kablu), od temperature sredine u kojoj se nalazi kabl, od uslova odvođenja toplote sa kabla (način polaganja kabla, specifična toplotna otpornost izolacije, plašta i sredine u kojoj se nalazi kabl, porast temperature provodnika u odnosu na okolinu, broj paralelno položenih kablova), kao i od aktivne otpornosti provodnika kabla.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-85/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-85"
+  },
+  {
+   "broj": "86",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "14. Zaštita niskonaponskih vodova od strujnog preopterećenja",
+   "pododeljak": "1,30",
+   "stavovi": [
+    {
+     "tekst": "Vreme pregorevanja topljivih osigurača, odnosno isključenja zaštite pri kratkom spoju treba da je toliko da se obezbedi termička čvrstoća provodnika, i određuje se iz uslova:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-1"
+    },
+    {
+     "tekst": "S",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-2"
+    },
+    {
+     "tekst": "t ≤ a • (--------)2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-3"
+    },
+    {
+     "tekst": "Ik",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-4"
+    },
+    {
+     "tekst": "gde je:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-5"
+    },
+    {
+     "tekst": "t = vreme pregorevanja osigurača, odnosno isključenja zaštite (s)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-6"
+    },
+    {
+     "tekst": "S = presek provodnika (mm2)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-7"
+    },
+    {
+     "tekst": "Ik = struja kratkog spoja (kA)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-8"
+    },
+    {
+     "tekst": "a = koeficijent, koji za parametre navedene u tabeli br. 5 ima vrednosti date u istoj tabeli.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-9"
+    },
+    {
+     "tekst": "Tabela br. 5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-10"
+    },
+    {
+     "tekst": "Vrsta voda",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-11"
+    },
+    {
+     "tekst": "Nadzemni vod",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-12"
+    },
+    {
+     "tekst": "Kabl",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-13"
+    },
+    {
+     "tekst": "Parametri",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-14"
+    },
+    {
+     "tekst": "sa bakarnim provodnicima",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-15"
+    },
+    {
+     "tekst": "sa aluminijumskim provodnicima",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-16"
+    },
+    {
+     "tekst": "sa bakarnim provodnicima",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-17"
+    },
+    {
+     "tekst": "sa aluminijumskim provodnicima",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-18"
+    },
+    {
+     "tekst": "Temperatura provodnika pre kratkog spoja (oC)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-19"
+    },
+    {
+     "tekst": "50",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-20"
+    },
+    {
+     "tekst": "70",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-21"
+    },
+    {
+     "tekst": "Temperatura provodnika u kratkom spoju (oC)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-22"
+    },
+    {
+     "tekst": "170",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-23"
+    },
+    {
+     "tekst": "160",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-24"
+    },
+    {
+     "tekst": "160",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-25"
+    },
+    {
+     "tekst": "Koeficijent \"a\"",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-26"
+    },
+    {
+     "tekst": "0,017",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-27"
+    },
+    {
+     "tekst": "0,007",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-28"
+    },
+    {
+     "tekst": "0,015",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-29"
+    },
+    {
+     "tekst": "0,005",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86/st-30"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-86"
+  },
+  {
+   "broj": "87",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "15. Zaštita od požara",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zaštita od požara elektroenergetskih postrojenja i uređaja, kao i objekata u blizini tih postrojenja i uređaja, izvodi se u skladu sa važećim propisima za specijalnu zaštitu elektroenergetskih postrojenja od požara.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-87/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-87"
+  },
+  {
+   "broj": "88",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "15. Zaštita od požara",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Celokupna oprema, uređaji i ostali elementi trafostanice i niskonaponske mreže treba da su tako konstruisani i montirani da ne mogu izazvati požar većeg obima, ni ugroziti susedne objekte i objekte u kojima ili na kojima su montirani.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-88/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-88"
+  },
+  {
+   "broj": "89",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "15. Zaštita od požara",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Da bi se sprečilo širenje požara, trafostanica mora biti odvojena od ostalih objekata. Ako se trafostanica nalazi u sklopu nekog drugog objekta, odvajanje se vrši pomoću pregradnih zidova, ugrađivanjem vrata od čvrstog i nezapaljivog materijala, i sl.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-89/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-89"
+  },
+  {
+   "broj": "90",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "15. Zaštita od požara",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Trafostanica se mora tako izgraditi da se obezbedi zadovoljavajuće hlađenje, i da gasovi koji mogu nastati u trafostanici mogu nesmetano odlaziti.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-90/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-90"
+  },
+  {
+   "broj": "91",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "15. Zaštita od požara",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U trafostanici koja se nalazi u sklopu nekog drugog objekta vazduh mora da izlazi neposredno napolje. Otvori za ventilaciju moraju biti tako izgrađeni da na prometnim mestima ne ugrožavaju prolaznike.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-91/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-91"
+  },
+  {
+   "broj": "92",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "16. Zaštita od mehaničkih i dinamičkih naprezanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Celokupna oprema, uređaji i ostali elementi u trafostanici i u niskonaponskoj mreži moraju biti konstruisani i montirani tako da mogu da izdrže sva dinamička i ostala mehanička naprezanja predviđena važećim propisima i standardima, kako u normalnim uslovima, tako i pri kratkim spojevima i ostalim lokalnim uslovima dodatnih naprezanja (led, vetar, nosivost tla, prodiranje vode itd.).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-92/st-1"
+    },
+    {
+     "tekst": "Elementi trafostanica i niskonaponskih mreža ne smeju ugrožavati objekte, odnosno delove objekata (temelji, zidovi, krovne konstrukcije, itd.), na kojima su ovi elementi montirani.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-92/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-92"
+  },
+  {
+   "broj": "93",
+   "naslov": null,
+   "deo": null,
+   "glava": "II ZAŠTITNE MERE U NISKONAPONSKOJ MREŽI I PRIPADAJUĆIM TRAFOSTANICAMA",
+   "odeljak": "16. Zaštita od mehaničkih i dinamičkih naprezanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za zaštitu od mehaničkih i dinamičkih naprezanja elemenata trafostanica i niskonaponskih mreža primenjuju se važeći propisi o tehničkim normativima za elektroenergetska postrojenja nazivnog napona iznad 1000 V i tehnički normativi za izgradnju nadzemnih elektroenergetskih vodova.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-93/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-93"
+  },
+  {
+   "broj": "94",
+   "naslov": null,
+   "deo": null,
+   "glava": "III PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odredbe ovog pravilnika ne primenjuju se na trafostanice i niskonaponske mreže koje su izgrađene pre stupanja na snagu ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-94/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-94"
+  },
+  {
+   "broj": "95",
+   "naslov": null,
+   "deo": null,
+   "glava": "III PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na trafostanice i niskonaponske mreže za čije je građenje izdato odobrenje pre dana stupanja na snagu ovog pravilnika, a čije izvođenje otpočne u roku od šest meseci od dana stupanja na snagu ovog pravilnika, mogu se primenjivati odredbe Pravilnika o tehničkim normativima za zaštitu niskonaponskih mreža i pripadajućih transformatorskih stanica (\"Službeni list SFRJ\", br. 11/74 i 20/74).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-95/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-95"
+  },
+  {
+   "broj": "96",
+   "naslov": null,
+   "deo": null,
+   "glava": "III PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o tehničkim normativima za zaštitu niskonaponskih mreža i pripadajućih transformatorskih stanica (\"Službeni list SFRJ\", br. 11/74 i 20/74).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-96/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-96"
+  },
+  {
+   "broj": "97",
+   "naslov": null,
+   "deo": null,
+   "glava": "III PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaju da važe tač. 7.091, 7.092, 7.093, 7.094, 7.095.1, 7.11, 7.111, 7.112, 8.36 i 8.47 Tehničkih propisa za izvođenje elektroenergetskih instalacija u zgradama, koji su sastavni deo Pravilnika o tehničkim merama i uslovima za izvođenje elektroenergetskih instalacija u zgradama (\"Službeni list SFRJ\", br. 43/66).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-97/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-97"
+  },
+  {
+   "broj": "98",
+   "naslov": null,
+   "deo": null,
+   "glava": "III PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaju da važe čl. 143, 144 i 145 Pravilnika o tehničkim normativima za elektroenergetska postrojenja nazivnog napona iznad 1000 V (\"Službeni list SFRJ\", br. 4/74).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-98/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-98"
+  },
+  {
+   "broj": "99",
+   "naslov": null,
+   "deo": null,
+   "glava": "III PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u \"Službenom listu SFRJ\".",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-99/st-1"
+    },
+    {
+     "tekst": "Br. 16-14415/1",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-99/st-2/t-1",
+       "tekst": "26. decembra 1977. godine"
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-99/st-2"
+    },
+    {
+     "tekst": "Beograd",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-99/st-3"
+    },
+    {
+     "tekst": "Direktor",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-99/st-4"
+    },
+    {
+     "tekst": "Jugoslovenskog zavoda za",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-99/st-5"
+    },
+    {
+     "tekst": "standardizaciju,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-99/st-6"
+    },
+    {
+     "tekst": "Milan Krajnović, s.r.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-99/st-7"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform/cl-99"
+  }
+ ],
+ "napomene_redakcije": [
+  {
+   "posle_clana": "4",
+   "tekst": "*Službeni list SFRJ, broj 37/1995"
+  },
+  {
+   "posle_clana": "5",
+   "tekst": "*Službeni list SFRJ, broj 37/1995"
+  },
+  {
+   "posle_clana": "19",
+   "tekst": "Brisan je (vidi član 3. Pravilnika - 37/1995-1)"
+  },
+  {
+   "posle_clana": "57",
+   "tekst": "*Službeni list SFRJ, broj 37/1995"
+  },
+  {
+   "posle_clana": "58",
+   "tekst": "Brisan je (vidi član 6. Pravilnika - 37/1995-1)"
+  },
+  {
+   "posle_clana": "60",
+   "tekst": "*Službeni list SFRJ, broj 37/1995"
+  },
+  {
+   "posle_clana": "62",
+   "tekst": "*Službeni list SFRJ, broj 37/1995"
+  },
+  {
+   "posle_clana": "63",
+   "tekst": "Brisan je (vidi član 9. Pravilnika - 37/1995-1)."
+  }
+ ]
+}

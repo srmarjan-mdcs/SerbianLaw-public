@@ -1,0 +1,89 @@
+{
+  "id": "pravilnik-o-kvalitetu-i-drugim-zahtevima-za-enzimske-preparate-za-prehrambene-proizvode",
+  "naziv": "Pravilnik o kvalitetu i drugim zahtevima za enzimske preparate za prehrambene proizvode",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-standardizaciji",
+      "clanovi": [
+        "9",
+        "11"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "56/2003",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2003-12-26"
+    },
+    {
+      "broj": "4/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2efaf857-6e11-4952-80b1-4aa58e008c90",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2efaf857-6e11-4952-80b1-4aa58e008c90?lawActId=421349",
+    "pis_guid": "2efaf857-6e11-4952-80b1-4aa58e008c90",
+    "pis_id": 421349,
+    "verzija_guid": "8FC5AEC3-1185-45E9-9B1B-6EEA86AE5AB2",
+    "eli": null,
+    "glasnici_u_pis": [
+      "17/2002",
+      "56/2003",
+      "4/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "594fa6b453338ea9a44fef7be59cb200d43d658440cb554360b3ca79378e30e8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[17/2002].datum_objave",
+      "sluzbeni_glasnik[4/2004].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 12/2002, 56/2003, 4/2004; registar: 17/2002, 56/2003, 4/2004"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

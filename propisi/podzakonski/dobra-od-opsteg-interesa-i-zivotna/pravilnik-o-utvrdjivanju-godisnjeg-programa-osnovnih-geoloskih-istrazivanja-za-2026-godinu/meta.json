@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-utvrdjivanju-godisnjeg-programa-osnovnih-geoloskih-istrazivanja-za-2026-godinu",
+  "naziv": "Pravilnik o utvrđivanju Godišnjeg programa osnovnih geoloških istraživanja za 2026. godinu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rudarstva i energetike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-rudarstvu-i-geoloskim-istrazivanjima",
+      "clanovi": [
+        "20"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "4. Rude i geološka istraživanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "34/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "34/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a28c5da9-0c4b-483b-9905-12b26fd87658",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a28c5da9-0c4b-483b-9905-12b26fd87658?lawActId=439964",
+    "pis_guid": "a28c5da9-0c4b-483b-9905-12b26fd87658",
+    "pis_id": 439964,
+    "verzija_guid": "1ec3485b-5245-4bc9-9d70-a4a41d5836a3",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2026/34/4",
+    "glasnici_u_pis": [
+      "34/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d000352f07b1f555c903b252442385837405b466ebd7489101dc8575f2db623f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

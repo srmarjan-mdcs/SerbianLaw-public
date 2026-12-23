@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-postupku-aktiviranja-bankarske-garancije-i-o-nacinu-koriscenja-sredstava-banka",
+  "naziv": "Pravilnik o postupku aktiviranja bankarske garancije i o načinu korišćenja sredstava bankarske garancije",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-duvanu",
+      "clanovi": [
+        "40"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "6. Duvan"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "114/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-12-23"
+    },
+    {
+      "broj": "93/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-11-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "93/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/45d8400d-08da-4632-be69-142060a992f3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/45d8400d-08da-4632-be69-142060a992f3?lawActId=425658",
+    "pis_guid": "45d8400d-08da-4632-be69-142060a992f3",
+    "pis_id": 425658,
+    "verzija_guid": "46D67E1E-A7BC-476E-8BA0-D6D2D2281C21",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2005/114/3",
+    "glasnici_u_pis": [
+      "114/2005",
+      "93/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a6da362986884adf613b03c28374afa56ebbe20ac0000d034963d454fe4b8c4c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

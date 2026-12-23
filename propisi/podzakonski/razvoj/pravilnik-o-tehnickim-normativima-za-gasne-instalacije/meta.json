@@ -1,0 +1,76 @@
+{
+  "id": "pravilnik-o-tehnickim-normativima-za-gasne-instalacije",
+  "naziv": "Pravilnik o tehničkim normativima za gasne instalacije",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-standardizaciji",
+      "clanovi": [
+        "80",
+        "81"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "20/1992",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1992-07-10"
+    },
+    {
+      "broj": "33/1992",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1992-09-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "33/1992",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/96458c7e-8873-4a74-8287-dedf08f8bf43",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/96458c7e-8873-4a74-8287-dedf08f8bf43?lawActId=421367",
+    "pis_guid": "96458c7e-8873-4a74-8287-dedf08f8bf43",
+    "pis_id": 421367,
+    "verzija_guid": "5DC9B819-F447-4E40-BED4-04299AE7F53D",
+    "eli": "/eli/rep/slsrj/drugidrzavniorganiorganizacije/pravilnik/1992/20/13",
+    "glasnici_u_pis": [
+      "20/1992",
+      "33/1992"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "16d47ef7ea010b2d1978367c576c6514a41102602fa6759910bf8300afe2388c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

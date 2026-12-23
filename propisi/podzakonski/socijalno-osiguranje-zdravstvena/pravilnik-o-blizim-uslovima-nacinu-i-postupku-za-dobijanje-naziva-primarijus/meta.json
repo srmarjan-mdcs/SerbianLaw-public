@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-blizim-uslovima-nacinu-i-postupku-za-dobijanje-naziva-primarijus",
+  "naziv": "Pravilnik o bližim uslovima, načinu i postupku za dobijanje naziva primarijus",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "180"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "2. Zdravstvena zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "151/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "151/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/283deaac-fc38-42a6-bb19-5f8924ae4ec8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/283deaac-fc38-42a6-bb19-5f8924ae4ec8?lawActId=431274",
+    "pis_guid": "283deaac-fc38-42a6-bb19-5f8924ae4ec8",
+    "pis_id": 431274,
+    "verzija_guid": "FDD9A2C8-8C27-46EC-8BDA-741E0FE2097F",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2020/151/6",
+    "glasnici_u_pis": [
+      "151/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d334797528cd345cee3068c9cb941c3867d7d56a08e53ad0a0a58064fd4e7840",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

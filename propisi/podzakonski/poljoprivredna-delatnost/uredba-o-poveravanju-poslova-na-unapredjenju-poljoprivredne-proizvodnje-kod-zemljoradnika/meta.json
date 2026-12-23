@@ -1,0 +1,66 @@
+{
+  "id": "uredba-o-poveravanju-poslova-na-unapredjenju-poljoprivredne-proizvodnje-kod-zemljoradnika",
+  "naziv": "Uredba o poveravanju poslova na unapređenju poljoprivredne proizvodnje kod zemljoradnika, poljoprivrednih gazdinstava i drugih proizvođača",
+  "vrsta": "uredba",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 3. Zakona o poljoprivrednoj službi („Službeni glasnik RS“, broj 61/91)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "7. Poljoprivreda i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "56/1992",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1992-08-17"
+    },
+    {
+      "broj": "85/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-10-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "85/1993",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/93499576-1d94-40a4-88d2-512aad0b4225",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/93499576-1d94-40a4-88d2-512aad0b4225?lawActId=418602",
+    "pis_guid": "93499576-1d94-40a4-88d2-512aad0b4225",
+    "pis_id": 418602,
+    "verzija_guid": "3D36FBE2-4873-416C-B8BD-B860E6BE54A4",
+    "eli": "/eli/rep/sgrs/vlada/uredba/1992/56/2",
+    "glasnici_u_pis": [
+      "56/1992",
+      "85/1993"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fbec7efda1bf7b911da83e87577c55fac33625f4e6f12bffdacfe19e14bd70d9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

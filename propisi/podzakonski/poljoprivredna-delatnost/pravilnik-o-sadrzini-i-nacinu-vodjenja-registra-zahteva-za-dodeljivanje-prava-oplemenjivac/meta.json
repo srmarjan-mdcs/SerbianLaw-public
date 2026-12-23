@@ -1,0 +1,62 @@
+{
+  "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-registra-zahteva-za-dodeljivanje-prava-oplemenjivac",
+  "naziv": "Pravilnik o sadržini i načinu vođenja Registra zahteva za dodeljivanje prava oplemenjivača biljnih sorti, Registra zaštićenih biljnih sorti, Registra prenesenih prava oplemenjivača i Registra ugovora o licenci",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-prava-oplemenjivaca-biljnih-sorti",
+      "clanovi": [
+        "17",
+        "22",
+        "29",
+        "30"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "70/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-08-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "70/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7335ca68-e02e-43d5-8e4a-e27dcb391082",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7335ca68-e02e-43d5-8e4a-e27dcb391082?lawActId=425693",
+    "pis_guid": "7335ca68-e02e-43d5-8e4a-e27dcb391082",
+    "pis_id": 425693,
+    "verzija_guid": "8C847491-B065-4A9E-94DA-317EC5CB6FF3",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2009/70/8",
+    "glasnici_u_pis": [
+      "70/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "645c4e93705d511e6f0fa5fda876c26491004e944def23ea12bfbfbe6b822fcd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

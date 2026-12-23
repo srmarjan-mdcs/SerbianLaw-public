@@ -1,0 +1,3243 @@
+{
+ "akt": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu",
+ "verzija": "57/1975",
+ "uvod": [
+  "Na osnovu člana 136. tačka 1. Zakona o osnovama sistema veza (“Službeni list SFRJ”, br. 24/74), u sporazumu sa predsednikom Saveznog komiteta za energetiku i industriju, presednik Saveznog komiteta za saobraćaj i veze propisuje",
+  "PRAVILNIK",
+  "O TEHNIČKO-EKSPLOATACIONIM USLOVIMA RADIO-DIFUZNIH STANICA ZA FREKVENCIJSKI MODULISANE EMISIJE",
+  "„Službeni list SFRJ”, broj 57 od 5. decembra 1975."
+ ],
+ "sluzbeni_glasnik": [
+  "57/1975"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "I. Opšte odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom utvrđuju se frekvencijsko područje i radio-kanali za rad radio-difuznih predajnika frekvencijski modulisanih emisija i propisuju minimalne tehničke karakteristike prijemnog signala i radio-difuznih predajnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-1/st-1"
+    },
+    {
+     "tekst": "Frekvencijsko područje, radio-kanali i tehničke karakteristike prijemnog signala i predajnika iz stava 1. ovog člana moraju da obezbeđuju neometan prijem frekvencijski modulisanih radio-difuznih emisija i da ne stvaraju smetnje drugim radio-službama.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-1/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "I. Opšte odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-difuzne stanice za frekvencijski modulisane emisije mogu se koristiti samo ako ispunjavaju uslove predviđene ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "I. Opšte odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izrazi navedeni u ovom pravilniku imaju sledeća značenja, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-3/st-1/t-1",
+       "tekst": "1) koeficijent stojećih talasa (stepen neprilagođenja) „s” je određen odnosom:"
+      }
+     ],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-3/st-1"
+    },
+    {
+     "tekst": "gde je:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-3/st-2"
+    },
+    {
+     "tekst": "U = visokofrekventni napon,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-3/st-3"
+    },
+    {
+     "tekst": "r = koeficijent refleksije;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-3/st-4/t-1",
+       "tekst": "2) radna frekvencija je frekvencija ma kog predajnika, ako je modulacioni signal jednak nuli;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-3/st-4/t-2",
+       "tekst": "3) nominalna frekvencija nosećeg signala predajnika je frekvencija određena dozvolom za postavljanje ili rad;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-3/st-4/t-3",
+       "tekst": "4) harmonične frekvencije nosećeg signala predajnika su one frekvencije koje predstavljaju celi umnožak radne frekvencije;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-3/st-4/t-4",
+       "tekst": "5) ulazni oslabljivač modulara je sklop električnih elemenata kojim se nivo modulišućih signala može podešavati;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-3/st-4/t-5",
+       "tekst": "6) impedanca je kompleksna otpornost jednog ili više električnih elemenata;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-3/st-4/t-6",
+       "tekst": "7) centralna frekvencija je ona frekvencija koja se nalazi u centru frekvencijskog opsega, zauzetog nekom emisijom."
+      }
+     ],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-3/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "II. Tehničke karakteristike sistema frekvencijski modulisanih radio-difuznih emisija",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Frekvencijski modulisanim radio-difuznim emisijama (u daljem tekstu: FM radio-difuzija) se određuje rad u frekvencijskom području od 87,5 do 104 MHz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "II. Tehničke karakteristike sistema frekvencijski modulisanih radio-difuznih emisija",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kao osnova za raspodelu radio-kanala služi međunarodna raspodela frekvencija utvrđena u Stokholmu 1961. i Darmštatu 1971. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-1"
+    },
+    {
+     "tekst": "Razmak između dva uzastopna radio-kanala je 100 KNz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-2"
+    },
+    {
+     "tekst": "Radio-difuzni opseg, od 87,5 do 104 MHz, sadrži 164 radio-kanala sa određenim nominalnim frekvencijama, i to:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-3"
+    },
+    {
+     "tekst": "Radio kanal",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-4"
+    },
+    {
+     "tekst": "Nominalna frekvencija (MHz)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-5"
+    },
+    {
+     "tekst": "Radio-kanal",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-6"
+    },
+    {
+     "tekst": "Nominalna frekvencija (MHz)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-7"
+    },
+    {
+     "tekst": "Radio-kanal",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-8"
+    },
+    {
+     "tekst": "Nominalna frekvencija (MHz)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-9"
+    },
+    {
+     "tekst": "Radio-kanal",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-10"
+    },
+    {
+     "tekst": "Nominalna frekvencija (MHz)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-11"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-12"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-13"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-14"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-15"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-16"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-17"
+    },
+    {
+     "tekst": "7",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-18"
+    },
+    {
+     "tekst": "8",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-19"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-20"
+    },
+    {
+     "tekst": "87,6",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-21"
+    },
+    {
+     "tekst": "42",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-22"
+    },
+    {
+     "tekst": "91,7",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-23"
+    },
+    {
+     "tekst": "83",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-24"
+    },
+    {
+     "tekst": "95,8",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-25"
+    },
+    {
+     "tekst": "124",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-26"
+    },
+    {
+     "tekst": "99,9",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-27"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-28"
+    },
+    {
+     "tekst": "87,7",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-29"
+    },
+    {
+     "tekst": "43",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-30"
+    },
+    {
+     "tekst": "91,8",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-31"
+    },
+    {
+     "tekst": "84",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-32"
+    },
+    {
+     "tekst": "95,9",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-33"
+    },
+    {
+     "tekst": "125",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-34"
+    },
+    {
+     "tekst": "100,0",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-35"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-36"
+    },
+    {
+     "tekst": "87,8",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-37"
+    },
+    {
+     "tekst": "44",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-38"
+    },
+    {
+     "tekst": "91,9",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-39"
+    },
+    {
+     "tekst": "85",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-40"
+    },
+    {
+     "tekst": "96,0",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-41"
+    },
+    {
+     "tekst": "126",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-42"
+    },
+    {
+     "tekst": "100,1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-43"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-44"
+    },
+    {
+     "tekst": "87,9",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-45"
+    },
+    {
+     "tekst": "45",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-46"
+    },
+    {
+     "tekst": "92,0",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-47"
+    },
+    {
+     "tekst": "86",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-48"
+    },
+    {
+     "tekst": "96,1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-49"
+    },
+    {
+     "tekst": "127",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-50"
+    },
+    {
+     "tekst": "100,2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-51"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-52"
+    },
+    {
+     "tekst": "88,0",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-53"
+    },
+    {
+     "tekst": "46",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-54"
+    },
+    {
+     "tekst": "92,1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-55"
+    },
+    {
+     "tekst": "87",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-56"
+    },
+    {
+     "tekst": "96,2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-57"
+    },
+    {
+     "tekst": "128",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-58"
+    },
+    {
+     "tekst": "100,3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-59"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-60"
+    },
+    {
+     "tekst": "88,1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-61"
+    },
+    {
+     "tekst": "47",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-62"
+    },
+    {
+     "tekst": "92,2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-63"
+    },
+    {
+     "tekst": "88",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-64"
+    },
+    {
+     "tekst": "96,3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-65"
+    },
+    {
+     "tekst": "129",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-66"
+    },
+    {
+     "tekst": "100,4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-67"
+    },
+    {
+     "tekst": "7",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-68"
+    },
+    {
+     "tekst": "88,2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-69"
+    },
+    {
+     "tekst": "48",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-70"
+    },
+    {
+     "tekst": "92,3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-71"
+    },
+    {
+     "tekst": "89",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-72"
+    },
+    {
+     "tekst": "96,4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-73"
+    },
+    {
+     "tekst": "130",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-74"
+    },
+    {
+     "tekst": "100,5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-75"
+    },
+    {
+     "tekst": "8",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-76"
+    },
+    {
+     "tekst": "88,3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-77"
+    },
+    {
+     "tekst": "49",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-78"
+    },
+    {
+     "tekst": "92,4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-79"
+    },
+    {
+     "tekst": "90",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-80"
+    },
+    {
+     "tekst": "96,5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-81"
+    },
+    {
+     "tekst": "131",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-82"
+    },
+    {
+     "tekst": "100,6",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-83"
+    },
+    {
+     "tekst": "9",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-84"
+    },
+    {
+     "tekst": "88,4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-85"
+    },
+    {
+     "tekst": "50",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-86"
+    },
+    {
+     "tekst": "92,5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-87"
+    },
+    {
+     "tekst": "91",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-88"
+    },
+    {
+     "tekst": "96,6",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-89"
+    },
+    {
+     "tekst": "132",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-90"
+    },
+    {
+     "tekst": "100,7",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-91"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-92"
+    },
+    {
+     "tekst": "88,5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-93"
+    },
+    {
+     "tekst": "51",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-94"
+    },
+    {
+     "tekst": "92,6",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-95"
+    },
+    {
+     "tekst": "92",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-96"
+    },
+    {
+     "tekst": "96,7",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-97"
+    },
+    {
+     "tekst": "133",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-98"
+    },
+    {
+     "tekst": "100,8",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-99"
+    },
+    {
+     "tekst": "11",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-100"
+    },
+    {
+     "tekst": "88,6",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-101"
+    },
+    {
+     "tekst": "52",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-102"
+    },
+    {
+     "tekst": "92,7",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-103"
+    },
+    {
+     "tekst": "93",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-104"
+    },
+    {
+     "tekst": "96,8",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-105"
+    },
+    {
+     "tekst": "134",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-106"
+    },
+    {
+     "tekst": "100,9",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-107"
+    },
+    {
+     "tekst": "12",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-108"
+    },
+    {
+     "tekst": "88,7",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-109"
+    },
+    {
+     "tekst": "53",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-110"
+    },
+    {
+     "tekst": "92,8",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-111"
+    },
+    {
+     "tekst": "94",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-112"
+    },
+    {
+     "tekst": "96,9",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-113"
+    },
+    {
+     "tekst": "135",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-114"
+    },
+    {
+     "tekst": "101,0",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-115"
+    },
+    {
+     "tekst": "13",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-116"
+    },
+    {
+     "tekst": "88,8",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-117"
+    },
+    {
+     "tekst": "54",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-118"
+    },
+    {
+     "tekst": "92,9",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-119"
+    },
+    {
+     "tekst": "95",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-120"
+    },
+    {
+     "tekst": "97,0",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-121"
+    },
+    {
+     "tekst": "136",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-122"
+    },
+    {
+     "tekst": "101,1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-123"
+    },
+    {
+     "tekst": "14",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-124"
+    },
+    {
+     "tekst": "88,9",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-125"
+    },
+    {
+     "tekst": "55",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-126"
+    },
+    {
+     "tekst": "93,0",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-127"
+    },
+    {
+     "tekst": "96",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-128"
+    },
+    {
+     "tekst": "97,1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-129"
+    },
+    {
+     "tekst": "137",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-130"
+    },
+    {
+     "tekst": "101,2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-131"
+    },
+    {
+     "tekst": "15",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-132"
+    },
+    {
+     "tekst": "89,0",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-133"
+    },
+    {
+     "tekst": "56",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-134"
+    },
+    {
+     "tekst": "93,1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-135"
+    },
+    {
+     "tekst": "97",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-136"
+    },
+    {
+     "tekst": "97,2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-137"
+    },
+    {
+     "tekst": "138",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-138"
+    },
+    {
+     "tekst": "101,3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-139"
+    },
+    {
+     "tekst": "16",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-140"
+    },
+    {
+     "tekst": "89,1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-141"
+    },
+    {
+     "tekst": "57",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-142"
+    },
+    {
+     "tekst": "93,2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-143"
+    },
+    {
+     "tekst": "98",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-144"
+    },
+    {
+     "tekst": "97,3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-145"
+    },
+    {
+     "tekst": "139",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-146"
+    },
+    {
+     "tekst": "101,4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-147"
+    },
+    {
+     "tekst": "17",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-148"
+    },
+    {
+     "tekst": "89,2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-149"
+    },
+    {
+     "tekst": "58",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-150"
+    },
+    {
+     "tekst": "93,3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-151"
+    },
+    {
+     "tekst": "99",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-152"
+    },
+    {
+     "tekst": "97,4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-153"
+    },
+    {
+     "tekst": "140",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-154"
+    },
+    {
+     "tekst": "101,5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-155"
+    },
+    {
+     "tekst": "18",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-156"
+    },
+    {
+     "tekst": "89,3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-157"
+    },
+    {
+     "tekst": "59",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-158"
+    },
+    {
+     "tekst": "93,4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-159"
+    },
+    {
+     "tekst": "100",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-160"
+    },
+    {
+     "tekst": "97,5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-161"
+    },
+    {
+     "tekst": "141",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-162"
+    },
+    {
+     "tekst": "101,6",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-163"
+    },
+    {
+     "tekst": "19",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-164"
+    },
+    {
+     "tekst": "89,4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-165"
+    },
+    {
+     "tekst": "60",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-166"
+    },
+    {
+     "tekst": "93,5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-167"
+    },
+    {
+     "tekst": "101",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-168"
+    },
+    {
+     "tekst": "97,6",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-169"
+    },
+    {
+     "tekst": "142",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-170"
+    },
+    {
+     "tekst": "101,7",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-171"
+    },
+    {
+     "tekst": "20",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-172"
+    },
+    {
+     "tekst": "89,5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-173"
+    },
+    {
+     "tekst": "61",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-174"
+    },
+    {
+     "tekst": "93,6",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-175"
+    },
+    {
+     "tekst": "102",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-176"
+    },
+    {
+     "tekst": "97,7",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-177"
+    },
+    {
+     "tekst": "143",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-178"
+    },
+    {
+     "tekst": "101,8",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-179"
+    },
+    {
+     "tekst": "21",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-180"
+    },
+    {
+     "tekst": "89,6",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-181"
+    },
+    {
+     "tekst": "62",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-182"
+    },
+    {
+     "tekst": "93,7",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-183"
+    },
+    {
+     "tekst": "103",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-184"
+    },
+    {
+     "tekst": "97,8",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-185"
+    },
+    {
+     "tekst": "144",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-186"
+    },
+    {
+     "tekst": "101,9",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-187"
+    },
+    {
+     "tekst": "22",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-188"
+    },
+    {
+     "tekst": "89,7",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-189"
+    },
+    {
+     "tekst": "63",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-190"
+    },
+    {
+     "tekst": "93,8",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-191"
+    },
+    {
+     "tekst": "104",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-192"
+    },
+    {
+     "tekst": "97,9",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-193"
+    },
+    {
+     "tekst": "145",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-194"
+    },
+    {
+     "tekst": "102,0",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-195"
+    },
+    {
+     "tekst": "23",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-196"
+    },
+    {
+     "tekst": "89,8",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-197"
+    },
+    {
+     "tekst": "64",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-198"
+    },
+    {
+     "tekst": "93,9",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-199"
+    },
+    {
+     "tekst": "105",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-200"
+    },
+    {
+     "tekst": "98,0",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-201"
+    },
+    {
+     "tekst": "146",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-202"
+    },
+    {
+     "tekst": "102,1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-203"
+    },
+    {
+     "tekst": "24",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-204"
+    },
+    {
+     "tekst": "89,9",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-205"
+    },
+    {
+     "tekst": "65",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-206"
+    },
+    {
+     "tekst": "94,0",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-207"
+    },
+    {
+     "tekst": "106",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-208"
+    },
+    {
+     "tekst": "98,1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-209"
+    },
+    {
+     "tekst": "147",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-210"
+    },
+    {
+     "tekst": "102,2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-211"
+    },
+    {
+     "tekst": "25",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-212"
+    },
+    {
+     "tekst": "90,0",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-213"
+    },
+    {
+     "tekst": "66",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-214"
+    },
+    {
+     "tekst": "94,1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-215"
+    },
+    {
+     "tekst": "107",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-216"
+    },
+    {
+     "tekst": "98,2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-217"
+    },
+    {
+     "tekst": "148",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-218"
+    },
+    {
+     "tekst": "102,3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-219"
+    },
+    {
+     "tekst": "26",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-220"
+    },
+    {
+     "tekst": "90,1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-221"
+    },
+    {
+     "tekst": "67",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-222"
+    },
+    {
+     "tekst": "94,2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-223"
+    },
+    {
+     "tekst": "108",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-224"
+    },
+    {
+     "tekst": "98,3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-225"
+    },
+    {
+     "tekst": "149",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-226"
+    },
+    {
+     "tekst": "102,4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-227"
+    },
+    {
+     "tekst": "27",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-228"
+    },
+    {
+     "tekst": "90,2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-229"
+    },
+    {
+     "tekst": "68",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-230"
+    },
+    {
+     "tekst": "94,3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-231"
+    },
+    {
+     "tekst": "109",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-232"
+    },
+    {
+     "tekst": "98,4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-233"
+    },
+    {
+     "tekst": "150",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-234"
+    },
+    {
+     "tekst": "102,5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-235"
+    },
+    {
+     "tekst": "28",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-236"
+    },
+    {
+     "tekst": "90,3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-237"
+    },
+    {
+     "tekst": "69",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-238"
+    },
+    {
+     "tekst": "94,4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-239"
+    },
+    {
+     "tekst": "110",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-240"
+    },
+    {
+     "tekst": "98,5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-241"
+    },
+    {
+     "tekst": "151",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-242"
+    },
+    {
+     "tekst": "102,6",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-243"
+    },
+    {
+     "tekst": "29",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-244"
+    },
+    {
+     "tekst": "90,4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-245"
+    },
+    {
+     "tekst": "70",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-246"
+    },
+    {
+     "tekst": "94,5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-247"
+    },
+    {
+     "tekst": "111",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-248"
+    },
+    {
+     "tekst": "98,6",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-249"
+    },
+    {
+     "tekst": "152",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-250"
+    },
+    {
+     "tekst": "102,7",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-251"
+    },
+    {
+     "tekst": "30",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-252"
+    },
+    {
+     "tekst": "90,5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-253"
+    },
+    {
+     "tekst": "71",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-254"
+    },
+    {
+     "tekst": "94,6",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-255"
+    },
+    {
+     "tekst": "112",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-256"
+    },
+    {
+     "tekst": "98,7",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-257"
+    },
+    {
+     "tekst": "153",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-258"
+    },
+    {
+     "tekst": "102,8",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-259"
+    },
+    {
+     "tekst": "31",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-260"
+    },
+    {
+     "tekst": "90,6",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-261"
+    },
+    {
+     "tekst": "72",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-262"
+    },
+    {
+     "tekst": "94,7",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-263"
+    },
+    {
+     "tekst": "113",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-264"
+    },
+    {
+     "tekst": "98,8",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-265"
+    },
+    {
+     "tekst": "154",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-266"
+    },
+    {
+     "tekst": "102,9",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-267"
+    },
+    {
+     "tekst": "32",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-268"
+    },
+    {
+     "tekst": "90,7",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-269"
+    },
+    {
+     "tekst": "73",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-270"
+    },
+    {
+     "tekst": "94,8",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-271"
+    },
+    {
+     "tekst": "114",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-272"
+    },
+    {
+     "tekst": "98,9",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-273"
+    },
+    {
+     "tekst": "155",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-274"
+    },
+    {
+     "tekst": "103,0",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-275"
+    },
+    {
+     "tekst": "33",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-276"
+    },
+    {
+     "tekst": "90,8",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-277"
+    },
+    {
+     "tekst": "74",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-278"
+    },
+    {
+     "tekst": "94,9",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-279"
+    },
+    {
+     "tekst": "115",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-280"
+    },
+    {
+     "tekst": "99,0",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-281"
+    },
+    {
+     "tekst": "156",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-282"
+    },
+    {
+     "tekst": "103,1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-283"
+    },
+    {
+     "tekst": "34",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-284"
+    },
+    {
+     "tekst": "90,9",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-285"
+    },
+    {
+     "tekst": "75",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-286"
+    },
+    {
+     "tekst": "95,0",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-287"
+    },
+    {
+     "tekst": "116",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-288"
+    },
+    {
+     "tekst": "99,1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-289"
+    },
+    {
+     "tekst": "157",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-290"
+    },
+    {
+     "tekst": "103,2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-291"
+    },
+    {
+     "tekst": "35",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-292"
+    },
+    {
+     "tekst": "91,0",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-293"
+    },
+    {
+     "tekst": "76",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-294"
+    },
+    {
+     "tekst": "95,1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-295"
+    },
+    {
+     "tekst": "117",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-296"
+    },
+    {
+     "tekst": "99,2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-297"
+    },
+    {
+     "tekst": "158",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-298"
+    },
+    {
+     "tekst": "103,3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-299"
+    },
+    {
+     "tekst": "36",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-300"
+    },
+    {
+     "tekst": "91,1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-301"
+    },
+    {
+     "tekst": "77",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-302"
+    },
+    {
+     "tekst": "95,2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-303"
+    },
+    {
+     "tekst": "118",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-304"
+    },
+    {
+     "tekst": "99,3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-305"
+    },
+    {
+     "tekst": "159",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-306"
+    },
+    {
+     "tekst": "103,4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-307"
+    },
+    {
+     "tekst": "37",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-308"
+    },
+    {
+     "tekst": "91,2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-309"
+    },
+    {
+     "tekst": "78",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-310"
+    },
+    {
+     "tekst": "95,3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-311"
+    },
+    {
+     "tekst": "119",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-312"
+    },
+    {
+     "tekst": "99,4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-313"
+    },
+    {
+     "tekst": "160",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-314"
+    },
+    {
+     "tekst": "103,5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-315"
+    },
+    {
+     "tekst": "38",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-316"
+    },
+    {
+     "tekst": "91,3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-317"
+    },
+    {
+     "tekst": "79",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-318"
+    },
+    {
+     "tekst": "95,4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-319"
+    },
+    {
+     "tekst": "120",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-320"
+    },
+    {
+     "tekst": "99,5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-321"
+    },
+    {
+     "tekst": "161",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-322"
+    },
+    {
+     "tekst": "103,6",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-323"
+    },
+    {
+     "tekst": "39",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-324"
+    },
+    {
+     "tekst": "91,4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-325"
+    },
+    {
+     "tekst": "80",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-326"
+    },
+    {
+     "tekst": "95,5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-327"
+    },
+    {
+     "tekst": "121",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-328"
+    },
+    {
+     "tekst": "99,6",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-329"
+    },
+    {
+     "tekst": "162",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-330"
+    },
+    {
+     "tekst": "103,7",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-331"
+    },
+    {
+     "tekst": "40",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-332"
+    },
+    {
+     "tekst": "91,5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-333"
+    },
+    {
+     "tekst": "81",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-334"
+    },
+    {
+     "tekst": "95,6",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-335"
+    },
+    {
+     "tekst": "122",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-336"
+    },
+    {
+     "tekst": "99,7",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-337"
+    },
+    {
+     "tekst": "163",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-338"
+    },
+    {
+     "tekst": "103,8",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-339"
+    },
+    {
+     "tekst": "41",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-340"
+    },
+    {
+     "tekst": "91,6",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-341"
+    },
+    {
+     "tekst": "82",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-342"
+    },
+    {
+     "tekst": "95,7",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-343"
+    },
+    {
+     "tekst": "123",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-344"
+    },
+    {
+     "tekst": "99,8",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5/st-345"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "103,9",
+   "deo": null,
+   "glava": null,
+   "odeljak": "164",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Razlika između centralne frekvencije signala FM radio-difuzije pri 100% modulaciji i dodeljene frekvencije ne sme biti veća od ± 2 kHz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-6/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "164",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Maksimalna promena trenutne frekvencije nosećeg signala u procesu modulacije (u daljem tekstu: maksimalna devijacija frekvencije) ne sme biti veća od ± 75 kHz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "164",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U FM radio-difuziji stereofonski program se prenosi pilot-signal sistemom.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-8/st-1"
+    },
+    {
+     "tekst": "U pilot-signal sistemu modulacioni signal (stereofonski multipleksni signal) sastoji se iz kompatibilnog monofonskog signala, transponovanog stereofonskog signala i pilot-signala.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-8/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "164",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kompatibilni monofonski signal, koji je jednak poluzbiru levog signala (L) i desnog signala (D) određuje devijaciju frekvencije nosećeg signala tako da ne prelazi 90% maksimalne devijacije frekvencije.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-9/st-1"
+    },
+    {
+     "tekst": "Transponovani stereofonski signal nastaje kad stereofonski signal jednak polurazlici levog (L) i desnog (D) signala amplitudno moduliše signal pomoćne noseće frekvencije koji biva potisnut.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-9/st-2"
+    },
+    {
+     "tekst": "Devijacija transponovanog stereofonskog signala ne sme da prelazi 90% maksimalne devijacije frekvencije.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-9/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "164",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Frekvencija pomoćnog nosećeg signala iznosi 38000 Hz ± 4 Hz. Preostali deo potisnutog pomoćnog nosećeg signala određuje devijaciju frekvencije nosećeg signala tako da ne prelazi 1% maksimalne devijacije frekvencije.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "164",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pilot-signal, čija je frekvencija jednaka polovini frekvencije pomoćnog nosećeg signala, odnosno 19000 Hz ± 2 Hz, određuje devijaciju frekvencije nosećeg signala između 8% i 10% maksimalne devijacije frekvencije.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "164",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odnos faznih stanova pilot-signala i pomoćnog nosećeg signala je takav da pri svakom prolasku pilot-signala kroz nulu pomoćni noseći signal preseca vremensku osu u pozitivnom smeru.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-12/st-1"
+    },
+    {
+     "tekst": "Razlika faznih stavova pilot-signala i pomoćnog nosećeg signala ne sme da prelazi ±3°.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-12/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "164",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U FM radio-difuziji stereofonskog programa pozitivnim vrednostima modulacionog signala odgovara pozitivan priraštaj frekvencije nosećeg signala.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "164",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U FM radio-difuziji za posebne potrebe prenosi se dodatni monofonski signal frekvencijskom modulacijom pomoćnog nosećeg signala.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-14/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "164",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Frekvencija pomoćnog nosećeg signala za prenos dodatnog monofonskog signala iznosi 67 kHz ±10 Hz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-15/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "164",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pomoćni noseći signal pri prenosu dodatnog monofonskog signala određuje devijaciju frekvencije nosećeg signala tako da ne prelazi 10% maksimalne devijacije frekvencije.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-16/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "164",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pri prenosu dodatnog monofonskog signala osnovni monofonski signal ili stereofonski multipleksni signal određuje devijaciju frekvencije nosećeg signala tako da ne prelazi 90% maksimalne devijacije frekvencije.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-17/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "164",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Potrebna širina emisije za FM radio-difuziju iznosi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-18/st-1/t-1",
+       "tekst": "1) 180 kHz za prenos monofonskog programa sa dodatnim monofonskim signalom i bez njega;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-18/st-1/t-2",
+       "tekst": "2) 250 kHz za stereofonski program sa dodatnim monofonskim signalom i bez njega."
+      }
+     ],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-18/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "III. Minimalne tehničke karakteristike prijemnog signala u FM radio-difuziji",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U FM radio-difuziji prenosi se signal čije su minimalne tehničke karakteristike propisane ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-19/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "III. Minimalne tehničke karakteristike prijemnog signala u FM radio-difuziji",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U FM radio-difuziji prenošeni tonski signal sme biti u frekvencijskom području, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-20/st-1/t-1",
+       "tekst": "1) od 30 Hz do 15 kHz za prenos monofonskog i stereofonskog programa;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-20/st-1/t-2",
+       "tekst": "2) od 30 Hz do 7,5 kHz za prenos dodatnog monofonskog signala."
+      }
+     ],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-20/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "III. Minimalne tehničke karakteristike prijemnog signala u FM radio-difuziji",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U FM radio-difuziji, prenošeni modulacioni signal sme biti u frekvencijskom području, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-21/st-1/t-1",
+       "tekst": "1) od 30 Hz do 15 kHz za prenos monofonskog i stereofonskog programa;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-21/st-1/t-2",
+       "tekst": "2) od 30 Hz do 75 kHz za prenos dodatnog monofonskog signala."
+      }
+     ],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-21/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "III. Minimalne tehničke karakteristike prijemnog signala u FM radio-difuziji",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Amplitudno frekvencijska karakteristika prenosnog sistema u celom frekvencijskom području tonskog signala mora biti unutar ± 1 dB, referentno na 1 kHz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-22/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "III. Minimalne tehničke karakteristike prijemnog signala u FM radio-difuziji",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Komponente dodatnog monofonskog signala u opsegu stereofonskog multipleksnog signala moraju biti potisnute više od 60 dB u odnosu na signal od 1 kHz u monofonskom opsegu čija je jačina određena devijacijom frekvencije nosećeg signala od 60 kHz, odnosno maksimalna devijacija frekvencije dodatnog monofonskog signala ne sme biti veća od 1,8 kHz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-23/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "III. Minimalne tehničke karakteristike prijemnog signala u FM radio-difuziji",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Isticanje visokih tonskih frekvencija (preemfazis) u FM radio-difuziji određeno je za monofonski i stereofonski prenos vremenskom konstantom 50 s, a za prenos dodatnog monofonskog signala vremenskom konstantom 50, 75 ili 150 s.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-24/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "III. Minimalne tehničke karakteristike prijemnog signala u FM radio-difuziji",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ukupni koeficijent harmoničnih izobličenja tonskog signala za prenos monofonskog i stereofonskog programa pri devijaciji frekvencije od ± 75 kHz ne sme biti veći od 1%.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-25/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "III. Minimalne tehničke karakteristike prijemnog signala u FM radio-difuziji",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Maksimalna dozvoljena intermodulaciona izobličenja tonskog signala u obvojnici frekvencijski modulisanog nosećeg signala za prenos monofonskog i stereofonskog programa ne smeju biti veća od 0,6% za izobličenja drugog reda (d2), odnosno ne smeju biti veća od 1% za izobličenja trećeg rad (d3).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-26/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "III. Minimalne tehničke karakteristike prijemnog signala u FM radio-difuziji",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Slabljenje linearnog preslušavanja između oba stereofonska kanala (L i D) u oba pravca moraju iznositi najmanje 26 dB .",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-27/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U radio-saobraćaju može se koristiti radio-difuzni predajnik frekvencijski modulisanih emisija (u daljem tekstu: radio-difuzni FM predajnik) koji na mestu prijema daje signal tehničkih karakteristika propisanih u čl. 20. i 27. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-28/st-1"
+    },
+    {
+     "tekst": "Radio-difuzni FM predajnik mora biti izrađen tako da se može bez posebnog pribora podesiti na bilo koju frekvenciju u frekvencijskom području od 87,5 do 108 MHz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-28/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U frekvencijskom području od 87,5 MHz do 100 MHz, dozvoljeno odstupanje centralne frekvencije nosećeg signala za predajnike čija je srednja snaga veća od 50 W iznosi 20 h 10–6, odnosno 20 Hz/MHz, a za predajnike čija je srednja snaga manja od 50 W iznosi 50 h 10–6, odnosno 50 Hz/MHz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-29/st-1"
+    },
+    {
+     "tekst": "U frekvencijskom području preko 100 MHz dozvoljeno odstupanje centralne frekvencije nosećeg signala iznosi 20 h 10–6 odnosno 20 Hz/MHz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-29/st-2"
+    },
+    {
+     "tekst": "Vreme potrebno da se dostigne vrednost iz st. 1. i 2. ovog člana ne sme biti duže od 30 minuta po uključenju predajnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-29/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Stabilnost radne frekvencije nemodulisanog nosećeg signala radio-difuzije FM predajnika mora u periodu od tri meseca biti u granicama 1 kHz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-30/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-difuzni FM predajnik mora imati kompletnu tehničku dokumentaciju, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-31/st-1/t-1",
+       "tekst": "1) primopredajni merni protokol;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-31/st-1/t-2",
+       "tekst": "2) opis uređaja;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-31/st-1/t-3",
+       "tekst": "3) uputstvo za rukovanje i održavanje;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-31/st-1/t-4",
+       "tekst": "4) potpunu električnu šemu predajnika;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-31/st-1/t-5",
+       "tekst": "5) komplet montažnih šema;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-31/st-1/t-6",
+       "tekst": "6) specifikaciju ugrađenog materijala."
+      }
+     ],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-31/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-difuzni FM predajnik mora biti izrađen i postavljen tako da ispunjava uslove predviđene važećim propisima o zaštiti na radu.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-32/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-difuzni FM predajnik mora biti izrađen tako da zadovoljava minimalne tehničke karakteristike propisane ovim pravilnikom i u sledećim radnim uslovima:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-33/st-1/t-1",
+       "tekst": "1) odstupanje mrežnog napona od nominalne vrednosti između + 5% i – 10% (ne odnosi se na vrednosti za snagu);"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-33/st-1/t-2",
+       "tekst": "2) odstupanje frekvencije mreže od nominalne vrednosti (50 Hz) za ± 2%;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-33/st-1/t-3",
+       "tekst": "3) nadmorska visina od 2000 m;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-33/st-1/t-4",
+       "tekst": "4) temperatura ambijenta od – 10° do + 40°S;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-33/st-1/t-5",
+       "tekst": "5) relativna vlažnost u radnoj prostoriji do 90%;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-33/st-1/t-6",
+       "tekst": "6) jačina visokofrekventnog električnog polja u radnoj prostoriji na bilo kojoj frekvenciji do 10 V/m;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-33/st-1/t-7",
+       "tekst": "7) jačina magnetnog polja u radnoj prostoriji prouzrokovanog od frekvencije mreže (50 mOe)."
+      }
+     ],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-33/st-1"
+    },
+    {
+     "tekst": "Vrednosti navedene u tač. 6. i 7. stava 1. ovog člana treba utvrditi merenjima, i to samo u slučaju pojave smetnji.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-33/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pored instrumenata potrebnih za podešavanje, radio-difuzni FM predajnik čija je izlazna snaga jednaka ili veća od 1 kW mora imati i indikatore za:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-34/st-1/t-1",
+       "tekst": "1) izlaznu snagu;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-34/st-1/t-2",
+       "tekst": "2) reflektovanu snagu;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-34/st-1/t-3",
+       "tekst": "3) tačnost frekvencije nosećeg signala;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-34/st-1/t-4",
+       "tekst": "4) devijaciju frekvencije."
+      }
+     ],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-34/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-difuzni FM predajnici izlazne snage do 1 kW treba da budu izrađeni za jednofazni mrežni priključak 220 V i 50 Hz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-35/st-1"
+    },
+    {
+     "tekst": "Predajnici veće izlazne snage treba da budu izrađeni za trofazni priključak 220/380 V i 50 Hz, sa ravnomernom raspodelom opterećenja po fazama.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-35/st-2"
+    },
+    {
+     "tekst": "Predajnici predviđeni za napajanje iz jednosmernog izvora napajanja treba da budu izrađeni za napon od 12, 24 ili 48 V.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-35/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-difuzni FM predajnik čija je izlazna snaga jednaka ili veća od 0,5 kW mora imati zaštitu predajnika, sklopova, odnosno komponenata od posledica prekomernih povećanja refleksije, prekomernih promena radnih napona i struje i prekomernih temperatura.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-36/st-1"
+    },
+    {
+     "tekst": "Zaštitni uređaji moraju biti tako izrađeni da pri promeni radne frekvencije nije potrebno da se naknadno podešavaju.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-36/st-2"
+    },
+    {
+     "tekst": "Uređaji za zaštitu od povećanja refleksije moraju biti izrađeni tako da obezbeđuju najmanje tri uzastopna ponovna uključivanja predajnika pre konačnog isključenja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-36/st-3"
+    },
+    {
+     "tekst": "Ukupni broj ponovnih uključivanja predajnika mora biti registrovan posebnim brojačem.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-36/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-36"
+  },
+  {
+   "broj": "37",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zaštitni uređaji radio-difuznog FM predajnika moraju imati mogućnost proveravanja rada tih uređaja. Mora postojati mogućnost ponovnog postavljanja praga dejstva na propisanu vrednost.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-37/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-37"
+  },
+  {
+   "broj": "38",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-difuzni FM predajnik čija je izlazna snaga jednaka ili veća od 1 kW mora da ima signalna kola koja će signalizirati:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-38/st-1/t-1",
+       "tekst": "1) nedozvoljeno odstupanje od radne frekvencije,"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-38/st-1/t-2",
+       "tekst": "2) prekomernu devijaciju;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-38/st-1/t-3",
+       "tekst": "3) povećanje refleksije;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-38/st-1/t-4",
+       "tekst": "4) smanjenje izlazne snage;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-38/st-1/t-5",
+       "tekst": "5) povećanje temperature."
+      }
+     ],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-38/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-38"
+  },
+  {
+   "broj": "39",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Signalizacija na radio-difuznom FM predajniku mora se rasporediti tako da što detaljnije pokazuje redosled uklapanja pojedinih stepena predajnika i lokaciju greški koje su se pojavile.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-39/st-1"
+    },
+    {
+     "tekst": "Grešku koja se pojavi mora signalizirati i akustični uređaj. Akustični uređaj može se postaviti i van prostorije u kojoj se nalazi predajnik.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-39/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-39"
+  },
+  {
+   "broj": "40",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-difuzni FM predajnik mora biti električno zaštićen tako da se pri postavljanju većeg broja predajnika jedan uz drugog ne javljaju međusobne smetnje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-40/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-40"
+  },
+  {
+   "broj": "41",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-difuzni FM predajnik mora da bude izrađen tako da ima pobudni stepen na radnoj frekvenciji.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-41/st-1"
+    },
+    {
+     "tekst": "Pobudni stepen iz stava 1. ovog člana mora biti izrađen tako da se može izdvojiti iz predajnika i koristiti kao samostalna jedinica.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-41/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-41"
+  },
+  {
+   "broj": "42",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-difuzni FM predajnik treba da ima jednu od sledećih izlaznih snaga: 0,01 kW; 0,05 kW; 0,1 kW; 0,25 kW; 0,5 kW; 1 kW; 2 kW; 5 kW; 10 kW; 20 kW; 40 kW.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-42/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-42"
+  },
+  {
+   "broj": "43",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svaki stepen na radnoj frekvenciji radio-difuznog FM predajnika mora imati izlaznu impedancu 50 oma i ulaznu impedancu 50 oma, sa dopuštenim stepenom neprilagođenja s=1,5.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-43/st-1"
+    },
+    {
+     "tekst": "Izlazni priključci svakog stepena iz stava 1. ovog člana moraju biti izvedeni tako da ih je moguće preklopiti na antenu. To preklapanje mora biti takvo da se može i automatizovati.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-43/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-43"
+  },
+  {
+   "broj": "44",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-difuzni FM predajnik mora biti izrađen tako da daje nominalnu izlaznu snagu pri opterećenju od 50 oma, uz stepen neprilagođenja s=1,5.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-44/st-1"
+    },
+    {
+     "tekst": "Predajnik sa ugrađenom zaštitom mora se automatski isključivati ako je stepen neprilagođenja s veći od 1,5.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-44/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-44"
+  },
+  {
+   "broj": "45",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Merni visokofrekvencijski priključci radio-difuznih FM predajnika moraju biti unificirani.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-45/st-1"
+    },
+    {
+     "tekst": "U radio-saobraćaju upotrebljavaju se merni visokofrekvencijski N priključci.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-45/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-45"
+  },
+  {
+   "broj": "46",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za predajnike čija je srednja snaga veća od 25 W, srednja snaga sporednih zračenja na ma kojoj harmoničnoj ili sporednoj frekvenciji merena u odsustvu modulacije, a koja se prenosi na napojni vod antene, mora da bude 60 dB ispod srednje snage na radnoj frekvenciji i ne sme da prelazi vrednost od 1 mW.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-46/st-1"
+    },
+    {
+     "tekst": "Za predajnike čija je srednja snaga 25 W ili manja, srednja snaga sporednih zračenja na ma kojoj harmoničnoj ili sporednoj frekvenciji merena u odsustvu modulacije, a koja se prenosi na napojni vod antene, mora da bude 40 dB ispod srednje snage na radnoj frekvenciji i ne sme da prelazi vrednost od 25 W.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-46/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-46"
+  },
+  {
+   "broj": "47",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Modulator radio-difuznog FM predajnika mora biti tako izrađen da obezbeđuje linearnu modulaciju u granicama ± 100 kHz devijacije frekvencije nosećeg signala.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-47/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-47"
+  },
+  {
+   "broj": "48",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Devijacija frekvencije nosećeg signala, proizvedena na modulatoru radio-difuznog FM predajnika, ne sme pri istom ulaznom nivou modulacionog signala da odstupa više od ± 5% u toku rada predajnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-48/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-48"
+  },
+  {
+   "broj": "49",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Napon tonskog signala frekvencije od 1000 Hz i amplitude određene pokazivanjem koja dostiže 100% vrednosti na instrumentu male inertnosti (pikmetar), mora prouzrokovati devijaciju frekvencije nosećeg signala od ± 40 kHz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-49/st-1"
+    },
+    {
+     "tekst": "Uslov iz stava 1. ovog člana ostvaruje se naponom tonskog signala od 1,55 V mereno na ulazu modulatora.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-49/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-49"
+  },
+  {
+   "broj": "50",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ulazna impedanca modulatora radio-difuznog FM predajnika sa simetričnim ili asimetričnim priključkom, mora biti u frekvencijskom području prenošenog modulacionog signala jednaka ili veća od 2000 oma.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-50/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-50"
+  },
+  {
+   "broj": "51",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-difuzni FM predajnik mora na ulazu u modulator imati ulazni oslabljivač koji služi u merne svrhe i u normalnoj eksploataciji je isključen.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-51/st-1"
+    },
+    {
+     "tekst": "Ulazni oslabljivač modulatora treba da ima mogućnost grubog podešavanja napona iz člana 49. stav 2. ovog pravilnika, u stepenima po 1 dB od – 4 dB do + 8 dB i finog podešavanja napona u području jednog stepena.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-51/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-51"
+  },
+  {
+   "broj": "52",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Modulator radio-difuznog FM predajnika mora imati kolo za isticanje visokih tonskih frekvencija čija je karakteristika određena u članu 24. ovog pravilnika, sa mogućnošću isključenja tog kola.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-52/st-1"
+    },
+    {
+     "tekst": "Pri uključivanju kola za isticanje visokih tonskih frekvencija mora se uključiti i nisko-propusni filter za 15 kHz. Slabljenje tog filtera na 19 kHz mora biti najmanje 40 dB.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-52/st-2"
+    },
+    {
+     "tekst": "Dozvoljene tolerancije kola iz stava 1. ovog člana određene su dijagramom na slici 1.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-52/st-3"
+    },
+    {
+     "tekst": "Slika br. 1 objavljena je u „Službenom listu SFRJ”, broj 57/75. na str. 1551.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-52/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-52"
+  },
+  {
+   "broj": "53",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Amplitudno-frekvencijska karakteristika radio-difuznog FM predajnika mora biti u celom frekvencijskom području od 30 Hz do 43 kHz unutar ± 0,1 dB, a u frekvencijskom području od 43 kHz do 75 kHz unutar, ± 0,3 dB, referentno na 1000 Hz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-53/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-53"
+  },
+  {
+   "broj": "54",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Fazno-frekvencijska karakteristika radio-difuznog FM predajnika može u području od 30 Hz do 43 kHz odstupati od idealne fazno-frekvencijske karakteristike najviše 10 a u području od 43 kHz do 75 kHz najviše 30.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-54/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-54"
+  },
+  {
+   "broj": "55",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ukupni koeficijent harmoničnih izobličenja tonskog signal u modulisanom nosećem signalu na izlazu radio-difuznog FM predajnika u frekvencijskom području od 30 Hz do 15 kHz i pri devijaciji frekvencije od ± 75 kHz, ne sme biti veći od 0,7%.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-55/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-55"
+  },
+  {
+   "broj": "56",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Maksimalna dozvoljena intermodulaciona izobličenja modulacionog signala u modulisanom nosećem signalu na izlazu radio-difuznog FM predajnika u području frekvencije od 15 kHz do 53 kHz, ne smeju biti veća od 0,35% za izobličenja drugog reda (d2), odnosno veća od 0,5% za izobličenja trećeg reda (d3).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-56/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-56"
+  },
+  {
+   "broj": "57",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Potiskivanje signala smetnji usled parazitne frekvencijske modulacije u odnosu na koristan tonski signal frekvencije 1000 Hz, koji daje devijaciju frekvencije nosećeg signala od ± 40 kHz, treba da je pri modulaciji monofonskim signalom veće od 60 dB.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-57/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-57"
+  },
+  {
+   "broj": "58",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Potiskivanje šuma usled parazitne frekvencijske modulacije u odnosu na koristan tonski signal frekvencije 1000 Hz, koji daje devijaciju frekvencije nosećeg signala od ± 40 kHz, treba da je:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-58/st-1/t-1",
+       "tekst": "1) veće od 66 dB pri modulaciji monofonskim signalom;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-58/st-1/t-2",
+       "tekst": "2) veće od 60 dB pri modulaciji stereofonskim signalom."
+      }
+     ],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-58/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-58"
+  },
+  {
+   "broj": "59",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Potiskivanje signala smetnje usled parazitne amplitudne modulacije nosećeg signala u odnosu na 100% amplitudne modulacije mora da bude veće od 46 dB.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-59/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-59"
+  },
+  {
+   "broj": "60",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Potiskivanje šuma usled parazitne amplitudne modulacije nosećeg signala u odnosu na 100% amplitudne modulacije mora da bude veće od 54 dB.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-60/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-60"
+  },
+  {
+   "broj": "61",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "IV. Minimalne tehničke karakteristike frekvencijski modulisanih radio-difuznih predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Potiskivanje, sinhrone amplitudne modulacije pri frekvencijskoj modulaciji nosećeg signala korisnim tonskim signalom frekvencije 1000 Hz i devijacije frekvencije nosećeg signala od ± 40 kHz, mora u odnosu na 100% amplitudne modulacije da bude veće od 40 dB.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-61/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-61"
+  },
+  {
+   "broj": "62",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "V. Utvrđivanje tehničkih karakteristika radio-difuznih FM predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Utvrđivanje minimalnih tehničkih karakteristika radio-difuznih FM predajnika određenih ovim pravilnikom, vrši se mernim metodama koje su prepisane važećim jugoslovenskim standardima.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-62/st-1"
+    },
+    {
+     "tekst": "Slika br. 2 objavljena je u „Službenom listu SFRJ”, broj 57/75. na str. 1552.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-62/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-62"
+  },
+  {
+   "broj": "63",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "VI. Zaštita radio-difuznih frekvencijski modulisanih emisija",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Minimalna srednja vrednost elektromagnetnog polja (10 metara iznad površine zemlje) u FM radio-difuziji, koja daje zadovoljavajući prijem u zonama bez prisustva industrijskih i drugih radio-smetnji i koju treba zaštiti, iznosi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-63/st-1/t-1",
+       "tekst": "1) 50 V/m za monofonski prenos;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-63/st-1/t-2",
+       "tekst": "2) 250 V/m za stereofonski prenos."
+      }
+     ],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-63/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-63"
+  },
+  {
+   "broj": "64",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "VI. Zaštita radio-difuznih frekvencijski modulisanih emisija",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U prisustvu ometajućih signala koji su poreklom od industrijskih i drugih radio-smetnji, najmanja srednja vrednost elektromagnetnog polja (10 metara iznad površine zemlje) koju treba zaštititi, iznosi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-64/st-1/t-1",
+       "tekst": "1) u seoskim zonama:"
+      }
+     ],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-64/st-1"
+    },
+    {
+     "tekst": "– 50 mV/m za monofonski prenos;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-64/st-2"
+    },
+    {
+     "tekst": "– 0,5 mV/m za stereofonski prenos;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-64/st-3/t-1",
+       "tekst": "2) u naseljima gradskog karaktera:"
+      }
+     ],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-64/st-3"
+    },
+    {
+     "tekst": "– 1 mV/m za monofonski prenos;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-64/st-4"
+    },
+    {
+     "tekst": "– 2 mV/m za stereofonski prenos;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-64/st-5/t-1",
+       "tekst": "3) u zonama velikih gradova:"
+      }
+     ],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-64/st-5"
+    },
+    {
+     "tekst": "– 3 mV/m za monofonski prenos;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-64/st-6"
+    },
+    {
+     "tekst": "– 5 mV/m za stereofonski prenos.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-64/st-7"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-64"
+  },
+  {
+   "broj": "65",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "VI. Zaštita radio-difuznih frekvencijski modulisanih emisija",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Minimalna zaštita korisnog signala od smetnji na različitim frekvencijama zavisno od razlike nominalne frekvencije korisnog signala i frekvencije ometajućeg signala data je na slici 2 u kojoj:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-65/st-1/t-1",
+       "tekst": "1) kriva Am daje minimalne vrednosti zaštite FM radio-difuzije za trajne smetnje u funkciji frekvencijske razlike između korisnog i ometajućeg signala;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-65/st-1/t-2",
+       "tekst": "2) kriva Bm daje minimalne vrednosti zaštite FM radio-difuzije za slučaj troposferske interferencije, pri čemu je zadovoljavajući prijem za 99% vremena;"
+      },
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-65/st-1/t-3",
+       "tekst": "3) kriva As i Bs daju minimalnu vrednost zaštite, ako se iza demodulatora stereofonskog prijemnika nalazi filter nisko-propusnik konstruisan tako da potiskuje štetne frekvencije preko 50 kHz."
+      }
+     ],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-65/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-65"
+  },
+  {
+   "broj": "66",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "VII. Prelazne i završne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako radio-difuzni FM predajnici koji su postavljeni i pušteni u rad pre dana stupanja na snagu ovog pravilnika stvaraju smetnje u radio-saobraćaju, njihove tehničke karakteristike moraju se dovesti u sklad sa odredbama ovog pravilnika radi otklanjanja tih smetnji, u roku od šest meseci od dana utvrđivanja radio-smetnji.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-66/st-1"
+    },
+    {
+     "tekst": "Ako se tehničke karakteristike radio-difuznih FM predajnika ne mogu dovesti u sklad s odredbama ovog pravilnika u roku iz stava 1. ovog člana, ti predajnici se ne mogu koristiti.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-66/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-66"
+  },
+  {
+   "broj": "67",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "VII. Prelazne i završne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o otklanjanju smetnji kod frekvencijski modulisanih radio-difuznih emisija („Službeni list SFRJ”, br. 52/73), osim odredaba koje se odnose na minimalne tehničke karakteristike radio-difuznih prijemnika za frekvencijski modulisane emisije.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-67/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-67"
+  },
+  {
+   "broj": "68",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "VII. Prelazne i završne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom listu SFRJ”.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-68/st-1"
+    },
+    {
+     "tekst": "VIII/1 Br 1514/1",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-68/st-2/t-1",
+       "tekst": "30. maja 1975. godine"
+      }
+     ],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-68/st-2"
+    },
+    {
+     "tekst": "Beograd",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-68/st-3"
+    },
+    {
+     "tekst": "Zamena predsednika",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-68/st-4"
+    },
+    {
+     "tekst": "Saveznog komiteta za",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-68/st-5"
+    },
+    {
+     "tekst": "saobraćaj i veze,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-68/st-6"
+    },
+    {
+     "tekst": "Đurđe Miković, s.r.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-68/st-7"
+    }
+   ],
+   "id": "pravilnik-o-tehnicko-eksploatacionim-uslovima-radio-difuznih-stanica-za-frekvencijski-modu/cl-68"
+  }
+ ],
+ "napomene_redakcije": [
+  {
+   "posle_clana": "52",
+   "tekst": "NAPOMENA IZDAVAČA:"
+  },
+  {
+   "posle_clana": "62",
+   "tekst": "NAPOMENA IZDAVAČA:"
+  }
+ ]
+}

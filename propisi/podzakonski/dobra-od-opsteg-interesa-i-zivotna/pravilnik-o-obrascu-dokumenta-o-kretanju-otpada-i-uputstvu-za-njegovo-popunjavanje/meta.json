@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-obrascu-dokumenta-o-kretanju-otpada-i-uputstvu-za-njegovo-popunjavanje",
+  "naziv": "Pravilnik o obrascu Dokumenta o kretanju otpada i uputstvu za njegovo popunjavanje",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar energetike, razvoja i zaštite životne sredine",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-upravljanju-otpadom",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "15. Upravljanje otpadom"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "114/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-12-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "114/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7efea5b8-1a9f-4d20-ab9e-15704de52183",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7efea5b8-1a9f-4d20-ab9e-15704de52183?lawActId=421912",
+    "pis_guid": "7efea5b8-1a9f-4d20-ab9e-15704de52183",
+    "pis_id": 421912,
+    "verzija_guid": "315C6F37-49A0-42C2-AA37-FE9DC6CF8310",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2013/114/2",
+    "glasnici_u_pis": [
+      "114/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2b2782df8f6d76fc6df34005033fa0e7c35fd715d4d1d750e2c024c234cd5d75",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

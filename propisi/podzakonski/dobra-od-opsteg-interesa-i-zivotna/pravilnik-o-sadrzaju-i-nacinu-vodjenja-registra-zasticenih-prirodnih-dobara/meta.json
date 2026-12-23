@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-sadrzaju-i-nacinu-vodjenja-registra-zasticenih-prirodnih-dobara",
+  "naziv": "Pravilnik o sadržaju i načinu vođenja registra zaštićenih prirodnih dobara",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar životne sredine i prostornog planiranja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 50. stav 7. Zakona o zaštititi prirode (,,Službeni glasnik RS”, broj 36/9)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "12. Zaštita prirode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "81/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-11-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "81/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f19f4467-4df8-41b0-850b-554dd265bdf1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f19f4467-4df8-41b0-850b-554dd265bdf1?lawActId=423325",
+    "pis_guid": "f19f4467-4df8-41b0-850b-554dd265bdf1",
+    "pis_id": 423325,
+    "verzija_guid": "B0604B3F-85B7-4A1F-B6E2-C72A52694281",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/81/1",
+    "glasnici_u_pis": [
+      "81/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b41fcab66213b00126800aebe055df6aa23536646216f9ede3794f41ba5e97dc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 2 brojeva članova: 12, 13"
+    }
+  ]
+}

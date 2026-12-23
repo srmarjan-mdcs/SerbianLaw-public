@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-izradi-i-odrzavanju-katastra-nepokretnosti",
+  "naziv": "Pravilnik o izradi i održavanju katastra nepokretnosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Republičkog geodetskog zavoda",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "122"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "1. Premer i katastar"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/1999",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1999-11-08"
+    },
+    {
+      "broj": "7/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-01-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1c034bc3-8c5c-46c7-880b-fec55f2d5099",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1c034bc3-8c5c-46c7-880b-fec55f2d5099?lawActId=421292",
+    "pis_guid": "1c034bc3-8c5c-46c7-880b-fec55f2d5099",
+    "pis_id": 421292,
+    "verzija_guid": "EDAA2DB5-90B4-4076-B5A8-B3B284F5518A",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/1999/46/1",
+    "glasnici_u_pis": [
+      "46/1999",
+      "7/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4441c94b2e4872f595b93d148d430e1e0f2e245044a94f7620b85553327fd009",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

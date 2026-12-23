@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-sluzbenoj-legitimaciji-supervizora",
+  "naziv": "Pravilnik o službenoj legitimaciji supervizora ",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar ekonomije i regionalnog razvoja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-agenciji-za-licenciranje-stecajnih-upravnika",
+      "clanovi": [
+        "3b"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "10. Stečaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-03-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/56f14aa5-69c7-46fe-9551-8a738c8ed866",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/56f14aa5-69c7-46fe-9551-8a738c8ed866?lawActId=425363",
+    "pis_guid": "56f14aa5-69c7-46fe-9551-8a738c8ed866",
+    "pis_id": 425363,
+    "verzija_guid": "3A64413F-7C42-4FD6-B4FE-AD47B248215C",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/11/2",
+    "glasnici_u_pis": [
+      "11/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a2cad4e4ee30a20a82bb7d319245253a913682e8e76a51d4e67a5579e2222b41",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

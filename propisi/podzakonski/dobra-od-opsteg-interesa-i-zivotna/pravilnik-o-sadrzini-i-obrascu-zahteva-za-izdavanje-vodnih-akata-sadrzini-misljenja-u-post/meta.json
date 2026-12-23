@@ -1,0 +1,76 @@
+{
+  "id": "pravilnik-o-sadrzini-i-obrascu-zahteva-za-izdavanje-vodnih-akata-sadrzini-misljenja-u-post",
+  "naziv": "Pravilnik o sadržini i obrascu zahteva za izdavanje vodnih akata, sadržini mišljenja u postupku izdavanja vodnih uslova i sadržini izveštaja u postupku izdavanja vodne dozvole",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vodama",
+      "clanovi": [
+        "114",
+        "118",
+        "122"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "2. Vode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-07-26"
+    },
+    {
+      "broj": "44/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-08"
+    },
+    {
+      "broj": "12/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-02-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/42a412c5-1873-4515-8a21-a7d347e0a1d1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/42a412c5-1873-4515-8a21-a7d347e0a1d1?lawActId=433502",
+    "pis_guid": "42a412c5-1873-4515-8a21-a7d347e0a1d1",
+    "pis_id": 433502,
+    "verzija_guid": "9543E6EA-B40D-46EF-9D6D-B6EA2929B53B",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2017/72/1",
+    "glasnici_u_pis": [
+      "72/2017",
+      "44/2018",
+      "12/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eb906b3f7cb5ee796d86f9013dd8b1ab3e43220612d5053347a749938e19e480",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

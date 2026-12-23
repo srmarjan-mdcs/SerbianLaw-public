@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-nacinu-vodjenja-jedinstvene-evidencije-podataka",
+  "naziv": "Pravilnik o načinu vođenja Jedinstvene evidencije podataka",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za rad, zapošljavanje, boračka i socijalna pitanja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-pravima-boraca-vojnih-invalida-civilnih-invalida-rata-i-clanova-njihovih-porodica",
+      "clanovi": [
+        "178"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "11. Boračka zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "161/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "161/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c002267d-541e-4d14-ac3a-4c2b529c1976",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c002267d-541e-4d14-ac3a-4c2b529c1976?lawActId=431505",
+    "pis_guid": "c002267d-541e-4d14-ac3a-4c2b529c1976",
+    "pis_id": 431505,
+    "verzija_guid": "65DF1B11-9925-46A3-B7DC-7B1FD9B64AEA",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2020/161/11",
+    "glasnici_u_pis": [
+      "161/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "66a768867db7fb1f4a54ed3072309b11130008c9699a181dc4ac2251768abf8e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

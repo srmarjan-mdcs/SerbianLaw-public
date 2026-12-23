@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-standardima-kompetencija-direktora-ustanova-obrazovanja-i-vaspitanja",
+  "naziv": "Pravilnik o Standardima kompetencija direktora ustanova obrazovanja i vaspitanja",
+  "vrsta": "pravilnik",
+  "donosilac": "Nacionalni prosvetni savet",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 14. stav 1. tačka 5) podtačka (3) Zakona o osnovama obrazovanja i vaspitanja („Službeni glasnik RS”, br. 72/09 i 52/11)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "1. Osnovi obrazovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "38/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-04-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "38/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/42ab5af6-0fc0-4ba9-9399-4ff5733b36ac",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/42ab5af6-0fc0-4ba9-9399-4ff5733b36ac?lawActId=422559",
+    "pis_guid": "42ab5af6-0fc0-4ba9-9399-4ff5733b36ac",
+    "pis_id": 422559,
+    "verzija_guid": "1DB23B3B-640C-4ED0-A13C-37872E87CB6B",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2013/38/1",
+    "glasnici_u_pis": [
+      "38/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f15ed26fcc25e1c4acd2257f9a951031cf82c43a5a4738504395460409d5aa83",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

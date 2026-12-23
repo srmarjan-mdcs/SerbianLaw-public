@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-elementima-godisnjeg-izvestaja-o-bezbednosti-upravljaca-zeleznicke-infrastrukt",
+  "naziv": "Pravilnik o elementima godišnjeg izveštaja o bezbednosti upravljača železničke infrastrukture i železničkog prevoznika i godišnjeg izveštaja Direkcije za železnice",
+  "vrsta": "pravilnik",
+  "donosilac": "Vršilac dužnosti direktora Direkcije za železnice",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-u-zeleznickom-saobracaju",
+      "clanovi": [
+        "6"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-07-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e69f3e13-1970-4df0-9af9-86f7220b9a78",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e69f3e13-1970-4df0-9af9-86f7220b9a78?lawActId=428717",
+    "pis_guid": "e69f3e13-1970-4df0-9af9-86f7220b9a78",
+    "pis_id": 428717,
+    "verzija_guid": "EF35679A-F814-4B52-9C51-EF4C745694E7",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2019/49/1",
+    "glasnici_u_pis": [
+      "49/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9a37f316c1702a118c0c0ea6c74c328de74899a0877876018491dcb8256304ac",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

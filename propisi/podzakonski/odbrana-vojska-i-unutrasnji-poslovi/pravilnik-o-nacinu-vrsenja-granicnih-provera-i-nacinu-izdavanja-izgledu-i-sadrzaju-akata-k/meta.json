@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-nacinu-vrsenja-granicnih-provera-i-nacinu-izdavanja-izgledu-i-sadrzaju-akata-k",
+  "naziv": "Pravilnik o načinu vršenja graničnih provera i načinu izdavanja, izgledu i sadržaju akata koje policijski službenici sačinjavaju prilikom obavljanja poslova graničnih provera",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar unutrašnjih poslova",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-granicnoj-kontroli",
+      "clanovi": [
+        "72"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "7. Državna granica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "104/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9d4c1e9e-d9d9-4f9e-86a6-2f36b093744b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9d4c1e9e-d9d9-4f9e-86a6-2f36b093744b?lawActId=427585",
+    "pis_guid": "9d4c1e9e-d9d9-4f9e-86a6-2f36b093744b",
+    "pis_id": 427585,
+    "verzija_guid": "C7C7A3CE-019D-45FA-A1BD-3EFC1B953C2D",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2018/104/24",
+    "glasnici_u_pis": [
+      "104/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "26d68497bd092362d789debb57d93e85df468fe7183f12383b11f1530a138501",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

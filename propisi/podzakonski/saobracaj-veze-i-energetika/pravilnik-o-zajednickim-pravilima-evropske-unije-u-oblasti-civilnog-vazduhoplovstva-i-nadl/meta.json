@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-zajednickim-pravilima-evropske-unije-u-oblasti-civilnog-vazduhoplovstva-i-nadl",
+  "naziv": "Pravilnik o zajedničkim pravilima Evropske unije u oblasti civilnog vazduhoplovstva i nadležnostima Agencije Evropske unije za bezbednost vazdušnog saobraćaja",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "265"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "154/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "154/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/21e47831-4df1-4ff8-8c60-de7921d9433e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/21e47831-4df1-4ff8-8c60-de7921d9433e?lawActId=431358",
+    "pis_guid": "21e47831-4df1-4ff8-8c60-de7921d9433e",
+    "pis_id": 431358,
+    "verzija_guid": "4B9E4AC5-D74F-4CB9-ACA1-ED6F5F7E314A",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2020/154/3",
+    "glasnici_u_pis": [
+      "154/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f332615dbc87915ac9c7c41cc92f931f15e96e4150f3b25e9035de4006bdad50",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

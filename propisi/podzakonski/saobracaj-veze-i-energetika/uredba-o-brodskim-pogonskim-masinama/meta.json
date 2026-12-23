@@ -1,0 +1,77 @@
+{
+  "id": "uredba-o-brodskim-pogonskim-masinama",
+  "naziv": "Uredba o brodskim pogonskim mašinama",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama",
+      "clanovi": [
+        "90"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "95/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-10-31"
+    },
+    {
+      "broj": "59/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-07-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "59/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/398e15ce-db1a-4aca-bcf9-b4e3954938fe",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/398e15ce-db1a-4aca-bcf9-b4e3954938fe?lawActId=440315",
+    "pis_guid": "398e15ce-db1a-4aca-bcf9-b4e3954938fe",
+    "pis_id": 440315,
+    "verzija_guid": "ae32257d-411d-4e76-ad3b-bb893807256c",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2025/95/2",
+    "glasnici_u_pis": [
+      "95/2025",
+      "59/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f7f6b1aeb865070d7666157bc745cdaa94b35e27ca54378e70f5ffd3edc2c50c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

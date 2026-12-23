@@ -1,0 +1,68 @@
+{
+  "id": "uredba-o-merilima-za-ocenjivanje-zdravstvene-sposobnosti-vojnih-obveznika-za-vojnu-sluzbu",
+  "naziv": "Uredba o merilima za ocenjivanje zdravstvene sposobnosti vojnih obveznika za vojnu službu i o lekarskim i drugim pregledima i psihološkim ispitivanjima vojnih obveznika",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vojnoj-radnoj-i-materijalnoj-obavezi",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "2. Vojska Srbije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-04-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "26/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e1030b4a-239c-4f1e-bc9f-89ae12def579",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e1030b4a-239c-4f1e-bc9f-89ae12def579?lawActId=425830",
+    "pis_guid": "e1030b4a-239c-4f1e-bc9f-89ae12def579",
+    "pis_id": 425830,
+    "verzija_guid": "892CB3B5-4E83-466E-8A7F-EF44A93766B6",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2010/26/3",
+    "glasnici_u_pis": [
+      "26/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9d2b2052bd08eaa501cd9dc42421069362af9ef14a294f9262d95eea7272f035",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

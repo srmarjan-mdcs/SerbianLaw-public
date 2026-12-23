@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-nacinu-obelezavanja-i-registracije-pasa-i-macaka",
+  "naziv": "Pravilnik o načinu obeležavanja i registracije pasa i mačaka",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, trgovine, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-veterinarstvu",
+      "clanovi": [
+        "84",
+        "87"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "2. Zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "23/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-03-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "23/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/175d6792-e384-4f68-99ad-5371959463e9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/175d6792-e384-4f68-99ad-5371959463e9?lawActId=422470",
+    "pis_guid": "175d6792-e384-4f68-99ad-5371959463e9",
+    "pis_id": 422470,
+    "verzija_guid": "958D58B3-DDE5-4CDF-90A8-40EF6B58FC45",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2012/23/4",
+    "glasnici_u_pis": [
+      "23/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "320692680600d8f0bbc3d05884302a9167b5f44083eac69e906431a8bd5d06de",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 17"
+    }
+  ]
+}

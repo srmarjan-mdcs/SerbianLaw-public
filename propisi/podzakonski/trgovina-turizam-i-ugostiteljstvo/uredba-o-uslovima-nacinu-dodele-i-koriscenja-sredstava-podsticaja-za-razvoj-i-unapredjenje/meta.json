@@ -1,0 +1,70 @@
+{
+  "id": "uredba-o-uslovima-nacinu-dodele-i-koriscenja-sredstava-podsticaja-za-razvoj-i-unapredjenje",
+  "naziv": "Uredba o uslovima, načinu dodele i korišćenja sredstava podsticaja za razvoj i unapređenje ruralnog turizma i ugostiteljstva na teritoriji Republike Srbije",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-turizmu",
+      "clanovi": [
+        "29"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "2. Turizam i ugostiteljstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-02-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2bb395d4-5b4c-4e16-a255-ff5ed70c2bf2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2bb395d4-5b4c-4e16-a255-ff5ed70c2bf2?lawActId=439785",
+    "pis_guid": "2bb395d4-5b4c-4e16-a255-ff5ed70c2bf2",
+    "pis_id": 439785,
+    "verzija_guid": "ac0854f1-d943-4f30-b861-75e84174dfb2",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2026/19/5",
+    "glasnici_u_pis": [
+      "19/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bace19456abab2ac57eb4ec2569e0ee51c31594a9c8b863af4cd62e2dce36348",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

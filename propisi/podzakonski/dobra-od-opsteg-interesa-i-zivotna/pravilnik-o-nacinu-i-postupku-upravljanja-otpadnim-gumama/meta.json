@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-nacinu-i-postupku-upravljanja-otpadnim-gumama",
+  "naziv": "Pravilnik o načinu i postupku upravljanja otpadnim gumama",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar životne sredine i prostornog planiranja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-upravljanju-otpadom",
+      "clanovi": [
+        "49"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "15. Upravljanje otpadom"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-12-16"
+    },
+    {
+      "broj": "81/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-11-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "81/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/65b4bb29-87fa-42c8-9af5-d19904e732e4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/65b4bb29-87fa-42c8-9af5-d19904e732e4?lawActId=421930",
+    "pis_guid": "65b4bb29-87fa-42c8-9af5-d19904e732e4",
+    "pis_id": 421930,
+    "verzija_guid": "A25F221B-6E47-45DC-868D-CCAEF0F2FED9",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2009/104/2",
+    "glasnici_u_pis": [
+      "104/2009",
+      "81/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c806cf59153ae87acaf4a1b8b191de252fa385f74f32b96f2533a96e3644f6b2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

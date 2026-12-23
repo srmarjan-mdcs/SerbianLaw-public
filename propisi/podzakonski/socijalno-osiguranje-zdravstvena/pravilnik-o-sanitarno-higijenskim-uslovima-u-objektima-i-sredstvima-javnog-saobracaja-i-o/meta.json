@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-sanitarno-higijenskim-uslovima-u-objektima-i-sredstvima-javnog-saobracaja-i-o",
+  "naziv": "Pravilnik o sanitarno-higijenskim uslovima u objektima i sredstvima javnog saobraćaja i o vršenju preventivne dezinfekcije i deratizacije",
+  "vrsta": "pravilnik",
+  "donosilac": "Republički sekretarijat za zdravlje i socijalnu politiku SR Srbije",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "2. Zdravstvena zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/1982",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1982-05-22"
+    },
+    {
+      "broj": "32/1982",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1982-06-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "32/1982",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7e2f0cc6-7eae-4592-b1ea-cba5bb5a3004",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7e2f0cc6-7eae-4592-b1ea-cba5bb5a3004?lawActId=418402",
+    "pis_guid": "7e2f0cc6-7eae-4592-b1ea-cba5bb5a3004",
+    "pis_id": 418402,
+    "verzija_guid": "3225326C-57ED-4052-8EC1-1859274EAFC1",
+    "eli": "/eli/rep/sgsrs/ministarstva/pravilnik/1982/27/1",
+    "glasnici_u_pis": [
+      "27/1982",
+      "32/1982"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ec65bb6352980eec7d75a60712b7f4b200ba11c271370d3cfba196c9897d11cc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

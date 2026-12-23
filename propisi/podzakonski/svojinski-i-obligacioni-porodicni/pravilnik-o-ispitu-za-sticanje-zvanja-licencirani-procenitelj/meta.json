@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-ispitu-za-sticanje-zvanja-licencirani-procenitelj",
+  "naziv": "Pravilnik o ispitu za sticanje zvanja licencirani procenitelj",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-proceniteljima-vrednosti-nepokretnosti",
+      "clanovi": [
+        "10"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "4. Založno pravo na pokretnim stvarima i nepokretnostima"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-08-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/22298159-2dd7-4733-b433-d5202918e2fd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/22298159-2dd7-4733-b433-d5202918e2fd?lawActId=426533",
+    "pis_guid": "22298159-2dd7-4733-b433-d5202918e2fd",
+    "pis_id": 426533,
+    "verzija_guid": "62FF734F-AE29-4092-BF22-BB0CD6A3A01C",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2018/63/11",
+    "glasnici_u_pis": [
+      "63/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ee9017dca1e6e11f4c884193d10dfcea97575078671b8e345203a18b3e1eadf6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

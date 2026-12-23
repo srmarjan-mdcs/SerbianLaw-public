@@ -1,0 +1,110 @@
+{
+  "id": "pravilnik-o-kvalitetu-i-drugim-zahtevima-za-vino",
+  "naziv": "Pravilnik o kvalitetu i drugim zahtevima za vino",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-standardizaciji",
+      "clanovi": [
+        "9",
+        "11"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "5. Alkoholna pića"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "54/1999",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1999-08-20"
+    },
+    {
+      "broj": "39/2002",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2002-07-12"
+    },
+    {
+      "broj": "56/2003",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2003-12-26"
+    },
+    {
+      "broj": "87/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-11-21"
+    },
+    {
+      "broj": "38/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-04-25"
+    },
+    {
+      "broj": "26/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-03-14"
+    },
+    {
+      "broj": "110/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "110/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7214bc08-f819-4d42-a79f-7b5efefb1f24",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7214bc08-f819-4d42-a79f-7b5efefb1f24?lawActId=420161",
+    "pis_guid": "7214bc08-f819-4d42-a79f-7b5efefb1f24",
+    "pis_id": 420161,
+    "verzija_guid": "B2C7DACF-118A-406C-BB00-0E075C5BF1DB",
+    "eli": "/eli/rep/slsrj/ministarstva/pravilnik/1999/54/2",
+    "glasnici_u_pis": [
+      "54/1999",
+      "39/2002",
+      "56/2003",
+      "87/2011",
+      "38/2012",
+      "26/2015",
+      "110/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b594a555326bbe293be67568539b1f41b8536ee4e68433182184e30f6f8cc04c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

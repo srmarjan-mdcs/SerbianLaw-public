@@ -1,0 +1,78 @@
+{
+  "id": "pravilnik-o-nacinu-neskodljivog-uklanjanja-zivotinjskih-leseva-i-otpadaka-zivotinjskog-por",
+  "naziv": "Pravilnik o načinu neškodljivog uklanjanja životinjskih leševa i otpadaka životinjskog porekla i o uslovima koje moraju da ispunjavaju objekti i oprema za sabiranje, neškodljivo uklanjanje i utvrđivanje uzroka uginuća i prevozna sredstva za transport životinjskih leševa i otpadaka životinjskog porekla",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 10. stav 5. Zakona o zaštiti životinja od zaraznih bolesti koje ugrožavaju celu zemlju (“Službeni list SFRJ ”, br. 43/86), savezni sekretar za poljoprivredu propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "2. Zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "53/1989",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1989-11-08"
+    },
+    {
+      "broj": "31/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-05-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f4ef6208-51e7-495f-8b89-8b328eb32abc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f4ef6208-51e7-495f-8b89-8b328eb32abc?lawActId=419123",
+    "pis_guid": "f4ef6208-51e7-495f-8b89-8b328eb32abc",
+    "pis_id": 419123,
+    "verzija_guid": "66814FCA-F9EC-4433-9FC1-0ED243E5AC19",
+    "eli": "/eli/rep/slsfrj/ministarstva/pravilnik/1989/53/3",
+    "glasnici_u_pis": [
+      "53/1989",
+      "31/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b3f5f370b7edc7435f6b1ad8496eda6fb22e98b884ef84dbb19be9e76dd3e785",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 36"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

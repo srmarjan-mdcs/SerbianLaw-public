@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-ispitivanju-udesa-brodova",
+  "naziv": "Pravilnik o ispitivanju udesa brodova",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 792. stav 2. Zakona o pomorskoj i unutrašnjoj plovidbi (“Službeni list SRJ”, br. 12/98), savezni ministar za saobraćaj propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "57/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-11-20"
+    },
+    {
+      "broj": "113/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-12-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "113/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/169a5dfd-669e-487c-ac2e-1247901efbbc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/169a5dfd-669e-487c-ac2e-1247901efbbc?lawActId=416373",
+    "pis_guid": "169a5dfd-669e-487c-ac2e-1247901efbbc",
+    "pis_id": 416373,
+    "verzija_guid": "040928B6-1E7B-47F1-A967-2869CA931AD4",
+    "eli": "/eli/rep/slsrj/ministarstva/pravilnik/1998/57/1",
+    "glasnici_u_pis": [
+      "57/1998",
+      "113/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "173faa4c486f76cc5a48dccbcf008742bd0dd4c6af099b59da7cafbd66282321",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

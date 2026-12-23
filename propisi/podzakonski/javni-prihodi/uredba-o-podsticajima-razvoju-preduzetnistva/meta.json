@@ -1,0 +1,69 @@
+{
+  "id": "uredba-o-podsticajima-razvoju-preduzetnistva",
+  "naziv": "Uredba o podsticajima razvoju preduzetništva",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-budzetu-republike-srbije-za-2015-godinu",
+      "clanovi": [
+        "7"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "113/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "113/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/57bea373-2c9b-40e3-bdbd-2f03cf1a5559",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/57bea373-2c9b-40e3-bdbd-2f03cf1a5559?lawActId=419202",
+    "pis_guid": "57bea373-2c9b-40e3-bdbd-2f03cf1a5559",
+    "pis_id": 419202,
+    "verzija_guid": "297C7037-A3A3-4E0E-9CC2-E885111627D1",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2015/113/1",
+    "glasnici_u_pis": [
+      "113/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fca5b72b6f32a29ca0f17289413220fb8e496bea4203b31575f145eba107a994",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

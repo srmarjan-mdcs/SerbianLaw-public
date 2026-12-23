@@ -1,0 +1,1462 @@
+{
+ "akt": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p",
+ "verzija": "83/2024",
+ "uvod": [
+  "Na osnovu člana 48. stav 4. Zakona o elektronskim komunikacijama („Službeni glasnik RS”, broj 35/23), na predlog Regulatornog tela za elektronske komunikacije i poštanske usluge,",
+  "Ministar informisanja i telekomunikacija donosi",
+  "PRAVILNIK",
+  "o zahtevima za utvrđivanje zaštitnih zona elektronskih komunikacionih mreža i pripadajućih sredstava, određenih radio-centara i radio-stanica, kao i radio-koridora i obavezama investitora radova pri izgradnji ili rekonstrukciji objekata",
+  "„Službeni glasnik RS“, broj 83 od 18. oktobra 2024."
+ ],
+ "sluzbeni_glasnik": [
+  "83/2024"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet Pravilnika",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se propisuju zahtevi za utvrđivanje zaštitnih zona elektronskih komunikacionih mreža i pripadajućih sredstava, određenih radio-centara i radio-stanica, kao i duž trase radio-koridora i obaveze investitora radova pri izgradnji ili rekonstrukciji objekata.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-1/st-1"
+    },
+    {
+     "tekst": "Odredbe ovog pravilnika ne primenjuju se na vojne objekte i vojne komplekse. Na iste će se primenjivati odredbe Pravilnika o određivanju zaštitnih zona oko vojnih kompleksa i vojnih objekata („Službeni vojni listˮ, br. 37/15, 1/16, 14/17 i 6/19).",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-1/st-2"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Značenje pojedinih pojmova",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini pojmovi, upotrebljeni u ovom pravilniku, imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-1/t-1",
+       "tekst": "1) zaštitna zona elektronskih komunikacionih mreža (u daljem tekstu: zaštitna zona) je područje u blizini određenih vrsta elektronskih komunikacionih mreža i pripadajućih sredstava u kojoj nije dozvoljena izgradnja i postavljanje objekata, kao ni izvođenje radova koji mogu da ugroze funkcionisanje elektronskih komunikacija čije se dimenzije utvrđuju ovim pravilnikom, kao i područje bez prepreka (objekata, rastinja, elektroenergetskih i drugih nadzemnih vodova i opreme) oko radio-centra. Zaštitna zona radio-centra se sastoji od primarne i sekundarne zaštitne zone;"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-1/t-2",
+       "tekst": "2) primarna zaštitna zona radio-centara je područje u kome nije dozvoljeno postavljanje fiksnih ili pokretnih prepreka, vodenih površina, kao ni fiksnih i pokretnih metalnih i drugih reflektujućih površina, elektroenergetskih i drugih nadzemnih vodova, kao i izgradnja puteva, železničkih pruga i luka;"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-1/t-3",
+       "tekst": "3) sekundarna zaštitna zona je područje uz radio-centar u kome nije dozvoljeno postavljanje prepreka (objekata, zasada, elektroenergetskih i drugih nadzemnih vodova i opreme) čija bi visina prevazilazila zamišljeni krak ugla elevacije od 2º u smeru od radio-centra, sa vrhom ugla na granici primarne i sekundarne zaštitne zone uzevši u obzir konfiguraciju tla;"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-1/t-4",
+       "tekst": "4) radio-centar je predajna i/ili prijemna radio-stanica za posebne potrebe službi organa odbrane i bezbednosti, organa spoljnih poslova, radiodifuzne službe, Kontrole letenja Srbije i Crne Gore, ustanove za održavanje unutrašnjih plovnih puteva, hitne medicinske pomoći, protivgradne odbrane, humanitarnih organizacija, kao i kontrolno-merni centar, daljinski upravljana kontrolno-merna stanica i kompaktna daljinski upravljana kontrolno-merna stanica Regulatornog tela za elektronske komunikacije i poštanske usluge;"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-1/t-5",
+       "tekst": "5) radio-koridor radio-relejne veze i radio-veze pasivnih repetitora je područje duž pravca radio-relejne veze i radio-veze pasivnih repetitora u kome nije dozvoljeno postavljanje prepreka (objekata, rastinja, elektroenergetskih i drugih nadzemnih vodova i opreme) koje bi svojim postojanjem ili radom mogle iste ometati;"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-1/t-6",
+       "tekst": "6) sektor bez prepreka je sektor uz radio-centar određen uglom u horizontalnoj ravni u kome važe uslovi propisani za primarnu i sekundarnu zaštitnu zonu i po potrebi, za veća rastojanja predviđena za sekundarne zaštitne zone;"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-1/t-7",
+       "tekst": "7) granica radio-centra je granica koju određuje poligon minimalne površine koji obuhvata sve elemente zračenja i sabirne elemente. Ako rastojanje između bilo koje dve tačke koje se nalaze na ivicama poligona prelazi 2000 m, u unutrašnjosti poligona stvaraju se dva ili više poligona čije granice odgovaraju poligonu minimalne površine koji obuhvata sve elemente zračenja i sabirne elemente;"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-1/t-8",
+       "tekst": "8) radiodifuzna stanica veće snage je radiodifuzna stanica čija je izračena snaga, zavisno od frekvencijskog opsega, veća od:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-1/t-8/pt-1",
+         "tekst": "(1) 600 W e.m.r.p. u frekvencijskom opsegu od 526,5 do 1606,5 kHz;"
+        },
+        {
+         "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-1/t-8/pt-2",
+         "tekst": "(2) 600 W (snaga nosioca) u radiodifuznim opsezima od 3950 do 26200 kHz;"
+        },
+        {
+         "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-1/t-8/pt-3",
+         "tekst": "(3) 500 W e.r.p. za frekvencijski opseg od 47 do 68 MHz;"
+        },
+        {
+         "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-1/t-8/pt-4",
+         "tekst": "(4) 300 W e.r.p. za frekvencijski opseg od 87,5 do 108 MHz;"
+        },
+        {
+         "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-1/t-8/pt-5",
+         "tekst": "(5) 500 W e.r.p. za frekvencijski opseg od 174 do 230 MHz;"
+        },
+        {
+         "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-1/t-8/pt-6",
+         "tekst": "(6) 500 W e.r.p. za frekvencijski opseg od 470 do 694 MHz;"
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-1"
+    },
+    {
+     "tekst": "gde su: e.m.r.p.– efektivna izračena snaga u odnosu na monopol antenu,",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-2"
+    },
+    {
+     "tekst": "e.r.p.– efektivna izračena snaga u odnosu na polutalasnu dipol antenu.",
+     "tacke": [
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-3/t-1",
+       "tekst": "9) elektronski komunikacioni vod (EKV) je podzemni ili nadzemni žičani, optički ili srodni vod između priključnih tačaka elektronske komunikacione mreže sa odgovarajućim interfejsima, bez funkcije prespajanja (komutacije);"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-3/t-2",
+       "tekst": "10) postrojenje električne vuče je skup elektroenergetskih postrojenja i uređaja koji služe da električnu energiju, dovedenu iz spoljnih izvora pretvore u mehanički rad vuče vozova na elektrificiranoj pruzi. Ovaj skup postrojenja čine elektrovučna vozila i stabilna postrojenja električne vuče;"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-3/t-3",
+       "tekst": "11) elektroenergetska postrojenja su podzemni i nadzemni elektroenergetski vodovi, elektrane, transformatorske i rasklopne stanice, njihovi aparati, uređaji i pripadajući delovi;"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-3/t-4",
+       "tekst": "12) nadzemni elektroenergetski vodovi su skup svih delova koji služe za nadzemno vođenje električne energije, a kojim su obuhvaćeni: provodnici, zaštitna užad, zemljovodi, uzemljivači, izolatori, nosači, konzole, stubovi i temelji;"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-3/t-5",
+       "tekst": "13) podzemni elektroenergetski vodovi su elektroenergetski vodovi sa izolovanim provodnicima u obliku kabla;"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-3/t-6",
+       "tekst": "14) lutajuće struje su struje koje stvaraju postrojenja jednosmerne struje koja koriste određeni pogonski provodnik, koji je na više mesta uzemljen (električna železnica, tramvaj i sl.);"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-3/t-7",
+       "tekst": "15) investitor jeste lice za čije potrebe se gradi objekat i na čije ime glasi građevinska dozvola;"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-3/t-8",
+       "tekst": "16) priključni elektronski komunikacioni vod (PEKV) je podzemni ili nadzemni žični ili optički vod koji služi isključivo za povezivanje jednog objekta na elektronsku komunikacionu mrežu."
+      }
+     ],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2/st-3"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odredbe ovog pravilnika primenjuju se kao osnovni zahtevi prilikom planiranja, projektovanja, proizvodnje, održavanja i rada elektronske komunikacione mreže, izgradnje ili rekonstrukcije objekata, u skladu sa zakonom kojim se uređuju elektronske komunikacije.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-3/st-1"
+    },
+    {
+     "tekst": "U zaštitnoj zoni određenih radio-centara i radio-stanica, kao i duž trase radio-koridora, u skladu sa zakonom kojim se uređuju elektronske komunikacije, nije dozvoljena izgradnja ili postavljanje objekata, izvođenje radova, sadnja sadnica, kao ni postavljanje prepreka koje mogu da ugroze funkcionisanje elektronskih komunikacija, umanje kvalitet rada, ometaju i prekidaju rad radio-centra, odnosno radio-stanice ili stvaraju štetne smetnje.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-3/st-2"
+    },
+    {
+     "tekst": "Ispod nadzemnih i iznad podzemnih elektronskih komunikacionih vodova ili u njihovoj neposrednoj blizini, kao i u zaštitnoj zoni i duž trase radio-koridora radio-stanica za posebne potrebe službi iz člana 2. stav 1. tačka 4), radio-centara i radiodifuznih stanica veće snage, ne mogu da se sade zasadi koji bi mogli da oštete elektronske komunikacione vodove ili da utiču na kvalitet rada, ometaju ili prekidaju rad radio-stanica i radio-centara.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-3/st-3"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Zone štetnog uticaja elektroenergetskih postrojenja na elektronske komunikacione vodove i mreže",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Određivanje i proračun moguće zone štetnog uticaja elektroenergetskih postrojenja i na podzemne i nadzemne elektronske komunikacione vodove sa bakarnim provodnicima vrši se u skladu sa posebnim propisom kojim se uređuje uticaj elektroenergetskih postrojenja i vodova.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-4/st-1"
+    },
+    {
+     "tekst": "Ako je elektronski komunikacioni vod ili cela elektronska komunikaciona mreža izvedena korišćenjem optičkih kablova bez metalnih elemenata, ne postoji štetni uticaj elektroenergetskih postrojenja u smislu stava 1. ovog člana i ne radi se proračun zone štetnih induktivnih i galvanskih uticaja.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-4/st-2"
+    },
+    {
+     "tekst": "Ukoliko je elektronski komunikacioni vod izveden kao optički kabl sa metalnim elementima, isti se s obzirom na postojanje opasnosti, tretira kao klasični elektronski komunikacioni vod sa bakarnim provodnicima.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-4/st-3"
+    },
+    {
+     "tekst": "U slučaju da proračuni iz stava 1. ovog člana, pokažu da su prekoračene granične vrednosti napona opasnosti i/ili napona smetnji, investitor elektroenergetskog postrojenja dužan je da uradi projekat zaštite za elektronski komunikacioni vod ili za celu mrežu, ako je mreža u zoni uticaja, u skladu sa odredbama člana 19. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-4/st-4"
+    },
+    {
+     "tekst": "U slučaju da proračuni iz stava 1. ovog člana pokažu da nema štetnog, trajnog ili kratkotrajnog, uticaja u pogledu opasnosti i/ili smetnje, tada se kod paralelnog vođenja i međusobnog ukrštanja elektronskih komunikacionih vodova i elektroenergetskih vodova primenjuje odredba člana 5. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-4/st-5"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Paralelno vođenje, približavanje i ukrštanje podzemnog i nadzemnog elektronskog komunikacionog kabla sa elektroenergetskom infrastrukturom",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Polaganje podzemnih elektroenergetskih kablova iznad i ispod postojećih podzemnih elektronskih komunikacionih kablova ili kablovske kanalizacije nije dozvoljeno unutar zaštitne zone, osim na mestima ukrštanja.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-1"
+    },
+    {
+     "tekst": "Prolaz elektroenergetskih kablova kroz okna kablovske kanalizacije, kao i prelaz ispod i iznad okna, nije dozvoljen.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-2"
+    },
+    {
+     "tekst": "Najmanja horizontalana rastojanja kod međusobnog približavanja podzemnog elektronskog komunikacionog kabla sa bakarnim provodnikom i najbližeg podzemnog elektroenergetskog kabla, u zavisnosti od nazivnog napona elektroenergetskog kabla, data su u Tabeli 1. Ako se ove udaljenosti ne mogu postići, primenjuju se odgovarajuće zaštitne mere.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-3"
+    },
+    {
+     "tekst": "Tabela 1.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-4"
+    },
+    {
+     "tekst": "Nazivni napon elektroenergetskog kabla",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-5"
+    },
+    {
+     "tekst": "[kV]",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-6"
+    },
+    {
+     "tekst": "Minimalno rastojanje",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-7"
+    },
+    {
+     "tekst": "[m]",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-8"
+    },
+    {
+     "tekst": "do 10",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-9"
+    },
+    {
+     "tekst": "0,5",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-10"
+    },
+    {
+     "tekst": "10–35",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-11"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-12"
+    },
+    {
+     "tekst": "iznad 35",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-13"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-14"
+    },
+    {
+     "tekst": "Zaštitne mere iz stava 3. ovog člana podrazumevaju postavljanje kablova u zaštitne cevi ili polucevi koje se spajaju na odgovarajući način. Zaštitne cevi za elektroenergetske kablove moraju biti od dobro provodnog materijala (gvožđe i sl.), a polucevi za elektronske komunikacione kablove od neprovodnog materijala (PVC ili PE). Minimalni spoljašnji prečnik zaštitnih cevi ili polucevi mora biti najmanje 1,5 puta veći od spoljašnjeg prečnika kabla. U slučaju elektroenergetskog kabla nazivnog napona većeg od 35 kV potrebno je između kablova postaviti odgovarajuću toplotnu izolaciju. U slučaju primene zaštitnih mera, minimalno rastojanje između kablova ne sme da bude manje od 0,3 m.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-15"
+    },
+    {
+     "tekst": "Vertikalna udaljenost na mestu ukrštanja između najbližeg elektronskog komunikacionog kabla i najbližeg elektroenergetskog kabla mora da iznosi 0,3 m za elektroenergetske kablove nazivnog napona do 1 kV, a za elektroenergetske kablove napona između 1 kV i 35 kV iznosi 0,5 m. Ako se ne može postići vertikalna udaljenost od 0,5 m, primenjuju se odgovarajuće zaštitne mere iz stava 4. ovog člana. Dužina zaštitnih cevi, odnosno polucevi ne može biti manja od 1 m sa obe strane mesta ukrštanja. Ugao ukrštanja podzemnih elektronskih komunikacionih vodova sa elektroenergetskim kablovima po pravilu je 90°, a ni u kom slučaju ugao ne može biti manji od 45°. Izuzetno, ugao se može smanjiti na 30°, uz posebno obrazloženje opravdanosti razloga za navedeno smanjenje.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-16"
+    },
+    {
+     "tekst": "Najmanja rastojanja podzemnog elektronskog komunikacionog kabla sa metalnim provodnicima od elektroenergetskih visokonaponskih postrojenja (napona većeg od 35 kV) zavise od pogonskog stanja elektroenergetskog postrojenja, specifičnog otpora zemljišta i tipa lokacije, a data su u Tabeli 2.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-17"
+    },
+    {
+     "tekst": "Tabela 2.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-18"
+    },
+    {
+     "tekst": "Specifični otpor zemljišta [Ωm]",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-19"
+    },
+    {
+     "tekst": "Elektroenergetsko postrojenje sa izolovanim ili uzemljenim zvezdištem preko prigušnice",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-20"
+    },
+    {
+     "tekst": "[m]",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-21"
+    },
+    {
+     "tekst": "Elektroenergetsko postrojenje sa direktno uzemljenim zvezdištem [m]",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-22"
+    },
+    {
+     "tekst": "Tip lokacije",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-23"
+    },
+    {
+     "tekst": "< 50",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-24"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-25"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-26"
+    },
+    {
+     "tekst": "urbano",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-27"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-28"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-29"
+    },
+    {
+     "tekst": "ruralno",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-30"
+    },
+    {
+     "tekst": "50–500",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-31"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-32"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-33"
+    },
+    {
+     "tekst": "urbano",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-34"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-35"
+    },
+    {
+     "tekst": "20",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-36"
+    },
+    {
+     "tekst": "ruralno",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-37"
+    },
+    {
+     "tekst": ">500",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-38"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-39"
+    },
+    {
+     "tekst": "50",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-40"
+    },
+    {
+     "tekst": "urbano",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-41"
+    },
+    {
+     "tekst": "20",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-42"
+    },
+    {
+     "tekst": "100",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-43"
+    },
+    {
+     "tekst": "ruralno",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-44"
+    },
+    {
+     "tekst": "Za sva elektroenergetska postrojenja napona od 35 kV i više, u čijoj se neposrednoj blizini nalaze dva ili više podzemna elektronskih komunikacionih kablova s metalnim provodnicima, potrebno je izvršiti analizu eventualnog štetnog uticaja i preuzeti adekvatne zaštitne mere, u skladu sa odgovarajućim srpskim standardima.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-45"
+    },
+    {
+     "tekst": "Minimalno rastojanje kod približavanja i ukrštanja podzemnih elektronskih komunikacionih kablova s optičkim vlaknima bez metalnih elemenata, koji su položeni u zaštitnoj cevi i podzemnih elektroenergetskih kablova treba da bude 0,3 m. Zainteresovane strane mogu postići dogovor o smanjenju rastojanja na 0,1 m.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-46"
+    },
+    {
+     "tekst": "Najmanja rastojanja između postojećeg podzemnog elektronskog komunikacionog kabla i stuba novoplaniranog elektroenergetskog voda zavise od nazivnog napona voda i data su u Tabeli 3. Ako u realnim uslovima nije moguće postići navedena minimalna rastojanja, potrebno je primeniti predviđene zaštitne mere iz stava 4. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-47"
+    },
+    {
+     "tekst": "Tabela 3.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-48"
+    },
+    {
+     "tekst": "Napon elektroenergetskog voda",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-49"
+    },
+    {
+     "tekst": "[kV]",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-50"
+    },
+    {
+     "tekst": "Minimalno rastojanje",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-51"
+    },
+    {
+     "tekst": "[m]",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-52"
+    },
+    {
+     "tekst": "do 1",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-53"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-54"
+    },
+    {
+     "tekst": "do 35",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-55"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-56"
+    },
+    {
+     "tekst": "110",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-57"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-58"
+    },
+    {
+     "tekst": "220",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-59"
+    },
+    {
+     "tekst": "15",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-60"
+    },
+    {
+     "tekst": "400",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-61"
+    },
+    {
+     "tekst": "25",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-62"
+    },
+    {
+     "tekst": "Minimalna vertikalna rastojanja između najnižeg provodnika elektroenergetskog voda i nadzemnog elektronskog komunikacionog kabla u najnepovoljnijim uslovima propisani su u Tabeli 4. Ako u realnim uslovima nije moguće postići navedena rastojanja potrebno je, na deonici na kojoj nije moguće zadovoljiti uslove date u Tabeli 4, izvršiti premeštanje ili podzemno kabliranje postojeće trase elektronskog komunikacionog kabla.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-63"
+    },
+    {
+     "tekst": "Tabela 4.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-64"
+    },
+    {
+     "tekst": "Nazivni napon elektroenergetskog voda",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-65"
+    },
+    {
+     "tekst": "[kV]",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-66"
+    },
+    {
+     "tekst": "Minimalno rastojanje",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-67"
+    },
+    {
+     "tekst": "[m]",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-68"
+    },
+    {
+     "tekst": "1–35",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-69"
+    },
+    {
+     "tekst": "2,5",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-70"
+    },
+    {
+     "tekst": "35–110",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-71"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-72"
+    },
+    {
+     "tekst": "220",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-73"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-74"
+    },
+    {
+     "tekst": "400",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-75"
+    },
+    {
+     "tekst": "5,5",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-76"
+    },
+    {
+     "tekst": "Za elektroenergetske samonosive vodove nazivnog napona manjeg od 1 kV, minimalna rastojanja kod paralelnog vođenja i ukrštanja sa nadzemnim elektronskim komunikacionim kablom definisana su posebnim propisima koji određuju polaganje samonosivih kablova po stubovima niskonaponske mreže.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-77"
+    },
+    {
+     "tekst": "Kod ukrštanja nadzemnog elektronskog komunikacionog kabla i nadzemnog elektroenergetskog voda, horizontalna projekcija rastojanja najnižeg provodnika elektroenergetskog voda do najbližeg stuba koji nosi elektronski komunikacioni kabl, treba da bude najmanje jednaka visini stuba na mestu ukrštanja uvećana za 3 m.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-78"
+    },
+    {
+     "tekst": "Ostali slučajevi približavanja ili ukrštanja elektronskih komunikacionih kablova i elektroenergetskih postrojenja koji nisu dati u ovom pravilniku određuju se sporazumno između zainteresovanih strana.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5/st-79"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Zone elektronske komunikacione infrastrukture prema drugim instalacijama i objektima",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Postojeća elektronska komunikaciona mreža i pripadajuća sredstva ne mogu biti oštećeni i njihov rad ne može biti ometan u slučaju izgradnje nove komunalne infrastrukture i druge vrste objekata, odnosno treba da bude obezbeđen pristup i nesmetano održavanje iste.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-1"
+    },
+    {
+     "tekst": "U svrhu eliminisanja mogućeg mehaničkog oštećenja elektronske komunikacione mreže i pripadajućih sredstava kod paralelnog vođenja, približavanja i ukrštanja sa ostalom infrastrukturom u prostoru, potrebno je pridržavati se određenih minimalnih rastojanja.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-2"
+    },
+    {
+     "tekst": "Minimalna udaljenost kod približavanja i ukrštanja koja su propisana u ovom članu odnose se na nezaštićeni elektronski komunikacioni kabl sa metalnim provodnicima položen u otvoren rov. Ako se radi o kablu koji je položen u cev ili kablovsku kanalizaciju, smatra se da već postoji određeni stepen mehaničke zaštite, tako da se prihvataju manja rastojanja kod približavanja i ukrštanja, a koja su određena u slučaju kada su preuzete odgovarajuće zaštitne mere u skladu sa ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-3"
+    },
+    {
+     "tekst": "U Tabeli 5. date su minimalne vrednosti udaljenosti od drugih podzemnih ili nadzemnih objekata u slučaju paralelnog vođenja ili približavanja trase elektronskog komunikacionog kabla.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-4"
+    },
+    {
+     "tekst": "Tabela 5.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-5"
+    },
+    {
+     "tekst": "Vrsta objekta",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-6"
+    },
+    {
+     "tekst": "Minimalno rastojanje",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-7"
+    },
+    {
+     "tekst": "[m]",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-8"
+    },
+    {
+     "tekst": "Donja ivica nasipa (pruga, ulica i dr.)",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-9"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-10"
+    },
+    {
+     "tekst": "Uporište nadzemnih kontaktnih vodova",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-11"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-12"
+    },
+    {
+     "tekst": "Uporište elektroenergetskih vodova do 1 kV",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-13"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-14"
+    },
+    {
+     "tekst": "Uporište nadzemnih elektronskih komunikacionih kablova",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-15"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-16"
+    },
+    {
+     "tekst": "Cevovod gradske kanalizacije i toplovoda",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-17"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-18"
+    },
+    {
+     "tekst": "Vodovodne cevi prečnika do 200 mm",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-19"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-20"
+    },
+    {
+     "tekst": "Vodovodne cevi prečnika većeg od 200 mm",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-21"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-22"
+    },
+    {
+     "tekst": "Šine tramvajske pruge",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-23"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-24"
+    },
+    {
+     "tekst": "Instalacije i skladišta sa zapaljivim ili eksplozivnim gorivom",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-25"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-26"
+    },
+    {
+     "tekst": "Regulaciona crta zgrada u naseljima",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-27"
+    },
+    {
+     "tekst": "0,6",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-28"
+    },
+    {
+     "tekst": "Temelj zgrade van naselja",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-29"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-30"
+    },
+    {
+     "tekst": "Žive ograde",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-31"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-32"
+    },
+    {
+     "tekst": "Energetski kabl do 10 kV napona",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-33"
+    },
+    {
+     "tekst": "0,5",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-34"
+    },
+    {
+     "tekst": "Energetski kabl od 10 do 35 kV napona",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-35"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-36"
+    },
+    {
+     "tekst": "Energetski kabl napona većeg od 35 kV",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-37"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-38"
+    },
+    {
+     "tekst": "Stabla drveća",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-39"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-40"
+    },
+    {
+     "tekst": "Gasovod i toplovod sa pritiskom do 0,3 MPa",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-41"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-42"
+    },
+    {
+     "tekst": "Gasovod i toplovod sa pritiskom od 0,3 MPa do 10 MPa",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-43"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-44"
+    },
+    {
+     "tekst": "Gasovod i toplovod sa pritiskom većim od 10 MPa izvan gradskih naselja",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-45"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-46"
+    },
+    {
+     "tekst": "Ukoliko je udaljenost manja od udaljenosti datih u Tabeli 5, investitor mora od vlasnika tih objekata da zatraži posebne uslove izgradnje.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6/st-47"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Vodovod i kanalizacija",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Najmanje rastojanje, koje predstavlja razmak između najbližih spoljnih ivica instalacija, pri paralelnom vođenju ili približavanju postojećeg podzemnog elektronskog komunikacionog kabla i vodovoda, iznosi 0,5 m, odnosno 1,0 m za magistralni vodovod. Ova rastojanja se mogu smanjiti do 30% ako se obe instalacije zaštite odgovarajućom mehaničkom zaštitom.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-7/st-1"
+    },
+    {
+     "tekst": "Mesto ukrštanja elektronskog komunikacionog kabla i vodovodne cevi izvodi se na način da vodovodna cev prolazi ispod elektronskog komunikacionog kabla, pri čemu vertikalno rastojanje između kabla i glavne vodovodne cevi treba da iznosi najmanje 0,5 m, a kod ukrštanja elektronskog komunikacionog kabla sa kućnim priključcima najmanje rastojanje treba da bude 0,3 m.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-7/st-2"
+    },
+    {
+     "tekst": "Ako se minimalno rastojanje iz stava 2. ovog člana ne može obezbediti zbog zaštite elektronskog komunikacionog kabla od mehaničkih oštećenja, isti treba postaviti u posebnu zaštitnu cev čija dužina treba da bude najmanje 1 m sa svake strane mesta ukrštanja. U tom slučaju najmanje rastojanje ne može biti manje od 0,3 m kod ukrštanja elektronskog komunikacionog kabla sa glavnom vodovodnom cevi, odnosno 0,15 m kod ukrštanja elektronskog komunikacionog kabla sa kućnim priključcima.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-7/st-3"
+    },
+    {
+     "tekst": "Najmanje rastojanje pri paralelnom vođenju ili približavanju postojećeg podzemnog elektronskog komunikacionog kabla i kanalizacije (manje kanalizacione cevi prečnika do 0,6 m i kućni priključci) treba da bude 0,5 m, odnosno 1,5 m za magistralne kanalizacione cevi prečnika jednakog ili većeg od 0,6 m.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-7/st-4"
+    },
+    {
+     "tekst": "Na mestu ukrštanja kanalizaciona cev mora biti položena ispod elektronskog komunikacionog kabla, pri čemu kabl treba da bude mehanički zaštićen. Dužina zaštitne cevi treba da bude najmanje 1,5 m sa svake strane mesta ukrštanja, a rastojanje od vrha kanalizacione cevi treba da bude najmanje 0,3 m. Polaganje vodovodnih i kanalizacionih cevi kroz okna kablovske kanalizacije, kao i polaganje ispod, odnosno iznad okna, nije dozvoljeno.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-7/st-5"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Gasovod",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kod približavanja ili paralelnog vođenja postojećeg podzemnog elektronskog komunikacionog kabla i gasovoda pritiska jednakog ili manjeg od 0,4 MPa (4 bar-a) kao i kućnih gasnih priključaka, najmanja udaljenost treba da bude 0,5 m, odnosno 1,0 m kada se radi o gasovodu pritiska većeg od 0,4 MPa. Izuzetno, u slučajevima kada se ne mogu postići navedene udaljenosti, dozvoljene su i kraće udaljenosti, ali uz obaveznu primenu odgovarajućih zaštitnih mera na elektronskom komunikacionom kablu.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-8/st-1"
+    },
+    {
+     "tekst": "Na mestima ukrštanja gasovoda i elektronskog komunikacionog kabla, gasovod treba da prolazi ispod elektronskog komunikacionog kabla, pri čemu najmanja udaljenost mora biti 0,5 m. Kod ukrštanja elektronskog komunikacionog kabla sa kućnim priključcima razmak može biti smanjen na 0,3 m. Izuzetno, u slučajevima kada se ne mogu postići navedene udaljenosti, elektronski komunikacioni kabl treba zaštititi od mogućih mehaničkih oštećenja postavljanjem u odgovarajuće cevi ili polucevi tako da je dužina zaštitne cevi najmanje 1 m od mesta ukrštanja.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-8/st-2"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Toplovod",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kod približavanja ili paralelnog vođenja postojećeg podzemnog elektronskog komunikacionog kabla i toplovoda, mora da se obezbedi minimalni razmak od 0,8 m. Izuzetno u slučajevima kada se ne može postići navedeni razmak, na dužinama približavanja do 5 m dozvoljeni razmak je najmanje 0,5 m.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-9/st-1"
+    },
+    {
+     "tekst": "Ako toplovod u neposrednoj okolini izaziva povećanje temperature okoline zemlje za više od 10° C, ili ako postoji verovatnoća dodatnog zagrevanja kabla, potrebno je povećati razmak ili između toplovoda i elektronskog komunikacionog kabla postaviti toplotnu izolaciju debljine 0,2 m.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-9/st-2"
+    },
+    {
+     "tekst": "Na mestima ukrštanja toplovoda i elektronskog komunikacionog kabla, najmanja vertikalna udaljenost mora biti 0,5 m. Izuzetno u slučajevima kada se ne može postići navedena udaljenost ili ako na mestu ukrštanja postoji potencijalna opasnost za dodatnim zagrevanjem kabla, potrebno je primeniti zaštitnu meru postavljanja kabla u cev ili polucev od odgovarajućeg materijala (beton i sl, ali ne PVC ili PE) i sloja toplotne izolacije debljine 0,2 m, pri čemu je dužina cevi najmanje 1,5 m sa svake strane mesta ukrštanja, a toplotna izolacija mora pokrivati toplovod najmanje 2 m sa svake strane ukrštanja.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-9/st-3"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Ostali cevovodi i objekti",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Najmanje dozvoljeno rastojanje između postojećeg elektronskog komunikacionog kabla i instalacija za skladištenje i prenos zapaljivih tečnosti iznosi 1,0 m na mestima približavanja i paralelnog vođenja. Izuzetno, u slučajevima kada se ne može postići navedeno rastojanje, isto se može smanjiti na 0,5 m na dužini ne kraćoj od 1,5 m, pri čemu delovi postrojenja za prenos i skladištenje zapaljivih tečnosti treba da budu prekriveni betonskom posteljicom debljine 0,1 m, otpornom na prodiranje zapaljive tečnosti ili isparavanja. Postojeći kabl potrebno je zaštititi odgovarajućim cevima koje, pored mehaničke čvrstoće, moraju biti otporne na uticaj različitih vrsta mineralnih ulja.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-10/st-1"
+    },
+    {
+     "tekst": "Na mestima ukrštanja cevovoda za prenos zapaljivih tečnosti i kabla, cevovod mora da prolazi ispod kabla, pri čemu najmanja udaljenost mora biti 0,5 m. Izuzetno u slučajevima kada se ne može postići navedena udaljenost, elektronski komunikacioni kabl potrebno je zaštititi od mogućih mehaničkih oštećenja postavljanjem u odgovarajuće cevi ili polucevi tako da je dužina zaštitne cevi najmanje 1 m od mesta ukrštanja.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-10/st-2"
+    },
+    {
+     "tekst": "Ako se cevovodni sistem ili postrojenje iz stava 2. ovog člana približava cevima postojeće kablovske kanalizacije, a koje nisu otporne na delovanje mineralnih ulja i isparavanje, tada je potrebno u opasnom području gde je udaljenost cevovodnog sistema ili postrojenja manja od 4 m, cevi kablovske kanalizacije prekriti sa svih strana betonskom posteljicom minimalne debljine 0,1 m. Otvori cevi u susednim oknima kablovske kanalizacije treba da budu gasno nepropusni. Na jednom od zidova okna potrebno je postaviti pločicu sa natpisom kojim se upozorava osoblje o mogućoj pojavi sakupljanja štetnih i eksplozivnih gasova.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-10/st-3"
+    },
+    {
+     "tekst": "Ako rekonstrukcija postojećeg ili izgradnja novog puta ugrožava trasu postojećeg podzemno položenog elektronskog komunikacionog kabla, koji nije u zaštitnoj cevi, već će se isti naći u trasi novog puta, potrebno je izvršiti izmeštanje istog. Nova trasa elektronskog komunikacionog kabla postavlja se u trotoaru ili zelenoj površini predmetnog puta.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-10/st-4"
+    },
+    {
+     "tekst": "Ako rekonstrukcija postojećeg ili izgradnja novog puta ugrožava trasu postojeće kablovske kanalizacije, tako da će se ona nalaziti u trasi kolovoza novog puta i da nije moguće postići minimalnu debljinu sloja između spoljnjeg zida gornjeg reda cevi i nivoa puta od 0,7 m, potrebno je izvršiti izmeštanje postojeće kablovske kanalizacije. Okna nove kanalizacije lociraju se u trotoaru ili zelenoj površini predmetnog puta.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-10/st-5"
+    },
+    {
+     "tekst": "Ako je trasa novog puta planirana tako da se ukršta sa postojećim elektronskim komunikacionim kablom pod uglom većim od 45° i da sloj između kabla i nivoa puta iznosi minimalno 0,7 m, postojeći elektronski komunikacioni kabl se štiti oblaganjem polucevima.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-10/st-6"
+    },
+    {
+     "tekst": "Ako je trasa novog puta planirana tako da se ukršta sa postojećim elektronskim komunikacionim kablom pod uglom manjim od 45° ili će debljina sloja između kabla i nivoa puta biti manja od 0,7 m, potrebno je izvršiti izmeštanje trase postojećeg elektronskog komunikacionog kabla tako da ona bude vertikalna na osu puta, a ukoliko to nije moguće onda minimalno pod uglom od 45°, pri čemu elektronski komunikacioni kabl treba da se smesti u zaštitnu cev, kao i da se položi barem još jedna dodatna rezervna cev.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-10/st-7"
+    },
+    {
+     "tekst": "Dimenzije i tip cevi i polucevi iz st. 6. i 7. ovog člana određuju se zavisno od tipa i dimenzija postojećeg elektronskog komunikacionog kabla. Dužina cevi i polucevi treba da bude sa svake strane za 0,5 m veća od širine kolovoza. Ako trasa cevi i polucevi preseca trotoar i nastavlja se u zelenoj površini, tada se iste završavaju u zelenoj površini.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-10/st-8"
+    },
+    {
+     "tekst": "Po trasi i uz trasu podzemnog elektronskog komunikacionog kabla ili kablovske kanalizacije na udaljenosti manjoj od 2 m nije dozvoljeno da se sadi drveće čije bi korenje moglo onemogućiti pristup kablu ili ga može oštetiti.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-10/st-9"
+    },
+    {
+     "tekst": "Kod nadzemnih samonosivih elektronskih komunikacionih vodova potrebno je obezbediti minimalni vazdušni koridor od 0,5 m oko voda.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-10/st-10"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Podvodne instalacije",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Planiranje novih podvodnih (reke i jezera) instalacija (vodovod, elektroenergetski kabl, kanalizacioni odvod i sl.), izvodi se na način tako da se izbegne ukrštanje sa postojećim podvodnim elektronskim komunikacionim kablom.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-11/st-1"
+    },
+    {
+     "tekst": "Ukoliko ukrštanje pod vodom nije moguće izbeći, zainteresovane strane treba zajednički da utvrde tehničko rešenje zaštite postojećeg podvodnog komunikacionog kabla.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-11/st-2"
+    },
+    {
+     "tekst": "Priobalna zaštita nove podvodne instalacije treba da bude udaljena najmanje 10 m od postojeće priobalne zaštite podvodnog elektronskog komunikacionog kabla.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-11/st-3"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Zaštitne zone u uslovima delovanja lutajućih struja",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Lutajuće struje stvaraju ona postrojenja jednosmerne struje koja koriste određeni pogonski provodnik, koji je na više mesta uzemljen, a to su najčešće:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-12/st-1/t-1",
+       "tekst": "1) električna železnica, električni tramvaj, električna vozila koja koriste šine kao povratni vod;"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-12/st-1/t-2",
+       "tekst": "2) uređaji za napajanje trolejbusnih vodova, kod kojih je jedan vod uzemljen na više mesta;"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-12/st-1/t-3",
+       "tekst": "3) jednosmerne električne mreže i različite vrste industrijskih postrojenja koja su zaštićena sistemom katodne zaštite;"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-12/st-1/t-4",
+       "tekst": "4) sistemi katodne zaštite primenjeni na različitim cevovodnim prenosnim sistemima, kao što su gasovodi, vodovodi, naftovodi i sl., a koji su predviđeni da se grade u blizini elektronske komunikacione infrastrukture;"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-12/st-1/t-5",
+       "tekst": "5) neuzemljena postrojenja jednosmerne struje kod istovremenih zemnih spojeva na više mesta."
+      }
+     ],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-12/st-1"
+    },
+    {
+     "tekst": "Investitori postrojenja iz stava 1. ovog člana, kao i drugih postrojenja koja mogu stvarati lutajuće struje, a koje mogu izazvati štetne uticaje na postojeću elektronsku komunikacionu infrastrukturu, treba da grade na način da budu preduzete odgovarajuće zaštitne mere.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-12/st-2"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Veličina zaštitne zone radio centara i radio-koridori",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Veličina primarne i sekundarne zaštitne zone i sektora bez prepreka određene su na sledeći način:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-13/st-1/t-1",
+       "tekst": "1) u primarnoj zaštitnoj zoni mereno od granice radio centra, u poluprečniku:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-13/st-1/t-1/pt-1",
+         "tekst": "(1) oko uređaja za bezbednost u vazduhoplovnoj i pomorskoj radio-navigacijskoj službi i za pripadajuće uređaje koji služe u svrhu sigurnosti ljudskih života na kopnu, moru, vazduhu i unutrašnjim plovnim putevima 400 m,"
+        },
+        {
+         "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-13/st-1/t-1/pt-2",
+         "tekst": "(2) oko centra za radio-goniometriju 400 m,"
+        },
+        {
+         "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-13/st-1/t-1/pt-3",
+         "tekst": "(3) oko ostalih radio-centara 200 m,"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-13/st-1/t-2",
+       "tekst": "2) u sekundarnoj zaštitnoj zoni, u poluprečniku:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-13/st-1/t-2/pt-1",
+         "tekst": "(1) od granice radio-centra za radiodifuzne stanice veće snage u radio-difuznoj službi 200 m,"
+        },
+        {
+         "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-13/st-1/t-2/pt-2",
+         "tekst": "(2) za frekvencijski opseg do 30 MHz 5000 m,"
+        },
+        {
+         "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-13/st-1/t-2/pt-3",
+         "tekst": "(2) za frekvencijski opseg preko 30 MHz 2000 m,"
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-13/st-1"
+    },
+    {
+     "tekst": "kao što je prikazano na Slici 1:",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-13/st-2"
+    },
+    {
+     "tekst": "Slika 1.",
+     "tacke": [
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-13/st-3/t-1",
+       "tekst": "3) u sektoru bez prepreka 5000 m."
+      }
+     ],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-13/st-3"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Unutar sektora bez prepreka za određeni radio-centar važe uslovi propisani za primarnu i sekundarnu zaštitnu zonu i prema potrebi za veće udaljenosti predviđene za sekundarne zaštitne zone.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-14/st-1"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za zaštitu prijemnog radio-centra od jakog elektromagnetskog polja predajne radio-stanice primenjuje se najmanja dozvoljena udaljenost propisana u Tabeli 6, što odgovara maksimalnom nivou polja od 100 dBμV/m, u tački prijema radio-centra.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-15/st-1"
+    },
+    {
+     "tekst": "Tabela 6.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-15/st-2"
+    },
+    {
+     "tekst": "Izuzetno, za zaštitu kompaktnih daljinski upravljanih kontrolno-mernih stanica od jakog elektromagnetskog polja neke predajne radio-stanice primenjuje se najmanja dozvoljena udaljenost propisana u Tabeli 7, što odgovara maksimalnom nivou polja od 110 dBμV/m, u tački prijema radio-centra.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-15/st-3"
+    },
+    {
+     "tekst": "Tabela 7.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-15/st-4"
+    },
+    {
+     "tekst": "gde je:",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-15/st-5"
+    },
+    {
+     "tekst": "P – efektivna izračena snaga predajne radio-stanice u smeru prijemnog radio-centra [kW].",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-15/st-6"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za zaštitu radio-centra od smetnji prouzrokovanih električnim poljima visokonaponskih vodova i vodova električne vuče primenjuju se najmanje dozvoljene prostorne udaljenosti između tih vodova i radio-centra, date u Tabeli 8.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-16/st-1"
+    },
+    {
+     "tekst": "Tabela 8.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-16/st-2"
+    },
+    {
+     "tekst": "Napon (kV)",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-16/st-3"
+    },
+    {
+     "tekst": "Najmanja dozvoljena udaljenost (m)",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-16/st-4"
+    },
+    {
+     "tekst": "do 3",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-16/st-5"
+    },
+    {
+     "tekst": "300",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-16/st-6"
+    },
+    {
+     "tekst": "3–10",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-16/st-7"
+    },
+    {
+     "tekst": "500",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-16/st-8"
+    },
+    {
+     "tekst": "10–50",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-16/st-9"
+    },
+    {
+     "tekst": "900",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-16/st-10"
+    },
+    {
+     "tekst": "50–110",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-16/st-11"
+    },
+    {
+     "tekst": "1000",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-16/st-12"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "2000",
+   "deo": null,
+   "glava": null,
+   "odeljak": "iznad 110",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radi zaštite prijemnih radio-centara od smetnji koje prouzrokuju motorna vozila sistemima za paljenje, magistralni putevi ne mogu da se grade na rastojanjima manjim od 1000 m, a regionalni putevi na rastojanjima manjim od 500 m od prijemnog centra.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-17/st-1"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Radio-koridori",
+   "deo": null,
+   "glava": null,
+   "odeljak": "iznad 110",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-koridor je određen prvom Frenelovom zonom. Frenelova zona je elipsoid (Slika 2.) u čijim žižama se nalaze krajnje tačke radio-relejne veze, predajna antena na jednom kraju u tački A i prijemna antena na drugom kraju u tački B. Poluprečnik kružnog preseka elipsoida u bilo kojoj tački S na velikoj osi, normalnog na tu osu, određen je izrazom:",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-18/st-1"
+    },
+    {
+     "tekst": "a visina radio-koridora u tački C (rastojanje između tačke C na tlu i najniže tačke koridora) određena je izrazom:",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-18/st-2"
+    },
+    {
+     "tekst": "gde je:",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-18/st-3"
+    },
+    {
+     "tekst": "dac – rastojanje između tačaka A i C u kilometrima (km);",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-18/st-4"
+    },
+    {
+     "tekst": "dbc – rastojanje između tačaka B i C u kilometrima (km);",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-18/st-5"
+    },
+    {
+     "tekst": "d – rastojanje između tačaka A i B u kilometrima (km);",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-18/st-6"
+    },
+    {
+     "tekst": "ha – visina centra antene u tački A u metrima (m) (nadmorska visina);",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-18/st-7"
+    },
+    {
+     "tekst": "hb – visina centra antene u tački B u metrima (m) (nadmorska visina);",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-18/st-8"
+    },
+    {
+     "tekst": "Hc – najviša dozvoljena visina objekta u tački C na tlu u metrima (m) (nadmorska visina);",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-18/st-9"
+    },
+    {
+     "tekst": "λ – talasna dužina u metrima (m);",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-18/st-10"
+    },
+    {
+     "tekst": "ƒ – frekvencija usmerene radio veze u gigahercima (GHz).",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-18/st-11"
+    },
+    {
+     "tekst": "Slika 2.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-18/st-12"
+    },
+    {
+     "tekst": "Radio-koridori se utvrđuju za frekvencije preko 1 GHz. Radio-koridori se utvrđuju planskim dokumentom u cilju obezbeđivanja postojećih i novih koridora od dalje izgradnje objekata i postavljanja postrojenja, u skladu sa zakonom kojim se uređuju elektronske komunikacije.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-18/st-13"
+    },
+    {
+     "tekst": "Ako je izmenom planskog dokumenta ugroženo funkcionisanje elektronskih komunikacija u radiokoridoru, tim izmenama utvrđuje se novi radiokoridor koji će omogućiti nesmetano odvijanje elektronskih komunikacija.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-18/st-14"
+    },
+    {
+     "tekst": "U slučaju iz stava 3. ovog člana investitor radova ili objekta, vlasnik odnosno korisnik radio-koridora je dužan da izradi projekat izmeštanja radio-koridora u skladu sa odredbama člana 19. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-18/st-15"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Zaštita i izmeštanje elektronskih komunikacionih mreža, pripadajućih sredstava i radio-koridora",
+   "deo": null,
+   "glava": null,
+   "odeljak": "iznad 110",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kada je radi izgradnje novog objekta i izvođenja drugih radova potrebna zaštita, odnosno izmeštanje elektronske komunikacione mreže i pripadajućih sredstava ili radio-koridora koji se grade odnosno postavljaju u skladu sa zakonom kojim se uređuje oblast elektronskim komunikacija i zakonom kojim se bliže uređuje prostorno planiranje i izgradnja, propisima kojima se uređuje oblast zaštite životne sredine, kao i oblast zaštite kulturnih dobara, investitor radova ili objekta dužan je da:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-19/st-1/t-1",
+       "tekst": "1) u skladu sa planskim dokumentom izradi projekat zaštite, odnosno izmeštanja elektronske komunikacione mreže i pripadajućih sredstava, kao i da za projekat pribavi saglasnost vlasnika, odnosno korisnika radio-koridora;"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-19/st-1/t-2",
+       "tekst": "2) najmanje 60 dana pre roka predviđenog za početak radova obavesti vlasnika elektronske komunikacione mreže i pripadajućih sredstava, odnosno korisnika radio-koridora, kao i da im obezbedi pristup radi nadzora nad izvođenjem radova;"
+      },
+      {
+       "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-19/st-1/t-3",
+       "tekst": "3) o svom trošku obezbedi zaštitu, odnosno izmeštanje elektronske komunikacione mreže i pripadajućih sredstava, odnosno radio-koridora u skladu sa propisima o planiranju i izgradnji i propisima o postupku upisa u katastar."
+      }
+     ],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-19/st-1"
+    },
+    {
+     "tekst": "U slučaju potrebe zaštite postojećeg PEKV sve troškove koji se odnose na deo PEKV od objekta do granice katastarske parcele koja pripada objektu snosi investitor radova ili objekta.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-19/st-2"
+    },
+    {
+     "tekst": "Troškovi zaštite, odnosno izmeštanja iz stava 1. tačka 3) ovog člana odnose se na troškove izrade tehničke dokumentacije zaštite, odnosno izmeštanja, utroška materijala, izvedenih radova, izvršenog nadzora, kao i ostale troškove potrebne za realizaciju projekta, odnosno izmeštanja.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-19/st-3"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": "Završne odredbe",
+   "deo": null,
+   "glava": null,
+   "odeljak": "iznad 110",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o zahtevima za utvrđivanje zaštitnog pojasa za elektronske komunikacione mreže i pripadajućih sredstava, radio-koridora i zaštitne zone i načinu izvođenja radova prilikom izgradnje objekata („Službeni glasnik RS”, broj 16/12).",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-20/st-1"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "iznad 110",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-21/st-1"
+    }
+   ],
+   "id": "pravilnik-o-zahtevima-za-utvrdjivanje-zastitnih-zona-elektronskih-komunikacionih-mreza-i-p/cl-21"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "21",
+   "tekst": [
+    "Broj 001311409 2024 13460 004 000 000 001",
+    "U Beogradu, 27. septembra 2024. godine",
+    "Ministar,",
+    "Dejan Ristić, s.r."
+   ]
+  }
+ ]
+}

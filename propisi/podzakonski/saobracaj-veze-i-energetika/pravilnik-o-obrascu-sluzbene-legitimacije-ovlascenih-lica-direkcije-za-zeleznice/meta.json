@@ -1,0 +1,70 @@
+{
+  "id": "pravilnik-o-obrascu-sluzbene-legitimacije-ovlascenih-lica-direkcije-za-zeleznice",
+  "naziv": "Pravilnik o obrascu službene legitimacije ovlašćenih lica Direkcije za železnice",
+  "vrsta": "pravilnik",
+  "donosilac": "Vršilac dužnosti direktora Direkcije za železnice",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zeleznici",
+      "clanovi": [
+        "124"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-07-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a39a95b0-63bd-4605-942a-ff6605f47994",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a39a95b0-63bd-4605-942a-ff6605f47994?lawActId=428720",
+    "pis_guid": "a39a95b0-63bd-4605-942a-ff6605f47994",
+    "pis_id": 428720,
+    "verzija_guid": "765F29F0-926D-4009-9C65-1463DF5D1FB9",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2019/49/3",
+    "glasnici_u_pis": [
+      "49/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "16849522a7e8cdb6ed9979815e29951fd3834de2e93fa3fc2ed44ca5b278bd95",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 998 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

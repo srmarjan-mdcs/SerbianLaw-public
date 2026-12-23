@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-programu-nacinu-i-troskovima-polaganja-posebnog-strucnog-ispita-za-inspektora",
+  "naziv": "Pravilnik o programu, načinu i troškovima polaganja posebnog stručnog ispita za inspektora bezbednosti plovidbe",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za infrastrukturu i energetiku",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama",
+      "clanovi": [
+        "246"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-03-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a8f13b5a-722c-4280-8eda-26b743fb23d6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a8f13b5a-722c-4280-8eda-26b743fb23d6?lawActId=416360",
+    "pis_guid": "a8f13b5a-722c-4280-8eda-26b743fb23d6",
+    "pis_id": 416360,
+    "verzija_guid": "78DF0FC2-CC65-4EB3-9242-88BF7B486044",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2012/18/6",
+    "glasnici_u_pis": [
+      "18/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4462a5f58947f41841770797ce06265f4e61a484c40bd28ff6635d436150000f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

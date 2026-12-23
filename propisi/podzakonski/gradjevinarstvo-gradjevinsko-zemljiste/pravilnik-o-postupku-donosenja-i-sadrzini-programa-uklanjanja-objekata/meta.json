@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-postupku-donosenja-i-sadrzini-programa-uklanjanja-objekata",
+  "naziv": "Pravilnik o postupku donošenja i sadržini programa uklanjanja objekata",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "201"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "1. Planiranje i izgradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-03-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/23598473-91ca-452f-be39-75b795e1686e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/23598473-91ca-452f-be39-75b795e1686e?lawActId=418630",
+    "pis_guid": "23598473-91ca-452f-be39-75b795e1686e",
+    "pis_id": 418630,
+    "verzija_guid": "5865870A-0D94-449A-8CC7-4438B0A75786",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2015/27/4",
+    "glasnici_u_pis": [
+      "27/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e5c158bcb6b4d974db5a8991af0a07fa6e7a4c47cb1c2e158d8ba745f63939fd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

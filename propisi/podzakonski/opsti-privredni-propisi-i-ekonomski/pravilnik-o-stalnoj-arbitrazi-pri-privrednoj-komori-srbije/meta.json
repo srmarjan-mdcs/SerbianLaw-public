@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-stalnoj-arbitrazi-pri-privrednoj-komori-srbije",
+  "naziv": "Pravilnik o Stalnoj arbitraži pri Privrednoj komori Srbije",
+  "vrsta": "pravilnik",
+  "donosilac": "Skupština Privredne komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 31. stav 5. Zakona o privrednim o komorama („Službeni glasnik RS”, broj 112/15)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "5. Privredne komore"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9246a2ad-6769-459c-949c-bcd1e1e283e2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9246a2ad-6769-459c-949c-bcd1e1e283e2?lawActId=419412",
+    "pis_guid": "9246a2ad-6769-459c-949c-bcd1e1e283e2",
+    "pis_id": 419412,
+    "verzija_guid": "73E9E80A-BDBC-4E00-8533-35BD2479F742",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2016/101/2",
+    "glasnici_u_pis": [
+      "101/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5a3a1d8712c75eafc498c39173f70472a2e87b13ff0cdedbde86622bada103bd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

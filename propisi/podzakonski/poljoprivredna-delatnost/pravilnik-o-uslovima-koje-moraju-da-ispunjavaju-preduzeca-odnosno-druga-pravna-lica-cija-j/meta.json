@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-preduzeca-odnosno-druga-pravna-lica-cija-j",
+  "naziv": "Pravilnik o uslovima koje moraju da ispunjavaju preduzeća, odnosno druga pravna lica čija je delatnost proizvodnja sredstava za zaštitu bilja",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 34. stav 1. Zakona o zaštiti bilja od bolesti i štetočina koje ugrožavaju celu zemlju (“Službeni list SFRJ”, br. 74/89), savezni sekretar za poljoprivredu donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/1991",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/1991",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c27b1918-9fba-401f-85c7-73f5a029c9d7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c27b1918-9fba-401f-85c7-73f5a029c9d7?lawActId=425719",
+    "pis_guid": "c27b1918-9fba-401f-85c7-73f5a029c9d7",
+    "pis_id": 425719,
+    "verzija_guid": "F4686558-C08C-42A2-9326-47EF95B5166B",
+    "eli": "/eli/rep/slsfrj/ministarstva/pravilnik/1991/36/2",
+    "glasnici_u_pis": [
+      "36/1991"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fbc65698d0dfc581dc9ea2f0adbbc04096808da8e8cda79f418b637f7abf6e72",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[36/1991].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

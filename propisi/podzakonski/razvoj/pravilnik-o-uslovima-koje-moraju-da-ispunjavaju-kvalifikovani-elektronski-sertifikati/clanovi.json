@@ -1,0 +1,799 @@
+{
+ "akt": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati",
+ "verzija": "72/2026",
+ "uvod": [
+  "Na osnovu člana 43. stav 3. Zakona o elektronskom dokumentu, elektronskoj identifikaciji i uslugama od poverenja u elektronskom poslovanju („Službeni glasnik RS”, broj 94/17),",
+  "Ministar trgovine, turizma i telekomunikacija donosi",
+  "PRAVILNIK",
+  "o uslovima koje moraju da ispunjavaju kvalifikovani elektronski sertifikati",
+  "\"Službeni glasnik RS\", broj 34 od 4. maja 2018, 81 od 26. oktobra 2018, 72 od 7. avgusta 2026."
+ ],
+ "sluzbeni_glasnik": [
+  "34/2018",
+  "81/2018",
+  "72/2026"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se uslovi koje moraju da ispunjavaju kvalifikovani elektronski sertifikati za elektronski potpis, elektronski pečat i autentikaciju sajtova.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kvalifikovani elektronski sertifikati za elektronski potpis, elektronski pečat i autentikaciju sajtova moraju da budu u skladu sa odgovarajućim međunarodnim standardima i preporukama, odnosno drugim standardima, dokumentima i preporukama, koje se odnose na format i sadržaj elektronskih sertifikata.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-2/st-1"
+    },
+    {
+     "tekst": "Pružalac usluge izdavanja kvalifikovanog elektronskog sertifikata (u daljem tekstu: izdavalac sertifikata), kvalifikovane elektronske sertifikate izdaje u skladu sa preporukom ITU X.509 i dokumentima ETSI EN 319 412-1 „Electronic Signatures and Infrastructures (ESI) – Certificate Profiles – Part 1: Overview and common data structures” i IETF RFC 5280 „Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile”.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-2/st-2"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kvalifikovani elektronski sertifikat obavezno sadrži jednu ili više izjava da se sertifikat koristi kao kvalifikovani elektronski sertifikat (polje „qcStatements”) prema dokumentu ETSI EN 319 412-5 „Electronic Signatures and Infrastructures (ESI) – Certificate Profiles – Part 5: QCStatements” zasnovano na dokumentu IETF RFC 3739 „Internet X.509 Public Key Infrastructure: Qualified Certificates Profile”, u skladu sa politikom izdavanja sertifikata koju primenjuje izdavalac sertifikata i uslovima propisanim ovim pravilnikom za pojedinačne vrste sertifikata.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izdavalac sertifikata izdaje kvalifikovani elektronski sertifikat u skladu sa politikom izdavanja sertifikata koju primenjuje za izdavanje sertifikata, tako što formira napredni elektronski potpis ili napredni elektronski pečat na osnovu svog asimetričnog privatnog ključa.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-4/st-1"
+    },
+    {
+     "tekst": "Izbor algoritma naprednog elektronskog potpisa treba da bude u skladu sa dokumentom ETSI TS 119 312 „Electronic Signatures and Infrastructures (ESI) – Cryptographic Suites”.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-4/st-2"
+    },
+    {
+     "tekst": "Kvalifikovani elektronski sertifikat obavezno sadrži oznaku politike pružaoca koja je primenjena za izdavanje sertifikata.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-4/st-3"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kvalifikovani elektronski sertifikat obavezno sadrži tačno vreme izdavanja sertifikata.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KVALIFIKOVANI ELEKTRONSKI SERTIFIKATI ZA ELEKTRONSKI POTPIS",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kvalifikovani elektronski sertifikat za elektronski potpis obavezno ima sadržaj u skladu sa Zakonom o elektronskom dokumentu, elektronskoj identifikaciji i uslugama od poverenja u elektronskom poslovanju (u daljem tekstu: Zakon) u delu koji se odnosi na sertifikat za elektronski potpis i potpisnika.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-6/st-1"
+    },
+    {
+     "tekst": "Izdavalac sertifikata izdaje kvalifikovane elektronske sertifikate za elektronski potpis u skladu dokumentom ETSI EN 319 412-2 „Electronic Signatures and Infrastructures (ESI) – Certificate Profiles – Part 2: Certificate profile for certificates issued to natural persons”.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-6/st-2"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KVALIFIKOVANI ELEKTRONSKI SERTIFIKATI ZA ELEKTRONSKI POTPIS",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Polje „Subject” kvalifikovanog elektronskog sertifikata za elektronski potpis sadrži skup atributa koji jedinstveno identifikuju potpisnika, a najmanje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-7/st-1/t-1",
+       "tekst": "1) Atribut „countryName” koji sadrži dvoslovnu oznaku zemlje prema standardu EN ISO 3166-1:2013 „Codes for the representation of names of countries and their subdivisions – Part 1: Country codes”, sa značenjem koje je definisano politikom pružaoca usluge izdavanja sertifikata;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-7/st-1/t-2",
+       "tekst": "2) Oba atributa „givenName” i „surname” koji redom sadrže puno ime i prezime potpisnika, ukoliko sertifikat ne sadrži pseudonim, odnosno samo atribut „pseudonym”, koji sadrži pseudonim ukoliko je pseudonim upotrebljen u sertifikatu;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-7/st-1/t-3",
+       "tekst": "3) Atribut „commonName” koji počinje vrednostima atributa „givenName” i „surname” razdvojenih razmakom ukoliko sertifikat ne sadrži pseudonim, odnosno vrednošću atributa „pseudonym” ukoliko je pseudonim upotrebljen u sertifikatu;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-7/st-1/t-4",
+       "tekst": "4) Jedan ili više atributa „serialNumber” koji sadrže identifikaciju potpisnika prema formatu iz dokumenta ETSI EN 319 412-1 „Electronic Signatures and Infrastructures (ESI) – Certificate Profiles – Part 1: Overview and common data structures”, odeljak 5.1.3."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-7/st-1"
+    },
+    {
+     "tekst": "Atribut „commonName” ne sme da se završava sa 13 ili više uzastopnih numeričkih karaktera, niti da se završava crticom iza koje slede dva slovna karaktera i niz numeričkih karaktera.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-7/st-2"
+    },
+    {
+     "tekst": "Atributi „givenName”, „surname”, „pseudonym” i „commonName” obavezno se predstavljaju u UTF8String kodiranju tako da sva slova budu verno predstavljena odgovarajućim karakterima.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-7/st-3"
+    },
+    {
+     "tekst": "Atribut „serialNumber” predstavlja se u PrintableString kodiranju prema ASN.1 specifikaciji u skladu sa dokumentom IETF RFC 5280.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-7/st-4"
+    },
+    {
+     "tekst": "Atribut „serialNumber” iz ovog člana definisan prema dokumentu ITU-T X.520 predstavlja deo jedinstvenog imena potpisnika u polju „Subject” i razlikuje se od polja „serialNumber” sertifikata. Polje „serialNumber” sertifikata obavezno sadrži serijski broj kvalifikovanog elektronskog sertifikata, jedinstven u okviru izdavaoca kvalifikovanog elektronskog sertifikata u skladu sa članom 43. Zakona, iskazan kao pozitivan ceo broj predstavljen saglasno dokumentu IETF RFC 5280.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-7/st-5"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KVALIFIKOVANI ELEKTRONSKI SERTIFIKATI ZA ELEKTRONSKI POTPIS",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ukoliko je u zahtevu za izdavanje sertifikata potpisnik zahtevao da sertifikat sadrži JMBG i kada sertifikat sadrži JMBG, izdavalac sertifikata upisuje JMBG u samo jedan od atributa „serialNumber” iz polja „Subject” na način određen u dokumentu ETSI EN 319 412-1, odeljak 5.1.3, za referencu tipa „PNO” i to u formatu: troslovna oznaka PNO (prema ASCII kodiranju sekvenca 80, 78, 79), zatim dvoslovna oznaka zemlje RS (prema ASCII kodiranju sekvenca 82, 83), crtica (45 prema ASCII kodiranju) i na kraju JMBG potpisnika.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-8/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KVALIFIKOVANI ELEKTRONSKI SERTIFIKATI ZA ELEKTRONSKI POTPIS",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ukoliko kvalifikovani elektronski sertifikat za elektronski potpis sadrži jedan ili više brojeva putne isprave potpisnika, svaki broj putne isprave se upisuje u jedan od atributa „serialNumber” iz polja „Subject” na način određen u dokumentu ETSI EN 319 412-1 odeljak 5.1.3 za referencu tipa „PAS” i to u formatu: troslovna oznaka PAS (prema ASCII kodiranju sekvenca 80, 65, 83), dvoslovna oznaka zemlje izdavaoca putne isprave prema standardu EN ISO 3166-1:2013 predstavljena ASCII karakterima, crtica (45 prema ASCII kodiranju) i na kraju broj putne isprave potpisnika.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-9/st-1"
+    },
+    {
+     "tekst": "Ukoliko se u kvalifikovanom elektronskom sertifikatu za elektronski potpis pojavljuje više atributa sa brojem putne isprave, oznaka zemlje izdavaoca putne isprave mora biti jedinstvena u svakom od njih.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-9/st-2"
+    },
+    {
+     "tekst": "Ukoliko kvalifikovani elektronski sertifikat za elektronski potpis sadrži broj putne isprave, izdavalac sertifikata je obavezan da politikom izdavanja sertifikata obezbedi da sertifikat neće biti validan nakon datuma isteka bilo koje putne isprave čiji je broj sadržan u sertifikatu.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-9/st-3"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KVALIFIKOVANI ELEKTRONSKI SERTIFIKATI ZA ELEKTRONSKI POTPIS",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kvalifikovane elektronske sertifikate za elektronski potpis koji sadrže JMBG ili broj putne isprave potpisnika izdavalac sertifikata ne sme da učini javno dostupnim, osim ako za to nema saglasnost potpisnika.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KVALIFIKOVANI ELEKTRONSKI SERTIFIKATI ZA ELEKTRONSKI POTPIS",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kvalifikovani elektronski sertifikat za elektronski potpis u polju „Subject” može da sadrži i dodatne atribute „serialNumber” prema jednoj od šema iz standarda ETSI EN 319 412-1, odeljak 5.1.3 uključujući i lokalno definisane šeme.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-11/st-1"
+    },
+    {
+     "tekst": "Upotreba lokalnih šema „CA:” (prema ASCII kodiranju sekvenca 67, 65, 58) i „SN:” (prema ASCII kodiranju sekvenca 83, 78, 58) sa dvoslovnom oznakom zemlje RS rezervisana je za potrebe izdavaoca sertifikata na način i kada je to predviđeno politikom izdavaoca sertifikata.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-11/st-2"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KVALIFIKOVANI ELEKTRONSKI SERTIFIKATI ZA ELEKTRONSKI POTPIS",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kvalifikovani elektronski sertifikat za elektronski potpis u polju „qcStatements” obavezno sadrži predefinisanu izjavu „qcStatement-2” prema dokumentu IETF RFC 3739 koja uključuje semantički identifikator „id-etsi-qcs-semanticsId-Natural” koji je određen u standardu ETSI EN 319 412-1, odeljak 5.1.2.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-12/st-1"
+    },
+    {
+     "tekst": "Ukoliko se u kvalifikovanom elektronskom sertifikatu za elektronski potpis pojavljuje jedan ili više atributa „serialNumber” prema šemi rezervisanoj za potrebe izdavaoca, izjava „qcStatement-2” obavezno sadrži listu „nameRegistrationAuthorities” i u toj listi referencu na politiku izdavaoca ili drugi dokument koji definiše semantiku lokalne šeme, u skladu sa standardom ETSI EN 319 412-1, odeljak 5.1.3.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-12/st-2"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KVALIFIKOVANI ELEKTRONSKI SERTIFIKATI ZA ELEKTRONSKI POTPIS",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Polje „Subject” kvalifikovanog elektronskog sertifikata za elektronski potpis može da sadrži i druge atribute koji, na primer, povezuju potpisnika sa pravnim licem ili drugom organizacijom, a u skladu sa ovim pravilnikom i politikom izdavaoca.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-13/st-1"
+    },
+    {
+     "tekst": "U polju „Subject” atributi „countryName” i „commonName” pojavljuju se samo jednom.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-13/st-2"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KVALIFIKOVANI ELEKTRONSKI SERTIFIKATI ZA ELEKTRONSKI POTPIS",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Polje „Key Usage” kvalifikovanog elektronskog sertifikata za elektronski potpis mora uključivati „Non-Repudiation” tj. „contentCommitment” bit.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-14/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KVALIFIKOVANI ELEKTRONSKI SERTIFIKATI ZA ELEKTRONSKI POTPIS",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kvalifikovani elektronski sertifikat za elektronski potpis u polju „Certificate Policies” sadrži identifikator politike sertifikata (Certificate Policy Identifier), odnosno odgovarajući identifikator objekta (OID), kojim se određuje primenjena politika sertifikata.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-15/st-1"
+    },
+    {
+     "tekst": "Identifikator politike sertifikata iz stava 1. ovog člana određuje pružalac kvalifikovanih usluga od poverenja, u skladu sa primenljivim zahtevima standarda ETSI EN 319 411-1, i dokumentuje ga u svojoj politici pružanja usluge i praktičnim pravilima pružanja usluge.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-15/st-2"
+    },
+    {
+     "tekst": "Identifikator politike sertifikata iz stava 1. ovog člana određuje se u skladu sa standardom ETSI EN 319 411-1 i dokumentovan je u politici izdavanja sertifikata pružaoca kvalifikovane usluge od poverenja.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-15/st-3"
+    },
+    {
+     "tekst": "Kvalifikovani sertifikat za elektronski potpis ne može da sadrži identifikatore politike sertifikata, odnosno identifikatore objekta namenjenih za elektronske sertifikate koji se izdaju u skladu sa zakonodavstvom strane države.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-15/st-4"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KVALIFIKOVANI ELEKTRONSKI SERTIFIKATI ZA ELEKTRONSKI POTPIS",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kvalifikovani elektronski sertifikat za elektronski potpis sadrži odgovarajuće izjave u polju „qcStatements” u skladu sa standardom ETSI EN 319 412-5.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-16/st-1"
+    },
+    {
+     "tekst": "Kvalifikovani elektronski sertifikat u polju iz stava 1. ovog člana obavezno sadrži izjavu „QcCompliance” i izjavu „QcType” sa identifikatorom „id-etsi-qct-esign”.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-16/st-2"
+    },
+    {
+     "tekst": "Izjava „QcCClegislation” u polju iz stava 1. ovog člana sadrži vrednost: „RS”.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-16/st-3"
+    },
+    {
+     "tekst": "Ukoliko se privatni ključ koji odgovara sertifikovanom javnom ključu nalazi u kvalifikovanom sredstvu za kreiranje elektronskog potpisa, u skladu sa Uredbom (EU) br. 910/2014 Evropskog parlamenta i Saveta od 23. jula 2014. godine o elektronskoj identifikaciji i uslugama od poverenja za elektronske transakcije na unutrašnjem tržištu i stavljanju van snage Direktive 1999/93/EZ, sa izmenama iz Uredbe (EU) 2024/1183 Evropskog parlamenta i Saveta od 11. aprila 2024. godine (u daljem tekstu: Uredba eIDAS), sertifikat sadrži izjavu „QcSSCD”.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-16/st-4"
+    },
+    {
+     "tekst": "Ukoliko se privatni ključ koji odgovara sertifikovanom javnom ključu nalazi u kvalifikovanom sredstvu za kreiranje elektronskog potpisa koje ispunjava zahteve propisa Republike Srbije, a sertifikat ne sadrži izjavu „QcSSCD” u skladu sa Uredbom eIDAS, sertifikat sadrži izjavu „QcQSCDlegislation” sa vrednošću „RS”.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-16/st-5"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. KVALIFIKOVANI ELEKTRONSKI SERTIFIKATI ZA ELEKTRONSKI PEČAT",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kvalifikovani elektronski sertifikat za elektronski pečat obavezno ima sadržaj u skladu sa Zakonom, u delu koji se odnosi na sertifikat za elektronski pečat i pečatioca.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-17/st-1"
+    },
+    {
+     "tekst": "Ukoliko je pečatilac pravno lice ili fizičko lice u svojstvu registrovanog subjekta, izdavalac sertifikata izdaje kvalifikovane elektronske sertifikate za elektronski pečat u skladu dokumentom ETSI EN 319 412-3 „Electronic Signatures and Infrastructures (ESI) – Certificate Profiles – Part 3: Certificate profile for certificates issued to legal persons”.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-17/st-2"
+    },
+    {
+     "tekst": "Ukoliko je pečatilac fizičko lice, naziv uključuje svojstvo u kome se lice predstavlja, a koje se dokazuje javnom ispravom izdatom na osnovu zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-17/st-3"
+    },
+    {
+     "tekst": "U slučaju iz stava 3. ovog člana shodno se primenjuju odredbe ovog pravilnika koje se odnose na fizičko lice u svojstvu registrovanog subjekta.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-17/st-4"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. KVALIFIKOVANI ELEKTRONSKI SERTIFIKATI ZA ELEKTRONSKI PEČAT",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Polje „Subject” kvalifikovanog elektronskog sertifikata za elektronski pečat sadrži skup atributa koji jedinstveno identifikuju pečatioca, a najmanje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-18/st-1/t-1",
+       "tekst": "1) Atribut „countryName” koji sadrži dvoslovnu oznaku zemlje prema standardu EN ISO 3166-1:2013 u kojoj je pečatilac registrovan;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-18/st-1/t-2",
+       "tekst": "2) Atribut „organizationName” koji sadrži naziv odnosno puno poslovno ime pečatioca;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-18/st-1/t-3",
+       "tekst": "3) Atribut „commonName” koji počinje vrednošću atributa „organizationName”."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-18/st-1"
+    },
+    {
+     "tekst": "Kvalifkovani elektronski sertifikat za elektronski pečat ne sme da u polju „Subject” sadrži atribute „givenName” i „surname”.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-18/st-2"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. KVALIFIKOVANI ELEKTRONSKI SERTIFIKATI ZA ELEKTRONSKI PEČAT",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Polje „Subject” kvalifikovanog elektronskog sertifikata za elektronski pečat može da sadrži jedan ili više atributa „organizationIdentifier” koji sadrže identifikaciju pečatioca prema formatu iz dokumenta ETSI EN 319 412-1 „Electronic Signatures and Infrastructures (ESI) – Certificate Profiles – Part 1: Overview and common data structures”, odeljak 5.1.4.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-19/st-1"
+    },
+    {
+     "tekst": "Ukoliko pečatilac ima matični broj koji je pečatiocu dodelio Republički zavod za statistiku (matični broj) polje „Subject” obavezno sadrži atribut „organizationIdentifier” prema dokumentu ETSI EN 319 412-1 odeljak 5.1.4 za referencu lokalne šeme „MB:” i to u formatu: oznaka MB: (prema ASCII kodiranju sekvenca 77, 66, 58), zatim dvoslovna oznaka zemlje RS (prema ASCII kodiranju sekvenca 82, 83), crtica (45 prema ASCII kodiranju) i na kraju matični broj.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-19/st-2"
+    },
+    {
+     "tekst": "Ukoliko pečatilac ima poreski identifikacioni broj (PIB) koji je pečatiocu dodelio nadležan poreski organ polje „Subject” obavezno sadrži atribut „organizationIdentifier” prema dokumentu ETSI EN 319 412-1 odeljak 5.1.4 za referencu tipa „VAT” i to u formatu: troslovna oznaka VAT (prema ASCII kodiranju sekvenca 86, 65, 84), zatim dvoslovna oznaka zemlje RS (prema ASCII kodiranju sekvenca 82, 83), crtica (45 prema ASCII kodiranju) i na kraju PIB.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-19/st-3"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. KVALIFIKOVANI ELEKTRONSKI SERTIFIKATI ZA ELEKTRONSKI PEČAT",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kvalifikovani elektronski sertifikat za elektronski pečat u polju „qcStatements” obavezno sadrži predefinisanu izjavu „qcStatement-2” prema dokumentu IETF RFC 3739 koja uključuje semantički identifikator „id-etsi-qcs-semanticsId-Legal” koji je određen u standardu ETSI EN 319 412-1, odeljak 5.1.2.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-20/st-1"
+    },
+    {
+     "tekst": "Ukoliko kvalifikovani elektronski sertifikat za elektronski pečat sadrži matični broj izjava „qcStatement-2” obavezno sadrži listu „nameRegistrationAuthorities” i u toj listi referencu na politiku izdavaoca ili drugi dokument koji upućuje na ovaj pravilnik i semantiku lokalne šeme „MB:”, u skladu sa standardom ETSI EN 319 412-1, odeljak 5.1.4.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-20/st-2"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. KVALIFIKOVANI ELEKTRONSKI SERTIFIKATI ZA ELEKTRONSKI PEČAT",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Atributi „commonName” i „organizationName” obavezno se predstavljaju u UTF8String kodiranju tako da sva slova budu verno predstavljena odgovarajućim karakterima.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-21/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. KVALIFIKOVANI ELEKTRONSKI SERTIFIKATI ZA ELEKTRONSKI PEČAT",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Polje „Subject” kvalifikovanog elektronskog sertifikata za elektronski pečat može da sadrži i druge atribute, a u skladu sa ovim pravilnikom i politikom izdavaoca.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-22/st-1"
+    },
+    {
+     "tekst": "U polju „Subject” atributi „countryName” i „commonName” pojavljuju se samo jednom.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-22/st-2"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. KVALIFIKOVANI ELEKTRONSKI SERTIFIKATI ZA ELEKTRONSKI PEČAT",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Polje „Key Usage” kvalifikovanog elektronskog sertifikata za elektronski pečat mora uključivati „Non-Repudiation” tj. „contentCommitment” bit.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-23/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. KVALIFIKOVANI ELEKTRONSKI SERTIFIKATI ZA ELEKTRONSKI PEČAT",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kvalifikovani elektronski sertifikat za elektronski pečat u polju „Certificate Policies” sadrži identifikator politike sertifikata (Certificate Policy Identifier), odnosno odgovarajući identifikator objekta (OID), kojim se određuje primenjena politika sertifikata.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-24/st-1"
+    },
+    {
+     "tekst": "Identifikator politike sertifikata iz stava 1. ovog člana određuje pružalac kvalifikovanih usluga od poverenja, u skladu sa primenljivim zahtevima standarda ETSI EN 319 411-1, i dokumentuje ga u svojoj politici pružanja usluge i praktičnim pravilima pružanja usluge.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-24/st-2"
+    },
+    {
+     "tekst": "Kvalifikovani sertifikat za elektronski pečat ne može da sadrži identifikatore politike sertifikata, odnosno identifikatore objekta namenjene za elektronske sertifikate koji se izdaju u skladu sa zakonodavstvom strane države.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-24/st-3"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. KVALIFIKOVANI ELEKTRONSKI SERTIFIKATI ZA ELEKTRONSKI PEČAT",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kvalifikovani elektronski sertifikat za elektronski pečat sadrži odgovarajuće izjave u polju „qcStatements” u skladu sa standardom ETSI EN 319 412-5.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-25/st-1"
+    },
+    {
+     "tekst": "Kvalifikovani elektronski sertifikat u polju iz stava 1. ovog člana obavezno sadrži izjavu „QcCompliance” i izjavu „QcType” sa identifikatorom „id-etsi-qct-eseal”.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-25/st-2"
+    },
+    {
+     "tekst": "Kvalifikovani elektronski sertifikat u polju iz stava 1. ovog člana sadrži izjavu „QcCClegislation” sa vrednošću: „RS”.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-25/st-3"
+    },
+    {
+     "tekst": "Ukoliko se privatni ključ koji odgovara sertifikovanom javnom ključu nalazi u kvalifikovanom sredstvu za kreiranje elektronskog pečata, u skladu sa Uredbom eIDAS, sertifikat sadrži izjavu „QcSSCD”.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-25/st-4"
+    },
+    {
+     "tekst": "Ukoliko se privatni ključ koji odgovara sertifikovanom javnom ključu nalazi u kvalifikovanom sredstvu za kreiranje elektronskog pečata koje ispunjava zahteve propisa Republike Srbije, a sertifikat ne sadrži izjavu „QcSSCD” u skladu sa Uredbom eIDAS, sertifikat sadrži izjavu „QcQSCDlegislation” sa vrednošću „RS”.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-25/st-5"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. KVALIFIKOVANI ELEKTRONSKI SERTIFIKATI ZA AUTENTIKACIJU SAJTOVA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kvalifikovani elektronski sertifikat za autentikaciju sajtova obavezno ima sadržaj u skladu sa članom 59. Zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-26/st-1"
+    },
+    {
+     "tekst": "Izdavalac sertifikata izdaje kvalifikovane elektronske sertifikate za autentikaciju sajtova u skladu dokumentom ETSI EN 319 412-4 „Electronic Signatures and Infrastructures (ESI) – Certificate Profiles – Part 4: Certificate profile for web site certificates”.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-26/st-2"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. KVALIFIKOVANI ELEKTRONSKI SERTIFIKATI ZA AUTENTIKACIJU SAJTOVA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sadržaj kvalifikovanog elektronskog sertifikata za autentikaciju sajtova koje izdavalac sertifikata izdaje pravnom licu, fizičkom licu ili fizičkom licu kao registrovanom subjektu mora da bude u skladu sa dokumentom CA/Browser Forum: „Baseline Requirements for the Issuance and Management of Publicly-Trusted Certificates”.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-27/st-1"
+    },
+    {
+     "tekst": "Sadržaj kvalifikovanog elektronskog sertifikata za autentikaciju sajtova sa proširenom validacijom koje izdavalac sertifikata izdaje pravnom licu ili fizičkom licu kao registrovanom subjektu mora da bude u skladu sa dokumentom CA/Browser Forum: „Guidelines for The Issuance and Management of Extended Validation Certificates”.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-27/st-2"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. KVALIFIKOVANI ELEKTRONSKI SERTIFIKATI ZA AUTENTIKACIJU SAJTOVA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kvalifikovani elektronski sertifikat za autentikaciju sajtova u polju „Certificate Policies” sadrži identifikator politike sertifikata (Certificate Policy Identifier), odnosno odgovarajući identifikator objekta (OID), kojim se određuje primenjena politika sertifikata.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-28/st-1"
+    },
+    {
+     "tekst": "Identifikator politike sertifikata iz stava 1. ovog člana određuje pružalac kvalifikovanih usluga od poverenja, u skladu sa primenljivim zahtevima standarda ETSI EN 319 411-1, i dokumentuje ga u svojoj politici pružanja usluge i praktičnim pravilima pružanja usluge.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-28/st-2"
+    },
+    {
+     "tekst": "Kvalifikovani sertifikat za autentikaciju sajtova ne može da sadrži identifikatore politike sertifikata, odnosno identifikatore objekta namenjene za elektronske sertifikate koji se izdaju u skladu sa zakonodavstvom strane države.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-28/st-3"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. KVALIFIKOVANI ELEKTRONSKI SERTIFIKATI ZA AUTENTIKACIJU SAJTOVA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kvalifikovani elektronski sertifikat za autentikaciju veb sajtova sadrži odgovarajuće izjave u polju „qcStatements” u skladu sa standardom ETSI EN 319 412-5.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-29/st-1"
+    },
+    {
+     "tekst": "Kvalifikovani elektronski sertifikat u polju iz stava 1. ovog člana obavezno sadrži izjavu „QcCompliance” i izjavu „QcType” sa identifikatorom „id-etsi-qct-web”.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-29/st-2"
+    },
+    {
+     "tekst": "Kvalifikovani elektronski sertifikat u polju iz stava 1. ovog člana sadrži izjavu „QcCClegislation“ sa vrednošću: „RS”.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-29/st-3"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sertifikaciona tela iz člana 73. stav 3. Zakona mogu da izdaju kvalifikovane elektronske sertifikate za elektronski potpis u skladu sa Pravilnikom o bližim uslovima za izdavanje kvalifikovanih elektronskih sertifikata („Službeni glasnik RSˮ, broj 26/08) do dana donošenja akta Ministarstva o ispunjenosti obaveze iz člana 73. stav 5. Zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-30/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o bližim uslovima za izdavanje kvalifikovanih elektronskih sertifikata („Službeni glasnik RS”, broj 26/08).",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-31/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-32/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/cl-32"
+  },
+  {
+   "broj": "9",
+   "samostalni_clan": {
+    "naslov": "Pravilnik o izmenama Pravilnika o uslovima koje moraju da ispunjavaju kvalifikovani elektronski sertifikati",
+    "sluzbeni_glasnik": [
+     "72/2026"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Odredbe ovog pravilnika primenjuju se na kvalifikovane elektronske sertifikate za elektronski potpis, elektronski pečat i autentikaciju sajtova izdate od dana početka primene ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/izm-72-2026/cl-9/st-1"
+    },
+    {
+     "tekst": "Kvalifikovani sertifikati izdati pre dana početka primene ovog pravilnika, koji su važeći na taj dan, mogu da nastave da se koriste do isteka roka njihovog važenja u skladu sa zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/izm-72-2026/cl-9/st-2"
+    },
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se po isteku tri meseca od dana stupanja na snagu.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/izm-72-2026/cl-9/st-3"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-kvalifikovani-elektronski-sertifikati/izm-72-2026/cl-9"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "32",
+   "tekst": [
+    "Broj 110-00-17/2018-12",
+    "U Beogradu, 20. aprila 2018. godine",
+    "Ministar,",
+    "dr Rasim Ljajić, s.r."
+   ]
+  }
+ ]
+}

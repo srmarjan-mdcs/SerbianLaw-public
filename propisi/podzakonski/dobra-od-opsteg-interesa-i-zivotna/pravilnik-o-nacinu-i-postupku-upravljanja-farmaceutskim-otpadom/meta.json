@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-nacinu-i-postupku-upravljanja-farmaceutskim-otpadom",
+  "naziv": "Pravilnik o načinu i postupku upravljanja farmaceutskim otpadom",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zaštite životne sredine, ministar poljoprivrede, šumarstva i vodoprivrede i ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-upravljanju-otpadom",
+      "clanovi": [
+        "56a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o upravljanju otpadom",
+      "pis_id": 435439,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "15. Upravljanje otpadom"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-07-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b95d7a89-c9c2-42f4-9d7a-edd2085b26aa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b95d7a89-c9c2-42f4-9d7a-edd2085b26aa?lawActId=428721",
+    "pis_guid": "b95d7a89-c9c2-42f4-9d7a-edd2085b26aa",
+    "pis_id": 428721,
+    "verzija_guid": "2BEE2B3E-AB05-464D-AD42-85C0A30DC960",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/49/5",
+    "glasnici_u_pis": [
+      "49/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cb004b926f8226093b00b6a0acb7b7e332ef30af93e1fdbd4afc7e2a7717c543",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

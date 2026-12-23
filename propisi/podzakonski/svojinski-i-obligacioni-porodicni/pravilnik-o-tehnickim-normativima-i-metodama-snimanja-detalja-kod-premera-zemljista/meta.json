@@ -1,0 +1,87 @@
+{
+  "id": "pravilnik-o-tehnickim-normativima-i-metodama-snimanja-detalja-kod-premera-zemljista",
+  "naziv": "Pravilnik o tehničkim normativima i metodama snimanja detalja kod premera zemljišta",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 85. Zakona o premeru i katastru zemljišta (\"Službeni glasnik SRS\", br. 11/76, 27/77 i 21/78), Republička geodetska uprava SR Srbije donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "1. Premer i katastar"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/1981",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "90/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-09-18"
+    },
+    {
+      "broj": "7/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-01-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5280892e-a397-42b1-980e-ad61b2625a3b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5280892e-a397-42b1-980e-ad61b2625a3b?lawActId=421293",
+    "pis_guid": "5280892e-a397-42b1-980e-ad61b2625a3b",
+    "pis_id": 421293,
+    "verzija_guid": "F3A0F4F1-0005-42B0-A7C8-F44D94B5F4DA",
+    "eli": "/eli/rep/sgsrs/drugidrzavniorganiorganizacije/pravilnik/1981/10/1",
+    "glasnici_u_pis": [
+      "10/1981",
+      "90/2012",
+      "7/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fadc99371583db45805ed9c42a104fe66888b91621a4654a2d68dc18eccfa3b5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[10/1981].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 90/2012, 7/2016; registar: 10/1981, 90/2012, 7/2016"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

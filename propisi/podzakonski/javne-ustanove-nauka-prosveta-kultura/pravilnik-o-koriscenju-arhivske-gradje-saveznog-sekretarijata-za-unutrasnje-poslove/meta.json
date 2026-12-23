@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-koriscenju-arhivske-gradje-saveznog-sekretarijata-za-unutrasnje-poslove",
+  "naziv": "Pravilnik o korišćenju arhivske građe Saveznog sekretarijata za unutrašnje poslove",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 37. stav 1. Zakona o arhivskoj građi federacije (“Službeni list SFRJ”, br. 11/86), savezni sekretar za unutrašnje poslove propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "13. Biblioteke, muzeji i arhivi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "47/1989",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1989-08-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "47/1989",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0c3f0b97-6fe6-42ca-bb9a-526440e720bf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0c3f0b97-6fe6-42ca-bb9a-526440e720bf?lawActId=425616",
+    "pis_guid": "0c3f0b97-6fe6-42ca-bb9a-526440e720bf",
+    "pis_id": 425616,
+    "verzija_guid": "66F7AD57-4690-4F62-8606-37769DF5BDBA",
+    "eli": "/eli/rep/slsfrj/ministarstva/pravilnik/1989/47/1",
+    "glasnici_u_pis": [
+      "47/1989"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "50c2e2fe3a2d8a09e4dee73353f48c8bd790ccb36c8c2ae9f6a5c2f1e3dd6e9a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

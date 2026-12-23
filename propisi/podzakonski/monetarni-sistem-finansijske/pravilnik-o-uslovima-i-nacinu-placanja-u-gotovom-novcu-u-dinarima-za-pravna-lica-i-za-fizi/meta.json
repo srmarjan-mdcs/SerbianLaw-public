@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-uslovima-i-nacinu-placanja-u-gotovom-novcu-u-dinarima-za-pravna-lica-i-za-fizi",
+  "naziv": "Pravilnik o uslovima i načinu plaćanja u gotovom novcu u dinarima za pravna lica i za fizička lica koja obavljaju delatnost",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-platnom-prometu",
+      "clanovi": [
+        "3"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Platni sistem i platne usluge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "77/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-10-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "77/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a2c56958-9935-450d-9b12-b05df89212db",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a2c56958-9935-450d-9b12-b05df89212db?lawActId=417750",
+    "pis_guid": "a2c56958-9935-450d-9b12-b05df89212db",
+    "pis_id": 417750,
+    "verzija_guid": "2022870E-31FA-43A9-874C-33FC2D547C3E",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2011/77/1",
+    "glasnici_u_pis": [
+      "77/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "58e43ac39b5c143af631de67f89e230ad8577c8e40c9bf7606dd8bb5355a8c9f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

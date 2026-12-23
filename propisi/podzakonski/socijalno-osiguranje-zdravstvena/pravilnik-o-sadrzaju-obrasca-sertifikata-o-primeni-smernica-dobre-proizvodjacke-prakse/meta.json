@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-sadrzaju-obrasca-sertifikata-o-primeni-smernica-dobre-proizvodjacke-prakse",
+  "naziv": "Pravilnik o sadržaju obrasca sertifikata o primeni Smernica Dobre proizvođačke prakse",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-lekovima-i-medicinskim-sredstvima",
+      "clanovi": [
+        "114"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "100/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "100/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/aa537e2c-d022-45df-ae3d-d90e280af748",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/aa537e2c-d022-45df-ae3d-d90e280af748?lawActId=422814",
+    "pis_guid": "aa537e2c-d022-45df-ae3d-d90e280af748",
+    "pis_id": 422814,
+    "verzija_guid": "2B5F748E-1A20-46A3-8A94-19AD2FC387C7",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2011/100/2",
+    "glasnici_u_pis": [
+      "100/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7f422d294602c9409d92508f4dd321af57ae48d257d94541660f245154e14ff8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

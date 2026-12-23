@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-uslovima-i-nacinu-za-ispitivanje-zivotnih-namirnica-i-predmeta-opste-upotrebe",
+  "naziv": "Pravilnik o uslovima i načinu za ispitivanje životnih namirnica i predmeta opšte upotrebe u toku njihove proizvodnje i o načinu vođenja evidencije o izvršenim ispitivanjima",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 13. stav 4. Zakona o zdravstvenom nadzoru nad životnim namirnicama i predmetima opšte upotrebe („Službeni glasnik SRS“, broj 47/73), Republički sekretarijat za zdravlje i socijalnu politiku, donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "4. Kvalitet predmeta opšte upotrebe i životnih namirnica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/1974",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1974-03-28"
+    },
+    {
+      "broj": "19/1976",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1976-05-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/1976",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ad2ad613-4b31-40fc-9139-2d086e20119a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ad2ad613-4b31-40fc-9139-2d086e20119a?lawActId=308010",
+    "pis_guid": "ad2ad613-4b31-40fc-9139-2d086e20119a",
+    "pis_id": 308010,
+    "verzija_guid": "7734C423-EB97-41C9-9717-533D90F2A55C",
+    "eli": "/eli/rep/sgsrs/ministarstva/pravilnik/1974/12/1",
+    "glasnici_u_pis": [
+      "12/1974",
+      "19/1976"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d63036da33e5ed2a2fd1baa342465315ca93cc1d5ff9e0affac57acbc2869814",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

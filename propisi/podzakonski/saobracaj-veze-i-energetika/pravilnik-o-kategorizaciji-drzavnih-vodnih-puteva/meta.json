@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-kategorizaciji-drzavnih-vodnih-puteva",
+  "naziv": "Pravilnik o kategorizaciji državnih vodnih puteva",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar saobraćaja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama",
+      "clanovi": [
+        "11"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "115/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-12-26"
+    },
+    {
+      "broj": "68/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-09-25"
+    },
+    {
+      "broj": "100/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-09-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "100/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cae31ecc-a01a-4554-9e4b-6e38801e2c3a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cae31ecc-a01a-4554-9e4b-6e38801e2c3a?lawActId=434385",
+    "pis_guid": "cae31ecc-a01a-4554-9e4b-6e38801e2c3a",
+    "pis_id": 434385,
+    "verzija_guid": "398E0D0A-81CA-4B2E-A698-2A9299187E22",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2013/115/6",
+    "glasnici_u_pis": [
+      "115/2013",
+      "68/2019",
+      "100/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "23adf3d33c1087c2e9b8230e266a8a45b61386b6f65f37f3452df9cb6b2eb360",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

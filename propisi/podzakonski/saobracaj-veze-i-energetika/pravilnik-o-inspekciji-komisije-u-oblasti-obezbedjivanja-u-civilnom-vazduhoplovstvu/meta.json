@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-inspekciji-komisije-u-oblasti-obezbedjivanja-u-civilnom-vazduhoplovstvu",
+  "naziv": "Pravilnik o inspekciji komisije u oblasti obezbeđivanja u civilnom vazduhoplovstvu",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "265",
+        "237"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-03-18"
+    },
+    {
+      "broj": "103/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "103/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c15da3a1-1bb3-4c30-bf83-c043ee8af766",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c15da3a1-1bb3-4c30-bf83-c043ee8af766?lawActId=427483",
+    "pis_guid": "c15da3a1-1bb3-4c30-bf83-c043ee8af766",
+    "pis_id": 427483,
+    "verzija_guid": "7CD8D29F-961E-4538-8858-E434D0EBF297",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2011/19/4",
+    "glasnici_u_pis": [
+      "19/2011",
+      "103/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7edd9fe701b23fec6dadfdb2828f490317b70da3550c7cde5d2f44e835fd09af",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

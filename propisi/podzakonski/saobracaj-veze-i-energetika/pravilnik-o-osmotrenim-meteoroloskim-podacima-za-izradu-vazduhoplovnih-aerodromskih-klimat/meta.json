@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-osmotrenim-meteoroloskim-podacima-za-izradu-vazduhoplovnih-aerodromskih-klimat",
+  "naziv": "Pravilnik o osmotrenim meteorološkim podacima za izradu vazduhoplovnih aerodromskih klimatoloških informacija",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "57",
+        "235",
+        "237"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "54/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-05-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "54/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b9c4f6ae-5b5f-4574-b8b3-a6f395e20e0e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b9c4f6ae-5b5f-4574-b8b3-a6f395e20e0e?lawActId=413656",
+    "pis_guid": "b9c4f6ae-5b5f-4574-b8b3-a6f395e20e0e",
+    "pis_id": 413656,
+    "verzija_guid": "318EDD6B-42C7-4358-8FEE-B2B8AE9B9678",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2012/54/4",
+    "glasnici_u_pis": [
+      "54/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f21a5a5c1c25a1f48496866417857fd435bdb166ae15998c18116ee80fcd7d92",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

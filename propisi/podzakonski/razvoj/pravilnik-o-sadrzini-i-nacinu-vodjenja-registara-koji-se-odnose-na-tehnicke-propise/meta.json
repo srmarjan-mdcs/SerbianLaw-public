@@ -1,0 +1,72 @@
+{
+  "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-registara-koji-se-odnose-na-tehnicke-propise",
+  "naziv": "Pravilnik o sadržini i načinu vođenja registara koji se odnose na tehničke propise",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-tehnickim-zahtevima-za-proizvode-i-ocenjivanju-usaglasenosti",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "2. Tehnički zahtevi za proizvode i ocenjivanje usaglašenosti"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "95/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-08-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d2e9440b-c338-4d0f-b26e-9182391353ed",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d2e9440b-c338-4d0f-b26e-9182391353ed?lawActId=434364",
+    "pis_guid": "d2e9440b-c338-4d0f-b26e-9182391353ed",
+    "pis_id": 434364,
+    "verzija_guid": "4BB09760-FDEA-4BB0-A815-DC950E308196",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2022/95/4",
+    "glasnici_u_pis": [
+      "95/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "908ff86d8dc18579401cd1c34cbc75fa33be5849051c6f61c8f34f649670fb6d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

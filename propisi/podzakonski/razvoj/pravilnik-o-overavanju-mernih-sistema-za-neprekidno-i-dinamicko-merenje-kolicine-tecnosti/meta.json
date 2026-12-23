@@ -1,0 +1,62 @@
+{
+  "id": "pravilnik-o-overavanju-mernih-sistema-za-neprekidno-i-dinamicko-merenje-kolicine-tecnosti",
+  "naziv": "Pravilnik o overavanju mernih sistema za neprekidno i dinamičko merenje količine tečnosti koje nisu voda – merni sistemi na cevovodu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-metrologiji",
+      "clanovi": [
+        "23",
+        "25"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "3. Metrologija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-01-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fe66acff-1af5-4db5-8c54-feaf96c21a0c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fe66acff-1af5-4db5-8c54-feaf96c21a0c?lawActId=439682",
+    "pis_guid": "fe66acff-1af5-4db5-8c54-feaf96c21a0c",
+    "pis_id": 439682,
+    "verzija_guid": "7de4de2e-eb93-4301-83d5-fe154df2696e",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2026/10/3",
+    "glasnici_u_pis": [
+      "10/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3a0682b781762777f833ef5b73d93843a2547a6e1ad3be21dc20788b21a8c9e8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

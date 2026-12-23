@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-sticanju-zvanja-i-davanju-dozvole-za-obavljanje-poslova-brokera-investicionog",
+  "naziv": "Pravilnik o sticanju zvanja i davanju dozvole za obavljanje poslova brokera, investicionog savetnika i portfolio menadžera",
+  "vrsta": "pravilnik",
+  "donosilac": "Komisija za hartije od vrednosti",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-trzistu-kapitala",
+      "clanovi": [
+        "327",
+        "352"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "115/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-12-22"
+    },
+    {
+      "broj": "91/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-10-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "91/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/35a26f1b-8d41-4594-8c7a-490c1eb0d8f2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/35a26f1b-8d41-4594-8c7a-490c1eb0d8f2?lawActId=439121",
+    "pis_guid": "35a26f1b-8d41-4594-8c7a-490c1eb0d8f2",
+    "pis_id": 439121,
+    "verzija_guid": "0bae6af9-866a-4328-93ac-c4ef106444eb",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2023/115/2",
+    "glasnici_u_pis": [
+      "115/2023",
+      "91/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "38dadd696b9e5c6a1b4359e9cbdb91b1e6bf6194827c80a48d0e21c88945bd3b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

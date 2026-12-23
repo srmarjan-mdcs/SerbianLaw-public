@@ -1,0 +1,3919 @@
+{
+ "akt": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera",
+ "verzija": "82/2024",
+ "uvod": [
+  "Na osnovu člana 102. stav 23. Zakona o elektronskim komunikacijama („Službeni glasnik RS”, broj 35/23),",
+  "Savet Regulatornog tela za elektronske komunikacije i poštanske usluge, na 40. sednici četvrtog saziva održanoj 29. avgusta 2024. godine, donosi",
+  "PRAVILNIK",
+  "o načinu korišćenja radio-stanica od strane radio-amatera",
+  "\"Službeni glasnik RS\", broj 82 od 11. oktobra 2024."
+ ],
+ "sluzbeni_glasnik": [
+  "82/2024"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se uređuje način korišćenja radio-stanica od strane radio-amatera, tehnički i drugi uslovi za njihovo korišćenje, kao i izgled i sadržina obrasca radioamaterskih licenci i sertifikata.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini pojmovi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-1",
+       "tekst": "1) amaterska radio-komunikacija je radio-komunikacija između amaterskih radio-stanica;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-2",
+       "tekst": "2) amaterska radio-komunikacija u vanrednim situacijama je amaterska radio-komunikacija, koja se na poziv organa odbrane i bezbednosti i hitne službe koristi u slučajevima reagovanja na posledice ili smanjenje rizika od katastrofa, za zaštitu ili spasavanje ljudi, materijalnih, kulturnih i drugih dobara;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-3",
+       "tekst": "3) amaterska radio-stanica je radio-stanica koja se koristi u okviru amaterske, odnosno amaterske satelitske službe;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-4",
+       "tekst": "4) amaterska radio-stanica za radio-goniometriju je predajna amaterska stanica isključivo namenjena za emitovanje karakterističnih signala radi amaterskog radio-goniometrisanja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-5",
+       "tekst": "5) amaterska radio-far stanica je predajna amaterska stanica, svetskog, nacionalnog ili lokalnog karaktera, postavljena na određenoj lokaciji radi emitovanja posebnih signala u svrhu ispitivanja prostiranja radio-talasa i za druga tehnička istraživanja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-6",
+       "tekst": "6) amaterska repetitorska radio-stanica je amaterska stanica za primarno ili lokalno pokrivanje, kojom se automatski primaju i predaju signali drugih amaterskih radio-stanica;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-7",
+       "tekst": "7) amaterska satelitska služba je radio-služba radio-komunikacija koja svemirske stanice na Zemljinim satelitima koristi u iste svrhe kao što su svrhe amaterske službe;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-8",
+       "tekst": "8) amaterska satelitska radio-komunikacija je radio-komunikacija između amaterskih radio-stanica posredstvom amaterskog satelita;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-9",
+       "tekst": "9) amaterska svemirska radio-komunikacija je amaterska radio-komunikacija koja se ostvaruje preko amaterskih satelita ili drugih objekata u svemiru;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-10",
+       "tekst": "10) antenski sistem je oprema radio-stanice koju čine antene, antenski vodovi i pripadajući delovi;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-11",
+       "tekst": "11) amaterska služba je radio-služba u svrhu ličnog usavršavanja, međusobnih komunikacija i tehničkih ispitivanja koje obavljaju radio-amateri, odnosno ovlašćene osobe koje se zanimaju za radio-tehniku isključivo iz ličnih ciljeva i bez materijalne koristi;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-12",
+       "tekst": "12) vršna snaga obvojnice predajnika (PEP – Peak Envelope Power) je srednja snaga kojom predajnik, pri normalnom radu, napaja antenski vod za vreme jednog radiofrekvencijskog perioda na najvišem vrhu modulacijske obvojnice;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-13",
+       "tekst": "13) digitalne komunikacije su radio-komunikacije sa digitalnim vrstama emisija;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-14",
+       "tekst": "14) emisija za amatersko radio-goniometrisanje je emisija karakterističnih signala namenjenih za amatersku radio-goniometriju, odnosno korišćenje prijema radio-talasa radi određivanja smera iz koga emituje predajna stanica;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-15",
+       "tekst": "15) efektivna izračena snaga (ERP – Effective Radiated Power) u posmatranom smeru je proizvod snage koja se dovodi anteni i dobitka te antene u posmatranom smeru u odnosu na polutalasni dipol;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-16",
+       "tekst": "16) ekvivalentna izotropna izračena snaga (EIRP – Equivalent Isotropic Radiated Power) je proizvod snage koja se dovodi anteni i dobitka antene u posmatranom smeru u odnosu na izotropnu antenu (apsolutnog ili izotropnog dobitka);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-17",
+       "tekst": "17) znak identifikacije je jedinstvena kombinacija slova i brojeva kojom se identifikuje emisija radio-fara i repetitora u radioamaterskoj službi na osnovu izdate pojedinačne dozvole za korišćenje radiofrekvencijskog spektra;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-18",
+       "tekst": "18) lokalno pokrivanje je radio-komunikacija u zoni gde je moguće održavanje repetitorskih veza na užem geografskom području poput opštinskih i gradskih zona;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-19",
+       "tekst": "19) odgovorno lice organizacije radio-amatera je izabrani član organizacije radio-amatera koje mora da poseduje radioamatersku licencu A klase;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-20",
+       "tekst": "20) organizacije radio-amatera su savez radio-amatera, radioamaterski klub ili drugo udruženje radio-amatera, koji su u skladu sa zakonom registrovani na teritoriji Republike Srbije;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-21",
+       "tekst": "21) pozivni znak je jedinstvena kombinacija slova i brojeva koja se dodeljuje licencom radio-amateru ili pojedinačnom dozvolom za korišćenje radiofrekvencijskog spektra organizaciji radio-amatera;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-22",
+       "tekst": "22) pojedinačna dozvola za korišćenje radiofrekvencijskog spektra je dozvola izdata radio-amateru ili organizaciji radio-amatera u skladu sa Zakonom o elektronskim komunikacijama („Službeni glasnik RS”, broj 35/23, u daljem tekstu: Zakon) i opštim aktom iz člana 102. stav 21. tač. 1)–12) Zakona (u daljem tekstu: pojedinačna dozvola);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-23",
+       "tekst": "23) predajnik je uređaj koji proizvodi radiofrekvencijsku energiju u svrhu ostvarivanja radio-komunikacija;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-24",
+       "tekst": "24) prijemnik je uređaj povezan sa antenom ili drugim izvorom radio-signala čija je svrha da se u pogodnom obliku učini raspoloživ informacijski sadržaj signala;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-25",
+       "tekst": "25) primarno pokrivanje je radio-komunikacija u zoni gde je moguće održavanje repetitorskih veza na širem geografskom području poput regiona i magistralnih pravaca;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-26",
+       "tekst": "26) radio-amater je lice ovlašćeno za korišćenje amaterskih radio-stanica koje se zanima za radio-tehniku i radio-tehnikom se bavi isključivo iz ličnih ciljeva i bez materijalne koristi;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-27",
+       "tekst": "27) radio-stanica je jedan ili više predajnika ili prijemnika ili kombinacija predajnika i prijemnika, uključujući pripadajuću opremu potrebnu na jednom mestu za obavljanje radiokomunikacijske službe ili radioastronomske službe;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-28",
+       "tekst": "28) radioamaterska licenca je dokument izdat radio-amateru od strane Regulatornog tela za elektronske komunikacije i poštanske usluge (u daljem tekstu: Regulator), na osnovu koga stiče pravo da koristi amatersku radio-stanicu prema uslovima iz Zakona i ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-29",
+       "tekst": "29) savezi radio-amatera su Savez radio-amatera Srbije i savezi radio-amatera autonomnih pokrajina;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-30",
+       "tekst": "30) srednja snaga (P – Power) je snaga kojom predajnik u uslovima normalnog rada napaja antenski vod u toku intervala vremena koji je dovoljno dug u poređenju sa periodom najniže modulišuće frekvencije;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-31",
+       "tekst": "31) tehničko ispitivanje je korišćenje amaterske radio-stanice za istraživanje refleksija od objekata u svemiru, prostiranja radio-talasa u neregularnim uslovima i specijalnih tehnika prenosa informacija radio-talasima, u skladu sa uslovima iz ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-32",
+       "tekst": "32) CEPT (European Conference of Postal and Telecommunications Administrations) – Evropska konferencija poštanskih i telekomunikacionih administracija;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-33",
+       "tekst": "33) CEPT radioamaterska licenca je licenca izdata radio-amateru A klase po SERT preporuci T/R 61-01"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-34",
+       "tekst": "34) HAREC (Harmonised Amateur Radio Examination Certificate) – Sertifikat o usaglašenom ispitu za radio-amatere po SERT preporuci T/R 61-02;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-35",
+       "tekst": "35) IARU (International Amateur Radio Union) – Međunarodna radioamaterska unija;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1/t-36",
+       "tekst": "36) ITU (International Telecommunication Union) – Međunarodna unija za telekomunikacije."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "1. Opšti uslovi",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Amaterske radio-stanice koriste radiofrekvencijske opsege namenjene za amatersku i amatersku satelitsku službu, koji su određeni Uredbom o utvrđivanju Plana namene radiofrekvencijskih opsega („Službeni glasnik RS”, broj 9/24, u daljem tekstu: Plan namene).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "1. Opšti uslovi",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Amaterske radio-stanice namenjene amaterskoj, odnosno amaterskoj satelitskoj službi na sekundarnoj osnovi ne smeju izazivati štetne smetnje stanicama primarnih službi i ne mogu biti zaštićene od štetnih smetnji radio-stanica, koje radiofrekvencijske opsege koriste na primarnoj osnovi.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "1. Opšti uslovi",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Srednja snaga svake sporedne komponente kojom predajnik napaja antenski vod ne sme da pređe vrednosti dobijene prema proračunu iz Tabele 1 ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-5/st-1"
+    },
+    {
+     "tekst": "Tabela 1",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-5/st-2"
+    },
+    {
+     "tekst": "Radiofrekvencijski opseg",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-5/st-3"
+    },
+    {
+     "tekst": "Slabljenje u (dB) u odnosu na snagu kojom se napaja antenski vod",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-5/st-4"
+    },
+    {
+     "tekst": "< 30 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-5/st-5"
+    },
+    {
+     "tekst": "43+10log (PEP*) ili 50 dB, primenjuje se veličina koja je stroža",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-5/st-6"
+    },
+    {
+     "tekst": "> 30 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-5/st-7"
+    },
+    {
+     "tekst": "43+10log (P**) ili 70 dB primenjuje se veličina koja je stroža",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-5/st-8"
+    },
+    {
+     "tekst": "Napomena:",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-5/st-9"
+    },
+    {
+     "tekst": "– *PEP (PEP – Peak Envelope Power) označava vršnu snagu obvojnice predajnika u W",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-5/st-10"
+    },
+    {
+     "tekst": "– **P označava srednju snagu u W",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-5/st-11"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "2. Vrste amaterskih radio-stanica",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Amaterske radio-stanice, u smislu ovog pravilnika, su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-6/st-1/t-1",
+       "tekst": "1) amaterske radio-stanice, i to:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-6/st-1/t-1/pt-1",
+         "tekst": "(1) lične amaterske radio-stanice, koje postavljaju i koriste radio-amateri A, B i C klase,"
+        },
+        {
+         "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-6/st-1/t-1/pt-2",
+         "tekst": "(2) klupske amaterske radio-stanice, koje postavljaju organizacije radio-amatera, a koriste ih radio-amateri;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-6/st-1/t-2",
+       "tekst": "2) amaterske repetitorske radio-stanice koje postavljaju i koriste organizacije radio-amatera;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-6/st-1/t-3",
+       "tekst": "3) amaterske radio-far stanice koje postavljaju i koriste organizacije radio-amatera;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-6/st-1/t-4",
+       "tekst": "4) amaterske radio-stanice za radio-goniometriju koje postavljaju i koriste organizacije radio-amatera."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-6/st-1"
+    },
+    {
+     "tekst": "Amaterske radio-stanice iz stava 1. tač. 1), 2) i 3) ovog člana se postavljaju i koriste u skladu sa važećom pojedinačnom dozvolom i od strane radio-amatera sa važećom radioamaterskom licencom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-6/st-2"
+    },
+    {
+     "tekst": "Amaterske radio-stanice iz stava 1. tač. 2) i 3) ovog člana se postavljaju i koriste u skladu sa usaglašenim planovima saveza radio-amatera.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-6/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "2. Vrste amaterskih radio-stanica",
+   "pododeljak": "a) Amaterske radio-stanice",
+   "stavovi": [
+    {
+     "tekst": "Amaterske radio-stanice mogu, saglasno klasi radio-amatera, emitovati samo u radiofrekvencijskim opsezima prema Planu namene i maksimalnim snagama predajnika datim u Tabeli 2 ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-1"
+    },
+    {
+     "tekst": "Tabela 2",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-2"
+    },
+    {
+     "tekst": "Radioamaterski opseg",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-3"
+    },
+    {
+     "tekst": "Radiofrekvencijski opseg",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-4"
+    },
+    {
+     "tekst": "Osnov korišćenja",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-5"
+    },
+    {
+     "tekst": "Maksimalna snaga predajnika RER [W] za klasu radio-amatera",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-6"
+    },
+    {
+     "tekst": "Napomena",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-7"
+    },
+    {
+     "tekst": "A",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-8"
+    },
+    {
+     "tekst": "B",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-9"
+    },
+    {
+     "tekst": "C",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-10"
+    },
+    {
+     "tekst": "135 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-11"
+    },
+    {
+     "tekst": "135.7–137.8 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-12"
+    },
+    {
+     "tekst": "Sekundarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-13"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-14"
+    },
+    {
+     "tekst": "(1)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-15"
+    },
+    {
+     "tekst": "472 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-16"
+    },
+    {
+     "tekst": "472–479 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-17"
+    },
+    {
+     "tekst": "Sekundarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-18"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-19"
+    },
+    {
+     "tekst": "(1), (2)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-20"
+    },
+    {
+     "tekst": "1.8 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-21"
+    },
+    {
+     "tekst": "1810–1850 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-22"
+    },
+    {
+     "tekst": "Primarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-23"
+    },
+    {
+     "tekst": "1000",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-24"
+    },
+    {
+     "tekst": "1.8 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-25"
+    },
+    {
+     "tekst": "1850–2000 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-26"
+    },
+    {
+     "tekst": "Sekundarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-27"
+    },
+    {
+     "tekst": "1000",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-28"
+    },
+    {
+     "tekst": "3.5 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-29"
+    },
+    {
+     "tekst": "3500–3800 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-30"
+    },
+    {
+     "tekst": "Primarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-31"
+    },
+    {
+     "tekst": "1500",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-32"
+    },
+    {
+     "tekst": "100",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-33"
+    },
+    {
+     "tekst": "100",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-34"
+    },
+    {
+     "tekst": "5 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-35"
+    },
+    {
+     "tekst": "5351.5–5366.5 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-36"
+    },
+    {
+     "tekst": "Sekundarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-37"
+    },
+    {
+     "tekst": "15",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-38"
+    },
+    {
+     "tekst": "(1), (2)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-39"
+    },
+    {
+     "tekst": "7 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-40"
+    },
+    {
+     "tekst": "7000–7100 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-41"
+    },
+    {
+     "tekst": "Primarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-42"
+    },
+    {
+     "tekst": "1500",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-43"
+    },
+    {
+     "tekst": "100",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-44"
+    },
+    {
+     "tekst": "100",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-45"
+    },
+    {
+     "tekst": "(4)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-46"
+    },
+    {
+     "tekst": "7 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-47"
+    },
+    {
+     "tekst": "7100–7200 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-48"
+    },
+    {
+     "tekst": "Primarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-49"
+    },
+    {
+     "tekst": "1500",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-50"
+    },
+    {
+     "tekst": "100",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-51"
+    },
+    {
+     "tekst": "100",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-52"
+    },
+    {
+     "tekst": "10 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-53"
+    },
+    {
+     "tekst": "10100–10150 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-54"
+    },
+    {
+     "tekst": "Sekundarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-55"
+    },
+    {
+     "tekst": "300",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-56"
+    },
+    {
+     "tekst": "14 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-57"
+    },
+    {
+     "tekst": "14000–14350 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-58"
+    },
+    {
+     "tekst": "Primarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-59"
+    },
+    {
+     "tekst": "1500",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-60"
+    },
+    {
+     "tekst": "100",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-61"
+    },
+    {
+     "tekst": "(4)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-62"
+    },
+    {
+     "tekst": "18 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-63"
+    },
+    {
+     "tekst": "18068–18168 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-64"
+    },
+    {
+     "tekst": "Primarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-65"
+    },
+    {
+     "tekst": "1500",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-66"
+    },
+    {
+     "tekst": "(4)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-67"
+    },
+    {
+     "tekst": "21 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-68"
+    },
+    {
+     "tekst": "21000–21450 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-69"
+    },
+    {
+     "tekst": "Primarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-70"
+    },
+    {
+     "tekst": "1500",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-71"
+    },
+    {
+     "tekst": "100",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-72"
+    },
+    {
+     "tekst": "(4)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-73"
+    },
+    {
+     "tekst": "24 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-74"
+    },
+    {
+     "tekst": "24890–24990 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-75"
+    },
+    {
+     "tekst": "Primarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-76"
+    },
+    {
+     "tekst": "1500",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-77"
+    },
+    {
+     "tekst": "(4)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-78"
+    },
+    {
+     "tekst": "28 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-79"
+    },
+    {
+     "tekst": "28000–29700 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-80"
+    },
+    {
+     "tekst": "Primarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-81"
+    },
+    {
+     "tekst": "1500",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-82"
+    },
+    {
+     "tekst": "100",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-83"
+    },
+    {
+     "tekst": "(4)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-84"
+    },
+    {
+     "tekst": "50 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-85"
+    },
+    {
+     "tekst": "50–52 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-86"
+    },
+    {
+     "tekst": "Sekundarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-87"
+    },
+    {
+     "tekst": "100",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-88"
+    },
+    {
+     "tekst": "(3)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-89"
+    },
+    {
+     "tekst": "70 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-90"
+    },
+    {
+     "tekst": "69.9–70.5 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-91"
+    },
+    {
+     "tekst": "Sekundarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-92"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-93"
+    },
+    {
+     "tekst": "(2)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-94"
+    },
+    {
+     "tekst": "144 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-95"
+    },
+    {
+     "tekst": "144–146 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-96"
+    },
+    {
+     "tekst": "Primarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-97"
+    },
+    {
+     "tekst": "1500",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-98"
+    },
+    {
+     "tekst": "75",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-99"
+    },
+    {
+     "tekst": "75",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-100"
+    },
+    {
+     "tekst": "(4)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-101"
+    },
+    {
+     "tekst": "432 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-102"
+    },
+    {
+     "tekst": "430–432 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-103"
+    },
+    {
+     "tekst": "Primarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-104"
+    },
+    {
+     "tekst": "1500",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-105"
+    },
+    {
+     "tekst": "50",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-106"
+    },
+    {
+     "tekst": "50",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-107"
+    },
+    {
+     "tekst": "(2)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-108"
+    },
+    {
+     "tekst": "432 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-109"
+    },
+    {
+     "tekst": "432–438 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-110"
+    },
+    {
+     "tekst": "Primarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-111"
+    },
+    {
+     "tekst": "1500",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-112"
+    },
+    {
+     "tekst": "75",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-113"
+    },
+    {
+     "tekst": "75",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-114"
+    },
+    {
+     "tekst": "(4)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-115"
+    },
+    {
+     "tekst": "432 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-116"
+    },
+    {
+     "tekst": "438–440 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-117"
+    },
+    {
+     "tekst": "Primarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-118"
+    },
+    {
+     "tekst": "1500",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-119"
+    },
+    {
+     "tekst": "50",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-120"
+    },
+    {
+     "tekst": "50",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-121"
+    },
+    {
+     "tekst": "(2)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-122"
+    },
+    {
+     "tekst": "1.2 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-123"
+    },
+    {
+     "tekst": "1240–1300 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-124"
+    },
+    {
+     "tekst": "Sekundarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-125"
+    },
+    {
+     "tekst": "300",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-126"
+    },
+    {
+     "tekst": "(4)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-127"
+    },
+    {
+     "tekst": "2.3 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-128"
+    },
+    {
+     "tekst": "2300–2450 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-129"
+    },
+    {
+     "tekst": "Sekundarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-130"
+    },
+    {
+     "tekst": "300",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-131"
+    },
+    {
+     "tekst": "(4), (5)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-132"
+    },
+    {
+     "tekst": "5 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-133"
+    },
+    {
+     "tekst": "5650–5850 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-134"
+    },
+    {
+     "tekst": "Sekundarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-135"
+    },
+    {
+     "tekst": "300",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-136"
+    },
+    {
+     "tekst": "(4), (5)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-137"
+    },
+    {
+     "tekst": "10 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-138"
+    },
+    {
+     "tekst": "10–10.5 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-139"
+    },
+    {
+     "tekst": "Sekundarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-140"
+    },
+    {
+     "tekst": "150",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-141"
+    },
+    {
+     "tekst": "(4)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-142"
+    },
+    {
+     "tekst": "24 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-143"
+    },
+    {
+     "tekst": "24–24.05 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-144"
+    },
+    {
+     "tekst": "Primarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-145"
+    },
+    {
+     "tekst": "75",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-146"
+    },
+    {
+     "tekst": "(4), (5)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-147"
+    },
+    {
+     "tekst": "24 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-148"
+    },
+    {
+     "tekst": "24.05–24.25 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-149"
+    },
+    {
+     "tekst": "Sekundarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-150"
+    },
+    {
+     "tekst": "75",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-151"
+    },
+    {
+     "tekst": "(5)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-152"
+    },
+    {
+     "tekst": "47 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-153"
+    },
+    {
+     "tekst": "47–47.2 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-154"
+    },
+    {
+     "tekst": "Primarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-155"
+    },
+    {
+     "tekst": "75",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-156"
+    },
+    {
+     "tekst": "(4)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-157"
+    },
+    {
+     "tekst": "76 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-158"
+    },
+    {
+     "tekst": "75.5–77.5 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-159"
+    },
+    {
+     "tekst": "Sekundarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-160"
+    },
+    {
+     "tekst": "75",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-161"
+    },
+    {
+     "tekst": "(4)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-162"
+    },
+    {
+     "tekst": "76 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-163"
+    },
+    {
+     "tekst": "77.5–78 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-164"
+    },
+    {
+     "tekst": "Primarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-165"
+    },
+    {
+     "tekst": "75",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-166"
+    },
+    {
+     "tekst": "(4)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-167"
+    },
+    {
+     "tekst": "76 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-168"
+    },
+    {
+     "tekst": "78–81.5 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-169"
+    },
+    {
+     "tekst": "Sekundarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-170"
+    },
+    {
+     "tekst": "75",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-171"
+    },
+    {
+     "tekst": "(4)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-172"
+    },
+    {
+     "tekst": "122 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-173"
+    },
+    {
+     "tekst": "122.25–123 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-174"
+    },
+    {
+     "tekst": "Sekundarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-175"
+    },
+    {
+     "tekst": "75",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-176"
+    },
+    {
+     "tekst": "(4)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-177"
+    },
+    {
+     "tekst": "134 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-178"
+    },
+    {
+     "tekst": "134–136 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-179"
+    },
+    {
+     "tekst": "Primarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-180"
+    },
+    {
+     "tekst": "75",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-181"
+    },
+    {
+     "tekst": "(4)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-182"
+    },
+    {
+     "tekst": "134 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-183"
+    },
+    {
+     "tekst": "136–141 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-184"
+    },
+    {
+     "tekst": "Sekundarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-185"
+    },
+    {
+     "tekst": "75",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-186"
+    },
+    {
+     "tekst": "(4)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-187"
+    },
+    {
+     "tekst": "241 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-188"
+    },
+    {
+     "tekst": "241–248 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-189"
+    },
+    {
+     "tekst": "Sekundarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-190"
+    },
+    {
+     "tekst": "75",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-191"
+    },
+    {
+     "tekst": "(4)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-192"
+    },
+    {
+     "tekst": "241 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-193"
+    },
+    {
+     "tekst": "248–250 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-194"
+    },
+    {
+     "tekst": "Primarna",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-195"
+    },
+    {
+     "tekst": "75",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-196"
+    },
+    {
+     "tekst": "(4)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-197"
+    },
+    {
+     "tekst": "Napomene:",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-198"
+    },
+    {
+     "tekst": "(1) Maksimalna snaga se odnosi na ekvivalentnu izotropnu izračenu snagu (EIRP);",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-199"
+    },
+    {
+     "tekst": "(2) Primena radiofrekvencijskog opsega je moguća jedino ako je u skladu sa Planom namene;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-200"
+    },
+    {
+     "tekst": "(3) Efektivna izračena snaga (ERP) je definisana u skladu sa nacionalnom notom SRB18 iz Plana namene kao maksimalna vrednost ERP u urbanim sredinama 10 W, odnosno, van urbanih sredina 100 W;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-201"
+    },
+    {
+     "tekst": "(4) Radiofrekvencijski opsezi namenjeni za rad amaterske satelitske službe, u skladu sa odgovarajućom klasom radio-amatera, prema Planu namene;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-202"
+    },
+    {
+     "tekst": "(5) Radioamaterska služba koja radi u radiofrekvencijskom opsegu određenom i za ISM (primena u industriji, nauci i medicini) mora prihvatiti štetne smetnje koje mogu biti izazvane ovim primenama;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-203"
+    },
+    {
+     "tekst": "(6) Navedene vrednosti snaga su maksimalne moguće snage predajnika. Savezi radio-amatera sporazumno mogu dodatno ograničiti vrednosti snaga.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-204"
+    },
+    {
+     "tekst": "Savezi radio-amatera sporazumno usklađuju način korišćenja radiofrekvencijskih podopsega u okviru radiofrekvencijskih opsega dodeljenih na korišćenje amaterskoj i amaterskoj satelitskoj službi prema Planu namene, a na osnovu preporuka IARU.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-205"
+    },
+    {
+     "tekst": "Vrste i širine emisija radioamaterskih stanica se koriste u skladu sa preporukom IARU.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7/st-206"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "2. Vrste amaterskih radio-stanica",
+   "pododeljak": "b) Amaterske repetitorske radio-stanice",
+   "stavovi": [
+    {
+     "tekst": "Amaterske repetitorske radio-stanice mogu da rade samo na određenim radio-frekvencijama unutar radiofrekvencijskih podopsega i sa razmacima između kanala datim u Tabeli 3 ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-1"
+    },
+    {
+     "tekst": "Tabela 3",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-2"
+    },
+    {
+     "tekst": "Radioamaterski opseg",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-3"
+    },
+    {
+     "tekst": "Radiofrekvencijski podopseg",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-4"
+    },
+    {
+     "tekst": "Prijemne radio-frekvencije (MHz)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-5"
+    },
+    {
+     "tekst": "Predajne radio-frekvencije (MHz)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-6"
+    },
+    {
+     "tekst": "Analogne repetitorske radio-stanice",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-7"
+    },
+    {
+     "tekst": "144 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-8"
+    },
+    {
+     "tekst": "144.975–145.194",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-9"
+    },
+    {
+     "tekst": "145.575–145.7935",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-10"
+    },
+    {
+     "tekst": "razmak između kanala je 12.5 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-11"
+    },
+    {
+     "tekst": "432 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-12"
+    },
+    {
+     "tekst": "431.625–431.975",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-13"
+    },
+    {
+     "tekst": "430.025–430.375",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-14"
+    },
+    {
+     "tekst": "432.600–432.9875",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-15"
+    },
+    {
+     "tekst": "434.600–434.9875",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-16"
+    },
+    {
+     "tekst": "433.000–433.375",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-17"
+    },
+    {
+     "tekst": "434.600–434.975",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-18"
+    },
+    {
+     "tekst": "431.050–431.825",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-19"
+    },
+    {
+     "tekst": "438.650–439.425",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-20"
+    },
+    {
+     "tekst": "razmak između kanala je 12.5 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-21"
+    },
+    {
+     "tekst": "1.2 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-22"
+    },
+    {
+     "tekst": "1270.025–1270.700",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-23"
+    },
+    {
+     "tekst": "1242.025–1242.700",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-24"
+    },
+    {
+     "tekst": "1293.150–1294.350",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-25"
+    },
+    {
+     "tekst": "1258.150–1259.350",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-26"
+    },
+    {
+     "tekst": "1291.000–1291.475",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-27"
+    },
+    {
+     "tekst": "1297.000–1297.475",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-28"
+    },
+    {
+     "tekst": "razmak između kanala je 25 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-29"
+    },
+    {
+     "tekst": "Digitalne repetitorske radio-stanice",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-30"
+    },
+    {
+     "tekst": "432 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-31"
+    },
+    {
+     "tekst": "430.600–430.925",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-32"
+    },
+    {
+     "tekst": "438.200–438.525",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-33"
+    },
+    {
+     "tekst": "razmak između kanala je 12.5 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-34"
+    },
+    {
+     "tekst": "144 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-35"
+    },
+    {
+     "tekst": "144.800 (APRS*)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-36"
+    },
+    {
+     "tekst": "432 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-37"
+    },
+    {
+     "tekst": "432.500 (APRS*)",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-38"
+    },
+    {
+     "tekst": "1.2 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-39"
+    },
+    {
+     "tekst": "1270.025–1270.700",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-40"
+    },
+    {
+     "tekst": "1242.025–1242.700",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-41"
+    },
+    {
+     "tekst": "1293.150–1294.350",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-42"
+    },
+    {
+     "tekst": "1258.150–1259.350",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-43"
+    },
+    {
+     "tekst": "1291.000–1291.475",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-44"
+    },
+    {
+     "tekst": "1297.000–1297.475",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-45"
+    },
+    {
+     "tekst": "razmak između kanala je 25 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-46"
+    },
+    {
+     "tekst": "* APRS – Automatic Packet Reporting System: sistem digitalnih radioamaterskih komunikacija za prenos informacija",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-47"
+    },
+    {
+     "tekst": "U radiofrekvencijskom opsegu 2.3 GHz i višim opsezima, tehničke karakteristike amaterskih repetitorskih stanica usklađuju se sa standardima i preporukama IARU za takve vrste radio-stanica.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-48"
+    },
+    {
+     "tekst": "Međusobno povezivanje amaterskih repetitorskih radio-stanica i prosleđivanje amaterskih radio-komunikacija između tih stanica planiraju i usaglašavaju savezi radio-amatera, sporazumno, u skladu sa ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-49"
+    },
+    {
+     "tekst": "Analogne repetitorske stanice rade analognim vrstama emisije (F3E).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-50"
+    },
+    {
+     "tekst": "Digitalne repetitorske stanice rade digitalnim vrstama emisije (standardi: DMR, C4FM, D-Star, AX-25, APRS i drugi).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8/st-51"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "2. Vrste amaterskih radio-stanica",
+   "pododeljak": "b) Amaterske repetitorske radio-stanice",
+   "stavovi": [
+    {
+     "tekst": "Devijacija radio-frekvencije predajnika amaterskih repetitorskih stanica koje rade u radiofrekvencijskom opsegu 1.2 GHz ne sme biti veća od ±5 kHz, a za predajnike amaterskih repetitorskih stanica koje rade u radiofrekvencijskom opsegu 144 MHz i 432 MHz, ne sme biti veća od ±3 kHz.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "2. Vrste amaterskih radio-stanica",
+   "pododeljak": "b) Amaterske repetitorske radio-stanice",
+   "stavovi": [
+    {
+     "tekst": "Ekvivalentna izračena snaga za amaterske repetitorske stanice ne sme biti veća od:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-10/st-1/t-1",
+       "tekst": "1) 15 W – za amaterske analogne repetitorske stanice za primarno pokrivanje;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-10/st-1/t-2",
+       "tekst": "2) 1 W – za amaterske analogne repetitorske stanice za lokalno pokrivanje;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-10/st-1/t-3",
+       "tekst": "3) 15 W – za amaterske digitalne repetitorske stanice za primarno pokrivanje;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-10/st-1/t-4",
+       "tekst": "4) 1 W – za amaterske digitalne repetitorske stanice za lokalno pokrivanje."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "2. Vrste amaterskih radio-stanica",
+   "pododeljak": "v) Amaterske radio-far stanice",
+   "stavovi": [
+    {
+     "tekst": "Amaterske radio-far stanice koriste se samo u radiofrekvencijskim podopsezima i sa vrstom emisije datim u Tabeli 4 ovog člana, a u skladu sa međunarodnim propisima.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-1"
+    },
+    {
+     "tekst": "Tabela 4",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-2"
+    },
+    {
+     "tekst": "Radioamaterski opseg",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-3"
+    },
+    {
+     "tekst": "Radiofrekvencijski podopseg za amaterske radio-farove",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-4"
+    },
+    {
+     "tekst": "Karakter radio-far stanica",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-5"
+    },
+    {
+     "tekst": "Vrsta emisije",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-6"
+    },
+    {
+     "tekst": "14 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-7"
+    },
+    {
+     "tekst": "14099–14101 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-8"
+    },
+    {
+     "tekst": "Svetski",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-9"
+    },
+    {
+     "tekst": "A1A, A2A",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-10"
+    },
+    {
+     "tekst": "18 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-11"
+    },
+    {
+     "tekst": "18109–18111 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-12"
+    },
+    {
+     "tekst": "Svetski",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-13"
+    },
+    {
+     "tekst": "A1A, A2A",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-14"
+    },
+    {
+     "tekst": "21 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-15"
+    },
+    {
+     "tekst": "21149–21151 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-16"
+    },
+    {
+     "tekst": "Svetski",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-17"
+    },
+    {
+     "tekst": "A1A, A2A",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-18"
+    },
+    {
+     "tekst": "24 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-19"
+    },
+    {
+     "tekst": "24929–24931 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-20"
+    },
+    {
+     "tekst": "Svetski",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-21"
+    },
+    {
+     "tekst": "A1A, A2A",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-22"
+    },
+    {
+     "tekst": "28 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-23"
+    },
+    {
+     "tekst": "28190–28225 kHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-24"
+    },
+    {
+     "tekst": "Svetski",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-25"
+    },
+    {
+     "tekst": "A1A, A2A",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-26"
+    },
+    {
+     "tekst": "50 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-27"
+    },
+    {
+     "tekst": "50.400–50.500 MHz 50.401 MHz +/- 500 Hz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-28"
+    },
+    {
+     "tekst": "Svetski, Nacionalni Svetski, Nacionalni",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-29"
+    },
+    {
+     "tekst": "F1A F1D",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-30"
+    },
+    {
+     "tekst": "70 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-31"
+    },
+    {
+     "tekst": "70.090–70.100 MHz 70.091 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-32"
+    },
+    {
+     "tekst": "Svetski, Nacionalni Svetski, Nacionalni",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-33"
+    },
+    {
+     "tekst": "F1A F1D",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-34"
+    },
+    {
+     "tekst": "144 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-35"
+    },
+    {
+     "tekst": "144.400–144.490 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-36"
+    },
+    {
+     "tekst": "Nacionalni",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-37"
+    },
+    {
+     "tekst": "Lokalni",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-38"
+    },
+    {
+     "tekst": "F1A",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-39"
+    },
+    {
+     "tekst": "F1A",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-40"
+    },
+    {
+     "tekst": "432 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-41"
+    },
+    {
+     "tekst": "432.400–432.490 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-42"
+    },
+    {
+     "tekst": "Nacionalni",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-43"
+    },
+    {
+     "tekst": "Lokalni",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-44"
+    },
+    {
+     "tekst": "F1A",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-45"
+    },
+    {
+     "tekst": "F1A",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-46"
+    },
+    {
+     "tekst": "1.2 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-47"
+    },
+    {
+     "tekst": "1296.750–1296.994 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-48"
+    },
+    {
+     "tekst": "Nacionalni",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-49"
+    },
+    {
+     "tekst": "Lokalni",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-50"
+    },
+    {
+     "tekst": "F1A",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-51"
+    },
+    {
+     "tekst": "F1A",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-52"
+    },
+    {
+     "tekst": "2.3 GHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-53"
+    },
+    {
+     "tekst": "2320.750–2321.000 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-54"
+    },
+    {
+     "tekst": "Nacionalni",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-55"
+    },
+    {
+     "tekst": "Lokalni",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-56"
+    },
+    {
+     "tekst": "F1A",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11/st-57"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "2. Vrste amaterskih radio-stanica",
+   "pododeljak": "F1A",
+   "stavovi": [
+    {
+     "tekst": "Ekvivalentna izračena snaga amaterskih radio-far stanica ne sme biti veća od:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-12/st-1/t-1",
+       "tekst": "1) 50 W – za amaterske radio-far stanice svetskog karaktera;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-12/st-1/t-2",
+       "tekst": "2) 10 W – za amaterske radio-far stanice nacionalnog karaktera;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-12/st-1/t-3",
+       "tekst": "3) 1 W – za amaterske radio-far stanice lokalnog karaktera."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-12/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "2. Vrste amaterskih radio-stanica",
+   "pododeljak": "g) Amaterska radio-stanica za radio-goniometriju",
+   "stavovi": [
+    {
+     "tekst": "Amaterska radio-stanica za radio-goniometriju koristi se samo u radiofrekvencijskim podopsezima 144 MHz i 3.5 MHz i vrstom emisije A1A, odnosno vrstom emisije A2A samo u podopsegu 144 MHz, prema međunarodno usklađenim pravilima za takmičenja u amaterskom radio-goniometrisanju.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "2. Vrste amaterskih radio-stanica",
+   "pododeljak": "g) Amaterska radio-stanica za radio-goniometriju",
+   "stavovi": [
+    {
+     "tekst": "Ekvivalentna izračena snaga amaterske radio-stanice za radio-goniometriju ne sme biti veća od:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-14/st-1/t-1",
+       "tekst": "1) 5 W – za amaterske predajne stanice za radio-goniometrisanje koje rade u radiofrekvencijskom opsegu 144 MHz;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-14/st-1/t-2",
+       "tekst": "2) 10 W – za amaterske predajne stanice za radio-goniometrisanje koje rade u radiofrekvencijskom opsegu 3.5 MHz."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-14/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "3. Lokacija i vreme rada amaterskih radio-stanica",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Amaterska radio-stanica može da se koristi sa fiksne lokacije, za vreme kretanja i za vreme zadržavanja na tačkama koje nisu unapred određene.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-15/st-1"
+    },
+    {
+     "tekst": "Amaterska repetitorska radio-stanica koristi se sa fiksne lokacije i po potrebi na tačkama koje nisu unapred određene.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-15/st-2"
+    },
+    {
+     "tekst": "Amaterska radio-far stanica koristi se sa fiksne lokacije, osim amaterske radio-far stanice lokalnog karaktera koja se koristi i za vreme zadržavanja na tačkama koje nisu unapred određene.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-15/st-3"
+    },
+    {
+     "tekst": "Amaterska radio-stanica za radio-goniometriju koristi se za vreme zadržavanja na tačkama koje nisu unapred određene.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-15/st-4"
+    },
+    {
+     "tekst": "Amaterska radio-stanica u toku 24 sata radi povremeno (HX).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-15/st-5"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "4. Identifikacija emisija amaterskih radio-stanica",
+   "pododeljak": "a) Pozivni znak i znak identifikacije",
+   "stavovi": [
+    {
+     "tekst": "Sve emisije amaterskih radio-stanica moraju se identifikovati pozivnim znakom ili znakom identifikacije.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-16/st-1"
+    },
+    {
+     "tekst": "Emisije ličnih i klupskih amaterskih radio-stanica identifikuju se pozivnim znakom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-16/st-2"
+    },
+    {
+     "tekst": "Emisije amaterskih repetitorskih stanica, amaterskih radio-far stanica i amaterskih radio-stanica za radio-goniometriju identifikuju se povremenim automatskim emitovanjem znakova identifikacije.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-16/st-3"
+    },
+    {
+     "tekst": "Izuzetno, emisije amaterskih radio-far stanica lokalnog karaktera, kao i emisije u svrhu tehničkih ispitivanja u amaterskim svemirskim radio-komunikacijama, ne moraju se identifikovati na način opisan u st. 1. i 2. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-16/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "4. Identifikacija emisija amaterskih radio-stanica",
+   "pododeljak": "a) Pozivni znak i znak identifikacije",
+   "stavovi": [
+    {
+     "tekst": "Pozivni znaci i znaci identifikacije kojima se identifikuju emisije amaterskih radio-stanica sastoje se iz sledećih delova:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-17/st-1/t-1",
+       "tekst": "1) dva slova;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-17/st-1/t-2",
+       "tekst": "2) jednog broja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-17/st-1/t-3",
+       "tekst": "3) jednog, dva ili tri slova."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-17/st-1"
+    },
+    {
+     "tekst": "Deo pozivnog znaka i znaka identifikacije iz stava 1. tačka 1) ovog člana, čine slova UT ili YU, čime se označava pripadnost amaterske radio-stanice Republici Srbiji, u skladu sa Tabelom međunarodnih pozivnih znakova ITU.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-17/st-2"
+    },
+    {
+     "tekst": "Deo pozivnog znaka i znaka identifikacije iz stava 1. tačka 3) ovog člana, čine slova međunarodne latinične abecede, pri čemu se akcentirana slova ne smeju koristiti.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-17/st-3"
+    },
+    {
+     "tekst": "U delu pozivnog znaka i znaka identifikacije iz stava 1. tačka 3) ovog člana, ne smeju se upotrebljavati kombinacije slova koje bi, usled sličnosti sa signalima za nesreću, bezbednost, uzbunu ili hitnost, mogle da unesu zabunu.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-17/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "4. Identifikacija emisija amaterskih radio-stanica",
+   "pododeljak": "a) Pozivni znak i znak identifikacije",
+   "stavovi": [
+    {
+     "tekst": "Prigodni pozivni znak je pozivni znak koji se koristi samo za potrebe aktivnosti i manifestacija u kojima učestvuju radio-amateri i organizacije radio-amatera i može da bude nestandardnog formata u odnosu na format propisan u članu 17. ovog pravilnika",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-18/st-1"
+    },
+    {
+     "tekst": "Zahtev za izdavanje prigodnog pozivnog znaka, sa predloženim pozivnim znakom i predviđenim periodom trajanja pozivnog znaka, ne dužem od godinu dana, podnosi se Regulatoru, najkasnije dva meseca pre početka korišćenja, kako bi se isti prijavio ITU i objavio u njenom Biltenu.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-18/st-2"
+    },
+    {
+     "tekst": "Regulator obaveštava podnosioca zahteva da je zahtev prihvaćen po objavljivanju prigodnog pozivnog znaka u Biltenu ITU.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-18/st-3"
+    },
+    {
+     "tekst": "Nestandardni pozivni znak je pozivni znak koji sadrži drugačiju kombinaciju brojeva i slova uz obavezan prefiks iz stava 1. tač. 2) i 3) člana 17. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-18/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "4. Identifikacija emisija amaterskih radio-stanica",
+   "pododeljak": "a) Pozivni znak i znak identifikacije",
+   "stavovi": [
+    {
+     "tekst": "Takmičarski pozivni znak je pozivni znak koji se koristi sa ograničenim trajanjem samo za vreme takmičenja radio-amatera.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-19/st-1"
+    },
+    {
+     "tekst": "Zahtev za izdavanje takmičarskog pozivnog znaka, sa predloženim pozivnim znakom i predviđenim periodom trajanja pozivnog znaka, podnosi se Regulatoru, najkasnije dva meseca pre početka korišćenja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-19/st-2"
+    },
+    {
+     "tekst": "Regulator izdaje takmičarski pozivni znak iz stava 2. ovog člana podnosiocu zahteva.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-19/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "4. Identifikacija emisija amaterskih radio-stanica",
+   "pododeljak": "a) Pozivni znak i znak identifikacije",
+   "stavovi": [
+    {
+     "tekst": "Emisije amaterskih radio-stanica moraju se identifikovati pozivnim znakom koji Regulator dodeljuje radioamaterskom licencom radio-amateru, odnosno pojedinačnom dozvolom radio-amateru i organizaciji radio-amatera.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-20/st-1"
+    },
+    {
+     "tekst": "Regulator, u postupku iz stava 1. ovog člana, može zatražiti od jednog ili više saveza radio-amatera mišljenje u vezi sa predloženim pozivnim znakom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-20/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "4. Identifikacija emisija amaterskih radio-stanica",
+   "pododeljak": "a) Pozivni znak i znak identifikacije",
+   "stavovi": [
+    {
+     "tekst": "U istom radiofrekvencijskom opsegu ne sme se u isto vreme koristiti više amaterskih radio-stanica koje emituju istom vrstom emisije, a čije se emisije identifikuju istim pozivnim znakom ili znakom identifikacije.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-21/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "4. Identifikacija emisija amaterskih radio-stanica",
+   "pododeljak": "a) Pozivni znak i znak identifikacije",
+   "stavovi": [
+    {
+     "tekst": "Pozivni znak se obavezno emituje na početku i na kraju svake amaterske radio-komunikacije.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-22/st-1"
+    },
+    {
+     "tekst": "Početkom i krajem amaterske radio-komunikacije, u smislu odredbe iz stava 1. ovog člana, smatra se početak i kraj niza kratkih amaterskih radio-komunikacija između istih amaterskih stanica.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-22/st-2"
+    },
+    {
+     "tekst": "Za vreme dužih amaterskih radio-komunikacija pozivni znak se obavezno emituje na svakih deset minuta.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-22/st-3"
+    },
+    {
+     "tekst": "Pozivni znak se emituje uvek kada se menja radio-frekvencija.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-22/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "4. Identifikacija emisija amaterskih radio-stanica",
+   "pododeljak": "a) Pozivni znak i znak identifikacije",
+   "stavovi": [
+    {
+     "tekst": "Kada se pozivni znak izgovara, slova i brojevi iz kojih se sastoji pozivni znak, izgovaraju se rečima čije je početno slovo isto kao i slovo ili brojka u pozivnom znaku (sricanje).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-1"
+    },
+    {
+     "tekst": "Za sricanje se koriste reči navedene u nacionalnoj tablici sricanja i međunarodnoj tablici sricanja:",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-2"
+    },
+    {
+     "tekst": "NACIONALNA TABLICA SRICANJA",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-3"
+    },
+    {
+     "tekst": "MEĐUNARODNA TABLICA SRICANJA",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-4"
+    },
+    {
+     "tekst": "Slovo ili brojka",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-5"
+    },
+    {
+     "tekst": "Reč",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-6"
+    },
+    {
+     "tekst": "Slovo ili brojka",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-7"
+    },
+    {
+     "tekst": "Reč",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-8"
+    },
+    {
+     "tekst": "A",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-9"
+    },
+    {
+     "tekst": "Avala",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-10"
+    },
+    {
+     "tekst": "A",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-11"
+    },
+    {
+     "tekst": "Alpha",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-12"
+    },
+    {
+     "tekst": "B",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-13"
+    },
+    {
+     "tekst": "Beograd",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-14"
+    },
+    {
+     "tekst": "B",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-15"
+    },
+    {
+     "tekst": "Bravo",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-16"
+    },
+    {
+     "tekst": "C",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-17"
+    },
+    {
+     "tekst": "Cer",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-18"
+    },
+    {
+     "tekst": "C",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-19"
+    },
+    {
+     "tekst": "Charlie",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-20"
+    },
+    {
+     "tekst": "D",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-21"
+    },
+    {
+     "tekst": "Drina",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-22"
+    },
+    {
+     "tekst": "D",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-23"
+    },
+    {
+     "tekst": "Delta",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-24"
+    },
+    {
+     "tekst": "E",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-25"
+    },
+    {
+     "tekst": "Evropa",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-26"
+    },
+    {
+     "tekst": "E",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-27"
+    },
+    {
+     "tekst": "Echo",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-28"
+    },
+    {
+     "tekst": "F",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-29"
+    },
+    {
+     "tekst": "Futog",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-30"
+    },
+    {
+     "tekst": "F",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-31"
+    },
+    {
+     "tekst": "Foxtrot",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-32"
+    },
+    {
+     "tekst": "G",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-33"
+    },
+    {
+     "tekst": "Golija",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-34"
+    },
+    {
+     "tekst": "G",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-35"
+    },
+    {
+     "tekst": "Golf",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-36"
+    },
+    {
+     "tekst": "H",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-37"
+    },
+    {
+     "tekst": "Heroj",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-38"
+    },
+    {
+     "tekst": "H",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-39"
+    },
+    {
+     "tekst": "Hotel",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-40"
+    },
+    {
+     "tekst": "I",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-41"
+    },
+    {
+     "tekst": "Ivanjica",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-42"
+    },
+    {
+     "tekst": "I",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-43"
+    },
+    {
+     "tekst": "India",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-44"
+    },
+    {
+     "tekst": "J",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-45"
+    },
+    {
+     "tekst": "Jadar",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-46"
+    },
+    {
+     "tekst": "J",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-47"
+    },
+    {
+     "tekst": "Juliet",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-48"
+    },
+    {
+     "tekst": "K",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-49"
+    },
+    {
+     "tekst": "Kosovo",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-50"
+    },
+    {
+     "tekst": "K",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-51"
+    },
+    {
+     "tekst": "Kilo",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-52"
+    },
+    {
+     "tekst": "L",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-53"
+    },
+    {
+     "tekst": "Leskovac",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-54"
+    },
+    {
+     "tekst": "L",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-55"
+    },
+    {
+     "tekst": "Lima",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-56"
+    },
+    {
+     "tekst": "M",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-57"
+    },
+    {
+     "tekst": "Morava",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-58"
+    },
+    {
+     "tekst": "M",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-59"
+    },
+    {
+     "tekst": "Mike",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-60"
+    },
+    {
+     "tekst": "N",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-61"
+    },
+    {
+     "tekst": "Niš",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-62"
+    },
+    {
+     "tekst": "N",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-63"
+    },
+    {
+     "tekst": "November",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-64"
+    },
+    {
+     "tekst": "O",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-65"
+    },
+    {
+     "tekst": "Obilić",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-66"
+    },
+    {
+     "tekst": "O",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-67"
+    },
+    {
+     "tekst": "Oscar",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-68"
+    },
+    {
+     "tekst": "P",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-69"
+    },
+    {
+     "tekst": "Pirot",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-70"
+    },
+    {
+     "tekst": "P",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-71"
+    },
+    {
+     "tekst": "Papa",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-72"
+    },
+    {
+     "tekst": "Q",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-73"
+    },
+    {
+     "tekst": "Kvorum",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-74"
+    },
+    {
+     "tekst": "Q",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-75"
+    },
+    {
+     "tekst": "Quebec",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-76"
+    },
+    {
+     "tekst": "R",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-77"
+    },
+    {
+     "tekst": "Ruma",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-78"
+    },
+    {
+     "tekst": "R",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-79"
+    },
+    {
+     "tekst": "Romeo",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-80"
+    },
+    {
+     "tekst": "S",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-81"
+    },
+    {
+     "tekst": "Sava",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-82"
+    },
+    {
+     "tekst": "S",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-83"
+    },
+    {
+     "tekst": "Sierra",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-84"
+    },
+    {
+     "tekst": "T",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-85"
+    },
+    {
+     "tekst": "Timok",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-86"
+    },
+    {
+     "tekst": "T",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-87"
+    },
+    {
+     "tekst": "Tango",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-88"
+    },
+    {
+     "tekst": "U",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-89"
+    },
+    {
+     "tekst": "Užice",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-90"
+    },
+    {
+     "tekst": "U",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-91"
+    },
+    {
+     "tekst": "Uniform",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-92"
+    },
+    {
+     "tekst": "V",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-93"
+    },
+    {
+     "tekst": "Valjevo",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-94"
+    },
+    {
+     "tekst": "V",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-95"
+    },
+    {
+     "tekst": "Victor",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-96"
+    },
+    {
+     "tekst": "W",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-97"
+    },
+    {
+     "tekst": "Duplo ve",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-98"
+    },
+    {
+     "tekst": "W",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-99"
+    },
+    {
+     "tekst": "Whiskey",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-100"
+    },
+    {
+     "tekst": "X",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-101"
+    },
+    {
+     "tekst": "Iks",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-102"
+    },
+    {
+     "tekst": "X",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-103"
+    },
+    {
+     "tekst": "X-ray",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-104"
+    },
+    {
+     "tekst": "Y",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-105"
+    },
+    {
+     "tekst": "Ipsilon",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-106"
+    },
+    {
+     "tekst": "Y",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-107"
+    },
+    {
+     "tekst": "Yankee",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-108"
+    },
+    {
+     "tekst": "Z",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-109"
+    },
+    {
+     "tekst": "Zemun",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-110"
+    },
+    {
+     "tekst": "Z",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-111"
+    },
+    {
+     "tekst": "Zulu",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-112"
+    },
+    {
+     "tekst": "Ć",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-113"
+    },
+    {
+     "tekst": "Ćuprija",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-114"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-115"
+    },
+    {
+     "tekst": "one",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-116"
+    },
+    {
+     "tekst": "Č",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-117"
+    },
+    {
+     "tekst": "Čačak",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-118"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-119"
+    },
+    {
+     "tekst": "two",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-120"
+    },
+    {
+     "tekst": "Đ",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-121"
+    },
+    {
+     "tekst": "Đakovica",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-122"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-123"
+    },
+    {
+     "tekst": "three",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-124"
+    },
+    {
+     "tekst": "Dž",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-125"
+    },
+    {
+     "tekst": "Džep",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-126"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-127"
+    },
+    {
+     "tekst": "four",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-128"
+    },
+    {
+     "tekst": "Lj",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-129"
+    },
+    {
+     "tekst": "Ljubovija",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-130"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-131"
+    },
+    {
+     "tekst": "five",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-132"
+    },
+    {
+     "tekst": "Nj",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-133"
+    },
+    {
+     "tekst": "Njegoš",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-134"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-135"
+    },
+    {
+     "tekst": "six",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-136"
+    },
+    {
+     "tekst": "Š",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-137"
+    },
+    {
+     "tekst": "Šabac",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-138"
+    },
+    {
+     "tekst": "7",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-139"
+    },
+    {
+     "tekst": "seven",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-140"
+    },
+    {
+     "tekst": "Ž",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-141"
+    },
+    {
+     "tekst": "Žabalj",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-142"
+    },
+    {
+     "tekst": "8",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-143"
+    },
+    {
+     "tekst": "eight",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-144"
+    },
+    {
+     "tekst": "9",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-145"
+    },
+    {
+     "tekst": "nine",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-146"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-147"
+    },
+    {
+     "tekst": "Jedinica",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-148"
+    },
+    {
+     "tekst": "0",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-149"
+    },
+    {
+     "tekst": "zero",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-150"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-151"
+    },
+    {
+     "tekst": "Dva",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-152"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-153"
+    },
+    {
+     "tekst": "Tri",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-154"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-155"
+    },
+    {
+     "tekst": "Četiri",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-156"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-157"
+    },
+    {
+     "tekst": "Petica",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-158"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-159"
+    },
+    {
+     "tekst": "Šest",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-160"
+    },
+    {
+     "tekst": "7",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-161"
+    },
+    {
+     "tekst": "Sedam",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-162"
+    },
+    {
+     "tekst": "8",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-163"
+    },
+    {
+     "tekst": "Osam",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-164"
+    },
+    {
+     "tekst": "9",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-165"
+    },
+    {
+     "tekst": "Devet",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23/st-166"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": "Nula",
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "4. Identifikacija emisija amaterskih radio-stanica",
+   "pododeljak": "0",
+   "stavovi": [
+    {
+     "tekst": "Emisija amaterskih radio-stanica za vreme zadržavanja na tačkama koje nisu unapred određene, može se identifikovati pozivnim znakom kome se dodaje nastavak koji se sastoji od razlomačke crte (/) i slova „P” za radio-telegrafiju ili od reči „portable” za radio-telefoniju.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-24/st-1"
+    },
+    {
+     "tekst": "Emisija amaterskih radio-stanica na motornom vozilu ili na brodu koji se nalazi unutar teritorijalnih voda, identifikuje se pozivnim znakom kome se dodaje nastavak koji se sastoji od razlomačke crte (/) i slova „M” za radio-telegrafiju ili od reči „mobile” za radio-telefoniju.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-24/st-2"
+    },
+    {
+     "tekst": "Emisija amaterskih radio-stanica na vazduhoplovu identifikuje se pozivnim znakom kome se dodaje nastavak koji se sastoji iz razlomačke crte (/) i slova „AM” za radio-telegrafiju ili od reči „air mobile” za radio-telefoniju.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-24/st-3"
+    },
+    {
+     "tekst": "Emisija amaterskih radio-stanica na plovilu koje se nalazi u međunarodnim vodama, identifikuje se pozivnim znakom kome se dodaje nastavak koji se sastoji od razlomačke crte (/) i slova „MM” za radio-telegrafiju ili od reči „maritime mobile” za radio-telefoniju.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-24/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "4. Identifikacija emisija amaterskih radio-stanica",
+   "pododeljak": "b) Identifikacija emisija amaterskih repetitorskih radio-stanica",
+   "stavovi": [
+    {
+     "tekst": "Emisije amaterskih analognih i digitalnih repetitorskih radio-stanica moraju se identifikovati znakom identifikacije koji dodeljuje Regulator pojedinačnom dozvolom organizaciji radio-amatera.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-25/st-1"
+    },
+    {
+     "tekst": "Regulator, u postupku iz stava 1. ovog člana, može zatražiti od jednog ili više saveza radio-amatera mišljenje u vezi sa predloženim znakom identifikacije.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-25/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "4. Identifikacija emisija amaterskih radio-stanica",
+   "pododeljak": "v) Identifikacija emisija amaterskih radio-far stanica",
+   "stavovi": [
+    {
+     "tekst": "Emisije amaterskih radio-far stanica moraju se identifikovati znakom identifikacije koji dodeljuje Regulator pojedinačnom dozvolom organizaciji radio-amatera.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-26/st-1"
+    },
+    {
+     "tekst": "Regulator, u postupku iz stava 1. ovog člana, može zatražiti od jednog ili više saveza radio-amatera mišljenje u vezi sa predloženim znakom identifikacije.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-26/st-2"
+    },
+    {
+     "tekst": "Amaterska radio-far stanica radi identifikacije mora da emituje znak identifikacije i podatke o lokaciji te amaterske radio-far stanice, u pogodnom obliku pomoću međunarodnog Morzeovog koda brzinom telegrafisanja od oko 50 karaktera u minuti ili pomoću digitalne vrste emisije",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-26/st-3"
+    },
+    {
+     "tekst": "Amaterska radio-far stanica, posle emitovanja znaka identifikacije i podataka o lokaciji iz stava 3. ovog člana, emituje neprekidni signal u trajanju od oko 20 sekundi.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-26/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. TEHNIČKI USLOVI ZA RAD AMATERSKIH RADIO-STANICA",
+   "odeljak": "4. Identifikacija emisija amaterskih radio-stanica",
+   "pododeljak": "g) Identifikacija emisija amaterskih radio-stanica za radio-goniometriju",
+   "stavovi": [
+    {
+     "tekst": "Emisije amaterskih radio-stanica za radio-goniometriju identifikuju se karakterističnim signalom koji se emituje pomoću međunarodnog Morzeovog koda brzinom telegrafisanja od 10 do 60 karaktera u minuti i koji se sastoji od kombinacije najviše tri karaktera.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-27/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. SADRŽAJ AMATERSKIH RADIO-KOMUNIKACIJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Amaterske radio-komunikacije moraju se obavljati običnim i razumljivim jezikom uz pridržavanje Kodeksa ponašanja IARU.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-28/st-1"
+    },
+    {
+     "tekst": "Skraćenice i kodovi koji su u međunarodnoj upotrebi smatraju se običnim jezikom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-28/st-2"
+    },
+    {
+     "tekst": "Sadržaj amaterskih radio-komunikacija mora biti u skladu sa propisanim okvirom amaterske i amaterske satelitske službe.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-28/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. SADRŽAJ AMATERSKIH RADIO-KOMUNIKACIJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U amaterskim radio-komunikacijama nije dozvoljen bilo kakav rad koji nije u skladu sa Zakonom, ovim pravilnikom i Planom namene, kao ni:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-29/st-1/t-1",
+       "tekst": "1) korišćenje radiofrekvencijskih opsega namenjenih amaterskoj službi bez posedovanja radioamaterske licence;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-29/st-1/t-2",
+       "tekst": "2) namerno ometanje radioamaterske komunikacije;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-29/st-1/t-3",
+       "tekst": "3) razmenjivanje poruka koje se ne odnose na radio-amatere, osim u slučaju nesreće, opasnosti i/ili u vanrednim situacijama;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-29/st-1/t-4",
+       "tekst": "4) korišćenje nepristojnog rečnika, izgovaranje uvreda, izraza mržnje ili pretnji;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-29/st-1/t-5",
+       "tekst": "5) emitovanje muzičkih sadržaja, drugih zabavnih sadržaja ili komercijalnog oglašavanja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-29/st-1/t-6",
+       "tekst": "6) emitovanje pogrešnog ili tuđeg pozivnog znaka, emitovanje signala nejasnog sadržaja, kao i komuniciranje sa drugim radio-stanicama koje nemaju identifikacioni znak ili ga ne emituju u propisanim vremenskim intervalima."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-29/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. USLOVI ZA STICANJE ZVANJA RADIO-AMATER",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zvanje radio-amatera može da stekne svako lice koje je stručno osposobljeno za rad na amaterskim radio-stanicama i poseduje radioamatersku licencu.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-30/st-1"
+    },
+    {
+     "tekst": "Stručna osposobljenost radio-amatera dokazuje se polaganjem stručnog ispita za odgovarajuću radioamatersku klasu.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-30/st-2"
+    },
+    {
+     "tekst": "Radio-amateri se, prema stepenu stručne osposobljenosti, razvrstavaju u klase, i to: A, B i C.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-30/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. USLOVI ZA STICANJE ZVANJA RADIO-AMATER",
+   "odeljak": "1. Stručni ispit",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Stručni ispit po klasama se polaže po jedinstvenom planu i programu koji donosi Savez radio-amatera Srbije.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-31/st-1"
+    },
+    {
+     "tekst": "Polaganje stručnog ispita za radio-amatera sprovode organizacije radio-amatera, uz saglasnost i nadzor saveza radio-amatera.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-31/st-2"
+    },
+    {
+     "tekst": "Polaganje stručnog ispita za A klasu dozvoljeno je kandidatima koji imaju položen stručni ispit za B klasu.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-31/st-3"
+    },
+    {
+     "tekst": "Kandidat koji položi stručni ispit za radio-amatera dobija dokaz o položenom stručnom ispitu za odgovarajuću klasu, koji izdaje savez radio-amatera.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-31/st-4"
+    },
+    {
+     "tekst": "Kandidat koji je položio stručni ispit za radio-amatera može da podnese Regulatoru zahtev za izdavanje radioamaterske licence.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-31/st-5"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. USLOVI ZA STICANJE ZVANJA RADIO-AMATER",
+   "odeljak": "2. Radioamaterska licenca",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Regulator na osnovu podnetog urednog zahteva izdaje radioamatersku licencu.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-32/st-1"
+    },
+    {
+     "tekst": "Zahtev za izdavanje radioamaterske licence sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-32/st-2/t-1",
+       "tekst": "1) ime i prezime podnosioca zahteva;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-32/st-2/t-2",
+       "tekst": "2) jedinstveni matični broj podnosioca zahteva;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-32/st-2/t-3",
+       "tekst": "3) mesto i adresu prebivališta podnosioca zahteva;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-32/st-2/t-4",
+       "tekst": "4) predloženi pozivni znak;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-32/st-2/t-5",
+       "tekst": "5) potpis podnosioca zahteva."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-32/st-2"
+    },
+    {
+     "tekst": "Uz popunjen zahtev dostavlja se i sledeća dokumentacija:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-32/st-3/t-1",
+       "tekst": "1) dokaz o položenom stručnom ispitu za odgovarajuću klasu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-32/st-3/t-2",
+       "tekst": "2) dokaz o uplati takse za izdavanje radioamaterske licence."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-32/st-3"
+    },
+    {
+     "tekst": "Dokumentaciju potrebnu za izdavanje radioamaterske licence može da prikuplja i organizacija radio-amatera u ime svojih članova i da je dostavlja zbirno Regulatoru.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-32/st-4"
+    },
+    {
+     "tekst": "Radioamaterska licenca se izdaje na period od deset godina.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-32/st-5"
+    },
+    {
+     "tekst": "Zahtev za produženje roka važenja radioamaterske licence se podnosi Regulatoru, a uz zahtev se dostavlja i dokaz o uplati takse za izdavanje radioamaterske licence.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-32/st-6"
+    },
+    {
+     "tekst": "Pozivni znak koji je već bio dodeljen radioamaterskom licencom, može se dodeliti drugom radio-amateru nakon najmanje godinu dana od dana isteka licence ukoliko imalac licence nije zatražio njeno produženje, odnosno nakon najmanje tri godine od smrti imaoca licence.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-32/st-7"
+    },
+    {
+     "tekst": "Imalac radioamaterske licence dužan je da obavesti Regulatora o promeni podataka iz stava 2. ovog člana, u roku od 30 dana od dana nastanka promene.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-32/st-8"
+    },
+    {
+     "tekst": "Regulator može oduzeti radioamatersku licencu u slučajevima kada utvrdi da je imalac radioamaterske licence koristio amatersku radio-stanicu suprotno odredbama Zakona, Plana namene i ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-32/st-9"
+    },
+    {
+     "tekst": "Obrazac zahteva za izdavanje radioamaterske licence je dat u Prilogu 1, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-32/st-10"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. USLOVI ZA STICANJE ZVANJA RADIO-AMATER",
+   "odeljak": "2. Radioamaterska licenca",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Obrazac radioamaterske licence je dat u Prilogu 2, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-33/st-1"
+    },
+    {
+     "tekst": "Radioamaterska licenca štampa se na plastičnoj kartici dimenzija 54 h 86,6 mm.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-33/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. USLOVI ZA STICANJE ZVANJA RADIO-AMATER",
+   "odeljak": "2. Radioamaterska licenca",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uslovi za sticanje A klase radio-amatera iz člana 30. ovog pravilnika, odgovaraju programu CEPT radioamaterske klase prema CEPT preporuci T/R 61-02.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-34/st-1"
+    },
+    {
+     "tekst": "Klase B i C su nacionalne klase.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-34/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. USLOVI ZA STICANJE ZVANJA RADIO-AMATER",
+   "odeljak": "3. SERT radioamaterska licenca",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-amater koji poseduje radioamatersku licencu za A klasu radio-amatera može, u skladu sa CEPT preporukom T/R 61-01, podneti zahtev Regulatoru za dobijanje SERT radioamaterske licence (u daljem tekstu: CEPT licenca).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-35/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. USLOVI ZA STICANJE ZVANJA RADIO-AMATER",
+   "odeljak": "3. SERT radioamaterska licenca",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "SERT licencu izdaje Regulator i ista sadrži sledeće podatke:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-36/st-1/t-1",
+       "tekst": "1) u naslovu SERT radioamaterska licenca;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-36/st-1/t-2",
+       "tekst": "2) izjavu prema kojoj je imalac CEPT licence ovlašćen da koristi amatersku radio-stanicu, u skladu sa CEPT preporukom T/R 61-01, u zemljama u kojima se ista primenjuje;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-36/st-1/t-3",
+       "tekst": "3) ime i adresa prebivališta imaoca CEPT licence;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-36/st-1/t-4",
+       "tekst": "4) pozivni znak;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-36/st-1/t-5",
+       "tekst": "5) period važenja CEPT licence;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-36/st-1/t-6",
+       "tekst": "6) naziv organa koji izdaje CEPT licencu."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-36/st-1"
+    },
+    {
+     "tekst": "Sadržaj SERT licence ispisan je na srpskom, engleskom, francuskom i nemačkom jeziku.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-36/st-2"
+    },
+    {
+     "tekst": "SERT licenca je data u Prilogu 3, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-36/st-3"
+    },
+    {
+     "tekst": "Ako je radio-amateru oduzeta radioamaterska licenca, Regulator oduzima SERT licencu izdatu tom radio-amateru.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-36/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-36"
+  },
+  {
+   "broj": "37",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. USLOVI ZA STICANJE ZVANJA RADIO-AMATER",
+   "odeljak": "4. HAREC sertifikat",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-amater koji poseduje radioamatersku licencu za A klasu radio-amatera može, u skladu sa CEPT preporukom T/R 61-02, podneti zahtev Regulatoru za dobijanje HAREC sertifikata (HARMONISED AMATEUR RADIO EXAMINATION CERTIFICATE – HAREC).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-37/st-1"
+    },
+    {
+     "tekst": "Sadržaj HAREC sertifikata ispisan je na srpskom, engleskom, francuskom i nemačkom jeziku.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-37/st-2"
+    },
+    {
+     "tekst": "HAREC sertifikat je dat u Prilogu 4, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-37/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-37"
+  },
+  {
+   "broj": "38",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. USLOVI ZA STICANJE ZVANJA RADIO-AMATER",
+   "odeljak": "5. Pojedinačna dozvola",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Regulator izdaje pojedinačnu dozvolu radio-amateru odnosno organizaciji radio-amatera u skladu sa opštim aktom Regulatora koji bliže uređuje uslove dodele i korišćenja radiofrekvencijskog spektra, a koji naročito sadrži obrasce zahteva i odgovarajuću tehničku dokumentaciju koja se prilaže uz zahtev za izdavanje pojedinačne dozvole, kao i obrasce pojedinačnih dozvola.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-38/st-1"
+    },
+    {
+     "tekst": "Dokumentaciju iz stava 1. ovog člana, potrebnu za izdavanje pojedinačne dozvole, može da prikuplja i organizacija radio-amatera i da je zbirno dostavlja Regulatoru.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-38/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-38"
+  },
+  {
+   "broj": "39",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. DNEVNIK AMATERSKE RADIO-STANICE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci koji se odnose na amaterske radio-komunikacije svake amaterske radio-stanice upisuju se u dnevnik amaterske radio-stanice.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-39/st-1"
+    },
+    {
+     "tekst": "Dnevnik amaterske radio-stanice vodi se na način koji obezbeđuje trajni zapis u pisanom ili elektronskom obliku.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-39/st-2"
+    },
+    {
+     "tekst": "Podaci koji se obavezno upisuju u dnevnik amaterske radio-stanice su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-39/st-3/t-1",
+       "tekst": "1) dan, mesec i godina ostvarene amaterske radio-komunikacije;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-39/st-3/t-2",
+       "tekst": "2) vreme početka amaterske radio-komunikacije, a prilikom dužih emitovanja vreme početka i vreme završetka emitovanja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-39/st-3/t-3",
+       "tekst": "3) pozivni znak kojim je identifikovana emisija korespodentne amaterske radio-stanice;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-39/st-3/t-4",
+       "tekst": "4) naziv korišćenog amaterskog radiofrekvencijskog opsega;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-39/st-3/t-5",
+       "tekst": "5) vrsta emisije;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-39/st-3/t-6",
+       "tekst": "6) potpis radio-amatera (za klupske stanice)."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-39/st-3"
+    },
+    {
+     "tekst": "Dan, mesec i godina upisuju se uvek kao grupa od šest arapskih brojeva.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-39/st-4"
+    },
+    {
+     "tekst": "Vreme se izražava kao koordinirano univerzalno vreme (UTC), a upisuje se uvek kao grupa od četiri arapska broja koji označavaju sate i minute (00 00).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-39/st-5"
+    },
+    {
+     "tekst": "Pored podataka navedenih u stavu 3. ovog člana, u dnevnik se mogu upisivati i podaci o kvalitetu signala i kvalitetu prijema, lokacija amaterske radio-stanice čija je emisija primarna, ime operatera na korespodentnoj stanici, vrsta i intenzitet smetnji i dr.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-39/st-6"
+    },
+    {
+     "tekst": "Dnevnik amaterske radio-stanice čuva se najmanje dve godine od dana unošenja poslednjeg upisa.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-39/st-7"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-39"
+  },
+  {
+   "broj": "40",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. KONTROLA AMATERSKIH RADIO-KOMUNIKACIJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radioamaterske stanice podležu kontroli radiofrekvencijskog spektra, kao i druge vrste radio-stanica, u skladu sa Zakonom i opštim aktom kojim se uređuje način kontrole korišćenja radiofrekvencijskog spektra, obavljanja tehničkih pregleda i zaštite od smetnji.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-40/st-1"
+    },
+    {
+     "tekst": "Radio-amateri i organizacije radio-amatera mogu da prijave Regulatoru korišćenje radio-amaterskih stanica koje je u suprotnosti sa odredbama Zakona, Plana namene i ovog pravilnika, u cilju zaštite radiofrekvencijskih opsega koji su dodeljeni na korišćenje radioamaterskoj službi.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-40/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-40"
+  },
+  {
+   "broj": "41",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. RADIOAMATERSKE KOMUNIKACIJE U VANREDNIM SITUACIJAMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radioamaterske komunikacije mogu se, na poziv organa odbrane i bezbednosti i hitne službe, koristiti u vanrednim situacijama, odnosno u slučaju reagovanja na posledice ili smanjenje rizika od katastrofa, za zaštitu i spasavanje ljudi, materijalnih, kulturnih i drugih dobara, u skladu sa zakonom kojim se uređuje smanjenje rizika od katastofa i upravljanje vanrednim situacijama.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-41/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-41"
+  },
+  {
+   "broj": "42",
+   "naslov": null,
+   "deo": null,
+   "glava": "VIII. STRANI DRŽAVLJANI KAO RADIO-AMATERI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Strani državljanin koji je radio-amater na osnovu CEPT licence ili nacionalne licence ekvivalentne odgovarajućoj CEPT licenci u skladu sa CEPT preporukom T/P 61-01, izdate u državi čiji je državljanin, može koristiti radioamatersku stanicu u Republici Srbiji do 90 dana neprekidno, bez pribavljanja odgovarajuće radioamaterske licence i pojedinačne dozvole.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-42/st-1"
+    },
+    {
+     "tekst": "Pozivni znak za lica iz stava 1. ovog člana sastavljen je od prefiksa koji čine slova YU, razlomačke crte (/) i pozivnog znaka koji radio-amater koristi u svojoj zemlji.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-42/st-2"
+    },
+    {
+     "tekst": "Stranom državljaninu, koji ima odgovarajući sertifikat za položen radioamaterski ispit u okviru CEPT-a, odgovarajuću CEPT licencu ili nacionalnu licencu ekvivalentnu odgovarajućoj CEPT licenci u skladu sa CEPT preporukom T/P 61-02, Regulator na zahtev izdaje radioamatersku licencu i pojedinačnu dozvolu koje odgovaraju njegovoj radioamaterskoj klasi i na osnovu koje može koristiti radioamatersku stanicu u Republici Srbiji u trajanju dužem od 90 dana, odnosno na period trajanja boravišne dozvole.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-42/st-3"
+    },
+    {
+     "tekst": "Za izdavanje radioamaterske licence i pojedinačne dozvole iz stava 3. ovog člana, strani državljanin je dužan da uz zahtev za izdavanje radioamaterske licence i pojedinačne dozvole priloži i dokumentaciju o dozvoli za boravak koju izdaje nadležno ministarstvo ili drugi dokument kojim dokazuje da ima dozvolu boravka u Republici Srbiji duže od 90 dana.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-42/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-42"
+  },
+  {
+   "broj": "43",
+   "naslov": null,
+   "deo": null,
+   "glava": "IX. DALJINSKI UPRAVLJANE RADIOAMATERSKE STANICE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-amater na osnovu radioamaterske licence koju izdaje Regulator, ili strani državljanin na osnovu odgovarajuće CEPT licence ili nacionalne licence ekvivalentne odgovarajućoj CEPT licenci u skladu sa CEPT preporukom T/P 61-01 izdatoj u državi čiji je državljanin, može daljinski upravljati radio-amaterskom stanicom na području Republike Srbije za koju je izdata pojedinačna dozvola, pod nadzorom i odgovornošću vlasnika radio-stanice, iako se isti fizički ne nalazi u Republici Srbiji.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-43/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-43"
+  },
+  {
+   "broj": "44",
+   "naslov": null,
+   "deo": null,
+   "glava": "X. EVIDENCIJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Regulator vodi, objavljuje i ažurira evidenciju izdatih licenci i pojedinačnih dozvola, kao i dodeljenih pozivnih znakova i znakova identifikacije, uključujući takmičarske i prigodne pozivne znake.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-44/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-44"
+  },
+  {
+   "broj": "45",
+   "naslov": null,
+   "deo": null,
+   "glava": "XI. POSEBNE OBAVEZE SAVEZA RADIO-AMATERA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Savezi radio-amatera su u obavezi da uspostave delotvornu međusobnu komunikaciju i saradnju, u pogledu poslova koji se odnose na primenu ovog pravilnika, vodeći računa o pravima i interesima radio-amatera.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-45/st-1"
+    },
+    {
+     "tekst": "Savezi radio-amatera su u obavezi da poslove koji se odnose na primenu ovog pravilnika, obavljaju ažurno, profesionalno, transparentno i na nekomercijalnoj osnovi, vodeći računa o pravima i interesima radio-amatera.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-45/st-2"
+    },
+    {
+     "tekst": "Savezi radio-amatera su u obavezi da, na zahtev Regulatora, dostave potrebne podatke i informacije koje se odnose na primenu ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-45/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-45"
+  },
+  {
+   "broj": "46",
+   "naslov": null,
+   "deo": null,
+   "glava": "XII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-amateri koji su, do stupanja na snagu ovog pravilnika, imali klase 1, 2 i 3, prema ovom pravilniku raspoređuju se na sledeći način:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-46/st-1/t-1",
+       "tekst": "1) klasa 1 se prevodi u klasu A,"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-46/st-1/t-2",
+       "tekst": "2) klasa 2 se prevodi u klasu C,"
+      },
+      {
+       "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-46/st-1/t-3",
+       "tekst": "3) klasa 3 se prevodi u klasu B."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-46/st-1"
+    },
+    {
+     "tekst": "Radioamaterske licence i pojedinačne dozvole izdate pre stupanja na snagu ovog pravilnika će važiti do isteka roka na koji su izdate.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-46/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-46"
+  },
+  {
+   "broj": "47",
+   "naslov": null,
+   "deo": null,
+   "glava": "XII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Savezi radio-amatera su u obavezi da svoje osnivačke, normativne i druge akte usklade sa odredbama ovog pravilnika, u roku od 90 dana od dana njegovog stupanja na snagu, i to tako da omoguće jednostavan i pristupačan način učlanjenja i delovanja svih zainteresovanih ovlašćenih korisnika radioamaterske službe, bez ograničenja i diskriminacije, posebno vodeći računa o međusobnoj usaglašenosti i koordinaciji.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-47/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-47"
+  },
+  {
+   "broj": "48",
+   "naslov": null,
+   "deo": null,
+   "glava": "XII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o načinu korišćenja amaterskih radio stanica („Službeni glasnik RS”, broj 52/11), osim odredbe člana 33. stav 2. koja ostaje na snazi do stupanja na snagu podzakonskog akta iz člana 29. stav 3. Zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-48/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-48"
+  },
+  {
+   "broj": "49",
+   "naslov": null,
+   "deo": null,
+   "glava": "XII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-49/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-49"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "49",
+   "tekst": [
+    "Broj 1-01-3400-14/23-24",
+    "U Beogradu, 29. avgusta 2024. godine",
+    "Predsednik Saveta,",
+    "Dragan Kovačević, s.r.",
+    "Prilozi",
+    "Prilog 1 – Obrazac zahteva za izdavanje radioamaterske licence (Obrazac ZRLA)",
+    "Prilog 2 – Obrazac radioamaterske licence",
+    "Prilog 3 – Obrazac SERT radioamaterske licence",
+    "Prilog 4 – Obrazac HAREC sertifikata"
+   ]
+  }
+ ]
+}

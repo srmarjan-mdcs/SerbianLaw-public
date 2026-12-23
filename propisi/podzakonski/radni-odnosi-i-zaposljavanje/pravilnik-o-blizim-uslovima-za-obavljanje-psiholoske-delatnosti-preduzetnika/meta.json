@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-blizim-uslovima-za-obavljanje-psiholoske-delatnosti-preduzetnika",
+  "naziv": "Pravilnik o bližim uslovima za obavljanje psihološke delatnosti preduzetnika",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za rad, boračka i socijalna pitanja, ministar prosvete i ministar za zdravlje",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-uslovima-za-obavljanje-psiholoske-delatnosti",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "8. Psihološka delatnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-08-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6346c43c-e9a5-4114-a2f8-8d2c9d06b0f4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6346c43c-e9a5-4114-a2f8-8d2c9d06b0f4?lawActId=279430",
+    "pis_guid": "6346c43c-e9a5-4114-a2f8-8d2c9d06b0f4",
+    "pis_id": 279430,
+    "verzija_guid": "FE7627E2-7C3A-439F-BF03-3F72815C8B37",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/1998/30/2",
+    "glasnici_u_pis": [
+      "30/1998"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "028e38e1ecf49c8eb7943de72aa45abc3079e9abddc35040382ce1802fadb641",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

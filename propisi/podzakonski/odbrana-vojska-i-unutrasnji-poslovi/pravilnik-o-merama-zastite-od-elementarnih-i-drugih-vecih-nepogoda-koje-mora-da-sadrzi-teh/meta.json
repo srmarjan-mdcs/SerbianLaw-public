@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-merama-zastite-od-elementarnih-i-drugih-vecih-nepogoda-koje-mora-da-sadrzi-teh",
+  "naziv": "Pravilnik o merama zaštite od elementarnih i drugih većih nepogoda koje mora da sadrži tehnička dokumentacija za izgradnju investicionih objekata",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 31. stav 1. Zakona o zaštiti od elementarnih i drgih većih nepogoda („Službeni glasnik SR Srbije“, broj 20/77), Republički sekretar za privredu, donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "12. Vanredne situacije (civilna zaštita, elementarne i druge nepogode)"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "34/1978",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1978-08-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "34/1978",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f82d2137-39f5-48c3-a2a0-0c5492925bc4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f82d2137-39f5-48c3-a2a0-0c5492925bc4?lawActId=426596",
+    "pis_guid": "f82d2137-39f5-48c3-a2a0-0c5492925bc4",
+    "pis_id": 426596,
+    "verzija_guid": "BA05963F-CA12-4107-A78F-BE47F4B6081B",
+    "eli": "/eli/rep/sgsrs/ministarstva/pravilnik/1978/34/1",
+    "glasnici_u_pis": [
+      "34/1978"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f6b60fd845d2cf630a054e268d082280682025024c1c7f416849cbb7107f6866",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

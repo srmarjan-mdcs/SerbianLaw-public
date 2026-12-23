@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-nacinu-placanja-saveznih-administrativnih-taksa-i-o-emitovanju-i-upotrebi-konz",
+  "naziv": "Pravilnik o načinu plaćanja saveznih administrativnih taksa i o emitovanju i upotrebi konzularnih taksa",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu čl. 32. i 34. Zakona o saveznim administrativnim taksama („Službeni list SFRJ“, br. 5/72), u sporazumu sa saveznim sekretarom za inostrane poslove, savezni sekretar za finansije propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "3. Takse i druge dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/1972",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1972-06-30"
+    },
+    {
+      "broj": "31/1985",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1985-06-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/1985",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/272a5140-4203-48ee-bd74-34b53760ba92",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/272a5140-4203-48ee-bd74-34b53760ba92?lawActId=427260",
+    "pis_guid": "272a5140-4203-48ee-bd74-34b53760ba92",
+    "pis_id": 427260,
+    "verzija_guid": "8B888E82-4FAF-4DB7-B5B6-C312185317D8",
+    "eli": "/eli/rep/slsfrj/ministarstva/pravilnik/1972/33/2",
+    "glasnici_u_pis": [
+      "33/1972",
+      "31/1985"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c82609499e87fd68df89a08b1c215df8e0920781322fd16f0682d83e4dc5a509",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

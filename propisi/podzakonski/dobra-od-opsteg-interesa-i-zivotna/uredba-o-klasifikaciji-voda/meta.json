@@ -1,0 +1,59 @@
+{
+  "id": "uredba-o-klasifikaciji-voda",
+  "naziv": "Uredba o klasifikaciji voda",
+  "vrsta": "uredba",
+  "donosilac": "Republičko izvršno veće",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vodama",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "2. Vode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/1968",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1968-02-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/1968",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/232532c9-24b9-4e54-8773-07c0f622c88e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/232532c9-24b9-4e54-8773-07c0f622c88e?lawActId=421786",
+    "pis_guid": "232532c9-24b9-4e54-8773-07c0f622c88e",
+    "pis_id": 421786,
+    "verzija_guid": "DC5524BF-ECA8-4448-A471-05C19B001449",
+    "eli": "/eli/rep/sgsrs/vlada/uredba/1968/5/2",
+    "glasnici_u_pis": [
+      "5/1968"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "715e9800e3c231b9cd0ff28c75c6dab2bd4a268c0e756061cd87fb1adf883b7e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

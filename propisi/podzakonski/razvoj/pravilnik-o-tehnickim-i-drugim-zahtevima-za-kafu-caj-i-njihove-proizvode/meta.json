@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-tehnickim-i-drugim-zahtevima-za-kafu-caj-i-njihove-proizvode",
+  "naziv": "Pravilnik o tehničkim i drugim zahtevima za kafu, čaj i njihove proizvode",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-tehnickim-zahtevima-za-proizvode-i-ocenjivanju-usaglasenosti",
+      "clanovi": [
+        "6"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "2. Tehnički zahtevi za proizvode i ocenjivanje usaglašenosti"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-08-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/51d63983-da15-4e10-aa43-dd4d59b9f06d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/51d63983-da15-4e10-aa43-dd4d59b9f06d?lawActId=419082",
+    "pis_guid": "51d63983-da15-4e10-aa43-dd4d59b9f06d",
+    "pis_id": 419082,
+    "verzija_guid": "5DFF1809-283E-4775-A558-F06EB2346D01",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2009/63/6",
+    "glasnici_u_pis": [
+      "63/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "04468c8e3aacc4deabe9eddbb2460d6187cb7b1d6b393520a122cdecbef7a1d5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 995 znakova"
+    }
+  ]
+}

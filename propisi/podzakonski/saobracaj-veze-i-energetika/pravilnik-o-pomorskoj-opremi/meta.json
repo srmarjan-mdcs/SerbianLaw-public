@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-pomorskoj-opremi",
+  "naziv": "Pravilnik o pomorskoj opremi",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-pomorskoj-plovidbi",
+      "clanovi": [
+        "17"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-tehnickim-zahtevima-za-proizvode-i-ocenjivanju-usaglasenosti",
+      "clanovi": [
+        "6"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "100/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "100/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9a036e37-004c-4f47-8c78-3cec061a54fc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9a036e37-004c-4f47-8c78-3cec061a54fc?lawActId=419232",
+    "pis_guid": "9a036e37-004c-4f47-8c78-3cec061a54fc",
+    "pis_id": 419232,
+    "verzija_guid": "047C057A-51C7-4F3B-9830-3F9F14A18088",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2016/100/1",
+    "glasnici_u_pis": [
+      "100/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1127eae6732e57b3a7140e38bfee5aa1cbf69d7facbe2fe703780337bfc00193",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

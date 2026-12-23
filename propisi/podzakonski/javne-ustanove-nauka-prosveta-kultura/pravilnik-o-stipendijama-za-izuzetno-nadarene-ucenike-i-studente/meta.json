@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-stipendijama-za-izuzetno-nadarene-ucenike-i-studente",
+  "naziv": "Pravilnik o stipendijama za izuzetno nadarene učenike i studente",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar prosvete, nauke i tehnološkog razvoja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-ucenickom-i-studentskom-standardu",
+      "clanovi": [
+        "11a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "8. Učenički i studentski standard"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-05-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4ed60ffc-0f17-4821-880f-9c81cb9335ae",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4ed60ffc-0f17-4821-880f-9c81cb9335ae?lawActId=428441",
+    "pis_guid": "4ed60ffc-0f17-4821-880f-9c81cb9335ae",
+    "pis_id": 428441,
+    "verzija_guid": "15ECC22F-6FA9-49BA-881D-918029F9775E",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/36/4",
+    "glasnici_u_pis": [
+      "36/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e479f59b4fb617ed8108cbf64f7541c6feceec3e6d9460c108c58dce4c1cd400",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

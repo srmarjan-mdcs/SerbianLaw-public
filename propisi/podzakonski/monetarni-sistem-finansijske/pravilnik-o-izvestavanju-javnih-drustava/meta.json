@@ -1,0 +1,62 @@
+{
+  "id": "pravilnik-o-izvestavanju-javnih-drustava",
+  "naziv": "Pravilnik o izveštavanju javnih društava",
+  "vrsta": "pravilnik",
+  "donosilac": "Komisija za hartije od vrednosti",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-trzistu-kapitala",
+      "clanovi": [
+        "71",
+        "74",
+        "75"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "77/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-07-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "77/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9d128fa7-f4bd-48e3-9320-0105bf39a17c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9d128fa7-f4bd-48e3-9320-0105bf39a17c?lawActId=434204",
+    "pis_guid": "9d128fa7-f4bd-48e3-9320-0105bf39a17c",
+    "pis_id": 434204,
+    "verzija_guid": "432ACC97-ABCA-4EE6-A2ED-8612C8F716B8",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2022/77/8",
+    "glasnici_u_pis": [
+      "77/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0bcdcd4d1c204b8d4410a2b50e2ecaf2c5942821c0cfd0b242d7f026168be0e5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

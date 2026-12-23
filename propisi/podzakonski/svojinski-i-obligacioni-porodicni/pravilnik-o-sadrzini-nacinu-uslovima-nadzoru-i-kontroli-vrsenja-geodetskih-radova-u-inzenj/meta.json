@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-sadrzini-nacinu-uslovima-nadzoru-i-kontroli-vrsenja-geodetskih-radova-u-inzenj",
+  "naziv": "Pravilnik o sadržini, načinu, uslovima, nadzoru i kontroli vršenja geodetskih radova u inženjersko-tehničkim oblastima",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar urbanizma i građevina",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "122"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "1. Premer i katastar"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "59/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-09-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "59/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e79f6502-f7ad-443d-accd-2b9cf486b6bd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e79f6502-f7ad-443d-accd-2b9cf486b6bd?lawActId=421290",
+    "pis_guid": "e79f6502-f7ad-443d-accd-2b9cf486b6bd",
+    "pis_id": 421290,
+    "verzija_guid": "02EFCF1D-9C1C-4E5F-AC85-36F41E520AC0",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2002/59/2",
+    "glasnici_u_pis": [
+      "59/2002"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "faaec344b102121af4c601f8651a9b9aff6400deed1bc53dbc869ab91f238dd1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

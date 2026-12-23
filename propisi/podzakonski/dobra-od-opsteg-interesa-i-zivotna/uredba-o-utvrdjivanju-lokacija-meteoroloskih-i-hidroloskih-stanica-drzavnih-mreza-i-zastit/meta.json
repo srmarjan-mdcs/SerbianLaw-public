@@ -1,0 +1,68 @@
+{
+  "id": "uredba-o-utvrdjivanju-lokacija-meteoroloskih-i-hidroloskih-stanica-drzavnih-mreza-i-zastit",
+  "naziv": "Uredba o utvrđivanju lokacija meteoroloških i hidroloških stanica državnih mreža i zaštitnih zona u okolini tih stanica, kao i vrste ograničenja koja se mogu uvesti u zaštitnim zonama",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-meteoroloskoj-i-hidroloskoj-delatnosti",
+      "clanovi": [
+        "21"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "16. Hidrometeorološki poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "34/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-04-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "34/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ae2ba5b1-3d0e-48f1-bf5c-479af254039a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ae2ba5b1-3d0e-48f1-bf5c-479af254039a?lawActId=246717",
+    "pis_guid": "ae2ba5b1-3d0e-48f1-bf5c-479af254039a",
+    "pis_id": 246717,
+    "verzija_guid": "F2C44B96-36B4-42BC-98DB-961D789000FA",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2013/34/2",
+    "glasnici_u_pis": [
+      "34/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1682ff8f0a013cb550181f49cbd6feda5c40b00814a270c75f49822822af6e80",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

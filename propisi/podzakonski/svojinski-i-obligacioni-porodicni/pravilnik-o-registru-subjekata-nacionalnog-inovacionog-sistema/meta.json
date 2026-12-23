@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-registru-subjekata-nacionalnog-inovacionog-sistema",
+  "naziv": "Pravilnik o Registru subjekata nacionalnog inovacionog sistema",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Fonda za inovacionu delatnost, uz prethodnu saglasnost Ministarstva nauke, tehnološkog razvoja i inovacija broj 110-00-41/2023-04 od 20. oktobra 2023. godine",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-inovacionoj-delatnosti",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "7. Industrijska svojina i tehnička unapređenja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "93/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/374a6bba-5632-48f6-af0e-ddada39b02c8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/374a6bba-5632-48f6-af0e-ddada39b02c8?lawActId=436289",
+    "pis_guid": "374a6bba-5632-48f6-af0e-ddada39b02c8",
+    "pis_id": 436289,
+    "verzija_guid": "3AD9903C-A5C2-4E1E-9A2F-295D7A138DB0",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2023/93/2",
+    "glasnici_u_pis": [
+      "93/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "45d335b122b19275f52ed5b6c51bc3d8b0b83bd52af340e1ce443b47e2aced5a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

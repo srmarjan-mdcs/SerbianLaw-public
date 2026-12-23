@@ -1,0 +1,117 @@
+{
+  "id": "pravilnik-o-merilima",
+  "naziv": "Pravilnik o merilima",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-metrologiji",
+      "clanovi": [
+        "20",
+        "21"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "3. Metrologija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-01-12"
+    },
+    {
+      "broj": "86/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-11"
+    },
+    {
+      "broj": "87/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-13"
+    },
+    {
+      "broj": "90/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-24"
+    },
+    {
+      "broj": "93/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-27"
+    },
+    {
+      "broj": "4/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-01-19"
+    },
+    {
+      "broj": "14/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-02-23"
+    },
+    {
+      "broj": "104/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-12-25"
+    },
+    {
+      "broj": "105/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-12-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "105/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a7f13b4e-94be-40eb-bfc7-7978094eda58",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a7f13b4e-94be-40eb-bfc7-7978094eda58?lawActId=438060",
+    "pis_guid": "a7f13b4e-94be-40eb-bfc7-7978094eda58",
+    "pis_id": 438060,
+    "verzija_guid": "8c37289a-13ff-47bc-9a05-5d9fcc875dcb",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2018/3/1",
+    "glasnici_u_pis": [
+      "3/2018",
+      "86/2023",
+      "87/2023",
+      "90/2023",
+      "93/2023",
+      "4/2024",
+      "14/2024",
+      "104/2024",
+      "105/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9723b50b5912ad2f465760091d57114e925c86e0fb88098db76e6c750a768a48",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

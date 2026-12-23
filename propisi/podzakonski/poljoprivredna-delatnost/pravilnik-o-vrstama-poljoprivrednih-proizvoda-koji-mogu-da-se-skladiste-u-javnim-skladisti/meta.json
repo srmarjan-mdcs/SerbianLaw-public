@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-vrstama-poljoprivrednih-proizvoda-koji-mogu-da-se-skladiste-u-javnim-skladisti",
+  "naziv": "Pravilnik o vrstama poljoprivrednih proizvoda koji mogu da se skladište u javnim skladištima",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-skladistima-za-poljoprivredne-proizvode",
+      "clanovi": [
+        "3"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "7. Poljoprivreda i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-07-10"
+    },
+    {
+      "broj": "44/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5aebfb7e-399e-49c4-856b-fa4dbfdabf4c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5aebfb7e-399e-49c4-856b-fa4dbfdabf4c?lawActId=425646",
+    "pis_guid": "5aebfb7e-399e-49c4-856b-fa4dbfdabf4c",
+    "pis_id": 425646,
+    "verzija_guid": "BB0D91BA-DC78-41ED-B4C0-F4A23AEEDA05",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2009/50/5",
+    "glasnici_u_pis": [
+      "50/2009",
+      "44/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5c38780502f49a50f12c45c6030c4325e9b2d8852ac6b6062a7fed32031125d9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[44/2011].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 50/2009; registar: 50/2009, 44/2011"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-obrascu-i-nacinu-izdavanja-ovlascenja-za-obavljanje-pojedinih-strucnih-poslova",
+  "naziv": "Pravilnik o obrascu i načinu izdavanja ovlašćenja za obavljanje pojedinih stručnih poslova veterinarske inspekcije",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti-zivotinja",
+      "clanovi": [
+        "65"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "2. Zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "38/1994",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1994-06-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "38/1994",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a4a48f9b-33ef-4a16-9cde-652d7c6140a2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a4a48f9b-33ef-4a16-9cde-652d7c6140a2?lawActId=425784",
+    "pis_guid": "a4a48f9b-33ef-4a16-9cde-652d7c6140a2",
+    "pis_id": 425784,
+    "verzija_guid": "3C794ED8-4FB4-4AB9-92CC-7903DB5BBD1A",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/1994/38/1",
+    "glasnici_u_pis": [
+      "38/1994"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cffb74fb497798739e128c6539ee75b774086985590c071aa488ec3b8d765c38",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

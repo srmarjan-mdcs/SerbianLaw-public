@@ -1,0 +1,59 @@
+{
+  "id": "uredba-o-osnovnim-elementima-sistema-veza-za-potrebe-rukovodjenja-u-drustveno-politickim-z",
+  "naziv": "Uredba o osnovnim elementima sistema veza za potrebe rukovođenja u društveno-političkim zajednicama u ratu",
+  "vrsta": "uredba",
+  "donosilac": "Savezno izvršno veće",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 77. tačka 13. Zakona o opštenarodnoj odbrani („Službeni list SFRJ“, br. 21/82)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/1984",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1984-01-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/1984",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b2380c54-f159-42e7-989b-4d7e54239a5a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b2380c54-f159-42e7-989b-4d7e54239a5a?lawActId=401851",
+    "pis_guid": "b2380c54-f159-42e7-989b-4d7e54239a5a",
+    "pis_id": 401851,
+    "verzija_guid": "1AB6F59A-9290-489E-887E-7B10FD46BC96",
+    "eli": "/eli/rep/slsfrj/vlada/uredba/1984/4/1",
+    "glasnici_u_pis": [
+      "4/1984"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "82c5f043e19904d646fa9a2f0463396d62d37649d98182834c06502718a0c6d2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

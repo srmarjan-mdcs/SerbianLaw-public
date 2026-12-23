@@ -1,0 +1,645 @@
+{
+ "akt": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume",
+ "verzija": "86/2018",
+ "uvod": [
+  "Na osnovu člana 61. stav 3. Zakona o elektronskom dokumentu, elektronskoj identifikaciji i uslugama od poverenja u elektronskom poslovanju („Službeni glasnik RS”, broj 94/17) i člana 42. stav 1. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 7/14 – US, 44/14 i 30/18 – dr. zakon),",
+  "Vlada donosi",
+  "UREDBU",
+  "o uslovima za pripremu dokumenta za pouzdano elektronsko čuvanje i formatima dokumenta koji su pogodni za dugotrajno čuvanje",
+  "\"Službeni glasnik RS\", broj 86 od 9. novembra 2018."
+ ],
+ "sluzbeni_glasnik": [
+  "86/2018"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet uredbe",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovom uredbom uređuju se uslovi za pripremu dokumenta za pouzdano elektronsko čuvanje i formatima dokumenta koji su pogodni za dugotrajno čuvanje.",
+     "tacke": [],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-1/st-1"
+    }
+   ],
+   "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Interna pravila",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pravno ili fizičko lice koje obavlja pripremu dokumenta za pouzdano elektronsko čuvanje (u daljem tekstu: rukovalac pripreme) dužno je da donese interna pravila za pripremu dokumenta za pouzdano elektronsko čuvanje (u daljem tekstu: interna pravila), po kojima će postupati u pripremi dokumenta za pouzdano elektronsko čuvanje, a kojima se obezbeđuje da priprema dokumenta za pouzdano elektronsko čuvanje ispunjava uslove iz Zakona o elektronskom dokumentu, elektronskoj identifikaciji i uslugama od poverenja u elektronskom poslovanju (u daljem tekstu: Zakon), kao i uslove iz ove uredbe.",
+     "tacke": [],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-2/st-1"
+    },
+    {
+     "tekst": "Interna pravila, između ostalog, uređuju:",
+     "tacke": [
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-2/st-2/t-1",
+       "tekst": "1) organizaciju obavljanja pripreme dokumenta za pouzdano elektronsko čuvanje, uključujući definisanje poslova, ovlašćenja i odgovornosti lica zaduženih za pripremu dokumenta za pouzdano elektronsko čuvanje kod rukovaoca pripreme;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-2/st-2/t-2",
+       "tekst": "2) postupke koji se primenjuju prilikom obavljanja pripreme dokumenta za pouzdano elektronsko čuvanje, uključujući postupke za:",
+       "podtacke": [
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-2/st-2/t-2/pt-1",
+         "tekst": "(1) preuzimanje dokumenta,"
+        },
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-2/st-2/t-2/pt-2",
+         "tekst": "(2) identifikaciju delova izvornog dokumenta,"
+        },
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-2/st-2/t-2/pt-3",
+         "tekst": "(3) identifikaciju dodatnih podataka koji opisuju dokument ili su izvedeni iz dokumenta (u daljem tekstu: metapodaci),"
+        },
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-2/st-2/t-2/pt-4",
+         "tekst": "(4) kontrolu tačnosti i kvaliteta digitalizacije odnosno konverzije dokumenta,"
+        },
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-2/st-2/t-2/pt-5",
+         "tekst": "(5) utvrđivanje vernosti digitalizovanog odnosno konvertovanog dokumenta izvornom dokumentu i tačnosti metapodataka;"
+        }
+       ]
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-2/st-2/t-3",
+       "tekst": "3) tehničko-tehnološke zahteve;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-2/st-2/t-4",
+       "tekst": "4) mere zaštite u okviru informacione bezbednosti;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-2/st-2/t-5",
+       "tekst": "5) vršenje nadzora nad primenom internih pravila;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-2/st-2/t-6",
+       "tekst": "6) izmene internih pravila od strane rukovaoca pripreme."
+      }
+     ],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-2/st-2"
+    },
+    {
+     "tekst": "Ukoliko su pojedina pitanja iz stava 2. ovog člana uređena drugim aktima rukovaoca pripreme, interna pravila treba da sadrže upućujuće odredbe na ta akta.",
+     "tacke": [],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-2/st-3"
+    }
+   ],
+   "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Praćenje primene internih pravila i izmene internih pravila",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Rukovalac pripreme obezbeđuje sprovođenje praćenje primene internih pravila radi otklanjanja uočenih nepravilnosti i unapređenja pouzdanosti, bezbednosti i efikasnosti u pripremi dokumenta za pouzdano elektronsko čuvanje.",
+     "tacke": [],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-3/st-1"
+    },
+    {
+     "tekst": "Ukoliko rukovalac pripreme u postupku praćenja uoči nepravilnosti ili mogućnosti za unapređenje pouzdanosti, bezbednosti i efikasnosti postupka, preduzima mere za otklanjanje nepravilnosti i po potrebi vrši izmene i dopune internih pravila.",
+     "tacke": [],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-3/st-2"
+    },
+    {
+     "tekst": "Internim pravilima se uređuje način i dinamika sprovođenja praćenja iz stava 1. ovog člana, s tim da je rukovalac pripreme dužan da najmanje jednom godišnje izradi izveštaj o sprovođenju internih pravila.",
+     "tacke": [],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-3/st-3"
+    },
+    {
+     "tekst": "Rukovalac pripreme je dužan da se informiše o izmenama regulative, tehnološkom progresu i objavljenim stručnim nalazima po pitanju karakteristika tehnologija koje primenjuje, kako bi blagovremeno prilagodio način rada, primenjene postupke i tehnološka rešenja u pripremi dokumenta za pouzdano elektronsko čuvanje, uključujući i donošenje potrebnih izmena i dopuna internih pravila.",
+     "tacke": [],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-3/st-4"
+    }
+   ],
+   "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Mere zaštite informacionog sistema rukovaoca pripreme",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sve tehničko-tehnološke komponente koje rukovalac pripreme koristi u toku pripreme dokumenta za elektronsko čuvanje deo su informacionog sistema rukovaoca pripreme na koji se primenjuju mere koje obezbeđuju visok nivo zaštite dokumenta koji se pripremaju, koji su rezultat pripreme i pripadajućih podataka od gubitaka, narušavanja integriteta, neovlašćenog pristupanja, menjanja i dopunjavanja.",
+     "tacke": [],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-4/st-1"
+    },
+    {
+     "tekst": "Mere iz stava 1. ovog člana određuju se internim pravilima, a saglasno standardu ISO/IEC 27001 „Information security managementˮ.",
+     "tacke": [],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-4/st-2"
+    }
+   ],
+   "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Utvrđivanje oblika i načina kreiranja izvornog dokumenta",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Rukovalac pripreme dužan je da utvrdi oblik i način na koji je kreiran dokument koji se priprema za pouzdano čuvanje, a što može da bude dokument koji je izvorno nastao u:",
+     "tacke": [
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-5/st-1/t-1",
+       "tekst": "1) obliku koji nije elektronski;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-5/st-1/t-2",
+       "tekst": "2) elektronskom obliku koji nije pogodan za čuvanje;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-5/st-1/t-3",
+       "tekst": "3) elektronskom obliku koji je pogodan za čuvanje."
+      }
+     ],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-5/st-1"
+    },
+    {
+     "tekst": "Prilikom pripreme dokumenta za pouzdano elektronsko čuvanje potrebno je identifikovati sve delove izvornog dokumenta bez obzira na format, način na koji je dokument kreiran i ostala tehnička svojstva dokumenta.",
+     "tacke": [],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-5/st-2"
+    }
+   ],
+   "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Priprema dokumenta koji je izvorno nastao u obliku koji nije elektronski",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju dokumenta koji je izvorno nastao u obliku koji nije elektronski, rukovalac pripreme vrši digitalizaciju dokumenta u elektronski oblik pogodan za čuvanje.",
+     "tacke": [],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-6/st-1"
+    },
+    {
+     "tekst": "Prilikom pripreme dokumenta iz stava 1. ovog člana za pouzdano elektronsko čuvanje, rukovalac pripreme u obavezi je da:",
+     "tacke": [
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-6/st-2/t-1",
+       "tekst": "1) obezbedi da svi bitni elementi sadržaja izvornog dokumenta budu verno preneti u dokument pripremljen za elektronsko čuvanje, uzimajući u obzir prirodu i svrhu dokumenta, tj. očuvan je integritet sadržaja dokumenta;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-6/st-2/t-2",
+       "tekst": "2) obezbedi da je očuvana upotrebljivost sadržaja izvornog dokumenta;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-6/st-2/t-3",
+       "tekst": "3) obezbedi da su uključeni svi elementi sadržaja izvornog dokumenta koji su od značaja za autentičnost;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-6/st-2/t-4",
+       "tekst": "4) obezbedi da spoljašnja forma dokumenta pripremljenog za elektronsko čuvanje bude istovetna izgledu izvornog dokumenta;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-6/st-2/t-5",
+       "tekst": "5) digitalizovanom dokumentu pridruži metapodatke, koji između ostalog obuhvataju:",
+       "podtacke": [
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-6/st-2/t-5/pt-1",
+         "tekst": "(1) dodatne podatke od značaja za utvrđivanje autentičnosti dokumenta,"
+        },
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-6/st-2/t-5/pt-2",
+         "tekst": "(2) datum nastanka dokumenta, ukoliko je poznat,"
+        },
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-6/st-2/t-5/pt-3",
+         "tekst": "(3) podatke o poreklu dokumenta,"
+        },
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-6/st-2/t-5/pt-4",
+         "tekst": "(4) datum digitalizacije dokumenta,"
+        },
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-6/st-2/t-5/pt-5",
+         "tekst": "(5) podatke o licu pod čijom kontrolom je vršena digitalizacija, uključujući kontrolu vernosti digitalizovanog dokumenta izvornom,"
+        },
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-6/st-2/t-5/pt-6",
+         "tekst": "(6) podatke koji upućuju na primenjenu proceduru pripreme, u skladu sa internim pravilima rukovaoca pripreme,"
+        },
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-6/st-2/t-5/pt-7",
+         "tekst": "(7) podatke o formatu u kome se dokument čuva,"
+        },
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-6/st-2/t-5/pt-8",
+         "tekst": "(8) tehničke podatke o sredstvima kojima je vršena digitalizacija dokumenta,"
+        },
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-6/st-2/t-5/pt-9",
+         "tekst": "(9) informacije o oštećenjima sadržaja i forme dokumenta;"
+        }
+       ]
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-6/st-2/t-6",
+       "tekst": "6) izvrši kontrolu tačnosti i kvaliteta digitalizacije dokumenta na način da ne zavisi samo od pažnje jedne osobe ili samo od pouzdanosti jedne komponente tehničkog rešenja;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-6/st-2/t-7",
+       "tekst": "7) da obezbedi da se dopune sadržaja, unete zabeležbe i podaci o preduzetim radnjama čuvaju odvojeno od izvornog dokumenta;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-6/st-2/t-8",
+       "tekst": "8) da informacioni sistem koji podržava proces pripreme dokumenta za elektronsko čuvanje formira u elektronskom obliku dnevnik svih događaja vezanih za preduzete radnje prilikom pripreme dokumenta za elektronsko čuvanje uz obavezu čuvanja dnevnika tokom celog perioda čuvanja dokumenta."
+      }
+     ],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-6/st-2"
+    }
+   ],
+   "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Priprema dokumenta koji je izvorno nastao u elektronskom obliku koji nije pogodan za čuvanje",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju dokumenta koji je izvorno nastao u obliku koji nije pogodan za čuvanje, rukovalac pripreme vrši konverziju dokumenta u elektronski oblik pogodan za čuvanje.",
+     "tacke": [],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-7/st-1"
+    },
+    {
+     "tekst": "Prilikom pripreme dokumenta iz stava 1. ovog člana za pouzdano elektronsko čuvanje rukovalac pripreme u obavezi je da:",
+     "tacke": [
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-7/st-2/t-1",
+       "tekst": "1) obezbedi da svi bitni elementi sadržaja izvornog dokumenta budu verno preneti u dokument pripremljen za elektronsko čuvanje, uzimajući u obzir prirodu i svrhu dokumenta, odnosno da obezbedi da bude očuvan integritet sadržaja dokumenta;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-7/st-2/t-2",
+       "tekst": "2) obezbedi da je očuvana upotrebljivost sadržaja izvornog dokumenta;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-7/st-2/t-3",
+       "tekst": "3) obezbedi da su uključeni svi elementi sadržaja izvornog dokumenta koji su od značaja za autentičnost;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-7/st-2/t-4",
+       "tekst": "4) obezbedi da spoljašnja forma dokumenta pripremljenog za elektronsko čuvanje bude istovetna izgledu izvornog dokumenta;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-7/st-2/t-5",
+       "tekst": "5) konvertovanom dokumentu pridruži metapodatke, koji između ostalog obuhvataju:",
+       "podtacke": [
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-7/st-2/t-5/pt-1",
+         "tekst": "(1) podatke o formatu elektronskog dokumenta odnosno delova elektronskog dokumenta (izvornog i konvertovanog),"
+        },
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-7/st-2/t-5/pt-2",
+         "tekst": "(2) dodatne podatke od značaja za utvrđivanje autentičnosti,"
+        },
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-7/st-2/t-5/pt-3",
+         "tekst": "(3) datum nastanka dokumenta, ukoliko je poznat,"
+        },
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-7/st-2/t-5/pt-4",
+         "tekst": "(4) podatke o poreklu dokumenta,"
+        },
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-7/st-2/t-5/pt-5",
+         "tekst": "(5) datum konverzije dokumenta,"
+        },
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-7/st-2/t-5/pt-6",
+         "tekst": "(6) podatke o licu pod čijom kontrolom je vršena konverzija dokumenta, uključujući kontrolu vernosti konvertovanog dokumenta izvornom,"
+        },
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-7/st-2/t-5/pt-7",
+         "tekst": "(7) podatke koji upućuju na primenjenu proceduru pripreme, u skladu sa internim pravilima rukovaoca pripreme,"
+        },
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-7/st-2/t-5/pt-8",
+         "tekst": "(8) tehničke podatke o sredstvima kojima je vršena konverzija;"
+        }
+       ]
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-7/st-2/t-6",
+       "tekst": "6) izvrši kontrolu tačnosti i kvaliteta konverzije dokumenta na način da ne zavisi samo od pažnje jedne osobe ili samo od pouzdanosti jedne komponente tehničkog rešenja;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-7/st-2/t-7",
+       "tekst": "7) da obezbedi da se dopune sadržaja, unete zabeležbe i podaci o preduzetim radnjama čuvaju odvojeno od izvornih dokumenata;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-7/st-2/t-8",
+       "tekst": "8) da informacioni sistem koji podržava proces pripreme dokumenta za elektronsko čuvanje formira u elektronskom obliku dnevnik svih događaja vezanih za preduzete radnje prilikom pripreme dokumenta za elektronsko čuvanje uz obavezu čuvanja dnevnika tokom celog perioda čuvanja dokumenta."
+      }
+     ],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-7/st-2"
+    }
+   ],
+   "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Priprema dokumenta koji je izvorno nastao u elektronskom obliku koji je pogodan za čuvanje",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prilikom pripreme dokumenta koji je izvorno nastao u elektronskom obliku koji je pogodan za čuvanje rukovalac pripreme u obavezi je da:",
+     "tacke": [
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-8/st-1/t-1",
+       "tekst": "1) vrši proveru integriteta dokumenta i obezbedi očuvanost integriteta dokumenta tokom pripreme za elektronsko čuvanje bez primene konverzije;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-8/st-1/t-2",
+       "tekst": "2) elektronskom dokumentu pridruži metapodatke, koji između ostalog obuhvataju:",
+       "podtacke": [
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-8/st-1/t-2/pt-1",
+         "tekst": "(1) podatke o formatu elektronskog dokumenta odnosno delova elektronskog dokumenta,"
+        },
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-8/st-1/t-2/pt-2",
+         "tekst": "(2) dodatne podatke od značaja za utvrđivanje autentičnosti,"
+        },
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-8/st-1/t-2/pt-3",
+         "tekst": "(3) datum nastanka dokumenta, ukoliko je poznat,"
+        },
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-8/st-1/t-2/pt-4",
+         "tekst": "(4) podatke o poreklu dokumenta,"
+        },
+        {
+         "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-8/st-1/t-2/pt-5",
+         "tekst": "(5) podatke koji upućuju na primenjenu proceduru pripreme, u skladu sa internim pravilima rukovaoca pripreme;"
+        }
+       ]
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-8/st-1/t-3",
+       "tekst": "3) da obezbedi da se dopune sadržaja, unete zabeležbe i podaci o preduzetim radnjama čuvaju odvojeno od izvornog dokumenta;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-8/st-1/t-4",
+       "tekst": "4) da informacioni sistem koji podržava proces pripreme dokumenta za elektronsko čuvanje formira u elektronskom obliku dnevnik svih događaja vezanih za preduzete radnje prilikom pripreme dokumenta za elektronsko čuvanje uz obavezu čuvanja dnevnika tokom celog perioda čuvanja dokumenta."
+      }
+     ],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-8/st-1"
+    }
+   ],
+   "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Pouzdana priprema za elektronsko čuvanje u okviru usluge kvalifikovanog elektronskog čuvanja dokumenta",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kada se pouzdana priprema za elektronsko čuvanje vrši u okviru usluge kvalifikovanog elektronskog čuvanja dokumenta, tada dokument pripremljen za elektronsko čuvanje mora biti u formatu koji je pogodan za dugotrajno elektronsko čuvanje u skladu sa ovom uredbom.",
+     "tacke": [],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-9/st-1"
+    }
+   ],
+   "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Potvrda vernosti izvornom dokumentu i tačnosti metapodataka",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Rukovalac pripreme vrši potvrdu vernosti i tačnosti metapodataka dokumenata iz člana 5. stav 1. tač. 1)–3) ove uredbe kvalifikovanim elektronskim potpisom lica pod čijom kontrolom je vršena priprema za pouzdano elektronsko čuvanje ili kvalifikovanim elektronskim pečatom rukovaoca pripreme, pri čemu podaci koji se potpisuju odnosno pečatiraju obuhvataju kao celinu iskaz o potvrdi vernosti i tačnosti metapodataka, sve delove dokumenta i pridružene metapodatke, a potpisu odnosno pečatu se pridružuje kvalifikovani elektronski vremenski žig.",
+     "tacke": [],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-10/st-1"
+    },
+    {
+     "tekst": "Ukoliko se potvrda vernosti izvornom dokumentu iz stava 1. ovog člana vrši elektronskim pečatom, tada postupci i mere predviđeni internim pravilima zajedno sa tehničkim rešenjem koje se primenjuje moraju da budu takvi da se elektronsko pečatiranje može izvršiti jedino voljom lica pod čijom je kontrolom vršena priprema dokumenta za pouzdano elektronsko čuvanje.",
+     "tacke": [],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-10/st-2"
+    },
+    {
+     "tekst": "Kvalifikovani elektronski potpis odnosno kvalifikovani elektronski pečat iz stava 1. ovog člana moraju biti formirani u skladu sa jednim od sledećih standarda:",
+     "tacke": [
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-10/st-3/t-1",
+       "tekst": "1) ETSI EN 319 132 „Electronic Signatures and Infrastructures (ESI); XAdES digital signaturesˮ na nivou XAdES-B-LTA ili XAdES-E-A ili"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-10/st-3/t-2",
+       "tekst": "2) ETSI EN 319 122 „Electronic Signatures and Infrastructures (ESI); CAdES digital signaturesˮ na nivou CAdES-B-LTA ili CAdES-E-A ili"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-10/st-3/t-3",
+       "tekst": "3) ETSI EN 319 142 „Electronic Signatures and Infrastructures (ESI); CAdES digital signaturesˮ na nivou PAdES-B-LTA ili PAdES-E-LTV."
+      }
+     ],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-10/st-3"
+    }
+   ],
+   "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Način pridruživanja metapodataka dokumentu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Rukovalac pripreme dužan je da internim pravilima bliže odredi koji metapodaci iz čl. 6–9. ove uredbe i na koji način se pridružuju dokumentima iz člana 5. stav 1. tač. 1)–3). ove uredbe, formu iskaza o potvrdi vernosti i tačnosti metapodataka iz člana 10. stav 1. ove uredbe, kao i način na koji iskaz o potvrdi vernosti i tačnosti metapodataka, svi digitalizovani delovi dokumenta i pridruženi metapodaci tehnički formiraju podatke koji se potpisuju ili pečatiraju kvalifikovanim elektronskim potpisom, odnosno kvalifikovanim elektronskim pečatom.",
+     "tacke": [],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-11/st-1"
+    }
+   ],
+   "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Evidencija o preduzetim radnjama u postupku pripreme za pouzdano elektronsko čuvanje",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Rukovalac pripreme u obavezi je da vodi evidenciju o preduzetim radnjama u postupku pripreme za pouzdano elektronsko čuvanje što uključuje:",
+     "tacke": [
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-12/st-1/t-1",
+       "tekst": "1) podatke o licu pod čijom kontrolom je pripremljen dokument za elektronsko čuvanje, uključujući eventualnu kontrolu vernosti digitalizovanog konvertovanog dokumenta izvornom, kao i drugim licima koja su preduzimali radnje u postupku pripreme dokumenta za pouzdano elektronsko čuvanje, pri čemu rukovalac pripreme ostaje u obavezi da obezbedi uslove za zakonitu obradu podataka o ličnosti;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-12/st-1/t-2",
+       "tekst": "2) datum, vreme i mesto preduzete radnje;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-12/st-1/t-3",
+       "tekst": "3) podatke o dokumentu na koji se radnja odnosila;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-12/st-1/t-4",
+       "tekst": "4) vrstu radnje."
+      }
+     ],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-12/st-1"
+    }
+   ],
+   "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Formati dokumenta pogodni za dugotrajno čuvanje",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Format dokumenta pogodan za dugotrajno čuvanje dokumenata koji sadrži tekst i slike je:",
+     "tacke": [
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-13/st-1/t-1",
+       "tekst": "1) PDF/A u skladu sa standardom ISO 19005 „Electronic document file format for long-term preservationˮ;"
+      }
+     ],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-13/st-1"
+    },
+    {
+     "tekst": "Format dokumenta pogodan za dugotrajno elektronsko čuvanje čistog teksta je:",
+     "tacke": [
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-13/st-2/t-1",
+       "tekst": "1) UTF-8 u skladu sa standardom ISO 10646 „Information technology – Universal Coded Character Set (UCS)ˮ."
+      }
+     ],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-13/st-2"
+    },
+    {
+     "tekst": "Formati dokumenta pogodni za dugotrajno čuvanje za dokumente koji predstavljaju sliku su:",
+     "tacke": [
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-13/st-3/t-1",
+       "tekst": "1) TIFF u skladu sa standardom ISO 12639:2004 „Prepress digital data exchange – Tag image file format for image technology (TIFF/IT)ˮ;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-13/st-3/t-2",
+       "tekst": "2) JPEG u skladu sa standardom ISO 10918-1:1994 „Digital compression and coding of continuous-tone still images: Requirements and guidelinesˮ;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-13/st-3/t-3",
+       "tekst": "3) PNG u skladu sa standardom ISO 15948:2004 „Information technology – Computer graphics and image processing – Portable Network Graphics (PNG): Functional specificationˮ;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-13/st-3/t-4",
+       "tekst": "4) JPEG2000 u skladu sa standardom ISO/IEC 15444-1 „Information technology – JPEG 2000 image coding system: Core coding systemˮ;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-13/st-3/t-5",
+       "tekst": "5) SVG u skladu sa standardom W3C „Scalable Vector Graphics (SVG) 1.1 (Second Edition)ˮ."
+      }
+     ],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-13/st-3"
+    },
+    {
+     "tekst": "Format dokumenta pogodan za dugotrajno čuvanje geodetske, građevinske i druge projektne dokumentacije koja sadrži tehničke nacrte je:",
+     "tacke": [
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-13/st-4/t-1",
+       "tekst": "1) PDF/E u skladu sa standardom ISO 24517-1 „Document Management – Engineering document format using PDF”."
+      }
+     ],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-13/st-4"
+    },
+    {
+     "tekst": "Binarni format dokumenta koji predstavlja sekvencu binarnih okteta može biti pogodan za dugotrajno čuvanje ukoliko:",
+     "tacke": [
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-13/st-5/t-1",
+       "tekst": "1) dokument u binarnom formatu nije rezultat digitalizacije ili konverzije koja je vršena u toku pripreme dokumenta za elektronsko čuvanje;"
+      },
+      {
+       "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-13/st-5/t-2",
+       "tekst": "2) pod dokumentom sa istovetnim sadržajem se smatra samo dokument sa istovetnim binarnim sadržajem, tj. koji predstavlja istovetnu sekvencu binarnih okteta."
+      }
+     ],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-13/st-5"
+    },
+    {
+     "tekst": "Ministarstvo unutrašnjih poslova, pored formata iz ovog člana, može da u postupcima koje sprovodi koristi i druge formate dokumenata pogodne za dugotrajno čuvanje dokumenata koji sadrže tekst i sliku.",
+     "tacke": [],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-13/st-6"
+    }
+   ],
+   "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ova uredba stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-14/st-1"
+    }
+   ],
+   "id": "uredba-o-uslovima-za-pripremu-dokumenta-za-pouzdano-elektronsko-cuvanje-i-formatima-dokume/cl-14"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "14",
+   "tekst": [
+    "05 broj 110-10492/2018",
+    "U Beogradu, 8. novembra 2018. godine",
+    "Vlada",
+    "Predsednik,",
+    "Ana Brnabić, s.r."
+   ]
+  }
+ ]
+}

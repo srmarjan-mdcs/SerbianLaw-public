@@ -1,0 +1,62 @@
+{
+  "id": "pravilnik-o-upucivanju-osudjenih-prekrsajno-kaznjenih-i-pritvorenih-lica-u-zavode-za-izvrs",
+  "naziv": "Pravilnik o upućivanju osuđenih, prekršajno kažnjenih i pritvorenih lica u zavode za izvršenje krivičnih sankcija",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar pravde",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-izvrsenju-krivicnih-sankcija",
+      "clanovi": [
+        "49",
+        "217",
+        "237"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "9. Izvršenje krivičnih sankcija i alternativnih sankcija i mera"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "33/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a0d94d4e-723d-4ce1-8897-50e63a11fd26",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a0d94d4e-723d-4ce1-8897-50e63a11fd26?lawActId=439955",
+    "pis_guid": "a0d94d4e-723d-4ce1-8897-50e63a11fd26",
+    "pis_id": 439955,
+    "verzija_guid": "586bcccd-20bc-43cb-b91b-7a4e23d6bd5e",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2026/33/2",
+    "glasnici_u_pis": [
+      "33/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "62801ce9585ea45b773ce900c4738ce918c3d214bfd2a05d75a17208501d095b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

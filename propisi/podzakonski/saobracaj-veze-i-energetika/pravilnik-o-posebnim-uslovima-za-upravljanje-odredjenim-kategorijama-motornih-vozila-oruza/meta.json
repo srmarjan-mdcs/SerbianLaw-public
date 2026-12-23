@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-posebnim-uslovima-za-upravljanje-odredjenim-kategorijama-motornih-vozila-oruza",
+  "naziv": "Pravilnik o posebnim uslovima za upravljanje određenim kategorijama motornih vozila oružanih snaga Socijalističke Federativne Republike Jugoslavije",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osnovama-bezbednosti-saobracaja-na-putevima",
+      "clanovi": [
+        "157"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/1981",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1981-08-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "46/1981",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8f9b643e-333f-41a5-9f88-ec1b5dba88a0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8f9b643e-333f-41a5-9f88-ec1b5dba88a0?lawActId=421970",
+    "pis_guid": "8f9b643e-333f-41a5-9f88-ec1b5dba88a0",
+    "pis_id": 421970,
+    "verzija_guid": "906AC5CB-146A-47AC-AF18-F6485D4CF051",
+    "eli": "/eli/rep/slsfrj/ministarstva/pravilnik/1981/46/1",
+    "glasnici_u_pis": [
+      "46/1981"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "901109a6235d62fdae6a566b3e5a6300d2a5fce1fedb361cf1819bca613fca66",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

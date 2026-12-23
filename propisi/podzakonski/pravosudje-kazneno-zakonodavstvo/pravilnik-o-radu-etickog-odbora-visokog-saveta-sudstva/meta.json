@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-radu-etickog-odbora-visokog-saveta-sudstva",
+  "naziv": "Pravilnik o radu Etičkog odbora Visokog saveta sudstva",
+  "vrsta": "pravilnik",
+  "donosilac": "Visoki savet sudstva",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-visokom-savetu-sudstva",
+      "clanovi": [
+        "19"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "1. Sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "116/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-12-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "116/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/406aa152-300a-4ca7-b9d4-0fb350295c76",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/406aa152-300a-4ca7-b9d4-0fb350295c76?lawActId=436642",
+    "pis_guid": "406aa152-300a-4ca7-b9d4-0fb350295c76",
+    "pis_id": 436642,
+    "verzija_guid": "E176112D-A3F6-43CA-81A5-0CA4D613D4E9",
+    "eli": "/eli/rep/sgrs/pravosudje/pravilnik/2023/116/1",
+    "glasnici_u_pis": [
+      "116/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1688fcfde9c8a5800e94a0b0efea70d85269faa217a11e9cef4af6d364fde9cc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

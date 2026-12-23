@@ -1,0 +1,83 @@
+{
+  "id": "pravilnik-o-kvalitetu-i-drugim-zahtevima-za-jestive-pecurke-i-proizvode-od-jestivih-pecura",
+  "naziv": "Pravilnik o kvalitetu i drugim zahtevima za jestive pečurke i proizvode od jestivih pečuraka",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-standardizaciji",
+      "clanovi": [
+        "9",
+        "11"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-07-18"
+    },
+    {
+      "broj": "56/2003",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2003-12-26"
+    },
+    {
+      "broj": "4/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-01-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d501ff4b-99e7-4eaf-af24-ee9f01af4061",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d501ff4b-99e7-4eaf-af24-ee9f01af4061?lawActId=421342",
+    "pis_guid": "d501ff4b-99e7-4eaf-af24-ee9f01af4061",
+    "pis_id": 421342,
+    "verzija_guid": "5CEC39DF-9C94-46B3-8C66-FA90FB8A2510",
+    "eli": "/eli/rep/slscg/ministarstva/pravilnik/2003/31/1",
+    "glasnici_u_pis": [
+      "31/2003",
+      "56/2003",
+      "4/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "02b68fbe72dc43a8498bbe14a9e4766b48f11c62ef6732bcaed259ca1152f6aa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

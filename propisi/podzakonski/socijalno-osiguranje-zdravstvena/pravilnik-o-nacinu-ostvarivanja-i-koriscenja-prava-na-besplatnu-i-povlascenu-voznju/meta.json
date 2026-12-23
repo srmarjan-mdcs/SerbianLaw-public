@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-nacinu-ostvarivanja-i-koriscenja-prava-na-besplatnu-i-povlascenu-voznju",
+  "naziv": "Pravilnik o načinu ostvarivanja i korišćenja prava na besplatnu i povlašćenu vožnju",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za rad, zapošljavanje, boračka i socijalna pitanja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-pravima-boraca-vojnih-invalida-civilnih-invalida-rata-i-clanova-njihovih-porodica",
+      "clanovi": [
+        "103"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "11. Boračka zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "161/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "161/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/709e87bb-bc40-45b3-a4e5-9b3e6bff887c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/709e87bb-bc40-45b3-a4e5-9b3e6bff887c?lawActId=431502",
+    "pis_guid": "709e87bb-bc40-45b3-a4e5-9b3e6bff887c",
+    "pis_id": 431502,
+    "verzija_guid": "8B8EDD3C-7B09-4DB7-A597-FD215279A5CF",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2020/161/8",
+    "glasnici_u_pis": [
+      "161/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1977872407c4f08f2806e96f33f7a2298d51ca3b00ddf1c1211b4c369b442efc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

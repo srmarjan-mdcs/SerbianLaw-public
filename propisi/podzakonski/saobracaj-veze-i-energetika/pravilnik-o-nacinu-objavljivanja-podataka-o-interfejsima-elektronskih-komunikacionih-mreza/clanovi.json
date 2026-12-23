@@ -1,0 +1,384 @@
+{
+ "akt": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza",
+ "verzija": "50/2024",
+ "uvod": [
+  "Na osnovu člana 47. stav 5. Zakona o elektronskim komunikacijama („Službeni glasnik RS”, broj 35/23),",
+  "Savet Regulatornog tela za elektronske komunikacije i poštanske usluge, na 37. sednici četvrtog saziva održanoj 24. maja 2024. godine, donosi",
+  "PRAVILNIK",
+  "o načinu objavljivanja podataka o interfejsima elektronskih komunikacionih mreža u terminalnim tačkama mreže",
+  "\"Službeni glasnik RS\", broj 50 od 7. juna 2024."
+ ],
+ "sluzbeni_glasnik": [
+  "50/2024"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet primene",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuje se način objavljivanja podataka o interfejsima elektronskih komunikacionih mreža u terminalnim tačkama mreže, odnosno vrste tehničkih specifikacija interfejsa elektronskih komunikacionih mreža koje se objavljuju, opis tehničkih specifikacija interfejsa, obaveza objavljivanja podataka o interfejsima elektronskih komunikacionih mreža, način izrade tehničkih specifikacija interfejsa, način i rokovi za objavljivanje tehničkih specifikacija interfejsa, kao i mesto terminalne tačke mreže.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Značenje pojedinih pojmova",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini pojmovi korišćeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-2/st-1/t-1",
+       "tekst": "1) direktan pristup je pristup terminalne opreme elektronskim komunikacionim uslugama koje pruža operator i pružalac elektronske komunikacione usluge isključivo preko infrastrukture tog operatora i pružaoca elektronske komunikacione usluge;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-2/st-1/t-2",
+       "tekst": "2) posredan pristup je pristup terminalne opreme javnim elektronskim komunikacionim uslugama koje pruža operator i/ili pružalac usluge preko infrastrukture drugog operatora i pružaoca usluge;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-2/st-1/t-3",
+       "tekst": "3) ometanje je takav poremećaj na javnoj elektronskoj komunikacionoj mreži da drugi krajnji korisnici više ne mogu da koriste javnu elektronsku komunikacionu uslugu na uobičajen način, posebno u pogledu uslova kvaliteta koji su ugovoreni između privrednog subjekta i krajnjeg korisnika;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-2/st-1/t-4",
+       "tekst": "4) govorna komunikaciona usluga korišćenjem interneta je javno dostupna elektronska komunikaciona usluga za, direktno ili indirektno, upućivanje i primanje nacionalnih, odnosno nacionalnih i međunarodnih poziva preko brojeva iz nacionalnog ili međunarodnog plana numeracije koja se realizuje korišćenjem interneta (VoIP);"
+      }
+     ],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-2/st-1"
+    },
+    {
+     "tekst": "Spisak skraćenica korišćenih u ovom pravilniku dat je u Prilogu 4, koji je odštampan uz ovaj pravilnik i čine njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-2/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Vrste tehničkih specifikacija interfejsa elektronskih komunikacionih mreža koje se objavljuju",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Obaveza objavljivanja tehničkih specifikacija interfejsa odnosi se na tehničke specifikacije javno dostupnih interfejsa u javnim fiksnim elektronskim komunikacionim mrežama, uključujući interfejse sa komutacijom i bez komutacije (interfejse za iznajmljene linije, uslugu prenosa govora, digitalnu mrežu integrisanih usluga (ISDN), prenos podataka, druge negovorne usluge itd.).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-3/st-1"
+    },
+    {
+     "tekst": "Obaveza iz stava 1. ovog člana odnosi se i na interfejse kao što su Centrex i virtuelne privatne mreže (VPN) koje operator obično pruža na zahtev krajnjeg korisnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-3/st-2"
+    },
+    {
+     "tekst": "Obaveza iz stava 1. ovog člana ne odnosi se na radio-interfejse uređene posebnim propisom kojim se utvrđuju klase radio-opreme, interfejse unutar elektronskih komunikacionih mreža, interfejse za međupovezivanje sa mrežama drugh operatora, interfejse elektronskih komunikacionih mreža koje nisu javne i interfejse elektronskih komunikacionih mreža za posebne namene.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-3/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Opis tehničkih specifikacija interfejsa",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tehničke specifikacije interfejsa detaljno se opisuju kako bi se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-4/st-1/t-1",
+       "tekst": "1) proizvodila terminalna oprema koja omogućava sve elektronske komunikacione usluge koje se pružaju putem tih interfejsa i posebno sadrže sve potrebne podatke koji omogućavaju proizvođačima opreme da obavljaju odgovarajuća ispitivanja, a koja su neophodna da bi bili ispunjeni zahtevi iz posebnog propisa kojim se uređuje oblast električne opreme koja je namenjena za korišćenje u okviru određenih granica napona i propisa kojim se uređuje elektromagnetska kompatibilnost;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-4/st-1/t-2",
+       "tekst": "2) omogućilo proizvođačima da razviju terminalnu opremu koja je interoperabilna sa ponuđenim elektronskim komunikacionim uslugama, što uključuje pružanje informacija o softveru koji se koristi za dodatne funkcionalnosti povezane sa tim uslugama;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-4/st-1/t-3",
+       "tekst": "3) obezbedili detalji o dodatnim uslugama ili poboljšanim funkcijama koje pruža elektronska komunikaciona mreža, a koji su važni za projektovanje i rad terminalne opreme;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-4/st-1/t-4",
+       "tekst": "4) krajnjim korisnicima ili proizvođačima terminalne opreme, u slučaju šifrovanja signala u cilju obezbeđivanja poverljivosti i/ili zaštite autorskih prava, obezbedio metod korišćenih metoda šifrovanja, a u slučaju da im je potrebno preneti elektronske ključeve da bi mogli da koriste uslugu, opis postupka njihovog korišćenja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-4/st-1/t-5",
+       "tekst": "5) krajnjim korisnicima obezbedio postupak dostavljanja specifičnih podataka o terminalnoj opremi, u slučaju da krajnji korisnici moraju da obezbede te podatke u svrhu obezbeđivanja interoperabilnosti i da bi terminalna oprema mogla da se priključi na javnu elektronsku komunikacionu mrežu."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-4/st-1"
+    },
+    {
+     "tekst": "U slučajevima kad operator direktno softverom, koji krajnji korisnik može da preuzme putem mreže, može da nadogradi funkcionalnost terminalne opreme, obezbeđuju se detalji koji omogućavaju da proizvođač razvije operativni sistem ili aplikativni programski interfejs. Operator treba da ograniči preuzimanje softvera i softverske izmene funkcionalnosti terminale opreme, na slučajeve koji se mogu kontrolisati od strane operatora ili isporučioca odnosno proizvođača terminalne opreme, kako se ne bi napravile izmene za koje softver nije namenjen ili izmenila usaglašenost sa bitnim zahtevima koji se odnose na bezbednost i elektromagnetsku kompatibilnost. U slučajevima kad je deo funkcionalnosti terminalne opreme određen softverom, čiji je isporučilac operator, dovoljno je da operator navede mehanizam za preuzimanje.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-4/st-2"
+    },
+    {
+     "tekst": "Tehničke specifikacije interfejsa treba da sadrže jasne detalje o bilo kakvom pravu intelektualne svojine o kojem operator ima saznanje, u skladu sa propisima kojima se uređuje oblast intelektualne svojine.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-4/st-3"
+    },
+    {
+     "tekst": "Ne objavljuju se detalji o sistemima enkripcije koji se koriste u svrhu bezbednosti radio-komunikacija, mogućnostima koje su povezane sa zakonitim presretanjem elektronskih komunikacija i podaci o testiranju novih tehnologija koje još nisu javno dostupne.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-4/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Obaveza objavljivanja tehničkih specifikacija interfejsa",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Obavezu objavljivanja tehničkih specifikacija interfejsa u terminalnoj tački mreže ima operator pružalac javne elektronske komunikacione mreže na koju može da se priključi terminalna oprema putem fiksne terminalne tačke mreže.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-5/st-1"
+    },
+    {
+     "tekst": "Obaveza iz stava 1. ovog člana odnosi se i na posredno priključene operatore koji pružaju javne elektronske komunikacione usluge ugovorene sa krajnjim korisnikom, ali koji ne pružaju direktan pristup interfejsu za terminalnu opremu.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-5/st-2"
+    },
+    {
+     "tekst": "Pregled različitih slučajeva direktnog i posrednog povezivanja operatora koji imaju obavezu da objave odgovarajuće tehničke specifikacije, a koje imaju uticaj na dizajn i rad terminalne opreme, dat je u Prilogu 1 – Tabela 1. i Tabela 2, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-5/st-3"
+    },
+    {
+     "tekst": "Privredni subjekt sa značajnom tržišnom snagom u obavezi je da objavi tehničke specifikacije interfejsa koji omogućavaju pristup i korišćenje određenih elemenata mreže i pripadajućih sredstava.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-5/st-4"
+    },
+    {
+     "tekst": "Operator je dužan da objavi tačne i odgovarajuće tehničke specifikacije interfejsa svojih elektronskih komunikacionih mreža i to pre nego što elektronske komunikacione usluge, koje se pružaju putem tih interfejsa, postanu javno dostupne i da redovno objavljuju izmene tih tehničkih specifikacija interfejsa.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-5/st-5"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Način izrade tehničkih specifikacija interfejsa",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tehničke specifikacije interfejsa moguće je izraditi upućivanjem na srpske standarde i/ili tehničke specifikacije.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-6/st-1"
+    },
+    {
+     "tekst": "Ako ne postoje srpski standardi i/ili tehničke specifikacije iz stava 1. ovog člana, primenjuju se odgovarajući standardi i/ili tehničke specifikacije Evropskog instituta za standarde iz oblasti telekomunikacija (ETSI), Evropskog komiteta za standardizaciju (CEN) i Evropskog komiteta za standardizaciju u oblasti elektrotehnike (CENELEC).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-6/st-2"
+    },
+    {
+     "tekst": "Ako ne postoje odgovarajući standardi i/ili tehničke specifikacije iz stava 2. ovog člana primenjuju se standardi, tehničke specifikacije, preporuke i propisi Međunarodne unije za telekomunikacije (ITU), Međunarodne organizacije za standardizaciju (ISO), Međunarodne elektrotehničke komisije (IEC) i Evropske konferencije poštanskih i telekomunikacionih administracija (CEPT), kao i drugih relevantnih organizacija za standardizaciju.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-6/st-3"
+    },
+    {
+     "tekst": "Ako ne postoje odgovarajući standardi, tehničke specifikacije, preporuke i propisi iz stava 3. ovoga člana, na odgovarajući način se primenjuju izvorni srpski standardi.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-6/st-4"
+    },
+    {
+     "tekst": "U slučajevima gde nije moguće izvršiti upućivanje na srpske standarde i/ili tehničke specifikacije iz st. 1–4. ovog člana, sadržaj tehničkih specifikacija interfejsa treba da se zasniva na smernicama datim u SRPS TR 101 730 i SRPS TR 101 731.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-6/st-5"
+    },
+    {
+     "tekst": "U slučaju da operator odstupi od standarda i/ili tehničke specifikacije ili izabere određenu opciju u standardu i/ili tehničkoj specifikaciji iz st. 1–5. ovog člana, u obavezi je da posebno navede ta odstupanja i/ili izabrane opcije.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-6/st-6"
+    },
+    {
+     "tekst": "U slučaju korišćenja standarda koji nisu javno dostupni, operator je u obavezi da ga objavi tamo gde može da odobri pristup tom standardu, u skladu sa pravilima organizacije koja je taj standard donela.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-6/st-7"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Način i rokovi objavljivanja tehničkih specifikacija interfejsa",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Operator je u obavezi da objavi tehničke specifikacije postojećih, izmenjenih i novih interfejsa iz člana 3. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-7/st-1"
+    },
+    {
+     "tekst": "Tehničke specifikacije postojećih interfejsa, operator je u obavezi da objavi u roku od godinu dana od dana stupanja na snagu ovog pravilnika, a tehničke specifikacije novih interfejsa, najmanje dva meseca pre nego što elektronske komunikacione usluge, koje se pružaju putem tih interfejsa, postanu javno dostupne.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-7/st-2"
+    },
+    {
+     "tekst": "Tehničke specifikacije interfejsa iz stava 2. ovog člana operator objavljuje na svojoj veb prezentaciji.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-7/st-3"
+    },
+    {
+     "tekst": "U slučaju da se mesto terminalne tačke mreže, određene u skladu sa odredbama člana 8. ovog pravilnika, razlikuje od mesta gde je operator utvrdio terminalnu tačku mreže pre stupanja na snagu ovog pravilnika, rok za ispunjenje obaveze iz stava 2. ovog člana za postojeće interfejse, produžava se na 18 meseci od dana stupanja na snagu ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-7/st-4"
+    },
+    {
+     "tekst": "Tehničke specifikacije interfejsa iz stava 1. ovog člana sastavljaju se na srpskom jeziku i obavezno sadrže oznaku verzije njihovog izdanja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-7/st-5"
+    },
+    {
+     "tekst": "Operator je u obavezi da Regulatornom telu za elektronske komunikacije i poštanske usluge (u daljem tekstu: Regulator) dostavi podatak o internet adresi na kojoj su tehničke specifikacije interfejsa objavljene, kao i o svim promenama u vezi sa njihovim objavljivanjem, u roku od osam dana od dana njihove objave, odnosno od dana nastanka promene.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-7/st-6"
+    },
+    {
+     "tekst": "Regulator je u obavezi da na odgovarajući način na svojoj veb prezentaciji objavi podatke iz stava 6. ovog člana i redovno ih ažurira.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-7/st-7"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Mesto terminalne tačke mreže",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Mesto terminalne tačke mreže određuje Regulator, uzimajući u obzir Smernice BEREC-a o zajedničkom pristupu za utvrđivanje terminalne tačke mreže u različitim topologijama mreže (engl. BEREC Guidelines on Common Approaches to the Identification of the Network Termination Point in different Network Topologies, u daljem tekstu: Smernice BEREC-a).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-8/st-1"
+    },
+    {
+     "tekst": "U skladu sa Smernicama BEREC-a, u postupku određivanja fiksne terminalne tačke mreže, Regulator uzima u obzir sledeće kriterijume:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-8/st-2/t-1",
+       "tekst": "1) usklađenost mesta fiksne terminalne tačke mreže sa odredbama zakona kojim se uređuju elektronske komunikacije;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-8/st-2/t-2",
+       "tekst": "2) uticaj na tržište terminalne opreme;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-8/st-2/t-3",
+       "tekst": "3) procena da li postoji objektivni tehnološki razlog da oprema bude deo javne elektronske komunikacione mreže, a koja obuhvata:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-8/st-2/t-3/pt-1",
+         "tekst": "(1) interoperabilnost između javne elektronske komunikacione mreže i terminalne opreme;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-8/st-2/t-3/pt-2",
+         "tekst": "(2) jednostavnost upravljanja javnom elektronskom komunikacionom mrežom;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-8/st-2/t-3/pt-3",
+         "tekst": "(3) bezbednost i integritet javne elektronske komunikacione mreže;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-8/st-2/t-3/pt-4",
+         "tekst": "(4) zaštitu podataka o ličnosti i tajnost elektronskih komunikacija;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-8/st-2/t-3/pt-5",
+         "tekst": "(5) komunikaciju u prostoriji krajnjeg korisnika (u daljem tekstu: lokalni saobraćaj);"
+        },
+        {
+         "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-8/st-2/t-3/pt-6",
+         "tekst": "(6) pružanje usluga fiksnog pristupa zasnovanog na bežičnoj tehnologiji."
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-8/st-2"
+    },
+    {
+     "tekst": "U skladu sa Smernicama BEREC-a, mesto mobilne terminalne tačke mreže se određuje kao mesto koje u vazdušnom interfejsu (bežičnoj vezi) između mobilne opreme i bazne stanice dozvoljava krajnjem korisniku da koristi odnosno nastavi da koristi sopstvenu mobilnu opremu.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-8/st-3"
+    },
+    {
+     "tekst": "Postupak kojim Regulator određuje mesto terminalne tačke mreže u skladu sa Smernicama BEREC-a, dat je u Prilogu 2, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-8/st-4"
+    },
+    {
+     "tekst": "Grafički prikazi mesta fiksne terminalne tačke mreže, za različite elektronske komunikacione usluge, određeni na osnovu kriterijuma iz stava 2. ovog člana i prema postupku iz Priloga 2. ovog pravilnika, dati su Prilogu 3, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-8/st-5"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Stupanje na snagu pravilnika",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-interfejsima-elektronskih-komunikacionih-mreza/cl-9"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "9",
+   "tekst": [
+    "Broj 1-01-3400-3/23-6",
+    "U Beogradu, 24. maja 2024. godine",
+    "Zamenik predsednika Saveta,",
+    "Petar Stijović, s.r.",
+    "Prilozi",
+    "Prilog 1 – Načini direktnog pristupa operatoru i načini posrednog pristupa operatoru",
+    "Prilog 2 – Mesto fiksne terminalne tačke mreže i mesto mobilne terminalne tačke mreže",
+    "Prilog 3 – Grafički prikazi mesta fiksne terminalne tačke mreže, za različite elektronske komunikacione usluge",
+    "Prilog 4 – Spisak korišćenih skraćenica"
+   ]
+  }
+ ]
+}

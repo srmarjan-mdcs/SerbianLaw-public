@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-za-maloletnike",
+  "naziv": "Pravilnik  o kućnom redu kazneno-popravnog zavoda  za maloletnike",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar pravde",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-maloletnim-uciniocima-krivicnih-dela-i-krivicnopravnoj-zastiti-maloletnih-lica",
+      "clanovi": [
+        "167"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "7. Krivična dela i krivični postupak"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "71/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-08-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "71/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8e5bf416-c751-48ab-8659-e43758cdb11f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8e5bf416-c751-48ab-8659-e43758cdb11f?lawActId=239027",
+    "pis_guid": "8e5bf416-c751-48ab-8659-e43758cdb11f",
+    "pis_id": 239027,
+    "verzija_guid": "EB8FC9D6-F97A-44F7-AAD3-9E85FC7D1136",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2006/71/3",
+    "glasnici_u_pis": [
+      "71/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ad7eb024a380dce57d7ff631d4f6631cd9c059e2339422c12c84dd7be373753a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

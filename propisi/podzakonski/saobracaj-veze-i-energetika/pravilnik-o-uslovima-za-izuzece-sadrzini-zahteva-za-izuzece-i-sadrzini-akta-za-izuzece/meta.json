@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-uslovima-za-izuzece-sadrzini-zahteva-za-izuzece-i-sadrzini-akta-za-izuzece",
+  "naziv": "Pravilnik o uslovima za izuzeće, sadržini zahteva za izuzeće i sadržini akta za izuzeće",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rudarstva i energetike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "290"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-02-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/62459673-5015-47bb-965d-b95adacd067a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/62459673-5015-47bb-965d-b95adacd067a?lawActId=424863",
+    "pis_guid": "62459673-5015-47bb-965d-b95adacd067a",
+    "pis_id": 424863,
+    "verzija_guid": "F65AFC5C-DF24-438E-8899-CD3FE7E23716",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2018/11/4",
+    "glasnici_u_pis": [
+      "11/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7fc27cfca092dea482f8146533ed1bd835c24d0d5bf5f81dd0dade75ac610771",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

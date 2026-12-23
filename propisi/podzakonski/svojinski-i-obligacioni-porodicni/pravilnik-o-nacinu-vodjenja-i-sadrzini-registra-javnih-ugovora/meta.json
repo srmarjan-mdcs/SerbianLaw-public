@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-nacinu-vodjenja-i-sadrzini-registra-javnih-ugovora",
+  "naziv": "Pravilnik o načinu vođenja i sadržini Registra javnih ugovora",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija i privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javno-privatnom-partnerstvu-i-koncesijama",
+      "clanovi": [
+        "74"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "14. Javno-privatno partnerstvo i koncesije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "57/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-07-03"
+    },
+    {
+      "broj": "110/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-12-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "110/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/aa8ae644-87ce-429c-a1be-cac8272e021b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/aa8ae644-87ce-429c-a1be-cac8272e021b?lawActId=420199",
+    "pis_guid": "aa8ae644-87ce-429c-a1be-cac8272e021b",
+    "pis_id": 420199,
+    "verzija_guid": "D60E533A-0E9E-4161-A490-AB405F47DB9B",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2013/57/1",
+    "glasnici_u_pis": [
+      "57/2013",
+      "110/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "078f07f7c568455b57bd86274ccd97e2dae77deb21405385337a497fe1a0c5b9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

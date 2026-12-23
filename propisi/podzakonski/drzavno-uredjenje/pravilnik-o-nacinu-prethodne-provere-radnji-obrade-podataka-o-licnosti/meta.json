@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-nacinu-prethodne-provere-radnji-obrade-podataka-o-licnosti",
+  "naziv": "Pravilnik o načinu prethodne provere radnji obrade podataka o ličnosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Poverenik za informacije od javnog značaja i zaštitu podataka o ličnosti",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-podataka-o-licnosti",
+      "clanovi": [
+        "50"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "35/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-05-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a3d128c1-af93-417b-8674-14414330b24d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a3d128c1-af93-417b-8674-14414330b24d?lawActId=427043",
+    "pis_guid": "a3d128c1-af93-417b-8674-14414330b24d",
+    "pis_id": 427043,
+    "verzija_guid": "3E1FB241-36DC-4A2F-B368-2B31BE221FB9",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2009/35/2",
+    "glasnici_u_pis": [
+      "35/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f3fd4cdd51d67958d0e9185655f253fe851055ac4e3c4c74653e8304d4cf957c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}
