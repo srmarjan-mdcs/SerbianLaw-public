@@ -59,7 +59,7 @@ class Izgradnja(unittest.TestCase):
                 mock.patch.object(objavi, "posalji_r2_indeks"), \
                 mock.patch.object(objavi.pun_d1, "bookmark", return_value="bm1"), \
                 mock.patch.object(objavi.pun_d1, "zapisi_povratak"), \
-                mock.patch.object(objavi.pun_d1, "main", return_value=0), \
+                mock.patch.object(objavi, "napuni_d1"), \
                 mock.patch.object(objavi, "d1_otisci", side_effect=KeyError("results")), \
                 mock.patch.object(objavi, "vrati") as vrati, \
                 mock.patch.object(objavi.Path, "exists", return_value=True):
@@ -72,6 +72,8 @@ class Izgradnja(unittest.TestCase):
                 mock.patch.object(objavi, "posalji_r2_indeks"), \
                 mock.patch.object(objavi.pun_d1, "bookmark", return_value="bm1"), \
                 mock.patch.object(objavi.pun_d1, "zapisi_povratak"), \
+                mock.patch.object(objavi.izmene, "pripremi", return_value=None), \
+                mock.patch.object(objavi.izmene, "razlike", return_value=[]), \
                 mock.patch.object(objavi.pun_d1, "main", side_effect=[0, 1]), \
                 mock.patch.object(objavi, "vrati") as vrati, \
                 mock.patch.object(objavi.Path, "exists", return_value=True):
@@ -91,6 +93,27 @@ class Izgradnja(unittest.TestCase):
         bookmark.assert_not_called()
         puni.assert_not_called()
         vrati.assert_called_once_with(None, None, False)
+
+
+class PunjenjeD1(unittest.TestCase):
+    def _pokreni(self, puna=False, izmene_fajl=None, razlike=()):
+        with mock.patch.object(objavi.izmene, "pripremi", return_value=izmene_fajl) as pripremi, \
+                mock.patch.object(objavi.izmene, "razlike", return_value=list(razlike)), \
+                mock.patch.object(objavi.pun_d1, "zapisi_povratak"), \
+                mock.patch.object(objavi.pun_d1, "main", return_value=0) as puni:
+            objavi.napuni_d1(objavi.izmene.KORPUS, "bm1", puna)
+        return Path(puni.call_args.args[0][1]).name, pripremi.called
+
+    def test_samo_izmene_kad_su_moguce(self):
+        self.assertEqual(self._pokreni(izmene_fajl=Path("korpus-izmene.sql")), ("korpus-izmene.sql", True))
+
+    def test_pun_upis_kad_razlika_nije_moguca_ili_na_zahtev(self):
+        self.assertEqual(self._pokreni(), ("korpus.sql", True))
+        self.assertEqual(self._pokreni(puna=True), ("korpus.sql", False))
+
+    def test_razlika_posle_upisa_je_neuspeh(self):
+        with self.assertRaisesRegex(objavi.Neuspeh, "--puna"):
+            self._pokreni(izmene_fajl=Path("korpus-izmene.sql"), razlike=["odredbe: 1 redova u D1, očekivano 2"])
 
 
 class CiscenjeR2(unittest.TestCase):

@@ -9,8 +9,10 @@ Vektori se računaju na laptopu (bge-m3), pa se izdanje objavljuje odavde, ne iz
   2. izgradnja: izgradi_indeks.py → korpus.sql, vektori_lokalno.py → vektori.sql,
      sajt/izgradi.py → sajt/dist; otisci sva tri moraju biti isti;
   3. R2: vektorski indeks (build/vektori_indeks.bin) pod novim ključem izdanja;
-     D1: Time Travel bookmark, pa korpus.sql i vektori.sql; provera otisaka u
-     produkcijskoj bazi (meta i vektori_meta);
+     D1: Time Travel bookmark, pa tekst i vektori. Upisuju se samo akti koji se
+     razlikuju od onih u bazi (skripte/izmene.py), jer D1 naplaćuje upisane
+     redove; cela baza se upisuje samo kad je prazna, kad se promeni šema ili
+     uz --puna. Zatim provera broja redova i otisaka u produkcijskoj bazi;
   4. Worker (wrangler deploy);
   5. sajt (wrangler pages deploy; Pages prebacuje na novu verziju tek kad je
      ceo upload gotov).
@@ -41,6 +43,7 @@ MCP = Path(__file__).resolve().parent.parent
 ROOT = MCP.parent
 BUILD = MCP / "build"
 sys.path.insert(0, str(MCP / "skripte"))
+import izmene  # noqa: E402
 import pun_d1  # noqa: E402
 
 BAZA = "serbianlaw-korpus"
@@ -120,6 +123,25 @@ def d1_otisci() -> tuple[str | None, str | None]:
         raise Neuspeh("upit otisaka u D1 nije uspeo: " + (r.stderr or r.stdout)[-400:])
     red = json.loads(r.stdout[r.stdout.find("["):])[0]["results"][0]
     return red.get("tekst"), red.get("vektori")
+
+
+def d1_upit(sql: str) -> list[dict] | None:
+    r = pun_d1.izvrsi(BAZA, sql)
+    return None if r is None else r.get("results", [])
+
+
+def napuni_d1(deo: izmene.Deo, bookmark: str, puna: bool) -> None:
+    """Upisuje jedan deo baze (tekst ili vektore): samo izmenjene akte, ili sve kad razlika nije moguća."""
+    fajl = None if puna else izmene.pripremi(d1_upit, deo, BUILD)
+    r = pun_d1.main([BAZA, str(fajl or BUILD / f"{deo.ime}.sql"), "--remote"])
+    # pun_d1 beleži sopstveni bookmark pred svaki fajl; za ručni povratak važi onaj pre izdanja
+    pun_d1.zapisi_povratak(BAZA, bookmark)
+    if r != 0:
+        raise Neuspeh(f"punjenje dela {deo.ime} nije uspelo")
+    greske = izmene.razlike(d1_upit, deo, BUILD)
+    if greske:
+        raise Neuspeh(f"{deo.ime}: D1 nije jednaka izgradnji ({'; '.join(greske)})"
+                      + ("" if puna else "; ako se ponovi, pokreni sa --puna"))
 
 
 def posalji_r2_indeks() -> None:
@@ -222,6 +244,8 @@ def main(argv=None) -> int:
                     help="Python sa torch i sentence-transformers (za vektori_lokalno.py)")
     ap.add_argument("--dozvoli-granu", action="store_true", help="dozvoli HEAD koji nije origin/main (proba)")
     ap.add_argument("--bez-workera", action="store_true", help="ne deploy-uj Worker (samo podaci i sajt)")
+    ap.add_argument("--puna", action="store_true",
+                    help="obriši i ponovo upiši celu bazu umesto samo izmenjenih akata (više miliona upisanih redova)")
     ap.add_argument("--cekaj-min", type=int, default=7)
     ap.add_argument("--zadrzi-r2", type=int, default=3, help="koliko poslednjih indeksa izdanja ostaje u R2 (najmanje 2)")
     a = ap.parse_args(argv)
@@ -250,12 +274,8 @@ def main(argv=None) -> int:
         korak("D1: tačka povratka i punjenje (tekst, pa vektori)")
         bookmark = pun_d1.bookmark(BAZA)
         pun_d1.zapisi_povratak(BAZA, bookmark)
-        for fajl in ("korpus.sql", "vektori.sql"):
-            r = pun_d1.main([BAZA, str(BUILD / fajl), "--remote"])
-            # pun_d1 beleži sopstveni bookmark pred svaki fajl; za ručni povratak važi onaj pre izdanja
-            pun_d1.zapisi_povratak(BAZA, bookmark)
-            if r != 0:
-                raise Neuspeh(f"punjenje {fajl} nije uspelo")
+        for deo in (izmene.KORPUS, izmene.VEKTORI):
+            napuni_d1(deo, bookmark, a.puna)
         tekst, vektori = d1_otisci()
         if not (tekst == vektori == otisak):
             raise Neuspeh(f"otisci u D1 se ne slažu: tekst {tekst}, vektori {vektori}, izdanje {otisak}")
