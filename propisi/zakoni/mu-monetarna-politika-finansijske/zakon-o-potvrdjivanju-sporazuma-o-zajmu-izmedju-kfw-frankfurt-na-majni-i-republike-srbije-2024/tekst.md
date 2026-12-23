@@ -1443,8 +1443,10 @@ o potvrđivanju Sporazuma o zajmu između KfW, Frankfurt na Majni i Republike Sr
 
 <a id="cl2-st659"></a>01.07.2028.
 
-#### Kraj perioda isplate
+<a id="cl2-st660"></a>Kraj perioda isplate
 
-###### Član 3 – 50.000.000,00
+<a id="cl2-st661"></a>50.000.000,00
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

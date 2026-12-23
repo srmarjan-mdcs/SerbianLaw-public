@@ -1884,6 +1884,8 @@ o potvrđivanju Ugovora o zajmu za Program vodosnabdevanja i prečišćavanja ot
 
 <a id="cl2-st853"></a>31.12.2013.
 
-###### Član 3 – 16,000,000
+<a id="cl2-st854"></a>16,000,000
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

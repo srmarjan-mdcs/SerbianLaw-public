@@ -500,8 +500,10 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i organizacije NATO za 
 
 <a id="cl2-st237"></a>Luksemburg
 
-#### telefon: međunarodni (352) 30 63 6554
+<a id="cl2-st238"></a>telefon: međunarodni (352) 30 63 6554
 
-###### Član 3 – faks: međunarodni (352) 30 63 6986
+<a id="cl2-st239"></a>faks: međunarodni (352) 30 63 6986
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

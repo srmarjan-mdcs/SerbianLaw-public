@@ -746,7 +746,9 @@ za delatnost poljoprivrede, prehrambene, duvanske industrije i vodoprivrede Srbi
 
 <a id="cl67-st38"></a>Zahteva se stručnost koja se stiče visokim obrazovanjem na studijama drugog stepena (master akademske studije, specijalističke akademske studije ili specijalističke strukovne studije) u skladu sa Zakonom o visokom obrazovanju, počev od 10. septembra 2005. i na osnovnim studijama u trajanju od najmanje četiri godine, po propisu koji je uređivao visoko obrazovanje do 10. septembra 2005.)
 
-###### Član 68 – 2,50
+<a id="cl67-st39"></a>2,50
+
+###### Član 68
 
 <a id="cl68-st1"></a>Opštim aktom kod poslodavca utvrđuju se koeficijenti za sve poslove utvrđene pravilnikom o organizaciji i sistematizaciji poslova.
 

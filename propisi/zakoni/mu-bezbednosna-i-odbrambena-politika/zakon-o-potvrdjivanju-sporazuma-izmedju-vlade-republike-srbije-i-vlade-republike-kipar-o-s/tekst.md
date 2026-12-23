@@ -185,7 +185,7 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Kipar
 
 <a id="cl2-st64"></a>Republike Kipar
 
-#### ministar odbrane
+<a id="cl2-st65"></a>ministar odbrane
 
 ###### Član 3 – Vasilis Palmas
 

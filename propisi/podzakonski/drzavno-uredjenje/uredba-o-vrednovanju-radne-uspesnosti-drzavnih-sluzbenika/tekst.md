@@ -195,7 +195,7 @@ o vrednovanju radne uspešnosti državnih službenika
 
 <a id="cl7-st57"></a>Prevazišao očekivanja u ispoljavanju ponašajnih kompetencija
 
-#### 140–160
+<a id="cl7-st58"></a>140–160
 
 ###### Član 8 – Način vrednovanja ponašajnih kompetencija u slučaju promene lica koje vrednuje radnu uspešnost u toku perioda vrednovanja
 
@@ -259,7 +259,7 @@ o vrednovanju radne uspešnosti državnih službenika
 
 <a id="cl9-st27"></a>premašena očekivanja u ostvarenju ciljeva
 
-#### 101–105
+<a id="cl9-st28"></a>101–105
 
 ###### Član 10 – Način vrednovanja rezultata rada u slučaju promene organizacione jedinice u kojoj državni službenik obavlja poslove svog radnog mesta u toku perioda vrednovanja
 

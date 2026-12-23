@@ -263,8 +263,10 @@ o potvrđivanju Sporazuma o saradnji u oblasti bezbednosti i javnog reda između
 
 <a id="cl2-st95"></a>Huan Antonio Bibang Nćućuma
 
-#### ministar u Predsedništvu Republike
+<a id="cl2-st96"></a>ministar u Predsedništvu Republike
 
-###### Član 3 – zadužen za spoljnu bezbednost
+<a id="cl2-st97"></a>zadužen za spoljnu bezbednost
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

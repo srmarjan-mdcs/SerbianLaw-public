@@ -772,9 +772,11 @@ o završnom računu budžeta Republike Srbije za 2009. godinu
 
 <a id="cl2-st377"></a>613
 
-#### 3.930.048.000
+<a id="cl2-st378"></a>3.930.048.000
 
-###### Član 3 – 3.790.119.088
+<a id="cl2-st379"></a>3.790.119.088
+
+###### Član 3
 
 <a id="cl3-st1"></a>Sredstva za finansiranje rezultata koji je utvrđen u članu 2. ovog zakona i sadrži budžetski deficit (69.653.507.736), izdatke za nabavku finansijske imovine (16.813.865.530) i izdatke po osnovu otplate glavnice duga (144.037.711.866 dinara), iznose 230.505.085.132 dinara i obezbeđena su iz:
 

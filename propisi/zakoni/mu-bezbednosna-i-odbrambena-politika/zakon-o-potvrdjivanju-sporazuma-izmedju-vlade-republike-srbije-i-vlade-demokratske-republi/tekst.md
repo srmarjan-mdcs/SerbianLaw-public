@@ -158,8 +158,10 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Demokratske Rep
 
 <a id="cl2-st58"></a>DEMOKRATSKE REPUBLIKE
 
-#### SAO TOME I PRINSIPE
+<a id="cl2-st59"></a>SAO TOME I PRINSIPE
 
-###### Član 3 – __________________________
+<a id="cl2-st60"></a>__________________________
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

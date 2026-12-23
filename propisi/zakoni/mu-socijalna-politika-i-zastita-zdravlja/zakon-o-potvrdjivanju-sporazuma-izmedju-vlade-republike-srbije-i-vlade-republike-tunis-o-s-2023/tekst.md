@@ -447,8 +447,10 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Tunis
 
 <a id="cl2-st196"></a>Malek Ezahi, s.r.
 
-#### ministar za rad, zapošljavanje, boračka i socijalna pitanja
+<a id="cl2-st197"></a>ministar za rad, zapošljavanje, boračka i socijalna pitanja
 
-###### Član 3 – ministar za socijalna pitanja
+<a id="cl2-st198"></a>ministar za socijalna pitanja
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

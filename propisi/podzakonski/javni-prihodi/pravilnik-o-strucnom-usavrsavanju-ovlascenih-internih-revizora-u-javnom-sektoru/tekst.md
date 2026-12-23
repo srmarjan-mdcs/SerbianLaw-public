@@ -286,9 +286,11 @@ o stručnom usavršavanju ovlašćenih internih revizora u javnom sektoru
 
 <a id="cl7-st109"></a>Član revizorskog odbora
 
-##### Godišnje = 5
+<a id="cl7-st110"></a>Godišnje = 5
 
-###### Član 8 – 5
+<a id="cl7-st111"></a>5
+
+###### Član 8
 
 <a id="cl8-st1"></a>Potvrdu o ostvarenim bodovima izdaje organizator pojedinih oblika organizovanog stručnog usavršavanja za svakog ovlašćenog internog revizora u javnom sektoru pojedinačno.
 

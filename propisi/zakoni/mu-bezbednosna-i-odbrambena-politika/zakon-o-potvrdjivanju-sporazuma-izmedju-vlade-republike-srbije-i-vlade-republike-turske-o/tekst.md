@@ -254,8 +254,10 @@ Boris Tadić, s.r.
 
 <a id="cl2-st62"></a>M. Vedždi Gonul, s.r.
 
-#### ministar odbrane
+<a id="cl2-st63"></a>ministar odbrane
 
-###### Član 3 – ministar nacionalne odbrane
+<a id="cl2-st64"></a>ministar nacionalne odbrane
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

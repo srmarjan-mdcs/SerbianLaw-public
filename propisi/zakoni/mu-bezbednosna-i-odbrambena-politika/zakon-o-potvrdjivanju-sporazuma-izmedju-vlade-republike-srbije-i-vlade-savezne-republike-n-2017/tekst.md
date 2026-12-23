@@ -203,9 +203,7 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Savezne Republi
 
 <a id="cl2-st49"></a>dr Nebojša Stefanović
 
-<a id="cl2-st50"></a>Za Vladu
-
-#### Savezne Republike Nemačke
+#### Za Vladu – Savezne Republike Nemačke
 
 ###### Član 3 – Tomas De Mezijer
 

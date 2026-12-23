@@ -5256,8 +5256,10 @@ o završnom računu budžeta Republike Srbije za 2003. godinu
 
 <a id="cl5-st1949"></a>42.677.781.000
 
-#### 42.677.781.000
+<a id="cl5-st1950"></a>42.677.781.000
 
-###### Član 6 – 31.709.258.016
+<a id="cl5-st1951"></a>31.709.258.016
+
+###### Član 6
 
 <a id="cl6-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.

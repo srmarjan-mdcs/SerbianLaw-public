@@ -512,9 +512,11 @@ o normativima i standardima uslova rada univerziteta i fakulteta za delatnosti k
 
 <a id="cl9-st131"></a>12
 
-##### vežbe
+<a id="cl9-st132"></a>vežbe
 
-###### Član 10 – 5
+<a id="cl9-st133"></a>5
+
+###### Član 10
 
 <a id="cl10-st1"></a>Broj normativno-nastavnih grupa za predavanja i vežbe, za fakultet, utvrđuje se na osnovu broja prvi put upisanih studenata koji se finansiraju iz budžeta Republike po godinama osnovnih studija.
 

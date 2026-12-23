@@ -218,8 +218,10 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Demokratske Nar
 
 <a id="cl2-st96"></a>državni sekretar
 
-#### u Ministarstvu odbrane
+<a id="cl2-st97"></a>u Ministarstvu odbrane
 
-###### Član 3 – glavni direktor Vojnobezbednosne službe
+<a id="cl2-st98"></a>glavni direktor Vojnobezbednosne službe
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

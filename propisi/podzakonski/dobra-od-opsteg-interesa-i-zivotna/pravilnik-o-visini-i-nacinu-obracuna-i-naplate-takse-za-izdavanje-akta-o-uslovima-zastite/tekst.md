@@ -138,9 +138,11 @@ o visini i načinu obračuna i naplate takse za izdavanje akta o uslovima zašti
 
 <a id="cl2-st61"></a>35.000,00
 
-#### Ocena prihvatljivosti
+<a id="cl2-st62"></a>Ocena prihvatljivosti
 
-###### Član 3 – 35.000,00
+<a id="cl2-st63"></a>35.000,00
+
+###### Član 3
 
 <a id="cl3-st1"></a>Taksa se ne naplaćuje za izdavanje Rešenja o uslovima za izradu:
 

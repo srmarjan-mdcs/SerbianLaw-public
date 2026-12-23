@@ -153,8 +153,10 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Kraljevine Esva
 
 <a id="cl2-st54"></a>ZA VLADU
 
-#### KRALJEVINE ESVATINI
+<a id="cl2-st55"></a>KRALJEVINE ESVATINI
 
-###### Član 3 – ________________________
+<a id="cl2-st56"></a>________________________
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

@@ -1609,9 +1609,7 @@ o potvrđivanju Sporazuma o međusobnom priznavanju profesionalnih kvalifikacija
 
 <a id="cl24-st271"></a>kvalifikacijama
 
-<a id="cl24-st272"></a>Organ koji dodeljuje dokaze o kvalifikacijama
-
-#### Potvrda koja prati dokaze o kvalifikacijama
+#### Organ koji dodeljuje dokaze o kvalifikacijama – Potvrda koja prati dokaze o kvalifikacijama
 
 ###### Član 3 – Referenca
 

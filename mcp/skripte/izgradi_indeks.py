@@ -831,15 +831,22 @@ def main() -> int:
         ins("lean_reference", lean_ref, list(lean_ref[0].keys()))
     if osnov:
         ins("osnov_donosenja", osnov, ["akt_id", "osnov_akt", "naziv", "clanovi", "izvor"])
-    sql = "\n".join(linije) + "\n"
-    (BUILD / "korpus.sql").write_text(sql, encoding="utf-8", newline="\n")
+    with (BUILD / "korpus.sql").open("w", encoding="utf-8", newline="\n") as f:
+        f.writelines(l + "\n" for l in linije)
 
     # Lokalna SQLite kopija: provera da SQL radi + merenje veličine.
     db_path = BUILD / "korpus.sqlite"
     db_path.unlink(missing_ok=True)
     con = sqlite3.connect(db_path)
-    con.executescript(sql)
-    con.commit()
+    # sqlite3 prima najviše 1 GB po pozivu, a `executescript` sam zatvara otvorenu transakciju:
+    # naredbe se izvršavaju u grupama, svaka grupa je jedna transakcija
+    grupa, vel = [], 0
+    for k, l in enumerate(linije, 1):
+        grupa.append(l)
+        vel += len(l)
+        if vel > 50_000_000 or k == len(linije):
+            con.executescript("\n".join(["BEGIN;", *grupa, "COMMIT;"]))
+            grupa, vel = [], 0
     con.execute("VACUUM")
     con.close()
 
@@ -864,7 +871,7 @@ def main() -> int:
         "nalaza_heuristika": len(kandidati),
         "lean_referenci": len(lean_ref),
         "d1_bajtova": db_path.stat().st_size,
-        "sql_bajtova": len(sql.encode()),
+        "sql_bajtova": (BUILD / "korpus.sql").stat().st_size,
         "vektora": len(stavovi_emb),
         "embedding_dim": EMBEDDING_DIM,
         "uskladistenih_dimenzija": len(stavovi_emb) * EMBEDDING_DIM,

@@ -220,9 +220,11 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Azerb
 
 <a id="cl2-st55"></a>ministar saobraćaja,
 
-#### komunikacija i visokih
+<a id="cl2-st56"></a>komunikacija i visokih
 
-###### Član 3 – tehnologija
+<a id="cl2-st57"></a>tehnologija
+
+###### Član 3
 
 <a id="cl3-st1"></a>Nadležni organ za sprovođenje ovog sporazuma je ministarstvo nadležno za poslove saobraćaja.
 

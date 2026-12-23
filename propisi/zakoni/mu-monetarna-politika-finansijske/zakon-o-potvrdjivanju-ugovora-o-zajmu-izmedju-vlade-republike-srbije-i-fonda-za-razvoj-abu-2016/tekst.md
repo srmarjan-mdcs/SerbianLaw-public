@@ -296,8 +296,10 @@ o potvrđivanju Ugovora o zajmu između Vlade Republike Srbije i Fonda za razvoj
 
 <a id="cl2-st101"></a>100%
 
-#### Ukupno
+<a id="cl2-st102"></a>Ukupno
 
-###### Član 3 – 3.673.000.000,00
+<a id="cl2-st103"></a>3.673.000.000,00
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

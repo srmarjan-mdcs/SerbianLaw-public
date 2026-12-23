@@ -1062,9 +1062,11 @@ o završnom računu budžeta Republike Srbije za 2017. godinu
 
 <a id="cl2-st518"></a>negativna – smanjenje gotovinskih sredstava)
 
-#### 198.242.000
+<a id="cl2-st519"></a>198.242.000
 
-###### Član 3 – –2.574.288.134
+<a id="cl2-st520"></a>–2.574.288.134
+
+###### Član 3
 
 <a id="cl3-st1"></a>Sredstva za finansiranje nabavke finansijske imovine i otplatu glavnice po osnovu dugova domaćim i stranim zajmodavcima za direktne i indirektne obaveze Republike Srbije u ukupnom iznosu od 563.490.509.673 dinara, obezbeđena su iz ostvarenog suficita, zajmova domaćih i međunarodnih komercijalnih i multilateralnih finansijskih institucija i inostranih vlada u iznosu od 115.275.438.152 dinara, emitovanja državnih hartija od vrednosti (državnih zapisa i obveznica na domaćem finansijskom tržištu u domaćoj i stranoj valuti) u iznosu od 358.228.496.119 dinara i primanja od prodaje domaće finansijske imovine u iznosu od 5.922.325.373 dinara.
 

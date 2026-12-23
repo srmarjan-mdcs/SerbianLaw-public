@@ -178,8 +178,10 @@ o potvrđivanju Sporazuma o saradnji u oblasti odbrane između Vlade Republike S
 
 <a id="cl2-st58"></a>Evaggelos Meimarakis, s.r.
 
-#### ministar odbrane
+<a id="cl2-st59"></a>ministar odbrane
 
-###### Član 3 – ministar nacionalne odbrane
+<a id="cl2-st60"></a>ministar nacionalne odbrane
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

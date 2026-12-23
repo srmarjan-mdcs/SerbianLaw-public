@@ -558,9 +558,11 @@ o budžetu Republike Srbije za 2026. godinu
 
 <a id="cl1-st269"></a>190.000.001.000
 
-#### Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
+<a id="cl1-st270"></a>Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
 
-###### Član 2 – -129.001.301.000
+<a id="cl1-st271"></a>-129.001.301.000
+
+###### Član 2
 
 <a id="cl2-st1"></a>Potrebna sredstva za finansiranje budžetskog deficita, nabavku finansijske imovine i otplatu glavnice po osnovu dugova domaćim i stranim zajmodavcima za direktne i indirektne obaveze Republike Srbije (uključujući i operacije sa zamenom duga pre roka dospeća) iz člana 1. ovog zakona iznose ukupno 1.259.001.301.000 dinara. Navedena sredstva obezbediće se iz zajmova domaćih i međunarodnih komercijalnih i multilateralnih finansijskih institucija i inostranih vlada, u iznosu od najviše 350.000.000.000 dinara, kroz emitovanje državnih hartija od vrednosti (državnih zapisa i obveznica na domaćem finansijskom tržištu u domaćoj i stranoj valuti) u iznosu od najviše 320.000.000.000 dinara, i po potrebi, u zavisnosti od uslova na finansijskom tržištu, i od primanja ostvarenih od emisije evroobveznica (državnih hartija od vrednosti emitovanih na međunarodnom finansijskom tržištu u domaćoj i stranoj valuti) u iznosu od najviše 450.000.000.000 dinara kao i iz primanja od prodaje domaće finansijske imovine u iznosu od najviše 10.000.000.000 dinara.
 
@@ -9876,9 +9878,11 @@ o budžetu Republike Srbije za 2026. godinu
 
 <a id="cl4-st307"></a>ukupno
 
-#### 9.245.352.000
+<a id="cl4-st308"></a>9.245.352.000
 
-###### Član 5 – 17.404.723.000
+<a id="cl4-st309"></a>17.404.723.000
+
+###### Član 5
 
 <a id="cl5-st1"></a>Pregled planiranih kapitalnih izdataka budžetskih korisnika za tekuću i naredne dve budžetske godine radi preuzimanja obaveza po ugovorima koji se odnose na kapitalne izdatke i zahtevaju plaćanja u više godina:
 
@@ -12238,9 +12242,11 @@ o budžetu Republike Srbije za 2026. godinu
 
 <a id="cl5-st1179"></a>400.942.700.000
 
-#### 491.058.153.000
+<a id="cl5-st1180"></a>491.058.153.000
 
-###### Član 6 – 349.290.852.000
+<a id="cl5-st1181"></a>349.290.852.000
+
+###### Član 6
 
 <a id="cl6-st1"></a>U okviru Razdela 21 – Ministarstvo privrede, Program 1510 – Privlačenje investicija, Funkcija 410 – Opšti ekonomski i komercijalni poslovi i poslovi po pitanju rada, Programska aktivnost/Projekat 0003 – Ulaganja od posebnog značaja, planirana su sredstva za izmirenje obaveza po ugovorima radi podsticanja investicija u privredi, i to:
 
@@ -13428,7 +13434,9 @@ o budžetu Republike Srbije za 2026. godinu
 
 <a id="cl40-st444"></a>UKUPNO:
 
-###### Član 41 – 33.307.366.000
+<a id="cl40-st445"></a>33.307.366.000
+
+###### Član 41
 
 <a id="cl41-st1"></a>Prilikom sprovođenja javnih konkursa za dodelu sredstava za finansiranje ili sufinansiranje projekata koje realizuju jedinice lokalne samouprave, nadležna ministarstva, odnosno organi autonomnih pokrajina ne mogu propisivati obavezu sopstvenog učešća u finansiranju projekata za jedinice lokalnih samouprava svrstanih u četvrtu grupu po stepenu razvijenosti, u skladu sa aktom Vlade kojim se utvrđuje stepen razvijenosti jedinica lokalne samouprave.
 
@@ -14068,8 +14076,10 @@ o budžetu Republike Srbije za 2026. godinu
 
 <a id="cl52-st270"></a>UKUPNO:
 
-#### 2.898.700.000.000
+<a id="cl52-st271"></a>2.898.700.000.000
 
-###### Član 53 – 2.985.500.000.000
+<a id="cl52-st272"></a>2.985.500.000.000
+
+###### Član 53
 
 <a id="cl53-st1"></a>Ovaj zakon stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. januara 2026. godine.

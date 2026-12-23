@@ -369,8 +369,10 @@ o zaduživanju Republike Srbije kod UniCredit Bank Srbija a.d. Beograd za potreb
 
 <a id="cl2-st178"></a>Termini definisani u Ugovoru imaju isto značenje u ovom zahtevu.
 
-#### Za račun Klijenta
+<a id="cl2-st179"></a>Za račun Klijenta
 
-###### Član 3 – _________________________________
+<a id="cl2-st180"></a>_________________________________
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.

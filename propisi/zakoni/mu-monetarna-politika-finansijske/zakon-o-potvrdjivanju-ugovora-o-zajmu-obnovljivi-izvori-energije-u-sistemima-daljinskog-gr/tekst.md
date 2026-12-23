@@ -690,8 +690,10 @@ o potvrđivanju Ugovora o zajmu Obnovljivi izvori energije u sistemima daljinsko
 
 <a id="cl2-st322"></a>Upisna provizija
 
-#### 300.000
+<a id="cl2-st323"></a>300.000
 
-###### Član 3 – 100%
+<a id="cl2-st324"></a>100%
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

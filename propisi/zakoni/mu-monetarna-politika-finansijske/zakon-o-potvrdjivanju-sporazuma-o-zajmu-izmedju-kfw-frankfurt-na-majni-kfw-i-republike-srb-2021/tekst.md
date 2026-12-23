@@ -1656,8 +1656,10 @@ o potvrđivanju Sporazuma o zajmu između KfW, Frankfurt na Majni („KfW”) i 
 
 <a id="cl2-st768"></a>S poštovanjem,
 
-#### KfW
+<a id="cl2-st769"></a>KfW
 
-###### Član 3 – ____________________ _____________________
+<a id="cl2-st770"></a>____________________ _____________________
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

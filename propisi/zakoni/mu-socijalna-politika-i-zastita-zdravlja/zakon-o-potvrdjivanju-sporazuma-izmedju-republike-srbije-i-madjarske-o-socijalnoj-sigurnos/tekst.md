@@ -517,7 +517,7 @@ o potvrđivanju Sporazuma između Republike Srbije i Mađarske o socijalnoj sigu
 
 <a id="cl2-st220"></a>Državni sekretar
 
-#### za parlamentarna pitanja u
+<a id="cl2-st221"></a>za parlamentarna pitanja u
 
 ###### Član 3 – Ministarstvu ljudskih resursa
 

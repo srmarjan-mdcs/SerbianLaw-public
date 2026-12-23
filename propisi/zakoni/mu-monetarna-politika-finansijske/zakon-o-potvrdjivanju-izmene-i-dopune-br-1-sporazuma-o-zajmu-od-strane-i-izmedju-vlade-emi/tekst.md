@@ -164,8 +164,10 @@ o potvrđivanju Izmene i dopune br. 1 Sporazuma o zajmu od strane i između Vlad
 
 <a id="cl2-st64"></a>1.000.000.000
 
-#### Ukupno u USD (jedna milijarda američkih dolara)
+<a id="cl2-st65"></a>Ukupno u USD (jedna milijarda američkih dolara)
 
-###### Član 3 – 1.000.000.000
+<a id="cl2-st66"></a>1.000.000.000
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

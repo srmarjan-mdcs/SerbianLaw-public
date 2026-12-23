@@ -610,9 +610,11 @@ o budžetu Republike Srbije za 2015. godinu
 
 <a id="cl1-st294"></a>97.655.000
 
-#### Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
+<a id="cl1-st295"></a>Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
 
-###### Član 2 – 3.633.333.000
+<a id="cl1-st296"></a>3.633.333.000
+
+###### Član 2
 
 <a id="cl2-st1"></a>Potrebna sredstva za finansiranje budžetskog deficita, nabavku finansijske imovine i otplatu glavnice po osnovu dugova domaćim i stranim zajmodavcima za direktne i indirektne obaveze Republike Srbije iz člana 1. ovog zakona u ukupnom iznosu od 706.575.484.000dinara, planirano je da se obezbede iz zajmova domaćih i međunarodnih komercijalnih i multilateralnih finansijskih institucija i inostranih vlada u iznosu od najviše 79.328.817.000 dinara, kroz emitovanje državnih hartija od vrednosti (državnih zapisa i obveznica na domaćem finansijskom tržištu u domaćoj i stranoj valuti) u iznosu od najviše 450.000.000.000 dinara i iz primanja ostvarenih od emisije evroobveznica (državnih hartija od vrednosti emitovanih na međunarodnom finansijskom tržištu u domaćoj i stranoj valuti) u iznosu od najviše 180.000.000.000 dinara.
 
@@ -1747,7 +1749,9 @@ o budžetu Republike Srbije za 2015. godinu
 
 <a id="cl32-st443"></a>UKUPNO:
 
-###### Član 33 – 33.307.366.000
+<a id="cl32-st444"></a>33.307.366.000
+
+###### Član 33
 
 <a id="cl33-st1"></a>Naloge za izvršavanje izdataka nateritoriji Autonomne pokrajine Kosovo i Metohija, koji se finansiraju iz budžeta Republike Srbije zajednički izdaju ministar u čijem su razdelu obezbeđena sredstva za te izdatke i direktor Kancelarijeza Kosovo i Metohiju.
 

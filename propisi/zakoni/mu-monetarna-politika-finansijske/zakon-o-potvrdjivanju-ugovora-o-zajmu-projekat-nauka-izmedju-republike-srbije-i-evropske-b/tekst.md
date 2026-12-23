@@ -1324,8 +1324,14 @@ o potvrđivanju Ugovora o zajmu (Projekat nauka) između Republike Srbije i Evro
 
 <a id="cl2-st631"></a>Navodi se u ugovoru o izmenama i dopunama Ugovora o zajmu u vezi sa Potprojektom II koji će biti obezbeđen kao prethodni uslov za prvo Povlačenje sredstava u okviru Tranše 2 u skladu sa stavom 5(b) Priloga 2.
 
-#### Ukupno Tranša 2 – 10.000.000 – Ukupan iznos zajma
+<a id="cl2-st632"></a>Ukupno Tranša 2
 
-###### Član 3 – 80.000.000
+<a id="cl2-st633"></a>10.000.000
+
+<a id="cl2-st634"></a>Ukupan iznos zajma
+
+<a id="cl2-st635"></a>80.000.000
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

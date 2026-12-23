@@ -106,8 +106,10 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Uzbek
 
 <a id="cl2-st29"></a>ZA VLADU
 
-#### REPUBLIKE UZBEKISTAN
+<a id="cl2-st30"></a>REPUBLIKE UZBEKISTAN
 
-###### Član 3 – ______________________
+<a id="cl2-st31"></a>______________________
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

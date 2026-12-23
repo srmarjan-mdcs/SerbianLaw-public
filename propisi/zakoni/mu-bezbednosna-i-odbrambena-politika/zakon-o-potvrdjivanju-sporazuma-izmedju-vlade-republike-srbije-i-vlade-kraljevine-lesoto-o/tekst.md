@@ -163,8 +163,10 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Kraljevine Leso
 
 <a id="cl2-st61"></a>ZA VLADU
 
-#### KRALJEVINE LESOTO
+<a id="cl2-st62"></a>KRALJEVINE LESOTO
 
-###### Član 3 – ____________________
+<a id="cl2-st63"></a>____________________
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

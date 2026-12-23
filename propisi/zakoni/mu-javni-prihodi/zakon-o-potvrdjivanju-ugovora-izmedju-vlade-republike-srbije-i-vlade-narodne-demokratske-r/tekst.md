@@ -347,7 +347,7 @@ o potvrđivanju Ugovora između Vlade Republike Srbije i Vlade Narodne Demokrats
 
 <a id="cl2-st66"></a>REPUBLIKE ALŽIR
 
-#### predsednik Vlade
+<a id="cl2-st67"></a>predsednik Vlade
 
 ###### Član 3 – Sifi Grieb
 

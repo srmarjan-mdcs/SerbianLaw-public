@@ -732,6 +732,8 @@ o potvrđivanju Ugovora o zajmu (Izgradnja autoputa E-80 Niš–Merdare, deonica
 
 <a id="cl2-st345"></a>Ukupan Zajam:
 
-###### Član 3 – 85.000.000
+<a id="cl2-st346"></a>85.000.000
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

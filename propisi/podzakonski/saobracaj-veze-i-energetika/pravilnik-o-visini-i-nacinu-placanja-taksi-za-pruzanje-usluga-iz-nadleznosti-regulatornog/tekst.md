@@ -394,9 +394,11 @@ o visini i načinu plaćanja taksi za pružanje usluga iz nadležnosti Regulator
 
 <a id="cl12-st57"></a>10)
 
-##### Radiodeterminacijska radio-stanica ‒ radar
+<a id="cl12-st58"></a>Radiodeterminacijska radio-stanica ‒ radar
 
-###### Član 13 – 41.516,00
+<a id="cl12-st59"></a>41.516,00
+
+###### Član 13
 
 <a id="cl13-st1"></a>Za izdavanje duplikata izveštaja o tehničkom pregledu radio-stanice, plaća se 10% od iznosa utvrđenog u članu 12. ovog pravilnika.
 

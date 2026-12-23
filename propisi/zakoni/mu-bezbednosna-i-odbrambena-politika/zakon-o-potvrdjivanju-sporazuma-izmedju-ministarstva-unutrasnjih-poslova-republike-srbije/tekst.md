@@ -107,8 +107,10 @@ o potvrđivanju Sporazuma između Ministarstva unutrašnjih poslova Republike Sr
 
 <a id="cl2-st21"></a>Za Ministarstvo za zaštitu građana
 
-#### Republike Grčke
+<a id="cl2-st22"></a>Republike Grčke
 
-###### Član 3 – ___________________________
+<a id="cl2-st23"></a>___________________________
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovoriˮ.

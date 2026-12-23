@@ -9498,9 +9498,11 @@ o utvrđivanju radnih mesta, odnosno poslova u Upravi za izvršenje zavodskih sa
 
 <a id="cl2-st4712"></a>Odsek za materijalno-finansijske poslove
 
-#### 1563
+<a id="cl2-st4713"></a>1563
 
-###### Član 3 – za poslove depozita i kantine
+<a id="cl2-st4714"></a>za poslove depozita i kantine
+
+###### Član 3
 
 <a id="cl3-st1"></a>Zaposlena lica na poslovima izvršenja krivičnih sankcija koja rade na radnim mestima iz člana 2. ovog pravilnika, obavljaju poslove u skladu sa Pravilnikom o unutrašnjoj organizaciji i sistematizaciji radnih mesta u Ministarstvu pravde i pravilnicima o unutrašnjoj organizaciji i sistematizaciji radnih mesta u zavodima za izvršenje zavodskih sankcija, koji čine sastavni deo Pravilnika o unutrašnjoj organizaciji i sistematizaciji radnih mesta u Ministarstvu pravde.
 

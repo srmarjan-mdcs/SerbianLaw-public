@@ -234,6 +234,8 @@ o potvrđivanju Izmena i dopuna Sektorskog sporazuma između Vlade Republike Srb
 
 <a id="cl2-st100"></a>Operativne grupe za inovaciona partnerstva (IP) koje se sastoje od najmanje tri aktera iz različitih grupa, na primer, poljoprivredni proizvođači, savetodavci, istraživači, nevladine organizacije, sopstvenici šuma i agro-biznisa i deluju u poljoprivredi, šumarstvu, akvakulturi ili preradi hrane.
 
-###### Član 3 – …
+<a id="cl2-st101"></a>…
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

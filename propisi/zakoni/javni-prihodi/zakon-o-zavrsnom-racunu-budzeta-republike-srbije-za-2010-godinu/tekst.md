@@ -748,9 +748,11 @@ o završnom računu budžeta Republike Srbije za 2010. godinu
 
 <a id="cl2-st362"></a>Otplata glavnice po garancijama
 
-#### 5.125.000.000
+<a id="cl2-st363"></a>5.125.000.000
 
-###### Član 3 – 4.831.032.984
+<a id="cl2-st364"></a>4.831.032.984
+
+###### Član 3
 
 <a id="cl3-st1"></a>Sredstva za finansiranje rezultata koji je utvrđen u članu 2. ovog zakona i sadrži budžetski deficit (79.954.242.190 dinara), izdatke za nabavku finansijske imovine (25.059.871.832 dinara) i izdatke po osnovu otplate glavnice duga (245.132.715.417 dinara), obezbeđena su u ukupnom iznosu od 350.146.829.440 dinara i to iz: kredita u iznosu od 79.906.794.538 dinara, emitovanja državnih hartija od vrednosti u iznosu od 254.779.433.333 dinara i ostvarenih i neutrošenih primanja od prodaje finansijske imovine u iznosu od 15.460.601.569 dinara.
 

@@ -268,8 +268,10 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Kipar
 
 <a id="cl2-st119"></a>Za Vladu
 
-#### Republike Kipar
+<a id="cl2-st120"></a>Republike Kipar
 
-###### Član 3 – ________________________
+<a id="cl2-st121"></a>________________________
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

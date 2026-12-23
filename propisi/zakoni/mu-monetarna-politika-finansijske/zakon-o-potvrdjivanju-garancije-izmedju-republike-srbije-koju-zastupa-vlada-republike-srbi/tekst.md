@@ -1382,7 +1382,7 @@ o potvrđivanju Garancije između Republike Srbije koju zastupa Vlada Republike 
 
 <a id="cl2-st640"></a>Email: stef.lux@db.com / galina.zimmer@db.com /
 
-#### christian.gales@db.com
+<a id="cl2-st641"></a>christian.gales@db.com
 
 ###### Član 3 – Broj telefona: +352 421222970
 

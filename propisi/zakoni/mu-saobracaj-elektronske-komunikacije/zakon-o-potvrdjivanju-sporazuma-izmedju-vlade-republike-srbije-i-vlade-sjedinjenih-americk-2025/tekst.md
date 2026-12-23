@@ -113,8 +113,10 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Sjedinjenih Ame
 
 <a id="cl2-st35"></a>JOSE W. FERNANDEZ, s.r.
 
-#### ministar spoljnih poslova
+<a id="cl2-st36"></a>ministar spoljnih poslova
 
-###### Član 3 – podsekretar za ekonomski rast, energetiku i životnu sredinu
+<a id="cl2-st37"></a>podsekretar za ekonomski rast, energetiku i životnu sredinu
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

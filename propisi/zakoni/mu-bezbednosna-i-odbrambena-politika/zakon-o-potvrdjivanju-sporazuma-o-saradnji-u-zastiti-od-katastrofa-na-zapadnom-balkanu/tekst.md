@@ -538,8 +538,10 @@ o potvrđivanju Sporazuma o saradnji u zaštiti od katastrofa na Zapadnom Balkan
 
 <a id="cl2-st239"></a>Zoran Zaev, s.r.
 
-#### predsednik Vlade Republike Severne Makedonije
+<a id="cl2-st240"></a>predsednik Vlade Republike Severne Makedonije
 
-###### Član 3 – ___________________________
+<a id="cl2-st241"></a>___________________________
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

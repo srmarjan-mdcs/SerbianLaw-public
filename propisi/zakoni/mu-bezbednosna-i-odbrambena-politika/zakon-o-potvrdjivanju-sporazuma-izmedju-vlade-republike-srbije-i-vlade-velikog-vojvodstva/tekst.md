@@ -234,8 +234,10 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Velikog Vojvods
 
 <a id="cl2-st66"></a>Za Vladu
 
-#### Velikog Vojvodstva Luksemburg
+<a id="cl2-st67"></a>Velikog Vojvodstva Luksemburg
 
-###### Član 3 – ____________________
+<a id="cl2-st68"></a>____________________
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku RS – Međunarodni ugovori”.

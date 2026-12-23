@@ -932,6 +932,8 @@ o potvrđivanju Ugovora o zajmu Projekat daljinskog grejanja u Kragujevcu, izme�
 
 <a id="cl2-st448"></a>Ukupno Deo 2/Tranša 2:
 
-###### Član 3 – 4.000.000
+<a id="cl2-st449"></a>4.000.000
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

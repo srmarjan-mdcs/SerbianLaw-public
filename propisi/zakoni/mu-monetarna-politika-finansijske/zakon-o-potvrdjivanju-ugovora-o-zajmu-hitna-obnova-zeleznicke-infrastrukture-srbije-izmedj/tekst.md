@@ -766,6 +766,8 @@ o potvrđivanju Ugovora o zajmu (Hitna obnova železničke infrastrukture Srbije
 
 <a id="cl2-st361"></a>Ukupno Zajam:
 
-###### Član 3 – 50.000.000
+<a id="cl2-st362"></a>50.000.000
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

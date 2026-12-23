@@ -250,7 +250,7 @@ o potvrđivanju Sporazuma o socijalnoj sigurnosti između Republike Srbije i Kan
 
 <a id="cl2-st66"></a>ZA KANADU
 
-#### ambasador Kanade u Republici Srbiji
+<a id="cl2-st67"></a>ambasador Kanade u Republici Srbiji
 
 ###### Član 3 – Roman Vaščuk, s.r
 

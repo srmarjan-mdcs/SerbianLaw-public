@@ -76,8 +76,6 @@ o rešavanju sukoba zakona i nadležnosti u statusnim, porodičnim i naslednim o
 
 <a id="cl14-st1"></a>Ako je po pravilima međunarodnog prava za utvrđivanje uslova za zaključenje braka stranog državljanina ili lica bez državljanstva merodavno pravo Savezne Republike Jugoslavije*, uslovi za zaključenje braka utvrđuju se po pravu republike * na čijoj teritoriji on ima prebivalište, a ako nema prebivalište na teritoriji Savezne Republike Jugoslavije*, merodavno je pravo republike * na čijoj se teritoriji brak zaključuje.
 
-<a id="cl14-st2"></a>* „Službeni list SRJ”, broj 46/96.
-
 ###### Član 15
 
 <a id="cl15-st1"></a>Za oblik zaključenja braka merodavno je pravo republike * na čijoj se teritoriji brak zaključuje.

@@ -730,9 +730,11 @@ o završnom računu budžeta Republike Srbije za 2011. godinu
 
 <a id="cl2-st353"></a>Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
 
-#### 87.541.486.481
+<a id="cl2-st354"></a>87.541.486.481
 
-###### Član 3 – 39.183.570.921
+<a id="cl2-st355"></a>39.183.570.921
+
+###### Član 3
 
 <a id="cl3-st1"></a>Sredstva za finansiranje budžetskog deficita (111.305.038.754 dinara), nabavku finansijske imovine u cilju sprovođenja javnih politika (24.569.195.994 dinara) i izdatke za nabavku finansijske imovine i otplatu glavnice po osnovu dugova domaćim i stranim kreditorima (293.949.453.317 dinara) za direktne i indirektne obaveze Republike Srbije ostvarena u ukupnom iznosu od 429.823.688.065 dinara, obezbeđena su iz primljenih kredita od domaćih i stranih finansijskih komercijalnih i multilateralnih instituacija i inostranih vlada u iznosu od 46.965.485.896 dinara, primanja od emitovanja domaćih hartija od vrednosti u iznosu od 331.512.386.095 dinara, primanja od emitovanja inostranih hartija od vrednosti u iznosu od 77.855.225.317 dinara i primanja od otplate kredita u iznosu od 1.137.469.103 dinara.
 

@@ -292,8 +292,10 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Bugar
 
 <a id="cl2-st125"></a>Mladen Marinov, s.r.
 
-#### potpredsednik Vlade i
+<a id="cl2-st126"></a>potpredsednik Vlade i
 
-###### Član 3 – ministar unutrašnjih poslova
+<a id="cl2-st127"></a>ministar unutrašnjih poslova
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

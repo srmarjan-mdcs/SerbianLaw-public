@@ -586,9 +586,11 @@ o budžetu Republike Srbije za 2018. godinu
 
 <a id="cl1-st283"></a>30.286.000.000
 
-#### Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
+<a id="cl1-st284"></a>Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
 
-###### Član 2 – 763.471.000
+<a id="cl1-st285"></a>763.471.000
+
+###### Član 2
 
 <a id="cl2-st1"></a>Potrebna sredstva za finansiranje budžetskog deficita, nabavku finansijske imovine i otplatu glavnice po osnovu dugova domaćim i stranim zajmodavcima za direktne i indirektne obaveze Republike Srbije (uključujući i operacije sa zamenom duga pre roka dospeća) iz člana 1. ovog zakona u ukupnom iznosu od 675.736.529.000 dinara, planirano je da se obezbede iz zajmova domaćih i međunarodnih komercijalnih i multilateralnih finansijskih institucija i inostranih vlada u iznosu od najviše 129.000.000.000 dinara, kroz emitovanje državnih hartija od vrednosti (državnih zapisa i obveznica na domaćem finansijskom tržištu u domaćoj i stranoj valuti) u iznosu od najviše 425.000.000.000 dinara i iz primanja ostvarenih od emisije evroobveznica (državnih hartija od vrednosti emitovanih na međunarodnom finansijskom tržištu u domaćoj i stranoj valuti) u iznosu od najviše 121.700.000.000 dinara.
 
@@ -7152,9 +7154,11 @@ o budžetu Republike Srbije za 2018. godinu
 
 <a id="cl4-st364"></a>ukupno
 
-#### 3.622.485.000
+<a id="cl4-st365"></a>3.622.485.000
 
-###### Član 5 – 7.689.868.000
+<a id="cl4-st366"></a>7.689.868.000
+
+###### Član 5
 
 <a id="cl5-st1"></a>Pregled planiranih kapitalnih izdataka budžetskih korisnika za tekuću i naredne dve budžetske godine:
 
@@ -8372,9 +8376,11 @@ o budžetu Republike Srbije za 2018. godinu
 
 <a id="cl5-st608"></a>78.971.622.000
 
-#### 86.633.805.000
+<a id="cl5-st609"></a>86.633.805.000
 
-###### Član 6 – 83.411.931.000
+<a id="cl5-st610"></a>83.411.931.000
+
+###### Član 6
 
 <a id="cl6-st1"></a>U okviru Razdela 21 – Ministarstvo privrede, Program 1510 – Privlačenje investicija, Funkcija 410 – Opšti ekonomski i komercijalni poslovi i poslovi po pitanju rada, Programska aktivnost/Projekat 0003 – Ulaganja od posebnog značaja, planirana su sredstva za izmirenje obaveza po ugovorima radi podsticanja investicija u privredi, i to:
 
@@ -9488,7 +9494,9 @@ o budžetu Republike Srbije za 2018. godinu
 
 <a id="cl35-st441"></a>UKUPNO:
 
-###### Član 36 – 33.307.366.000
+<a id="cl35-st442"></a>33.307.366.000
+
+###### Član 36
 
 <a id="cl36-st1"></a>Naloge za izvršavanje izdataka na teritoriji Autonomne pokrajine Kosovo i Metohija, koji se finansiraju iz budžeta Republike Srbije zajednički izdaju ministar u čijem su razdelu obezbeđena sredstva za te izdatke i direktor Kancelarije za Kosovo i Metohiju.
 

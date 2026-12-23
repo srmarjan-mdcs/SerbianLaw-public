@@ -930,7 +930,7 @@ o potvrđivanju Ugovora o izmenama i dopunama koji se odnosi na MIGA Ugovor o kr
 
 <a id="cl2-st430"></a>Raj.subba@jpmorgan.com
 
-#### tsd.export.finance.emea@jpmchase.com
+<a id="cl2-st431"></a>tsd.export.finance.emea@jpmchase.com
 
 ###### Član 3 – Za: Romina Coates/Raj Subba
 

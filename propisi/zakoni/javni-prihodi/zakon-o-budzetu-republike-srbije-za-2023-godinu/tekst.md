@@ -1158,7 +1158,9 @@ o budžetu Republike Srbije za 2023. godinu
 
 <a id="cl39-st441"></a>UKUPNO:
 
-###### Član 40 – 33.307.366.000
+<a id="cl39-st442"></a>33.307.366.000
+
+###### Član 40
 
 <a id="cl40-st1"></a>Naloge za izvršavanje izdataka na teritoriji Autonomne pokrajine Kosovo i Metohija, koji se finansiraju iz budžeta Republike Srbije zajednički izdaju ministar u čijem su razdelu obezbeđena sredstva za te izdatke i direktor Kancelarije za Kosovo i Metohiju.
 
