@@ -397,6 +397,16 @@ o potvrđivanju Ugovora između Republike Srbije i Republike Angole o otklanjanj
 
 <a id="cl2-st76"></a>Sačinjeno u Beogradu ovog 9. dana juna 2026. godine, u dva originalna primerka, na srpskom, portugalskom i engleskom jeziku, s tim što su oba primerka podjednako verodostojna. U slučaju razlike u tumačenju, merodavan je engleski tekst.
 
+<a id="cl2-st77"></a>ZA
+
+<a id="cl2-st78"></a>REPUBLIKU SRBIJU
+
+<a id="cl2-st79"></a>ZA
+
+<a id="cl2-st80"></a>REPUBLIKU ANGOLU
+
+<a id="cl2-st81"></a>Adrijana Mesarović
+
 #### Vera Esperança dos Santos
 
 ###### Član 3 – Daves de Sousa

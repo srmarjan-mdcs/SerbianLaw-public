@@ -854,7 +854,7 @@ o Ustavnom sudu
 
 <a id="cl89-st4"></a>Odluka Ustavnog suda kojom je uvažena ustavna žalba ima pravno dejstvo od dana dostavljanja učesnicima u postupku.
 
-###### Član 90 – (Odluka US)
+###### Član 90
 
 ###### Član 91
 
@@ -1079,3 +1079,7 @@ o Ustavnom sudu
 ###### Član 4
 
 <a id="izm-63-2026-cl4-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbijeˮ, a odredbe člana 1. ovog zakona počinju da se primenjuju po isteku šest meseci od stupanja na snagu ovog zakona.
+
+## Potpis i prilozi (posle člana 118)
+
+ODREDBE KOJE NISU UNETE U "PREČIŠĆENI TEKST" ZAKONA

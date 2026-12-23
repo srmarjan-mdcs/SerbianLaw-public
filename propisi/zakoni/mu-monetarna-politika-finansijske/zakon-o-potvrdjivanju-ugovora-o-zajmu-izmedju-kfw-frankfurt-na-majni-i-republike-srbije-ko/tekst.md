@@ -1518,6 +1518,8 @@ o potvrđivanju Ugovora o zajmu između KfW, Frankfurt na Majni i Republike Srbi
 
 <a id="cl2-st711"></a>Srdačan pozdrav,
 
+<a id="cl2-st712"></a>KfW
+
 #### _________________________
 
 ###### Član 3 – _________________________

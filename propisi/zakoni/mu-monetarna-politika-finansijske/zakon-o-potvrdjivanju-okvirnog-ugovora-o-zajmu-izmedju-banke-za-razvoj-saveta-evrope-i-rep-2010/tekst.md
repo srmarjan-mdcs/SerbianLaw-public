@@ -686,6 +686,22 @@ Boris Tadić, s.r.
 
 <a id="cl2-st331"></a>PRILOG 2 PROPRATNO PISMO (OBRASCI):
 
+<a id="cl2-st332"></a>- Prilog 2a: Propratno pismo za zajam u evrima sa fiksnom kamatnom stopom
+
+<a id="cl2-st333"></a>- Prilog 2b: Propratno pismo za zajam u evrima sa varijabilnom kamatnom stopom
+
+<a id="cl2-st334"></a>PRILOG 3 IZVEŠTAJI O PRAĆENJU (OBRASCI)
+
+<a id="cl2-st335"></a>- Tabela 1a: Troškovi za opremu
+
+<a id="cl2-st336"></a>- Tabela 1b: Troškovi za smeštaj
+
+<a id="cl2-st337"></a>- Tabela 2: Korišćenje kredita
+
+<a id="cl2-st338"></a>- Tabela 3: Izvori finansiranja
+
+<a id="cl2-st339"></a>- Tabela 4: Plan nabavke
+
 #### PRILOG 4 TEHNIČKI POKAZATELJI
 
 ###### Član 3

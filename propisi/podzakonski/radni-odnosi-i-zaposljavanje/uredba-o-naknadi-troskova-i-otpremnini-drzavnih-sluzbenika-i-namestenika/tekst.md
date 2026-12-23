@@ -97,8 +97,6 @@ o naknadi troškova i otpremnini državnih službenika i nameštenika
 
 <a id="cl9-st1"></a>Državnom službeniku i namešteniku isplaćuje se dnevnica za službeno putovanje u zemlji koja iznosi 1000 dinara.
 
-##### **Službeni glasnik RS, broj 119/2023
-
 ###### Član 10 – Određivanje dnevnice prema trajanju službenog putovanja u zemlji
 
 <a id="cl10-st1"></a>Dnevnica za službeno putovanje u zemlji računa se od časa polaska na službeno putovanje do časa povratka sa službenog putovanja.

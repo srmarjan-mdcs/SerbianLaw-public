@@ -142,6 +142,7 @@ export async function stanje(db: D1Database): Promise<Stanje> {
     najnoviji_glasnik_datum: m.najnoviji_glasnik_datum ?? null,
     opis: `Baza ažurirana ${m.azurirano ?? "?"}; najnoviji „Sl. glasnik RS“ u korpusu: br. ${m.najnoviji_glasnik ?? "?"}` +
       (m.najnoviji_glasnik_datum ? ` (${m.najnoviji_glasnik_datum})` : "") +
+      (m.pracenje_glasnika ? `; Glasnik pregledan zaključno sa br. ${m.pracenje_glasnika}` : "") +
       ". Izmene objavljene posle toga nisu uključene.",
   };
 }

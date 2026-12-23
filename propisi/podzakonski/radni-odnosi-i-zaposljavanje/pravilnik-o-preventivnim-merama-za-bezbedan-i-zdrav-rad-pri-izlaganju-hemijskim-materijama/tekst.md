@@ -47,7 +47,7 @@ o preventivnim merama za bezbedan i zdrav rad pri izlaganju hemijskim materijama
 
 <a id="cl4-st3"></a>Obavezujuće granične vrednosti izloženosti hemijskim materijama na radnom mestu i Obavezujuće biološke granične vrednosti odštampane su uz ovaj pravilnik i čine njegov sastavni deo.
 
-#### 1. Procenjivanje rizika u odnosu na opasne hemijske materije
+#### III. Obaveze poslodavca – 1. Procenjivanje rizika u odnosu na opasne hemijske materije
 
 ###### Član 5
 
@@ -176,7 +176,7 @@ o preventivnim merama za bezbedan i zdrav rad pri izlaganju hemijskim materijama
 
 <a id="cl9-st5"></a>Snabdevači ili proizvođači opasnih hemijskih materija dužni su da na zahtev poslodavca obezbede sve podatke o opasnim hemijskim materijama koji su potrebni za procenu rizika u smislu člana 5. stav 1. ovog pravilnika.
 
-#### 1. Zabrane
+#### IV. Ostale odredbe – 1. Zabrane
 
 ###### Član 10
 

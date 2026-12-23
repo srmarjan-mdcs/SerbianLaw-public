@@ -99,6 +99,14 @@ o potvrđivanju Sporazuma između Ministarstva unutrašnjih poslova Republike Sr
 
 <a id="cl2-st17"></a>Potpisano u Aleksandropolisu, dana 9. oktobra 2022. godine, u dva originalna primerka, svaki na srpskom, grčkom i engleskom jeziku pri čemu su svi tekstovi jednako verodostojni. U slučaju razlike u tumačenju, merodavan je tekst na engleskom jeziku.
 
+<a id="cl2-st18"></a>Za Ministarstvo unutrašnjih
+
+<a id="cl2-st19"></a>poslova Republike Srbije
+
+<a id="cl2-st20"></a>___________________________
+
+<a id="cl2-st21"></a>Za Ministarstvo za zaštitu građana
+
 #### Republike Grčke
 
 ###### Član 3 – ___________________________

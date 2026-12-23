@@ -27,3 +27,7 @@ o produženju roka važenja Posebnog kolektivnog ugovora za javna preduzeća u k
 <a id="cl2-st6"></a>Grad Požarevac
 
 <a id="cl2-st7"></a>Gradonačelnik grada Požarevca,
+
+## Potpis i prilozi (posle člana 2)
+
+Saša Pavlović, s.r

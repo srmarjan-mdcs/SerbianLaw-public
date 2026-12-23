@@ -1680,6 +1680,8 @@ o potvrđivanju Sporazuma o zajmu između KfW, Frankfurt na Majni („KfW”) i 
 
 <a id="cl2-st763"></a>S poštovanjem,
 
+<a id="cl2-st764"></a>KfW
+
 #### ____________________
 
 ###### Član 3 – _____________________

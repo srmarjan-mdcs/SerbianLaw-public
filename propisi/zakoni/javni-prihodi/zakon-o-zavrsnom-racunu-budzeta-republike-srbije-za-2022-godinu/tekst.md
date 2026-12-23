@@ -874,6 +874,80 @@ o završnom računu budžeta Republike Srbije za 2022. godinu
 
 <a id="cl2-st425"></a>Primanja od emitovanja hartija od vrednosti na međunarodnom finansijskom tržištu (Evroobveznice – državne hartije od vrednosti emitovane na međunarodnom finansijskom tržištu u domaćoj i stranoj valuti – priliv po prodajnoj ceni)
 
+<a id="cl2-st426"></a>9121
+
+<a id="cl2-st427"></a>39.903.250.000
+
+<a id="cl2-st428"></a>Primanja od domaćeg i inostranog zaduživanja (primljeni krediti od domaćih i inostranih finansijskih komercijalnih i multilateralnih institucija i inostranih vlada)
+
+<a id="cl2-st429"></a>9112-9119 9122-9129
+
+<a id="cl2-st430"></a>450.000.000.000
+
+<a id="cl2-st431"></a>396.671.298.420
+
+<a id="cl2-st432"></a>Primanja od prodaje domaće finansijske imovine
+
+<a id="cl2-st433"></a>92
+
+<a id="cl2-st434"></a>6.600.000.000
+
+<a id="cl2-st435"></a>15.984.366.102
+
+<a id="cl2-st436"></a>Izdaci za otplatu glavnice i nabavku finansijske imovine
+
+<a id="cl2-st437"></a>6
+
+<a id="cl2-st438"></a>538.784.874.000
+
+<a id="cl2-st439"></a>325.479.157.807
+
+<a id="cl2-st440"></a>Izdaci za otplatu kredita
+
+<a id="cl2-st441"></a>61
+
+<a id="cl2-st442"></a>406.812.517.000
+
+<a id="cl2-st443"></a>325.091.468.832
+
+<a id="cl2-st444"></a>Otplata glavnice domaćim kreditorima
+
+<a id="cl2-st445"></a>611
+
+<a id="cl2-st446"></a>279.195.626.000
+
+<a id="cl2-st447"></a>230.349.819.652
+
+<a id="cl2-st448"></a>Otplata glavnice stranim kreditorima
+
+<a id="cl2-st449"></a>612
+
+<a id="cl2-st450"></a>123.916.891.000
+
+<a id="cl2-st451"></a>91.211.100.619
+
+<a id="cl2-st452"></a>Otplata glavnice po garancijama
+
+<a id="cl2-st453"></a>613
+
+<a id="cl2-st454"></a>3.700.000.000
+
+<a id="cl2-st455"></a>3.530.548.561
+
+<a id="cl2-st456"></a>Izdaci za nabavku finansijske imovine
+
+<a id="cl2-st457"></a>62
+
+<a id="cl2-st458"></a>131.972.357.000
+
+<a id="cl2-st459"></a>387.688.975
+
+<a id="cl2-st460"></a>Promena stanja na računu
+
+<a id="cl2-st461"></a>(pozitivna – povećanje gotovinskih sredstava
+
+<a id="cl2-st462"></a>negativna – smanjenje gotovinskih sredstava)
+
 #### -61.284.874.000
 
 ###### Član 3 – 95.429.131.941

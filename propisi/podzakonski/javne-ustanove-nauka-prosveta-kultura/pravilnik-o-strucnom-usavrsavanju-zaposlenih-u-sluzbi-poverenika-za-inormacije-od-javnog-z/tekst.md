@@ -8,13 +8,13 @@ o stručnom usavršavanju zaposlenih u Službi Poverenika za informacije od javn
 
 „Službeni glasnik RS“, broj 33 od 10. aprila 2007.
 
-#### Deo prvi
+## Deo prvi
 
 ###### Član 1 – Sadržina Pravilnika
 
 <a id="cl1-st1"></a>Ovim pravilnikom se bliže uređuju ciljevi, zadaci, sadržina, obim i način finasiranja stručnog usavršavanja zaposlenih u Službi Poverenika za informacije od javnog značaja (u daljem tekstu: Služba Poverenika) kao i regulisanje međusobnih prava i obaveza povodom stručnog usavršavanja.
 
-#### Deo drugi
+## Deo drugi
 
 ###### Član 2 – Ciljevi i zadaci stručnog usavršavanja
 
@@ -52,7 +52,7 @@ o stručnom usavršavanju zaposlenih u Službi Poverenika za informacije od javn
 
 <a id="cl8-st1"></a>Međusobna prava i obaveze zaposlenih i Službe Poverenika povodom stručnog usavršavanja uređuju se ugovorom Poverenika i zaposlenog.
 
-#### Deo treći
+## Deo treći
 
 ###### Član 9 – Stupanje na snagu
 

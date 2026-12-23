@@ -132,6 +132,38 @@ o potvrđivanju Izmene i dopune br. 1 Ugovora o zajmu potpisanog između Fonda z
 
 <a id="cl2-st48"></a>Kao potvrda navedenog, ova Izmena i dopuna je potpisana u 2 originalna primerka.
 
+<a id="cl2-st49"></a>Za/Vlada Republike Srbije
+
+<a id="cl2-st50"></a>Za/Fond za razvoj Abu Dabi
+
+<a id="cl2-st51"></a>Slavica Savičić
+
+<a id="cl2-st52"></a>Muhamed Saif al Suvaidi
+
+<a id="cl2-st53"></a>Državni sekretar u
+
+<a id="cl2-st54"></a>Generalni direktor
+
+<a id="cl2-st55"></a>Ministarstvu finansija
+
+<a id="cl2-st56"></a>Izmenjeni Prilog (I)
+
+<a id="cl2-st57"></a>Raspored otplate Finansiranje podrške budžetu Republike Srbije
+
+<a id="cl2-st58"></a>Broj izmirenja
+
+<a id="cl2-st59"></a>Datum dospeća rate
+
+<a id="cl2-st60"></a>Ukupan iznos dospele rate
+
+<a id="cl2-st61"></a>(bez kamate)
+
+<a id="cl2-st62"></a>1
+
+<a id="cl2-st63"></a>09/12/2026
+
+<a id="cl2-st64"></a>1.000.000.000
+
 #### Ukupno u USD (jedna milijarda američkih dolara)
 
 ###### Član 3 – 1.000.000.000

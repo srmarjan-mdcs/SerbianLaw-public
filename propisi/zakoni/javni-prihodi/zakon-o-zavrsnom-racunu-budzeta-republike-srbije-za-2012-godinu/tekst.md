@@ -1078,6 +1078,30 @@ o završnom računu budžeta Republike Srbije za 2012. godinu
 
 <a id="cl2-st527"></a>učešće u kapitalu FIAT Automobili Srbija a.d.
 
+<a id="cl2-st528"></a>621
+
+<a id="cl2-st529"></a>1.783.132.000
+
+<a id="cl2-st530"></a>1.783.131.566
+
+<a id="cl2-st531"></a>nabavka strane finansijske imovine
+
+<a id="cl2-st532"></a>622
+
+<a id="cl2-st533"></a>220.603.000
+
+<a id="cl2-st534"></a>123.700.000
+
+<a id="cl2-st535"></a>ostala nabavka finansijske imovine
+
+<a id="cl2-st536"></a>621
+
+<a id="cl2-st537"></a>492.340.000
+
+<a id="cl2-st538"></a>452.419.109
+
+<a id="cl2-st539"></a>Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
+
 #### 43.966.964
 
 ###### Član 3 – 19.861.090.979

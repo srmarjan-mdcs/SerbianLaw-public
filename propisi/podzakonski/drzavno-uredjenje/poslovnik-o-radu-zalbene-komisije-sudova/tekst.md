@@ -8,7 +8,7 @@ o radu Žalbene komisije sudova
 
 „Službeni glasnik RS“, br. 2 od 15. januara 2010, 88 od 29. septembra 2017, 37 od 26. aprila 2024.
 
-#### OPŠTE ODREDBE
+## Deo prvi: OPŠTE ODREDBE
 
 ###### Član 1 – Predmet poslovnika
 
@@ -34,7 +34,7 @@ o radu Žalbene komisije sudova
 
 <a id="cl4-st5"></a>U dnu pečata ispisano je sedište Komisije – Beograd.
 
-#### ORGANIZACIJA I RAD KOMISIJE
+## Deo drugi: ORGANIZACIJA I RAD KOMISIJE
 
 ###### Član 5 – Sastav Komisije
 
@@ -98,7 +98,7 @@ o radu Žalbene komisije sudova
 
 <a id="cl12-st1"></a>Administrativna kancelarija Visokog saveta sudstva vrši stručno-tehničke i administrativne poslove za Komisiju kao što su: prijem žalbi i drugih podnesaka, vođenje upisnika predmeta Komisije, osnivanje predmeta, popis spisa, združivanje podnesaka, predaja predmeta i pismena u rad izvestiocu, popunjavanje i dostavljanje poziva za usmenu raspravu, sastavljanje zapisnika na sednicama, vođenje zapisnika o većanju i glasanju, otpremanje spisa prvostepenom organu i dostavljanje pismena, kucanje odluka, fotokopiranje i drugi slični poslovi potrebni za nesmetan rad Komisije.
 
-#### POSTUPANJE PO ŽALBAMA
+## Deo treći: POSTUPANJE PO ŽALBAMA
 
 ###### Član 13 – Zavođenje u upisnik i osnivanje predmeta
 
@@ -180,7 +180,7 @@ o radu Žalbene komisije sudova
 
 <a id="cl23-st2"></a>Komisija može dostaviti svoju odluku strankama ako razlozi hitnosti ili blagovremenosti to zahtevaju.
 
-#### ZAVRŠNE ODREDBE
+## Deo četvrti: ZAVRŠNE ODREDBE
 
 ###### Član 24 – Stupanje na snagu poslovnika
 

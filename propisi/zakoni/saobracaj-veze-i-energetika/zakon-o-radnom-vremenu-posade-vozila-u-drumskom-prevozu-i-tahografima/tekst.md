@@ -606,8 +606,6 @@ o radnom vremenu posade vozila u drumskom prevozu i tahografima
 
 <a id="cl31-st9"></a>Bliži opis poslova iz stava 1. ovog člana sadržinu Uverenja o ispravnosti tahografa i informativne nalepnice i način vođenja evidencija iz st. 7. i 8. ovog člana donosi ministar na predlog Agencije.
 
-#### **Službeni glasnik RS, broj 96/2025
-
 ###### Član 32 – Dozvola
 
 <a id="cl32-st1"></a>Poslove iz člana 31. ovog zakona može da obavlja privredno društvo, odnosno javno preduzeće koje ispunjava propisane uslove i koje ima dozvolu izdatu u skladu sa odredbama ovog zakona.

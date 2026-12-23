@@ -252,7 +252,7 @@ o potvrđivanju Ugovora između Republike Srbije i Sjedinjenih Američkih Držav
 
 <a id="cl2-st78"></a>SAČINJENO u Beogradu, u dva prepisa, ovog 15. dana meseca avgusta, 2016. godine na srpskom i engleskom jeziku, s tim da su oba teksta podjednako merodavna.
 
-#### Nj.E. AMBASADOR
+#### Za Republiku Srbiju – MINISTAR PRAVDE – Nela Kuburović – Za Sjedinjene Američke Države – Nj.E. AMBASADOR
 
 ###### Član 3 – Kajl Skat
 

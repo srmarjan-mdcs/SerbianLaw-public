@@ -4,7 +4,7 @@ o zaštiti prava i sloboda nacionalnih manjina
 
 „Službeni list SRJ”, broj 11 od 27. februara 2002, „Službeni glasnik RS“, br. 72 od 3. septembra 2009 - dr. zakon, 97 od 6. novembra 2013 - US, 47 od 20. juna 2018.
 
-#### OPŠTE ODREDBE
+## Deo prvi: OPŠTE ODREDBE
 
 ###### Član 1 – Predmet zakona
 
@@ -22,7 +22,7 @@ o zaštiti prava i sloboda nacionalnih manjina
 
 <a id="cl2-st2"></a>Nacionalnim manjinama u smislu ovog zakona smatraće se sve grupe državljana koji se nazivaju ili određuju kao narodi, nacionalne i etničke zajednice, nacionalne i etničke grupe, nacionalnosti i narodnosti, a ispunjavaju uslove iz stava 1. ovog člana.
 
-#### OSNOVNA NAČELA
+## Deo drugi: OSNOVNA NAČELA
 
 ###### Član 3 – Zabrana diskriminacije
 
@@ -72,7 +72,7 @@ o zaštiti prava i sloboda nacionalnih manjina
 
 <a id="cl8-st1"></a>Ovim zakonom se ne smanjuje dostignuti nivo manjinskih prava zajemčenih Ustavom, opšteprihvaćenim pravilima međunarodnog prava i potvrđenim međunarodnim ugovorima.
 
-#### PRAVA NA OČUVANJE POSEBNOSTI
+## Deo treći: PRAVA NA OČUVANJE POSEBNOSTI
 
 ###### Član 9 – Izbor i upotreba ličnog imena
 
@@ -200,7 +200,7 @@ o zaštiti prava i sloboda nacionalnih manjina
 
 <a id="cl17-st3"></a>Pripadnici nacionalnih manjina imaju pravo da osnivaju i održavaju medije na svom jeziku.
 
-#### DELOTVORNO UČEŠĆE U ODLUČIVANJU O PITANJIMA POSEBNOSTI, U VLASTI I U UPRAVI
+## Deo četvrti: DELOTVORNO UČEŠĆE U ODLUČIVANJU O PITANJIMA POSEBNOSTI, U VLASTI I U UPRAVI
 
 ###### Član 18 – Savet za nacionalne manjine
 
@@ -228,13 +228,13 @@ o zaštiti prava i sloboda nacionalnih manjina
 
 <a id="cl20-st1"></a>Finansiranje programa i projekata u oblasti kulture, obrazovanja, obaveštavanja i službene upotrebe jezika i pisma nacionalnih manjina sredstvima iz Budžetskog fonda za nacionalne manjine uređuje se posebnim zakonom.
 
-#### ZAŠTITA PRAVA I SLOBODA MANJINA
+## Deo peti: ZAŠTITA PRAVA I SLOBODA MANJINA
 
 ###### Član 22 – Zabrana narušavanja prava manjina
 
 <a id="cl22-st1"></a>Zabranjuju se mere koje menjaju odnos stanovništva u oblastima naseljenim nacionalnim manjinama i koje otežavaju uživanje i ostvarivanje prava pripadnika nacionalnih manjina.
 
-#### KAZNENE ODREDBE
+## Deo šesti: KAZNENE ODREDBE
 
 ###### Član 22a
 
@@ -260,7 +260,7 @@ o zaštiti prava i sloboda nacionalnih manjina
 - 1) su simboli i znamenja nacionalne manjine istaknuti protivno odredbama članu 16. stav 4. ovog zakona;
 - 2) uz znamenja i simbole nacionalne manjine pri službenoj upotrebi iz člana 16. stav 4. ovog zakona nisu istaknuta i znamenja i simboli Republike Srbije, u skladu sa članom 16. st. 5. i 6. ovog zakona.
 
-#### PRELAZNE I ZAVRŠNE ODREDBE
+## Deo sedmi: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 24
 

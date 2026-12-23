@@ -9308,6 +9308,16 @@ o potvrđivanju Ugovora o kreditnom aranžmanu u iznosu do 178.382.740,33 evra i
 
 <a id="cl2-st4451"></a>Funkcija:
 
+<a id="cl2-st4452"></a>Pomoćnik potpredsednika
+
+<a id="cl2-st4453"></a>Structured Trade & Export Finance
+
+<a id="cl2-st4454"></a>Hong Kong
+
+<a id="cl2-st4455"></a>Edward Hui
+
+<a id="cl2-st4456"></a>Generalni direktor
+
 #### Structured Trade & Export Finance
 
 ###### Član 3 – Asia Pacific

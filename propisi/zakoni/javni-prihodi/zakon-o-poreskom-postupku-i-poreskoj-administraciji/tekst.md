@@ -4,15 +4,15 @@ o poreskom postupku i poreskoj administraciji
 
 “Službeni glasnik RS”, br. 80 od 26. novembra 2002, 84 od 5. decembra 2002 - ispravka, 23 od 13. marta 2003 - ispravka, 70 od 10. jula 2003, 55 od 21. maja 2004, 61 od 18. jula 2005, 85 od 6. oktobra 2005 - dr. zakonik, 62 od 19. jula 2006 - dr. zakon, 61 od 30. juna 2007, 20 od 19. marta 2009, 72 od 3. septembra 2009 - dr. zakon, 53 od 29. jula 2010, 101 od 30. decembra 2011, 2 od 13. januara 2012 – ispravka, 93 od 28. septembra 2012, 47 od 29. maja 2013, 108 od 6. decembra 2013, 68 od 3. jula 2014, 105 od 3. oktobra 2014, 91 od 5. novembra 2015 - Autentično tumačenje, 112 od 30. decembra 2015, 15 od 25. februara 2016, 108 od 29. decembra 2016, 30 od 20. aprila 2018, 95 od 8. decembra 2018, 86 od 6. decembra 2019, 144 od 27. novembra 2020, 96 od 8. oktobra 2021, 138 od 12. decembra 2022, 94 od 28. novembra 2024, 109 od 4. decembra 2025, 80 od 31. avgusta 2026.
 
-#### PREDMET ZAKONA
+## Deo prvi: OSNOVNE ODREDBE
+
+### Glava prva: PREDMET ZAKONA
 
 ###### Član 1 – Sadržina Zakona
 
 <a id="cl1-st1"></a>Ovim zakonom uređuju se postupak utvrđivanja, naplate i kontrole javnih prihoda na koje se ovaj zakon primenjuje (u daljem tekstu: poreski postupak), prava i obaveze poreskih obveznika, registracija poreskih obveznika i poreska krivična dela i prekršaji.
 
 <a id="cl1-st2"></a>Ovim zakonom obrazuje se Poreska uprava, kao organ uprave u sastavu ministarstva nadležnog za poslove finansija, i uređuju njena nadležnost i organizacija.
-
-#### ***Službeni glasnik RS, broj 30/2018
 
 ###### Član 2 – Oblici javnih prihoda
 
@@ -40,15 +40,13 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl2b-st2"></a>Odredbe ovog zakona kojima se uređuje prenos prava svojine na pokretnim i nepokretnim stvarima na Republiku Srbiju u postupku prinudne naplate javnih prihoda koji pripadaju budžetu Republike Srbije, shodno se primenjuju i na prenos prava svojine na pokretnim i nepokretnim stvarima na jedinicu lokalne samouprave u postupku prinudne naplate izvornih javnih prihoda jedinice lokalne samouprave.
 
-#### **Službeni glasnik RS, broj 101/2011
-
 ###### Član 3 – Odnos prema drugim zakonima
 
 <a id="cl3-st1"></a>Ako je drugim zakonom pitanje iz oblasti koju uređuje ovaj zakon uređeno na drukčiji način, primenjuju se odredbe ovog zakona.
 
 <a id="cl3-st2"></a>Ako ovim zakonom nije drukčije propisano, poreski postupak se sprovodi po načelima i u skladu sa odredbama zakona kojim se uređuje opšti upravni postupak, odnosno u skladu sa odredbama zakona kojim se uređuje inspekcijski nadzor.
 
-#### NAČELA PORESKOG POSTUPKA
+### Glava druga: NAČELA PORESKOG POSTUPKA
 
 ###### Član 4 – Načelo zakonitosti
 
@@ -101,8 +99,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl7-st8"></a>U pogledu zaštite tajnih podataka, u svemu ostalom što nije propisano ovim zakonom, Poreska uprava je dužna da postupa u skladu sa zakonom koji uređuje tajnost podataka, odnosno zakonom koji uređuje zaštitu podataka o ličnosti.
 
-#### *7Službeni glasnik RS, broj 144/2020
-
 ###### Član 8 – Načelo postupanja u dobroj veri
 
 <a id="cl8-st1"></a>Strane u poreskom postupku dužne su da postupaju u dobroj veri.
@@ -117,7 +113,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl9-st3"></a>Kada su na propisima suprotan način ostvareni prihodi, odnosno stečena imovina, Poreska uprava će utvrditi poresku obavezu u skladu sa zakonom kojim se uređuje odgovarajuća vrsta poreza.
 
-#### STRANKE U PORESKOM POSTUPKU
+### Glava treća: STRANKE U PORESKOM POSTUPKU
 
 ###### Član 10 – Sadržina poreskopravnog odnosa
 
@@ -147,8 +143,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl10-st9"></a>Ako poreski obveznik u ostavljenom roku ne dostavi overeni prevod iz stava 6. ovog člana, smatra se da dokument nije ni podnet.
 
-#### *8Službeni glasnik RS, broj 80/2026
-
 ###### Član 11 – Poreska uprava u poreskom postupku
 
 <a id="cl11-st1"></a>Poreska uprava, u okviru poslova državne uprave, vodi prvostepeni poreski postupak, jedinstveni registar poreskih obveznika i poresko računovodstvo, procenjuje tržišnu vrednost nepokretnosti u skladu sa zakonom, otkriva poreska krivična dela i prekršaje i njihove izvršioce, nadležnom prekršajnom sudu podnosi zahteve za pokretanje prekršajnog postupka za poreske prekršaje, prekršaje propisane zakonom koji uređuje fiskalne kase i elektronske fiskalne uređaje, izdaje prekršajne naloge za ove prekršaje i obavlja druge poslove određene ovim zakonom.
@@ -160,8 +154,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl11-st4"></a>Akti iz stava 3. ovog člana objavljuju se na internet stranama ministarstva nadležnog za poslove finansija i Poreske uprave.
 
 <a id="cl11-st5"></a>Nadležnost organizacionih jedinica Poreske uprave određuje se aktom o unutrašnjem uređenju i sistematizaciji radnih mesta u Poreskoj upravi i objavljuje na internet stranama Poreske uprave, u delu u kome se uređuje predmetna nadležnost.
-
-#### *7Službeni glasnik RS, broj 94/2024
 
 ###### Član 12 – Poreski obveznici i drugi poreski dužnici
 
@@ -192,8 +184,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl14-st3"></a>Ako nerezident ostvaruje prihode koji se oporezuju po odbitku, za koje poreski obveznik nije dužan da podnese poresku prijavu, neće postojati obaveza određivanja punomoćnika.
 
-#### **Službeni glasnik RS, broj 93/2012
-
 ###### Član 15 – Zakonski zastupnik, poslovođa preduzetnika i privremeni staralac zaostavštine
 
 <a id="cl15-st1"></a>Zakonski zastupnici fizičkih lica (roditelji maloletnog lica, staralac poslovno nesposobnog štićenika i dr.) i pravnih lica (fizičko lice koje je kao takvo upisano u propisani registar), kao i poslovođa preduzetnika i privremeni staralac zaostavštine, ispunjavaju poreske obaveze lica koja zastupaju.
@@ -203,8 +193,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl15-st3"></a>Poreske obaveze fonda koji se prema odredbama ovog zakona smatra poreskim obveznikom ispunjava društvo za upravljanje fondom iz imovine fonda.
 
 <a id="cl15-st4"></a>Društvo za upravljanje fondom u ime i za račun fonda izvršava poslove u vezi sa poreskim obavezama fonda (podnosi prijavu za registraciju, podnosi poreske prijave, prima poreske i poresko upravne akte, vodi poslovne knjige i evidencije radi oporezivanja, vrši ispunjenje, odnosno plaćanje poreske obaveze fonda i dr.).
-
-#### ***Službeni glasnik RS, broj 144/2020
 
 ###### Član 16 – Zastupnik po službenoj dužnosti
 
@@ -226,8 +214,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl16-st6"></a>Poreska uprava ima pravo na povraćaj sredstava iz stava 5. ovog člana od poreskog obveznika.
 
-#### ****Službeni glasnik RS, broj 30/2018
-
 ###### Član 16a – Branilac po službenoj dužnosti
 
 <a id="cl16a-st1"></a>Poreska uprava – Poreska policija u predistražnom postupku, osumnjičenom koji nije obezbedio branioca, postavlja branioca po službenoj dužnosti prilikom saslušanja zbog postojanja osnova sumnje da je učinio poresko krivično delo za koje je propisana kazna zatvora od osam godina ili teža kazna, u skladu sa zakonikom kojim je uređen krivični postupak.
@@ -246,7 +232,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl17-st3"></a>Obavljanje delatnosti poreskog savetovanja uređuje se posebnim zakonom.
 
-#### PORESKA OBAVEZA
+### Glava četvrta: PORESKA OBAVEZA
 
 ###### Član 18 – Pojam i nastanak poreske obaveze
 
@@ -270,8 +256,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl19-st3"></a>Poreski obveznici – pravna lica, preduzetnici ili fizička lica, kao i fond koja obavljaju delatnost, čiji su računi u trenutku plaćanja blokirani radi izvršenja prinudne naplate kod organizacije nadležne za prinudnu naplatu, mogu međusobne novčane obaveze izmirivati i ugovaranjem promene poverioca, odnosno dužnika u određenom obligacionom odnosu (asignacija, cesija i dr.), isključivo radi ispunjenja obaveza po osnovu javnih prihoda na koje se primenjuje ovaj zakon.
 
-#### ***Službeni glasnik RS, broj 144/2020
-
 ###### Član 20 – Ispunjenje poreske obaveze u slučaju likvidacije ili stečaja
 
 <a id="cl20-st1"></a>Poresku obavezu pravnog lica u likvidaciji ispunjava likvidacioni upravnik iz novčanih sredstava pravnog lica, uključujući prihode od prodaje imovine.
@@ -285,8 +269,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl20-st5"></a>U slučaju stečaja poreskog obveznika koji se sprovodi reorganizacijom, način namirenja poreskog potraživanja i mere realizacije plana reorganizacije, odnosno unapred pripremljenog plana reorganizacije, ne mogu biti predviđeni suprotno odredbama ovog zakona i drugih poreskih propisa.
 
 <a id="cl20-st6"></a>Poresku obavezu u slučaju raspuštanja, odnosno prestanka postojanja fonda ispunjava društvo za upravljanje fondom.
-
-#### **Službeni glasnik RS, broj 144/2020
 
 ###### Član 21 – Ispunjenje poreske obaveze u slučaju statusnih promena
 
@@ -310,8 +292,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl21-st8"></a>U slučaju statusne promene fonda i ispunjenja poreske obaveze od strane društva za upravljanje fondom, shodno se primenjuju odredbe ovog člana.
 
-#### **Službeni glasnik RS, broj 94/2024
-
 ###### Član 22 – Ispunjenje poreske obaveze u slučaju smrti fizičkog lica, poslovne nesposobnosti ili proglašenja fizičkog lica za nestalo
 
 <a id="cl22-st1"></a>Poresku obavezu preminulog lica ispunjavaju naslednici, u okviru vrednosti nasleđene imovine i u srazmeri sa udelom pojedinog naslednika, u momentu prihvatanja nasledstva.
@@ -333,7 +313,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl23-st3"></a>U slučaju iz stava 1. tač. 2) i 4) ovog člana Poreska uprava donosi rešenje o prestanku poreske obaveze zbog zastarelosti, odnosno usled nenaplativosti poreske obaveze.
 
-#### PRAVA I OBAVEZE PORESKIH OBVEZNIKA
+### Glava peta: PRAVA I OBAVEZE PORESKIH OBVEZNIKA
 
 ###### Član 24 – Prava poreskih obveznika
 
@@ -358,8 +338,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl24-st3"></a>Ako sud utvrdi da su prava poreskog obveznika povređena, naknada pretrpljene štete i sudski troškovi padaju na teret budžeta Republike, odnosno na teret budžeta jedinica lokalne samouprave.
 
-#### *6Službeni glasnik RS, broj 94/2024
-
 ###### Član 25 – Obaveze poreskog obveznika
 
 <a id="cl25-st1"></a>Poreski obveznik, u skladu sa ovim zakonom, obavezan je da:
@@ -379,7 +357,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl25-st3"></a>Akt kojim se uređuju postupak, način, rokovi, sadržaj i oblik prijave kojom poreski obveznik prijavljuje poslovni prostor i poslovne prostorije, odnosno prostor i prostorije iz stava 1. tačka 1) ovog člana, donosi ministar, na predlog direktora Poreske uprave.
 
-#### IDENTIFIKACIJA I REGISTRACIJA PORESKIH OBVEZNIKA
+### Glava šesta: IDENTIFIKACIJA I REGISTRACIJA PORESKIH OBVEZNIKA
 
 ###### Član 26 – Poreski identifikacioni broj
 
@@ -439,8 +417,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl26-st21"></a>Upis privremene mere iz stava 20. ovog člana u Agenciji za privredne registre, vrši se u skladu sa zakonom kojim se uređuje centralna evidencija privremenih ograničenja prava lica registrovanih u Agenciji za privredne registre.
 
-#### *12Službeni glasnik RS, broj 144/2020
-
 ###### Član 27 – Opšte odredbe o registraciji
 
 <a id="cl27-st1"></a>Registracija poreskih obveznika vrši se kod Poreske uprave.
@@ -461,8 +437,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl27-st4"></a>Na stalnu poslovnu jedinicu iz stava 3. ovog člana primenjuju se odredbe ovog zakona koje se odnose na pravna lica, ako ovim zakonom nije drukčije uređeno.
 
 <a id="cl27-st5"></a>Postupak, način i rokovi određivanja PIB-a, sadržaj i način vođenja jedinstvenog registra poreskih obveznika, kao i sadržaj i oblik prijave za registraciju i dokaza o izvršenoj registraciji uređuju se aktom ministra.
-
-#### ****Službeni glasnik RS, broj 144/2020
 
 ###### Član 28 – Mesto i vreme registracije
 
@@ -485,8 +459,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl28-st7"></a>Po izvršenoj registraciji, Poreska uprava izdaje poreskom obvezniku dokaz o izvršenoj registraciji.
 
 <a id="cl28-st8"></a>Ako poreski obveznik ne podnese prijavu za registraciju, Poreska uprava će po službenoj dužnosti dodeliti PIB, na osnovu raspoloživih podataka, odnosno faktičkih okolnosti.
-
-#### ****Službeni glasnik RS, broj 94/2024
 
 ###### Član 28a – Evidencija fizičkih lica
 
@@ -670,8 +642,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl29-st9"></a>U pogledu zaštite podataka o ličnosti Poreska uprava dužna je da postupa na isti način kao i organ koji joj je te podatke dostavio, odnosno u skladu sa zakonom kojim se uređuje zaštita podataka o ličnosti.
 
-#### *7Službeni glasnik RS, broj 94/2024
-
 ###### Član 30 – Obaveze banaka prilikom otvaranja računa
 
 <a id="cl30-st1"></a>Banka može otvoriti račun pravnom licu, preduzetniku i fizičkom licu, kao i fondu, pod uslovom da, uz zahtev za otvaranje računa, podnesu dokaz o izvršenoj registraciji.
@@ -700,7 +670,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl30b-st4"></a>U pogledu zaštite podataka o ličnosti Poreska uprava dužna je da postupa na isti način kao i organ koji joj je te podatke dostavio, odnosno u skladu sa zakonom kojim se uređuje zaštita podataka o ličnosti.
 
-#### OSTALE OSNOVNE ODREDBE
+### Glava sedma: OSTALE OSNOVNE ODREDBE
 
 ###### Član 31 – Sekundarna poreska obaveza
 
@@ -719,8 +689,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl31-st4"></a>Ukoliko drukčije nije propisano, sekundarna poreska obaveza obuhvata i kamatu i troškove prinudne naplate.
 
-#### ****Službeni glasnik RS, broj 144/2020
-
 ###### Član 32 – Konverzija iznosa iz strane valute u dinar
 
 <a id="cl32-st1"></a>Transakcije u stranoj valuti iz kojih proizlazi oporezivanje konvertuju se u dinar:
@@ -728,7 +696,9 @@ o poreskom postupku i poreskoj administraciji
 - 1) po zvaničnom srednjem kursu Narodne banke Srbije, na dan kada je transakcija obavljena, osim ako je poreskim zakonom drukčije uređeno;
 - 2) po tržišnom kursu zasnovanom na objavljenim podacima o odnosu strane valute i američkog dolara, na dan kada je transakcija obavljena, ako Narodna banka Srbije ne raspolaže srednjim kursom te valute prema dinaru.
 
-#### OPŠTE O PORESKOM POSTUPKU
+## Deo drugi: OPŠTE O PORESKOM POSTUPKU I PRVOSTEPENI POSTUPAK UTVRĐIVANJA I NAPLATE POREZA
+
+### Glava prva: OPŠTE O PORESKOM POSTUPKU
 
 ###### Član 33 – Pokretanje poreskog postupka
 
@@ -749,8 +719,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl34-st4"></a>Protiv zaključka dopuštena je žalba, ako ovim zakonom nije drukčije propisano.
 
 <a id="cl34-st5"></a>Svako je dužan da poštuje pravnosnažni i izvršni akt Poreske uprave.
-
-#### **Službeni glasnik RS, broj 94/2024
 
 ###### Član 35 – Oblik i sadržaj poreskog akta
 
@@ -797,8 +765,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl36-st16"></a>Poreska uprava određuje način dostavljanja akata iz st. 1–13. ovog člana.
 
 <a id="cl36-st17"></a>Postupanje sa elektronskim dokumentima obavlja se u skladu sa zakonom kojim se uređuje elektronski dokument, odnosno zakonom kojim se uređuje elektronska uprava.
-
-#### ****Službeni glasnik RS, broj 144/2020
 
 ###### Član 37 – Poslovne knjige i evidencije
 
@@ -852,7 +818,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl37a-st7"></a>Akt za izvršavanje ovog člana doneće ministar.
 
-#### PORESKA PRIJAVA
+### Glava druga: PORESKA PRIJAVA
 
 ###### Član 38 – Pojam poreske prijave
 
@@ -896,8 +862,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl38-st11"></a>Način podnošenja poreske prijave u elektronskom obliku bliže uređuje ministar.
 
-#### *8Službeni glasnik RS, broj 80/2026
-
 ###### Član 39 – Produženje roka za podnošenje poreske prijave
 
 <a id="cl39-st1"></a>Poreska uprava može poreskom obvezniku, na njegov pismeni zahtev, podnet pre isteka roka za podnošenje poreske prijave, da odobri produženje roka podnošenja iz opravdanih razloga (bolest, odsustvovanje iz zemlje, nesrećni slučaj, elementarna nepogoda većih razmera i sl.), dok ti razlozi ne prestanu, a najduže za šest meseci od dana isteka zakonskog roka za podnošenje prijave.
@@ -914,8 +878,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl39-st7"></a>Protiv zaključka iz stava 3. ovog člana nije dozvoljena žalba.
 
-#### **Službeni glasnik RS, broj 80/2026
-
 ###### Član 40 – Izmenjena poreska prijava
 
 <a id="cl40-st1"></a>Ako poreski obveznik ustanovi da poreska prijava, koju je podneo Poreskoj upravi, odnosno poreska prijava koju je umesto poreskog obveznika podnela Poreska uprava po službenoj dužnosti, sadrži grešku koja za posledicu ima pogrešno utvrđenu visinu poreske obaveze, odnosno propust druge vrste, dužan je da odmah, a najkasnije do isteka roka zastarelosti, podnese poresku prijavu u kojoj su greška ili propust otklonjeni (u daljem tekstu: izmenjena poreska prijava).
@@ -929,8 +891,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl40-st5"></a>Izuzetno od st. 1. i 3. ovog člana, poreski obveznik ne može podneti izmenjenu poresku prijavu posle pokretanja postupka poreske kontrole za kontrolisani poreski period, odnosno nakon donošenja rešenja o utvrđivanju poreza iz člana 54. stav 2. tačka 2) podtačka (2) ovog zakona, kao i nakon pokretanja radnji poreske policije u cilju otkrivanja poreskih krivičnih dela.
 
 <a id="cl40-st6"></a>Poreski obveznik ne može podneti izmenjenu poresku prijavu za porez na dodatu vrednost, za poreski period za koji je podneo poresku prijavu, u kome se vrši promena opredeljenja za povraćaj, bez obzira na visinu iznosa za povraćaj.
-
-#### *8Službeni glasnik RS, broj 80/2026
 
 ###### Član 41 – Poreska prijava za porez po odbitku
 
@@ -969,8 +929,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl41a-st2"></a>Ako se poreskim zakonom promeni oporezivanje prihoda porezom po odbitku, do usklađivanja sa članom 41. ovog zakona, način utvrđivanja, plaćanje i podnošenje poreske prijave za porez po odbitku bliže će urediti ministar.
 
-#### **Službeni glasnik RS, broj 108/2013
-
 ###### Član 41b – Poreska prijava o obračunatim doprinosima za obavezno socijalno osiguranje za osnivače, odnosno članove privrednog društva
 
 <a id="cl41b-st1"></a>Poresku prijavu o obračunatim doprinosima za obavezno socijalno osiguranje za osnivače, odnosno članove privrednog društva, po službenoj dužnosti podnosi Poreska uprava umesto poreskog obveznika, odnosno poreskog placa, u slučaju kada poreski obveznik, odnosno poreski platac propusti da je podnese u roku propisanim zakonom kojim se uređuju doprinosi za obavezno socijalno osiguranje.
@@ -995,7 +953,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl42-st3"></a>Podatke iz stava 2. ovog člana, lica koja su dužna da dostavljaju podatke, kao i način i rokove podnošenja informativne poreske prijave, utvrđuje ministar.
 
-#### UTVRĐIVANJE ČINJENICA
+### Glava treća: UTVRĐIVANJE ČINJENICA
 
 ###### Član 43 – Izvođenje i ocena dokaza
 
@@ -1030,8 +988,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl45-st8"></a>Licu koje je dalo usmenu informaciju izdaje se, na lični zahtev, kopija zapisnika.
 
 <a id="cl45-st9"></a>Dostavljanje informacija i podataka iz stava 1. ovog člana, Poreska uprava neće zahtevati ako su dostupne putem službenih evidencija i registara.
-
-#### ***Službeni glasnik RS, broj 144/2020
 
 ###### Član 46 – Uskraćivanje informacija
 
@@ -1071,8 +1027,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl48-st9"></a>Veštak može biti pozvan da usmeno obrazloži svoj nalaz.
 
 <a id="cl48-st10"></a>Nalaz veštaka prilaže se spisu.
-
-#### **Službeni glasnik RS, broj 94/2024
 
 ###### Član 49 – Uviđaj
 
@@ -1127,7 +1081,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl53-st8"></a>Izuzetno od odredbe stava 7. ovog člana, poreski obveznik može podneti zahtev za povraćaj u pređašnje stanje i izvršiti propuštenu radnju i po proteku tri meseca od propuštenog roka, ako zahtev nije mogao da podnese blagovremeno zbog više sile.
 
-#### UTVRĐIVANJE POREZA
+### Glava četvrta: UTVRĐIVANJE POREZA
 
 ###### Član 54 – Pojam utvrđivanja poreza
 
@@ -1158,8 +1112,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl55-st6"></a>Izuzetno, rešenje o utvrđivanju poreza Poreska uprava može doneti neposrednim odlučivanjem, kada je osnov za utvrđivanje poreza uvid u podatke iz evidencija nadležnih organa, bez prethodnog izjašnjavanja obveznika o činjenicama koje su od značaja za odlučivanje.
 
-#### ****Službeni glasnik RS, broj 95/2018
-
 ###### Član 56 – Nedonošenje rešenja o utvrđivanju poreza u slučaju revalorizacije poreske obaveze
 
 <a id="cl56-st1"></a>Izuzetno, na predlog Vlade Republike Srbije (u daljem tekstu: Vlada), Narodna skupština Republike Srbije može odlučiti da se za pojedine vrste poreza utvrđeni iznosi iz prethodne godine za tekuću godinu zadrže na istom nivou ili revalorizuju na višem ili nižem nivou, primenom odgovarajuće formule, u skladu sa propisom.
@@ -1167,8 +1119,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl56-st2"></a>Na način iz stava 1. ovog člana, na predlog opštinskog, odnosno gradskog veća, može postupiti i skupština jedinice lokalne samouprave, u vezi javnog prihoda za čije je uvođenje zakonom ovlašćena.
 
 <a id="cl56-st3"></a>U slučaju iz st. 1. i 2. ovog člana, Poreska uprava ne donosi rešenje o utvrđivanju poreza, već javnim oglasom i objavljivanjem na internet strani Poreske uprave, obaveštava poreske obveznike o indeksu revalorizacije i danu kada, u skladu sa zakonom, porez dospeva i evidentira revalorizovane iznose, u skladu s odredbom člana 62. ovog zakona.
-
-#### ***Službeni glasnik RS, broj 30/2018
 
 ###### Član 57 – Slučaj neisplativosti donošenja poreskog rešenja
 
@@ -1214,15 +1164,11 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl59-st8"></a>Neprijavljeni prihod iz stava 7. ovog člana oporezuje se kao drugi prihod, u smislu zakona kojim se uređuje porez na dohodak građana, bez priznavanja normiranih troškova.
 
-#### **Službeni glasnik RS, broj 20/2009
-
 ###### Član 60 – Izbor metode procene poreske osnovice
 
 <a id="cl60-st1"></a>Poreska uprava odlučuje koje će metode i načine iz čl. 58, 58a i 59. ovog zakona koristiti za procenu poreske osnovice.
 
 <a id="cl60-st2"></a>Ministar bliže uređuje način i postupak procene poreske osnovice.
-
-#### **Službeni glasnik RS, broj 93/2012
 
 ###### Član 61 – Indicijarna metoda za utvrđivanje minimalnog poreza na dohodak građana
 
@@ -1256,7 +1202,9 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl63-st4"></a>Ako Poreska uprava, u roku od tri godine od dana donošenja privremenog rešenja, ne donese rešenje kojim se zamenjuje privremeno rešenje, poreska obaveza utvrđena privremenim rešenjem smatraće se konačno utvrđenom poreskom obavezom.
 
-#### OPŠTE O NAPLATI POREZA
+### Glava peta: NAPLATA POREZA
+
+#### Poglavlje prvo – OPŠTE O NAPLATI POREZA
 
 ###### Član 64 – Vrste naplate poreza
 
@@ -1279,8 +1227,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl65-st3"></a>Obaveza plaćanja novčane kazne dospeva u roku od 15 dana od dana pravosnažnosti rešenja o izricanju novčane kazne.
 
 <a id="cl65-st4"></a>Pravo na povraćaj preplate, na poresku refakciju, odnosno na refundaciju poreza, kao i na namirenje dospelih obaveza po drugom osnovu putem preknjižavanja poreza, dospeva istekom roka iz člana 75. st. 8–11. ovog zakona, ako poreskim zakonom nije drukčije uređeno.
-
-#### *****Službeni glasnik RS, broj 94/2024
 
 ###### Član 66 – Privremene mere obezbeđenja naplate poreza
 
@@ -1306,7 +1252,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl66-st11"></a>Žalba iz stava 10. ovog člana ne odlaže izvršenje.
 
-#### REDOVNA NAPLATA POREZA
+#### Poglavlje drugo – REDOVNA NAPLATA POREZA
 
 ###### Član 67 – Oblici redovne naplate poreza
 
@@ -1327,8 +1273,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl67-st5"></a>Izuzetno od stava 1. ovog člana, nerezident može izvršiti plaćanje poreza u stranoj valuti na devizni račun za uplatu poreza.
 
 <a id="cl67-st6"></a>Način plaćanja poreza u stranoj valuti bliže uređuje ministar.
-
-#### ***Službeni glasnik RS, broj 94/2024
 
 ###### Član 68 – Dan plaćanja poreza
 
@@ -1403,8 +1347,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl71-st5"></a>Ako se opomena za plaćanje poreza šalje telefonom, službeno lice Poreske uprave o tome sastavlja službenu belešku i ulaže je u spise predmeta.
 
-#### ****Službeni glasnik RS, broj 30/2018
-
 ###### Član 72 – Ustanovljavanje zaloge pre prinudne naplate poreza i sporednih poreskih davanja
 
 <a id="cl72-st1"></a>Poreska uprava može, odmah po dospelosti poreza i sporednih poreskih davanja, upisati založno pravo u registre založnih prava iz člana 87. stav 5. ovog zakona.
@@ -1436,8 +1378,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl73-st9"></a>Ako poreski obveznik zahtev iz stava 8. ovog člana podnese u elektronskom obliku preko portala Poreske uprave, Poreska uprava akt iz stava 6. ovog člana donet u elektronskom obliku, može da dostavi na adresu elektronske pošte poreskog obveznika.
 
 <a id="cl73-st10"></a>Izuzetno, u cilju ublažavanja ekonomskih posledica prouzrokovanih pandemijom, višom silom, odnosno drugim vanrednim događajem nastalim u toku kalendarske godine, odlaganje plaćanja dugovanog poreza, odnosno nedospelih poreskih obaveza odobrava se na način i pod uslovima koje utvrdi Vlada.
-
-#### *8Službeni glasnik RS, broj 94/2024
 
 ###### Član 74 – Obezbeđenje naplate dugovanog poreza
 
@@ -1498,7 +1438,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl74b-st3"></a>O odlaganju plaćanja dugovanog poreza u skladu sa st. 1. i 2. ovog člana odlučuje lice iz člana 73. stav 3. ovog zakona.
 
-#### KAMATA
+#### Poglavlje treće – KAMATA
 
 ###### Član 75 – Opšte odredbe o kamati
 
@@ -1524,8 +1464,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl75-st11"></a>Obvezniku koji je podneo zahtev za refakciju, odnosno za refundaciju poreza, kamata se obračunava po isteku roka od 30 dana od dana donošenja rešenja kojim mu je utvrđeno pravo na refakciju, odnosno za refundaciju.
 
-#### *6Službeni glasnik RS, broj 80/2026
-
 ###### Član 76 – Kamata na poreski dug čija je naplata odložena
 
 <a id="cl76-st1"></a>Ako je, u skladu sa članom 147. stav 2. ovog zakona naplata dugovanog poreza privremeno odložena zbog obustave izvršenja konačnog poreskog akta (u toku upravnog spora i sl.), kamata se obračunava i za vreme dok traje odlaganje, odnosno obustava, po stopi iz člana 75. stav 1. ovog zakona.
@@ -1536,7 +1474,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl76-st4"></a>Kada poreski obveznik i pre isteka roka plaćanja dugovanog poreza na rate u skladu sa ovim zakonom isplati dugovani porez u potpunosti, poreskom obvezniku se otpisuje 50% kamate na taj dug.
 
-### I. OPŠTE O PRINUDNOJ NAPLATI POREZA
+#### Poglavlje četvrto – PRINUDNA NAPLATA POREZA – I. OPŠTE O PRINUDNOJ NAPLATI POREZA
 
 ###### Član 77 – Početak postupka prinudne naplate poreza
 
@@ -1550,8 +1488,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl77-st5"></a>Protiv rešenja o prinudnoj naplati poreza može se izjaviti žalba u roku od osam dana od dana dostavljanja rešenja.
 
-#### **Službeni glasnik RS, broj 30/2018
-
 ###### Član 78 – Pravne posledice početka postupka prinudne naplate poreza
 
 <a id="cl78-st1"></a>Pokretanje postupka prinudne naplate poreza ima za posledicu:
@@ -1561,8 +1497,6 @@ o poreskom postupku i poreskoj administraciji
 - 3) uvećanje poreskog duga, koji u sebi ne sadrži kamatu i koji je predmet prinudne naplate za 5% na dan početka postupka prinudne naplate na koji se obračunava kamata (u daljem tekstu: uvećanje poreskog duga).
 
 <a id="cl78-st2"></a>Iznos uvećanja poreskog duga je prihod budžeta Republike, osim iznosa uvećanja poreskog duga koji je pravna posledica prinudne naplate izvornih prihoda jedinice lokalne samouprave, koji pripada budžetu jedinice lokalne samouprave.
-
-#### **Službeni glasnik RS, broj 112/2015
 
 ###### Član 79 – Prekid postupka prinudne naplate poreza
 
@@ -1578,8 +1512,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl79-st3"></a>U slučaju iz st. 1. i 2. ovog člana, Poreska uprava donosi zaključak o prekidu postupka prinudne naplate, koji se dostavlja i organizaciji koja sprovodi prinudnu naplatu sa računa.
 
 <a id="cl79-st4"></a>Prekid iz st. 1. i 2. ovog člana ne utiče na založno pravo, ni na uvećanje poreskog duga.
-
-#### ****Službeni glasnik RS, broj 30/2018
 
 ###### Član 80 – Obustava postupka prinudne naplate
 
@@ -1635,8 +1567,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl84-st3"></a>Predmeti prinudne naplate određuju se rešenjem.
 
-#### ***Službeni glasnik RS, broj 30/2018
-
 ###### Član 85 – Prava trećih lica
 
 <a id="cl85-st1"></a>Treće lice, osim člana domaćinstva poreskog obveznika, koje tvrdi da ima pravo na stvari koja je predmet postupka prinudne naplate a koje bi sprečilo prodaju imovine, može podneti nadležnom sudu izlučnu tužbu.
@@ -1655,7 +1585,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl85a-st4"></a>Protiv rešenja iz stava 1. ovog člana poreski obveznik može izjaviti žalbu, koja ne odlaže izvršenje.
 
-### II. ZALOGA
+#### II. ZALOGA
 
 ###### Član 86 – Obezbeđenje poreskog potraživanja u prinudnoj naplati
 
@@ -1699,8 +1629,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl88-st4"></a>Republika stiče založno pravo na stvarima, kojim se obezbeđuje i potraživanje u odnosu na sporedna poreska davanja, čiji se prioritet određuje u skladu sa vremenom upisa u registar ili vremenom obaveštenja dužnika.
 
-#### **Službeni glasnik RS, broj 108/2016
-
 ###### Član 89 – Popis pokretnih stvari
 
 <a id="cl89-st1"></a>Službenik Poreske uprave ovlašćen za sprovođenje prinudne naplate (u daljem tekstu: poreski izvršitelj) ima pravo da, radi sastavljanja popisa, uđe na zemljište i u prostorije u kojima poreski obveznik obavlja svoju poslovnu delatnost .
@@ -1723,8 +1651,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl89-st10"></a>U slučaju iz stava 9. ovog člana, policija je dužna da pruži zatraženu pomoć u najkraćem roku od prijema poziva.
 
-#### **Službeni glasnik RS, broj 61/2007
-
 ###### Član 90 – Popis nepokretnosti
 
 <a id="cl90-st1"></a>Poreska uprava pribavlja, po službenoj dužnosti, dokaz o nepokretnostima koje su svojina poreskog obveznika, od organa nadležnog za vođenje registra nepokretnosti.
@@ -1733,15 +1659,13 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl90-st3"></a>Radi sastavljanja popisa, poreski izvršitelji imaju pravo da uđu na zemljište i u prostorije u kojima poreski obveznik obavlja svoju poslovnu delatnost, a na osnovu sudskog rešenja iz člana 89. stav 2. ovog zakona i u stan poreskog obveznika ili člana porodice sa kojim poreski obveznik živi u domaćinstvu.
 
-#### **Službeni glasnik RS, broj 61/2005
-
 ###### Član 91 – Prestanak zaloge
 
 <a id="cl91-st1"></a>Poreska uprava, u roku od dva dana od dana namirenja poreske obaveze, podnosi zahtev za brisanje zaloge, odnosno hipoteke i obaveštava banku i dužnika poreskog obveznika o prestanku važenja rešenja iz člana 87. stav 1. tač. 3)–5) i stav 3. ovog zakona.
 
 <a id="cl91-st2"></a>U roku iz stava 1. ovog člana Poreska uprava obaveštava i poreskog obveznika o prestanku važenja rešenja o prinudnoj naplati poreza.
 
-### III. UNOVČAVANJE
+#### III. UNOVČAVANJE
 
 ###### Član 92 – Sredstva prinudne naplate
 
@@ -1760,8 +1684,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl92-st3"></a>Rešenje iz stava 2. ovog člana dostavlja se poreskom obvezniku i njegovim dužnicima, odnosno organizaciji nadležnoj za prinudnu naplatu, odnosno banci.
 
-#### ***Službeni glasnik RS, broj 30/2018
-
 ###### Član 93 – Prihodi od unovčavanja
 
 <a id="cl93-st1"></a>Zaplenjeni novac i prihode od prodaje pokretnih stvari i nepokretnosti Poreska uprava uplaćuje na odgovarajući uplatni račun javnih prihoda.
@@ -1771,8 +1693,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl93-st3"></a>U slučaju da je u roku iz stava 2. ovog člana poreskom obvezniku dospela nova poreska obaveza koja nije plaćena, razlika ostvarena prodajom pokretnih stvari, odnosno nepokretnosti po većoj ceni koristi se za namirenje te obaveze.
 
 <a id="cl93-st4"></a>Prihodi od unovčavanja predmeta prinudne naplate iz člana 84. ovog zakona raspoređuju se rešenjem Poreske uprave prema redosledu namirenja iz člana 70. ovog zakona.
-
-#### **Službeni glasnik RS, broj 55/2004
 
 ###### Član 94 – Prihodi od stvari prenetih u imovinu Republike
 
@@ -1785,8 +1705,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl94-st4"></a>Ako je na pokretnoj stvari, odnosno nepokretnosti, postojalo prioritetno založno pravo drugog poverioca koje je namireno u okviru iznosa iz stava 1. ovog člana, poreskom obvezniku vraća se razlika između procenjene vrednosti pokretne stvari, odnosno trećine utvrđene vrednosti nepokretnosti, i zbira iznosa za koji je namireno prioritetno založno pravo drugog poverioca i iznosa za koji je namirena poreska obaveza.
 
 <a id="cl94-st5"></a>Način i postupak povraćaja razlike iz st. 3. i 4. ovog člana propisuje ministar.
-
-#### ***Službeni glasnik RS, broj 101/2011
 
 ###### Član 95 – Prinudna naplata iz novčanih sredstava
 
@@ -1807,8 +1725,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl95-st8"></a>Privremena mera iz stava 7. ovog člana je zabrana poreskom obvezniku da novčane obaveze koje ima prema trećim licima izmiruje ugovaranjem promene poverilaca, odnosno dužnika u određenom obligacionom odnosu (asignacija, cesija i dr.), prebijanjem (kompenzacija) i na drugi način u skladu sa zakonom.
 
 <a id="cl95-st9"></a>Banka je dužna da po prijemu naloga od strane organizacije nadležne za prinudnu naplatu, izdatog na osnovu rešenja iz stava 2. ovog člana, odmah obustavi izmirenje novčanih obaveza koje poreski obveznik ima prema trećim licima na osnovu ugovora o promeni poverilaca, odnosno dužnika u određenom obligacionom odnosu (asignacija, cesija i dr.), po osnovu prebijanja (kompenzacija) i po drugom osnovu u skladu sa zakonom, osim za plaćanja po osnovu isplata zarada i naknada troškova (za dolazak na rad i odlazak s rada i za vreme provedeno na službenom putu u zemlji i inostranstvu), kao i po osnovu drugih primanja (otpremnina pri odlasku u penziju, solidarna pomoć i pomoć u slučaju smrti zaposlenog ili člana njegove uže porodice) i novčanih naknada iz socijalnog programa za zaposlene kojima prestaje radni odnos u procesu restrukturiranja preduzeća i pripreme za privatizaciju, stečaja i likvidacije.
-
-#### ****Službeni glasnik RS, broj 30/2018
 
 ###### Član 96 – Prinudna naplata iz novčanih potraživanja
 
@@ -1842,8 +1758,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl96a-st11"></a>Ako ovim zakonom nije drukčije propisano, na prinudnu naplatu poreza i sporednih poreskih davanja iz zarade, naknade zarade, odnosno penzije, kao i na drugim vrstama prihoda na tekućim računima poreskog obveznika, shodno se primenjuju odredbe zakona kojim se uređuje izvršenje i obezbeđenje.
 
-#### ***Službeni glasnik RS, broj 94/2024
-
 ###### Član 97 – Prinudna naplata iz nenovčanih potraživanja
 
 <a id="cl97-st1"></a>Prinudna naplata iz nenovčanih potraživanja poreskog obveznika kada potraživanje glasi na predaju stvari ili prenos prava svojine na poreskog obveznika, izvršava se na osnovu rešenja iz člana 92. stav 2. ovog zakona.
@@ -1855,8 +1769,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl97-st4"></a>Kada Poreska uprava dođe u posed stvari, njihova prodaja vrši se u skladu sa čl. 99–104, odnosno čl. 105–111. ovog zakona.
 
 <a id="cl97-st5"></a>Prinudna naplata iz drugih nenovčanih potraživanja vrši se shodnom primenom odredaba st. 2. i 3. ovog člana.
-
-#### **Službeni glasnik RS, broj 101/2011
 
 ###### Član 98 – Prinudna naplata iz gotovog novca i hartija od vrednosti
 
@@ -1884,7 +1796,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl98a-st6"></a>Ako ovim zakonom nije drukčije propisano, na prinudnu naplatu poreza i sporednih poreskih davanja iz štednih uloga, shodno se primenjuju odredbe zakona kojim se uređuje izvršenje i obezbeđenje.
 
-#### Prinudna naplata iz pokretnih stvari
+##### Prinudna naplata iz pokretnih stvari
 
 ###### Član 99 – Popis pokretnih stvari
 
@@ -1920,8 +1832,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl101-st5"></a>U slučaju iz stava 3. ovog člana, sastavlja se zapisnik o popisu, proceni i zapleni pokretnih stvari.
 
-#### ****Službeni glasnik RS, broj 47/2013
-
 ###### Član 102 – Obaveštavanje potencijalnih vlasnika
 
 <a id="cl102-st1"></a>Poreski izvršitelj je dužan da o izvršenom popisu obavesti sva lica, izuzev članova domaćinstva poreskog obveznika, za koja je ukazano da im pripadaju popisane stvari i da ih uputi da u roku od osam dana od dana prijema obaveštenja mogu podneti nadležnom sudu izlučnu tužbu.
@@ -1937,8 +1847,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl102-st6"></a>U slučaju iz stava 5. ovog člana, Poreska uprava stvar prodaje neposrednom pogodbom, bez odlaganja.
 
 <a id="cl102-st7"></a>Ako se po izlučnoj tužbi utvrdi da podnosilac tužbe nije vlasnik popisane stvari, a poreski obveznik je otuđi, uništi ili ošteti i time ugrozi naplatu poreske obaveze, Poreska uprava je dužna da u roku od pet dana od dana saznanja za ovakav postupak poreskog obveznika podnese krivičnu prijavu javnom tužiocu, a prinudna naplata će se bez odlaganja dovršiti primenom sredstava i u odnosu na predmete izvršenja iz člana 92. stav 1. ovog zakona.
-
-#### **Službeni glasnik RS, broj 101/2011
 
 ###### Član 103 – Prinudna naplata kada je stvar u posedu drugog lica
 
@@ -1996,7 +1904,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl104-st23"></a>O izvršenoj prodaji pokretnih stvari sastavlja se zapisnik.
 
-#### Prinudna naplata iz nepokretnosti
+##### Prinudna naplata iz nepokretnosti
 
 ###### Član 105 – Popis nepokretnosti
 
@@ -2019,8 +1927,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl106-st5"></a>U slučaju iz stava 4. ovog člana, policija je dužna da pruži zatraženu pomoć u najkraćem roku od prijema poziva.
 
 <a id="cl106-st6"></a>O izvršenoj zapleni nepokretnosti iz stava 1. ovog člana sastavlja se zapisnik.
-
-#### **Službeni glasnik RS, broj 61/2005
 
 ###### Član 107 – Utvrđivanje početne vrednosti nepokretnosti
 
@@ -2055,8 +1961,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl108-st5"></a>Na nepokretnosti prodatoj javnim nadmetanjem ili na drugi način ne postoji pravo reklamacije.
 
-#### ****Službeni glasnik RS, broj 109/2025
-
 ###### Član 109 – Prodaja nepokretnosti putem usmenog javnog nadmetanja
 
 <a id="cl109-st1"></a>Prodaja nepokretnosti vrši se u sedištu organizacione jedinice Poreske uprave koja tu prodaju sprovodi.
@@ -2084,8 +1988,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl109-st12"></a>Po okončanju prodaje nepokretnosti putem usmenog javnog nadmetanja, Poreska uprava donosi rešenje o prodaji nepokretnosti.
 
 <a id="cl109-st13"></a>Lice koje ima zakonsko pravo preče kupovine nepokretnosti koja je predmet prinudne naplate poreza ima prvenstvo nad najpovoljnijim ponuđačem na usmenom javnom nadmetanju, ako po zaključenju usmenog javnog nadmetanja izjavi na zapisnik o prodaji nepokretnosti da nepokretnost kupuje pod istim uslovima.
-
-#### **Službeni glasnik RS, broj 20/2009
 
 ###### Član 110 – Prodaja nepokretnosti neposrednom pogodbom
 
@@ -2115,8 +2017,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl110-st13"></a>Vlada bliže uređuje način i postupak sa nepokretnostima iz stava 11. ovog člana.
 
-#### ****Službeni glasnik RS, broj 109/2025
-
 ###### Član 111 – Postupak sa ostvarenim prihodom od prodaje nepokretnosti
 
 <a id="cl111-st1"></a>Kupac nepokretnosti dužan je da uplati iznos za koji mu je nepokretnost prodata u roku od osam dana od dana zaključenja usmenog javnog nadmetanja, po umanjenju tog iznosa za položeni depozit, koji postaje deo plaćene cene.
@@ -2139,15 +2039,13 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl111-st10"></a>Na zaštitu kupca i njegovih prava, kao i na sve ostalo što nije posebno uređeno ovim zakonom u vezi sa prodajom nepokretnosti, shodno se primenjuju odredbe zakona kojim se uređuju izvršenje i obezbeđenje.
 
-#### ****Službeni glasnik RS, broj 101/2011
-
 ###### Član 112 – Proglašenje nesolventnosti
 
 <a id="cl112-st1"></a>Kada se u postupku prinudne naplate utvrdi da poreski obveznik nema imovinu iz koje se poreski dug prinudnom naplatom može namiriti, odnosno da mu je imovina koja se predaje Republici po vrednosti manja od poreskog duga, Poreska uprava će rešenjem konstatovati njegovu privremenu nesolventnost i pokrenuti stečajni postupak, u svojstvu poverioca, u skladu sa zakonom, ako je poreski obveznik pravno lice .
 
 <a id="cl112-st2"></a>Ako poreski obveznik ponovo postane solventan, Poreska uprava stavlja van snage rešenje o proglašenoj nesolventnosti i nastavlja postupak prinudne naplate.
 
-#### POSTUPAK UTVRĐIVANJA I NAPLATE POREZA PO OSNOVU SEKUNDARNE PORESKE OBAVEZE
+### Glava šesta: POSTUPAK UTVRĐIVANJA I NAPLATE POREZA PO OSNOVU SEKUNDARNE PORESKE OBAVEZE
 
 ###### Član 113 – Utvrđivanje i naplata poreza po osnovu sekundarne poreske obaveze
 
@@ -2165,7 +2063,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl113-st7"></a>Prinudna naplata poreza i sporednih poreskih davanja po osnovu sekundarne poreske obaveze, utvrđenih rešenjem iz stava 1. ovog člana, vrši se u skladu sa ovim zakonom.
 
-#### OSTALI OBLICI PRESTANKA PORESKOG DUGA
+### Glava sedma: OSTALI OBLICI PRESTANKA PORESKOG DUGA
 
 ###### Član 114 – Zastarelost prava na utvrđivanje i naplatu poreza i sporednih poreskih davanja
 
@@ -2179,8 +2077,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl114-st5"></a>Poreska uprava rešenje iz stava 4. ovog člana može doneti i bez zahteva stranke, vodeći računa o ekonomičnosti postupka.
 
-#### **Službeni glasnik RS, broj 94/2024
-
 ###### Član 114a – Zastarelost prava na povraćaj i refakciju odnosno refundaciju, poreza i sporednih poreskih davanja
 
 <a id="cl114a-st1"></a>Pravo poreskog obveznika na povraćaj, poreski kredit, refakciju i refundaciju, kao i namirenje dospelih obaveza putem preknjižavanja poreza i povraćaj sporednih poreskih davanja zastareva za pet godina od dana kada je zastarelost počela da teče.
@@ -2190,8 +2086,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl114a-st3"></a>Poreska uprava, po isteku roka iz stava 1. ovog člana, primenom odredaba člana 114d i člana 114z ovog zakona, po službenoj dužnosti, donosi rešenje o prestanku prava na povraćaj, poreski kredit, kao i na namirenje dospelih obaveza putem preknjižavanja poreza, zbog zastarelosti.
 
 <a id="cl114a-st4"></a>Po isteku roka iz stava 1. ovog člana prestaje pravo poreskog obveznika na refakciju i refundaciju.
-
-#### *6Službeni glasnik RS, broj 94/2024
 
 ###### Član 114b – Zastarelost pokretanja i vođenja prekršajnog postupka
 
@@ -2209,8 +2103,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl114d-st2"></a>Posle prekida zastarelost počinje teći iznova, a vreme koje je proteklo pre prekida ne računa se u rok za zastarelost.
 
-#### **Službeni glasnik RS, broj 68/2014
-
 ###### Član 114đ – Uračunavanje vremena prethodnika
 
 <a id="cl114đ-st1"></a>U vreme zastarelosti računa se i vreme koje je proteklo u korist prethodnika poreskog obveznika i drugog poreskog dužnika.
@@ -2219,15 +2111,11 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl114e-st1"></a>Odredbe ovog zakona kojima se uređuje zastarelost prava na utvrđivanje, naplatu i povraćaj, kao i namirenje dospelih obaveza putem preknjižavanja ne primenjuju se na doprinose za obavezno penzijsko i invalidsko osiguranje i doprinose za obavezno zdravstveno osiguranje.
 
-#### ***Službeni glasnik RS, broj 94/2024
-
 ###### Član 114ž – Apsolutna zastarelost
 
 <a id="cl114ž-st1"></a>Pravo na utvrđivanje, naplatu, povraćaj, poreski kredit, refakciju, refundaciju, kao i namirenje dospelih obaveza putem preknjižavanja poreza, uvek zastareva u roku od deset godina od isteka godine u kojoj je porez trebalo utvrditi ili naplatiti, odnosno u kojoj je izvršena preplata, osim ako ovim zakonom nije drukčije propisano.
 
 <a id="cl114ž-st2"></a>Poreska uprava, po isteku roka iz stava 1. ovog člana, po službenoj dužnosti, donosi rešenje o prestanku poreske obaveze, odnosno o prestanku prava na povraćaj, poreski kredit, refakciju, refundaciju, kao i na namirenje dospelih obaveza putem preknjižavanja poreza, zbog zastarelosti.
-
-#### ****Službeni glasnik RS, broj 15/2016
 
 ###### Član 114z – Zastoj zastarelosti prava na utvrđivanje i naplatu poreza i sporednih poreskih davanja, povraćaj, poreski kredit, refakciju refundaciju, kao i namirenje dospelih obaveza putem preknjižavanja poreza
 
@@ -2239,8 +2127,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl114z-st2"></a>Vreme trajanja zastoja zastarelosti iz stava 1. ovog člana ne računa se u apsolutni rok za zastarelost.
 
-#### ****Službeni glasnik RS, broj 80/2026
-
 ###### Član 115 – Otpust poreza i sporednih poreskih davanja
 
 <a id="cl115-st1"></a>Vlada može, na predlog ministra, doneti odluku o delimičnom ili potpunom otpustu poreza i sporednih poreskih davanja, osim doprinosa za obavezno socijalno osiguranje, poreskog obveznika koji se prodaje u postupku privatizacije, odnosno koji je u postupku restrukturiranja.
@@ -2248,8 +2134,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl115-st2"></a>Vlada može, na predlog ministra, uz prethodnu saglasnost jedinice lokalne samouprave kojoj pripadaju izvorni javni prihodi na koje se primenjuje ovaj zakon, doneti odluku o delimičnom ili potpunom otpustu tih javnih prihoda, poreskom obvezniku koji se prodaje u postupku privatizacije, odnosno koji je u postupku restrukturiranja.
 
 <a id="cl115-st3"></a>Vlada može, na predlog ministra, doneti odluku o delimičnom ili potpunom otpustu poreza i sporednih poreskih davanja, uključujući takse, naknade i druge javne prihode, osim doprinosa za obavezno socijalno osiguranje, poreskog obveznika kod kojeg je promenjena vlasnička struktura, po osnovu preuzetih ugovornih obaveza od strane Republike.
-
-#### ****Službeni glasnik RS, broj 94/2024
 
 ###### Član 115b – Trajna nenaplativost poreza
 
@@ -2331,7 +2215,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl117g-st3"></a>Ako podnosilac prijave ne postupi po obaveštenju iz stava 2. ovog člana, smatraće se da poreska prijava, odnosno drugi izveštaji nisu ni podneti Poreskoj upravi.
 
-#### PORESKA KONTROLA
+### Glava druga: PORESKA KONTROLA
 
 ###### Član 118 – Plan poreske kontrole
 
@@ -2349,8 +2233,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl123-st3"></a>Poreski inspektor je službeno lice koje je ovlašćeno da vrši poresku kontrolu na osnovu naloga za poresku kontrolu, odnosno poziva za poresku kontrolu.
 
-#### **Službeni glasnik RS, broj 96/2021
-
 ###### Član 124 – Otpočinjanje poreske kontrole
 
 <a id="cl124-st1"></a>Nalog za poresku kontrolu, odnosno poziv za poresku kontrolu iz člana 123. stav 3. ovog zakona, Poreska uprava dostavlja poreskom obvezniku, na način iz člana 36. ovog zakona, neposredno pre početka kontrole.
@@ -2364,8 +2246,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl124-st5"></a>Ako poreski inspektor oceni da je usmeni prigovor izjavljen da bi se ometala poreska kontrola, otpočeće postupak kontrole i navesti u zapisniku razloge na osnovu kojih je doneo takvu odluku.
 
 <a id="cl124-st6"></a>Po prigovoru iz stava 4. ovog člana, Poreska uprava donosi zaključak protiv kojeg nije dopušten pravni lek.
-
-#### *7Službeni glasnik RS, broj 96/2021
 
 ###### Član 125 – Mesto poreske kontrole
 
@@ -2384,8 +2264,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl125-st7"></a>Ako lica iz stava 6. ovog člana ne koriste mogućnost da prisustvuju pregledu zemljišta, prostorija, odnosno stana, a poreski inspektor oceni da se na taj način onemogućava ili odlaže sprovođenje poreske kontrole, obaviće kontrolu iz stava 5. ovog člana i bez njihovog prisustva, uz prisustvo dva punoletna svedoka.
 
 <a id="cl125-st8"></a>Činjenice iz stava 7. ovog člana poreski inspektor unosi u zapisnik.
-
-#### ****Službeni glasnik RS, broj 30/2018
 
 ###### Član 126 – Vreme poreske kontrole
 
@@ -2437,8 +2315,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl128-st11"></a>Na dodatak zapisnika poreski obveznik ima pravo da podnese primedbe u roku od osam dana od dana prijema dodatka zapisnika.
 
-#### *7Službeni glasnik RS, broj 80/2026
-
 ###### Član 129 – Poresko rešenje koje se donosi u poreskoj kontroli
 
 <a id="cl129-st1"></a>Ako se u postupku poreske kontrole utvrdi da poreski obveznik nije primenio, ili nije pravilno primenio propise prilikom utvrđivanja poreza na osnovu zapisnika o izvršenoj poreskoj kontroli, dopunskog zapisnika, odnosno dodatka zapisnika o poreskoj kontroli donosi se rešenje iz člana 54. stav 2. tačka 2) podtačka (1) ovog zakona.
@@ -2448,8 +2324,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl129-st3"></a>Na osnovu rešenja iz stava 1. ovog člana Poreska uprava podnosi poresku prijavu umesto poreskog obveznika u kojoj otklanja utvrđene nepravilnosti, ako je poreska prijava osnov za evidentiranje iznosa utvrđenog poreza iz člana 62. stav 2. tačka 1) ovog zakona.
 
 <a id="cl129-st4"></a>U slučaju poreskih kontrola u pogledu ispunjenosti uslova za korišćenje poreskih olakšica u kojima je utvrđeno da poslodavac ne ispunjava uslove za korišćenje istih, Poreska uprava rešenjem nalaže poslodavcu da uplati porez, kao i doprinose za obavezno socijalno osiguranje koji su prvobitno plaćeni iz budžeta Republike, bez nalaganja podnošenja izmenjene poreske prijave u kojoj se otklanjaju utvrđene nepravilnosti.
-
-#### ****Službeni glasnik RS, broj 80/2026
 
 ###### Član 129a – Utvrđivanje poreske obaveze licu koje obavlja neregistrovanu, odnosno neprijavljenu delatnost
 
@@ -2477,7 +2351,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl129v-st3"></a>Ako se licu, kome je u prethodnom periodu rešenjem utvrđena nepravilnost iz člana 129a ovog zakona i koji je u roku postupio po nalogu iz tog rešenja, u postupku naknadne poreske kontrole utvrdi da obavlja neregistrovanu, odnosno neprijavljenu delatnost, kao i da stavlja robu u promet, poreski inspektor rešenjem trajno oduzima robu i opremu koju je zatekao u postupku poreske kontrole.
 
-#### MERE ZA OTKLANJANJE UTVRĐENIH POVREDA ZAKONA I NEPRAVILNOSTI U PRIMENI PROPISA
+### Glava četvrta: MERE ZA OTKLANJANJE UTVRĐENIH POVREDA ZAKONA I NEPRAVILNOSTI U PRIMENI PROPISA
 
 ###### Član 130 – Mere u toku poreske kontrole
 
@@ -2497,8 +2371,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl130-st4"></a>U toku poreske kontrole poreski inspektor može, uz potvrdu, privremeno oduzeti poslovne knjige, evidencije, drugu dokumentaciju ili isprave, do okončanja postupka poreske kontrole.
 
 <a id="cl130-st5"></a>Ako poreski obveznik poslovne knjige i evidencije iz člana 37. ovog zakona vodi na sredstvima za automatsku obradu podataka, poreski inspektor može, uz potvrdu, privremeno oduzeti i sredstva za automatsku obradu podataka, do okončanja postupka poreske kontrole.
-
-#### ***Službeni glasnik RS, broj 144/2020
 
 ###### Član 131 – Mere privremene zabrane obavljanja delatnosti u toku poreske kontrole
 
@@ -2529,8 +2401,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl131-st7"></a>Mera zabrane vršenja delatnosti poreskom obvezniku iz stava 6. ovog člana izriče se odmah.
 
-#### *7Službeni glasnik RS, broj 80/2026
-
 ###### Član 132 – Mere posle obavljene poreske kontrole
 
 <a id="cl132-st1"></a>Ako se u postupku poreske kontrole konstatuje povreda propisa, odnosno nepravilnost u njihovoj primeni, na osnovu zapisnika, odnosno dopunskog zapisnika, kao i dodatka zapisnika iz člana 128. ovog zakona, Poreska uprava donosi rešenje iz člana 129. ovog zakona.
@@ -2549,8 +2419,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl132-st5"></a>Dejstvo mera iz stava 3. ovog člana traje dok poreski obveznik ne otkloni utvrđene povrede zakona, odnosno nepravilnosti u primeni propisa.
 
-#### ***Službeni glasnik RS, broj 30/2018
-
 ###### Član 133 – Rešenje o merama
 
 <a id="cl133-st1"></a>Mere iz čl. 130. i 131. i člana 132. stav 4. ovog zakona poreski inspektor naređuje rešenjem.
@@ -2562,8 +2430,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl133-st4"></a>U slučaju iz stava 2. ovog člana, poreski inspektor je dužan da u roku od tri dana od dana izdavanja usmenog rešenja, donese rešenje u pismenom obliku i dostavi ga poreskom obvezniku.
 
 <a id="cl133-st5"></a>Mere iz člana 132. stav 3. ovog zakona donosi rešenjem Poreska uprava.
-
-#### **Službeni glasnik RS, broj 138/2022
 
 ###### Član 134 – Postupak sa stvarima oduzetim u postupku kontrole
 
@@ -2599,7 +2465,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl134a-st2"></a>Način označavanja, sadržinu i izgled oznake iz stava 1. ovog člana, bliže uređuje ministar.
 
-#### OTKRIVANJE PORESKIH KRIVIČNIH DELA
+### Glava peta: OTKRIVANJE PORESKIH KRIVIČNIH DELA
 
 ###### Član 135 – Poreska policija
 
@@ -2614,8 +2480,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl135-st5"></a>Ovlašćenja iz st. 3. i 4. ovog člana Poreska policija preduzima samostalno ili u saradnji sa Ministarstvom unutrašnjih poslova. Sa Ministarstvom unutrašnjih poslova poreska policija ostvaruje i druge oblike saradnje.
 
 <a id="cl135-st6"></a>Oblik i način ostvarivanja saradnje iz stava 5. ovog člana sporazumno će svojim aktom bliže urediti ministar nadležan za poslove finansija i ministar nadležan za unutrašnje poslove.
-
-#### ****Službeni glasnik RS, broj 112/2015
 
 ###### Član 136 – Dostavljanje izveštaja Poreskoj policiji
 
@@ -2649,7 +2513,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl139-st2"></a>Činjenice i dokaze od značaja za visinu poreske obaveze, utvrđene u postupku iz člana 135. stav 3. ovog zakona, inspektor Poreske policije dostavlja organizacionom delu Poreske uprave nadležnom za poslove kontrole.
 
-#### POSTUPAK PO PRAVNOM LEKU
+## Deo četvrti: POSTUPAK PO PRAVNOM LEKU
 
 ###### Član 140 – Dopuštenost žalbe
 
@@ -2730,8 +2594,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl147-st6"></a>Ako je na osnovu poreskog rešenja protiv kojeg je izjavljena žalba pokrenut postupak prinudne naplate, a postupak po žalbi se ne okonča u roku iz st. 4. i 5. ovog člana, prinudna naplata se prekida zaključkom dok se poreskom obvezniku ne dostavi rešenje po žalbi, odnosno dok prvostepeni poreski organ ne postupi po nalogu drugostepenog organa.
 
-#### ***Službeni glasnik RS, broj 108/2016
-
 ###### Član 148 – Odustanak od žalbe
 
 <a id="cl148-st1"></a>Podnosilac žalbe može odustati od žalbe do donošenja rešenja po žalbi.
@@ -2778,8 +2640,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl152-st6"></a>Ako drugostepeni organ utvrdi da je poreski upravni akt pravilan u pogledu utvrđenih činjenica i u pogledu primene zakona, ali da se cilj zbog kojeg je akt donet može postići i drugim sredstvima povoljnijim za poreskog obveznika, on će izmeniti prvostepeni poreski upravni akt u tom smislu.
 
-#### **Službeni glasnik RS, broj 108/2016
-
 ###### Član 153 – Oglašavanje poreskog upravnog akta ništavim
 
 <a id="cl153-st1"></a>Ako drugostepeni organ utvrdi da je u prvostepenom postupku učinjena nepravilnost koja čini poreski upravni akt ništavim, oglasiće takav akt ništavim, kao i onaj deo postupka koji je sproveden posle te nepravilnosti.
@@ -2794,7 +2654,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl154-st3"></a>Poresko rešenje iz stava 1. ovog člana dostavlja se poreskom obvezniku i nadležnom sudu.
 
-#### PRAVNA POMOĆ U PORESKIM STVARIMA
+## Deo peti: PRAVNA POMOĆ U PORESKIM STVARIMA
 
 ###### Član 155 – Opšte odredbe
 
@@ -2860,7 +2720,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl159b-st2"></a>Jedinica lokalne samouprave ne plaća naknadu troškova, odnosno taksu, za podatke koje pribavlja od organa i organizacija iz stava 1. ovog člana, za potrebe utvrđivanja njenih izvornih prihoda na koje se primenjuje ovaj zakon.
 
-#### NADLEŽNOST I ORGANIZACIJA PORESKE UPRAVE
+## Deo šesti: NADLEŽNOST I ORGANIZACIJA PORESKE UPRAVE
 
 ###### Član 160 – Nadležnost Poreske uprave
 
@@ -2894,8 +2754,6 @@ o poreskom postupku i poreskoj administraciji
 - 13d) brisana je (vidi član 10. Zakona - 95/2018-240)
 - 14) obavlja druge poslove u skladu sa zakonom;
 - 15) obavlja i druge poslove na osnovu zaključenih ugovora uz naknadu, u skladu sa zakonom.
-
-#### *8Službeni glasnik RS, broj 94/2024
 
 ###### Član 161 – Poreska policija
 
@@ -2952,8 +2810,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl165-st1"></a>Po žalbama izjavljenim protiv prvostepenih rešenja donetih u poreskom postupku, odnosno u postupcima iz člana 2a stav 1. ovog zakona, rešava drugostepeni organ – ministarstvo nadležno za poslove finansija.
 
 <a id="cl165-st2"></a>Poreska uprava izdaje prekršajne naloge i podnosi zahteve za pokretanje prekršajnog postupka shodnom primenom zakona kojim se uređuju prekršaji.
-
-#### ***Službeni glasnik RS, broj 30/2018
 
 ###### Član 166 – Oslobađanje od troškova u poreskom postupku
 
@@ -3019,8 +2875,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl169a-st3"></a>Odluku o popunjavanju radnih mesta na način iz stava 2. ovog člana donosi direktor Poreske uprave.
 
-#### ***Službeni glasnik RS, broj 80/2026
-
 ###### Član 169b – Popunjavanje radnih mesta putem javnog konkursa
 
 <a id="cl169b-st1"></a>Javni konkurs se objavljuje na internet strani Poreske uprave, na portalu e-uprave, u periodičnom izdanju oglasa nacionalne službe za zapošljavanje i na internet strani službe za upravljanje kadrovima.
@@ -3028,8 +2882,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl169b-st2"></a>Oglas o javnom konkursu sadrži podatke o: državnom organu, radnom mestu, uslovima za zaposlenje na radnom mestu, mestu rada, stručnoj osposobljenosti, znanjima i veštinama koje se ocenjuju u izbornom postupku, načinu njihove provere (pismena provera, usmeni razgovor ili drugi način), roku u kome se podnose prijave, ličnom imenu lica zaduženog za davanje obaveštenja o javnom konkursu, adresi na koju se prijave podnose i dokazima koji se prilažu uz prijavu.
 
 <a id="cl169b-st3"></a>Javni konkurs sprovodi konkursna komisija koju imenuje direktor Poreske uprave. Konkursna komisija ima predsednika i dva člana koji, po potrebi, mogu imati zamenike.
-
-#### **Službeni glasnik RS, broj 30/2018
 
 ###### Član 169v – Izborni postupak
 
@@ -3048,8 +2900,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl169g-st3"></a>Rešenje iz stava 2. ovog člana sadrži lično ime kandidata, vrstu i stepen obrazovanja i naziv unutrašnje organizacione jedinice Poreske uprave u koju se prima i naziv radnog mesta na koje se raspoređuje.
 
 <a id="cl169g-st4"></a>Kandidati na javnom konkursu koji su učestvovali u izbornom postupku, imaju pravo da izjave žalbu u roku od osam dana od dana prijema rešenja iz stava 2. ovog člana i člana 169v stav 3. ovog zakona. Žalba se podnosi Žalbenoj komisiji Vlade, preko donosioca prvostepenog rešenja.
-
-#### ***Službeni glasnik RS, broj 80/2026
 
 ###### Član 169d – Bezbednosne provere kandidata
 
@@ -3164,8 +3014,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl169lj-st4"></a>Poreski službenik može napredovati u smislu stava 3. ovog člana samo jednom, o čemu rešenjem odlučuje direktor Poreske uprave, na obrazložen predlog neposrednog rukovodioca.
 
-#### **Službeni glasnik RS, broj 80/2026
-
 ###### Član 169m – Gubitak zvanja
 
 <a id="cl169m-st1"></a>Poreski službenik gubi zvanje:
@@ -3198,8 +3046,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl169p-st7"></a>Plata utvrđena po odredbama st. 1–6. ovog člana, može se korigovati shodno radnom učinku poreskog službenika i nameštenika, a kriterijume, način i postupak korigovanja propisuje ministar.
 
 <a id="cl169p-st8"></a>Visinu osnovnog i dodatnog koeficijenta, platne grupe i platne razrede za zvanja poreskih službenika , kao i visinu dodatnog koeficijenta iz stava 5. ovog člana za nameštenike propisuje ministar.
-
-#### ***Službeni glasnik RS, broj 30/2018
 
 ###### Član 169r – Naknade plate, naknada troškova, otpremnina i druga primanja
 
@@ -3274,7 +3120,9 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl171-st1"></a>U vršenju poslova iz svoje nadležnosti službena lica Poreske uprave dužna su da poslove obavljaju u skladu sa zakonom, pri čemu se ne mogu rukovoditi svojim političkim ubeđenjima.
 
-#### PORESKA KRIVIČNA DELA
+## Deo sedmi: KAZNENE ODREDBE
+
+### Glava prva: PORESKA KRIVIČNA DELA
 
 ###### Član 172 – Izbegavanje plaćanja poreza
 
@@ -3299,8 +3147,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl175-st1"></a>Ko u nameri da ugrozi naplatu poreza koji nije dospeo za naplatu ili koji nije utvrđen, ali je pokrenut postupak utvrđivanja ili kontrole, odnosno poreza koji je utvrđen njemu ili drugom licu, po ustanovljavanju prethodne mere obezbeđenja, privremene mere za obezbeđenje naplate poreza u skladu sa zakonom, odnosno u postupku prinudne naplate ili poreske kontrole otuđi, sakrije, ošteti, uništi ili učini neupotrebljivom stvar na kojoj je ustanovljena prethodna mera obezbeđenja poreza koji je dospeo za naplatu, privremena mera za obezbeđenje naplate, odnosno stvar koja je predmet prinudne naplate poreza ili poreske kontrole, kazniće se zatvorom do jedne godine i novčanom kaznom.
 
 <a id="cl175-st2"></a>Kaznom zatvora iz stava 1. ovog člana kazniće se i ko daje lažne podatke o činjenicama koje su od značaja za sprovođenje prinudne naplate poreza, odnosno poreske kontrole.
-
-#### **Službeni glasnik RS, broj 30/2018
 
 ###### Član 175a – Nedozvoljen promet opreme za fiskalizaciju
 
@@ -3330,8 +3176,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl176-st5"></a>Proizvodi koji se u skladu sa zakonom smatraju akciznim proizvodima a koji su suprotno propisima koji regulišu oporezivanje akcizama, nabavljeni radi stavljanja u promet ili stavljeni u promet, kao i proizvodi koji nisu posebno obeleženi propisanim kontrolnim akciznim markicama i imovinska korist ostvarena krivičnim delom, oduzeće se.
 
-#### ****Službeni glasnik RS, broj 30/2018
-
 ###### Član 176a – Nedozvoljeno skladištenje robe
 
 <a id="cl176a-st1"></a>Ko skladišti, odnosno smešta dobra ili dozvoli skladištenje, odnosno smeštanje dobara za koja ne poseduje propisanu dokumentaciju o poreklu, kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
@@ -3342,7 +3186,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl176a-st4"></a>Roba iz st. 1. i 2. ovog člana oduzeće se.
 
-#### PORESKI PREKRŠAJI
+### Glava druga: PORESKI PREKRŠAJI
 
 ###### Član 176b – Pojam
 
@@ -3411,8 +3255,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl178-st5"></a>Ako razlika iz st. 1. i 2. ovog člana iznosi do 5% iznosa koji je utvrđen ili je trebalo da bude utvrđen, poreski obveznik – pravno lice kazniće se novčanom kaznom u visini od 100.000 dinara, poreski obveznik – preduzetnik novčanom kaznom u visini od 50.000 dinara, a odgovorno lice u pravnom licu novčanom kaznom u visini od 10.000 dinara.
 
 <a id="cl178-st6"></a>Primenom odredaba st. 1. i 2. ovog člana ne može se utvrditi novčana kazna u iznosu višem od najvišeg iznosa novčane kazne propisane zakonom kojim se uređuju prekršaji.
-
-#### ****Službeni glasnik RS, broj 94/2024
 
 ###### Član 178a – Nedostavljanje dokumentacije uz poresku prijavu, evidencionih prijava i zahteva, obaveštenja, dokumenata i drugih podataka
 
@@ -3527,8 +3369,6 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl179-st19"></a>Odredbe st. 1. i 2, st. 4. i 5, st. 7. i 8. ovog člana shodno se primenjuju na društvo za upravljanje fondom i lica odgovorna u tom društvu, u vezi sa postupanjem društva za upravljanjem u ime i za račun fonda iz člana 15. st. 3. i 4. ovog zakona.
 
-#### *14Službeni glasnik RS, broj 109/2025
-
 ###### Član 180 – Poreski prekršaji poreskih obveznika – fizičkih lica
 
 <a id="cl180-st1"></a>Novčanom kaznom od 5.000 do 150.000 dinara kazniće se za prekršaj fizičko lice, koje nije preduzetnik ako:
@@ -3565,8 +3405,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl180-st3"></a>Poreski obveznik iz stava 1. ovog člana koji neblagovremeno podnese poresku prijavu, kazniće se za prekršaj novčanom kaznom u iznosu od 10.000 dinara.
 
 <a id="cl180-st4"></a>Primenom odredaba ovog člana ne može se utvrditi novčana kazna u iznosu višem od najvišeg iznosa novčane kazne odnosno u iznosu manjem od najmanjeg iznosa novčane kazne propisane zakonom kojim se uređuju prekršaji.
-
-#### *9Službeni glasnik RS, broj 109/2025
 
 ###### Član 180a – Nepodnošenje informativne poreske prijave
 
@@ -3643,7 +3481,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl182b-st2"></a>Protiv lica koje učini radnju, odnosno propust iz stava 1. ovog člana, u vezi sa porezom koji se utvrđuje rešenjem, neće se podnositi zahtev za pokretanje prekršajnog postupka ako to lice, pre preduzimanja bilo koje radnje poreskog organa u vezi sa učinjenom radnjom ili propustom, odnosno pre otpočinjanja poreske kontrole ili podnošenja zahteva za pokretanje prekršajnog postupka, samoinicijativno prijavi učinjenu radnju, odnosno propust, kao i utvrđeni iznos poreza plati u propisanom roku.
 
-#### PRELAZNE I ZAVRŠNE ODREDBE
+## Deo osmi: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 183 – Registracija poreskih obveznika
 
@@ -3710,8 +3548,6 @@ o poreskom postupku i poreskoj administraciji
 <a id="cl187-st3"></a>Popisana pokretna stvar na kojoj je ustanovljeno založno pravo Republike pleni se u momentu popisa.
 
 <a id="cl187-st4"></a>Popisana pokretna stvar iz stava 3. ovog člana može se, izuzetno, ostaviti na čuvanje poreskom obvezniku do dana prodaje, ako to nalažu zahtevi ekonomičnosti postupka prinudne naplate .
-
-#### **Službeni glasnik RS, broj 55/2004
 
 ###### Član 188 – Prelazni režim ustanovljavanja založnog prava Republike
 

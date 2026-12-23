@@ -127,7 +127,7 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Češke Republi
 
 <a id="cl2-st32"></a>Sačinjeno u Beogradu, dana 11. septembra 2019. godine, u dva istovetna primerka, na srpskom, češkom i engleskom jeziku. U slučaju razlika u tumačenju odredbi Sporazuma, engleska verzija je merodavna.
 
-#### ČEŠKE REPUBLIKE
+#### ZA VLADU – ZA VLADU – REPUBLIKE SRBIJE – ČEŠKE REPUBLIKE
 
 ###### Član 3
 

@@ -2,7 +2,9 @@ CARINSKI ZAKON
 
 "Službeni glasnik RS", br. 95 od 8. decembra 2018, 91 od 24. decembra 2019 - dr. zakon, 144 od 27. novembra 2020, 118 od 9. decembra 2021, 138 od 12. decembra 2022.
 
-#### GLAVA I OBLAST PRIMENE CARINSKIH PROPISA, MISIJA CARINE I DEFINICIJE
+## DEO PRVI UVODNE ODREDBE
+
+### GLAVA I OBLAST PRIMENE CARINSKIH PROPISA, MISIJA CARINE I DEFINICIJE
 
 ###### Član 1 – Sadržaj i primena zakona
 
@@ -106,6 +108,8 @@ CARINSKI ZAKON
 <a id="cl4-st6"></a>– u slučaju vodnog ili vazdušnog saobraćaja u okviru zajedničkog plovila ili ugovornog aranžmana – lice koje zaključuje ugovor, i izdaje teretnicu ili vazduhoplovni tovarni list, za konkretni prevoz robe van carinskog područja Republike Srbije;
 
 - 41) „kupovna provizijaˮ – naknada koju uvoznik plaća zastupniku za usluge zastupanja prilikom kupovine robe za koju se utvrđuje vrednost.
+
+### GLAVA II PRAVA I OBAVEZE LICA U VEZI SA CARINSKIM PROPISIMA
 
 #### ODELJAK 1 PRUŽANJE INFORMACIJA
 
@@ -580,7 +584,7 @@ CARINSKI ZAKON
 
 <a id="cl38-st3"></a>Za usluge iz stava 2. ovog člana plaća se propisana republička administrativna taksa.
 
-#### GLAVA III PRERAČUNAVANJE STRANE VALUTE I ROKOVI
+### GLAVA III PRERAČUNAVANJE STRANE VALUTE I ROKOVI
 
 ###### Član 39 – Preračunavanje strane valute
 
@@ -594,7 +598,9 @@ CARINSKI ZAKON
 
 <a id="cl40-st1"></a>Ako su period, datum ili rok utvrđeni carinskim propisima, taj period se ne produžava niti se skraćuje, a datum ili rok se ne odlažu niti pomeraju unapred, osim ako tim propisima nije drugačije predviđeno.
 
-#### GLAVA I CARINSKA TARIFA I TARIFNO SVRSTAVANJE ROBE
+## DEO DRUGI ELEMENTI NA OSNOVU KOJIH SE PRIMENJUJU UVOZNE ILI IZVOZNE DAŽBINE I DRUGE MERE U VEZI SA TRGOVINOM ROBOM
+
+### GLAVA I CARINSKA TARIFA I TARIFNO SVRSTAVANJE ROBE
 
 ###### Član 41 – Carinska tarifa i nadzor
 
@@ -640,6 +646,8 @@ CARINSKI ZAKON
 - 1) uslove i način primene autonomnih mera iz člana 41. stav 3. tačka 6) ovog zakona, za robu koja se ne proizvodi u Republici Srbiji ili se ne proizvodi u dovoljnim količinama ili ne zadovoljava potrebe domaće privrede i tržišta. Ove mere mogu se utvrditi na određen rok, kao i za ograničene i neograničene količine robe;
 - 2) sezonske stope carine za poljoprivredne proizvode, ne više od 20% od carinske vrednosti, uz vremensko ograničenje njihove primene, u slučajevima gde stope carine propisane Zakonom o Carinskoj tarifi za poljoprivredne proizvode, u određenom periodu ne obezbeđuju stabilnost domaće proizvodnje i domaćeg tržišta;
 - 3) mere o jednoobraznom upravljanju tarifnim kvotama i tarifnim maksimumima iz člana 41. st. 5. i 6. ovog zakona i o nadzoru nad stavljanjem u slobodan promet ili izvozom robe, iz člana 41. stav 7. ovog zakona.
+
+### GLAVA II POREKLO ROBE
 
 #### ODELJAK 1 NEPREFERENCIJALNO POREKLO
 
@@ -708,7 +716,7 @@ CARINSKI ZAKON
 
 <a id="cl50-st1"></a>Vlada može da donese mere za određivanje porekla za pojedinu robu, u skladu sa pravilima o poreklu koja se primenjuju na tu robu.
 
-#### GLAVA III CARINSKA VREDNOST ROBE
+### GLAVA III CARINSKA VREDNOST ROBE
 
 ###### Član 51 – Oblast primene
 
@@ -854,6 +862,10 @@ CARINSKI ZAKON
 - 1) utvrđivanje carinske vrednosti u skladu sa odredbama člana 52. st. 1. i 2. i čl. 53. i 54. ovog zakona, uključujući i pravila za prilagođavanje cene koja je stvarno plaćena ili koja treba da se plati;
 - 2) primenu uslova iz člana 52. stav 3. ovog zakona;
 - 3) utvrđivanje carinske vrednosti u skladu sa odredbom člana 56. ovog zakona.
+
+## DEO TREĆI CARINSKI DUG I OBEZBEĐENJE ZA PLAĆANJE CARINSKOG DUGA
+
+### GLAVA I NASTANAK CARINSKOG DUGA
 
 #### ODELJAK 1 CARINSKI DUG PRI UVOZU
 
@@ -1003,7 +1015,7 @@ CARINSKI ZAKON
 - 2) slučajeve iz člana 74. stav 5. ovog zakona;
 - 3) rok iz člana 75. stav 4. ovog zakona.
 
-#### GLAVA II OBEZBEĐENJE ZA PLAĆANJE CARINSKOG DUGA KOJI JE NASTAO ILI BI MOGAO NASTATI
+### GLAVA II OBEZBEĐENJE ZA PLAĆANJE CARINSKOG DUGA KOJI JE NASTAO ILI BI MOGAO NASTATI
 
 ###### Član 77 – Opšte odredbe
 
@@ -1124,6 +1136,8 @@ CARINSKI ZAKON
 - 1) određivanja iznosa obezbeđenja, uključujući smanjeni iznos iz člana 83. st. 2. i 3. ovog zakona;
 - 2) polaganja i vršenja nadzora nad obezbeđenjem iz člana 77. ovog zakona, ukidanja i opoziva obaveze koju je preuzeo garant iz člana 82. ovog zakona i razduživanja obezbeđenja iz člana 86. ovog zakona;
 - 3) sprovođenja privremenih zabrana iz člana 84. ovog zakona.
+
+### GLAVA III NAPLATA, PLAĆANJE, POVRAĆAJ I OTPUST IZNOSA UVOZNIH ILI IZVOZNIH DAŽBINA
 
 #### ODELJAK 1 ODREĐIVANJE IZNOSA UVOZNIH ILI IZVOZNIH DAŽBINA, OBAVEŠTAVANJE O CARINSKOM DUGU I KNJIŽENJE
 
@@ -1378,7 +1392,7 @@ CARINSKI ZAKON
 
 <a id="cl108-st1"></a>Vlada propisuje postupak za povraćaj i otpust carinskog duga u skladu sa odredbom člana 102. ovog zakona.
 
-#### GLAVA IV GAŠENJE CARINSKOG DUGA
+### GLAVA IV GAŠENJE CARINSKOG DUGA
 
 ###### Član 109 – Gašenje
 
@@ -1418,7 +1432,9 @@ CARINSKI ZAKON
 
 <a id="cl111-st1"></a>Vlada propisuje slučajeve iz člana 109. stav 1. tačka 8) podtačka (1) ovog zakona, u kojima se smatra da propusti ne utiču značajno na pravilno sprovođenje privremenog smeštaja ili konkretnog carinskog postupka.
 
-#### GLAVA I ULAZNA SAŽETA DEKLARACIJA
+## DEO ČETVRTI UNOŠENJE ROBE U CARINSKO PODRUČJE
+
+### GLAVA I ULAZNA SAŽETA DEKLARACIJA
 
 ###### Član 112 – Podnošenje ulazne sažete deklaracije
 
@@ -1483,6 +1499,8 @@ CARINSKI ZAKON
 - 6) rok u kom analiza rizika treba da bude sprovedena i neophodne mere koje treba preduzeti, u skladu sa članom 113. ovog zakona;
 - 7) uslove za izmenu i način izmene ulazne sažete deklaracije, u skladu sa odredbom člana 114. st. 1. i 2. ovog zakona;
 - 8) uslove za poništavanje i način poništavanja ulazne sažete deklaracije u skladu sa odredbom člana 114. stav 3. ovog zakona, imajući u vidu pravilno postupanje s robom pri ulasku.
+
+### GLAVA II DOLAZAK ROBE
 
 #### ODELJAK 1 ULAZAK ROBE NA CARINSKO PODRUČJE REPUBLIKE SRBIJE
 
@@ -1696,7 +1714,9 @@ CARINSKI ZAKON
 - 6) bliže uslove za kretanje robe koja je u privremenom smeštaju iz člana 131. stav 9. ovog zakona;
 - 7) kretanje robe iz člana 131. stav 9. tačka 3) ovog zakona.
 
-#### GLAVA I CARINSKI STATUS ROBE
+## DEO PETI OPŠTA PRAVILA O CARINSKOM STATUSU, STAVLJANJU ROBE U CARINSKI POSTUPAK, PROVERI, PUŠTANJU I RASPOLAGANJU ROBOM
+
+### GLAVA I CARINSKI STATUS ROBE
 
 ###### Član 135 – Carinski status domaće robe
 
@@ -1729,6 +1749,8 @@ CARINSKI ZAKON
 - 2) uslove za olakšavanje dokazivanja carinskog statusa domaće robe;
 - 3) slučajeve u kojima roba iz člana 135. stav 3. ovog zakona nema carinski status domaće robe;
 - 4) slučajeve u kojima se carinski status robe iz člana 137. stav 2. ovog zakona ne menja.
+
+### GLAVA II STAVLJANJE ROBE U CARINSKI POSTUPAK
 
 #### ODELJAK 1 OPŠTE ODREDBE
 
@@ -1948,6 +1970,8 @@ CARINSKI ZAKON
 - 1) uslove za davanje odobrenja iz člana 160. stav 1. ovog zakona;
 - 2) način sprovođenja carinskih formalnosti i kontrola koje vrši nosilac odobrenja iz člana 160. stav 1. ovog zakona.
 
+### GLAVA III PROVERA I PUŠTANJE ROBE
+
 #### ODELJAK 1 PROVERA
 
 ###### Član 162 – Provera deklaracije
@@ -2017,7 +2041,7 @@ CARINSKI ZAKON
 
 <a id="cl170-st1"></a>Vlada će propisati slučajeve u kojima puštanje robe nije uslovljeno polaganjem obezbeđenja za robu za koju je zatražena dodela tarifne kvote, kao i uslove pod kojima je moguće puštanje robe koje nije uslovljeno polaganjem obezbeđenja za robu za koju je zatražena dodela tarifne kvote.
 
-#### GLAVA IV RASPOLAGANJE ROBOM
+### GLAVA IV RASPOLAGANJE ROBOM
 
 ###### Član 171 – Uništavanje robe
 
@@ -2060,7 +2084,9 @@ CARINSKI ZAKON
 - 2) prodaje robe, iz člana 172. stav 1. ovog zakona;
 - 3) ustupanja robe državi iz člana 173. ovog zakona.
 
-#### GLAVA 1 STAVLJANJE ROBE U SLOBODAN PROMET
+## DEO ŠESTI STAVLJANJE ROBE U SLOBODAN PROMET I OSLOBOĐENJE OD PLAĆANJA UVOZNIH DAŽBINA
+
+### GLAVA 1 STAVLJANJE ROBE U SLOBODAN PROMET
 
 ###### Član 175 – Oblast primene i dejstvo
 
@@ -2088,6 +2114,8 @@ CARINSKI ZAKON
 - 1) dobijeni proizvodi zadrže domaće poreklo u smislu člana 45. ovog zakona;
 - 2) se pasivno oplemenjivanje odnosi na popravku, uključujući sistem standardne zamene naveden u članu 225. ovog zakona; ili
 - 3) pasivno oplemenjivanje sledi nakon dodatnih radnji prerade u skladu sa članom 222. ovog zakona.
+
+### GLAVA II OSLOBOĐENJE OD PLAĆANJA UVOZNIH DAŽBINA
 
 #### ODELJAK 1 VRAĆENA ROBA
 
@@ -2145,7 +2173,9 @@ CARINSKI ZAKON
 
 <a id="cl182-st1"></a>Vlada propisuje način dokazivanja činjenica iz člana 181. stav 2. ovog zakona.
 
-#### GLAVA I OPŠTE ODREDBE
+## DEO SEDMI POSEBNI POSTUPCI
+
+### GLAVA I OPŠTE ODREDBE
 
 ###### Član 183 – Oblast primene
 
@@ -2286,6 +2316,8 @@ CARINSKI ZAKON
 - 4) slučajeve u kojima se upotreba ekvivalentne robe ne odobrava u skladu sa članom 193. stav 6. tačka 3) ovog zakona;
 - 5) formalnosti za postupanje sa ekvivalentnom robom čija je upotreba odobrena u skladu sa članom 193. stav 4. ovog zakona.
 
+### GLAVA II TRANZIT
+
 #### ODELJAK 1 SPOLJNI I UNUTRAŠNJI TRANZIT
 
 ###### Član 195 – Spoljni tranzit
@@ -2372,6 +2404,8 @@ CARINSKI ZAKON
   - (1) stavljanje robe u nacionalni postupak tranzita i završetak tog postupka,
   - (2) primenu pojednostavljenja iz člana 199. stav 4. ovog zakona;
 - 3) carinski nadzor nad robom koja prolazi kroz teritoriju zemlje ili teritoriju van carinskog područja Republike Srbije u spoljnom nacionalnom postupku tranzita iz člana 200. ovog zakona.
+
+### GLAVA III SMEŠTAJ ROBE
 
 #### ODELJAK 1 ZAJEDNIČKE ODREDBE
 
@@ -2498,6 +2532,8 @@ CARINSKI ZAKON
 
 <a id="cl214-st2"></a>Radi primene izvoznih dažbina, izvoznih dozvola ili izvoznih kontrolnih mera utvrđenih poljoprivrednom ili trgovinskom politikom, roba iz stava 1. ovog člana se smatra domaćom robom, osim ako nije utvrđeno da nema carinski status domaće robe.
 
+### GLAVA IV POSEBNA UPOTREBA
+
 #### ODELJAK 1 PRIVREMENI UVOZ
 
 ###### Član 215 – Oblast primene
@@ -2555,6 +2591,8 @@ CARINSKI ZAKON
 <a id="cl218-st6"></a>Ostaci i otpaci koji su rezultat obrade ili prerade robe u skladu sa propisanom upotrebom u posebne svrhe i gubici usled prirodnih otpadaka smatraju se robom kojoj je određena upotreba u posebne svrhe.
 
 <a id="cl218-st7"></a>Ostaci i otpaci koji su rezultat uništavanja robe stavljene u postupak upotrebe u posebne svrhe smatraju se stavljenim u postupak carinskog skladištenja.
+
+### GLAVA V OPLEMENJIVANJE
 
 #### ODELJAK 1 OPŠTE ODREDBE
 
@@ -2657,7 +2695,9 @@ CARINSKI ZAKON
 
 <a id="cl226-st4"></a>Ako, u izuzetnim okolnostima, roba sa nedostacima ne može biti izvezena u roku iz stava 3. ovog člana, carinski organ može odobriti razumno produženje tog roka, na obrazložen zahtev nosioca odobrenja.
 
-#### GLAVA I FORMALNOSTI PRE IZNOŠENJA ROBE
+## DEO OSMI IZNOŠENJE ROBE IZ CARINSKOG PODRUČJA REPUBLIKE SRBIJE
+
+### GLAVA I FORMALNOSTI PRE IZNOŠENJA ROBE
 
 ###### Član 227 – Podnošenje deklaracije pre otpreme
 
@@ -2688,7 +2728,7 @@ CARINSKI ZAKON
 - 2) posebne slučajeve u kojima se odustaje od obaveze podnošenja deklaracije pre otpreme, u skladu sa članom 227. stav 2. tačka 2) ovog zakona;
 - 3) rok iz člana 228. ovog zakona, u kom treba izvršiti analizu rizika, uzimajući u obzir rok iz člana 227. stav 1. ovog zakona.
 
-#### GLAVA II FORMALNOSTI PRI IZLASKU ROBE
+### GLAVA II FORMALNOSTI PRI IZLASKU ROBE
 
 ###### Član 230 – Carinski nadzor i formalnosti pri izlasku
 
@@ -2717,7 +2757,7 @@ CARINSKI ZAKON
 
 <a id="cl231-st1"></a>Vlada bliže propisuje sprovođenje carinskog nadzora i formalnosti pri izlasku robe sa carinskog područja Republike Srbije iz člana 230. ovog zakona.
 
-#### GLAVA III IZVOZ I PONOVNI IZVOZ
+### GLAVA III IZVOZ I PONOVNI IZVOZ
 
 ###### Član 232 – Izvoz robe
 
@@ -2745,7 +2785,7 @@ CARINSKI ZAKON
 - 2) koja se pretovara unutar slobodne zone ili se direktno ponovo izvozi iz slobodne zone;
 - 3) u privremenom smeštaju koja se direktno ponovo izvozi iz prostora za privremeni smeštaj.
 
-#### GLAVA IV IZLAZNA SAŽETA DEKLARACIJA
+### GLAVA IV IZLAZNA SAŽETA DEKLARACIJA
 
 ###### Član 234 – Podnošenje izlazne sažete deklaracije
 
@@ -2787,7 +2827,7 @@ CARINSKI ZAKON
 - 2) uslove za izmenu ili dopunu i način izmene i dopune izlazne sažete deklaracije, u skladu sa članom 235. stav 1. ovog zakona;
 - 3) uslove za poništavanje i način poništavanja izlazne sažete deklaracije, u skladu sa članom 235. stav 3. ovog zakona.
 
-#### GLAVA V OBAVEŠTENJE O PONOVNOM IZVOZU
+### GLAVA V OBAVEŠTENJE O PONOVNOM IZVOZU
 
 ###### Član 237 – Podnošenje obaveštenja o ponovnom izvozu
 
@@ -2824,13 +2864,15 @@ CARINSKI ZAKON
 - 2) izmene obaveštenja o ponovnom izvozu, u skladu sa članom 238. stav 1. ovog zakona;
 - 3) poništavanja obaveštenja o ponovnom izvozu u skladu sa članom 238. stav 3. ovog zakona.
 
-#### GLAVA VI OSLOBOĐENJE OD PLAĆANJA IZVOZNIH DAŽBINA
+### GLAVA VI OSLOBOĐENJE OD PLAĆANJA IZVOZNIH DAŽBINA
 
 ###### Član 240 – Oslobođenje od plaćanja izvoznih dažbina za domaću robu koja je privremeno izvezena
 
 <a id="cl240-st1"></a>Ne isključujući primenu odredbe člana 223. ovog zakona, domaća roba koja je privremeno izvezena sa carinskog područja Republike Srbije može se osloboditi od plaćanja izvoznih dažbina, pod uslovom da se ponovo uveze.
 
-#### GLAVA I RAZVOJ ELEKTRONSKIH SISTEMA
+## DEO DEVETI ELEKTRONSKI SISTEMI
+
+### GLAVA I RAZVOJ ELEKTRONSKIH SISTEMA
 
 ###### Član 241 – Prelazne mere
 
@@ -2852,7 +2894,9 @@ CARINSKI ZAKON
 
 <a id="cl243-st3"></a>Program rada iz stava 1. ovog člana ažurira se redovno.
 
-#### GLAVA I CARINSKE POVLASTICE
+## DEO DESETI
+
+### GLAVA I CARINSKE POVLASTICE
 
 ###### Član 244 – Oslobođenja od plaćanja uvoznih dažbina za strana lica
 
@@ -2933,7 +2977,7 @@ CARINSKI ZAKON
 
 <a id="cl249-st4"></a>U slučaju postupanja sa robom suprotno odredbi stava 1. ovog člana, uvozne dažbine obračunavaju se prema stanju robe i u skladu sa propisima koji važe na dan donošenja rešenja o naplati uvoznih dažbina.
 
-#### GLAVA II MERE ZA ZAŠTITU PRAVA INTELEKTUALNE SVOJINE NA GRANICI
+### GLAVA II MERE ZA ZAŠTITU PRAVA INTELEKTUALNE SVOJINE NA GRANICI
 
 ###### Član 250 – Unošenje i iznošenje robe kojim se povređuju prava intelektualne svojine
 
@@ -3008,7 +3052,7 @@ CARINSKI ZAKON
 
 <a id="cl258-st8"></a>Baza podataka je javno dostupna.
 
-#### GLAVA III OSTALE ODREDBE
+### GLAVA III OSTALE ODREDBE
 
 ###### Član 259 – Primena međunarodnih ugovora
 
@@ -3073,6 +3117,8 @@ CARINSKI ZAKON
 - 2) u vreme kada su otvoreni za promet.
 
 <a id="cl264a-st2"></a>Unošenje i iznošenje robe koja podleže fitosanitarnoj, veterinarskoj i drugim propisanim kontrolama dozvoljeno je samo preko graničnih prelaza koji su posebnim propisima određeni za unošenje i iznošenje takve robe.
+
+## DEO JEDANAESTI CARINSKI PREKRŠAJI
 
 #### I Prekršaji i kazne
 
@@ -3205,7 +3251,7 @@ CARINSKI ZAKON
 
 <a id="cl277-st1"></a>Na postupak u carinskim prekršajima primenjuju se odredbe zakona kojim se uređuju prekršaji.
 
-#### DEO DVANAESTI PRELAZNE I ZAVRŠNE ODREDBE
+## DEO DVANAESTI PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 278 – Carinske povlastice
 

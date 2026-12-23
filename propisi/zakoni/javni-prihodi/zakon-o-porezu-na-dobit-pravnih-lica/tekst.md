@@ -4,7 +4,7 @@ o porezu na dobit pravnih lica
 
 „Službeni glasnik RS”, br. 25 od 18. aprila 2001, 80 od 26. novembra 2002, 80 od 26. novembra 2002 - dr. zakon, 43 od 22. aprila 2003, 84 od 24. jula 2004, 18 od 26. marta 2010, 101 od 30. decembra 2011, 119 od 17. decembra 2012, 47 od 29. maja 2013, 108 od 6. decembra 2013, 68 od 3. jula 2014 - dr. zakon, 142 od 25. decembra 2014, 91 od 5. novembra 2015 - Autentično tumačenje, 112 od 30. decembra 2015, 113 od 17. decembra 2017, 95 od 8. decembra 2018, 86 od 6. decembra 2019, 153 od 21. decembra 2020, 118 od 9. decembra 2021, 94 od 28. novembra 2024, 80 od 31. avgusta 2026.
 
-#### PORESKI OBVEZNIK
+## Deo prvi: PORESKI OBVEZNIK
 
 ###### Član 1 – Vrste poreskih obveznika
 
@@ -79,7 +79,7 @@ o porezu na dobit pravnih lica
 
 <a id="cl5-st3"></a>Poreski bilans i poresku prijavu podnosi i nerezidentni obveznik koji delatnost na teritoriji Republike obavlja preko stalne poslovne jedinice koja se saglasno međunarodnom ugovoru o izbegavanju dvostrukog oporezivanja ne smatra stalnom poslovnom jedinicom.
 
-#### PORESKA OSNOVICA
+## Deo drugi: PORESKA OSNOVICA
 
 ###### Član 6 – Oporeziva dobit
 
@@ -88,8 +88,6 @@ o porezu na dobit pravnih lica
 <a id="cl6-st2"></a>Oporeziva dobit utvrđuje se u poreskom bilansu usklađivanjem dobiti obveznika iskazane u bilansu uspeha, koji je sačinjen u skladu sa međunarodnim računovodstvenim standardima (u daljem tekstu: MRS), odnosno međunarodnim standardima finansijskog izveštavanja (u daljem tekstu: MSFI), odnosno međunarodnim standardom finansijskog izveštavanja za mala i srednja pravna lica (u daljem tekstu: MSFI za MSP) i propisima kojima se uređuje računovodstvo , na način utvrđen ovim zakonom.
 
 <a id="cl6-st3"></a>Oporeziva dobit obveznika koji, prema propisima kojima se uređuje računovodstvo , ne primenjuje MRS, odnosno MSFI i MSFI za MSP, utvrđuje se u poreskom bilansu usklađivanjem dobiti obveznika, iskazane u skladu sa načinom priznavanja, merenja i procenjivanja prihoda i rashoda koji propisuje ministar finansija, na način utvrđen ovim zakonom.
-
-#### ***Službeni glasnik RS, broj 112/2015
 
 ###### Član 7 – Usklađivanje rashoda
 
@@ -456,8 +454,6 @@ o porezu na dobit pravnih lica
 
 <a id="cl31-st5"></a>Ako gotovinska naknada iz stava 4. ovog člana prelazi 10% nominalne vrednosti dobijenih akcija, odnosno udela, poreska obaveza po osnovu kapitalnog dobitka nastaje u momentu statusne promene, a kapitalni dobitak se obračunava kao razlika između cene po kojoj bi se imovina mogla prodati na tržištu i nabavne cene iz člana 29. ovog zakona.
 
-#### **Službeni glasnik RS, broj 119/2012
-
 ###### Član 32 – Poreski tretman gubitaka
 
 <a id="cl32-st1"></a>Gubici utvrđeni u poreskom bilansu, izuzev kapitalnih dobitaka i gubitaka koji su utvrđeni u skladu sa ovim zakonom, mogu se preneti na račun dobiti utvrđene u poreskom bilansu iz budućih obračunskih perioda, ali ne duže od pet godina.
@@ -468,7 +464,7 @@ o porezu na dobit pravnih lica
 
 <a id="cl33-st2"></a>U slučaju podele ili odvajanja, pogodnost iz člana 32. ovog zakona srazmerno se deli i o tome se obaveštava nadležni poreski organ.
 
-#### PORESKI TRETMAN LIKVIDACIJE I STEČAJA OBVEZNIKA
+## Deo treći: PORESKI TRETMAN LIKVIDACIJE I STEČAJA OBVEZNIKA
 
 ###### Član 34
 
@@ -671,7 +667,7 @@ o porezu na dobit pravnih lica
 
 <a id="cl37o-st3"></a>Način i uslove za odlaganje i iskazivanje kapitalnih dobitaka kod društva prenosioca, preuzimanje gubitaka društva prenosioca, odlaganje i iskazivanje kapitalinih dobitaka vlasnika akcija i udela društva prenosioca i ostala pitanja od značaja za podnošenje poreske prijave kod društva prenosioca i društva sticaoca bliže propisuje ministar finansija.
 
-#### PORESKI PERIOD
+## Deo četvrti: PORESKI PERIOD
 
 ###### Član 38
 
@@ -689,7 +685,7 @@ o porezu na dobit pravnih lica
 
 <a id="cl38-st7"></a>Izuzetno od stava 2. ovog člana, za poreskog obveznika iz člana 34. stav 4. ovog zakona, poreski period je period stečaja.
 
-#### PORESKA STOPA
+## Deo peti: PORESKA STOPA
 
 ###### Član 39
 
@@ -752,8 +748,6 @@ o porezu na dobit pravnih lica
 <a id="cl40a-st6"></a>Ako isplatilac prihoda u momentu isplate prihoda nerezidentu ne raspolaže potvrdom iz stava 2. ovog člana, dužan je da prilikom isplate prihoda primeni odredbe ovog zakona.
 
 <a id="cl40a-st7"></a>Ako nerezidentno pravno lice dostavi nadležnom poreskom organu potvrdu iz stava 2. ovog člana, razlika između iznosa plaćenog poreza iz stava 6. ovog člana i iznosa poreza za koji bi postojala obaveza plaćanja da je obveznik u momentu isplate prihoda raspolagao potvrdom iz stava 2. ovog člana, smatra se više plaćenim porezom.
-
-#### *****Službeni glasnik RS, broj 80/2026
 
 ###### Član 40b – Oporezivanje kamata, autorskih naknada, dividendi i udela u dobiti između povezanih pravnih lica iz različitih država članica EU
 
@@ -850,7 +844,7 @@ o porezu na dobit pravnih lica
 
 <a id="cl40e-st1"></a>Odredbe čl. 40b–40đ ovog zakona koje se odnose na pravna lica koja su za poreske svrhe rezidenti država članica EU shodno se primenjuju i na društva koja su za poreske svrhe rezidenti država članica evropskog ekonomskog prostora.
 
-#### PORESKI PODSTICAJI
+## Deo šesti: PORESKI PODSTICAJI
 
 ###### Član 41
 
@@ -923,15 +917,13 @@ o porezu na dobit pravnih lica
 
 <a id="cl50k-st4"></a>Ministar finansija bliže uređuje način ostvarivanja prava na poreski kredit iz stava 1. ovog člana.
 
-#### OTKLANJANJE DVOSTRUKOG OPOREZIVANJA DOBITI OSTVARENE U DRUGOJ DRŽAVI
+## Deo sedmi: OTKLANJANJE DVOSTRUKOG OPOREZIVANJA DOBITI OSTVARENE U DRUGOJ DRŽAVI
 
 ###### Član 51 – Dobit stalne poslovne jedinice rezidentnog obveznika
 
 <a id="cl51-st1"></a>Ako rezidentni obveznik ostvari dobit poslovanjem preko stalne poslovne jedinice u drugoj državi, na koju je plaćen porez u toj državi, na račun poreza na dobit pravnih lica utvrđenog prema odredbama ovog zakona odobrava mu se poreski kredit u visini poreza na dobit plaćenog u toj drugoj državi.
 
 <a id="cl51-st2"></a>Poreski kredit iz stava 1. ovog člana ne može biti veći od iznosa koji bi se obračunao primenom odredaba ovog zakona na dobit ostvarenu u inostranstvu.
-
-#### **Službeni glasnik RS, broj 112/2015
 
 ###### Član 52 – Međukompanijske dividende
 
@@ -981,7 +973,7 @@ o porezu na dobit pravnih lica
 
 <a id="cl54-st2"></a>Ministar finansija će bliže urediti postupak ostvarivanja prava na otklanjanje dvostrukog oporezivanja predviđenih međunarodnim ugovorima o izbegavanju dvostrukog oporezivanja.
 
-#### GRUPNO OPOREZIVANJE I TRANSFERNE CENE
+## Deo osmi: GRUPNO OPOREZIVANJE I TRANSFERNE CENE
 
 ###### Član 55 – Poresko konsolidovanje
 
@@ -1309,7 +1301,7 @@ o porezu na dobit pravnih lica
 
 <a id="cl62z-st3"></a>Način iskazivanja i priznavanja poreskih odbitaka u skladu sa ovim članom bliže uređuje ministar finansija.
 
-#### UTVRĐIVANJE I NAPLATA POREZA NA DOBIT PRAVNIH LICA
+## Deo deveti: UTVRĐIVANJE I NAPLATA POREZA NA DOBIT PRAVNIH LICA
 
 ###### Član 63 – Podnošenje poreske prijave
 
@@ -1389,8 +1381,6 @@ o porezu na dobit pravnih lica
 
 <a id="cl70a-st2"></a>Porez utvrđen rešenjem nadležnog poreskog organa iz stava 1. ovog člana, poreski obveznik je dužan da uplati u roku od 15 dana od dana kada mu je rešenje dostavljeno.
 
-#### ***Službeni glasnik RS, broj 153/2020
-
 ###### Član 71 – Porez po odbitku
 
 <a id="cl71-st1"></a>Porez po odbitku na prihode iz člana 40. st. 1, 3. i 4. ovog zakona za svakog obveznika i za svaki pojedinačno ostvareni, odnosno isplaćeni prihod isplatilac obračunava, obustavlja i uplaćuje na propisane račune u roku od tri dana od dana kada je prihod ostvaren, odnosno isplaćen.
@@ -1429,15 +1419,13 @@ o porezu na dobit pravnih lica
 
 <a id="cl111-st5"></a>Poreske obaveze u smislu st. 2. do 4. ovog člana obuhvataju i troškove prinudne naplate, kamate i novčane kazne, kao i troškove poresko-prekršajnog postupka.
 
-#### **Službeni glasnik RS, broj 119/2012
-
 ###### Član 111a – Opšta antiabuzivna mera
 
 <a id="cl111a-st1"></a>Za utvrđivanje obaveze poreza na dobit pravnih lica, neće se uzeti u obzir simulovani pravni posao ili niz pravnih poslova sa jednim ili više koraka ili delova, za koje se utvrdi da im je glavni cilj ili jedan od glavnih ciljeva ostvarivanje poreske pogodnosti suprotne cilju ovog zakona.
 
 <a id="cl111a-st2"></a>Pravni posao ili niz pravnih poslova iz stava 1. ovog člana smatraju se simulovanim u meri u kojoj nisu uspostavljeni iz valjanih poslovnih razloga koji odražavaju ekonomsku suštinu poslovnog odnosa između učesnika.
 
-#### KAZNENE ODREDBE
+## Deo deseti: KAZNENE ODREDBE
 
 ###### Član 112
 
@@ -1449,7 +1437,7 @@ o porezu na dobit pravnih lica
 
 ###### Član 114
 
-#### PRELAZNE I ZAVRŠNE ODREDBE
+## Deo jedanaesti: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 115
 

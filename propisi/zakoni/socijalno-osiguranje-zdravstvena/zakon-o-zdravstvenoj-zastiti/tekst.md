@@ -3428,7 +3428,7 @@ o zdravstvenoj zaštiti
 
 <a id="cl243-st3"></a>Zdravstveni i farmaceutski inspektor ima službenu legitimaciju, u skladu sa zakonom kojim se uređuje inspekcijski nadzor, kojom se identifikuje i koju je dužan da pokaže na zahtev odgovornog ili drugog zainteresovanog lica prilikom vršenja nadzora.
 
-###### Član 244 – *vidi Autentično tumačenje 92/2023-384
+###### Član 244
 
 <a id="cl244-st1"></a>Radi ostvarivanja cilja inspekcijskog nadzora, zdravstvena i farmaceutska inspekcija preventivno deluje, u skladu sa zakonom kojim se uređuje inspekcijski nadzor.
 

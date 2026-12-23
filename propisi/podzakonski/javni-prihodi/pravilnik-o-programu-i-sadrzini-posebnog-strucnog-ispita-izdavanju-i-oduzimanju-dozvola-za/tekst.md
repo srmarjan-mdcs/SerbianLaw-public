@@ -8,13 +8,13 @@ o programu i sadržini posebnog stručnog ispita, izdavanju i oduzimanju dozvola
 
 "Službeni glasnik RS", broj 42 od 14. juna 2019.
 
-#### GLAVA I UVODNE ODREDBE
+### GLAVA I UVODNE ODREDBE
 
 ###### Član 1
 
 <a id="cl1-st1"></a>Ovim pravilnikom utvrđuje se program i sadržina posebnog stručnog ispita za zastupanje u carinskom postupku (u daljem tekstu: stručni ispit), troškovi i takse za polaganje tog ispita, kao i postupak izdavanja i oduzimanja dozvola za zastupanje u carinskom postupku (u daljem tekstu: dozvola za zastupanje).
 
-#### GLAVA II PROGRAM, SADRŽINA I NAČIN POLAGANJA STRUČNOG ISPITA
+### GLAVA II PROGRAM, SADRŽINA I NAČIN POLAGANJA STRUČNOG ISPITA
 
 ###### Član 2
 
@@ -225,7 +225,7 @@ o programu i sadržini posebnog stručnog ispita, izdavanju i oduzimanju dozvola
 
 <a id="cl16-st3"></a>Uverenje iz stava 1. ovog člana izdaje se na obrascu koji je dat u Prilogu 2, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.
 
-#### GLAVA III IZDAVANJE DOZVOLE ZA ZASTUPANJE
+### GLAVA III IZDAVANJE DOZVOLE ZA ZASTUPANJE
 
 ###### Član 17
 
@@ -259,7 +259,7 @@ o programu i sadržini posebnog stručnog ispita, izdavanju i oduzimanju dozvola
 - 1) dokaz da je novi poslodavac, čije je sedište u Republici Srbiji, registrovan za poslove međunarodne špedicije i poslove carinskog zastupanja;
 - 2) dokaz da je carinski zastupnik zaposlen kod novog poslodavca (posrednog zastupnika) na poslovima carinskog zastupanja.
 
-#### GLAVA IV ODUZIMANJE DOZVOLE ZA ZASTUPANJE
+### GLAVA IV ODUZIMANJE DOZVOLE ZA ZASTUPANJE
 
 ###### Član 21
 
@@ -296,7 +296,7 @@ o programu i sadržini posebnog stručnog ispita, izdavanju i oduzimanju dozvola
 
 <a id="cl23-st1"></a>Carinski zastupnik kome je dozvola za zastupanje oduzeta, a koji je po isteku roka od dve godine od dana pravosnažnosti odluke o oduzimanju dozvole, podneo zahtev za ponovno izdavanje dozvole za zastupanje, dužan je da položi stručni ispit, u skladu sa odredbama ovog pravilnika.
 
-#### GLAVA V ZAVRŠNE ODREDBE
+### GLAVA V ZAVRŠNE ODREDBE
 
 ###### Član 24
 

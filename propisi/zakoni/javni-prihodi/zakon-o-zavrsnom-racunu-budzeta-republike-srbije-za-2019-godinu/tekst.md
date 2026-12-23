@@ -866,6 +866,82 @@ o završnom računu budžeta Republike Srbije za 2019. godinu
 
 <a id="cl2-st421"></a>Primanja od emitovanja hartija od vrednosti na međunarodnom finansijskom tržištu (Evroobveznice – državne hartije od vrednosti emitovane na međunarodnom finansijskom tržištu u domaćoj i stranoj valuti – priliv po prodajnoj ceni)
 
+<a id="cl2-st422"></a>9121
+
+<a id="cl2-st423"></a>203.000.000.000
+
+<a id="cl2-st424"></a>179.817.054.650
+
+<a id="cl2-st425"></a>Primanja od domaćeg i inostranog zaduživanja (primljeni krediti od domaćih i inostranih finansijskih komercijalnih i multilateralnih institucija i inostranih vlada)
+
+<a id="cl2-st426"></a>9112-9119 9122-9129
+
+<a id="cl2-st427"></a>110.000.000.000
+
+<a id="cl2-st428"></a>124.297.952.019
+
+<a id="cl2-st429"></a>Primanja od prodaje domaće finansijske imovine
+
+<a id="cl2-st430"></a>92
+
+<a id="cl2-st431"></a>30.600.000.000
+
+<a id="cl2-st432"></a>77.076.380.385
+
+<a id="cl2-st433"></a>Izdaci za otplatu glavnice i nabavku finansijske imovine
+
+<a id="cl2-st434"></a>6
+
+<a id="cl2-st435"></a>699.655.484.000
+
+<a id="cl2-st436"></a>611.449.181.264
+
+<a id="cl2-st437"></a>Izdaci za otplatu kredita
+
+<a id="cl2-st438"></a>61
+
+<a id="cl2-st439"></a>642.500.000.000
+
+<a id="cl2-st440"></a>570.351.397.297
+
+<a id="cl2-st441"></a>Otplata glavnice domaćim kreditorima
+
+<a id="cl2-st442"></a>611
+
+<a id="cl2-st443"></a>340.000.000.000
+
+<a id="cl2-st444"></a>303.424.367.577
+
+<a id="cl2-st445"></a>Otplata glavnice stranim kreditorima
+
+<a id="cl2-st446"></a>612
+
+<a id="cl2-st447"></a>297.000.000.000
+
+<a id="cl2-st448"></a>262.745.490.908
+
+<a id="cl2-st449"></a>Otplata glavnice po garancijama
+
+<a id="cl2-st450"></a>613
+
+<a id="cl2-st451"></a>5.500.000.000
+
+<a id="cl2-st452"></a>4.181.538.812
+
+<a id="cl2-st453"></a>Izdaci za nabavku finansijske imovine
+
+<a id="cl2-st454"></a>62
+
+<a id="cl2-st455"></a>57.155.484.000
+
+<a id="cl2-st456"></a>41.097.783.967
+
+<a id="cl2-st457"></a>Promena stanja na računu
+
+<a id="cl2-st458"></a>(pozitivna – povećanje gotovinskih sredstava
+
+<a id="cl2-st459"></a>negativna – smanjenje gotovinskih sredstava)
+
 #### 344.516.000
 
 ###### Član 3 – 129.578.158.470

@@ -218,7 +218,7 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Sever
 
 <a id="cl2-st88"></a>U slučaju razlike u tumačenju, verzija na engleskom jeziku će biti merodavna.
 
-#### REPUBLIKE SEVERNE MAKEDONIJE
+#### ZA VLADU – REPUBLIKE SRBIJE – ZA VLADU – REPUBLIKE SEVERNE MAKEDONIJE
 
 ###### Član 3
 

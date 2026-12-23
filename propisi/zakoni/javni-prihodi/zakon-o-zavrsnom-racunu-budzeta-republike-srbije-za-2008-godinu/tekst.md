@@ -652,6 +652,10 @@ o završnom računu budžeta Republike Srbije za 2008. godinu
 
 <a id="cl2-st317"></a>1.3.
 
+<a id="cl2-st318"></a>Otplata duga po osnovu aktiviranih garancija
+
+<a id="cl2-st319"></a>613
+
 #### 3.337.359.000
 
 ###### Član 3 – 2.799.830.969

@@ -180,7 +180,7 @@ o potvrđivanju Protokola o izmeni člana 50(A) Konvencije o međunarodnom civil
 
 <a id="cl2-st53"></a>SAČINJENO u Montrealu, šestog dana meseca oktobra godine dve hiljade i šesnaeste u jednom originalu na engleskom, arapskom, kineskom, francuskom, ruskom i španskom jeziku, pri čemu su svi tekstovi podjednako verodostojni. Ovaj protokol deponuje se u arhiv Međunarodne organizacije civilnog vazduhoplovstva, a overene kopije generalni sekretar Organizacije dostavlja svim državama ugovornicima Konvencije o međunarodnom civilnom vazduhoplovstvu, sačinjene u Čikagu, 7. decembra 1944. godine.
 
-#### F. Liu
+#### A. Abdul Rahman – Predsednik Trideset i devetog zasedanja – Skupštine – F. Liu
 
 ###### Član 3 – Generalni sekretar
 

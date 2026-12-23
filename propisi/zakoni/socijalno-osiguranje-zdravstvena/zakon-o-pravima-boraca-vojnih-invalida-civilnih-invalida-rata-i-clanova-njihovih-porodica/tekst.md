@@ -4,7 +4,7 @@ o pravima boraca, vojnih invalida, civilnih invalida rata i članova njihovih po
 
 "Službeni glasnik RS", broj 18 od 3. marta 2020.
 
-#### UVODNE ODREDBE
+### GLAVA I: UVODNE ODREDBE
 
 ###### Član 1
 
@@ -21,6 +21,8 @@ o pravima boraca, vojnih invalida, civilnih invalida rata i članova njihovih po
 ###### Član 4
 
 <a id="cl4-st1"></a>Sredstva za ostvarivanje i korišćenje prava propisanih ovim zakonom obezbeđuju se u budžetu Republike Srbije i budžetu jedinice lokalne samouprave.
+
+### GLAVA II: KORISNICI PRAVA
 
 #### 1. Borci
 
@@ -219,6 +221,8 @@ o pravima boraca, vojnih invalida, civilnih invalida rata i članova njihovih po
 <a id="cl31-st1"></a>Državljanstvo Republike Srbije kao uslov propisan ovim zakonom podrazumeva postojanje tog državljanstva u vreme podnošenja zahteva za priznavanje, kao i za vreme ostvarivanja prava priznatih po ovom zakonu, osim za korisnika iz člana 11. ovog zakona za koga državljanstvo nije uslov za ostvarivanje i korišćenje prava.
 
 <a id="cl31-st2"></a>Član porodice lica iz čl. 24–27. ovog zakona propisana prava može ostvariti i koristiti ukoliko ima državljanstvo Republike Srbije u skladu sa stavom 1. ovog člana.
+
+### GLAVA III: PRAVA I USLOVI ZA OSTVARIVANJE PRAVA
 
 #### 1. Prava
 
@@ -550,6 +554,8 @@ o pravima boraca, vojnih invalida, civilnih invalida rata i članova njihovih po
 ###### Član 65 – 9) Profesionalna rehabilitacija i novčana pomoć za vreme profesionalne rehabilitacije
 
 <a id="cl65-st1"></a>Vojni invalid i civilni invalid rata ima pravo na profesionalnu rehabilitaciju i novčanu pomoć za vreme profesionalne rehabilitacije u skladu sa propisima kojima se uređuje prekvalifikacija ili dokvalifikacija osoba sa invaliditetom.
+
+- 10) Invalidski dodatak
 
 ##### a) Invalidski dodatak ratnog vojnog invalida u radnom odnosu
 
@@ -914,6 +920,8 @@ o pravima boraca, vojnih invalida, civilnih invalida rata i članova njihovih po
 
 <a id="cl112-st6"></a>Izgled „Antifašističke spomenice 1941.” utvrđuje Komisija Vlade koja se formira na predlog nadležnog ministarstva u čijem sastavu su i predstavnici boračkih udruženja.
 
+- 24) Pomoć u slučaju smrti
+
 ##### a) Naknada pogrebnih troškova
 
 ###### Član 113
@@ -945,6 +953,8 @@ o pravima boraca, vojnih invalida, civilnih invalida rata i članova njihovih po
 ###### Član 116 – 25) Pravo borca na uniformu
 
 <a id="cl116-st1"></a>Borac iz člana 7. ovog zakona može nositi „uniformu veterana”. Ministar propisuje sastav, oblik, boju, formu i obeležja, kao i način nošenja „uniforme veterana”.
+
+### GLAVA IV: KORIŠĆENJE I PRESTANAK PRAVA
 
 #### 1. Početak ostvarivanja prava
 
@@ -1077,7 +1087,7 @@ o pravima boraca, vojnih invalida, civilnih invalida rata i članova njihovih po
 - 1) da ispunjava uslove iz člana 70. stav 1. ovog zakona – za korisnika invalidskog dodatka nezaposlenog ratnog vojnog invalida;
 - 2) ukoliko je ostvario otpremninu zbog prestanka radnog odnosa pod uslovom da je protekao rok iz člana 70. stav 2. ovog zakona.
 
-##### POSTUPAK ZA OSTVARIVANJE PRAVA
+### GLAVA V: POSTUPAK ZA OSTVARIVANJE PRAVA
 
 ###### Član 133
 
@@ -1347,7 +1357,7 @@ o pravima boraca, vojnih invalida, civilnih invalida rata i članova njihovih po
 
 <a id="cl176-st1"></a>Troškovi koji proizlaze iz izvršavanja obaveza Republike Srbije za ostvarivanje prava po ovom zakonu obezbeđuju se u budžetu Republike Srbije.
 
-##### JEDINSTVENA EVIDENCIJA PODATAKA
+### GLAVA VI: JEDINSTVENA EVIDENCIJA PODATAKA
 
 ###### Član 177 – 1) Jedinstvena evidencija podataka o korisnicima prava iz oblasti boračko-invalidske zaštite
 
@@ -1397,7 +1407,7 @@ o pravima boraca, vojnih invalida, civilnih invalida rata i članova njihovih po
 
 <a id="cl182-st4"></a>Ako se korisnik ne saglasi da će izvršiti povraćaj nepravilno primljenog iznosa iz stava 1. ovog člana, prvostepeni organ će podneti predlog Državnom pravobranilaštvu da se povraćaj ovog iznosa ostvari u sudskom postupku.
 
-##### KONTROLA NAMENSKOG KORIŠĆENJA SREDSTAVA I NADZOR NAD RADOM ORGANA U VRŠENJU POVERENIH POSLOVA DRŽAVNE UPRAVE
+### GLAVA VII: KONTROLA NAMENSKOG KORIŠĆENJA SREDSTAVA I NADZOR NAD RADOM ORGANA U VRŠENJU POVERENIH POSLOVA DRŽAVNE UPRAVE
 
 ###### Član 183
 
@@ -1421,7 +1431,7 @@ o pravima boraca, vojnih invalida, civilnih invalida rata i članova njihovih po
 
 <a id="cl184-st2"></a>Na zahtev Ministarstva, prvostepeni i drugostepeni organ je dužan da podnosi izveštaje o sprovođenju ovog zakona i propisa donetih na osnovu njega.
 
-##### UDRUŽENJA
+### GLAVA VIII: UDRUŽENJA
 
 ###### Član 185
 
@@ -1453,7 +1463,7 @@ o pravima boraca, vojnih invalida, civilnih invalida rata i članova njihovih po
 
 <a id="cl188-st1"></a>Pravo na počasno mesto na državnim svečanostima imaju predstavnici udruženja ili saveza od posebnog značaja, u skladu sa protokolom organizatora svečanosti.
 
-##### KAZNENE ODREDBE
+### GLAVA IX: KAZNENE ODREDBE
 
 ###### Član 189
 
@@ -1469,7 +1479,7 @@ o pravima boraca, vojnih invalida, civilnih invalida rata i članova njihovih po
 - 8) ako ne podnese predlog Državnom pravobranilaštvu za pokretanje sudskog postupka iz člana 182. stav 4. ovog zakona;
 - 9) ako u roku od osam dana od dana isteka roka za izvršenje naređenih mera, odnosno izveštaja o sprovođenju ovog zakona i propisa donetih na osnovu njega, pismeno ne obavesti Ministarstvo da li su naređene mere izvršene, odnosno ne podnese traženi izveštaj (član 183. stav 7. i član 184. stav 2.).
 
-##### PRELAZNE I ZAVRŠNE ODREDBE
+### GLAVA X: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 190
 

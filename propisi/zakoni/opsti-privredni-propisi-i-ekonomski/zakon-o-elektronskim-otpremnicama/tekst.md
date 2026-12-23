@@ -58,8 +58,6 @@ o elektronskim otpremnicama
 
 <a id="cl3-st3"></a>Aktom ministra nadležnog za poslove finansija bliže se uređuju kriterijumi na osnovu kojih se određuje šta se smatra manjom količinom dobara iz stava 1. tačka 5v) ovog člana.
 
-#### **Službeni glasnik RS, broj 80/2026
-
 ###### Član 4 – Sistem
 
 <a id="cl4-st1"></a>Sistem obavezno koriste subjekt javnog sektora i subjekt privatnog sektora, kao i lica na koja se shodno primenjuju odredbe ovog zakona koje se odnose na subjekte privatnog sektora.

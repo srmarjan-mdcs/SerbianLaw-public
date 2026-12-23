@@ -1338,6 +1338,18 @@ o završnom računu budžeta Republike Srbije za 2003. godinu
 
 <a id="cl3-st653"></a>U K U P N O:
 
+<a id="cl3-st654"></a>318.691.919.000
+
+<a id="cl3-st655"></a>42.262.377.885
+
+<a id="cl3-st656"></a>360.954.296.886
+
+<a id="cl3-st657"></a>304.805.489.616
+
+<a id="cl3-st658"></a>23.150.320.394
+
+<a id="cl3-st659"></a>327.955.810.010
+
 ### II. POSEBAN DEO
 
 ###### Član 4
@@ -5233,6 +5245,16 @@ o završnom računu budžeta Republike Srbije za 2003. godinu
 <a id="cl5-st1943"></a>1.631.442
 
 <a id="cl5-st1944"></a>Ukupno za razdeo 69:
+
+<a id="cl5-st1945"></a>19.433.000
+
+<a id="cl5-st1946"></a>19.463.000
+
+<a id="cl5-st1947"></a>15.464.828
+
+<a id="cl5-st1948"></a>UKUPNO DRŽAVNA ZAJEDNICA
+
+<a id="cl5-st1949"></a>42.677.781.000
 
 #### 42.677.781.000
 

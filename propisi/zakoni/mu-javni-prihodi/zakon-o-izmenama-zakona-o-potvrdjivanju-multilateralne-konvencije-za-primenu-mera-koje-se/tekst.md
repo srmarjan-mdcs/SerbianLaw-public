@@ -8586,6 +8586,290 @@ o izmenama Zakona o potvrđivanju Multilateralne konvencije za primenu mera koje
 
 <a id="cl1-st4282"></a>U skladu sa članom 17. stav (3) tačka (a) Konvencije, Republika Srbija rezerviše pravo da ceo član 17. ove konvencije ne primenjuje na svoje Obuhvaćene poreske ugovore koji već sadrže odredbu opisanu u članu 17. stav (2) ove konvencije. Sledeći ugovor(i) sadrži(e) odredbu koja je u okviru oblasti ove rezerve.
 
+<a id="cl1-st4283"></a>Broj navedenog ugovora
+
+<a id="cl1-st4284"></a>Druga ugovorna jurisdikcija
+
+<a id="cl1-st4285"></a>Odredba
+
+<a id="cl1-st4286"></a>1
+
+<a id="cl1-st4287"></a>Albanija
+
+<a id="cl1-st4288"></a>Član 9. stav (2)
+
+<a id="cl1-st4289"></a>2
+
+<a id="cl1-st4290"></a>Jermenija
+
+<a id="cl1-st4291"></a>Član 9. stav (2)
+
+<a id="cl1-st4292"></a>3
+
+<a id="cl1-st4293"></a>Austrija
+
+<a id="cl1-st4294"></a>Član 9. stav (2)
+
+<a id="cl1-st4295"></a>4
+
+<a id="cl1-st4296"></a>Azerbejdžan
+
+<a id="cl1-st4297"></a>Član 9. stav (2)
+
+<a id="cl1-st4298"></a>5
+
+<a id="cl1-st4299"></a>Belorusija
+
+<a id="cl1-st4300"></a>Član 9. stav (2)
+
+<a id="cl1-st4301"></a>7
+
+<a id="cl1-st4302"></a>Bosna i Hercegovina
+
+<a id="cl1-st4303"></a>Član 9. stav (2)
+
+<a id="cl1-st4304"></a>8
+
+<a id="cl1-st4305"></a>Bugarska
+
+<a id="cl1-st4306"></a>Član 9. stav (2)
+
+<a id="cl1-st4307"></a>9
+
+<a id="cl1-st4308"></a>Kanada
+
+<a id="cl1-st4309"></a>Član 9. stav (2)
+
+<a id="cl1-st4310"></a>10
+
+<a id="cl1-st4311"></a>Kina
+
+<a id="cl1-st4312"></a>Član 9. stav (2)
+
+<a id="cl1-st4313"></a>11
+
+<a id="cl1-st4314"></a>Hrvatska
+
+<a id="cl1-st4315"></a>Član 9. stav (2)
+
+<a id="cl1-st4316"></a>14
+
+<a id="cl1-st4317"></a>Danska
+
+<a id="cl1-st4318"></a>Član 9. stav (2)
+
+<a id="cl1-st4319"></a>15
+
+<a id="cl1-st4320"></a>Egipat
+
+<a id="cl1-st4321"></a>Član 9. stav (2)
+
+<a id="cl1-st4322"></a>16
+
+<a id="cl1-st4323"></a>Estonija
+
+<a id="cl1-st4324"></a>Član 9. stav (2)
+
+<a id="cl1-st4325"></a>19
+
+<a id="cl1-st4326"></a>Gruzija
+
+<a id="cl1-st4327"></a>Član 9. stav (2)
+
+<a id="cl1-st4328"></a>21
+
+<a id="cl1-st4329"></a>Gana
+
+<a id="cl1-st4330"></a>Član 9. stav (2)
+
+<a id="cl1-st4331"></a>22
+
+<a id="cl1-st4332"></a>Grčka
+
+<a id="cl1-st4333"></a>Član 9. stav (2)
+
+<a id="cl1-st4334"></a>23
+
+<a id="cl1-st4335"></a>Gvineja
+
+<a id="cl1-st4336"></a>Član 9. stav (2)
+
+<a id="cl1-st4337"></a>25
+
+<a id="cl1-st4338"></a>Indija
+
+<a id="cl1-st4339"></a>Član 9. stav (2)
+
+<a id="cl1-st4340"></a>26
+
+<a id="cl1-st4341"></a>Indonezija
+
+<a id="cl1-st4342"></a>Član 9. stav (2)
+
+<a id="cl1-st4343"></a>27
+
+<a id="cl1-st4344"></a>Iran
+
+<a id="cl1-st4345"></a>Član 9. stav (2)
+
+<a id="cl1-st4346"></a>28
+
+<a id="cl1-st4347"></a>Irska
+
+<a id="cl1-st4348"></a>Član 9. stav (2)
+
+<a id="cl1-st4349"></a>30
+
+<a id="cl1-st4350"></a>Kazakhstan
+
+<a id="cl1-st4351"></a>Član 9. stav (2)
+
+<a id="cl1-st4352"></a>31
+
+<a id="cl1-st4353"></a>Koreja (DNR)
+
+<a id="cl1-st4354"></a>Član 9. stav (2)
+
+<a id="cl1-st4355"></a>32
+
+<a id="cl1-st4356"></a>Koreja (Rep.)
+
+<a id="cl1-st4357"></a>Član 9. stav (2)
+
+<a id="cl1-st4358"></a>33
+
+<a id="cl1-st4359"></a>Kuvajt
+
+<a id="cl1-st4360"></a>Član 9. stav (2)
+
+<a id="cl1-st4361"></a>34
+
+<a id="cl1-st4362"></a>Letonija
+
+<a id="cl1-st4363"></a>Član 9. stav (2)
+
+<a id="cl1-st4364"></a>35
+
+<a id="cl1-st4365"></a>Libija
+
+<a id="cl1-st4366"></a>Član 9. stav (2)
+
+<a id="cl1-st4367"></a>37
+
+<a id="cl1-st4368"></a>Luksemburg
+
+<a id="cl1-st4369"></a>Član 9. stav (2)
+
+<a id="cl1-st4370"></a>38
+
+<a id="cl1-st4371"></a>Makedonija
+
+<a id="cl1-st4372"></a>Član 9. stav (2)
+
+<a id="cl1-st4373"></a>40
+
+<a id="cl1-st4374"></a>Malta
+
+<a id="cl1-st4375"></a>Član 9. stav (2)
+
+<a id="cl1-st4376"></a>41
+
+<a id="cl1-st4377"></a>Moldavija
+
+<a id="cl1-st4378"></a>Član 9. stav (2)
+
+<a id="cl1-st4379"></a>42
+
+<a id="cl1-st4380"></a>Maroko
+
+<a id="cl1-st4381"></a>Član 9. stav (2)
+
+<a id="cl1-st4382"></a>43
+
+<a id="cl1-st4383"></a>Crna Gora
+
+<a id="cl1-st4384"></a>Član 9. stav (2)
+
+<a id="cl1-st4385"></a>45
+
+<a id="cl1-st4386"></a>Norveška
+
+<a id="cl1-st4387"></a>Član 9. stav (2)
+
+<a id="cl1-st4388"></a>46
+
+<a id="cl1-st4389"></a>Pakistan
+
+<a id="cl1-st4390"></a>Član 9. stav (2)
+
+<a id="cl1-st4391"></a>47
+
+<a id="cl1-st4392"></a>Palestina
+
+<a id="cl1-st4393"></a>Član 9. stav (2)
+
+<a id="cl1-st4394"></a>48
+
+<a id="cl1-st4395"></a>Poljska
+
+<a id="cl1-st4396"></a>Član 9. stav (2)
+
+<a id="cl1-st4397"></a>49
+
+<a id="cl1-st4398"></a>Katar
+
+<a id="cl1-st4399"></a>Član 9. stav (2)
+
+<a id="cl1-st4400"></a>50
+
+<a id="cl1-st4401"></a>Rumunija
+
+<a id="cl1-st4402"></a>Član 9. stav (2)
+
+<a id="cl1-st4403"></a>51
+
+<a id="cl1-st4404"></a>Rusija
+
+<a id="cl1-st4405"></a>Član 9. stav (2)
+
+<a id="cl1-st4406"></a>53
+
+<a id="cl1-st4407"></a>Slovenija
+
+<a id="cl1-st4408"></a>Član 9. stav (2)
+
+<a id="cl1-st4409"></a>54
+
+<a id="cl1-st4410"></a>Španija
+
+<a id="cl1-st4411"></a>Član 9. stav (2)
+
+<a id="cl1-st4412"></a>58
+
+<a id="cl1-st4413"></a>Tunis
+
+<a id="cl1-st4414"></a>Član 9. stav (2)
+
+<a id="cl1-st4415"></a>59
+
+<a id="cl1-st4416"></a>Turska
+
+<a id="cl1-st4417"></a>Član 9. stav (2)
+
+<a id="cl1-st4418"></a>60
+
+<a id="cl1-st4419"></a>Ukrajina
+
+<a id="cl1-st4420"></a>Član 9. stav (2)
+
+<a id="cl1-st4421"></a>61
+
+<a id="cl1-st4422"></a>Ujedinjeni Arapski Emirati
+
+<a id="cl1-st4423"></a>Član 9. stav (2)
+
+<a id="cl1-st4424"></a>64
+
 #### Zimbabve
 
 ###### Član 2 – Član 9. stav (2)

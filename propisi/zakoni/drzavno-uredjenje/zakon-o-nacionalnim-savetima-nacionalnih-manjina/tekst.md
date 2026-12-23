@@ -524,8 +524,6 @@ o nacionalnim savetima nacionalnih manjina
 
 <a id="cl35-st6"></a>Odluka o raspisivanju izbora objavljuje se u „Službenom glasniku Republike Srbije” i dostavlja Republičkoj izbornoj komisiji.
 
-##### **Službeni glasnik RS, broj 47/2018
-
 ###### Član 36 – Vreme održavanja izbora
 
 <a id="cl36-st1"></a>Izbori za članove svih nacionalnih saveta, pa i za članove prvog saziva nacionalnog saveta, održavaju se istog dana, izuzev kada se posle raspuštanja nacionalnog saveta novi izbori raspisuju u roku od 60 dana od raspuštanja.

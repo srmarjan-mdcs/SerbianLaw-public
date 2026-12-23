@@ -4,7 +4,7 @@ o proceniteljima vrednosti nepokretnosti
 
 "Službeni glasnik RS", broj 108 od 29. decembra 2016, 113 od 17. decembra 2017 - dr. zakon
 
-#### OSNOVNE ODREDBE
+### GLAVA I: OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet uređivanja
 
@@ -44,7 +44,7 @@ o proceniteljima vrednosti nepokretnosti
 
 <a id="cl3-st5"></a>Licencirani procenitelj može vršiti procene vrednosti nepokretnosti, kao i verifikaciju podataka iz registra cena nepokretnosti u postupku masovne procene vrednosti nepokretnosti u skladu sa zakonom i podzakonskim aktima koji regulišu utvrđivanje tržišne vrednosti nepokretnosti upisanih u katastar nepokretnosti.
 
-#### PROCENA VREDNOSTI NEPOKRETNOSTI
+### GLAVA II: PROCENA VREDNOSTI NEPOKRETNOSTI
 
 ###### Član 4 – Vršenje procene vrednosti nepokretnosti
 
@@ -86,7 +86,7 @@ o proceniteljima vrednosti nepokretnosti
 
 <a id="cl8-st3"></a>Licencirani procenitelj je dužan da izveštaj o proceni i korišćenu dokumentaciju ili dokaze o korišćenoj dokumentaciji čuva sedam godina od dana vršenja procene.
 
-#### LICENCIRANJE
+### GLAVA III: LICENCIRANJE
 
 ###### Član 9 – Licenca
 
@@ -181,7 +181,7 @@ o proceniteljima vrednosti nepokretnosti
 
 <a id="cl14-st4"></a>Ministar donosi akt kojim bliže uređuje postupak oduzimanja licence.
 
-#### OBUKA I USAVRŠAVANJE
+### GLAVA IV: OBUKA I USAVRŠAVANJE
 
 ###### Član 15 – Stručna obuka
 
@@ -229,7 +229,7 @@ o proceniteljima vrednosti nepokretnosti
 
 <a id="cl18-st5"></a>Ministar, na predlog Stručnog odbora, donosi akt kojim propisuje godišnji program kontinuiranog profesionalnog usavršavanja u skladu sa potrebama struke licenciranih procenitelja i njenog razvoja, broj časova kontinuiranog profesionalnog usavršavanja, kao i način na koji organizator kontinuiranog profesionalnog usavršavanja dokazuje da ispunjava uslove za sprovođenje kontinuiranog profesionalnog usavršavanja.
 
-#### STRUČNI ODBOR
+### GLAVA V: STRUČNI ODBOR
 
 ###### Član 19 – Osnivanje Stručnog odbora
 
@@ -339,7 +339,7 @@ o proceniteljima vrednosti nepokretnosti
 
 <a id="cl28-st2"></a>Ako Ministarstvo utvrdi da se aktivnosti Stručnog odbora iz stava 1. ovog člana ne vrše u skladu sa ovim zakonom, naložiće da se utvrđene nepravilnosti otklone u određenom roku.
 
-#### UDRUŽENJA PROCENITELJA
+### GLAVA VI: UDRUŽENJA PROCENITELJA
 
 ###### Član 29 – Profesionalno udruženje
 
@@ -400,7 +400,7 @@ o proceniteljima vrednosti nepokretnosti
 
 <a id="cl34-st4"></a>Na pitanja koja nisu posebno uređena ovim zakonom, shodno se primenjuje zakon kojim se uređuju udruženja.
 
-#### NADZOR NAD RADOM LICENCIRANOG PROCENITELJA
+### GLAVA VII: NADZOR NAD RADOM LICENCIRANOG PROCENITELJA
 
 ###### Član 35 – Provera rada licenciranog procenitelja
 
@@ -500,7 +500,7 @@ o proceniteljima vrednosti nepokretnosti
 
 <a id="cl39-st13"></a>Na predlog Stručnog odbora, Ministar donosi akt kojim bliže uređuje kriterijume za određivanje lakših i težih nepravilnosti.
 
-#### TAKSE I IMENICI
+### GLAVA VIII: TAKSE I IMENICI
 
 ###### Član 40 – Takse
 
@@ -558,7 +558,7 @@ o proceniteljima vrednosti nepokretnosti
 - 4) ime i prezime lica ovlašćenog za zastupanje;
 - 5) teme i oblasti iz člana 17. stav 2. ovog zakona za koje organizator kontinuiranog profesionalnog usavršavanja organizuje kontinuirano profesionalno usavršavanje.
 
-#### PRELAZNE I ZAVRŠNE ODREDBE
+### GLAVA IX: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 46 – Rok za imenovanje članova Stručnog odbora
 

@@ -18,8 +18,6 @@ o budžetskom sistemu
 
 <a id="cl1-st5"></a>Ovim zakonom se uređuju i vrste i pripadnost javnih prihoda i primanja i javnih rashoda i izdataka.
 
-#### **Službeni glasnik RS, broj 93/2012
-
 ###### Član 2 – Definicije
 
 <a id="cl2-st1"></a>Definicije koje se koriste u ovom zakonu imaju sledeće značenje:
@@ -121,8 +119,6 @@ o budžetskom sistemu
 - 59) Srednjoročni plan je sveobuhvatni plan budžetskog korisnika koji sadrži detaljnu razradu svih programa, projekata i programskih aktivnosti za budžetsku godinu sa projekcijama za naredne dve godine, prema utvrđenim srednjoročnim ciljevima i prioritetima, koji služi i kao osnova za izradu obrazloženja finansijskog plana tog korisnika i izrađuje se u skladu sa uputstvom za pripremu budžeta;
 - 60) Srednjoročni okvir rashoda je sastavni deo Fiskalne strategije, kojim Vlada utvrđuje ukupni obim rashoda budžeta Republike u skladu sa utvrđenim prioritetnim oblastima finansiranja; obezbeđuje sveukupnu fiskalnu disciplinu i transparentnost procesa planiranja budžeta i predstavlja osnov za definisanje srednjoročnih obima za planiranje i izradu finansijskih planova budžetskih korisnika.
 
-#### *14Službeni glasnik RS, broj 80/2026
-
 ###### Član 3 – Budžetski sistem
 
 <a id="cl3-st1"></a>Budžetski sistem čine budžet Republike Srbije, budžeti lokalne vlasti i finansijski planovi organizacija za obavezno socijalno osiguranje.
@@ -144,8 +140,6 @@ o budžetskom sistemu
 
 <a id="cl4-st4"></a>Prilikom pripreme i izvršenja budžeta moraju se poštovati principi efikasnosti, ekonomičnosti, efektivnosti, javnosti, potpunosti, tačnosti, transparentnosti, javne dostupnosti i jedinstvene budžetske klasifikacije.
 
-#### **Službeni glasnik RS, broj 138/2022
-
 ###### Član 5 – Obim budžeta
 
 <a id="cl5-st1"></a>Budžetski prihodi i primanja koji pripadaju Republici Srbiji, odnosno lokalnoj vlasti, raspoređuju se i iskazuju po vrstama.
@@ -163,8 +157,6 @@ o budžetskom sistemu
 <a id="cl5-st7"></a>Korisnik budžetskih sredstava može stvarati obaveze i koristiti budžetsku aproprijaciju do iznosa utvrđenog za pojedinu namenu u budžetu, odnosno do iznosa aproprijacije utvrđene u okviru programa.
 
 <a id="cl5-st8"></a>Naplata prihoda nije ograničena iznosima iskazanih prihoda u budžetu.
-
-#### ***Službeni glasnik RS, broj 142/2014
 
 ###### Član 6 – Odgovornost za donošenje budžeta i finansijskog plana organizacije za obavezno socijalno osiguranje
 
@@ -202,8 +194,6 @@ o budžetskom sistemu
 
 <a id="cl8-st7"></a>Republički organ nadležan za poslove statistike propisuje načine izveštavanja i rokove za sve entitete za koje se utvrdi da pripadaju sektoru države.
 
-#### ****Službeni glasnik RS, broj 138/2022
-
 ###### Član 9 – Konsolidovani račun trezora
 
 <a id="cl9-st1"></a>Ministar, odnosno lokalni organ uprave nadležan za finansije, ovlašćen je za otvaranje konsolidovanog računa trezora Republike Srbije, odnosno lokalne vlasti, koji se vodi posebno za dinarska, a posebno za devizna sredstva.
@@ -234,8 +224,6 @@ o budžetskom sistemu
 
 <a id="cl9-st14"></a>Podračuni iz ovog člana otvaraju se i vode u skladu sa planom podračuna koji propisuje ministar.
 
-#### *****Službeni glasnik RS, broj 95/2018
-
 ###### Član 10 – Investiranje sredstava
 
 <a id="cl10-st1"></a>Ministar, odnosno lice koje on ovlasti, može novčana sredstva na konsolidovanom računu trezora Republike Srbije, osim prihoda za koje je u posebnom zakonu, odnosno međunarodnom ugovoru utvrđena namena koja ograničava upotrebu tih sredstava, investirati na domaćem ili inostranom finansijskom tržištu novca ili kapitala, kao i vršiti konverziju sredstava, u skladu sa zakonom i drugim propisom.
@@ -251,8 +239,6 @@ o budžetskom sistemu
 <a id="cl10-st6"></a>Ministar bliže uređuje način izveštavanja o investiranju sredstava iz ovog člana.
 
 <a id="cl10-st7"></a>Ministar, lokalni organ uprave nadležan za finansije, odnosno lice koje ovlaste, odgovorni su za efikasnost i sigurnost investiranja novčanih sredstava na konsolidovanom računu trezora Republike Srbije, odnosno konsolidovanom računu trezora lokalnih vlasti.
-
-#### ***Službeni glasnik RS, broj 72/2019
 
 ###### Član 11 – Glavna knjiga trezora
 
@@ -310,8 +296,11 @@ o budžetskom sistemu
 - 1) primanja od prodaje nefinansijske imovine;
 - 2) primanja od zaduživanja;
 - 3) primanja od prodaje finansijske imovine.
+  - (1) brisana je (vidi član 8. Zakona - 93/2012-175)
+  - (2) brisana je (vidi član 8. Zakona - 93/2012-175)
+  - (3) brisana je (vidi član 8. Zakona - 93/2012-175)
 
-#### **Službeni glasnik RS, broj 62/2013
+#### 4) brisana je (vidi član 8. Zakona - 93/2012-175)
 
 ###### Član 15 – Porezi
 
@@ -362,8 +351,6 @@ o budžetskom sistemu
 
 <a id="cl17-st14"></a>Za jednu javnu uslugu može se naplaćivati samo jedna taksa.
 
-#### ****Službeni glasnik RS, broj 99/2016
-
 ###### Član 18 – Naknade
 
 <a id="cl18-st1"></a>Naknade se mogu uvoditi za korišćenje dobara koja su posebnim zakonom utvrđena kao prirodna bogatstva, odnosno dobra od opšteg interesa i dobra u opštoj upotrebi.
@@ -371,8 +358,6 @@ o budžetskom sistemu
 <a id="cl18-st2"></a>Obveznik plaćanja naknade, osnovica za plaćanje naknade, visina naknade, način utvrđivanja i plaćanja naknade, kao i pripadnost naknade uređuju se posebnim zakonom koji predlaže i sprovodi ministarstvo nadležno za finansije.
 
 <a id="cl18-st3"></a>Od dana stupanja na snagu zakona iz stava 2. ovog člana, naknade iz stava 1. ovog člana ne mogu se uvoditi nijednim drugim zakonom osim tim zakonom.
-
-#### **Službeni glasnik RS, broj 142/2014
 
 ###### Član 19 – Prihodi nastali upotrebom javnih sredstava
 
@@ -386,7 +371,7 @@ o budžetskom sistemu
 - 6) prihodi od novčanih kazni izrečenih u prekršajnom postupku za prekršaje propisane aktom skupštine lokalne vlasti i oduzeta imovinska korist u tom postupku;
 - 7) koncesiona naknada.
 
-#### **Službeni glasnik RS, broj 93/2012
+#### 8) brisana je (vidi član 13. Zakona - 93/2012-175)
 
 ###### Član 20 – Primanja od prodaje nefinansijske imovine
 
@@ -448,7 +433,7 @@ o budžetskom sistemu
 
 <a id="cl23-st5"></a>(5) primanja od prodaje finansijske imovine.
 
-#### ***Službeni glasnik RS, broj 113/2017
+#### (6) brisana je (vidi član 15. Zakona - 93/2012-175)
 
 ###### Član 24 – Finansiranje nadležnosti autonomnih pokrajina
 
@@ -599,8 +584,6 @@ o budžetskom sistemu
 - 2) pružanje detaljnog objašnjenja o usklađenosti navedenih srednjoročnih ciljeva sa fiskalnim principima i pravilima utvrđenim ovim zakonom;
 - 3) procena održivosti fiskalne politike.
 
-#### ***Službeni glasnik RS, broj 95/2018
-
 ###### Član 27g – Procedure u donošenju Fiskalne strategije
 
 <a id="cl27g-st1"></a>Nacrt Fiskalne strategije priprema ministar i podnosi Fiskalnom savetu radi davanja mišljenja.
@@ -616,8 +599,6 @@ o budžetskom sistemu
 <a id="cl27g-st6"></a>Odbor Narodne skupštine nadležan za finansije, republički budžet i kontrolu trošenja javnih sredstava izveštava Vladu da li ima komentare i preporuke u vezi sa Fiskalnom strategijom.
 
 <a id="cl27g-st7"></a>Ukoliko Vlada, na predlog ministra odluči da izmeni i dopuni Fiskalnu strategiju na osnovu preporuka koje je dao odbor Narodne skupštine nadležan za finansije, republički budžet i kontrolu trošenja javnih sredstava takve izmene i dopune unose se u revidiranu Fiskalnu strategiju, koja se dostavlja tom odboru pre upućivanja predloga budžeta za narednu godinu.
-
-#### ****Službeni glasnik RS, broj 138/2022
 
 ###### Član 27d – Sadržaj Fiskalne strategije
 
@@ -721,8 +702,6 @@ o budžetskom sistemu
 
 <a id="cl27ž-st10"></a>Ukoliko lokalna vlast prekorači limit za deficit u određenoj godini, bez odobrenja Ministarstva, ministar obustavlja prenos transfernih sredstava iz budžeta Republike Srbije, odnosno pripadajući deo poreza na zarade i poreza na dobit preduzeća u narednoj budžetskoj godini za iznos prekoračenja.
 
-#### ***Službeni glasnik RS, broj 94/2024
-
 ###### Član 27z – Izuzetne okolnosti
 
 <a id="cl27z-st1"></a>Vlada može samo izuzetno i privremeno da odstupi od fiskalnih principa i pravila utvrđenih ovim zakonom, i to u slučajevima prirodnih katastrofa i eksternih šokova koji utiču na ugrožavanje zdravlja ljudi, nacionalne bezbednosti i značajan pad privredne aktivnosti, o čemu donosi odluku.
@@ -740,8 +719,6 @@ o budžetskom sistemu
 
 <a id="cl27z-st5"></a>Revidirani plan mera odobrava se najmanje jedanput godišnje sve dok se ne počnu primenjivati opšta fiskalna pravila o fiskalnom deficitu i dugu sektora države.
 
-#### **Službeni glasnik RS, broj 138/2022
-
 ###### Član 27i – Izjava o odgovornosti
 
 <a id="cl27i-st1"></a>Uz Fiskalnu strategiju prilaže se izjava o odgovornosti koju potpisuje ministar.
@@ -752,8 +729,6 @@ o budžetskom sistemu
 - 2) zasnovani na ažurnim i tačnim ekonomskim i fiskalnim informacijama dostupnim u vreme zaključenja izveštaja;
 - 3) obuhvataju sve odluke koje je donela Vlada, a koje imaju značajan ekonomski ili fiskalni uticaj o kome je ministar imao saznanja u vreme potpisivanja izjave o odgovornosti.
 
-#### **Službeni glasnik RS, broj 93/2012
-
 ###### Član 27j – Srednjoročni prioriteti javnih investicija
 
 <a id="cl27j-st1"></a>Budžetski korisnici dostavljaju Ministarstvu srednjoročne prioritete javnih investicija u okviru predloga za prioritetne oblasti finansiranja najkasnije do 15. marta.
@@ -763,8 +738,6 @@ o budžetskom sistemu
 <a id="cl27j-st3"></a>Ministarstvo budžetskim korisnicima u okviru uputstva za pripremu budžeta Republike Srbije dostavlja i uputstvo o sadržaju planova kojim se iskazuju srednjoročni prioriteti javnih investicija.
 
 <a id="cl27j-st4"></a>Planovi za sprovođenje srednjoročnih prioriteta javnih investicija izrađuju se kao deo finansijskih planova budžetskih korisnika.
-
-#### ***Službeni glasnik RS, broj 99/2016
 
 ###### Član 27k – Novo zapošljavanje i dodatno radno angažovanje kod korisnika javnih sredstava
 
@@ -819,8 +792,6 @@ o budžetskom sistemu
 
 <a id="cl28-st8"></a>Izuzetno od stava 3. ovog člana, poseban deo budžeta Republike Srbije koji se odnosi na rashode i izdatke Bezbednosno-informativne agencije i njenih indirektnih korisnika iskazuje se u ukupnom iznosu, bez navođenja aproprijacija iz finansijskog plana.
 
-#### *6Službeni glasnik RS, broj 80/2026
-
 ###### Član 29 – Budžetska klasifikacija
 
 <a id="cl29-st1"></a>Budžet se priprema i izvršava na osnovu sistema jedinstvene budžetske klasifikacije.
@@ -845,8 +816,6 @@ o budžetskom sistemu
 <a id="cl30-st2"></a>Iznos ukupnog fiskalnog deficita i način njegovog finansiranja utvrđuje se zakonom o budžetu Republike Srbije, odnosno odlukom o budžetu lokalne vlasti.
 
 <a id="cl30-st3"></a>Konsolidovani budžet sektora države i ukupni fiskalni suficit, odnosno ukupni fiskalni deficit sektora države utvrđuje se u Fiskalnoj strategiji.
-
-#### **Službeni glasnik RS, broj 138/2022
 
 ###### Član 31 – Budžetski kalendar
 
@@ -896,8 +865,6 @@ o budžetskom sistemu
 
 <a id="cl31-st13"></a>Vlada, na predlog ministarstva nadležnog za poslove zdravlja, donosi uredbu o planu zdravstvene zaštite iz obaveznog zdravstvenog osiguranja u Republici Srbiji za narednu godinu, u roku od sedam dana od dana davanja saglasnosti na finansijski plan Republičkog fonda za zdravstveno osiguranje.
 
-#### ***Službeni glasnik RS, broj 80/2026
-
 ###### Član 32 – Dostavljanje predloga zakona o budžetu Republike Srbije i predloga odluke o budžetu lokalne vlasti
 
 <a id="cl32-st1"></a>Vlada dostavlja Narodnoj skupštini:
@@ -942,8 +909,6 @@ o budžetskom sistemu
 
 <a id="cl36a-st3"></a>Ukoliko odluka o budžetu lokalne vlasti bude suprotna smernicama iz uputstva iz stava 1. ovog člana u delu kojim se lokalnoj vlasti daju smernice za planiranje ukupnog obima prihoda, mase sredstava za plate, broja zaposlenih i subvencija u odluci o budžetu, ministar može privremeno obustaviti prenos transfernih sredstava iz budžeta Republike Srbije, odnosno pripadajućeg dela poreza na zarade i poreza na dobit pravnih lica, do momenta dok se odluka o budžetu ne uskladi sa uputstvom.
 
-#### ***Službeni glasnik RS, broj 113/2017
-
 ###### Član 37 – Predlog finansijskog plana direktnih korisnika sredstava budžeta Republike Srbije
 
 <a id="cl37-st1"></a>Na osnovu uputstva za pripremu nacrta budžeta Republike i srednjoročnih planova, direktni korisnici budžetskih sredstava izrađuju predlog srednjoročnog i finansijskog plana.
@@ -961,8 +926,6 @@ o budžetskom sistemu
 <a id="cl37-st4"></a>Delovi predloga finansijskog plana iz stava 2. ovog člana sastoje se iz pisanog objašnjenja, koje obuhvata i obrazloženje, srednjoročnu kvantifikaciju i procenu efekata novih politika i investicionih prioriteta, na osnovu Uputstva za pripremu budžeta Republike i srednjoročnih planova korisnika sredstava Republike Srbije i finansijskog zahteva.
 
 <a id="cl37-st5"></a>Kao prilog predloga finansijskog plana direktni korisnici budžetskih sredstava dostavljaju izveštaj o učinku programa za prvih šest meseci tekuće godine.
-
-#### ***Službeni glasnik RS, broj 99/2016
 
 ###### Član 38 – Priprema i dostavljanje finansijskih planova organizacija za obavezno socijalno osiguranje i predloga finansijskih planova indirektnih korisnika sredstava budžeta Republike Srbije
 
@@ -1069,8 +1032,6 @@ o budžetskom sistemu
 
 <a id="cl45-st5"></a>Odredbe st. 3. i 4. ovog člana odnose se i na Fiskalnu strategiju, odnosno revidiranu Fiskalnu strategiju, rebalans budžeta, zakon o završnom računu budžeta Republike Srbije, odnosno odluku o završnom računu budžeta lokalne vlasti, kao i na konsolidovani izveštaj Republike Srbije.
 
-#### ***Službeni glasnik RS, broj 138/2022
-
 ###### Član 46 – Fiskalna godina i privremeno finansiranje
 
 <a id="cl46-st1"></a>Budžet se donosi za period od jedne fiskalne godine i važi za godinu za koju je donet.
@@ -1105,8 +1066,6 @@ o budžetskom sistemu
 
 <a id="cl46-st16"></a>Izuzetno od stava 5. ovog člana, rashodi i izdaci Republičkog fonda za penzijsko i invalidsko osiguranje u odluci o privremenom finansiranju planiraju se najviše do jedne četvrtine iznosa planiranih rashoda i izdataka u finansijskom planu prethodne fiskalne godine, uvećane za efekat redovnog usklađivanja penzija na osnovu zakona za period za koji se donosi ta odluka.
 
-#### **Službeni glasnik RS, broj 80/2026
-
 ###### Član 47 – Izmene i dopune budžeta i finansijskih planova organizacija za obavezno socijalno osiguranje
 
 <a id="cl47-st1"></a>Ako se u toku godine donese zakon, propis ili drugi akt koji za rezultat ima smanjenje planiranih prihoda ili povećanje planiranih rashoda i izdataka, istovremeno se donosi odluka kojom se utvrđuju dodatni prihodi ili umanjenje rashoda i izdataka, u cilju uravnoteženja budžeta.
@@ -1118,8 +1077,6 @@ o budžetskom sistemu
 <a id="cl47-st4"></a>Ne može se doneti zakon ili drugi propis koji predviđa trošenje javnih sredstava van budžeta.
 
 <a id="cl47-st5"></a>Odredbe st. 1–4. ovog člana shodno se primenjuju na finansijske planove organizacija za obavezno socijalno osiguranje.
-
-#### **Službeni glasnik RS, broj 101/2011
 
 ###### Član 48 – Finansijski efekti zakona i drugih propisa
 
@@ -1154,8 +1111,6 @@ o budžetskom sistemu
 
 <a id="cl49-st5"></a>Odredbe st. 1−4. ovog člana primenjuju se i u periodu privremenog finansiranja.
 
-#### **Službeni glasnik RS, broj 72/2019
-
 ###### Član 50 – Dodeljivanje aproprijacija i finansijsko planiranje
 
 <a id="cl50-st1"></a>U roku od 30 dana od dana stupanja na snagu zakona, odnosno odluke o budžetu, direktni korisnici budžetskih sredstava, koji su, u budžetskom smislu, odgovorni za indirektne korisnike budžetskih sredstava, vrše raspodelu sredstava indirektnim korisnicima u okviru svojih odobrenih aproprijacija i o tome obaveštavaju svakog indirektnog korisnika .
@@ -1188,8 +1143,6 @@ o budžetskom sistemu
 
 <a id="cl53-st4"></a>Ministar propisuje postupak i uslove za određivanje kvota iz st. 1. i 2. ovog člana, kao i mere u slučajevima nepoštovanja kvota.
 
-#### **Službeni glasnik RS, broj 95/2018
-
 ###### Član 54 – Odgovornost za preuzete obaveze
 
 <a id="cl54-st1"></a>Obaveze koje preuzimaju direktni, odnosno indirektni korisnici budžetskih sredstava i korisnici sredstava organizacija za obavezno socijalno osiguranje moraju odgovarati aproprijaciji koja im je odobrena za tu namenu u toj budžetskoj godini.
@@ -1218,8 +1171,6 @@ o budžetskom sistemu
 
 <a id="cl54-st13"></a>Preuzete obaveze i sve finansijske obaveze iz st. 1−12. ovog člana moraju biti izvršene isključivo na principu gotovinske osnove sa konsolidovanog računa trezora, osim ako je zakonom, odnosno aktom Vlade predviđen drugačiji metod.
 
-#### *6Službeni glasnik RS, broj 149/2020
-
 ###### Član 54a – Ocena kapitalnih projekata
 
 <a id="cl54a-st1"></a>U postupku predlaganja srednjoročnih prioriteta javnih investicija, odnosno u postupku pripreme budžeta lokalne vlasti, budžetski korisnici su obavezni da, u rokovima predviđenim budžetskim kalendarom, Ministarstvu, odnosno lokalnom organu uprave nadležnom za finansije, dostave predloge kapitalnih projekata nakon sprovedene ocene kapitalnih projekata.
@@ -1246,8 +1197,6 @@ o budžetskom sistemu
 <a id="cl56-st4"></a>Preuzete obaveze čiji je iznos veći od iznosa sredstava predviđenog budžetom, odnosno finansijskim planom ili koje su nastale u suprotnosti sa ovim zakonom ili drugim propisom, ne mogu se izvršavati na teret konsolidovanog računa trezora Republike Srbije, odnosno lokalne vlasti.
 
 <a id="cl56-st5"></a>Odredbe st. 1, 2. i 4. ovog člana shodno se primenjuju na korisnike sredstava organizacija za obavezno socijalno osiguranje.
-
-#### ***Službeni glasnik RS, broj 92/2023
 
 ###### Član 56a – Prinudna naplata
 
@@ -1291,8 +1240,6 @@ o budžetskom sistemu
 
 <a id="cl58-st6"></a>Plaćanja sa konsolidovanog računa trezora za realizaciju obaveza drugih korisnika javnih sredstava koji su uključeni u sistem konsolidovanog računa trezora neće se vršiti ukoliko ovi korisnici nisu dobili saglasnost na finansijski plan na način propisan zakonom, odnosno aktom skupštine lokalne vlasti i ukoliko taj plan nisu dostavili Upravi za trezor.
 
-#### *****Službeni glasnik RS, broj 142/2014
-
 ###### Član 59 – Povraćaj sredstava u budžet
 
 <a id="cl59-st1"></a>U slučaju da za izvršenje određenog plaćanja nije postojao pravni osnov u skladu sa zakonom, direktni, odnosno indirektni korisnik budžetskih sredstava obavezan je da odmah zatraži povraćaj sredstava u budžet.
@@ -1306,8 +1253,6 @@ o budžetskom sistemu
 <a id="cl59-st5"></a>Do isteka fiskalne godine, direktni i indirektni korisnici budžetskih sredstava vratiće u budžet sredstva koja su im preneta u skladu sa aktom o budžetu, a nisu utrošena.
 
 <a id="cl59-st6"></a>Ministar, odnosno lokalni organ uprave nadležan za finansije propisuje način utvrđivanja iznosa i postupak vraćanja neutrošenih sredstava iz stava 4. ovog člana.
-
-#### *****Službeni glasnik RS, broj 80/2026
 
 ###### Član 60 – Povraćaj više ili pogrešno naplaćenih javnih prihoda i primanja države
 
@@ -1324,8 +1269,6 @@ o budžetskom sistemu
 <a id="cl60-st6"></a>Uprava za trezor izvršava povraćaj prihoda ili primanja iz stava 1. ovog člana na osnovu rešenja, odnosno drugog akta za povraćaj.
 
 <a id="cl60-st7"></a>Ministar propisuje rokove, kao i način i postupak za povraćaj više ili pogrešno naplaćenih javnih prihoda i primanja iz stava 1. ovog člana.
-
-#### ***Službeni glasnik RS, broj 94/2024
 
 ###### Član 61 – Promene u aproprijacijama u toku godine
 
@@ -1360,8 +1303,6 @@ o budžetskom sistemu
 <a id="cl61-st15"></a>Ukupan iznos preusmeravanja iz stava 12. ovog člana zakona, počev od budžeta Republike Srbije za 2015. godinu, ne može biti veći od iznosa razlike između maksimalno mogućeg iznosa sredstava tekuće budžetske rezerve utvrđenog ovim zakonom i budžetom odobrenih sredstava tekuće budžetske rezerve.
 
 <a id="cl61-st16"></a>U obračun maksimalno mogućeg iznosa sredstava tekuće budžetske rezerve utvrđenog ovim zakonom na godišnjem nivou ne uključuje se iznos sredstava nastao kao posledica primene stava 1, u delu koji se odnosi na prenos ovlašćenja, i st. 4. i 5. ovog člana.
-
-#### *10Službeni glasnik RS, broj 94/2024
 
 ###### Član 62 – Privremena obustava izvršenja budžeta
 
@@ -1399,8 +1340,6 @@ o budžetskom sistemu
 - 3) nadležno ministarstvo, odnosno lokalni organ uprave odgovoran za upravljanje fondom;
 - 4) izvori finansiranja budžetskog fonda.
 
-#### **Službeni glasnik RS, broj 93/2012
-
 ###### Član 65 – Finansiranje budžetskog fonda i obaveze koje proističu iz budžetskog fonda
 
 <a id="cl65-st1"></a>Budžetski fond se finansira iz:
@@ -1408,8 +1347,6 @@ o budžetskom sistemu
 - 1) aproprijacija obezbeđenih u okviru budžeta za tekuću godinu;
 - 2) donacija ;
 - 3) drugih javnih prihoda.
-
-#### ***Službeni glasnik RS, broj 103/2015
 
 ###### Član 66 – Upravljanje budžetskim fondom
 
@@ -1445,8 +1382,6 @@ o budžetskom sistemu
 
 <a id="cl68b-st4"></a>Ministarstvo dostavlja Vladi godišnji izveštaj o aktivnostima iz stava 1. ovog člana, koja ga podnosi Narodnoj skupštini do 31. marta tekuće godine za prethodnu budžetsku godinu.
 
-#### ***Službeni glasnik RS, broj 113/2017
-
 ###### Član 69 – Tekuća budžetska rezerva
 
 <a id="cl69-st1"></a>U okviru budžeta deo planiranih prihoda ne raspoređuje se unapred, već se zadržava na ime tekuće budžetske rezerve.
@@ -1460,8 +1395,6 @@ o budžetskom sistemu
 <a id="cl69-st5"></a>Sredstva tekuće budžetske rezerve raspoređuju se na direktne korisnike budžetskih sredstava tokom fiskalne godine.
 
 <a id="cl69-st6"></a>Izuzetno od odredaba st. 1 – 5. ovog člana, sredstva tekuće rezerve budžeta Republike Srbije mogu se koristiti i za izvršavanje obaveza budžeta lokalne vlasti usled smanjenog obima prihoda budžeta lokalne vlasti, i drugih razloga koje nije bilo moguće predvideti u postupku pripreme i donošenja budžeta, a koji mogu dovesti do ugrožavanja tekuće likvidnosti budžeta lokalne vlasti.
-
-#### ***Službeni glasnik RS, broj 95/2018
 
 ###### Član 70 – Stalna budžetska rezerva
 
@@ -1566,8 +1499,6 @@ o budžetskom sistemu
 
 <a id="cl75a-st9"></a>Komisija je dužna da Ministarstvu najmanje jednom kvartalno dostavlja izveštaj o svome radu.
 
-#### ****Službeni glasnik RS, broj 94/2024
-
 ###### Član 76 – Podnošenje izveštaja Narodnoj skupštini, odnosno skupštini lokalne vlasti
 
 <a id="cl76-st1"></a>Ministar, odnosno lokalni organ uprave nadležan za finansije obavezan je da redovno prati izvršenje budžeta i najmanje dva puta godišnje priprema izveštaje o izvršenju budžeta u skladu sa budžetskom klasifikacijom, koje dostavlja Vladi, odnosno nadležnom izvršnom organu lokalne vlasti radi informisanja, a obavezno u roku od 15 dana po isteku šestomesečnog, odnosno devetomesečnog perioda.
@@ -1622,8 +1553,6 @@ o budžetskom sistemu
 
 <a id="cl78-st15"></a>Rokovi iz stava 1. ovog člana predstavljaju krajnje rokove u kalendaru za podnošenje godišnjih finansijskih izveštaja i drugih akata.
 
-#### *****Službeni glasnik RS, broj 80/2026
-
 ###### Član 79 – Sadržaj završnog računa
 
 <a id="cl79-st1"></a>Završni račun budžeta sadrži:
@@ -1659,8 +1588,6 @@ o budžetskom sistemu
 - 3) harmonizaciju i koordinaciju finansijskog upravljanja i kontrole i interne revizije koju obavlja Ministarstvo finansija – Centralna jedinica za harmonizaciju.
 
 <a id="cl80-st2"></a>Upravljačka odgovornost je obaveza rukovodilaca svih nivoa kod korisnika javnih sredstava da sve poslove obavljaju zakonito, poštujući principe ekonomičnosti, efektivnosti, efikasnosti i javnosti, kao i da za svoje odluke, postupke i rezultate odgovaraju onome koji ih je imenovao ili im preneo odgovornost.
-
-#### **Službeni glasnik RS, broj 80/2026
 
 ###### Član 81 – Finansijsko upravljanje i kontrola
 
@@ -1728,8 +1655,6 @@ o budžetskom sistemu
 <a id="cl82-st14"></a>Rukovodilac iz stava 2. ovog člana do 31. marta tekuće godine za prethodnu godinu na propisani način izveštava ministra o funkcionisanju interne revizije.
 
 <a id="cl82-st15"></a>Ministar propisuje zajedničke kriterijume za organizovanje i izveštavanje o funkcionisanju interne revizije, standarde i metodološka uputstva za njeno postupanje i izveštavanje i bliže uređuje poslove interne revizije u javnom sektoru.
-
-#### ***Službeni glasnik RS, broj 80/2026
 
 ###### Član 83 – Harmonizacija
 
@@ -1897,8 +1822,6 @@ o budžetskom sistemu
 
 <a id="cl92z-st5"></a>Fiskalni savet je dužan da do 31. marta tekuće godine podnese Narodnoj skupštini godišnji izveštaj o radu za prethodnu godinu.
 
-#### **Službeni glasnik RS, broj 80/2026
-
 ###### Član 92i – Obaveza dostavljanja informacija Fiskalnom savetu
 
 <a id="cl92i-st1"></a>Fiskalni savet ima ovlašćenje da zahteva od ministara da mu dostave odgovarajuće ekonomske i fiskalne prognoze i analize koje mogu biti potrebne Fiskalnom savetu kako bi izvršio svoje nadležnosti i funkcije u skladu sa ovim zakonom.
@@ -2024,8 +1947,6 @@ o budžetskom sistemu
 
 <a id="cl92t-st2"></a>Kriterijume i visinu dodatka utvrđuje predsednik Fiskalnog saveta.
 
-#### **Službeni glasnik RS, broj 99/2016
-
 ###### Član 92ć – Sredstva za rad
 
 <a id="cl92ć-st1"></a>Sredstva za rad Fiskalnog saveta i njegovih stručnih službi obezbeđuju se u budžetu Republike Srbije.
@@ -2127,8 +2048,6 @@ o budžetskom sistemu
 
 - 15) obavlja druge poslove iz nadležnosti Ministarstva, koje odredi ministar.
 
-#### *6Službeni glasnik RS, broj 92/2023
-
 ###### Član 93a – Registar
 
 ###### Član 93b – Centralizovani obračun primanja
@@ -2193,8 +2112,6 @@ o budžetskom sistemu
 
 <a id="cl100-st3"></a>Visinu naknade za vršenje usluga iz stava 1. ovog člana, utvrđuje Vlada, na predlog ministra.
 
-#### **Službeni glasnik RS, broj 80/2026
-
 ###### Član 101 – Trezor lokalne vlasti
 
 <a id="cl101-st1"></a>Trezor lokalne vlasti obavlja:
@@ -2213,8 +2130,6 @@ o budžetskom sistemu
   - (4) pripremu i izradu svih izveštaja i izradu završnog računa budžeta lokalne vlasti, kao i izradu konsolidovanog izveštaja grada;
 - 4) kontrolu rashoda i izdataka, koja obuhvata upravljanje procesima odobravanja preuzimanja obaveza i odobravanje plaćanja na teret budžetskih sredstava;
 - 5) praćenje kretanja mase zarada u javnim preduzećima na nivou tog trezora i dostavljanje izveštaja Ministarstvu.
-
-#### **Službeni glasnik RS, broj 94/2024
 
 ###### Član 102 – Privremena obustava prenosa sredstava
 
@@ -2255,8 +2170,6 @@ o budžetskom sistemu
 
 - 1) privremeno obustaviti izvršenje aproprijacija namenjenih za isplatu plata, odnosno primanja zaposlenim, izabranim, postavljenim i angažovanim licima kod korisnika budžetskih sredstava i korisnika sredstava organizacija za obavezno socijalno osiguranje;
 - 2) privremeno obustaviti prenos transfernih sredstava iz budžeta Republike Srbije, odnosno pripadajućeg dela poreza na zarade i poreza na dobit pravnih lica jedinici lokalne vlasti.
-
-#### ***Službeni glasnik RS, broj 138/2022
 
 ###### Član 104 – Prekršajni postupak
 

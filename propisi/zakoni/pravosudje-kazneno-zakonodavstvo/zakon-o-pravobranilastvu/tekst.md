@@ -4,7 +4,7 @@ o pravobranilaštvu
 
 "Službeni glasnik RS", broj 55 od 23. maja 2014.
 
-#### OSNOVNE ODREDBE
+### Glava I: OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet zakona
 
@@ -28,7 +28,7 @@ o pravobranilaštvu
 
 <a id="cl4-st1"></a>Sredstva za rad Državnog pravobranilaštva, pravobranilaštva autonomne pokrajine i pravobranilaštva jedinice lokalne samouprave obezbeđuju se u budžetu Republike Srbije, odnosno u budžetima autonomnih pokrajina i budžetima jedinica lokalne samouprave.
 
-#### DRŽAVNO PRAVOBRANILAŠTVO
+### Glava II: DRŽAVNO PRAVOBRANILAŠTVO
 
 ###### Član 5 – Položaj Državnog pravobranilaštva
 
@@ -78,7 +78,7 @@ o pravobranilaštvu
 
 <a id="cl10-st2"></a>Ostvareni prihodi u zastupanju predstavljaju prihod Republike Srbije.
 
-#### NADLEŽNOST DRŽAVNOG PRAVOBRANILAŠTVA
+### Glava III: NADLEŽNOST DRŽAVNOG PRAVOBRANILAŠTVA
 
 ###### Član 11 – Zastupnik i punomoćnik
 
@@ -174,7 +174,7 @@ o pravobranilaštvu
 
 <a id="cl22-st1"></a>Državno pravobranilaštvo ne može suprotnoj strani u pregovorima u postupku za sporazumno rešavanje spora, odnosno u sudskom, upravnom ili drugom postupku, kao ni trećim licima, davati podatke dobijene od zastupanog subjekta, osim ako zastupani subjekat nije to prethodno odobrio.
 
-#### UREĐENJE DRŽAVNOG PRAVOBRANILAŠTVA
+### Glava IV: UREĐENJE DRŽAVNOG PRAVOBRANILAŠTVA
 
 ###### Član 23 – Državni pravobranilac i zamenici državnog pravobranioca
 
@@ -264,7 +264,7 @@ o pravobranilaštvu
 
 <a id="cl33-st3"></a>U vršenju nadzora, ovlašćeno službeno lice može naložiti mere za otklanjanje nedostataka u radu Državnog pravobranilaštva, odrediti rok za postupanje po merama, kao i podneti predlog za pokretanje disciplinskog ili drugog postupka.
 
-#### POLOŽAJ DRŽAVNOG PRAVOBRANIOCA I ZAMENIKA DRŽAVNOG PRAVOBRANIOCA
+### Glava V: POLOŽAJ DRŽAVNOG PRAVOBRANIOCA I ZAMENIKA DRŽAVNOG PRAVOBRANIOCA
 
 ###### Član 34 – Prava iz radnog odnosa
 
@@ -286,7 +286,7 @@ o pravobranilaštvu
 
 <a id="cl36-st3"></a>Rešenje o upućivanju donosi državni pravobranilac.
 
-#### POSTAVLJENJE DRŽAVNOG PRAVOBRANIOCA I ZAMENIKA DRŽAVNOG PRAVOBRANIOCA
+### Glava VI: POSTAVLJENJE DRŽAVNOG PRAVOBRANIOCA I ZAMENIKA DRŽAVNOG PRAVOBRANIOCA
 
 ###### Član 37 – Postavljenje državnog pravobranioca
 
@@ -319,7 +319,7 @@ o pravobranilaštvu
 
 <a id="cl40-st3"></a>Za zamenika državnog pravobranioca koji je zastupnik Republike Srbije pred Evropskim sudom za ljudska prava, pored ostalih uslova, potrebno je da lice poseduje i potvrđeno aktivno znanje engleskog, odnosno francuskog jezika.
 
-#### KOLEGIJUM DRŽAVNOG PRAVOBRANILAŠTVA
+### Glava VII: KOLEGIJUM DRŽAVNOG PRAVOBRANILAŠTVA
 
 ###### Član 41 – Sastav kolegijuma
 
@@ -342,7 +342,7 @@ o pravobranilaštvu
 - 5) razmatra potrebu pokretanja postupka ocene ustavnosti i zakonitosti;
 - 6) vrši i druge poslove određene zakonom i Pravilnikom o upravi u Državnom pravobranilaštvu.
 
-#### ZAPOSLENI U DRŽAVNOM PRAVOBRANILAŠTVU
+### Glava VIII: ZAPOSLENI U DRŽAVNOM PRAVOBRANILAŠTVU
 
 ###### Član 44 – Sastav i broj zaposlenih
 
@@ -382,7 +382,7 @@ o pravobranilaštvu
 
 <a id="cl50-st1"></a>Akt o unutrašnjem uređenju i sistematizaciji radnih mesta u Državnom pravobranilaštvu, donosi državni pravobranilac, uz saglasnost ministra nadležnog za pravosuđe.
 
-#### PRAVOBRANILAŠTVO AUTONOMNE POKRAJINE I PRAVOBRANILAŠTVO JEDINICE LOKALNE SAMOUPRAVE
+### Glava IX: PRAVOBRANILAŠTVO AUTONOMNE POKRAJINE I PRAVOBRANILAŠTVO JEDINICE LOKALNE SAMOUPRAVE
 
 ###### Član 51 – Obrazovanje pravobranilaštava autonomne pokrajine i jedinice lokalne samouprave
 
@@ -406,7 +406,7 @@ o pravobranilaštvu
 
 <a id="cl53-st2"></a>Odredbe ovog zakona koje se odnose na Državno pravobranilaštvo shodno se primenjuju i na pravobranilaštvo autonomne pokrajine i pravobranilaštvo jedinice lokalne samouprave.
 
-#### PRELAZNE I ZAVRŠNE ODREDBE
+### Glava X: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 54 – Nastavljanje sa radom
 

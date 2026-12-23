@@ -169,6 +169,14 @@ class TestPisTekst(unittest.TestCase):
                 '<span class="hide-change">*Службени гласник РС, број 47/2026</span></p>')
         self.assertEqual(pis_tekst.html_u_tekst(html), "Прави став закона.\n")
 
+    def test_html_u_tekst_van_pasusa(self) -> None:
+        """Tekst u <div>/<td> van <p> ne sme da ispadne, a redosled ostaje kao u dokumentu."""
+        html = ('<html><head><title>Zakon</title><style>p {x: 1}</style></head><body><div class="story">'
+                '<div>Редакцијски пречишћен текст</div><div class="clan">Члан 1.</div><div>Први <b>став</b>.</div>'
+                '<p class="clan">Члан 2.</p><table><tr><td>А</td><td><p>Б</p></td></tr></table>Влада<br/>с.р.'
+                '</div></body></html>')
+        self.assertEqual(pis_tekst.html_u_tekst(html), "Члан 1.\nПрви став.\nЧлан 2.\nА\nБ\nВлада\nс.р.\n")
+
 
 
 class ZaglavljaTest(unittest.TestCase):

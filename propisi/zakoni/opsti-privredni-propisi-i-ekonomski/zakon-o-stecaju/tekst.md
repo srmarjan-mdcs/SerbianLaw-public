@@ -193,8 +193,6 @@ o stečaju
 
 <a id="cl20-st5"></a>Ministar nadležan za poslove stečaja (u daljem tekstu: ministar) propisuje bliže uslove i način izbora stečajnog upravnika metodom slučajnog odabira.
 
-##### **Službeni glasnik RS, broj 95/2018
-
 ###### Član 21 – Ograničenje u imenovanju
 
 <a id="cl21-st1"></a>Za stečajnog upravnika ne može biti imenovano lice koje je:
@@ -371,8 +369,6 @@ o stečaju
 
 <a id="cl28-st8"></a>Smatraće se da je odbor poverilaca saglasan sa predloženom radnjom, ako je o njoj obavešten u skladu sa st. 3. i 4. ovog člana i ako na obaveštenje stečajnog upravnika nije reagovao u roku od osam dana od dana prijema obaveštenja osporavanjem predložene ili predlaganjem druge radnje.
 
-##### **Službeni glasnik RS, broj 113/2017
-
 ###### Član 29 – Izveštavanje
 
 <a id="cl29-st1"></a>Stečajni upravnik dostavlja tromesečne pisane izveštaje o toku stečajnog postupka i o stanju stečajne mase odboru poverilaca, stečajnom sudiji i ovlašćenoj organizaciji u roku od 20 dana od dana isteka tromesečnog perioda.
@@ -442,8 +438,6 @@ o stečaju
 
 <a id="cl32-st7"></a>Odredbe ovog člana shodno se primenjuju i na razrešenje privremenog stečajnog upravnika.
 
-##### **Službeni glasnik RS, broj 95/2018
-
 ###### Član 33 – Primopredaja
 
 <a id="cl33-st1"></a>Po razrešenju, stečajni upravnik i novoimenovani stečajni upravnik izvršiće, bez odlaganja, primopredaju celokupne imovine i dokumentacije. Stečajni upravnik koji je razrešen dužan je da izveštaj o toku stečajnog postupka i stanju stečajne mase od dana otvaranja stečajnog postupka do dana razrešenja dostavi stečajnom sudiji i odboru poverilaca. Izveštaj o toku stečajnog postupka i stanju stečajne mase sadrži sve podatke iz člana 29. stav 6. ovog zakona.
@@ -502,8 +496,6 @@ o stečaju
 
 <a id="cl35-st12"></a>Poveriocima čija su potraživanja osporena u celosti i koji nisu pokrenuli parnicu u zakonom predviđenom roku i o tome obavestili stečajnog upravnika prestaje svojstvo poverioca, a time i članstvo u skupštini poverilaca.
 
-##### ***Službeni glasnik RS, broj 95/2018
-
 ###### Član 36 – Prvo poverilačko ročište
 
 <a id="cl36-st1"></a>Prvo poverilačko ročište se zakazuje rešenjem o otvaranju stečajnog postupka, kojim se saziva i sednica skupštine poverilaca .
@@ -519,8 +511,6 @@ o stečaju
 <a id="cl36-st6"></a>Stečajni upravnik na početku ročišta daje stečajnom sudiji i prisutnim poveriocima pregled svih potraživanja poverilaca koji su lica povezana sa stečajnim dužnikom, u smislu ovog zakona.
 
 <a id="cl36-st7"></a>Stečajni upravnik dužan je da pregled iz stava 5. ovog člana dostavi stečajnom poveriocu na njegov zahtev i pre dana održavanja prvog poverilačkog ročišta, uz napomenu da takav pregled može biti izmenjen do održavanja ročišta.
-
-##### **Službeni glasnik RS, broj 113/2017
 
 ###### Član 37 – Delokrug skupštine
 
@@ -564,8 +554,6 @@ o stečaju
 <a id="cl38-st13"></a>Članu odbora poverilaca čije je potraživanje osporeno u celosti i koji nije pokrenuo parnicu u zakonom predviđenom roku i o tome obavestio stečajnog upravnika ili je takva parnica pravosnažno okončana u korist stečajnog dužnika prestaje članstvo u odboru poverilaca.
 
 <a id="cl38-st14"></a>Ako stečajni sudija ili skupština poverilaca razreši člana odbora poverilaca iz reda stečajnih poverilaca ili član odbora poverilaca iz reda stečajnih poverilaca da ostavku na članstvo u tom odboru ili ako članu odbora poverilaca iz reda stečajnih poverilaca prestane članstvo u tom odboru u skladu sa stavom 13. ovog člana, odbor poverilaca može da kooptira novog člana iz reda stečajnih poverilaca kome mandat traje do prvog narednog zasedanja skupštine poverilaca na kojoj će se izabrati novi član tog odbora.
-
-##### **Službeni glasnik RS, broj 113/2017
 
 ###### Član 38a – Izbor člana odbora poverilaca iz reda razlučnih poverilaca
 
@@ -731,8 +719,6 @@ o stečaju
 <a id="cl49-st6"></a>Založni poverioci nisu stečajni poverioci i nisu razlučni poverioci. Založni poverioci su dužni da u roku za podnošenje prijave potraživanja obaveste sud o založnom pravu, uz dostavljanje dokaza o postojanju založnog prava i izjave o iznosu novčanog potraživanja prema trećem licu koje je tim pravom obezbeđeno na dan otvaranja stečajnog postupka, čime stiču svojstvo stranke.
 
 <a id="cl49-st7"></a>Založni poverioci ne mogu da biraju i da budu birani u skupštinu i odbor poverilaca.
-
-##### **Službeni glasnik RS, broj 113/2017
 
 ###### Član 50 – Izlučni poverilac
 
@@ -928,15 +914,11 @@ o stečaju
 
 <a id="cl62-st10"></a>Mere obezbeđenja iz ovog člana ne mogu se odrediti u odnosu na sredstva na računu, odnosno imovinu stečajnog dužnika koja je primaocu obezbeđenja data u smislu zakona kojim se uređuje finansijsko obezbeđenje.
 
-##### ***Službeni glasnik RS, broj 44/2018
-
 ###### Član 63 – Javnost mera obezbeđenja
 
 <a id="cl63-st1"></a>Rešenje kojim se određuju mere obezbeđenja iz člana 62. st. 2. i 3. ovog zakona objavljuje se na oglasnoj i elektronskoj oglasnoj tabli suda i dostavlja se registru privrednih subjekata, odnosno drugom odgovarajućem registru koji je dužan da bez odlaganja upiše izrečene mere. Sadržina upisanih izrečenih mera objavljuje se i na internet strani tog registra.
 
 <a id="cl63-st2"></a>Ako se rešenjem iz stava 1. ovog člana određuje mera zabrane isplate sa računa ili mera iz člana 62. stav 3. ovog zakona, rešenje se istog dana dostavlja organizaciji koja sprovodi postupak prinudne naplate, koja o tome bez odlaganja obaveštava sve poslovne banke, radi sprečavanja prenosa sredstava i drugih transakcija stečajnog dužnika koje su u suprotnosti sa odredbama ovog zakona, odnosno kako bi se omogućila plaćanja u skladu sa odredbama člana 62. stav 2. tačka 3) ili člana 62. stav 3. ovog zakona.
-
-##### **Službeni glasnik RS, broj 113/2017
 
 ###### Član 64 – Pružanje usluga od opšteg interesa
 
@@ -1474,8 +1456,6 @@ o stečaju
 
 <a id="cl113-st7"></a>Ako stečajni upravnik posle ponovnog pregleda prijave promeni svoju odluku, dužan je da ispravi listu iz stava 2. ovog člana.
 
-#### **Službeni glasnik RS, broj 113/2017
-
 ###### Član 114 – Ispitno ročište
 
 <a id="cl114-st1"></a>Konačna lista o svim prijavama potraživanja sačinjava se na ispitnom ročištu.
@@ -1630,8 +1610,6 @@ o stečaju
 - 2) na osnovu ugovora čiji je predmet finansijska obaveza čije je izvršenje obezbeđeno ugovorom o finansijskom obezbeđenju, odnosno na osnovu ugovora o finansijskom obezbeđenju u smislu zakona o finansijskom obezbeđenju, kao i na osnovu drugog finansijskog ugovora u smislu tog zakona, a u vezi sa namirenjem potraživanja netiranjem, u skladu sa tim zakonom;
 - 3) u skladu sa uobičajenom poslovnom praksom za izvršavanje ugovora takve vrste.
 
-#### **Službeni glasnik RS, broj 44/2018
-
 ###### Član 127 – Rokovi
 
 <a id="cl127-st1"></a>Rokovi koji se računaju unazad, a odnose se na pravne radnje i pravne poslove stečajnog dužnika koji se mogu pobijati tužbom, računaju se do dana u mesecu koji po broju odgovara danu podnošenja predloga za pokretanje stečajnog postupka. Ako dan sa tim brojem ne postoji u poslednjem mesecu, rok se računa do poslednjeg dana tog meseca.
@@ -1754,8 +1732,6 @@ o stečaju
 <a id="cl133-st14"></a>Rešenje iz stava 13. ovog člana objavljuje se na oglasnoj i elektronskoj tabli suda i dostavlja razlučnom, odnosno založnom poveriocu koji ima razlučno, odnosno založno pravo na imovini koja je obuhvaćena prodajom i na njega žalbu mogu podneti sva zainteresovana lica.
 
 <a id="cl133-st15"></a>Dragoceni metali, minerali, hartije od vrednosti i druge stvari koje imaju berzansku odnosno tržišnu cenu, prodaju se po toj ceni na odgovarajućoj berzi ili tržištu. Ako dragoceni metali, minerali, hartije od vrednosti i druge slične stvari koje se uobičajeno prodaju na berzi ili imaju tržišnu cenu, u vreme prodaje nemaju berzansku odnosno tržišnu cenu, prodaju se neposrednom pogodbom uz saglasnost odbora poverilaca.
-
-##### **Službeni glasnik RS, broj 113/2017
 
 ###### Član 133a – Obaveza nuđenja na prodaju
 
@@ -2026,8 +2002,6 @@ o stečaju
 - 6) izjavu revizora ili licenciranog stečajnog upravnika da je unapred pripremljen plan reorganizacije izvodljiv;
 - 7) kratak izveštaj o očekivanim bitnim događajima u poslovanju nakon dana sačinjavanja plana i pregled obaveza čije se dospeće očekuje u narednih 90 dana, kao i načina namirenja tih obaveza.
 
-#### **Službeni glasnik RS, broj 113/2017
-
 ###### Član 157 – Mere za realizaciju plana reorganizacije
 
 <a id="cl157-st1"></a>Mere za realizaciju plana reorganizacije su:
@@ -2062,8 +2036,6 @@ o stečaju
 
 <a id="cl157-st6"></a>Sprovođenje mera predviđenih planom reorganizacije ne može se vršiti suprotno odredbama zakona kojim se uređuje finansijsko obezbeđenje.
 
-#### ***Službeni glasnik RS, broj 44/2018
-
 ###### Član 158 – Podnošenje unapred pripremljenog plana reorganizacije
 
 <a id="cl158-st1"></a>Organizacija koja je posebnim zakonom određena da obavlja poslove stečajnog upravnika iz člana 19. stav 2. ovog zakona ovlašćena je da u ime pravnog lica koje posluje sa većinskim javnim ili društvenim kapitalom podnese unapred pripremljeni plan reorganizacije.
@@ -2090,8 +2062,6 @@ o stečaju
 <a id="cl158-st9"></a>Ukoliko je predlog za pokretanje stečajnog postupka u skladu sa unapred pripremljenim planom reorganizacije pravnosnažno odbijen, odnosno odbačen, stečajni dužnik je ovlašćen da podnese novi predlog za pokretanje stečajnog postupka u skladu sa unapred pripremljenim planom reorganizacije.
 
 <a id="cl158-st10"></a>U slučaju da je pre podnošenja novog predloga iz stava 9. ovog člana protiv stečajnog dužnika podnet predlog za pokretanje stečajnog postupka od strane poverioca, sud će prvo rešavati po predlogu za pokretanje stečajnog postupka koji je podnet od strane poverioca.
-
-#### **Službeni glasnik RS, broj 113/2017
 
 ###### Član 159 – Prethodni postupak za utvrđivanje ispunjenosti uslova za pokretanje stečajnog postupka u skladu sa unapred pripremljenim planom reorganizacije
 
@@ -2159,8 +2129,6 @@ o stečaju
 
 <a id="cl159b-st10"></a>Mera iz stava 3. ovog člana ne može se odrediti u odnosu na sredstva na računu, odnosno imovinu stečajnog dužnika koja je primaocu obezbeđenja data u smislu zakona kojim se uređuje finansijsko obezbeđenje.
 
-#### **Službeni glasnik RS, broj 44/2018
-
 ###### Član 160 – Ročište za odlučivanje o predlogu za pokretanje postupka u skladu sa unapred pripremljenim planom reorganizacije
 
 <a id="cl160-st1"></a>Za potrebe glasanja o unapred pripremljenom planu reorganizacije smatra se da su sve obaveze stečajnog dužnika nastale pre podnošenja unapred pripremljenog plana reorganizacije dospele na dan održavanja ročišta o glasanju za plan.
@@ -2187,8 +2155,6 @@ o stečaju
 
 <a id="cl161-st3"></a>Troškove sačinjavanja i podnošenja plana reorganizacije snosi predlagač plana reorganizacije. Troškovi u vezi sa sačinjavanjem i podnošenjem plana reorganizacije, koji predloži stečajni upravnik, predstavljaju trošak stečajnog postupka.
 
-#### **Službeni glasnik RS, broj 95/2018
-
 ###### Član 162 – Rok za podnošenje plana
 
 <a id="cl162-st1"></a>Plan reorganizacije podnosi se stečajnom sudiji najkasnije 90 dana od dana otvaranja stečajnog postupka.
@@ -2206,8 +2172,6 @@ o stečaju
 - 3) planom nisu obuhvaćeni poverioci koji bi, da su obuhvaćeni planom, mogli da svojim glasanjem utiču na odluku o usvajanju plana.
 
 <a id="cl163-st4"></a>Protiv rešenja kojim se odbacuje plan reorganizacije žalbu može izjaviti samo predlagač plana.
-
-#### **Službeni glasnik RS, broj 113/2017
 
 ###### Član 164 – Zakazivanje i oglašavanje ročišta za razmatranje i glasanje o planu reorganizacije
 
@@ -2482,8 +2446,6 @@ o stečaju
 <a id="cl188-st6"></a>Posle otvaranja stečajnog postupka nad stečajnim dužnikom čije je središte glavnih interesa u Republici Srbiji, strani postupak se može priznati samo kao sporedni strani postupak.
 
 <a id="cl188-st7"></a>Protiv rešenja kojim se odbija predlog za priznanje stranog postupka, strani stečajni dužnik, strani predstavnik i poverioci imaju pravo žalbe, u roku od 15 dana. Žalba ne odlaže izvršenje.
-
-#### **Službeni glasnik RS, broj 113/2017
 
 ###### Član 189 – Obaveza obaveštavanja
 

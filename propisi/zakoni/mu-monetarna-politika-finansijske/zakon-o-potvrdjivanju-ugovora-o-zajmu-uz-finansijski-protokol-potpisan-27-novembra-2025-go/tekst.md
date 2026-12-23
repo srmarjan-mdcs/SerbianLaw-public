@@ -1099,6 +1099,12 @@ o potvrđivanju Ugovora o zajmu uz finansijski protokol potpisan 27. novembra 20
 
 <a id="cl2-st518"></a>Sačinjeno u Beogradu 19. decembra 2025. godine.
 
+<a id="cl2-st519"></a>(u četiri originalna primerka, dva na francuskom i dva na srpskom jeziku)
+
+<a id="cl2-st520"></a>REPUBLIKA SRBIJA KOJU ZASTUPA VLADA REPUBLIKE SRBIJE POSTUPAJUĆI PREKO MINISTARSTVA FINANSIJA
+
+<a id="cl2-st521"></a>Siniša Mali
+
 #### BPIFRANCE ASSURANCE EXPORT KOJI POSTUPA U IME, ZA RAČUN I POD KONTROLOM VLADE REPUBLIKE FRANCUSKE
 
 ###### Član 3 – Florence Ferrari

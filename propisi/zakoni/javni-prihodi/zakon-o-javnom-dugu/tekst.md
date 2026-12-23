@@ -65,8 +65,6 @@ o javnom dugu
 
 <a id="cl5-st9"></a>Akti o emitovanju državnih hartija od vrednosti iz st. 3. i 4. ovog člana objavljuju se u „Službenom glasniku Republike Srbije”.
 
-#### ***Službeni glasnik RS, broj 149/2020
-
 ###### Član 6 – Zaduživanje za finansiranje tekuće likvidnosti
 
 <a id="cl6-st1"></a>Zaduživanje za finansiranje tekuće likvidnosti jeste uzimanje kredita, odnosno emitovanje državnih hartija od vrednosti radi finansiranja neusklađenih kretanja u prihodima i rashodima budžeta u toku budžetske godine.
@@ -94,8 +92,6 @@ o javnom dugu
 <a id="cl9-st3"></a>Vlada posebnim aktom uređuje način, postupak i ostale kriterijume u vezi sa odabirom projekata koji će se finansirati emitovanjem državnih hartija od vrednosti na domaćem i međunarodnom finansijskom tržištu. Emitovanje državnih hartija od vrednosti na domaćem i međunarodnom finansijskom tržištu vrši se u skladu sa propisima koji uređuju tu oblast.
 
 <a id="cl9-st4"></a>Vlada posebnim aktom uređuje način praćenja realizacije investicionih i programskih projekata koji se finansiraju iz kredita ili državnih hartija od vrednosti.
-
-#### **Službeni glasnik RS, broj 149/2020
 
 ###### Član 10 – Postupak zaduživanja
 
@@ -129,8 +125,6 @@ o javnom dugu
 <a id="cl11-st7"></a>Ministar donosi akt kojim se utvrđuje koja je finansijska imovina pod upravljanjem.
 
 <a id="cl11-st8"></a>Strategija iz stava 3. ovog člana je sastavni deo Fiskalne strategije za naredni srednjoročni period.
-
-#### ***Službeni glasnik RS, broj 149/2020
 
 ###### Član 12 – Upravljanje prilivima po osnovu javnog duga
 
@@ -259,8 +253,6 @@ o javnom dugu
 <a id="cl26-st6"></a>Strana pravna lica iz stava 5. ovog člana angažuju se na osnovu odluke koju donosi Vlada na predlog Ministarstva.
 
 <a id="cl26-st7"></a>Državnim hartijama od vrednosti može se trgovati na regulisanom tržištu i OTC tržištu pod uslovima koje propisuje Vlada.
-
-#### ***Službeni glasnik RS, broj 91/2019
 
 ###### Član 27 – Kupci državnih hartija od vrednosti
 
@@ -391,8 +383,6 @@ o javnom dugu
 
 <a id="cl37-st4"></a>Ministar finansija bliže uređuje način izveštavanja lokalne vlasti o zaduživanju iz stava 3. ovog člana.
 
-#### **Službeni glasnik RS, broj 68/2015
-
 ###### Član 38 – Regresno pravo
 
 <a id="cl38-st1"></a>Ako je po osnovu izdate garancije, kao i u slučaju neposrednog preuzimanja obaveza u svojstvu dužnika, Republika izvršila tu obavezu umesto lokalne vlasti, Republika ima pravo na povraćaj glavnice, kamate i ostalih troškova koji nastanu zbog neizvršenja, odnosno neblagovremenog izvršenja obaveza, kao i pravo da od lokalne vlasti naplati zakonsku zateznu kamatu.
@@ -477,8 +467,6 @@ o javnom dugu
 - 10b) obaveštavanje institucija nadležnih za nadzor nad učesnicima na primarnom tržištu o uočenim nepravilnostima u postupanju tih učesnika na primarnom tržištu;
 - 11) predlaganje zabrane učestvovanja u kupovini državnih hartija od vrednosti na primarnom tržištu;
 - 12) obavljanje drugih poslova, u skladu sa zakonom.
-
-#### **Službeni glasnik RS, broj 149/2020
 
 ###### Član 45 – Pružanje drugih finansijskih usluga
 

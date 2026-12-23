@@ -4,7 +4,7 @@ o pomorskoj plovidbi
 
 "Službeni glasnik RS", br. 87 od 21. novembra 2011, 104 od 27. novembra 2013, 18 od 13. februara 2015, 113 od 17. decembra 2017 - dr. zakon, 83 od 29. oktobra 2018.
 
-#### UVODNE ODREDBE
+## Deo prvi: UVODNE ODREDBE
 
 ###### Član 1 – Predmet uređenja
 
@@ -95,6 +95,8 @@ o pomorskoj plovidbi
 - 63) štetni sistem protiv obrastanja je premaz, boja, površinska obrada, površina ili sredstvo koje se koristi na brodu radi sprečavanja prirastanja nepoželjnih organizama.
 
 <a id="cl4-st2"></a>Termini kojima su u ovom zakonu označeni položaji, profesije, odnosno zanimanja, izraženi u gramatičkom muškom rodu, podrazumevaju prirodni muški i ženski rod lica na koje se odnosi.
+
+## Deo drugi: BEZBEDNOST POMORSKE PLOVIDBE I PILOTAŽA
 
 #### 1. Bezbednost pomorske plovidbe
 
@@ -206,8 +208,6 @@ o pomorskoj plovidbi
 
 <a id="cl12-st11"></a>Ministar propisuje vrstu podataka, način prikupljanja i vođenja evidencije podataka o putnicima koje domaći putnički brod mora da vodi o putnicima na putničkom brodu.
 
-##### **Službeni glasnik RS, broj 18/2015
-
 ###### Član 13 – Ispitivanje pomorskih nesreća i pomorskih nezgoda i bezbednosna istraga
 
 <a id="cl13-st1"></a>Ispitivanje pomorskih nesreća i pomorskih nezgoda i bezbednosna istraga vrše se u vezi sa pomorskim nesrećama i pomorskim nezgodama koje se dogode usled iskorišćavanja broda ako je pomorska nesreća ili pomorska nezgoda prouzrokovala smrt ili teže telesne povrede, veći gubitak ili oštećenje imovine, ili zagađenje morske sredine.
@@ -243,6 +243,8 @@ o pomorskoj plovidbi
 <a id="cl16-st1"></a>Pilotaža brodom ne oslobađa zapovednika broda dužnosti da upravlja plovidbom i manevrisanjem broda i odgovornosti koje iz toga nastaju.
 
 <a id="cl16-st2"></a>Brodar broda koji koristi usluge pilotaže odgovara za radnje i propuste pilota, kao i za radnje i propuste člana posade svoga broda.
+
+## Deo treći: BROD
 
 #### 1. Utvrđivanje sposobnosti broda za plovidbu
 
@@ -309,8 +311,6 @@ o pomorskoj plovidbi
 <a id="cl18-st8"></a>Kao Tehnička pravila mogu se primeniti pravila koja su ekvivalentna tehničkim pravilima priznatih organizacija, sa rokovima za njihovu primenu, pod uslovom da ministarstvo o tome obavesti Evropsku komisiju i dobije odobrenje za primenu tih pravila.
 
 <a id="cl18-st9"></a>Tehnička pravila iz stava 8. ovog člana objavljuju se u „Službenom glasniku Republike Srbije”.
-
-##### ***Službeni glasnik RS, broj 83/2018
 
 ###### Član 19 – Tehnički nadzor
 
@@ -674,6 +674,8 @@ o pomorskoj plovidbi
 <a id="cl51-st2"></a>Isprave i knjige čamca i jahte propisane ovim zakonom moraju da budu sastavljene na srpskom jeziku i engleskom jeziku.
 
 <a id="cl51-st3"></a>Ministar propisuje sadržinu, obrasce, način izdavanja i vođenja isprava i knjiga čamca i jahte.
+
+## Deo četvrti: POSADA BRODA
 
 #### 1. Zajedničke odredbe
 
@@ -1069,8 +1071,6 @@ o pomorskoj plovidbi
 - 9) potvrdu izdavaoca polise ili drugog finansijskog jemstva da jemstvo ispunjava propisane standardne zahteve.
 
 <a id="cl69a-st7"></a>Polisa osiguranja ili drugo finansijsko jemstvo važi do roka na koji je izdato, osim ako izdavalac polise osiguranja ili drugog finansijskog jemstva najmanje 30 dana pre prestanka njenog važenja ne obavesti ministarstvo o kraćem roku važenja.
-
-##### **Službeni glasnik RS, broj 83/2018
 
 ###### Član 70 – Podnošenje prigovora pomorca u vezi životnih i radnih uslova na brodu
 
@@ -1771,7 +1771,7 @@ o pomorskoj plovidbi
 
 <a id="cl121-st7"></a>Ministar propisuje uslove koje moraju da ispunjavaju pravna lica koja vrše obuku lica za voditelja jahte, uslove koje moraju da ispunjavaju lica za upravljanje jahtom, odnosno čamcem, obuku, program, troškove i način polaganja stručnog ispita, kao i obrazac, sadržinu, način izdavanja i trajanje dozvole za upravljanje jahtom, odnosno čamcem i način vođenja evidencije izdatih dozvola.
 
-##### TRAGANJE I SPASAVANJE
+## Deo peti: TRAGANJE I SPASAVANJE
 
 ###### Član 122
 
@@ -1923,6 +1923,8 @@ o pomorskoj plovidbi
 <a id="cl134-st3"></a>Nacionalni sistem SafeSeaNet se uspostavlja i koristi u skladu sa tehničkim zahtevima propisanim od strane Evropske komisije, čuva se u elektronskom obliku i omogućava prijem podataka o domaćim brodovima neprekidno 24 sata dnevno.
 
 <a id="cl134-st4"></a>Elektronske poruke iz stava 2. ovog člana, primaju se preko sistema SafeSeaNet, uspostavljanjem i održavanjem informacione i druge tehničke infrastrukture u skladu sa SafeSeaNet tehničkom dokumentacijom i dokumentom o kontroli interfejsa i funkcionalnosti (IFCD) koji razvija i održava Evropska komisija.
+
+## Deo sedmi: ZAŠTITA MORA OD ZAGAĐENJA SA BRODOVA
 
 #### 1. Zaštita mora od zagađenja štetnim tečnim stvarima u rasutom stanju, fekalijama i otpadom sa brodova
 
@@ -2268,6 +2270,8 @@ o pomorskoj plovidbi
 
 <a id="cl163z-st6"></a>Odredbe čl. 163a–163ž ovog zakona primenjuju se i na recikliranje brodova unutrašnje plovidbe.
 
+## Deo osmi: SIGURNOSNA ZAŠTITA I SUZBIJANJE NEZAKONITIH RADNJI UPERENIH PROTIV SIGURNOSTI POMORSKE PLOVIDBE
+
 #### 1. Sigurnosna zaštita
 
 ###### Član 164
@@ -2383,7 +2387,7 @@ o pomorskoj plovidbi
 
 <a id="cl176-st5"></a>Na postupanje suprotno odredbama čl. 172 - 175. ovog zakona shodno se primenjuju odredbe o krivičnopravnoj odgovornosti utvrđene Krivičnim zakonikom.
 
-##### NADZOR
+## Deo deveti: NADZOR
 
 ###### Član 177
 
@@ -2570,7 +2574,7 @@ o pomorskoj plovidbi
 
 <a id="cl189a-st2"></a>Kada inspektor utvrdi da postoji osnovana sumnja da je pomorsku nesreću i nezgodu prouzrokovao ljudski faktor pokrenuće prekršajni postupak i podneće odgovarajuću prijavu nadležnom organu protiv odgovornih lica.
 
-##### MERODAVNO PRAVO I NADLEŽNOSTI SUDOVA U REPUBLICI SRBIJI ZA SPOROVE S MEĐUNARODNIM OBELEŽJEM
+## Deo deseti: MERODAVNO PRAVO I NADLEŽNOSTI SUDOVA U REPUBLICI SRBIJI ZA SPOROVE S MEĐUNARODNIM OBELEŽJEM
 
 ###### Član 190
 
@@ -2590,6 +2594,8 @@ o pomorskoj plovidbi
 ###### Član 193
 
 <a id="cl193-st1"></a>Ne primenjuje se strano pravo koje bi bilo merodavno po odredbama ovog zakona, ako bi njegova primena bila isključivo radi izbegavanja primene prava Republike Srbije.
+
+## Deo jedanaesti: KAZNENE ODREDBE
 
 #### 1. Krivično delo zagađenja morske sredine
 
@@ -2732,7 +2738,7 @@ o pomorskoj plovidbi
 
 ###### Član 204
 
-##### PRELAZNE I ZAVRŠNE ODREDBE
+## Deo dvanaesti: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 205
 

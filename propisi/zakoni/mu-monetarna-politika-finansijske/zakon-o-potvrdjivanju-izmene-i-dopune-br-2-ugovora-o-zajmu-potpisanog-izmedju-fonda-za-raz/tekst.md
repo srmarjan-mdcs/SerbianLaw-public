@@ -130,6 +130,38 @@ o potvrđivanju Izmene i dopune br. 2 Ugovora o zajmu potpisanog između Fonda z
 
 <a id="cl2-st48"></a>Kao potvrda navedenog, ova Izmena i dopuna je potpisana u dva originalna primerka.
 
+<a id="cl2-st49"></a>Za/Vlada Republike Srbije
+
+<a id="cl2-st50"></a>Siniša Mali
+
+<a id="cl2-st51"></a>Ministar finansija
+
+<a id="cl2-st52"></a>Za/ Fond za razvoj Abu Dabi
+
+<a id="cl2-st53"></a>Muhamed Saif al Suvaidi
+
+<a id="cl2-st54"></a>Generalni direktor
+
+<a id="cl2-st55"></a>DATUM: 11.03.2026. godine
+
+<a id="cl2-st56"></a>Izmenjeni Prilog (1)
+
+<a id="cl2-st57"></a>Raspored otplate Finansiranje podrške budžetu Republike Srbije
+
+<a id="cl2-st58"></a>Broj rata
+
+<a id="cl2-st59"></a>Datum dospeća rate
+
+<a id="cl2-st60"></a>Ukupan iznos dospele rate
+
+<a id="cl2-st61"></a>(bez kamate)
+
+<a id="cl2-st62"></a>1
+
+<a id="cl2-st63"></a>09/12/2027
+
+<a id="cl2-st64"></a>1.000.000.000
+
 #### Ukupno u USD (jedna milijarda američkih dolara)
 
 ###### Član 3 – 1.000.000.000

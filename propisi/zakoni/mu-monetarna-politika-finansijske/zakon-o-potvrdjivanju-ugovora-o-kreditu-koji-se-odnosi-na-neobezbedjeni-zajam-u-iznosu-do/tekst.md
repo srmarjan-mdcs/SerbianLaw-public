@@ -9426,6 +9426,38 @@ o potvrđivanju Ugovora o kreditu koji se odnosi na neobezbeđeni zajam u iznosu
 
 <a id="cl2-st4502"></a>Ime Grant Keith, s.r.
 
+<a id="cl2-st4503"></a>Funkcija Ovlašćeni potpisnik
+
+<a id="cl2-st4504"></a>KONTAKT PODACI
+
+<a id="cl2-st4505"></a>Adresa: J.P. Morgan AG
+
+<a id="cl2-st4506"></a>Taunustor 1 (TaunusTurm)
+
+<a id="cl2-st4507"></a>60310 Frankfurt am Main
+
+<a id="cl2-st4508"></a>Germany
+
+<a id="cl2-st4509"></a>Kopija: Global Trade – Trade Solutions Delivery (Export Finance)
+
+<a id="cl2-st4510"></a>JPMorgan Chase Bank, N.A., London Branch
+
+<a id="cl2-st4511"></a>25 Bank Street Canary Wharf
+
+<a id="cl2-st4512"></a>London E14 5JP
+
+<a id="cl2-st4513"></a>United Kingdom
+
+<a id="cl2-st4514"></a>Telefon: +44 20 7742 5859
+
+<a id="cl2-st4515"></a>+44 20 71344029
+
+<a id="cl2-st4516"></a>Email: Lindsay.j.cane@jpmchase.com
+
+<a id="cl2-st4517"></a>Raj.subba@jpmorgan.com
+
+<a id="cl2-st4518"></a>tsd.export.finance.emea@jpmchase.com
+
 #### Za: Lindsay Cane
 
 ###### Član 3 – Raj Subba

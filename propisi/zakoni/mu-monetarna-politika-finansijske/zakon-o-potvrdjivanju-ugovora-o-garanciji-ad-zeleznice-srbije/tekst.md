@@ -330,6 +330,18 @@ o potvrđivanju Ugovora o garanciji (AD Železnice Srbije: Rehabilitacija pruga)
 
 <a id="cl2-st152"></a>U POTVRDU NAPRED IZNETOG, strane su preko svojih uredno ovlašćenih predstavnika potpisale ovaj ugovor u šest primeraka, na engleskom jeziku i zaključile ga u Beogradu, Republika Srbija, gore navedenog datuma i godine.
 
+<a id="cl2-st153"></a>REPUBLIKA SRBIJA
+
+<a id="cl2-st154"></a>Potpisuje: ________________________________________
+
+<a id="cl2-st155"></a>Ime: Dušan Nikezić
+
+<a id="cl2-st156"></a>Zvanje: državni sekretar u Ministarstvu finansija
+
+<a id="cl2-st157"></a>EVROPSKA BANKA ZA OBNOVU I RAZVOJ
+
+<a id="cl2-st158"></a>Potpisuje: __________________________________________
+
 #### Ime: Thomas Maier
 
 ###### Član 3 – Zvanje: nadležni direktor

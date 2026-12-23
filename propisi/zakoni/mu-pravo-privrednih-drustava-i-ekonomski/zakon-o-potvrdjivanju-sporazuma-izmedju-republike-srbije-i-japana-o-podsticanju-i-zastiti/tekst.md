@@ -1012,7 +1012,7 @@ o potvrđivanju Sporazuma između Republike Srbije i Japana o podsticanju i zaš
 
 <a id="cl2-st339"></a>Sačinjeno u dva originala, u Beogradu, dana 24. decembra 2025. godine, oba na engleskom jeziku.
 
-#### Ministar unutrašnje i spoljne trgovine
+#### ZA REPUBLIKU SRBIJU – ZA JAPAN – Jagoda Lazarević – Imamuro Akira – Ministar unutrašnje i spoljne trgovine
 
 ###### Član 3 – Izvanredni i opunomoćeni ambasador Japana u Republici Srbiji
 

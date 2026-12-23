@@ -14,7 +14,7 @@ o sahranjivanju i grobljima
 
 <a id="cl2-st1"></a>Sahranjivanje umrlih može se vršiti samo na groblju.
 
-###### Član 3 – (vidi Odluku US - 84/2013-17)
+###### Član 3
 
 <a id="cl3-st1"></a>Sahranjivanje se vrši u skladu sa odgovarajućim sanitarnim propisima, a na način koji odgovara pijetetu prema umrlom, dostojanstvu mesta na kojem on počiva i uz poštovanje osećanja srodnika umrlog i drugih osoba koje su bile bliske sa umrlim.
 

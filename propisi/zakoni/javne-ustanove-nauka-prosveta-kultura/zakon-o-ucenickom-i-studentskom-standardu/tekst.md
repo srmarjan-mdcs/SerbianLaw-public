@@ -235,8 +235,6 @@ o učeničkom i studentskom standardu
 
 <a id="cl11-st16"></a>Bliže uslove, kriterijume za utvrđivanje redosleda, način ostvarivanja prava na učeničku, odnosno studentsku stipendiju i način vođenja evidencije o odobrenim stipendijama, propisuje ministar.
 
-#### **Službeni glasnik RS, broj 10/2019
-
 ###### Član 11a – Pravo na stipendiju za izuzetno nadarene učenike i studente
 
 <a id="cl11a-st1"></a>Pravo na stipendiju za izuzetno nadarene učenike ima učenik počev od drugog razreda srednje škole, koji ispunjava opšte uslove iz člana 4. ovog zakona, koji stalno postiže odličan opšti uspeh i koji osvoji jedno od prva tri mesta na međunarodnim i republičkim takmičenjima koja se nalaze u kalendaru takmičenja učenika.
@@ -787,8 +785,6 @@ o učeničkom i studentskom standardu
 <a id="cl45b-st1"></a>Podaci o ustanovi su podaci u vezi sa pravnim statusom ustanove, odnosno statusom ustanove u sistemu učeničkog i studentskog standarda, podaci o obavljanju osnovne delatnosti (smeštaj, ishrana, vaspitni rad, odmor i dodatne aktivnosti), obavljanju druge delatnosti, razvojnom i godišnjem planu rada i drugim aktima ustanove, organima ustanove, objektu i radnim jedinicama ustanove, dozvoli za rad i kategorizaciji ustanove.
 
 <a id="cl45b-st2"></a>Ustanova u kojoj se ostvaruje pravo učenika na vaspitni rad vodi posebnu evidenciju o vaspitnom, odnosno stručnom radu, koju čine podaci o vaspitnim grupama, rasporedu aktivnosti u toku vaspitnog, odnosno stručnog rada, dnevnom dežurstvu, saradnji sa roditeljima, odnosno starateljima učenika i školom, zdravstvenim i drugim ustanovama, programu vaspitnog, odnosno stručnog rada i njihovom ostvarivanju.
-
-#### **Službeni glasnik RS, broj 10/2019
 
 ###### Član 45v – Evidencija o učeniku, odnosno studentu
 

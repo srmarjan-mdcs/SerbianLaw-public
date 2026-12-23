@@ -112,8 +112,6 @@ o komunalnim delatnostima
 
 <a id="cl5-st3"></a>Pravno lice iz stava 2. ovog člana može uz saglasnost osnivača da ugovori sa drugim pravnim licem obavljanje pojedinih poslova iz okvira komunalne delatnosti iz člana 2. stav 3. tačka 1) i komunalne delatnosti iz člana 2. stav 3. tačka 5) ovog zakona u delu koji obuhvata obavljanje javnog linijskog prevoza putnika trolejbusima i tramvajima, u kom slučaju se kao vršilac komunalne delatnosti u odnosu na sva prava i obaveze propisane ovim zakonom isključivo smatra pravno lice iz stava 2. ovog člana.
 
-#### **Službeni glasnik RS, broj 95/2018
-
 ###### Član 6 – Način poveravanja obavljanja komunalnih delatnosti
 
 <a id="cl6-st1"></a>Jedinica lokalne samouprave je dužna da se u postupku poveravanja obavljanja komunalnih delatnosti rukovodi načelima konkurencije, ekonomičnosti, efikasnosti i zaštite životne sredine.
@@ -679,7 +677,7 @@ o komunalnim delatnostima
 - 12) uništava zelene površine, odnosno ne postupi u skladu sa članom 34. stav 1. tačka 20) ovog zakona;
 - 13) ne omogući inspektoru obavljanje kontrole i ne postupi po rešenju inspektora kojim je naređeno izvršavanje utvrđenih obaveza i preduzimanja mera za otklanjanje nedostataka.
 
-#### XA DAN KOMUNALNIH DELATNOSTI
+#### Za prekršaj iz stava 1. tačka 3) ovog člana uz izrečenu kaznu može se izreći i zaštitna mera oduzimanja predmeta – XA DAN KOMUNALNIH DELATNOSTI
 
 ###### Član 43a
 

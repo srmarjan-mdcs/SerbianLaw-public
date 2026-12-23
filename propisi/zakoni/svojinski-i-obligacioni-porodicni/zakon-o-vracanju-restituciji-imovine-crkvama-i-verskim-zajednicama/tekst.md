@@ -4,7 +4,7 @@ o vraćanju (restituciji) imovine crkvama i verskim zajednicama
 
 „Službeni glasnik RS“, broj 46 od 2. juna 2006.
 
-#### OSNOVNE ODREDBE
+### Glava prva: OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet uređivanja
 
@@ -33,7 +33,7 @@ o vraćanju (restituciji) imovine crkvama i verskim zajednicama
 
 <a id="cl5-st2"></a>Prava i obaveze iz ovog zakona ostvaruju se u skladu sa zakonom kojim se uređuje opšti upravni postupak, ako ovim zakonom nije drukčije određeno.
 
-#### SUBJEKTI PRAVA I OBAVEZA
+### Glava druga: SUBJEKTI PRAVA I OBAVEZA
 
 ###### Član 6 – Subjekti prava na restituciju
 
@@ -55,13 +55,15 @@ o vraćanju (restituciji) imovine crkvama i verskim zajednicama
 
 <a id="cl8-st3"></a>Nezakonitost, odnosno fiktivnost pravnih akata i poslova iz stava 2. ovog člana utvrđuju se u sudskom postupku.
 
-#### PREDMET VRAĆANJA I OBEŠTEĆENJA
+### Glava treća: PREDMET VRAĆANJA I OBEŠTEĆENJA
 
 ###### Član 9 – Imovina koja se vraća
 
 <a id="cl9-st1"></a>Predmet vraćanja su nepokretnosti koje su u momentu oduzimanja bile u vlasništvu crkava i verskih zajednica, i to: poljoprivredno zemljište; šume i šumsko zemljište; građevinsko zemljište; stambene i poslovne zgrade, odnosno idealni delovi takvih zgrada; stanovi i poslovne prostorije; pokretne stvari od kulturnog, istorijskog ili umetničkog značaja.
 
-### I. VRAĆANJE U NATURALNOM OBLIKU
+### Glava četvrta: OBLICI VRAĆANJA IMOVINE
+
+#### I. VRAĆANJE U NATURALNOM OBLIKU
 
 ###### Član 10 – Vraćanje iste ili druge imovine
 
@@ -95,7 +97,7 @@ o vraćanju (restituciji) imovine crkvama i verskim zajednicama
 
 <a id="cl15-st1"></a>Pokretne stvari od kulturnog, istorijskog ili umetničkog značaja vraćaju se u svojinu crkvi, odnosno verskoj zajednici, a ako su sastavni deo zbirki javnih muzeja, galerija i drugih srodnih ustanova, odnosi u pogledu njihovog daljeg korišćenja između crkve, odnosno verske zajednice i držaoca stvari uređuju se ugovorom.
 
-### II. NOVČANO OBEŠTEĆENJE
+#### II. NOVČANO OBEŠTEĆENJE
 
 ###### Član 16 – Novčana naknada
 
@@ -127,7 +129,7 @@ o vraćanju (restituciji) imovine crkvama i verskim zajednicama
 
 <a id="cl20-st1"></a>Crkva, odnosno verska zajednica koja je svoju ranije oduzetu nepokretnost vratila na osnovu teretnog pravnog posla ima pravo regresa u novcu od Republike Srbije.
 
-#### POSTUPAK ZA OSTVARIVANJE PRAVA
+### Glava peta: POSTUPAK ZA OSTVARIVANJE PRAVA
 
 ###### Član 21 – Direkcija za restituciju
 
@@ -225,13 +227,13 @@ o vraćanju (restituciji) imovine crkvama i verskim zajednicama
 
 <a id="cl34-st1"></a>Stranke u postupku povodom zahteva za vraćanje imovine po ovom zakonu ne plaćaju administrativne takse.
 
-#### IZVRŠAVANJE ZAKONA
+### Glava šesta: IZVRŠAVANJE ZAKONA
 
 ###### Član 35 – Donošenje akata za izvršavanje zakona
 
 <a id="cl35-st1"></a>Direktor Direkcije propisaće obrasce koji će biti korišćeni u postupku koji vodi Direkcija.
 
-#### PRELAZNE I ZAVRŠNE ODREDBE
+### Glava sedma: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 36
 

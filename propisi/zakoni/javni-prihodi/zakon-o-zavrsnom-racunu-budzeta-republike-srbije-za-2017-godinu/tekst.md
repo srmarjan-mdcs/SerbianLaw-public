@@ -988,6 +988,80 @@ o završnom računu budžeta Republike Srbije za 2017. godinu
 
 <a id="cl2-st481"></a>Primanja od emitovanja državnih hartija od vrednosti na međunarodnom finansijskom tržištu (evroobveznice – državne hartije od vrednosti emitovane na međunarodnom finansijskom tržištu u domaćoj i stranoj valuti – prodajna vrednost)
 
+<a id="cl2-st482"></a>9121
+
+<a id="cl2-st483"></a>124.500.000.000
+
+<a id="cl2-st484"></a>Primanja od domaćeg i inostranog zaduživanja (primljeni zajmovi od domaćih i međunarodnih (komercijalnih i multilateralnih) finansijskih institucija i inostranih vlada)
+
+<a id="cl2-st485"></a>9112–9119 9122–9129
+
+<a id="cl2-st486"></a>150.268.630.000
+
+<a id="cl2-st487"></a>115.275.438.152
+
+<a id="cl2-st488"></a>Primanja od prodaje domaće finansijske imovine
+
+<a id="cl2-st489"></a>92
+
+<a id="cl2-st490"></a>800.000.000
+
+<a id="cl2-st491"></a>5.922.325.373
+
+<a id="cl2-st492"></a>Izdaci za otplatu glavnice i nabavku finansijske imovine
+
+<a id="cl2-st493"></a>6
+
+<a id="cl2-st494"></a>789.770.388.000
+
+<a id="cl2-st495"></a>517.453.085.835
+
+<a id="cl2-st496"></a>Izdaci za otplatu kredita
+
+<a id="cl2-st497"></a>61
+
+<a id="cl2-st498"></a>771.560.000.000
+
+<a id="cl2-st499"></a>516.758.892.153
+
+<a id="cl2-st500"></a>Otplata glavnice domaćim kreditorima
+
+<a id="cl2-st501"></a>611
+
+<a id="cl2-st502"></a>428.000.000.000
+
+<a id="cl2-st503"></a>346.166.381.649
+
+<a id="cl2-st504"></a>Otplata glavnice stranim kreditorima
+
+<a id="cl2-st505"></a>612
+
+<a id="cl2-st506"></a>336.000.000.000
+
+<a id="cl2-st507"></a>165.882.892.345
+
+<a id="cl2-st508"></a>Otplata glavnice po garancijama (deo)
+
+<a id="cl2-st509"></a>613
+
+<a id="cl2-st510"></a>7.560.000.000
+
+<a id="cl2-st511"></a>4.709.618.160
+
+<a id="cl2-st512"></a>Izdaci za nabavku finansijske imovine
+
+<a id="cl2-st513"></a>62
+
+<a id="cl2-st514"></a>18.210.388.000
+
+<a id="cl2-st515"></a>694.193.681
+
+<a id="cl2-st516"></a>Promena stanja na računu
+
+<a id="cl2-st517"></a>(pozitivna – povećanje gotovinskih sredstava
+
+<a id="cl2-st518"></a>negativna – smanjenje gotovinskih sredstava)
+
 #### 198.242.000
 
 ###### Član 3 – –2.574.288.134

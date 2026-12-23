@@ -131,8 +131,6 @@ o visokom obrazovanju
 
 <a id="cl11-st14"></a>Članovi Nacionalnog saveta imaju pravo na naknadu za rad u visini koju utvrdi Vlada.
 
-#### ***Službeni glasnik RS, broj 19/2025
-
 ###### Član 12 – Nadležnost Nacionalnog saveta
 
 <a id="cl12-st1"></a>Nacionalni savet:
@@ -373,8 +371,6 @@ o visokom obrazovanju
 
 <a id="cl22-st8"></a>Protiv rešenja iz stava 7. ovog člana, visokoškolska ustanova može da izjavi žalbu Komisiji za žalbe Nacionalnog akreditacionog tela.
 
-#### **Službeni glasnik RS, broj 67/2021
-
 ###### Član 23 – Akreditacija
 
 <a id="cl23-st1"></a>Akreditacijom se utvrđuje da visokoškolska ustanova i studijski programi ispunjavaju standarde iz člana 12. tač. 13) i 14) ovog zakona i da visokoškolska ustanova ima pravo na izdavanje javnih isprava u skladu sa ovim zakonom.
@@ -557,8 +553,6 @@ o visokom obrazovanju
 
 <a id="cl34-st5"></a>Verifikaciju kratkog programa studija vrši Nacionalno akreditaciono telo.
 
-#### **Službeni glasnik RS, broj 19/2025
-
 ###### Član 35 – Stepeni studija
 
 <a id="cl35-st1"></a>Studije prvog stepena su:
@@ -738,8 +732,6 @@ o visokom obrazovanju
 <a id="cl44-st4"></a>Izuzetno, univerzitet se može osnovati u polju umetnosti, ako ima sva tri stepena studija iz najmanje tri oblasti umetnosti i nauka o umetnosti.
 
 <a id="cl44-st5"></a>Univerzitet u Beogradu je visokoškolska ustanova od nacionalnog značaja.
-
-#### **Službeni glasnik RS, broj 19/2025
 
 ###### Član 45 – Fakultet i umetnička akademija
 
@@ -1083,8 +1075,6 @@ o visokom obrazovanju
 
 <a id="cl64-st13"></a>Osnovne nadležnosti menadžera utvrđuju se zakonom, a visokoškolska ustanova može statutom da propiše i dodatne nadležnosti.
 
-#### ***Službeni glasnik RS, broj 19/2025
-
 ###### Član 65 – Stručni organi
 
 <a id="cl65-st1"></a>Stručni organ visokoškolske ustanove odlučuje o pitanjima od interesa za ostvarivanje nastavnog, naučnog, umetničkog i istraživačkog rada.
@@ -1278,8 +1268,6 @@ o visokom obrazovanju
 
 <a id="cl74-st16"></a>Postupak povlačenja saglasnosti crkve i verske zajednice za rad nastavnika uređuje se opštim aktom visokoškolske ustanove, tako da budu bliže propisani razlozi za povlačenje saglasnosti za službu učenja, učešće predstavnika uprave visokoškolske ustanove u postupku i pravo na izjašnjavanje nastavnika o kom se odlučuje.
 
-#### **Službeni glasnik RS, broj 76/2023
-
 ###### Član 75 – Sticanje zvanja nastavnika i zasnivanje radnog odnosa
 
 <a id="cl75-st1"></a>Visokoškolska ustanova raspisuje konkurs za sticanje zvanja i zasnivanje radnog odnosa nastavnika za uže naučne, stručne, odnosno umetničke oblasti utvrđene opštim aktom visokoškolske ustanove.
@@ -1309,8 +1297,6 @@ o visokom obrazovanju
 <a id="cl75-st13"></a>Nastavnik iz stava 12. ovog člana zadržava zvanje i produžava mu se radni odnos do okončanja blagovremeno pokrenutog konkursa iz stava 1. ovog člana.
 
 <a id="cl75-st14"></a>Izuzetno, sa licem izabranim u zvanje nastavnika koje je javni funkcioner ili ima zasnovan radni odnos sa punim radnim vremenom u organu javne vlasti, a kome je u skladu sa propisima o sprečavanju sukoba interesa dopušteno da obavlja nastavnu delatnost i naučnoistraživački rad kao drugi posao, odnosno delatnost, odnosno licem kome je povereno javno ovlašćenje, organ poslovođenja visokoškolske ustanove iz stava 1. ovog člana zaključuje ugovor o dopunskom radu najviše do jedne trećine punog radnog vremena, u skladu sa opštim aktom samostalne visokoškolske ustanove.
-
-#### **Službeni glasnik RS, broj 19/2025
 
 ###### Član 76 – Angažovanje nastavnog osoblja u okviru samostalne visokoškolske ustanove
 
@@ -1625,8 +1611,6 @@ o visokom obrazovanju
 <a id="cl100-st15"></a>Prilikom sačinjavanja rang liste prijavljenih kandidata za upis na studije visokoškolska ustanova prvo vrši rangiranje kandidata koji prvi put upisuju studije na tom stepenu studija i toj visokoškolskoj ustanovi, a zatim se vrši rangiranje ostalih kandidata.
 
 <a id="cl100-st16"></a>Bliži uslovi, rokovi i način polaganja testa sklonosti, odnosno ispita za proveru posebnih znanja, sklonosti i sposobnosti iz stava 7. ovog člana uređuju se standardima za akreditaciju studijskih programa.
-
-#### ***Službeni glasnik RS, broj 19/2025
 
 ###### Član 101 – Prava i obaveze studenata
 
@@ -2150,8 +2134,6 @@ o visokom obrazovanju
 <a id="cl149-st4"></a>Visokoškolske ustanove koje su u periodu od stupanja na snagu Zakona o visokom obrazovanju („Službeni glasnik RS”, br. 76/05, 100/07 – autentično tumačenje, 97/08, 44/10, 93/12, 89/13, 99/14, 45/15 – autentično tumačenje, 68/15 i 87/16), završno sa školskom 2012/2013. godinom upisivale studente po usvojenim nastavnim planovima i programima, odnosno po studijskim programima usvojenim od strane nadležnih organa, koji su ispunili sve obaveze u skladu sa programom studija koje su pohađali, smatra se da su izdavale diplome o stečenim stručnim i akademskim nazivima u skladu sa zakonom.
 
 <a id="cl149-st5"></a>Stručni, akademski naziv stečen u skladu sa odredbom stava 4. ovog člana u pogledu prava koja iz njega proizlaze izjednačen je sa odgovarajućim stručnim, akademskim nazivom propisanim članom 127. Zakona o visokom obrazovanju („Službeni glasnik RS”, br. 76/05, 100/07 – autentično tumačenje, 97/08, 44/10, 93/12, 89/13, 99/14, 45/15 – autentično tumačenje, 68/15 i 87/16), odnosno članom 110. Zakona o visokom obrazovanju („Službeni glasnik RS”, br. 88/17, 67/19, 27/18 – dr. zakon, 73/18, 6/20 – dr. zakoni, 11/21 – autentično tumačenje, 67/21 i 67/21 – dr. zakon).
-
-#### **Službeni glasnik RS, broj 76/2023
 
 ###### Član 150 – Započeti postupci
 

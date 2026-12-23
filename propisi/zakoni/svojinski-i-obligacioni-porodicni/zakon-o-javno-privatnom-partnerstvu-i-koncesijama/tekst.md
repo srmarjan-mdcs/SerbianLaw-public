@@ -69,8 +69,6 @@ o javno-privatnom partnerstvu i koncesijama
 - 19) pisani ili u pisanom obliku znači svako pismeno koje se sastoji od reči ili brojčanih iznosa koji se mogu čitati, umnožavati i naknadno slati. Takvo pismeno može uključivati podatke koji se prenose i čuvaju u elektronskoj formi.
 - 20) podnosilac zahteva je učesnik u postupku koji podnosi zahtev za zaštitu prava.
 
-#### **Službeni glasnik RS, broj 104/2016
-
 ###### Član 5 – Načela javno-privatnog partnerstva i koncesija
 
 <a id="cl5-st1"></a>Uređivanje uslova, načina i postupka zaključivanja javnih ugovora, zasniva se na sledećim načelima: zaštite javnog interesa, efikasnosti, transparentnosti, jednakog i pravičnog tretmana, slobodne tržišne utakmice, proporcionalnosti, zaštite životne sredine, autonomije volje i ravnopravnosti ugovornih strana.
@@ -311,8 +309,6 @@ o javno-privatnom partnerstvu i koncesijama
 
 <a id="cl20-st13"></a>Ako javno telo radi realizacije projekta JPP angažuje savetnike, na njihov izbor primenjuje se zakon kojim se uređuju javne nabavke.
 
-#### **Službeni glasnik RS, broj 104/2016
-
 ###### Član 21 – Kriterijumi za izbor i izračunavanje vrednosti
 
 <a id="cl21-st1"></a>Za izbor privatnog partnera primenjuju se kriterijumi za izbor propisani zakonom kojim se uređuju javne nabavke, osim odredaba kojima se uređuje prednost domaćih ponuđača u odnosu na strane.
@@ -391,8 +387,6 @@ o javno-privatnom partnerstvu i koncesijama
 
 <a id="cl27-st5"></a>Ako organ za odobravanje iz člana 26. ovog zakona u roku od tri meseca ne odobri predlog projekta niti zahteva njegovu izmenu, smatra se da predlog nije odobren.
 
-##### **Službeni glasnik RS, broj 104/2016
-
 ###### Član 28 – 1.3. Otpočinjanje postupka
 
 <a id="cl28-st1"></a>Po odobravanju predloga projekta od strane organa za odobravanje iz člana 26. ovog zakona, javno telo otpočinje postupak javne nabavke za odabir privatnog partnera, u skladu sa zakonom kojim se uređuju javne nabavke.
@@ -430,8 +424,6 @@ o javno-privatnom partnerstvu i koncesijama
 - 11) ostale podatke i dokumente od značaja za koncesiju.
 
 <a id="cl29-st7"></a>Po usvajanju predloga za donošenje koncesionog akta od strane organa iz stava 2. ovog člana, predloženi koncesioni akt postaje koncesioni akt koji sadrži sve elemente iz stava 6. ovog člana.
-
-##### **Službeni glasnik RS, broj 104/2016
 
 ###### Član 29a – Mišljenje ministarstva nadležnog za poslove finansija
 
@@ -688,8 +680,6 @@ o javno-privatnom partnerstvu i koncesijama
 <a id="cl46-st4"></a>U slučaju nepribavljanja saglasnosti iz stava 3. ovog člana, takve odredbe su ništave po sili zakona.
 
 <a id="cl46-st5"></a>Na pitanja koja se odnose na javni ugovor, a koja nisu posebno uređena ovim zakonom, primenjuju se propisi Republike Srbije.
-
-#### **Službeni glasnik RS, broj 104/2016
 
 ###### Član 47 – Saglasnost na javni ugovor
 

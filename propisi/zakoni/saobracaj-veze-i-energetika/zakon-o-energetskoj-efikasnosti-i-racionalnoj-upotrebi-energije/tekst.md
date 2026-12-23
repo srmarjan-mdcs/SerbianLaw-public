@@ -259,7 +259,7 @@ o energetskoj efikasnosti i racionalnoj upotrebi energije
 
 <a id="cl16-st2"></a>Ministar propisuje obrazac Godišnjeg izveštaja i način njegovog dostavljanja.
 
-#### 1. Program energetske efikasnosti koji donosi jedinica lokalne samouprave
+#### Planska akta energetske efikasnosti Obveznika sistema – 1. Program energetske efikasnosti koji donosi jedinica lokalne samouprave
 
 ###### Član 17
 

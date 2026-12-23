@@ -269,8 +269,6 @@ o strancima
 
 <a id="cl22-st4"></a>(4) Odredba stava (2) ovog člana shodno se primenjuje i na stranca koji namerava da podnese zahtev za izdavanje jedinstvene dozvole.
 
-#### **Službeni glasnik RS, broj 62/2023
-
 ###### Član 23 – Nadležnost za izdavanje vize
 
 <a id="cl23-st1"></a>(1) Vizu izdaje diplomatsko-konzularno predstavništvo, ukoliko ovim zakonom nije drugačije određeno.
@@ -553,8 +551,6 @@ o strancima
 <a id="cl41-st9"></a>(9) Ukoliko nadležni organ odobri produženje privremenog boravka iz stava (8) ovog člana, period između isteka prethodno odobrenog privremenog boravka i podnošenja zahteva za produženje privremenog boravka smatra se zakonitim i neprekidnim boravkom.
 
 <a id="cl41-st10"></a>(10) Bliže uslove za podnošenje zahteva za odobrenje privremenog boravka elektronskim putem propisuje ministar nadležan za unutrašnje poslove.
-
-#### **Službeni glasnik RS, broj 62/2023
 
 ###### Član 41a – Objedinjeni zahtev za privremeni boravak i dozvolu za rad
 
@@ -1428,8 +1424,6 @@ o strancima
 
 <a id="cl102-st5"></a>(5) Diplomatska lična karta izdaje se diplomatskom agentu i članovima njegove porodice, službena lična karta izdaje se članu administrativno-tehničkog osoblja diplomatske ili konzularne ili druge misije i članovima njegove porodice, konzularna lična karta izdaje se konzularnom funkcioneru, servisna lična karta izdaje se strancu koji uživa određeni obim privilegija u skladu sa međunarodnim ugovorima.
 
-#### **Službeni glasnik RS, broj 62/2023
-
 ###### Član 103 – Sadržaj obrasca lične karte za stranca, privremene lične karte za stranca i posebne lične karte
 
 <a id="cl103-st1"></a>(1) Obrazac lične karte za stranca i privremene lične karte za strance sadrži sledeće podatke o strancu: prezime, ime, dan, mesec i godinu rođenja, pol, evidencijski broj stranca, državu rođenja, državljanstvo.
@@ -1666,8 +1660,6 @@ o strancima
 - 3) odbije da pokaže policijskom službeniku nadležnog organa ispravu o identitetu (član 101. stav (1) ovog zakona);
 - 4) prepusti svoj lični dokument drugoj osobi na korišćenje, ili koristi nevažeći lični dokument, ili koristi tuđi lični dokument kao svoj (član 101. stav (2) ovog zakona).
   - (2) Uz kaznu za prekršaj iz stava (1) ovog člana strancu se može izreći i zaštitna mera udaljenja stranca sa teritorije Republike Srbije.
-
-#### **Službeni glasnik RS, broj 62/2023
 
 ###### Član 123 – Kršenje propisa u vezi sa odobrenim boravkom
 

@@ -132,7 +132,7 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Ujedinjenih nacija o 
 
 <a id="cl2-st39"></a>Kristian Fris Bah, s.r.
 
-#### Ujedinjenih nacija
+#### Izvršni sekretar – Ujedinjenih nacija
 
 ###### Član 3 – Ekonomske komisije za Evropu
 

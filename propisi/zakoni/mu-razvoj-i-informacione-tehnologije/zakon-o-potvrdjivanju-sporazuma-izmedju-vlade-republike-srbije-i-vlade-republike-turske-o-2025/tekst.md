@@ -136,6 +136,18 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Tursk
 
 <a id="cl2-st46"></a>Sačinjeno u Beogradu, 7. septembra 2022., u dva originalna primerka, svaki na srpskom, turskom i engleskom jeziku, pri čemu su svi tekstovi podjednako verodostojni. U slučaju razlike u tumačenju merodavan je tekst na engleskom jeziku.
 
+<a id="cl2-st47"></a>Za Vladu Republike Srbije
+
+<a id="cl2-st48"></a>________________________
+
+<a id="cl2-st49"></a>dr Nenad Popović, Ministar zadužen za
+
+<a id="cl2-st50"></a>inovacije i tehnološki
+
+<a id="cl2-st51"></a>razvoj
+
+<a id="cl2-st52"></a>Za Vladu Republike Turske
+
 #### _________________________
 
 ###### Član 3 – Mustafa Varank, Ministar industrije i tehnologije

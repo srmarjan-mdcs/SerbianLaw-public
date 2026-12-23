@@ -91,6 +91,14 @@ def datum_sr(iso: str | None) -> str:
     return f"{d.day}. {d.month}. {d.year}."
 
 
+def azurnost_glasnika(m: dict) -> str:
+    """Najnoviji broj u korpusu i, ako je Glasnik pregledan i dalje, do kog broja (HTML)."""
+    u_bazi = f"najnoviji propis u bazi je iz „Sl. glasnika RS“ br. {e(m.get('najnoviji_glasnik') or '?')}"
+    if m.get("pracenje_glasnika"):
+        u_bazi += f", a Glasnik je pregledan zaključno sa br. {e(m['pracenje_glasnika'])}"
+    return f"{u_bazi}. Izmene objavljene posle toga nisu uključene."
+
+
 def sidro(odredba_id: str) -> str:
     """zinp/cl-60/st-2 → cl-60-st-2 (HTML id na stranici akta)."""
     return odredba_id.split("/", 1)[1].replace("/", "-") if "/" in odredba_id else odredba_id
@@ -161,6 +169,11 @@ class Korpus:
                    "COALESCE(v.tekst, o.tekst) AS tekst FROM verzije v JOIN odredbe o ON o.id = v.odredba_id "
                    "ORDER BY v.odredba_id, v.vazi_od"):
             self.verzije[v["odredba_id"]].append(v)
+        # stavovi sa ranijim tekstom ili tačnim datumom, po aktu (strana akta ne sme da prolazi kroz ceo korpus)
+        self.verzije_akta: dict[str, dict[str, list[dict]]] = defaultdict(dict)
+        for i, vs in self.verzije.items():
+            if (len(vs) > 1 or vs[0]["vazi_od_tacno"]) and self.odredbe[i]["nivo"] == "stav":
+                self.verzije_akta[i.split("/", 1)[0]][i] = vs
         self.upucivanja = q("SELECT * FROM upucivanja")
         self.nalazi = {n["id"]: n for n in q("SELECT * FROM nalazi ORDER BY izvor DESC, id")}
         self.nalazi_odredbe = q("SELECT * FROM nalazi_odredbe")
@@ -220,7 +233,8 @@ def novosti(k: Korpus) -> list[dict]:
     try:
         izlaz = subprocess.run(
             ["git", "-C", str(ROOT), "log", "--reverse", "--no-renames", "--format=@@%cs", "-p", "--unified=0",
-             "--", "propisi", "kolizije/nalazi-lean.json"],
+             # samo meta.json: izmene celih tekstova korpusa su stotine MB, a ovde se ne koriste
+             "--", ":(glob)propisi/**/meta.json", "kolizije/nalazi-lean.json"],
             capture_output=True, text=True, check=True, encoding="utf-8",
         ).stdout
     except (OSError, subprocess.CalledProcessError):
@@ -341,7 +355,7 @@ def strana(k: Korpus, naslov: str, telo: str, aktivno: str = "", opis: str = "",
     )
     pun_naslov = f"{naslov} · {NAZIV}" if naslov != NAZIV else NAZIV
     m = k.meta
-    pracenje = (f'<span>Službeni glasnik pregledan zaključno sa br. {e(m["pracenje_glasnika"])}</span>'
+    pracenje = (f'<strong>Službeni glasnik pregledan zaključno sa br. {e(m["pracenje_glasnika"])}</strong>\n'
                 if m.get("pracenje_glasnika") else "")
     return f"""<!doctype html>
 <html lang="sr-Latn">
@@ -366,8 +380,7 @@ def strana(k: Korpus, naslov: str, telo: str, aktivno: str = "", opis: str = "",
 <div class="stanje" role="status">
 <div class="okvir red">
 <strong>Baza ažurirana: {e(datum_sr(m.get('azurirano')))}</strong>
-<strong>Poslednji obrađeni broj: „Sl. glasnik RS“ {e(m.get('najnoviji_glasnik') or '?')}</strong>
-{pracenje}
+{pracenje}<span>Najnoviji propis u bazi: „Sl. glasnik RS“ {e(m.get('najnoviji_glasnik') or '?')}</span>
 <a href="/stanje/">Stanje po aktu</a>
 </div>
 </div>
@@ -588,6 +601,13 @@ def strana_akta(k: Korpus, akt_id: str) -> str:
 {veze_clana(k, cid, ids)}
 </article>""")
 
+    # potpis i prilozi (tabele, spiskovi, obrasci) nisu odredbe sa brojem, ali su deo teksta akta
+    if cl.get("prilozi"):
+        redovi = "\n".join(e(x) for p in cl["prilozi"] for x in p["tekst"])
+        sadrzaj.append(f'<section class="prilozi" id="prilozi"><details><summary>Potpis i prilozi</summary>'
+                       f'<div class="tekst-priloga">{redovi}</div></details></section>')
+        tok.append((0, "prilozi", "Potpis i prilozi"))
+
     toc = "".join(f'<li class="nivo-{n}"><a href="#{e(sid)}">{e(t)}</a></li>' for n, sid, t in tok)
     objave = "".join(
         f"<li><b>{e(g['broj'])}</b> {e(g['opis'] or '')}"
@@ -604,8 +624,7 @@ def strana_akta(k: Korpus, akt_id: str) -> str:
                       "preuzeta": v.get("preuzeta", True)} for v in ist["verzije"]] if ist else [],
         # stavovi sa ranijim tekstom ili dodati od početka praćenja (tačan dan nastanka)
         "verzije": {i: [{x: v[x] for x in ("verzija", "vazi_od", "vazi_od_tacno", "vazi_do", "tekst")} for v in vs]
-                    for i, vs in k.verzije.items() if i.startswith(akt_id + "/") and k.odredbe[i]["nivo"] == "stav"
-                    and (len(vs) > 1 or vs[0]["vazi_od_tacno"])},
+                    for i, vs in k.verzije_akta.get(akt_id, {}).items()},
     }
     eli = f'<span class="eli" title="European Legislation Identifier">ELI <code>{e(a["eli"])}</code></span>' if a["eli"] else ""
     pis = f'<a href="{e(a["pis_url"] or a["izvor_url"])}" rel="noopener">Akt u PIS-u</a>'
@@ -742,7 +761,7 @@ def strana_nalazi(k: Korpus) -> str:
     bez_ocene = int(k.meta.get("ocene_llm_bez_ocene") or 0)
     ocenjeno = int(k.meta.get("ocene_llm_ocenjeno") or 0)
     datum_ocene = k.meta.get("ocene_llm_azurirano")
-    poslednja = f"Poslednja LLM ocena: {e(datum_sr(datum_ocene))}." if datum_ocene else "LLM ocena još nije rađena."
+    poslednja = f"Poslednja LLM ocena: {e(datum_sr(datum_ocene))}" if datum_ocene else "LLM ocena još nije rađena."
     if bez_ocene:
         stanje_ocene = (f'<div class="obavestenje upozorenje"><p><span class="znacka zuto">LLM ocena zaostaje</span> '
                         f'{bez_ocene} od {bez_ocene + ocenjeno} kandidata još nije ocenjeno; '
@@ -842,8 +861,7 @@ def strana_stanje(k: Korpus) -> str:
         for a in akti)
     m = k.meta
     telo = f"""<h1>Stanje baze</h1>
-<p>Baza ažurirana {e(datum_sr(m.get('azurirano')))}; najnoviji obrađeni broj „Sl. glasnika RS“ je {e(m.get('najnoviji_glasnik') or '?')}.
-Izmene objavljene posle toga nisu uključene. Izgrađeno iz commit-a <code>{e((m.get('git_commit') or '?')[:10])}</code>.
+<p>Baza ažurirana {e(datum_sr(m.get('azurirano')))}; {azurnost_glasnika(m)} Izgrađeno iz commit-a <code>{e((m.get('git_commit') or '?')[:10])}</code>.
 Isto stanje je i mašinski čitljivo: <a href="/stanje.json">stanje.json</a>.</p>
 <p>Za svaki akt: do kog broja Službenog glasnika je tekst prečišćen, kada je preuzet i veza na izvor.</p>
 <label class="polje-filtera" for="filter-akata">Pronađi akt
@@ -905,7 +923,7 @@ su citati, obrazloženje i dokaz.</li>
 </ol>
 
 <h2 id="stanje">Stanje baze</h2>
-<p>Baza ažurirana {e(datum_sr(k.meta.get('azurirano')))}; najnoviji obrađeni broj „Sl. glasnika RS“ je {e(k.meta.get('najnoviji_glasnik') or '?')}.
+<p>Baza ažurirana {e(datum_sr(k.meta.get('azurirano')))}; {azurnost_glasnika(k.meta)}
 U bazi je {len(k.akti)} {rec_akt(len(k.akti))}. Stanje za svaki akt je na strani
 <a href="/stanje/">Stanje baze</a>.</p>
 <h2 id="citiranje">Citiranje i linkovi</h2>

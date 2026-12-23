@@ -1340,6 +1340,18 @@ o završnom računu budžeta Republike Srbije za 2004. godinu
 
 <a id="cl3-st655"></a>UKUPNO:
 
+<a id="cl3-st656"></a>362.045.252.000
+
+<a id="cl3-st657"></a>45.183.443.173
+
+<a id="cl3-st658"></a>407.228.695.173
+
+<a id="cl3-st659"></a>355.910.177.025
+
+<a id="cl3-st660"></a>53.717.520.385
+
+<a id="cl3-st661"></a>409.627.697.410
+
 ### II. POSEBAN DEO
 
 ###### Član 4

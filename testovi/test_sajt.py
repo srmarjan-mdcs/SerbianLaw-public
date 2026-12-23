@@ -8,6 +8,7 @@ import subprocess
 import sys
 import unittest
 import xml.etree.ElementTree as ET
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -54,7 +55,7 @@ class TestSajt(unittest.TestCase):
     def test_jedinstveni_id_na_strani(self):
         for p, html in self.strane.items():
             ids = re.findall(r'\bid="([^"]+)"', html)
-            dupli = {i for i in ids if ids.count(i) > 1}
+            dupli = {i for i, n in Counter(ids).items() if n > 1}
             self.assertFalse(dupli, f"{p}: dupli id {sorted(dupli)[:5]}")
 
     def test_stanje_baze_na_svakoj_strani(self):
@@ -63,6 +64,22 @@ class TestSajt(unittest.TestCase):
         for p, html in self.strane.items():
             self.assertIn("Baza ažurirana:", html, p)
             self.assertIn(f"„Sl. glasnik RS“ {stanje['najnoviji_glasnik']}", html, p)
+
+    def test_pregledani_glasnik(self):
+        """Pregledani broj iz registar/pracenje je na svakoj strani i nije stariji od najnovijeg u korpusu."""
+        def kljuc(b):
+            return tuple(int(x) for x in reversed(b.split("/")))
+        izvestaji = [json.loads(p.read_text(encoding="utf-8")) for p in (ROOT / "registar" / "pracenje").glob("*.json")]
+        ocekivan = max((i["do_broja"] for i in izvestaji), key=kljuc)
+        stanje = json.loads((DIST / "stanje.json").read_text(encoding="utf-8"))
+        self.assertEqual(stanje["pracenje_glasnika"], ocekivan)
+        self.assertGreaterEqual(kljuc(ocekivan), kljuc(stanje["najnoviji_glasnik"]))
+        for p, html in self.strane.items():
+            self.assertIn(f"Službeni glasnik pregledan zaključno sa br. {ocekivan}", html, p)
+
+    def test_datum_ocene_bez_duple_tacke(self):
+        html = self.strane[DIST / "nalazi" / "index.html"]
+        self.assertRegex(html, r"Poslednja LLM ocena: \d+\. \d+\. \d{4}\. ")
 
     def test_rss(self):
         kanal = ET.parse(DIST / "novo" / "rss.xml").getroot().find("channel")
@@ -95,8 +112,10 @@ class TestSajt(unittest.TestCase):
             self.assertEqual(rec_akt(n), ocekivano, n)
 
     def test_interni_linkovi(self):
+        provereni: set[str] = set()  # isti linkovi su na hiljadama strana: svaki se proverava jednom
         for p, html in self.strane.items():
-            for href in re.findall(r'href="(/[^"#?]*)', html):
+            for href in set(re.findall(r'href="(/[^"#?]*)', html)) - provereni:
+                provereni.add(href)
                 if href.startswith("/api/"):
                     continue
                 cilj = DIST / href.lstrip("/")
@@ -108,11 +127,13 @@ class TestSajt(unittest.TestCase):
         # glavna strana nalaza i sve strane po oblastima
         strane = sorted((DIST / "nalazi").glob("**/index.html"))
         self.assertGreater(len(strane), 1, "nema strana nalaza po oblastima")
+        sidra: dict[str, set[str]] = {}
         for p in strane:
             nalazi = p.read_text(encoding="utf-8")
-            for akt, sidro in re.findall(r'href="/propisi/([^/]+)/#([^"]+)"', nalazi):
-                html = (DIST / "propisi" / akt / "index.html").read_text(encoding="utf-8")
-                self.assertIn(f'id="{sidro}"', html, f"{p.relative_to(DIST)}: nepostojeće sidro {akt}#{sidro}")
+            for akt, sidro in sorted(set(re.findall(r'href="/propisi/([^/]+)/#([^"]+)"', nalazi))):
+                if akt not in sidra:
+                    sidra[akt] = set(re.findall(r'\bid="([^"]+)"', self.strane[DIST / "propisi" / akt / "index.html"]))
+                self.assertIn(sidro, sidra[akt], f"{p.relative_to(DIST)}: nepostojeće sidro {akt}#{sidro}")
 
     def test_strana_nalaza_prikazuje_stanje_llm_ocene(self):
         nalazi = (DIST / "nalazi" / "index.html").read_text(encoding="utf-8")
@@ -140,6 +161,12 @@ class TestSajt(unittest.TestCase):
             self.assertTrue(akt["pis_url"].startswith("https://"))
             self.assertIn("eli", akt)
         self.assertTrue(p["stavovi"])
+
+    def test_prilozi_su_na_stranici(self):
+        """Tekst iza poslednjeg člana (spisak zaraznih bolesti u Zakonu o veterinarstvu) mora da se vidi."""
+        html = (DIST / "propisi" / "zakon-o-veterinarstvu" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('id="prilozi"', html)
+        self.assertIn("Leptospiroza", html)
 
 
 if __name__ == "__main__":

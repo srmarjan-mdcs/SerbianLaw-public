@@ -2017,6 +2017,18 @@ o potvrđivanju Sporazuma o priznavanju profesionalnih kvalifikacija za doktore 
 
 - 1. Za potrebe ovog sporazuma, profesionalne aktivnosti arhitekte su aktivnosti koje se redovno obavljaju sa stručnim zvanjem „arhitekta”.
 
+<a id="cl24-st357"></a>Član 3. Dokaz o formalnim kvalifikacijama arhitekata
+
+<a id="cl24-st358"></a>Strana
+
+<a id="cl24-st359"></a>Dokaz o formalnim kvalifikacijama
+
+<a id="cl24-st360"></a>Telo koje dodeljuje dokaz o kvalifikacijama
+
+<a id="cl24-st361"></a>Sertifikat koji prati dokaz o kvalifikacijama
+
+<a id="cl24-st362"></a>Referentna
+
 #### akademska
 
 ###### Član 3 – godina

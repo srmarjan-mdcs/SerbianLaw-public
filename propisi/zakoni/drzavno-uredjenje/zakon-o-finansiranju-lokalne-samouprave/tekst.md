@@ -383,8 +383,6 @@ Usklađeni najviši iznosi lokalne komunalne takse za držanje motornih drumskih
 
 <a id="cl35-st2"></a>Izuzetno od stava 1. tačka 1) podtačka (6) ovog člana, gradovima pripada 77%, odnosno gradu Beogradu pripada 66% od poreza na zarade koji se plaća prema prebivalištu zaposlenog.
 
-##### **Službeni glasnik RS, broj 83/2016
-
 ###### Član 36 – Prihodi od ustupljenih naknada
 
 <a id="cl36-st1"></a>Republika ustupa jedinici lokalne samouprave prihode od naknada ostvarenih na teritoriji jedinice lokalne samouprave, u skladu sa zakonom.
@@ -394,8 +392,6 @@ Usklađeni najviši iznosi lokalne komunalne takse za držanje motornih drumskih
 <a id="cl37-st1"></a>Godišnji iznos ukupnog nenamenskog transfera, koji predstavlja obračunsku kategoriju za raspodelu sredstava jedinicama lokalne samouprave, iznosi 1,7% ostvarenog bruto domaćeg proizvoda prema poslednjem objavljenom podatku republičkog organa nadležnog za poslove statistike.
 
 <a id="cl37-st2"></a>Za utvrđivanje visine pojedinih vrsta nenamenskih transfera, propisanih ovim zakonom, procena visine prihoda, ukupno i po strukturi, po pojedinim jedinicama lokalne samouprave, vrši se na bazi ostvarenja ovih prihoda u poslednjoj godini za koju postoje raspoloživi podaci, kao i na osnovu parametara iz fiskalne strategije.
-
-##### **Službeni glasnik, broj 93/2012
 
 ###### Član 38 – Transfer za ujednačavanje
 

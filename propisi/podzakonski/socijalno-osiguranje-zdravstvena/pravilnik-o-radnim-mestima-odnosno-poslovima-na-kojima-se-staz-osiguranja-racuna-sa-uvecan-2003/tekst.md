@@ -20,7 +20,7 @@ o radnim mestima, odnosno poslovima na kojima se staž osiguranja računa sa uve
 - 6) postupak utvrđivanja radnih mesta na kojima se staž osiguranja računa sa uvećanim trajanjem kod poslodavca, i
 - 7) metodologija za izradu stručne dokumentacije za utvrđivanje i reviziju radnih mesta na kojima se staž osiguranja računa sa uvećanim trajanjem (u daljem tekstu: Metodologija), koja je sastavni deo ovog pravilnika.
 
-#### DEO PRVI
+## DEO PRVI
 
 ###### Član 2 – Radna mesta
 
@@ -1165,7 +1165,7 @@ o radnim mestima, odnosno poslovima na kojima se staž osiguranja računa sa uve
 
 <a id="cl2-st370"></a>Stepen uvećanja: 12 meseci računa se kao 16 meseci.
 
-#### DEO DRUGI
+## DEO DRUGI
 
 ###### Član 3 – Utvrđivanje radnih mesta i stručna dokumentacija
 
@@ -1193,7 +1193,7 @@ o radnim mestima, odnosno poslovima na kojima se staž osiguranja računa sa uve
 
 <a id="cl6-st2"></a>Mišljenje iz stava 1. ovog člana fond dostavlja podnosiocu zahteva.
 
-#### DEO TREĆI
+## DEO TREĆI
 
 ###### Član 7 – Revizija radnih mesta i stepena uvećanja staža
 

@@ -1002,7 +1002,7 @@ o potvrđivanju Ugovora o zajmu (Projekat izgradnje BIO4 Kampusa u Beogradu), iz
 
 <a id="cl2-st481"></a>01/08/2044.
 
-#### Ukupno
+#### 8.125.000 – Ukupno
 
 ###### Član 3 – 243.750.000
 

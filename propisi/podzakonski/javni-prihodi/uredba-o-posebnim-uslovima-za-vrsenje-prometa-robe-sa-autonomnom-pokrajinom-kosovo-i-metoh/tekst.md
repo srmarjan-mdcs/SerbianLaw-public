@@ -8,7 +8,7 @@ o posebnim uslovima za vršenje prometa robe sa Autonomnom pokrajinom Kosovo i M
 
 "Službeni glasnik RS", broj 42 od 14. juna 2019.
 
-#### GLAVA I UVODNE ODREDBE
+### GLAVA I UVODNE ODREDBE
 
 ###### Član 1
 
@@ -36,7 +36,7 @@ o posebnim uslovima za vršenje prometa robe sa Autonomnom pokrajinom Kosovo i M
 
 <a id="cl2-st8"></a>– Carinski kontrolni punkt Mutivode.
 
-#### GLAVA II UPUĆIVANJE, DOPREMA I TRANZIT ROBE SA TERITORIJE APKM
+### GLAVA II UPUĆIVANJE, DOPREMA I TRANZIT ROBE SA TERITORIJE APKM
 
 ###### Član 3
 
@@ -54,7 +54,7 @@ o posebnim uslovima za vršenje prometa robe sa Autonomnom pokrajinom Kosovo i M
 
 <a id="cl5-st2"></a>Za robu iz stava 1. ovog člana carinskom organu podnose se carinske isprave koje se popunjavaju na način utvrđen propisom donetim na osnovu člana 144. Carinskog zakona.
 
-#### GLAVA III UPUĆIVANJE ROBE NA TERITORIJU APKM
+### GLAVA III UPUĆIVANJE ROBE NA TERITORIJU APKM
 
 ###### Član 6
 
@@ -88,7 +88,7 @@ o posebnim uslovima za vršenje prometa robe sa Autonomnom pokrajinom Kosovo i M
 
 <a id="cl10-st1"></a>Ministar finansija bliže uređuje postupak i način vođenja evidencije za robu koja se upućuje na teritoriju APKM ili se doprema sa teritorije APKM radi privremenog unošenja, odnosno privremenog iznošenja, kao i radi pasivnog, odnosno aktivnog oplemenjivanja.
 
-#### GLAVA IV PUTNIČKI PROMET
+### GLAVA IV PUTNIČKI PROMET
 
 ###### Član 11
 
@@ -108,7 +108,7 @@ o posebnim uslovima za vršenje prometa robe sa Autonomnom pokrajinom Kosovo i M
 
 <a id="cl12-st3"></a>Roba iz stava 1. ovog člana ne može se otuđiti ili drugom licu dati na upotrebu pre prijave carinskom organu i sprovedenog carinskog postupka.
 
-#### GLAVA V PRELAZNE I ZAVRŠNE ODREDBE
+### GLAVA V PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 13
 

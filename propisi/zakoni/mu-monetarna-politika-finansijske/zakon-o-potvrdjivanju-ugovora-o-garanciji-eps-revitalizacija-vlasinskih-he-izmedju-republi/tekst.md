@@ -322,6 +322,20 @@ o potvrđivanju Ugovora o garanciji EPS Revitalizacija Vlasinskih HE između Rep
 
 <a id="cl2-st148"></a>U POTVRDU NAPRED IZNETOG, ugovorne strane su, postupajući preko svojih uredno ovlašćenih predstavnika, potpisale ovaj ugovor i dostavile ga u pet (5) primeraka, gore navedenog datuma i godine.
 
+<a id="cl2-st149"></a>REPUBLIKA SRBIJA
+
+<a id="cl2-st150"></a>Potpisuje: ______________________________
+
+<a id="cl2-st151"></a>Ime: Siniša Mali
+
+<a id="cl2-st152"></a>Funkcija: Prvi potpredsednik Vlade i ministar finansija
+
+<a id="cl2-st153"></a>EVROPSKA BANKA
+
+<a id="cl2-st154"></a>ZA OBNOVU I RAZVOJ
+
+<a id="cl2-st155"></a>Potpisuje: ______________________________
+
 #### Ime: Matteo Colangeli
 
 ###### Član 3 – Funkcija: Direktor, regionalni šef za Zapadni Balkan

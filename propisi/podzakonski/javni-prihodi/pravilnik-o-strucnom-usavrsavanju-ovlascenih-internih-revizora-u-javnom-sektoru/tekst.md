@@ -284,6 +284,8 @@ o stručnom usavršavanju ovlašćenih internih revizora u javnom sektoru
 
 <a id="cl7-st108"></a>7.
 
+<a id="cl7-st109"></a>Član revizorskog odbora
+
 ##### Godišnje = 5
 
 ###### Član 8 – 5

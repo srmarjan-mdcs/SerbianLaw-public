@@ -278,6 +278,12 @@ o izgledu i upotrebi grba, zastave i himne Republike Srbije
 
 <a id="cl34-st29"></a>Novu sreću, Bože daj!
 
+<a id="cl34-st30"></a>Otadžbinu srpsku brani
+
+<a id="cl34-st31"></a>pet vekovne borbe plod
+
+<a id="cl34-st32"></a>Bože spasi, Bože brani
+
 #### moli ti se srpski rod!”
 
 ###### Član 35 – Kad se izvodi himna Republike Srbije

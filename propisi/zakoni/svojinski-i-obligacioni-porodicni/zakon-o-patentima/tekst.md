@@ -989,8 +989,6 @@ o patentima
 
 <a id="cl82-st5"></a>Nadležni organ bliže propisuje sadržinu i način opisa pronalaska, uslove za izdavanje uzorka deponovanog biološkog materijala, ponovno deponovanje biološkog materijala, kao i način dostavljanja popisa sekvenci otkrivenih u opisu pronalaska.
 
-##### **Službeni glasnik RS, broj 123/2021
-
 ###### Član 83 – Patentni zahtevi
 
 <a id="cl83-st1"></a>Patentnim zahtevima, koji moraju biti jasni, sažeti i u potpunosti podržani opisom pronalaska, određuje se predmet čija se zaštita traži.
@@ -1281,8 +1279,6 @@ o patentima
 
 <a id="cl104-st9"></a>Nadležni organ može priznati samo jedan patent ako su za isti pronalazak podnete dve ili više prijava sa istim priznatim datumom podnošenja, odnosno datumom prvenstva, od strane istih podnosilaca ili njihovih pravnih sledbenika.
 
-##### **Službeni glasnik RS, broj 123/2021
-
 ###### Član 105 – Ispitivanje po hitnom postupku
 
 <a id="cl105-st1"></a>Prijava patenta se može rešavati po hitnom postupku u slučaju sudskog spora ili pokrenutog inspekcijskog nadzora ili carinskog postupka, na zahtev suda ili nadležnog organa tržišne inspekcije ili carinskog organa.
@@ -1488,8 +1484,6 @@ o patentima
 
 <a id="cl121-st2"></a>Nadležni organ, bez odlaganja, na svojoj internet stranici objavljuje informacije o proizvodnji iz člana 114a stav 1. tač. 2) i 3) ovog zakona.
 
-#### **Službeni glasnik RS, broj 123/2021
-
 ###### Član 122 – Upis u registar
 
 <a id="cl122-st1"></a>Podaci koji se odnose na postupak za priznanje sertifikata, kao i vreme trajanja zaštite po priznatom sertifikatu upisuju se u Registar patenata nadležnog organa.
@@ -1649,8 +1643,6 @@ o patentima
 <a id="cl133-st5"></a>Podnosilac prijave ima pravo na naknadu štete od datuma objave.
 
 <a id="cl133-st6"></a>Na pitanja u vezi sa naknadom štete nanete povredom prava, koja nisu uređena ovim zakonom, primenjuju se odredbe zakona kojim se uređuju obligacioni odnosi.
-
-##### **Službeni glasnik RS, broj 123/2021
 
 ###### Član 133a – Naknada štete
 
@@ -1880,8 +1872,6 @@ o patentima
 
 <a id="cl149-st11"></a>Ako Evropski zavod za patente oglasi u celini ništavim evropski patent upisan u Registar patenata, nadležni organ po službenoj dužnosti donosi rešenje o poništaju rešenja o upisu evropskog patenta u Registar patenata.
 
-#### ***Službeni glasnik RS, broj 123/2021
-
 ###### Član 150 – Autentični tekst evropskih prijava patenata ili evropskih patenata
 
 <a id="cl150-st1"></a>Tekst evropske prijave patenta ili evropskog patenta sačinjen na jeziku postupka koji se vodi u Evropskom zavodu za patente autentičan je tekst u bilo kom postupku u Republici Srbiji.
@@ -2046,8 +2036,6 @@ o patentima
 
 <a id="cl165-st8"></a>Odredbe člana 101. st. 3. i 4. ovog zakona ne primenjuju se na postupak ispitivanja priznatog malog patenta iz stava 1. ovog člana.
 
-#### **Službeni glasnik RS, broj 123/2021
-
 ###### Član 166 – Pretvaranje prijave
 
 <a id="cl166-st1"></a>Do donošenja rešenja o priznanju prava, podnosilac prijave može podneti zahtev za pretvaranje prijave malog patenta u prijavu patenta ili dizajna i obrnuto.
@@ -2099,8 +2087,6 @@ o patentima
 <a id="cl168a-st6"></a>Na pisani zahtev, uz koji se dostavlja dokaz o uplati republičke administrativne takse, nadležni organ upisuje promenu podataka upisanih u Registar zastupnika.
 
 <a id="cl168a-st7"></a>Upis u Registar zastupnika objavljuje se u službenom glasilu.
-
-#### **Službeni glasnik RS, broj 123/2021
 
 ###### Član 168b – Produženje važenja upisa
 

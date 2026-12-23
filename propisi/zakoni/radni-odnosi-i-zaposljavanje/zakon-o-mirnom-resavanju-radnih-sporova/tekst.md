@@ -168,8 +168,6 @@ o mirnom rešavanju radnih sporova
 
 <a id="cl19-st2"></a>Ako strane u sporu ne podnesu predlog, direktor Agencije po službenoj dužnosti pokreće postupak mirenja i određuje miritelja iz Imenika.
 
-##### **Službeni glasnik RS, broj 50/2018
-
 ###### Član 20 – 3) Postupak mirenja
 
 <a id="cl20-st1"></a>Postupak mirenja u kolektivnom sporu vodi se pred Odborom za mirenje (u daljem tekstu: Odbor).

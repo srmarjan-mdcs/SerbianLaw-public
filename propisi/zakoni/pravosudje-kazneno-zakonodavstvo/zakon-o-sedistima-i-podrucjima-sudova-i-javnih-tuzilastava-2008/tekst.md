@@ -20,7 +20,7 @@ o sedištima i područjima sudova i javnih tužilaštava
 
 - 13) Prekršajni sud u Kosovskoj Mitrovici, za teritoriju Autonomne pokrajine Kosovo i Metohija, sa odeljenjima suda u Goraždevcu, Gračanici, Ranilugu i Štrpcu,
 
-#### 2. Osnovni sudovi
+#### Tač. 14) do 45) Prestale su da važe (vidi čl. 17. i 18. Zakona - 101/2013-3) – 2. Osnovni sudovi
 
 ###### Član 3
 
@@ -30,7 +30,7 @@ o sedištima i područjima sudova i javnih tužilaštava
 
 - 11) Osnovni sud u Kosovskoj Mitrovici, za teritoriju Autonomne pokrajine Kosovo i Metohija, sa sudskim jedinicama u Goraždevcu, Gračanici, Ranilugu i Štrpcu,
 
-#### 3. Viši sudovi
+#### Tač. 12) do 34) Prestale su da važe (vidi čl. 17. i 18. Zakona - 101/2013-3) – 3. Viši sudovi
 
 ###### Član 4
 
@@ -54,7 +54,7 @@ o sedištima i područjima sudova i javnih tužilaštava
 
 - 11) Osnovno javno tužilaštvo u Kosovskoj Mitrovici, za područje Osnovnog suda u Kosovskoj Mitrovici,
 
-#### 2. Viša javna tužilaštva
+#### Tač. 12) do 34) Prestale su da važe (vidi čl. 17. i 18. Zakona - 101/2013-3) – 2. Viša javna tužilaštva
 
 ###### Član 10
 

@@ -327,7 +327,7 @@ o potvrđivanju Ugovora između Republike Srbije i Federativne Republike Brazil 
 
 <a id="cl2-st94"></a>Ovaj ugovor sačinjen je u Njujorku 22. septembra 2022. godine, u dva originalna primerka, svaki na srpskom, portugalskom i engleskom jeziku, s tim da su svi tekstovi podjednako verodostojni. U slučaju razlika u tumačenju ugovora, merodavan je tekst na engleskom jeziku.
 
-#### ZA FEDERATIVNU REPUBLIKU BRAZIL
+#### ZA REPUBLIKU SRBIJU – ZA FEDERATIVNU REPUBLIKU BRAZIL
 
 ###### Član 3
 

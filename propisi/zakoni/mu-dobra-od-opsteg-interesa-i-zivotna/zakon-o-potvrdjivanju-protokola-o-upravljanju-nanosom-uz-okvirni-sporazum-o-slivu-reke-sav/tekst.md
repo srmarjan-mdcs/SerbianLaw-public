@@ -1386,6 +1386,10 @@ o potvrđivanju Protokola o upravljanju nanosom uz Okvirni sporazum o slivu reke
 
 <a id="cl2-st622"></a>1.
 
+<a id="cl2-st623"></a>3,638.4
+
+<a id="cl2-st624"></a>86.6
+
 #### RS
 
 ###### Član 3

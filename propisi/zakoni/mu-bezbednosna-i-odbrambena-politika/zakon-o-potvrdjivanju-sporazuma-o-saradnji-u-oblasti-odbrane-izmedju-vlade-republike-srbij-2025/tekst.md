@@ -147,6 +147,26 @@ o potvrđivanju Sporazuma o saradnji u oblasti odbrane između Vlade Republike S
 
 <a id="cl2-st25"></a>Potpisano u Beogradu, dana 29. februara 2024. godine, u dva istovetna primerka, na srpskom i francuskom jeziku, pri čemu su svi primerci podjednako autentični.
 
+<a id="cl2-st26"></a>ZA VLADU
+
+<a id="cl2-st27"></a>REPUBLIKE SRBIJE
+
+<a id="cl2-st28"></a>potpredsednik Vlade
+
+<a id="cl2-st29"></a>i ministar odbrane
+
+<a id="cl2-st30"></a>___________________________
+
+<a id="cl2-st31"></a>Miloš Vučević
+
+<a id="cl2-st32"></a>ZA VLADU
+
+<a id="cl2-st33"></a>CENTRALNOAFRIČKE REPUBLIKE
+
+<a id="cl2-st34"></a>ministar nacionalne odbrane
+
+<a id="cl2-st35"></a>i obnove Vojske
+
 #### ___________________________
 
 ###### Član 3 – Ramo-Klod Biro

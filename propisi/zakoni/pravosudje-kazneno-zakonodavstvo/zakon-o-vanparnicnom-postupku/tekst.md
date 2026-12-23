@@ -276,7 +276,7 @@ o vanparničnom postupku
 
 ## Drugi deo
 
-#### Glava prva
+### Posebni postupci – I. Uređenje ličnih stanja – Glava prva
 
 ###### Član 31 – Lišenje poslovne sposobnosti
 
@@ -398,7 +398,7 @@ o vanparničnom postupku
 
 <a id="cl44-st1"></a>Pravnosnažno rešenje o lišenju, kao i rešenje o vraćanju poslovne sposobnosti, sud će dostaviti matičaru radi upisa u matičnu knjigu rođenih za to lice, organu koji vodi zemljišnu ili drugu javnu knjigu o evidenciji nepokretnosti ako lice na koje se rešenje odnosi ima nepokretnost, kao i organu starateljstva.
 
-#### Glava treća
+### Glava treća
 
 ###### Član 56 – Proglašenje nestalog lica za umrlo i dokazivanje smrti
 
@@ -490,7 +490,7 @@ o vanparničnom postupku
 
 <a id="cl71-st1"></a>U postupku za dokazivanje smrti shodno će se primeniti odredbe ove glave o proglašenju nestalog lica za umrlo, s tim što oglasni rok ne može biti kraći od 15 ni duži od 30 dana.
 
-#### Glava treća a
+### Glava treća a
 
 ###### Član 71a – Utvrđivanje vremena i mesta rođenja
 
@@ -572,7 +572,7 @@ o vanparničnom postupku
 
 <a id="cl71lj-st1"></a>Ako učesnik u postupku za utvrđivanje vremena i mesta rođenja sazna za nove činjenice ili stekne mogućnost da upotrebi nove dokaze na osnovu kojih je moglo drugačije da se utvrdi vreme i mesto rođenja, ili postoje drugi uslovi za ponavljanje postupka po pravilima parničnog postupka, neće se ponavljati postupak za utvrđivanje vremena i mesta rođenja, već učesnik svoja prava može da ostvari u parničnom postupku.
 
-#### Glava četvrta
+### II. Uređenje porodičnog odnosa – Glava četvrta
 
 ###### Član 72 – Produženje roditeljskog prava
 
@@ -594,7 +594,7 @@ o vanparničnom postupku
 
 <a id="cl74-st1"></a>Odredbe ovog zakona o lišenju i vraćanju poslovne sposobnosti shodno se primenjuju na postupak za produženje roditeljskog prava, postupak koji sud sprovodi kada istekne vreme proveravanja, kao i na postupak po predlogu zakonom ovlašćenih lica i organa za donošenje rešenja o prestanku produženog roditeljskog prava, ukoliko ovim ili drugim zakonom nije drukčije određeno.
 
-#### Glava šesta
+### Glava šesta
 
 ###### Član 79 – Davanje dozvole za stupanje u brak
 
@@ -639,6 +639,8 @@ o vanparničnom postupku
 ###### Član 86
 
 <a id="cl86-st1"></a>Protiv pravnosnažnog rešenja drugostepenog suda, donesenog u ovom postupku, revizija nije dozvoljena.
+
+### III. Postupci za uređenje imovinskih odnosa – Glava sedma: Raspravljanje zaostavštine
 
 #### 1. Opšte odredbe
 
@@ -978,7 +980,7 @@ o vanparničnom postupku
 
 <a id="cl131-st1"></a>Kada je raspravljanje zaostavštine završeno pravnosnažnim rešenjem o nasleđivanju ili rešenjem o legatu, a postoje uslovi za ponavljanje postupka po pravilima parničnog postupka, neće se obnoviti postupak za raspravljanje zaostavštine, već stranke svoja prava mogu ostvariti u parničnom postupku.
 
-##### Glava osma
+### Glava osma
 
 ###### Član 132 – Određivanje naknade za eksproprisanu nepokretnost
 
@@ -1032,7 +1034,7 @@ o vanparničnom postupku
 
 <a id="cl140-st1"></a>Odredbe ovog zakona o postupku određivanja naknade za eksproprisanu nepokretnost shodno se primenjuju i u drugim slučajevima kada se ranijem sopstveniku po zakonu priznaje pravo na naknadu za nepokretnost na kojoj je izgubio pravo svojine, ili drugo stvarno pravo.
 
-##### Glava deveta
+### Glava deveta
 
 ###### Član 141 – Uređenje upravljanja i korišćenja zajedničke stvari
 
@@ -1080,7 +1082,7 @@ o vanparničnom postupku
 
 <a id="cl147-st2"></a>(2) Odnosi između sopstvenika posebnih delova zgrade uređuju se u skladu sa zakonskim propisima o pravima na posebnim delovima zgrade.
 
-##### Glava deseta
+### Glava deseta
 
 ###### Član 148 – Deoba zajedničkih stvari ili imovine
 
@@ -1122,7 +1124,7 @@ o vanparničnom postupku
 
 <a id="cl154-st2"></a>(2) Rešenjem o deobi sud će odlučiti i o načinu ostvarivanja službenosti i drugih stvarnih prava na delovima stvari, koja je fizički podeljena između zajedničara.
 
-##### Glava jedanaesta
+### Glava jedanaesta
 
 ###### Član 155 – Uređenje međa
 
@@ -1171,6 +1173,8 @@ o vanparničnom postupku
 ###### Član 163
 
 <a id="cl163-st1"></a>Protiv pravnosnažnog rešenja drugostepenog suda donesenog u ovom postupku revizija nije dozvoljena.
+
+### Glava dvanaesta: Isprave
 
 #### 1. Nadležnost za sastavljanje isprave
 
@@ -1534,7 +1538,7 @@ o vanparničnom postupku
 
 <a id="cl210-st2"></a>(2) Na osnovu pravnosnažnog rešenja o poništenju isprave predlagač može od dužnika ostvarivati sva prava koja proističu iz te isprave ili mu na osnovu nje pripadaju, a može zahtevati da mu se o njegovom trošku izda nova isprava uz predaju rešenja o poništenju.
 
-##### Glava trinaesta
+### Glava trinaesta
 
 ###### Član 211 – Sudski depozit
 

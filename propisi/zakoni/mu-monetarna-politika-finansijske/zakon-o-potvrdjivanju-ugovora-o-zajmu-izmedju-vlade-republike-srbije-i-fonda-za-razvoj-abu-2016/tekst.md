@@ -284,6 +284,18 @@ o potvrđivanju Ugovora o zajmu između Vlade Republike Srbije i Fonda za razvoj
 
 <a id="cl2-st95"></a>Cilj zajma je podrška privrednom razvoju Republike Srbije putem smanjivanja troškova finansiranja, unapređenja ekonomske situacije u zemlji i doprinosa ostvarivanju planiranog razvoja.
 
+<a id="cl2-st96"></a>Stavka
+
+<a id="cl2-st97"></a>Iznos (u UAE dirhamima)
+
+<a id="cl2-st98"></a>% finansiranja
+
+<a id="cl2-st99"></a>Budžetska podrška u cilju postizanja privrednog razvoja
+
+<a id="cl2-st100"></a>3.673.000.000,00
+
+<a id="cl2-st101"></a>100%
+
 #### Ukupno
 
 ###### Član 3 – 3.673.000.000,00

@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-nacinu-sprovodjenja-i-metodologiji-primene-poligrafskog-ispitivanja",
+  "naziv": "Pravilnik o načinu sprovođenja i metodologiji primene poligrafskog ispitivanja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar unutrašnjih poslova",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-policiji",
+      "clanovi": [
+        "57"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "4. Policija, javni red i mir i javno okupljanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-04-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a17ddc08-845b-4552-9a05-85112397a929",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a17ddc08-845b-4552-9a05-85112397a929?lawActId=422458",
+    "pis_guid": "a17ddc08-845b-4552-9a05-85112397a929",
+    "pis_id": 422458,
+    "verzija_guid": "D4A42EBD-580B-40E4-AEF8-5A28E0282220",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2017/36/1",
+    "glasnici_u_pis": [
+      "36/2017"
+    ],
+    "preuzeto": "2026-12-23",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5a65dc7b21a112d0dc3442166bf45624d24e73dc94bde2c0ca96a1dc546e6382",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

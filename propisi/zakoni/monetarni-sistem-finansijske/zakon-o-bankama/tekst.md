@@ -4,7 +4,7 @@ o bankama
 
 „Službeni glasnik RS“, br. 107 od 2. decembra 2005, 91 od 3. decembra 2010, 14 od 4. februara 2015, 19 od 6. marta 2025.
 
-#### OSNOVNE ODREDBE
+### Glava I: OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet zakona
 
@@ -453,8 +453,6 @@ o bankama
 
 <a id="cl24-st4"></a>Narodna banka Srbije daje saglasnost za podobnost kreditnih rejtinga koje dodeljuje agencija za rejting radi izračunavanja rizične aktive banke i propisuje bliže uslove i način davanja te saglasnosti.
 
-#### **Službeni glasnik RS, broj 19/2025
-
 ###### Član 25 – Raspodela dobiti
 
 <a id="cl25-st1"></a>Banka ne može raspodelu dobiti vršiti isplatom dividendi svojim akcionarima ili isplatom učešća u dobiti, odnosno drugih davanja iz dobiti banke članovima organa upravljanja i zaposlenima u banci ako:
@@ -521,8 +519,6 @@ o bankama
 - 4) procedure za redovno izveštavanje organa banke i regulatornog tela o upravljanju rizicima.
 
 <a id="cl28-st8"></a>Narodna banka Srbije može propisati bliže uslove i način identifikacije, merenja i procene rizika iz stava 1. ovog člana, kao i upravljanja tim rizicima.
-
-#### **Službeni glasnik RS, broj 19/2025
 
 ###### Član 29 – Vrste rizika
 
@@ -831,8 +827,6 @@ o bankama
 
 <a id="cl48-st2"></a>Izuzetno od odredaba stava 1. ovog člana, banka ima pravo da podatke koji predstavljaju bankarsku tajnu saopšti javnom tužiocu i sudovima, odnosno drugim organima koji vrše javnopravna ovlašćenja isključivo radi zaštite svojih prava, u skladu sa zakonom.
 
-#### **Službeni glasnik RS, broj 19/2025
-
 ###### Član 49 – Postupanje s podacima koji predstavljaju bankarsku tajnu
 
 <a id="cl49-st1"></a>Narodna banka Srbije, sudovi i drugi organi koji vrše javnopravna ovlašćenja mogu podatke do kojih su došli u skladu s članom 47. ovog zakona koristiti isključivo u svrhu za koju su pribavljeni i ne mogu ih saopštavati trećim licima niti tim licima omogućiti da saznaju i koriste ove podatke, osim u slučajevima predviđenim zakonom.
@@ -947,8 +941,6 @@ o bankama
 
 <a id="cl57-st4"></a>Narodna banka Srbije može propisati bliže uslove i način vršenja revizije iz ovog člana.
 
-#### **Službeni glasnik RS, broj 19/2025
-
 ###### Član 58 – Obaveza obaveštavanja spoljnog revizora
 
 <a id="cl58-st1"></a>Spoljni revizor dužan je da upravni i izvršni odbor banke, odnosno člana bankarske grupe, kao i Narodnu banku Srbije, obavesti, i to odmah nakon što za njih sazna, o svakoj činjenici koja predstavlja:
@@ -1032,7 +1024,7 @@ o bankama
 
 <a id="cl64-st8"></a>Odeljak 1.
 
-#### Skupština banke
+#### ORGANI BANKE – Skupština banke
 
 ###### Član 65 – Sastav
 
@@ -1067,8 +1059,6 @@ o bankama
 <a id="cl66-st5"></a>Statut banke, odnosno izmene i dopune osnivačkog akta i statuta banke ne mogu stupiti na snagu pre dostavljanja saglasnosti iz stava 4. ovog člana.
 
 <a id="cl66-st6"></a>Narodna banka Srbije može propisati bliže uslove i način davanja saglasnosti iz stava 4. ovog člana.
-
-#### **Službeni glasnik RS, broj 19/2025
 
 ###### Član 67 – Redovno zasedanje skupštine
 
@@ -1158,8 +1148,6 @@ o bankama
 
 <a id="cl72-st10"></a>Narodna banka Srbije može propisati bliže uslove i način imenovanja članova upravnog odbora banke.
 
-#### **Službeni glasnik RS, broj 19/2025
-
 ###### Član 73 – Delokrug
 
 <a id="cl73-st1"></a>Upravni odbor banke:
@@ -1221,8 +1209,6 @@ o bankama
 
 <a id="cl75-st7"></a>Na imenovanje i razrešenje članova izvršnog odbora banke shodno se primenjuju odredbe ovog zakona koje se odnose na imenovanje i razrešenje članova upravnog odbora banke.
 
-#### ***Službeni glasnik RS, broj 19/2025
-
 ###### Član 76 – Delokrug
 
 <a id="cl76-st1"></a>Izvršni odbor banke organizuje i nadzire svakodnevno poslovanje banke.
@@ -1246,8 +1232,6 @@ o bankama
 - 12) obezbeđuje da svi zaposleni budu upoznati s propisima i drugim aktima banke kojima se uređuju njihove radne obaveze;
 - 13) donosi poslovnik o svom radu;
 - 14) odlučuje o svim pitanjima koja nisu u nadležnosti skupštine i upravnog odbora banke.
-
-#### **Službeni glasnik RS, broj 19/2025
 
 ###### Član 77 – Obaveza informisanja skupštine banke o prihodima članova organa upravljanja
 
@@ -1299,8 +1283,6 @@ o bankama
 <a id="cl80-st6"></a>Kad oceni da banka posluje suprotno zakonu, drugom propisu, statutu ili drugom aktu banke ili se to može zaključiti na osnovu izveštaja o reviziji, odnosno kad utvrdi druge nepravilnosti u poslovanju banke odbor za praćenje poslovanja banke obavezno predlaže upravnom odboru banke da otkloni uočene nepravilnosti, kao i da zakaže vanredno zasedanje skupštine banke u slučaju da ustanovljene nepravilnosti mogu imati teže posledice na poslovanje banke.
 
 <a id="cl80-st7"></a>Članovi odbora za praćenje poslovanja banke sastaju se najmanje jednom mesečno, a najmanje jednom u tri meseca sastaju se u prostorijama sedišta banke ili drugih organizacionih delova banke na teritoriji Republike Srbije.
-
-#### ***Službeni glasnik RS, broj 19/2025
 
 ###### Član 81 – Kreditni odbor i odbor za upravljanje aktivom i pasivom
 
@@ -1564,8 +1546,6 @@ o bankama
 - 11) ako bi deo sredstava za kupovinu akcija banke, odnosno bankarskog holdinga obezbedilo lice koje nema dobru poslovnu reputaciju;
 - 12) ako postoje indicije da su aktivnosti koje su povezane sa sticanjem učešća izvršene radi pranja novca ili finansiranja terorizma, u skladu sa zakonom kojim se uređuje sprečavanje pranja novca i finansiranja terorizma.
 
-#### **Službeni glasnik RS, broj 19/2025
-
 ###### Član 97 – Obaveštavanje Narodne banke Srbije o sticanju vlasništva
 
 <a id="cl97-st1"></a>Podnosilac zahteva za davanje saglasnosti iz člana 94. stav 1. ovog zakona dužan je da obavesti Narodnu banku Srbije o sticanju vlasništva za koje je data ova saglasnost u roku od 15 dana od dana tog sticanja.
@@ -1778,8 +1758,6 @@ o bankama
 
 <a id="cl109-st1"></a>Izuzetno od odredaba člana 102. ovog zakona, ako Narodna banka Srbije u toku vršenja neposredne kontrole ili na osnovu izveštaja, druge dokumentacije, podataka i informacija pribavljenih posrednom kontrolom oceni da je banka učinila teže nepravilnosti, odnosno da se njeno finansijsko stanje znatno pogoršalo ili da postoji mogućnost znatnog pogoršanja finansijskog stanja ili likvidnosti banke, odnosno da su ugroženi interesi deponenata ili drugih klijenata banke ili da postoji mogućnost ugrožavanja tih interesa, rešenjem o privremenoj meri naložiće banci da preduzme jednu ili više aktivnosti iz člana 112. stav 2. i člana 113. ovog zakona.
 
-#### ***Službeni glasnik RS, broj 19/2025
-
 ###### Član 109a – Ometanje i onemogućavanje postupka kontrole
 
 <a id="cl109a-st1"></a>Banka ometa kontrolu ako činjenjem ili nečinjenjem otežava sprovođenje postupka kontrole u vidu nepostupanja po zahtevima iz člana 104. stav 5. tač. 2) i 3) ovog zakona, neažurnosti u pismenoj komunikaciji sa ovlašćenim licima, kao i u drugim slučajevima koje Narodna banka Srbije može propisati.
@@ -1808,8 +1786,6 @@ o bankama
 <a id="cl110-st2"></a>O preduzimanju mere iz stava 1. ovog člana Narodna banka Srbije donosi rešenje.
 
 <a id="cl110-st3"></a>Kad utvrdi da li je banka blagovremeno postupila u skladu s merama iz stava 1. tač. 1) i 2) ovog člana (i u kojoj meri), Narodna banka Srbije će ili obustaviti postupak kontrole banke ili banci izreći novu meru iz tog stava, odnosno neku od mera iz čl. 113. do 115. ovog zakona, u skladu s kriterijumima iz člana 116. ovog zakona.
-
-#### **Službeni glasnik RS, broj 19/2025
 
 ###### Član 111 – Pismena opomena
 
@@ -2004,7 +1980,7 @@ o bankama
 
 <a id="cl118-st5"></a>Objavljivanje podatka u skladu sa ovim članom ne smatra se povredom obaveze čuvanja tajnosti podataka.
 
-#### Proces supervizorske procene poslovanja banke
+#### Odeljak 3a: Proces supervizorske procene poslovanja banke
 
 ###### Član 119 – Supervizorska procena
 
@@ -2245,7 +2221,7 @@ o bankama
 - 8) primenjuju se mere zaštite akcionara i poverilaca banke, kao i trećih lica, u skladu sa ovim zakonom;
 - 9) ako se restrukturiranje sprovodi nad članom bankarske grupe, umanjuju se negativne posledice restrukturiranja po druge članove bankarske grupe i stabilnost finansijskog sistema.
 
-#### Planiranje restrukturiranja
+#### Odeljak 2: Planiranje restrukturiranja
 
 ###### Član 128v – Plan restrukturiranja banke
 
@@ -2285,8 +2261,6 @@ o bankama
 <a id="cl128v-st9"></a>Banka je dužna da Narodnoj banci Srbije, na njen zahtev, pruži svu potrebnu pomoć, kao i informacije i podatke koji su joj potrebni u postupku izrade, ažuriranja i sprovođenja plana restrukturiranja.
 
 <a id="cl128v-st10"></a>Narodna banka Srbije bliže propisuje sadržaj informacija i podataka iz stava 9. ovog člana, kao i način i rokove za njihovo dostavljanje.
-
-#### **Službeni glasnik RS, broj 19/2025
 
 ###### Član 128g – Plan restrukturiranja bankarske grupe
 
@@ -2495,8 +2469,6 @@ o bankama
 
 <a id="cl128i-st8"></a>Pravni poslovi koje je banka zaključila do dana donošenja rešenja iz stava 1. ovog člana ostaju na snazi, a primena instrumenata i mera restrukturiranja, kao ni bilo koja druga okolnost koja je u neposrednoj vezi s tim instrumentima i merama ne može sama po sebi biti razlog za drugu ugovornu stranu da raskine ili aneksira zaključene ugovore, niti da zahteva prebijanje ili aktiviranje sredstava obezbeđenja po tim ugovorima, pod uslovom da se obaveze iz tih poslova nesmetano izvršavaju.
 
-#### **Službeni glasnik RS, broj 19/2025
-
 ###### Član 128j – Ovlašćenja Narodne banke Srbije u postupku restrukturiranja
 
 <a id="cl128j-st1"></a>Narodna banka Srbije u postupku restrukturiranja preduzima sve mere za koje utvrdi da su neophodne da bi obezbedila primenu instrumenata restrukturiranja.
@@ -2548,7 +2520,7 @@ o bankama
 
 <a id="cl128k-st15"></a>Uvođenje posebne uprave, imenovanje i razrešenje posebnog upravnika i prestanak posebne uprave u banci upisuju se u registar privrednih subjekata danom donošenja rešenja iz stava 1. ovog člana, koje Narodna banka Srbije dostavlja Agenciji za privredne registre istog dana kada ga je donela.
 
-#### Instrumenti restrukturiranja
+#### Odeljak 5: Instrumenti restrukturiranja
 
 ###### Član 128l – Vrste i osnovna obeležja instrumenata restrukturiranja
 
@@ -2887,8 +2859,6 @@ o bankama
 
 <a id="cl128ć-st8"></a>Narodna banka Srbije može propisati metodologiju za vršenje procene iz ovog člana.
 
-#### **Službeni glasnik RS, broj 19/2025
-
 ###### Član 128u – Zaštita druge ugovorne strane u finansijskom ugovoru
 
 <a id="cl128u-st1"></a>Ne može se u postupku restrukturiranja na sticaoca preneti samo deo prava i obaveza za koje je, ugovorom o finansijskom obezbeđenju s prenosom prava svojine, ugovorom o poravnanju ili ugovorom o prebijanju (netiranju) koji je zaključila banka, utvrđeno da mogu biti predmet poravnanja ili prebijanja, niti se može korišćenjem sporednih prava po osnovu tih ugovora zahtevati izmena, odnosno prestanak važenja ugovornih odredaba kojima se uređuju ova prava i obaveze zbog pokretanja postupka restrukturiranja ili izvršenog prenosa u tom postupku.
@@ -3023,7 +2993,7 @@ o bankama
 
 <a id="cl128dž-st4"></a>Narodna banka Srbije može bliže urediti korišćenje sredstava Fonda.
 
-#### PRESTANAK RADA BANKE
+### Glava VI: PRESTANAK RADA BANKE
 
 ###### Član 129 – Osnov prestanka važenja dozvole za rad
 
@@ -3148,7 +3118,7 @@ o bankama
 
 ###### Član 134
 
-#### KAZNENE ODREDBE
+### Glava VII: KAZNENE ODREDBE
 
 ###### Član 135 – Krivična dela
 
@@ -3197,8 +3167,6 @@ o bankama
 - 6) najmanje jednom godišnje, ili na njen zahtev, Narodnu banku Srbije ne obavesti o identitetu svih lica koja imaju učešće u banci, odnosno o povećanju ili smanjenju učešća u toj banci, i to u roku od pet radnih dana od dana saznanja za to povećanje ili smanjenje, odnosno ne obavesti je o promeni statusa lica povezanog s tom bankom, i to u roku od pet radnih danaa od dana saznanja za tu promenu (član 101. st. 4, 5. i 6).
 
 <a id="cl138-st2"></a>Za radnje iz stava 1. ovog člana kazniće se i odgovorno lice u pravnom licu novčanom kaznom od 20.000 do 50.000 dinara.
-
-#### **Službeni glasnik RS, broj 19/2025
 
 ###### Član 139 – Prekršaji drugih lica
 
@@ -3272,7 +3240,7 @@ o bankama
 - 8) na zahtev Narodne banke Srbije ne dostavi informacije i relevantnu dokumentaciju koji se odnose na ispunjenost uslova za davanje te saglasnosti (član 101. stav 1);
 - 9) Narodnoj banci Srbije u propisanim rokovima na dostavi informacije, dokumentaciju i podatke u skladu s članom 101. stav 2. ovog zakona (član 101. stav 2).
 
-#### PRELAZNE I ZAVRŠNE ODREDBE
+### Glava VIII: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 142 – Banke i druge finansijske organizacije
 

@@ -85,6 +85,14 @@ o potvrđivanju Memoranduma o razumevanju između Ministarstva spoljnih poslova 
 
 <a id="cl2-st16"></a>Potpisano u Rimu, 1. aprila 2021. godine, u dva originalna primerka, svaki na srpskom i italijanskom jeziku, pri čemu su oba teksta podjednako verodostojna.
 
+<a id="cl2-st17"></a>ZA MINISTARSTVO SPOLJNIH POSLOVA REPUBLIKE SRBIJE
+
+<a id="cl2-st18"></a>___________________________
+
+<a id="cl2-st19"></a>ZA MINISTARSTVO SPOLJNIH
+
+<a id="cl2-st20"></a>POSLOVA I MEĐUNARODNE
+
 #### SARADNJE REPUBLIKE ITALIJE
 
 ###### Član 3 – __________________________

@@ -129,7 +129,7 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Kazah
 
 <a id="cl2-st33"></a>U slučaju razlika u tumačenju odredbi ovog sporazuma, Strane se upućuju na tekst na engleskom jeziku.
 
-#### Za Vladu
+#### Za Vladu – Republike Srbije – Za Vladu
 
 ###### Član 3 – Republike Kazahstan
 

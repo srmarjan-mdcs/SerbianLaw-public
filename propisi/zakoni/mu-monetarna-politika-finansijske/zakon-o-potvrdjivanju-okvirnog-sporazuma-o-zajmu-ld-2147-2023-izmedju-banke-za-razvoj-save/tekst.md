@@ -3191,3 +3191,7 @@ o potvrđivanju Okvirnog sporazuma o zajmu LD 2147 (2023) između Banke za razvo
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.
 
 <a id="cl3-st2"></a>––––––––––––
+
+## Potpis i prilozi (posle člana 3)
+
+5 Ili broj članova osoblja proporcionalan obimu projekta i povezanim rizicima

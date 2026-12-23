@@ -78,6 +78,8 @@ o određivanju carinskih organa za carinjenje određenih vrsta robe ili sprovođ
 
 <a id="cl2-st27"></a>– Carinska ispostava Aerodrom Beograd;
 
+<a id="cl2-st28"></a>– Carinarnica Niš
+
 #### – Carinska ispostava Aerodrom Konstantin Veliki
 
 ###### Član 3 – Postupak stavljanja u slobodan promet i postupak carinskog skladištenja robe iz člana 2. stav 1. ovog pravilnika

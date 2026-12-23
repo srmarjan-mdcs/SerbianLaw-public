@@ -534,6 +534,60 @@ o budžetu Republike Srbije za 2021. godinu
 
 <a id="cl1-st257"></a>Primanja od emitovanja hartija od vrednosti na međunarodnom finansijskom tržištu (Evroobveznice - državne hartije od vrednosti emitovane na međunarodnom finansijskom tržištu u domaćoj i stranoj valuti - priliv po prodajnoj ceni)
 
+<a id="cl1-st258"></a>9121
+
+<a id="cl1-st259"></a>325.000.000.000
+
+<a id="cl1-st260"></a>Primanja od domaćeg i inostranog zaduživanja (primljeni krediti od domaćih i inostranih finansijskih komercijalnih i multilateralnih institucija i inostranih vlada)
+
+<a id="cl1-st261"></a>9112-9119
+
+<a id="cl1-st262"></a>9122-9129
+
+<a id="cl1-st263"></a>165.000.000.000
+
+<a id="cl1-st264"></a>Primanja od prodaje domaće finansijske imovine
+
+<a id="cl1-st265"></a>92
+
+<a id="cl1-st266"></a>7.900.000.000
+
+<a id="cl1-st267"></a>Izdaci za otplatu glavnice i nabavku finansijske imovine
+
+<a id="cl1-st268"></a>6
+
+<a id="cl1-st269"></a>401.000.000.000
+
+<a id="cl1-st270"></a>Izdaci za otplatu kredita
+
+<a id="cl1-st271"></a>61
+
+<a id="cl1-st272"></a>394.000.000.000
+
+<a id="cl1-st273"></a>Otplata glavnice domaćim kreditorima
+
+<a id="cl1-st274"></a>611
+
+<a id="cl1-st275"></a>200.000.000.000
+
+<a id="cl1-st276"></a>Otplata glavnice stranim kreditorima
+
+<a id="cl1-st277"></a>612
+
+<a id="cl1-st278"></a>190.000.000.000
+
+<a id="cl1-st279"></a>Otplata glavnice po garancijama
+
+<a id="cl1-st280"></a>613
+
+<a id="cl1-st281"></a>4.000.000.000
+
+<a id="cl1-st282"></a>Izdaci za nabavku finansijske imovine
+
+<a id="cl1-st283"></a>62
+
+<a id="cl1-st284"></a>7.000.000.000
+
 #### Promena stanja na računu (pozitivna - povećanje gotovinskih sredstava negativna - smanjenje gotovinskih sredstava)
 
 ###### Član 2 – 2.400.000.000
@@ -549,6 +603,8 @@ o budžetu Republike Srbije za 2021. godinu
 <a id="cl2-st5"></a>Ukoliko na kraju 2021. godine bude postojala pozajmica sa konsolidovanog računa trezora, u zavisnosti od uslova na finansijskom tržištu, može se preneti u narednu godinu.
 
 <a id="cl2-st6"></a>Ukoliko se u toku godine obezbede primanja od privatizacije ili povoljnijih dugoročnih koncesionalnih zajmova, proporcionalno će se smanjivati drugi kreditni izvori i emisije državnih hartija od vrednosti na domaćem i međunarodnom finansijskom tržištu iz stava 1. ovog člana.
+
+<a id="cl2-st7"></a>Član 3.1
 
 #### A. U 2021. godini mogu se izdati garancije Republike Srbije do iznosa od 133.584.150.000 dinara (EUR 1.123.500.000), i to:1
 

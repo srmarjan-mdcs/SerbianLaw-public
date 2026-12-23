@@ -456,6 +456,10 @@ o zaduživanju Republike Srbije kod Banca Intesa AD Beograd za potrebe finansira
 
 <a id="cl2-st221"></a>Napomena: Podaci važe na datum izrade pregleda bitnih elemenata otplate kredita.
 
+<a id="cl2-st222"></a>________________________________________
+
+<a id="cl2-st223"></a>(potpis ovlašćenog lica Korisnika kredita)
+
 #### ____________________________
 
 ###### Član 3 – (potpis ovlašćenog lica Banke)

@@ -12,6 +12,30 @@ o završnom računu budžeta Republike Srbije za 2007. godinu
 
 <a id="cl1-st2"></a>Budžetski suficit ostvaren u 2007. godini iznosi 13.235.794.909 dinara.
 
+<a id="cl1-st3"></a>PRIMANJA I IZDACI BUDŽETA REPUBLIKE SRBIJE
+
+<a id="cl1-st4"></a>iznos u dinarima
+
+<a id="cl1-st5"></a>Opis
+
+<a id="cl1-st6"></a>Plan
+
+<a id="cl1-st7"></a>Ostvarenje / izvršenje
+
+<a id="cl1-st8"></a>Primanja budžeta
+
+<a id="cl1-st9"></a>581.841.505.769
+
+<a id="cl1-st10"></a>580.417.392.673
+
+<a id="cl1-st11"></a>Izdaci budžeta
+
+<a id="cl1-st12"></a>595.517.786.100
+
+<a id="cl1-st13"></a>567.181.597.764
+
+<a id="cl1-st14"></a>Budžetski suficit/deficit
+
 #### -13.676.280.331
 
 ###### Član 2 – 13.235.794.909

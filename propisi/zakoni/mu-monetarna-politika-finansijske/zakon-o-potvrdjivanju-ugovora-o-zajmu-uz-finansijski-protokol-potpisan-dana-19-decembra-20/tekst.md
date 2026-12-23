@@ -1052,6 +1052,12 @@ o potvrđivanju Ugovora o zajmu uz Finansijski protokol potpisan dana 19. decemb
 
 <a id="cl2-st493"></a>Sačinjeno u Beogradu, dana 27. marta 2026. godine–
 
+<a id="cl2-st494"></a>(u šest originalnih primeraka, tri na francuskom i tri na srpskom jeziku)
+
+<a id="cl2-st495"></a>REPUBLIKA SRBIJA KOJU PREDSTAVLJA VLADA REPUBLIKE SRBIJE POSTUPAJUĆI PREKO MINISTARSTVA FINANSIJA
+
+<a id="cl2-st496"></a>Siniša Mali
+
 #### BPIFRANCE ASSURANCE EXPORT KOJI POSTUPA U IME, ZA RAČUN I POD KONTROLOM VLADE REPUBLIKE FRANCUSKE
 
 ###### Član 3 – Florens Ferari

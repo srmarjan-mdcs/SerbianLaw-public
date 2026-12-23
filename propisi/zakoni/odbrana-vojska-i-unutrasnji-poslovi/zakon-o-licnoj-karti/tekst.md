@@ -81,8 +81,6 @@ o ličnoj karti
 
 <a id="cl8-st6"></a>Obrazac lične karte sadrži i zaštitne elemente koje propisuje ministar.
 
-#### **Službeni glasnik RS, broj 53/2021
-
 ###### Član 9 – Štampanje obrasca. Upisivanje podataka
 
 <a id="cl9-st1"></a>Obrazac lične karte štampa se na srpskom jeziku, ćiriličkim pismom, i na engleskom jeziku.
@@ -120,8 +118,6 @@ o ličnoj karti
 <a id="cl10-st8"></a>Lice iz stava 7. ovog člana, koje prema nacionalnoj pripadnosti, veroispovesti ili narodnim običajima nosi kapu ili maramu kao sastavni deo nošnje, odnosno odeće, može biti fotografisano sa kapom ili maramom, u skladu sa propisom o načinu uzimanja biometrijskih podataka.
 
 <a id="cl10-st9"></a>Biometrijski podaci iz stava 7. ovog člana uzimaju se na način koji propiše ministar.
-
-#### **Službeni glasnik RS, broj 53/2021
 
 ###### Član 11 – Rok za podnošenje zahteva
 
@@ -192,8 +188,6 @@ o ličnoj karti
 <a id="cl19a-st1"></a>Izuzetno od člana 1. stav 3. ovog zakona, lična karta ne može da služi kao putna isprava i da se njenom upotrebom zamenjuje korišćenje putne isprave i prelazi državna granica ako su ispunjeni uslovi za oduzimanje putne isprave – utvrđeni zakonom kojim se uređuju putne isprave za putovanje državljana Republike Srbije u inostranstvo.
 
 <a id="cl19a-st2"></a>Ako su ispunjeni uslovi iz stava 1. ovog člana nadležni organ donosi rešenje o zabrani korišćenja lične karte kao putne isprave, koje važi sve dok su ispunjeni uslovi za oduzimanje putne isprave i koje dostavlja imaocu i organu koji je podneo zahtev.
-
-#### **Službeni glasnik RS, broj 53/2021
 
 ###### Član 20 – Prestanak važenja lične karte
 

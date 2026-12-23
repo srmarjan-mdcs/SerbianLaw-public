@@ -4,7 +4,7 @@ o zaštiti korisnika finansijskih usluga
 
 "Službeni glasnik RS", broj 19 od 6. marta 2025.
 
-#### OSNOVNE ODREDBE
+### Glava I: OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet
 
@@ -298,7 +298,7 @@ o zaštiti korisnika finansijskih usluga
 
 <a id="cl16-st6"></a>Davalac usluga u obavezi je da korisnicima na jasan i precizan način pruža osnovne informacije o postupku zaključivanja ugovora o finansijskim uslugama, a posebnu pažnju mora posvetiti korisnicima koji prvi put zaključuju ove ugovore, naročito ako to čine na daljinu.
 
-#### INFORMISANJE KORISNIKA U PREDUGOVORNOJ FAZI I PROCENA KREDITNE SPOSOBNOSTI
+### Glava II: INFORMISANJE KORISNIKA U PREDUGOVORNOJ FAZI I PROCENA KREDITNE SPOSOBNOSTI
 
 ###### Član 17 – Osnovna pravila oglašavanja
 
@@ -525,7 +525,7 @@ o zaštiti korisnika finansijskih usluga
 
 <a id="cl26-st2"></a>Davalac usluga dužan je da korisnika obavesti o njegovim pravima iz stava 1. ovog člana u obaveštenju iz člana 25. stav 4. ovog zakona, s tim da je na davaocu usluga teret dokazivanja da je korisniku pružio to obaveštenje.
 
-#### SADRŽAJ UGOVORA O FINANSIJSKIM USLUGAMA
+### Glava III: SADRŽAJ UGOVORA O FINANSIJSKIM USLUGAMA
 
 ###### Član 27 – Ugovor o kreditu
 
@@ -694,7 +694,7 @@ o zaštiti korisnika finansijskih usluga
 
 <a id="cl34-st2"></a>Odredbe čl. 5. do 9, čl. 14. do 16, čl. 35. i 36. i čl. 59. do 66. ovog zakona shodno se primenjuju na ugovore iz stava 1. ovog člana.
 
-#### IZMENE UGOVORA I PROMENLJIVA KAMATNA STOPA
+### Glava IV: IZMENE UGOVORA I PROMENLJIVA KAMATNA STOPA
 
 ###### Član 35 – Postupak izmene elemenata ugovora
 
@@ -762,7 +762,7 @@ o zaštiti korisnika finansijskih usluga
 
 <a id="cl40-st2"></a>Narodna banka Srbije može bliže urediti način obračuna i objavljivanja referentne stope iz stava 1. ovog člana.
 
-#### POSEBNA PRAVA KORISNIKA
+### Glava V: POSEBNA PRAVA KORISNIKA
 
 ###### Član 41 – Prava u vezi sa ugovorom o revolving kreditu
 
@@ -946,7 +946,7 @@ o zaštiti korisnika finansijskih usluga
 
 <a id="cl50-st5"></a>Odredbe ovog člana shodno se primenjuju na potraživanja iz ugovora o lizingu.
 
-#### POVEZANI UGOVORI O KREDITU I PRAKSA OBJEDINJAVANJA/VEZIVANJA USLUGA
+### Glava VI: POVEZANI UGOVORI O KREDITU I PRAKSA OBJEDINJAVANJA/VEZIVANJA USLUGA
 
 ###### Član 51 – Povezani ugovori o kreditu
 
@@ -992,7 +992,7 @@ o zaštiti korisnika finansijskih usluga
 
 <a id="cl54-st2"></a>Narodna banka Srbije može urediti postupak iz stava 1. ovog člana.
 
-#### USLUGE KOJE SE ODNOSE NA SAVETOVANJE KORISNIKA
+### Glava VII: USLUGE KOJE SE ODNOSE NA SAVETOVANJE KORISNIKA
 
 ###### Član 55 – Uslovi za pružanje savetodavnih usluga
 
@@ -1027,7 +1027,7 @@ o zaštiti korisnika finansijskih usluga
 
 <a id="cl56-st3"></a>Narodna banka Srbije može bliže urediti način pružanja savetodavnih usluga, kao i uslove za pružanje tih usluga.
 
-#### UGOVORI NA DALJINU
+### Glava VIII: UGOVORI NA DALJINU
 
 ###### Član 57
 
@@ -1041,7 +1041,7 @@ o zaštiti korisnika finansijskih usluga
 
 <a id="cl57-st5"></a>Narodna banka Srbije može bliže propisati pojedina prava korisnika finansijskih usluga kod ugovaranja finansijskih usluga na daljinu, kao i uslove i način ostvarivanja i zaštite tih prava.
 
-#### NEPOŠTENA POSLOVNA PRAKSA I NEPRAVIČNE UGOVORNE ODREDBE
+### Glava IX: NEPOŠTENA POSLOVNA PRAKSA I NEPRAVIČNE UGOVORNE ODREDBE
 
 ###### Član 58
 
@@ -1077,7 +1077,7 @@ o zaštiti korisnika finansijskih usluga
 
 <a id="cl58-st16"></a>U slučaju iz stava 15. ovog člana, Narodna banka Srbije davaocu usluga može izreći novčanu kaznu u skladu sa zakonom kojim se uređuje poslovanje tog davaoca usluga.
 
-#### OSTVARIVANJE ZAŠTITE PRAVA I INTERESA KORISNIKA
+### Glava X: OSTVARIVANJE ZAŠTITE PRAVA I INTERESA KORISNIKA
 
 ###### Član 59 – Pravo na prigovor davaocu usluga
 
@@ -1240,7 +1240,7 @@ o zaštiti korisnika finansijskih usluga
 
 <a id="cl67-st5"></a>Odredbe člana 72. st. 2. i 4. ovog zakona odnose se i na davaoca usluga i izdavaoca elektronskog novca iz države članice ili treće države koji, u skladu sa zakonom kojim se uređuju platne usluge, u Republici Srbiji pružaju platne usluge, odnosno usluge izdavanja elektronskog novca preko ogranka ili zastupnika.
 
-#### FINANSIJSKE POGODBE KOJE NUDI TRGOVAC
+### Glava XI: FINANSIJSKE POGODBE KOJE NUDI TRGOVAC
 
 ###### Član 68 – Shodna primena
 
@@ -1266,7 +1266,7 @@ o zaštiti korisnika finansijskih usluga
 
 <a id="cl70-st6"></a>Ministar nadležan za poslove zaštite potrošača bliže propisuje oblik i sadržinu obrasca ponude finansijske pogodbe.
 
-#### NADZOR
+### Glava XII: NADZOR
 
 ###### Član 71
 
@@ -1274,7 +1274,7 @@ o zaštiti korisnika finansijskih usluga
 
 <a id="cl71-st2"></a>Ministarstvo nadležno za zaštitu potrošača vrši nadzor nad primenom ovog zakona na davaoce finansijskih pogodbi, u skladu sa zakonom kojim se uređuje zaštita potrošača.
 
-#### KAZNENE ODREDBE
+### Glava XIII: KAZNENE ODREDBE
 
 ###### Član 72 – Novčane kazne Narodne banke Srbije
 
@@ -1317,7 +1317,7 @@ o zaštiti korisnika finansijskih usluga
 
 <a id="cl73-st3"></a>Za radnje iz stava 1. ovog člana kazniće se i trgovac koji je preduzetnik novčanom kaznom od 30.000 do 500.000 dinara.
 
-#### PRELAZNE I ZAVRŠNE ODREDBE
+### Glava XIV: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 74
 

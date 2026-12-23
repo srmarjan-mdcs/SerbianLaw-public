@@ -47,8 +47,6 @@ o Agenciji za licenciranje stečajnih upravnika
 
 <a id="cl3-st4"></a>Poslove stečajnog upravnika Agencija obavlja u stečajnim postupcima koji se sprovode nad pravnim licima koja su sa većinskim javnim ili društvenim kapitalom, kao i u postupcima kada se tokom postupka stečaja promeni vlasnička struktura stečajnog dužnika tako da stečajni dužnik postane pravno lice sa većinskim javnim kapitalom, u skladu sa zakonom kojim se uređuje stečaj.
 
-#### **Službeni glasnik RS, broj 89/2015
-
 ###### Član 3a – Vršenje stručnog nadzora
 
 <a id="cl3a-st1"></a>U vršenju stručnog nadzora Agencija proverava da li stečajni upravnik obavlja poslove u skladu sa propisima kojima se uređuje stečaj.

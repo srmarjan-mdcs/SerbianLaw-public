@@ -216,6 +216,8 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Demokratske Nar
 
 <a id="cl2-st95"></a>general-major Muhamed TIREŠ, s.r.
 
+<a id="cl2-st96"></a>državni sekretar
+
 #### u Ministarstvu odbrane
 
 ###### Član 3 – glavni direktor Vojnobezbednosne službe

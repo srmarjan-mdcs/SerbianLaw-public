@@ -88,6 +88,10 @@ o potvrđivanju Izmene Sporazuma o poljoprivrednim proizvodima između Republike
 
 <a id="cl2-st25"></a>Potpisano u Ženevi, dana 13. septembra 2021. godine, u dva originalna primerka na engleskom jeziku.
 
+<a id="cl2-st26"></a>___________________________
+
+<a id="cl2-st27"></a>___________________________
+
 #### za Republiku Srbiju
 
 ###### Član 3 – za Kraljevinu Norvešku

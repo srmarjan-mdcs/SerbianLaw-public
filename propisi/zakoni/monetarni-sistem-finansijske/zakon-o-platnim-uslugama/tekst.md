@@ -4,7 +4,7 @@ o platnim uslugama
 
 "Službeni glasnik RS", br. 139 od 18. decembra 2014, 44 od 8. juna 2018, 64 od 31. jula 2024.
 
-#### UVODNE ODREDBE
+## Deo prvi: UVODNE ODREDBE
 
 ###### Član 1 – Predmet zakona
 
@@ -81,8 +81,6 @@ o platnim uslugama
 - 53) platni brend ima značenje utvrđeno zakonom kojim se uređuju međubankarske naknade i posebna pravila poslovanja kod platnih transakcija na osnovu platnih kartica.
 
 <a id="cl2-st2"></a>Odredbe ovog zakona koje se odnose na korisnike platnih usluga koji su pravna lica primenjuju se i na ogranke stranih pravnih lica koji su upisani u registar kod nadležnog organa u Republici Srbiji.
-
-#### **Službeni glasnik RS, broj 64/2024
 
 ###### Član 3 – Isključenja iz oblasti primene
 
@@ -196,7 +194,9 @@ o platnim uslugama
 
 <a id="cl7-st9"></a>Narodna banka Srbije može propisati obavezu lica iz stava 1. ovog člana da obezbede prijem akata i pismena iz stava 8. tog člana u obliku elektronskih dokumenata, kao i uslove pod kojima i trenutak od koga će se smatrati da je izvršeno dostavljanje tih akata i pismena u smislu zakona kojim se uređuje opšti upravni postupak.
 
-#### OPŠTI USLOVI PRUŽANJA PLATNIH USLUGA
+## Deo drugi: USLOVI I NAČIN PRUŽANJA PLATNIH USLUGA
+
+### Glava I: OPŠTI USLOVI PRUŽANJA PLATNIH USLUGA
 
 ###### Član 8 – Platne transakcije koje su predmet pružanja platnih usluga
 
@@ -275,6 +275,8 @@ o platnim uslugama
 <a id="cl13-st7"></a>Pružalac platnih usluga dužan je da obezbedi da lica koja je angažovao na poslovima pružanja informacija korisnicima platnih usluga poseduju odgovarajuće kvalifikacije, znanje i iskustvo, profesionalne i lične kvalitete, da postupaju u skladu s dobrim poslovnim običajima i poslovnom etikom, kao i da poštuju ličnost i integritet korisnika platnih usluga.
 
 <a id="cl13-st8"></a>Narodna banka Srbije može propisati bliže uslove oglašavanja platnih usluga, a može bliže urediti i uslove i zahteve u pogledu kvalifikacija i znanja zaposlenih iz st. 6. i 7. ovog člana, kao i način sprovođenja njihove obuke.
+
+### Glava II: UGOVOR O PLATNIM USLUGAMA I INFORMISANJE KORISNIKA PLATNIH USLUGA
 
 #### 1. Predmet i vrste ugovora o platnim uslugama
 
@@ -574,6 +576,8 @@ o platnim uslugama
 
 <a id="cl32-st1"></a>Odredbe ovog zakona ne isključuju obavezu pružaoca platnih usluga da pre zaključenja ugovora o platnim uslugama, pored informacija utvrđenih u ovom zakonu, korisniku platnih usluga pruži i sve druge informacije koje je dužan da mu pruža kao korisniku usluga u skladu sa odredbama posebnih propisa.
 
+### Glava III: IZVRŠAVANJE PLATNIH TRANSAKCIJA
+
 #### 1. Uslovi i način izvršenja platne transakcije
 
 ###### Član 33 – Saglasnost platioca za izvršenje platne transakcije
@@ -696,8 +700,6 @@ o platnim uslugama
 <a id="cl44-st4"></a>Ako korisnik platnih usluga koji nije pravno lice zahteva isplatu gotovog novca s platnog računa, pružalac platnih usluga dužan je da mu taj novac isplati odmah, bez naknade, s tim da ako je reč o isplati gotovog novca u iznosu većem od 600.000 dinara ili efektivnog stranog novca u iznosu čija je dinarska protivvrednost po zvaničnom srednjem kursu veća od 600.000 dinara – pružalac platnih usluga mu ta sredstva može isplatiti najkasnije narednog poslovnog dana.
 
 <a id="cl44-st5"></a>Ako su sredstva na računu pružaoca platnih usluga primaoca plaćanja odobrena na dan koji nije poslovni dan tog pružaoca, smatra se da je taj pružalac novčana sredstva za primaoca plaćanja primio narednog poslovnog dana.
-
-##### **Službeni glasnik RS, broj 64/2024
 
 ###### Član 45 – Datum valute zaduženja i datum valute odobrenja
 
@@ -937,8 +939,6 @@ o platnim uslugama
 
 <a id="cl55-st5"></a>U slučaju neizvršene platne transakcije zbog netačne jedinstvene identifikacione oznake iz stava 2. ovog člana, pružalac platnih usluga dužan je da odmah po saznanju izvrši povraćaj iznosa neizvršene platne transakcije korisniku platnih usluga.
 
-##### **Službeni glasnik RS, broj 64/2024
-
 ###### Član 56 – Prava i obaveze pružalaca platnih usluga kod platne transakcije koja je posledica prevare ili zloupotrebe i kod pojedinih slučajeva nepravilnog izvršenja platne transakcije
 
 <a id="cl56-st1"></a>Ako od platiočevog pružaoca platnih usluga primi zahtev za povraćaj novčanih sredstava uz podatke, informacije i dokumentaciju na osnovu kojih se utvrdi da je verovatno da se radi o platnoj transakciji koja je posledica prevare ili zloupotrebe – pružalac platnih usluga primaoca plaćanja dužan je da, bez obzira na ispunjenost uslova iz člana 44. ovog zakona, ne odobri ova sredstva na računu primaoca sredstava, odnosno da onemogući raspolaganje tim sredstvima primaocu plaćanja u periodu od naredna tri poslovna dana od dana prijema tih podataka, informacija i dokumentacije.
@@ -1046,8 +1046,6 @@ o platnim uslugama
 
 <a id="cl64-st4"></a>Izuzetno od stava 1. ovog člana, Narodna banka Srbije može propisati poslovne, tehničke i druge zahteve koji se primenjuju na platne transakcije koje se izvršavaju u evrima unutar jedinstvenog područja za plaćanja u evrima (eng. SEPA – Single Euro Payments Area).
 
-##### **Službeni glasnik RS, broj 64/2024
-
 ###### Član 65 – Izvršenje platnih transakcija po osnovu platnih instrumenata za plaćanja male novčane vrednosti
 
 <a id="cl65-st1"></a>Pružalac platnih usluga i korisnik platnih usluga mogu okvirnim ugovorom o platnom instrumentu za plaćanja male novčane vrednosti utvrditi sledeće:
@@ -1083,6 +1081,8 @@ o platnim uslugama
 - 3) u drugim slučajevima propisanim zakonom.
 
 <a id="cl67-st2"></a>Izvršena platna transakcija iz stava 1. ovog člana ne smatra se neodobrenom platnom transakcijom.
+
+### Glava IV: PLATNI RAČUNI
 
 #### 1. Vrste platnih računa
 
@@ -1431,7 +1431,7 @@ o platnim uslugama
 
 <a id="cl73t-st3"></a>Informacije iz stava 2. ovog člana moraju da sadrže i jasnu naznaku o tome da ugovaranje dodatnih usluga nije uslov za otvaranje i korišćenje platnog računa sa osnovnim uslugama.
 
-##### TAJNOST I ZAŠTITA PODATAKA O PLATNIM USLUGAMA
+### Glava V: TAJNOST I ZAŠTITA PODATAKA O PLATNIM USLUGAMA
 
 ###### Član 74 – Tajnost podataka o platnim uslugama
 
@@ -1464,7 +1464,7 @@ o platnim uslugama
 
 <a id="cl75-st2"></a>Pružaoci platnih usluga i učesnici u platnom sistemu mogu prikupljati, obrađivati i međusobno razmenjivati podatke iz stava 1. ovog člana radi sprečavanja, ispitivanja ili otkrivanja prevarnih radnji ili zloupotreba u vezi s platnim uslugama.
 
-##### UPRAVLJANJE OPERATIVNIM I BEZBEDNOSNIM RIZICIMA I OBEZBEĐIVANJE AUTENTIFIKACIJE U PRUŽANJU PLATNIH USLUGA
+### Glava Va: UPRAVLJANJE OPERATIVNIM I BEZBEDNOSNIM RIZICIMA I OBEZBEĐIVANJE AUTENTIFIKACIJE U PRUŽANJU PLATNIH USLUGA
 
 ###### Član 75a – Upravljanje operativnim rizikom i bezbednosnim rizikom
 
@@ -1518,6 +1518,8 @@ o platnim uslugama
 - 2) izuzeće od primene člana 75v st. 1, 2. i 3. ovog zakona, kao i kriterijume za to izuzeće;
 - 3) zahteve kojima se postiže usklađenost mera sigurnosti s članom 75v stav 3. ovog zakona;
 - 4) zahteve u pogledu primene zajedničkih i bezbednih otvorenih standarda za komunikaciju radi identifikacije, autentifikacije, obaveštavanja i informisanja, kao i za uspostavljanje mera sigurnosti za razmenu informacija, između pružalaca platnih usluga koji vode platne račune, pružalaca usluge iniciranja plaćanja, pružalaca usluge pružanja informacija o platnom računu, platioca, primaoca plaćanja i drugih pružalaca platnih usluga.
+
+### Glava VI: PLATNE INSTITUCIJE
 
 #### 1. Statusne odredbe
 
@@ -1653,8 +1655,6 @@ o platnim uslugama
 <a id="cl82-st5"></a>Rešenje o davanju dozvole za pružanje platnih usluga objavljuje se u „Službenom glasniku Republike Srbije” i na Internet prezentaciji Narodne banke Srbije.
 
 <a id="cl82-st6"></a>Narodna banka Srbije propisuje bliže uslove i način davanja dozvole za pružanje platnih usluga.
-
-##### **Službeni glasnik RS, broj 64/2024
 
 ###### Član 82a – Posebna pravila za pružaoca usluge pružanja informacija o računu
 
@@ -1965,7 +1965,9 @@ o platnim uslugama
 
 <a id="cl105-st5"></a>Narodna banka Srbije propisuje bliže uslove, sadržinu i način vođenja registra platnih institucija, kao i način brisanja podataka iz tog registra.
 
-##### IZDAVANJE, PRIHVATANJE I OTKUP ELEKTRONSKOG NOVCA
+## Deo treći: ELEKTRONSKI NOVAC
+
+### Glava I: IZDAVANJE, PRIHVATANJE I OTKUP ELEKTRONSKOG NOVCA
 
 ###### Član 106 – Izdavaoci elektronskog novca
 
@@ -2036,6 +2038,8 @@ o platnim uslugama
 ###### Član 113 – Tajnost i zaštita podataka o elektronskom novcu
 
 <a id="cl113-st1"></a>Na tajnost i zaštitu podataka o elektronskom novcu shodno se primenjuju odredbe čl. 74. i 75. ovog zakona.
+
+### Glava II: INSTITUCIJE ELEKTRONSKOG NOVCA
 
 #### 1. Statusne odredbe
 
@@ -2343,7 +2347,9 @@ o platnim uslugama
 
 <a id="cl139-st5"></a>Narodna banka Srbije propisuje bliže uslove, sadržinu i način vođenja registra institucija elektronskog novca, kao i način brisanja podataka iz tog registra.
 
-##### OSNOVNE KARAKTERISTIKE PLATNOG SISTEMA
+## Deo četvrti: PLATNI SISTEMI
+
+### Glava I: OSNOVNE KARAKTERISTIKE PLATNOG SISTEMA
 
 ###### Član 140 – Platni sistem u Republici Srbiji
 
@@ -2482,7 +2488,7 @@ o platnim uslugama
 
 <a id="cl149a-st4"></a>Narodna banka Srbije može propisati bliže uslove i način za omogućavanje pristupa uslugama iz stava 1. ovog člana, odnosno razloge za odbijanje tog pristupa, kao i sadržinu obrazloženja iz stava 3. ovog člana.
 
-##### DOZVOLA ZA RAD PLATNOG SISTEMA
+### Glava II: DOZVOLA ZA RAD PLATNOG SISTEMA
 
 ###### Član 150 – Dozvola kao uslov za rad platnog sistema
 
@@ -2556,7 +2562,7 @@ o platnim uslugama
 - 2) na dan brisanja operatora iz registra privrednih subjekata, odnosno drugog registra nadležnog organa usled statusne promene;
 - 3) na dan otvaranja stečajnog postupka ili postupka prinudne likvidacije nad operatorom.
 
-##### POSLOVANJE PLATNOG SISTEMA
+### Glava III: POSLOVANJE PLATNOG SISTEMA
 
 ###### Član 156 – Obezbeđivanje stabilnog i sigurnog rada platnog sistema
 
@@ -2654,7 +2660,7 @@ o platnim uslugama
 
 <a id="cl165-st3"></a>Narodna banka Srbije bliže uređuje sadržaj i način vođenja evidencije iz stava 1. ovog člana.
 
-##### KONAČNOST PORAVNANJA U BITNOM PLATNOM SISTEMU
+### Glava IV: KONAČNOST PORAVNANJA U BITNOM PLATNOM SISTEMU
 
 ###### Član 166 – Bitan platni sistem
 
@@ -2733,7 +2739,9 @@ o platnim uslugama
 
 <a id="cl172-st1"></a>Operator bitnog platnog sistema dužan je da na svojoj Internet prezentaciji, pored informacija i podataka iz člana 163. stav 1. ovog zakona, objavljuje i redovno ažurira i podatke o broju i vrednosti izvršenih platnih transakcija u tom sistemu.
 
-##### PREDMET I NAČIN VRŠENJA NADZORA
+## Deo peti: NADZOR
+
+### Glava I: PREDMET I NAČIN VRŠENJA NADZORA
 
 ###### Član 173 – Propisi koji se primenjuju na nadzor
 
@@ -2879,7 +2887,7 @@ o platnim uslugama
 
 <a id="cl182-st9"></a>Na izricanje novčanih kazni iz st. 3. i 5. ovog člana, uključujući i uvećanje najvišeg iznosa novčane kazne iz tih stavova koji se može izreći, shodno se primenjuju odredbe člana 187. ovog zakona.
 
-##### MERE U POSTUPKU NADZORA
+### Glava II: MERE U POSTUPKU NADZORA
 
 ###### Član 183 – Preduzimanje mera
 
@@ -3058,7 +3066,7 @@ o platnim uslugama
 
 <a id="cl191-st4"></a>Narodna banka Srbije može na svojoj internet prezentaciji objaviti ili na drugi način učiniti javno dostupnom informaciju o merama preduzetim prema određenom subjektu nadzora u skladu sa ovim zakonom, osim u slučaju da bi činjenje takve informacije javno dostupnom ozbiljno ugrozilo tržište finansijskih usluga ili prouzrokovalo nesrazmernu štetu zainteresovanim licima.
 
-##### ODREDBE KOJE SE PRIMENJUJU NAKON PRISTUPANJA REPUBLIKE SRBIJE EVROPSKOJ UNIJI
+## Deo šesti: ODREDBE KOJE SE PRIMENJUJU NAKON PRISTUPANJA REPUBLIKE SRBIJE EVROPSKOJ UNIJI
 
 ###### Član 192 – Pružalac platnih usluga iz države članice, odnosno treće države
 
@@ -3421,7 +3429,9 @@ o platnim uslugama
 
 <a id="cl213-st4"></a>Na zahtev nadležnog organa matične države članice, Narodna banka Srbije može da izvrši nadzor iz stava 1. ovog člana. Ovlašćena lica nadležnog organa matične države članice mogu prisustvovati vršenju ovog nadzora.
 
-##### NOVČANE KAZNE
+## Deo sedmi: KAZNENE ODREDBE
+
+### Glava I: NOVČANE KAZNE
 
 ###### Član 214 – Novčana kazna u postupku ostvarivanja zaštite prava i interesa korisnika platnih usluga i imalaca elektronskog novca
 
@@ -3529,8 +3539,6 @@ o platnim uslugama
 - 86) ako ne postupi na propisan način i/ili u propisanom roku iz člana 196b ovog zakona (član 196b);
 - 87) ako povredi prava u vezi s platnim računima potrošača iz člana 196v ovog zakona (član 196v).
 
-##### **Službeni glasnik RS, broj 64/2024
-
 ###### Član 216 – Novčana kazna izdavaocu elektronskog novca
 
 <a id="cl216-st1"></a>Novčanom kaznom od 50.000 do 800.000 dinara kazniće se izdavalac elektronskog novca iz člana 106. stav 1. tač. 1) do 3) ovog zakona:
@@ -3554,7 +3562,7 @@ o platnim uslugama
 
 <a id="cl217-st2"></a>Odredbe čl. 215. i 216. primenjuju se na pružaoce platnih usluga, odnosno izdavaoce elektronskog novca iz države članice ili treće države kada, u skladu sa ovim zakonom, preko ogranka ili zastupnika pružaju platne usluge, odnosno izdaju elektronski novac u Republici Srbiji.
 
-##### PREKRŠAJI
+### Glava II: PREKRŠAJI
 
 ###### Član 218 – Prekršaji pravnih lica, preduzetnika i fizičkih lica
 
@@ -3598,7 +3606,7 @@ o platnim uslugama
 - 7) ako u roku od dva meseca od dana prijema urednog zahteva ne odluči o zahtevu za davanje saglasnosti na izmene i dopune elemenata pravila rada platnog sistema iz člana 148. ovog zakona (član 158. stav 3).
 - 8) ako u roku od šest meseci od dana prijema urednog zahteva ne odluči o zahtevu za davanje saglasnosti instituciji elektronskog novca iz treće države za izdavanje elektronskog novca i pružanje platnih usluga koje su neposredno povezane sa izdavanjem tog novca u Republici Srbiji (član 204. stav 2).
 
-##### PRELAZNE I ZAVRŠNE ODREDBE
+## Deo osmi: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 221 – Usklađivanje poslovanja banaka
 
@@ -3737,3 +3745,7 @@ o platnim uslugama
 ###### Član 86
 
 <a id="izm-64-2024-cl86-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjivaće se od 6. maja 2025. godine, osim odredaba čl. 73. do 79. ovog zakona, koje će se primenjivati od dana pristupanja Republike Srbije Evropskoj uniji.
+
+## Potpis i prilozi (posle člana 232)
+
+ODREDBE KOJE NISU UNETE U "PREČIŠĆENI TEKST" ZAKONA

@@ -1,0 +1,82 @@
+{
+  "id": "pravilnik-o-nacinu-snimanja-na-javnom-mestu-i-nacinu-saopstavanja-namere-o-tom-snimanju",
+  "naziv": "Pravilnik o načinu snimanja na javnom mestu i načinu saopštavanja namere o tom snimanju",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar unutrašnjih poslova",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-evidencijama-i-obradi-podataka-u-oblasti-unutrasnjih-poslova",
+      "clanovi": [
+        "3",
+        "13"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-policiji",
+      "clanovi": [
+        "52"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "4. Policija, javni red i mir i javno okupljanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "111/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-08-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "111/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9c703674-d0c7-4da1-a9ae-67c278b45f41",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9c703674-d0c7-4da1-a9ae-67c278b45f41?lawActId=430885",
+    "pis_guid": "9c703674-d0c7-4da1-a9ae-67c278b45f41",
+    "pis_id": 430885,
+    "verzija_guid": "F23E9543-B1FF-496F-8836-083DCA13AC41",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2020/111/1",
+    "glasnici_u_pis": [
+      "111/2020"
+    ],
+    "preuzeto": "2026-12-23",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "df44eda6169b30abba142ac5434c537a391b8aa1e08106526a0ae6a478a106ac",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

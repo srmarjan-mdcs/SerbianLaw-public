@@ -130,7 +130,7 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Narodne Republi
 
 <a id="cl2-st52"></a>Sačinjeno u Beogradu, 4. februara 2021. godine u po dva primerka na srpskom, kineskom i engleskom jeziku, s tim što svi tekstovi imaju podjednaku važnost. U slučaju neslaganja u tumačenju, merodavan je tekst na engleskom jeziku.
 
-#### NARODNE REPUBLIKE KINE
+#### ZA VLADU – REPUBLIKE SRBIJE – ZA VLADU – NARODNE REPUBLIKE KINE
 
 ###### Član 3
 

@@ -120,6 +120,10 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Kraljevine Šve
 
 <a id="cl2-st33"></a>Zaključen u Stokholmu, dana 24. januara 2017. godine, u dva (2) originalna primerka na srpskom, švedskom i engleskom jeziku, pri čemu su svi tekstovi podjednako verodostojni. U slučaju razlika u tumačenju, tekst na engleskom jeziku ima prednost.
 
+<a id="cl2-st34"></a>ZA VLADU REPUBLIKE SRBIJE
+
+<a id="cl2-st35"></a>dr Nebojša Stefanović
+
 #### ZA VLADU KRALJEVINE ŠVEDSKE
 
 ###### Član 3 – Anders Igeman

@@ -172,13 +172,24 @@ class Polozaj(unittest.TestCase):
                 self.assertEqual(P.visi_od(a, b), lean_visi(a, b), (a, b))
 
 
+class OsnovVanKorpusa(unittest.TestCase):
+    def test_recenica_osnova(self):
+        uvod = ["Na osnovu člana 18. stav 4. Zakona o unutrašnjim poslovima („Službeni glasnik RS“, br. 44/91)",
+                "Ministar unutrašnjih poslova donosi"]
+        self.assertEqual(P.recenica_osnova(uvod), uvod[0])
+        self.assertIsNone(P.recenica_osnova(["Vlada donosi"]))
+
+
 class Korpus(unittest.TestCase):
-    def test_uvezeni_akti_imaju_osnov_u_visem_aktu(self):
+    def test_uvezeni_akti_imaju_osnov(self):
+        """Osnov je akt iz korpusa, akt van korpusa (naziv) ili je izričito označeno da nije poznat."""
         akti = list((ROOT / "propisi" / "podzakonski").glob("**/meta.json"))
         for m in akti:
             meta = json.loads(m.read_text(encoding="utf-8"))
             self.assertIn("osnov_donosenja", meta, m)
-            self.assertTrue(any(o["akt"] for o in meta["osnov_donosenja"]), m)
+            poznat = any(o["akt"] or o.get("naziv") for o in meta["osnov_donosenja"])
+            oznaceno = "osnov_nepoznat" in {p["kod"] for p in meta.get("problem", [])}
+            self.assertNotEqual(poznat, oznaceno, m)
 
 
 if __name__ == "__main__":

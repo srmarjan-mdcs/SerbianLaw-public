@@ -226,7 +226,7 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Franc
 
 <a id="cl2-st100"></a>U dva originalna primerka, na srpskom i francuskom jeziku, pri čemu su oba teksta podjednako verodostojna.
 
-#### DOMINIK OBERG, S.R. DIREKTOR REGIONALNE KANCELARIJE ZA ZAPADNI BALKAN
+#### ZA VLADU REPUBLIKE SRBIJE – SINIŠA MALI, S.R. MINISTAR FINANSIJA – ZA VLADU REPUBLIKE FRANCUSKE – FRANK RIESTER, S.R. MINISTAR ZA SPOLJNU TRGOVINU I ATRAKTIVNOST – U PRISUSTVU FRANCUSKE RAZVOJNE AGENCIJE – DOMINIK OBERG, S.R. DIREKTOR REGIONALNE KANCELARIJE ZA ZAPADNI BALKAN
 
 ###### Član 3
 

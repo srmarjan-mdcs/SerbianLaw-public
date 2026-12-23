@@ -1052,6 +1052,34 @@ o završnom računu budžeta Republike Srbije za 2014. godinu
 
 <a id="cl2-st514"></a>dokapitalizacija kompanije Dunav osiguranje a.d.o.
 
+<a id="cl2-st515"></a>621
+
+<a id="cl2-st516"></a>4.800.000.000
+
+<a id="cl2-st517"></a>4.799.999.820
+
+<a id="cl2-st518"></a>nabavka strane finansijske imovine
+
+<a id="cl2-st519"></a>622
+
+<a id="cl2-st520"></a>383.867.000
+
+<a id="cl2-st521"></a>170.693.012
+
+<a id="cl2-st522"></a>ostala nabavka finansijske imovine
+
+<a id="cl2-st523"></a>621
+
+<a id="cl2-st524"></a>85.000.000
+
+<a id="cl2-st525"></a>13.212.127
+
+<a id="cl2-st526"></a>Promena stanja na računu
+
+<a id="cl2-st527"></a>(pozitivna - povećanje gotovinskih sredstava
+
+<a id="cl2-st528"></a>negativna - smanjenje gotovinskih sredstava)
+
 #### 57.383.118.739
 
 ###### Član 3 – -7.019.733.483

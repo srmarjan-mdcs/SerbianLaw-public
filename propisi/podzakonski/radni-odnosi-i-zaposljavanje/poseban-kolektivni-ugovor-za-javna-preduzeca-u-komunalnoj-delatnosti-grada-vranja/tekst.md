@@ -386,7 +386,7 @@ za javna preduzeća u komunalnoj delatnosti grada Vranja
 
 <a id="cl39-st3"></a>– u visini 100% prosečne zarade u prethodnih 12 meseci pre meseca u kojem je nastupila privremena sprečenost za rad, s tim da ne može biti niža od minimalne zarade utvrđene u skladu sa Zakonom, ako je sprečenost za rad prouzrokovana povredom na radu ili profesionalnom bolešću, ako Zakonom nije drukčije određeno.
 
-##### 3.4.1. Druga primanja koja imaju karakter zarade
+##### 3.4. Druga primanja – 3.4.1. Druga primanja koja imaju karakter zarade
 
 ###### Član 40 – Naknada za ishranu u toku rada
 

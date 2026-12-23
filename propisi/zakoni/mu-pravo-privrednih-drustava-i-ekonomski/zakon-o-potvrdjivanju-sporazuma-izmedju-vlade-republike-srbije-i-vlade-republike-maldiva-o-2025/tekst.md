@@ -254,6 +254,14 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Maldi
 
 <a id="cl2-st114"></a>POTPISANO u Beogradu, 9. maja 2023. godine, u dva originalna primerka na engleskom jeziku, pri čemu su oba teksta podjednako verodostojna.
 
+<a id="cl2-st115"></a>ZA VLADU
+
+<a id="cl2-st116"></a>REPUBLIKE SRBIJE
+
+<a id="cl2-st117"></a>___________________________
+
+<a id="cl2-st118"></a>ZA VLADU
+
 #### REPUBLIKE MALDIVA
 
 ###### Član 3 – ___________________________

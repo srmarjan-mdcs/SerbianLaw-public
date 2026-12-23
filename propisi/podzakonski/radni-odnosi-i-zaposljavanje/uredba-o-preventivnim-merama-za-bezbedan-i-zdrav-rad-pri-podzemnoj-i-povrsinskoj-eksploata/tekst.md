@@ -27,7 +27,7 @@ o preventivnim merama za bezbedan i zdrav rad pri podzemnoj i površinskoj ekspl
 
 <a id="cl2-st2"></a>Značenje izraza – rudarski radovi, utvrđen je propisima o rudarstvu, a značenje izraza – poslodavac utvrđen je Zakonom o bezbednosti i zdravlju na radu.
 
-#### 1. Opšte obaveze
+#### II. Obaveze poslodavca – 1. Opšte obaveze
 
 ###### Član 3
 

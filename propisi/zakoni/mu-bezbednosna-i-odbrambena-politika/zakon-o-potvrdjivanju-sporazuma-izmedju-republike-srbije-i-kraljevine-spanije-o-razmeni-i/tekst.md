@@ -213,6 +213,8 @@ o potvrđivanju Sporazuma između Republike Srbije i Kraljevine Španije o razme
 
 <a id="cl2-st52"></a>Feliks Sanz Roldan, s.r.
 
+<a id="cl2-st53"></a>državni sekretar
+
 #### direktor Nacionalnog
 
 ###### Član 3 – obaveštajnog centra

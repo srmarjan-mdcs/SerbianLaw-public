@@ -165,6 +165,14 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Gane 
 
 <a id="cl2-st62"></a>Sačinjeno u Akri (Republika Gana), 05. 12. 2023. godine, u dva originalna primerka, svaki na srpskom i engleskom jeziku. U slučaju neslaganja u tumačenju ovog sporazuma, merodavna je verzija na engleskom jeziku.
 
+<a id="cl2-st63"></a>ZA VLADU
+
+<a id="cl2-st64"></a>ZA VLADU
+
+<a id="cl2-st65"></a>REPUBLIKE SRBIJE
+
+<a id="cl2-st66"></a>REPUBLIKE GANE
+
 #### ___________________________
 
 ###### Član 3 – ___________________________

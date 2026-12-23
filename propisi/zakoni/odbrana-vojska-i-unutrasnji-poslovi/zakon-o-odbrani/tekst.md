@@ -4,7 +4,7 @@ o odbrani
 
 „Službeni glasnik RS“, br. 116 od 11. decembra 2007, 88 od 28. oktobra 2009, 88 od 28. oktobra 2009 - dr. zakon, 104 od 16. decembra 2009 - dr. zakon, 10 od 29. januara 2015, 36 od 10. maja 2018.
 
-#### OSNOVNE ODREDBE
+### Glava I: OSNOVNE ODREDBE
 
 ###### Član 1
 
@@ -92,7 +92,7 @@ o odbrani
 
 <a id="cl8-st2"></a>Pripadnik Vojske Srbije i drugih snaga odbrane ima pravo da odbije naređenje kojim se od njega traži postupanje suprotno Ustavu, zakonu i pravilima međunarodnog humanitarnog prava.
 
-#### NADLEŽNOSTI DRŽAVNIH ORGANA U OBLASTI ODBRANE
+### Glava II: NADLEŽNOSTI DRŽAVNIH ORGANA U OBLASTI ODBRANE
 
 ###### Član 9 – Narodna skupština
 
@@ -287,8 +287,6 @@ o odbrani
 - 6) organizovanje mera pripravnosti na osnovu akata predsednika Republike ili ministra odbrane;
 - 7) druge poslove određene zakonom i aktima predsednika Republike i ministra odbrane.
 
-#### **Službeni glasnik RS, broj 36/2018
-
 ###### Član 16 – Poslovi inspekcijskog nadzora u oblasti odbrane
 
 <a id="cl16-st1"></a>Ministarstvo odbrane obavlja poslove inspekcijskog nadzora u vezi sa izvršavanjem zakona u oblasti odbrane i od značaja za odbranu i Vojsku Srbije, propisa donetih na osnovu tih zakona, planova i mera državnih organa, organizacija i Vojske Srbije, kao i druge poslove određene ovim zakonom, a koji se odnose na:
@@ -425,7 +423,7 @@ o odbrani
 
 <a id="cl23a-st3"></a>Evidencije iz stava 1. ovog člana čuvaju se trajno.
 
-#### PRAVA I DUŽNOSTI ORGANA DRŽAVNE UPRAVE I OSTALIH ORGANA U OBLASTI ODBRANE
+### Glava III: PRAVA I DUŽNOSTI ORGANA DRŽAVNE UPRAVE I OSTALIH ORGANA U OBLASTI ODBRANE
 
 ###### Član 24 – Ministarstva
 
@@ -493,7 +491,7 @@ o odbrani
 
 <a id="cl29-st3"></a>U ratnom i vanrednom stanju, organi iz stava 1. ovog člana izvršavaju zakone, druge propise i opšta akta Narodne skupštine i Vlade, kao i propise donete iz nadležnosti organa autonomnih pokrajina i organa jedinica lokalne samouprave.
 
-#### VOJSKA SRBIJE
+### Glava IV: VOJSKA SRBIJE
 
 ###### Član 30
 
@@ -612,7 +610,7 @@ o odbrani
 
 <a id="cl46a-st3"></a>Vojne ustanove iz stava 1. ovog člana i jednočlana privredna društva iz stava 2. tačka 1) ovog člana osniva Vlada, na predlog ministra odbrane.
 
-#### PRAVA I DUŽNOSTI GRAĐANA U OBLASTI ODBRANE
+### Glava V: PRAVA I DUŽNOSTI GRAĐANA U OBLASTI ODBRANE
 
 ###### Član 47
 
@@ -711,7 +709,7 @@ o odbrani
 
 <a id="cl61-st1"></a>Postupak i način za izvršavanje vojne, radne, odnosno materijalne obaveze građana i pravnih lica uređuje Vlada, na osnovu posebnog zakona.
 
-#### PRAVA I DUŽNOSTI PRIVREDNIH DRUŠTAVA, DRUGIH PRAVNIH LICA I PREDUZETNIKA U OBLASTI ODBRANE
+### Glava VI: PRAVA I DUŽNOSTI PRIVREDNIH DRUŠTAVA, DRUGIH PRAVNIH LICA I PREDUZETNIKA U OBLASTI ODBRANE
 
 ###### Član 62
 
@@ -835,7 +833,7 @@ o odbrani
 
 <a id="cl76-st4"></a>Kriterijume i postupak za sticanje statusa udruženja od posebnog značaja za odbranu iz stava 2. ovog člana i dodelu sredstava iz stava 3. ovog člana propisuje ministar odbrane.
 
-#### CIVILNA ZAŠTITA
+### Glava VII: CIVILNA ZAŠTITA
 
 ###### Član 77
 
@@ -859,7 +857,7 @@ o odbrani
 
 <a id="cl80-st1"></a>Prava i dužnosti građana u vezi s njihovim učešćem u zaštiti i spasavanju ljudi, životinja, materijalnih, kulturnih i drugih dobara i životne sredine i mere i aktivnosti koje preduzimaju organi civilne zaštite, uređuju se zakonom.
 
-#### POSEBNI POSTUPCI I MERE
+### Glava VIII: POSEBNI POSTUPCI I MERE
 
 ###### Član 81 – Pripreme planova odbrane
 
@@ -1039,7 +1037,7 @@ o odbrani
 
 <a id="cl102g-st3"></a>Podatke o vojnim objektima i rejonima uz te objekte i drugim objektima od posebnog značaja za odbranu i druge podatke koji su od interesa za odbranu koji se ne smeju unositi u kartografske i druge publikacije utvrđuje Vlada.
 
-#### FINANSIRANJE ODBRANE
+### Glava IX: FINANSIRANJE ODBRANE
 
 ###### Član 103
 
@@ -1062,8 +1060,6 @@ o odbrani
 <a id="cl104-st5"></a>Ministar odbrane posebnim propisom uređuje materijalno i finansijsko poslovanje u Ministarstvu odbrane i Vojsci Srbije, u skladu sa propisima kojima se reguliše materijalno i finansijsko poslovanje budžetskih korisnika.
 
 <a id="cl104-st6"></a>Ministarstvo odbrane zbog specifičnosti poslova korisnika iz stava 3. ovog člana može imati devizni račun kod Narodne banke Srbije ili, po odobrenju ministra finansija, kod ovlašćene banke za plaćanja koja ne mogu da se izvrše preko Narodne banke Srbije u skladu sa zakonom.
-
-#### **Službeni glasnik RS, broj 10/2015
 
 ###### Član 105 – Sredstva za posebne namene
 
@@ -1109,7 +1105,7 @@ o odbrani
 
 <a id="cl107-st3"></a>Fondovi iz stava 1. i 2. ovog člana osnivaju se na neodređeno i određeno vreme na osnovu posebnog zakona.
 
-#### VOJNO PRAVOBRANILAŠTVO
+### Glava IXa: VOJNO PRAVOBRANILAŠTVO
 
 ###### Član 107a
 
@@ -1161,7 +1157,7 @@ o odbrani
 
 <a id="cl107đ-st1"></a>Organizaciju rada i uređenje Vojnog pravobranilaštva, shodno propisima za rad pravobranilaštva Republike Srbije, uređuje ministar odbrane, uz saglasnost Vlade.
 
-#### PRAVA, OBAVEZE I ODGOVORNOST ZAPOSLENIH U MINISTARSTVU ODBRANE
+### Glava X: PRAVA, OBAVEZE I ODGOVORNOST ZAPOSLENIH U MINISTARSTVU ODBRANE
 
 ###### Član 108
 
@@ -1191,7 +1187,7 @@ o odbrani
 
 <a id="cl111a-st1"></a>Ministar odbrane propisuje način i kriterijume za rešavanje stambenih potreba zaposlenih u Ministarstvu odbrane i Vojsci Srbije uz saglasnost Vlade.
 
-#### KAZNENE ODREDBE
+### Glava XI: KAZNENE ODREDBE
 
 ###### Član 112
 
@@ -1273,7 +1269,7 @@ o odbrani
 
 <a id="cl117-st1"></a>Za neizvršavanje poslova i zadataka odbrane, postupanje suprotno zakonu i odlukama nadležnog organa i za ostale radnje koje imaju elemente krivičnog dela, odgovornost se utvrđuje u skladu s propisima o krivičnoj odgovornosti.
 
-#### PRELAZNE I ZAVRŠNE ODREDBE
+### Glava XII: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 118
 

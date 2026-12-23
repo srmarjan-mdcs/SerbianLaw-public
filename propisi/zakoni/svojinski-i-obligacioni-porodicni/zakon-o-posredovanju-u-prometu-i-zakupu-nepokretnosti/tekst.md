@@ -60,8 +60,6 @@ o posredovanju u prometu i zakupu nepokretnosti
 - 4) izrečenim zaštitnim merama iz člana 32. stav 2. i člana 33. stav 4. ovog zakona;
 - 5) članu privrednog društva, stvarnom vlasniku, preduzetniku, zastupniku privrednog društva i poslovođi, ako je preduzetnik poverio poslove poslovođenja poslovno sposobnom fizičkom licu.
 
-#### **Službeni glasnik RS, broj 91/2019
-
 ###### Član 7 – Javnost Registra posrednika
 
 <a id="cl7-st1"></a>Registar posrednika je javan i sva lica mogu besplatno da izvrše uvid u podatke koji se vode u Registru posrednika, bez ograničenja.

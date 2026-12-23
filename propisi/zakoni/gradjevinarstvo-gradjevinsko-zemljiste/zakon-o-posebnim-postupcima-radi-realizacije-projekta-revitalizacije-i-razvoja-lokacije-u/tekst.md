@@ -85,7 +85,7 @@ o posebnim postupcima radi realizacije projekta revitalizacije i razvoja lokacij
 
 <a id="cl9-st5"></a>Memorijal (spomen-obeležje) iz stava 1. ovog člana obezbediće trajno sećanje na žrtve bombardovanja NATO avijacije iz 1999. godine i na prvobitni izgled objekata na lokaciji.
 
-###### Član 10 – *vidi Autentično tumačenje - 108/2025-201
+###### Član 10
 
 <a id="cl10-st1"></a>Svi akti, ugovori i memorandumi koji se tiču projekta revitalizacije i razvoja lokacije u Beogradu između ulica Kneza Miloša, Masarikove, Birčaninove i Resavske, koje je donela Vlada ili su zaključeni na osnovu akata Vlade do dana stupanja na snagu ovog zakona punovažni su i proizvode pravno dejstvo.
 

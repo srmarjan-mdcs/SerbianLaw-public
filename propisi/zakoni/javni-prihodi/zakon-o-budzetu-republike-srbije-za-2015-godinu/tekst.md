@@ -540,6 +540,76 @@ o budžetu Republike Srbije za 2015. godinu
 
 <a id="cl1-st259"></a>Primanja od emitovanja državnih hartija od vrednosti na međunarodnom finansijskom tržištu (evroobveznice – državne hartije od vrednosti emitovane na međunarodnom finansijskom tržištu u domaćoj i stranoj valuti – prodajna vrednost)
 
+<a id="cl1-st260"></a>9121
+
+<a id="cl1-st261"></a>180.000.000.000
+
+<a id="cl1-st262"></a>Primanja od domaćeg i inostranog zaduživanja (primljeni zajmovi od domaćih i međunarodnih (komercijalnih i multilateralnih) finansijskih institucija i inostranih vlada)
+
+<a id="cl1-st263"></a>9112-9119 9122-9129
+
+<a id="cl1-st264"></a>79.328.817.000
+
+<a id="cl1-st265"></a>Primanja od prodaje domaće finansijske imovine
+
+<a id="cl1-st266"></a>92
+
+<a id="cl1-st267"></a>880.000.000
+
+<a id="cl1-st268"></a>Izdaci za otplatu glavnice i nabavku finansijske imovine
+
+<a id="cl1-st269"></a>6
+
+<a id="cl1-st270"></a>515.226.410.000
+
+<a id="cl1-st271"></a>Izdaci za otplatu kredita
+
+<a id="cl1-st272"></a>61
+
+<a id="cl1-st273"></a>509.631.357.000
+
+<a id="cl1-st274"></a>Otplata glavnice domaćim kreditorima
+
+<a id="cl1-st275"></a>611
+
+<a id="cl1-st276"></a>450.533.836.000
+
+<a id="cl1-st277"></a>Otplata glavnice stranim kreditorima
+
+<a id="cl1-st278"></a>612
+
+<a id="cl1-st279"></a>42.612.531.000
+
+<a id="cl1-st280"></a>Otplata glavnice po garancijama (deo)
+
+<a id="cl1-st281"></a>613
+
+<a id="cl1-st282"></a>16.484.990.000
+
+<a id="cl1-st283"></a>Izdaci za nabavku finansijske imovine
+
+<a id="cl1-st284"></a>62
+
+<a id="cl1-st285"></a>5.595.053.000
+
+<a id="cl1-st286"></a>od toga: obezbeđenje finansijske stabilnosti
+
+<a id="cl1-st287"></a>621
+
+<a id="cl1-st288"></a>4.320.000.000
+
+<a id="cl1-st289"></a>nabavka strane finansijske imovine
+
+<a id="cl1-st290"></a>622
+
+<a id="cl1-st291"></a>1.177.398.000
+
+<a id="cl1-st292"></a>ostala nabavka finansijske imovine
+
+<a id="cl1-st293"></a>621
+
+<a id="cl1-st294"></a>97.655.000
+
 #### Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
 
 ###### Član 2 – 3.633.333.000

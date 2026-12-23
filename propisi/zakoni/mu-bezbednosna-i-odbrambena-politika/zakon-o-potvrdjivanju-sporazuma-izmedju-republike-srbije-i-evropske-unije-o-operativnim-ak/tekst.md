@@ -581,6 +581,24 @@ o potvrđivanju Sporazuma između Republike Srbije i Evropske unije o operativni
 
 <a id="cl2-st199"></a>Eiropas Savienības vārdā –
 
+<a id="cl2-st200"></a>Europos Sąjungos vardu
+
+<a id="cl2-st201"></a>Az Európai Unió részéről
+
+<a id="cl2-st202"></a>Għall-Unjoni Ewropea
+
+<a id="cl2-st203"></a>Voor de Europese Unie
+
+<a id="cl2-st204"></a>W imieniu Unii Europejskiej
+
+<a id="cl2-st205"></a>Pela União Europeia
+
+<a id="cl2-st206"></a>Pentru Uniunea Europeană
+
+<a id="cl2-st207"></a>Za Európsku úniu
+
+<a id="cl2-st208"></a>Za Evropsko unijo
+
 #### Euroopan unionin puolesta
 
 ###### Član 3 – För Europeiska unionen

@@ -8,7 +8,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 *Službeni list SRJ” broj 46/1996
 
-#### OSNOVNE ODREDBE
+### Glava prva: OSNOVNE ODREDBE
 
 ###### Član 1
 
@@ -80,7 +80,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl13-st3"></a>Stranke u postupku mogu podneti i javnu ispravu o sadržini stranog prava.
 
-#### MERODAVNO PRAVO
+### Glava druga: MERODAVNO PRAVO
 
 ###### Član 14
 
@@ -312,6 +312,8 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 <a id="cl45-st3"></a>Ako su usvojilac i usvojenik državljani različitih država, a nemaju prebivalište u istoj državi, merodavno je pravo Savezne Republike Jugoslavije* ako je jedan od njih jugoslovenski državljanin*.
 
 <a id="cl45-st4"></a>Ako u slučaju iz stava 3. ovog člana* ni usvojilac ni usvojenik nisu jugoslovenski državljani* merodavno je pravo države čiji je državljanin usvojenik.
+
+### Glava treća: NADLEŽNOST I POSTUPAK
 
 #### 1. Nadležnost suda i drugih organa Savezne Republike Jugoslavije* u stvarima s međunarodnim elementom
 
@@ -586,6 +588,8 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl85-st4"></a>Lice bez državljanstva ima pravo na oslobađanje od plaćanja parničnih troškova ako ima prebivalište ili boravište u Saveznoj Republici Jugoslaviji**, ako strani državljanin ima prebivalište u* Saveznoj Republici Jugoslaviji**.
 
+### Glava četvrta: PRIZNANJE I IZVRŠENJE STRANIH ODLUKA
+
 #### 1. Priznanje i izvršenje stranih sudskih odluka
 
 ###### Član 86
@@ -668,7 +672,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl101-st6"></a>Priznanje odluke stranog suda u stvarima koje se odnose na lično stanje (status) ovlašćen je da traži svako ko za to ima pravni interes.
 
-##### POSEBNE ODREDBE
+### Glava peta: POSEBNE ODREDBE
 
 ###### Član 102
 
@@ -692,7 +696,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl106-st2"></a>U uverenju iz stava 1. ovog člana navodi se naziv propisa, datum kad je donesen, odnosno kad je prestao da važi i doslovni tekst odgovarajućih odredaba tog propisa.
 
-##### PRELAZNE I ZAVRŠNE ODREDBE
+### Glava šesta: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 107
 

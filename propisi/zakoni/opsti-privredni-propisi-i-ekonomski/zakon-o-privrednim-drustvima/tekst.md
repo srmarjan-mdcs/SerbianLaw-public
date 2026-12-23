@@ -4,6 +4,8 @@ o privrednim društvima
 
 "Službeni glasnik RS", br. 36 od 27. maja 2011, 99 od 27. decembra 2011, 83 od 5. avgusta 2014 - dr. zakon, 5 od 20. januara 2015, 44 od 8. juna 2018, 95 od 8. decembra 2018, 91 od 24. decembra 2019, 109 od 19. novembra 2021, 19 od 6. marta 2025.
 
+## DEO PRVI: OSNOVNE ODREDBE
+
 #### PREDMET ZAKONA
 
 ###### Član 1
@@ -29,8 +31,6 @@ o privrednim društvima
 <a id="cl4-st2"></a>Posebnim zakonom može se usloviti registracija ili obavljanje određene delatnosti izdavanjem prethodnog odobrenja, saglasnosti ili drugog akta nadležnog organa.
 
 <a id="cl4-st3"></a>Odluku o promeni pretežne delatnosti donosi skupština društva, ortaci, odnosno komplementari.
-
-##### **Službeni glasnik RS, broj 44/2018
 
 ###### Član 5 – Registracija
 
@@ -82,8 +82,6 @@ o privrednim društvima
 - 2) za stranca – lično ime, pol, broj pasoša i država izdavanja, odnosno evidencijski broj za stranca, odnosno broj lične karte stranca i zemlja izdavanja;
 - 3) za domaće pravno lice – poslovno ime, adresa sedišta i matični broj;
 - 4) za strano pravno lice – poslovno ime, adresa sedišta, broj pod kojim se to pravno lice vodi u matičnom registru i država u kojoj je to lice registrovano.
-
-##### **Službeni glasnik RS, broj 109/2021
 
 ###### Član 10 – Vreme trajanja društva
 
@@ -289,8 +287,6 @@ o privrednim društvima
 <a id="cl25-st4"></a>Prilikom zaključivanja pravnih poslova, odnosno preduzimanja pravnih radnji od strane društva, sudovi, državni organi, organizacije i lica koja vrše javna ovlašćenja, kao i druga pravna lica, ne mogu isticati primedbe u pogledu nekorišćenja pečata, niti se iste mogu isticati kao razlog za poništaj, raskid, odnosno nepunovažnost zaključenog pravnog posla, odnosno preduzete pravne radnje, čak i u slučaju kada je internim aktima društva propisano da društvo ima i koristi pečat u poslovanju.
 
 <a id="cl25-st5"></a>Društvo ne može isticati prema trećim savesnim licima nedostatke u pogledu forme poslovnih pisama i drugih dokumenata propisane ovim članom.
-
-##### **Službeni glasnik RS, broj 95/2018
 
 ###### Član 26 – Ograničenja prenosa i korišćenja naziva
 
@@ -785,8 +781,6 @@ o privrednim društvima
 
 <a id="cl67-st5"></a>Izuzetno od stava 1. ovog člana, u slučaju iz člana 65. stav 4. tač. 3) i 4) ovog zakona pravni posao, odnosno pravna radnja neće biti poništena ako treće lice iz člana 65. stav 3. tač. 3) i 4) ovog zakona nije znalo niti je moralo znati za postojanje ličnog interesa u vreme zaključenja pravnog posla, odnosno preduzimanja pravne radnje.
 
-##### **Službeni glasnik RS, broj 109/2021
-
 ###### Član 68 – Izuzetak od postojanja povrede pravila o odobravanju poslova u kojima postoji lični interes
 
 <a id="cl68-st1"></a>Neće se smatrati da je došlo do povrede pravila o odobravanju poslova u kojima postoji lični interes ako se u postupku po tužbi iz člana 67. ovog zakona dokaže:
@@ -884,6 +878,8 @@ o privrednim društvima
 - 1) naknadu štete;
 - 2) prenos na društvo koristi koju je to lice ostvarilo kao posledicu te povrede;
 - 3) isključenje tog lica kao člana društva, ako je to lice član društva.
+- 4) brisana je (vidi član 32. Zakona - 44/2018-27)
+- 5) brisana je (vidi član 32. Zakona - 44/2018-27)
 
 ##### 8.6. Pravila za podnošenje tužbi zbog povrede posebnih dužnosti
 
@@ -898,8 +894,6 @@ o privrednim društvima
 <a id="cl78-st2"></a>Ukoliko se u postupku po tužbi iz stava 1. ovog člana utvrdi postojanje povrede pravila o odobravanju poslova u kojima postoji lični interes lica iz člana 61. stav 1. tačka 4) ovog zakona, nadležni sud će izreći i meru privremenog ograničenja prava vršenja funkcije direktora, člana nadzornog odbora, zastupnika ili prokuriste u trajanju od 12 meseci.
 
 <a id="cl78-st3"></a>Sudsku odluku iz stava 2. ovog člana nadležni sud po pravnosnažnosti dostavlja Agenciji za privredne registre radi upisa u Centralnu evidenciju privremenih ograničenja prava lica iz člana 61. stav 1. tačka 4) ovog zakona registrovanih u Agenciji za privredne registre i brisanja tih lica iz nadležnog registra.
-
-##### **Službeni glasnik RS, broj 109/2021
 
 ###### Član 79 – Derivativna tužba
 
@@ -945,7 +939,7 @@ o privrednim društvima
 
 <a id="cl82-st4"></a>Ne smatra se povredom odredbe stava 2. ovog člana objavljivanje ili saopštavanje trećim licima akata odnosno dokumenata iz stava 1. ovog člana ako je to saopštavanje obaveza propisana zakonom.
 
-##### PREDUZETNIK
+## DEO DRUGI: PREDUZETNIK
 
 ###### Član 83 – Pojam preduzetnika
 
@@ -980,8 +974,6 @@ o privrednim društvima
 <a id="cl86-st6"></a>Na poslovno ime preduzetnika shodno se primenjuju odredbe čl. 23. do 27. i čl. 29. i 30. ovog zakona.
 
 <a id="cl86-st7"></a>Izuzetno od stava 6. ovog člana, poslovno ime preduzetnika ne može da sadrži reč „Srbijaˮ, izvedenice ove reči, uključujući i sve oblike koje asociraju na tu reč, kao i međunarodno priznatu troslovnu oznaku Republike Srbije „SRBˮ.
-
-##### **Službeni glasnik RS, broj 109/2021
 
 ###### Član 87 – Sedište preduzetnika i izdvojeno mesto obavljanja delatnosti
 
@@ -1088,6 +1080,10 @@ o privrednim društvima
 <a id="cl92-st2"></a>Na osnovu odluke iz stava 1. ovog člana vrši se istovremeno brisanje preduzetnika iz registra privrednih subjekata i registracija osnivanja privrednog društva iz stava 1. ovog člana koje preuzima sva prava i obaveze preduzetnika nastale iz poslovanja do trenutka osnivanja tog privrednog društva.
 
 <a id="cl92-st3"></a>Nakon gubitka svojstva preduzetnika u skladu sa stavom 2. ovog člana, to fizičko lice ostaje odgovorno celokupnom svojom imovinom za sve obaveze nastale u vezi sa obavljanjem delatnosti do trenutka brisanja preduzetnika iz registra.
+
+## DEO TREĆI: PRAVNE FORME PRIVREDNIH DRUŠTAVA
+
+### GLAVA I: ORTAČKO DRUŠTVO
 
 #### 1. Pojam i osnivanje
 
@@ -1359,6 +1355,8 @@ o privrednim društvima
 
 <a id="cl124-st5"></a>U slučaju da u roku od šest meseci od dana dostave zahteva iz stava 1. ovog člana društvo ne izvrši isplatu poveriocu ortaka, poverilac ortaka može zahtevati namirenje svog potraživanja na imovini društva do visine onoga što bi ortak primio u slučaju likvidacije društva, u skladu sa zakonom kojim se uređuje izvršenje i obezbeđenje.
 
+### GLAVA II: KOMANDITNO DRUŠTVO
+
 #### 1. Pojam, osnivanje i evidencija podataka o članovima društva
 
 ###### Član 125 – Pojam i odgovornost
@@ -1465,6 +1463,8 @@ o privrednim društvima
 
 <a id="cl138-st1"></a>Na prestanak komanditnog društva shodno se primenjuju odredbe ovog zakona o prestanku ortačkog društva.
 
+### GLAVA III: DRUŠTVO S OGRANIČENOM ODGOVORNOŠĆU
+
 #### 1. Pojam, odgovornost i sloboda ugovaranja
 
 ###### Član 139 – Pojam i odgovornost
@@ -1567,8 +1567,6 @@ o privrednim društvima
 
 <a id="cl147-st6"></a>Odluka iz stava 2. ovog člana obavezno sadrži poziv poveriocima da prijave svoja potraživanja radi obezbeđenja tih potraživanja, ako se smanjenje osnovnog kapitala vrši uz primenu odredaba člana 147a ovog zakona o zaštiti poverilaca.
 
-##### ***Službeni glasnik RS, broj 109/2021
-
 ###### Član 147a – Zaštita poverilaca
 
 <a id="cl147a-st1"></a>Odluka o smanjenju osnovnog kapitala društva objavljuje se u registru u neprekidnom trajanju od tri meseca počev od dana registracije u skladu sa članom 147. ovog zakona.
@@ -1601,8 +1599,6 @@ o privrednim društvima
 <a id="cl147b-st2"></a>Smanjenje osnovnog kapitala društva u slučaju iz stava 1. tačka 3) ovog člana može se vršiti samo ako društvo, prema objavljenom godišnjem finansijskom izveštaju za godinu koja prethodi godini u kojoj se odluka donosi, ne raspolaže neraspoređenom dobiti i rezervama koje se mogu koristiti za te namene, i to u iznosu koji ne može biti veći od iznosa gubitaka koji se pokrivaju.
 
 <a id="cl147b-st3"></a>Rezerve iz stava 1. tačka 4) ovog člana po sprovedenom smanjenju kapitala ne mogu biti veće od 10% osnovnog kapitala.
-
-##### **Službeni glasnik RS, broj 91/2019
 
 ###### Član 147v – Registracija smanjenja osnovnog kapitala i dejstvo registracije
 
@@ -2305,7 +2301,7 @@ o privrednim društvima
 
 <a id="cl198-st6"></a>Osnivačkim aktom određuje se da li je upravljanje društvom jednodomno ili dvodomno.
 
-##### 7.1.1. Sastav i delokrug
+##### 7.1. Skupština – 7.1.1. Sastav i delokrug
 
 ###### Član 199 – Sastav skupštine
 
@@ -2752,6 +2748,8 @@ o privrednim društvima
 
 <a id="cl244-st2"></a>Postupak iz stava 1. ovog člana je hitan i sud je dužan da odluku po zahtevu donese u roku od osam dana od dana prijema zahteva.
 
+### GLAVA IV: AKCIONARSKO DRUŠTVO
+
 #### 1. Osnovna pravila
 
 ###### Član 245 – Pojam i odgovornost za obaveze
@@ -2793,8 +2791,6 @@ o privrednim društvima
 <a id="cl248-st3"></a>Odluka o izdavanju akcija, odnosno drugih hartija od vrednosti mora da sadrži sve njihove bitne elemente, u skladu sa propisima kojima se uređuje tržište kapitala.
 
 <a id="cl248-st4"></a>Izdavanje akcija i drugih hartija od vrednosti javnom ponudom vrši se u skladu sa ovim zakonom i zakonom kojim se uređuje tržište kapitala.
-
-##### **Službeni glasnik RS, broj 91/2019
 
 ###### Član 249 – Jedinstvena evidencija akcionara
 
@@ -3254,8 +3250,6 @@ o privrednim društvima
 
 <a id="cl282-st5"></a>Odbor direktora, odnosno izvršni odbor ako je upravljanje društvom dvodomno, u obavezi je da prilikom svakog sticanja sopstvenih akcija proveri da li su uslovi iz stava 2. tač. 2) do 4) ovog člana ispunjeni i da o tome sačini pisani izveštaj.
 
-##### ***Službeni glasnik RS, broj 109/2021
-
 ###### Član 283 – Sticanje sopstvenih akcija kontrolnog društva
 
 <a id="cl283-st1"></a>Ako akcije društva stiče njegovo kontrolisano društvo, kao i ako te akcije stiče treće lice koje postupa u svoje ime, a za račun kontrolisanog društva, smatra se da je te akcije steklo kontrolno društvo i na takve akcije se primenjuju odredbe ovog zakona o sopstvenim akcijama.
@@ -3294,8 +3288,6 @@ o privrednim društvima
 
 <a id="cl285-st7"></a>Izuzetno od stava 1. ovog člana javno akcionarsko društvo može sticati sopstvene akcije i bez upućivanja ponude na osnovu programa otkupa sopstvenih akcija u skladu sa propisima kojima se uređuje tržište kapitala.
 
-##### **Službeni glasnik RS, broj 44/2018
-
 ###### Član 286 – Status sopstvenih akcija
 
 <a id="cl286-st1"></a>Sopstvene akcije ne daju pravo glasa.
@@ -3329,8 +3321,6 @@ o privrednim društvima
 <a id="cl288-st5"></a>Cena po kojoj društvo može otuđiti sopstvene akcije utvrđuje se shodnom primenom člana 260. ovog zakona.
 
 <a id="cl288-st6"></a>Na ostvarivanje, ograničavanje ili ukidanje prava preče kupovine iz ovog člana shodno se primenjuju odredbe čl. 277. i 278. ovog zakona.
-
-##### ***Službeni glasnik RS, broj 109/2021
 
 ###### Član 289 – Izveštavanje o sopstvenim akcijama
 
@@ -3497,8 +3487,6 @@ o privrednim društvima
 <a id="cl301-st2"></a>Iznos povećanja osnovnog kapitala iz stava 1. ovog člana u momentu donošenja odluke o uslovnom povećanju osnovnog kapitala ne može biti veći od 50% osnovnog kapitala društva, osim u slučaju iz stava 1. tačka 3) ovog člana kada ne može biti veći od 3% osnovnog kapitala društva.
 
 <a id="cl301-st3"></a>Odluka skupštine o uslovnom povećanju osnovnog kapitala koja nije u skladu sa odredbama ovog člana ništava je.
-
-##### **Službeni glasnik RS, broj 44/2018
 
 ###### Član 302 – Sadržaj odluke
 
@@ -3751,7 +3739,7 @@ o privrednim društvima
 
 <a id="cl326-st7"></a>Promena vrste organizacije upravljanja vrši se izmenom statuta.
 
-##### 7.1.1. Opšta pravila
+##### 7.1. Skupština – 7.1.1. Opšta pravila
 
 ###### Član 327 – Primena odredaba o skupštini
 
@@ -4609,8 +4597,6 @@ o privrednim društvima
 - 1) ne mogu se preneti na izvršne direktore društva;
 - 2) mogu se preneti u nadležnost skupštine samo odlukom odbora direktora, ako statutom nije drugačije određeno.
 
-##### **Službeni glasnik RS, broj 109/2021
-
 ###### Član 399 – Obaveza izveštavanja skupštine
 
 <a id="cl399-st1"></a>Odbor direktora na redovnoj sednici skupštine podnosi izveštaje o:
@@ -5031,8 +5017,6 @@ o privrednim društvima
 
 <a id="cl441-st3"></a>Nadzorni odbor odlučuje o davanju odobrenja u slučajevima postojanja ličnog interesa izvršnog direktora društva u skladu sa članom 66. ovog zakona.
 
-##### **Službeni glasnik RS, broj 109/2021
-
 ###### Član 442 – Obaveza izveštavanja skupštine
 
 <a id="cl442-st1"></a>Na obaveze izveštavanja nadzornog odbora shodno se primenjuju odredbe člana 399. ovog zakona.
@@ -5347,8 +5331,6 @@ o privrednim društvima
 
 <a id="cl465-st5"></a>Pravo akcionara iz stava 1. ovog člana može biti ograničeno samo u meri u kojoj je to potrebno radi uobičajene identifikacije akcionara.
 
-##### **Službeni glasnik RS, broj 109/2021
-
 ###### Član 466 – Pristup aktima i dokumentima po odluci suda
 
 <a id="cl466-st1"></a>Ako odbor direktora, odnosno izvršni odbor ako je upravljanje društvom dvodomno, ili sekretar društva, ako postoji, propusti da postupi po zahtevu iz člana 465. ovog zakona u roku od osam dana od dana prijema zahteva, podnosilac zahteva ima pravo da u narednom roku od 30 dana traži da sud u vanparničnom postupku naloži društvu da postupi po njegovom zahtevu.
@@ -5389,6 +5371,8 @@ o privrednim društvima
 - 5) otkup akcija koje poseduju akcionari koji su podneli tužbu od strane društva po vrednosti utvrđenoj u skladu sa članom 475. ovog zakona.
 
 <a id="cl469-st4"></a>Presudom iz stava 3. ovog člana sud može odrediti i naknadu štete od strane društva akcionarima koji su podneli tužbu.
+
+### GLAVA IVA: POSEBNA PRAVILA U POGLEDU PODSTICANJA DUGOROČNOG ANGAŽOVANJA AKCIONARA U JAVNIM AKCIONARSKIM DRUŠTVIMA
 
 #### 1. Institucionalni investitori, rukovodioci imovinom i savetnici za glasanje
 
@@ -5620,7 +5604,7 @@ o privrednim društvima
 
 <a id="cl469j-st1"></a>Odredbe čl. 469d–469i primenjuju se i na posrednike koji nemaju sedište ni sedište uprave, kada pružaju usluge u vezi sa akcijama privrednih društava koja imaju sedište u državi članici Evropske unije i čijim se akcijama trguje na regulisanom tržištu koje se nalazi ili posluje u državi članici Evropske unije.
 
-##### STICANJE I RASPOLAGANJE IMOVINOM VELIKE VREDNOSTI
+## DEO ČETVRTI: STICANJE I RASPOLAGANJE IMOVINOM VELIKE VREDNOSTI
 
 ###### Član 470 – Pojam i osnovne odredbe
 
@@ -5675,7 +5659,7 @@ o privrednim društvima
 
 <a id="cl473-st1"></a>Odredbe o sticanju, odnosno raspolaganju imovinom velike vrednosti shodno se primenjuju i na društvo s ograničenom odgovornošću, ako osnivačkim aktom nije drugačije određeno.
 
-##### POSEBNA PRAVA NESAGLASNIH AKCIONARA
+## DEO PETI: POSEBNA PRAVA NESAGLASNIH AKCIONARA
 
 ###### Član 474 – Pravo nesaglasnih akcionara na otkup akcija
 
@@ -5694,8 +5678,6 @@ o privrednim društvima
 <a id="cl474-st3"></a>Odluka iz stava 1. ovog člana mora sadržati odredbu o tome da stupa na snagu davanjem pisane izjave od strane predsednika odbora direktora, odnosno predsednika nadzornog odbora društva ako je upravljanje društvom dvodomno, da su sve obaveze društva u vezi sa otkupom akcija nesaglasnih akcionara u celosti izvršene u skladu sa čl. 475. i 476. ovog zakona, odnosno da nije bilo nesaglasnih akcionara.
 
 <a id="cl474-st4"></a>Na povlačenje akcija iz stava 1. tačka 7) ovog člana primenjuju se odgovarajuće odredbe zakona kojim se uređuje tržište kapitala.
-
-##### **Službeni glasnik RS, broj 44/2018
 
 ###### Član 475 – Postupak ostvarivanja prava na otkup akcija
 
@@ -5730,13 +5712,11 @@ o privrednim društvima
 
 <a id="cl476-st5"></a>Ako društvo ne postupi u skladu sa stavom 4. ovog člana u roku za izvršenje presude iz stava 4. ovog člana, svaki nesaglasni akcionar može tužbom nadležnom sudu tražiti isplatu razlike do pune vrednosti akcija, odnosno vrednost akcija koja je utvrđena tom presudom.
 
-##### **Službeni glasnik RS, broj 109/2021
-
 ###### Član 477 – Shodna primena na društvo s ograničenom odgovornošću
 
 <a id="cl477-st1"></a>Odredbe o pravima nesaglasnih akcionara shodno se primenjuju i na članove društva s ograničenom odgovornošću, osim ako je osnivačkim aktom tog društva drugačije određeno.
 
-##### PROMENA PRAVNE FORME
+## DEO ŠESTI: PROMENA PRAVNE FORME
 
 ###### Član 478 – Pojam promene pravne forme
 
@@ -5804,6 +5784,8 @@ o privrednim društvima
 - 2) zakonitim imaocima zamenljivih obveznica i varanata, odnosno drugih hartija od vrednosti sa posebnim pravima, osim akcija, obezbeđuju se najmanje ista posebna prava nakon promene pravne forme, osim ako je odlukom o izdavanju tih hartija od vrednosti drugačije određeno ili ako je drugačije ugovoreno sa njihovim imaocima;
 - 3) ortaci i komplementari koji su promenom pravne forme postali članovi društva koji su ograničeno odgovorni ostaju solidarno odgovorni sa društvom za obaveze društva nastale do registracije promene pravne forme u skladu sa zakonom o registraciji;
 - 4) prava trećih lica, koja predstavljaju terete na udelima, odnosno akcijama društva koje menja pravnu formu, prelaze na udele, odnosno akcije nove pravne forme društva.
+
+## DEO SEDMI: STATUSNE PROMENE
 
 #### 1. Pojam i vrste statusnih promena
 
@@ -6017,8 +5999,6 @@ o privrednim društvima
 
 <a id="cl498-st6"></a>U slučaju akcionarskog društva, odluka iz stava 1. ovog člana mora da sadrži odredbu o tome da stupa na snagu davanjem pisane izjave od strane predsednika odbora direktora, kao i predsednika nadzornog odbora ako je upravljanje društvom dvodomno, da su svi nesaglasni akcionari u celosti isplaćeni za vrednost svojih akcija u skladu sa članom 475. ovog zakona.
 
-##### **Službeni glasnik RS, broj 44/2018
-
 ###### Član 499 – Stupanje na snagu
 
 <a id="cl499-st1"></a>Ugovor o statusnoj promeni stupa na snagu kada ga odlukom iz člana 498. ovog zakona odobre skupštine svih društava koja učestvuju u statusnoj promeni, odnosno danom zaključenja tog ugovora ako je taj datum kasniji, ako ugovorom nije predviđeno da stupa na snagu nekog kasnijeg datuma.
@@ -6204,6 +6184,8 @@ o privrednim društvima
 
 <a id="cl514-st3"></a>Za štetu ne odgovaraju lica iz stava 1. ovog člana ako se kontrolisano društvo pripaja svom jedinom članu.
 
+## DEO SEDMI A PREKOGRANIČNO PRIPAJANJE I SPAJANJE PRIVREDNIH DRUŠTAVA
+
 #### 1. Pojam i osnovne odredbe
 
 ###### Član 514a – Prekogranično pripajanje
@@ -6341,7 +6323,7 @@ o privrednim društvima
 
 <a id="cl514m-st1"></a>Odredbe ovog dela zakona o prekograničnim pripajanjima shodno se primenjuju na prekogranična spajanja.
 
-##### PRINUDNI OTKUP AKCIJA I PRAVO NA PRODAJU AKCIJA
+## DEO OSMI: PRINUDNI OTKUP AKCIJA I PRAVO NA PRODAJU AKCIJA
 
 ###### Član 515 – Uslovi za prinudni otkup
 
@@ -6368,8 +6350,6 @@ o privrednim društvima
 <a id="cl516-st8"></a>Način i rok isplate cene i prenosa akcija po osnovu prinudnog otkupa vrši se u skladu sa pravilima poslovanja Centralnog registra.
 
 <a id="cl516-st9"></a>Prenete akcije iz stava 8. ovog člana, upisuju se na račun otkupioca bez tereta, zabrane raspolaganja, ograničenja i prava trećih lica na tim akcijama.
-
-##### **Službeni glasnik RS, broj 109/2021
 
 ###### Član 517 – Materijali za sednicu skupštine
 
@@ -6436,6 +6416,8 @@ o privrednim društvima
 <a id="cl523-st2"></a>U slučajevima iz stava 1. ovog člana, preostali akcionari imaju pravo na prodaju svojih akcija u skladu sa članom 522. ovog zakona, po uslovima iz ponude, u roku od tri meseca od dana isteka ponuda za preuzimanje.
 
 <a id="cl523-st3"></a>Po isteku roka iz st. 1. i 2. ovog člana, utvrđivanje cene akcija kod ostvarivanja prava na prinudni otkup i prava na prodaju akcija vrši se u skladu sa čl. 515. i 516. ovog zakona.
+
+## DEO DEVETI: LIKVIDACIJA DRUŠTVA
 
 #### 1. Pojam i pokretanje likvidacije
 
@@ -6726,8 +6708,6 @@ o privrednim društvima
 
 <a id="cl547a-st6"></a>Od dana objavljivanja oglasa o prinudnoj likvidaciji društvo ne može registrovati promene podataka u registru privrednih subjekata i Centralnom registru.
 
-##### **Službeni glasnik RS, broj 109/2021
-
 ###### Član 547b – Okončanje postupka prinudne likvidacije
 
 <a id="cl547b-st1"></a>Nakon isteka roka iz člana 547. stav 4. ovog zakona, registrator koji vodi registar privrednih subjekata, u daljem roku od 30 dana, po službenoj dužnosti donosi akt o brisanju društva i briše društvo iz registra, u skladu sa zakonom o registraciji.
@@ -6741,6 +6721,8 @@ o privrednim društvima
 <a id="cl548-st3"></a>Izuzetno od stava 2. ovog člana, kontrolni član društva s ograničenom odgovornošću i kontrolni akcionar akcionarskog društva odgovara neograničeno solidarno za obaveze društva i nakon brisanja društva iz registra.
 
 <a id="cl548-st4"></a>Potraživanja poverilaca društva prema članovima društva iz stava 3. ovog člana zastarevaju u roku od tri godine od dana brisanja društva iz registra.
+
+## DEO DESETI: POVEZIVANJE PRIVREDNIH DRUŠTAVA
 
 #### 1. Osnovna pravila
 
@@ -6892,6 +6874,8 @@ o privrednim društvima
 
 <a id="cl566-st2"></a>Pravo na odgovarajuću zaštitu nemaju poverioci kontrolisanog društva čija su potraživanja obezbeđena ili koja bi u slučaju stečaja kontrolisanog društva bila u prvom ili drugom isplatnom redu u smislu zakona kojim se uređuje stečaj.
 
+## DEO JEDANAESTI: OGRANAK PRIVREDNOG DRUŠTVA I PREDSTAVNIŠTVO STRANOG PRIVREDNOG DRUŠTVA
+
 #### 1. Ogranak privrednog društva
 
 ###### Član 567 – Pojam ogranka
@@ -7003,6 +6987,8 @@ o privrednim društvima
 
 - 1) promene podataka iz člana 575. stav 2. ovog zakona;
 - 2) prestanak predstavništva.
+
+## DEO JEDANAESTI A EVROPSKO DRUŠTVO
 
 #### 1. Osnovne odredbe
 
@@ -7335,7 +7321,7 @@ o privrednim društvima
 
 <a id="cl577š-st1"></a>Registar privrednih subjekata u roku od mesec dana od dana registracije osnivanja evropskog društva, brisanja evropskog društva iz registra i prenosa sedišta, dostavlja Kancelariji za zvanična izdanja Evropskih zajednica obaveštenje o registrovanim podacima radi objavljivanja u „Službenom listu Evropske unijeˮ.
 
-##### POSLOVNA UDRUŽENJA
+## DEO DVANAESTI: POSLOVNA UDRUŽENJA
 
 ###### Član 578 – Poslovno udruženje
 
@@ -7354,6 +7340,8 @@ o privrednim društvima
 ###### Član 580 – Shodna primena propisa kojima se uređuje položaj udruženja
 
 <a id="cl580-st1"></a>Na pitanja u vezi sa poslovnim udruženjima koja nisu uređena ovim zakonom shodno se primenjuju propisi kojima se uređuje položaj udruženja.
+
+## DEO DVANAESTI A EVROPSKA EKONOMSKA INTERESNA GRUPACIJA
 
 #### 1. Osnovne odredbe
 
@@ -7660,7 +7648,9 @@ o privrednim društvima
 
 <a id="cl580č-st2"></a>Otvaranje stečaja nad grupacijom ne znači otvaranje stečaja nad članovima grupacije.
 
-##### KRIVIČNA DELA
+## DEO TRINAESTI: KAZNENE ODREDBE
+
+### GLAVA I: KRIVIČNA DELA
 
 ###### Član 581 – Davanje izjave neistinitog sadržaja
 
@@ -7694,7 +7684,7 @@ o privrednim društvima
 
 <a id="cl584-st3"></a>Uz kaznu zatvora sud može učiniocu izreći zabranu obavljanja funkcije, odnosno poziva u skladu sa Krivičnim zakonikom.
 
-##### PRIVREDNI PRESTUPI
+### GLAVA II: PRIVREDNI PRESTUPI
 
 ###### Član 585 – Privredni prestupi privrednog društva i odgovornog lica
 
@@ -7719,8 +7709,6 @@ o privrednim društvima
 - 14) se ne uskladi sa odredbama ovog zakona ili se ne uskladi u propisanom roku u skladu sa ovim zakonom.
 
 <a id="cl585-st2"></a>Za radnje iz stava 1. ovog člana, kazniće se za privredni prestup i odgovorno lice u društvu novčanom kaznom od 20.000 do 200.000 dinara.
-
-##### **Službeni glasnik RS, broj 109/2021
 
 ###### Član 586 – Privredni prestupi privrednog društva koje je javno akcionarsko društvo i odgovornog lica
 
@@ -7788,7 +7776,7 @@ o privrednim društvima
 
 <a id="cl586b-st2"></a>Za radnje iz stava 1. ovog člana, kazniće se za privredni prestup i odgovorno lice u posredniku novčanom kaznom od 40.000 do 200.000 dinara.
 
-##### PREKRŠAJI
+### GLAVA III: PREKRŠAJI
 
 ###### Član 587 – Prekršaji fizičkih lica
 
@@ -7816,7 +7804,7 @@ o privrednim društvima
 
 <a id="cl588-st3"></a>Za prekršaj iz stava 1. ovog člana može se na licu mesta naplatiti kazna u iznosu od 20.000 dinara.
 
-##### PRELAZNE I ZAVRŠNE ODREDBE
+## DEO ČETRNAESTI: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 589 – Obaveza usklađivanja kapitala
 
@@ -8150,3 +8138,7 @@ o privrednim društvima
 ###### Član 4
 
 <a id="izm-19-2025-cl4-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. januara 2027. godine.
+
+## Potpis i prilozi (posle člana 600)
+
+ODREDBE KOJE NISU UNETE U "PREČIŠĆENI TEKST" ZAKONA
