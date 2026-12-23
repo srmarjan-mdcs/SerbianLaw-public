@@ -196,6 +196,16 @@ o potvrđivanju Finansijskog protokola između Vlade Republike Srbije i Vlade Re
 
 <a id="cl2-st85"></a>U dva originalna primerka, na srpskom i francuskom jeziku, pri čemu su oba teksta podjednako verodostojna.
 
+<a id="cl2-st86"></a>Za Vladu Republike Srbije
+
+<a id="cl2-st87"></a>Siniša Mali
+
+<a id="cl2-st88"></a>Prvi potpredsednik Vlade
+
+<a id="cl2-st89"></a>Ministar finansija
+
+<a id="cl2-st90"></a>Za Vladu Republike Francuske
+
 #### Florence Ferrari
 
 ###### Član 3 – Ambasadroka Francuske u Srbiji

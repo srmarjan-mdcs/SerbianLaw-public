@@ -339,6 +339,8 @@ o potvrđivanju Ugovora između Republike Srbije i Kraljevine Maroko o izbegavan
 
 <a id="cl2-st53"></a>Mohamed Nažib Bulif, s.r.
 
+<a id="cl2-st54"></a>ministar
+
 #### nadležan za opšte poslove i
 
 ###### Član 3 – upravljanje

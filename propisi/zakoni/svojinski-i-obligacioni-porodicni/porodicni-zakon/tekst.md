@@ -2522,6 +2522,8 @@ PORODIČNI ZAKON
 
 <a id="cl341-st3"></a>(3) Žalbu protiv rešenja iz stava 2. ovog člana mogu izjaviti roditelji deteta ministarstvu nadležnom za porodičnu zaštitu u roku od 15 dana od dana prijema rešenja.
 
+## Jedanaesti deo: LIČNO IME
+
 ### I. ZAJEDNIČKE ODREDBE
 
 ###### Član 342 – Pojam
@@ -2644,7 +2646,7 @@ PORODIČNI ZAKON
 
 <a id="cl356-st1"></a>Ako je imalac prava na lično ime umro posle izvršene povrede, kao i ako je povreda izvršena posle smrti imaoca prava na lično ime, zaštitu prava na lično ime mogu zahtevati: lice koje je umrli odredio da se stara o zaštiti njegovog ličnog imena, supružnik, dete i roditelj umrlog.
 
-#### PRELAZNE I ZAVRŠNE ODREDBE
+## Dvanaesti deo: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 357 – Primena ovog zakona
 

@@ -260,8 +260,6 @@ o slobodnom pristupu informacijama od javnog značaja
 
 <a id="cl27-st2"></a>Upravni spor povodom ostvarivanja prava na slobodan pristup informacijama od javnog značaja je hitan.
 
-#### **Službeni glasnik RS, broj 105/2021
-
 ###### Član 28 – Obaveznost i izvršenje rešenja Poverenika
 
 <a id="cl28-st1"></a>Rešenja Poverenika su obavezujuća, konačna i izvršna.
@@ -430,8 +428,6 @@ o slobodnom pristupu informacijama od javnog značaja
 
 <a id="cl35-st2"></a>Poverenik može da pokrene postupak za ocenu ustavnosti i zakonitosti zakona i drugih opštih akata, kojima se uređuju pitanja od značaja za ostvarivanje prava na pristup informacijama od javnog značaja.
 
-#### ***Službeni glasnik RS, broj 105/2021
-
 ###### Član 36 – Izveštaji
 
 <a id="cl36-st1"></a>U roku od tri meseca od okončanja fiskalne godine, Poverenik podnosi Narodnoj skupštini godišnji izveštaj o radnjama preduzetim od strane organa vlasti u primeni ovog zakona, kao i o svojim radnjama i izdacima.
@@ -504,8 +500,6 @@ o slobodnom pristupu informacijama od javnog značaja
 ###### Član 40 – Uputstvo za izradu i objavljivanje informatora
 
 <a id="cl40-st1"></a>Poverenik izdaje uputstvo po kojem se izrađuje i objavljuje informator iz člana 39. ovog zakona i pruža savete, na zahtev organa vlasti u cilju pravilnog, potpunog i blagovremenog ispunjenja obaveze objavljivanja informatora.
-
-#### **Službeni glasnik RS, broj 105/2021
 
 ###### Član 41 – Održavanje nosača informacije
 

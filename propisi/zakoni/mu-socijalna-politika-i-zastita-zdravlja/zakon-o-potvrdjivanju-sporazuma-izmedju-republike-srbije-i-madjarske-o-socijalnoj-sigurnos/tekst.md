@@ -515,6 +515,8 @@ o potvrđivanju Sporazuma između Republike Srbije i Mađarske o socijalnoj sigu
 
 <a id="cl2-st219"></a>Andraš Doncev, s.r.
 
+<a id="cl2-st220"></a>Državni sekretar
+
 #### za parlamentarna pitanja u
 
 ###### Član 3 – Ministarstvu ljudskih resursa

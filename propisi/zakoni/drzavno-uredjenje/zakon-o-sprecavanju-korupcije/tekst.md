@@ -451,8 +451,6 @@ o sprečavanju korupcije
 
 <a id="cl46-st6"></a>Drugim zakonom ili propisom mogu da budu propisani i drugi poslovi ili delatnosti koje javni funkcioner ne može da obavlja za vreme vršenja javne funkcije.
 
-#### **Službeni glasnik RS, broj 80/2026
-
 ###### Član 47 – Davanje saveta
 
 <a id="cl47-st1"></a>Javni funkcioner ne sme da savetuje pravna i fizička lica o pitanjima u vezi sa javnom funkcijom na kojoj se nalazi, osim ako je na to obavezan.
@@ -1122,8 +1120,6 @@ o sprečavanju korupcije
 <a id="cl103-st6"></a>Za prekršaj iz stava 1. tač. 13) i 15) ovog člana kazniće se član porodice javnog funkcionera novčanom kaznom u iznosu od 100.000 do 150.000 dinara.
 
 <a id="cl103-st7"></a>Za prekršaj iz stava 1. tačka 17) ovog člana kazniće se lice kome je prestala javna funkcija novčanom kaznom u iznosu od 100.000 do 150.000 dinara.
-
-##### **Službeni glasnik RS, broj 80/2026
 
 ###### Član 104 – Prekršaji odgovornog lica u organu javne vlasti
 

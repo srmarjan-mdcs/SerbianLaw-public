@@ -4,7 +4,9 @@ o prekršajima
 
 "Službeni glasnik RS", br. 65 od 25. jula 2013, 13 od 19. februara 2016, 98 od 8. decembra 2016 - US, 91 od 24. decembra 2019 - dr. zakon, 91 od 24. decembra 2019, 112 od 12. oktobra 2022 - US
 
-#### OSNOVNE ODREDBE
+## Deo prvi: MATERIJALNO-PRAVNE ODREDBE
+
+### Glava I: OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet zakona
 
@@ -64,7 +66,7 @@ o prekršajima
 
 <a id="cl9-st1"></a>Prekršajni postupak neće se voditi niti će se izricati prekršajna sankcija protiv lica koja uživaju diplomatski imunitet, u slučaju postojanja reciprociteta.
 
-#### IZVRŠENJE PREKRŠAJA
+### Glava II: IZVRŠENJE PREKRŠAJA
 
 ###### Član 10 – Radnja izvršenja prekršaja
 
@@ -106,7 +108,7 @@ o prekršajima
 
 <a id="cl16-st1"></a>Za pokušaj prekršaja učinilac će se kazniti samo ako je to posebno propisano.
 
-#### ODGOVORNOST ZA PREKRŠAJ
+### Glava III: ODGOVORNOST ZA PREKRŠAJ
 
 ###### Član 17 – Subjekti odgovornosti
 
@@ -212,7 +214,7 @@ o prekršajima
 
 <a id="cl31-st2"></a>Strano pravno lice i odgovorno lice kazniće se za prekršaj učinjen na teritoriji Republike Srbije ako strano pravno lice ima poslovnu jedinicu ili predstavništvo u Republici Srbiji ili je prekršaj učinjen njegovim prevoznim sredstvom, ako propisom kojim je prekršaj regulisan nije nešto drugo predviđeno.
 
-#### PREKRŠAJNE SANKCIJE
+### Glava IV: PREKRŠAJNE SANKCIJE
 
 ###### Član 32
 
@@ -583,7 +585,7 @@ o prekršajima
 
 <a id="cl67-st1"></a>Ako je jednom presudom za više prekršaja utvrđeno više zaštitnih mera iste vrste za koje je propisano da će se izreći u određenom trajanju, izreći će se jedinstvena zaštitna mera koja je jednaka zbiru trajanja pojedinačno utvrđenih zaštitnih mera, s tim da ona ne može preći najvišu zakonsku granicu trajanja te vrste zaštitne mere.
 
-##### Glava V ODUZIMANJE IMOVINSKE KORISTI PRIBAVLJENE PREKRŠAJEM
+### Glava V ODUZIMANJE IMOVINSKE KORISTI PRIBAVLJENE PREKRŠAJEM
 
 ###### Član 68 – Osnov oduzimanja imovinske koristi
 
@@ -603,7 +605,7 @@ o prekršajima
 
 <a id="cl70-st1"></a>Ako je oštećenom u prekršajnom postupku dosuđen imovinskopravni zahtev, oduzimanje imovinske koristi izreći će se samo ukoliko ta korist prelazi dosuđeni imovinskopravni zahtev oštećenog.
 
-##### ODREDBE O MALOLETNICIMA
+### Glava VI: ODREDBE O MALOLETNICIMA
 
 ###### Član 71 – Odgovornost maloletnika za prekršaj
 
@@ -718,7 +720,7 @@ o prekršajima
 
 <a id="cl83-st2"></a>Ako je maloletnik postao punoletan posle donošenja odluke kojom je izrečena vaspitna mera, obustavlja se izvršenje te mere.
 
-##### ZASTARELOST
+### Glava VII: ZASTARELOST
 
 ###### Član 84 – Zastarelost pokretanja i vođenja prekršajnog postupka
 
@@ -752,7 +754,9 @@ o prekršajima
 
 <a id="cl85-st6"></a>Izvršenje kazne odnosno zaštitne mere zastareva u svakom slučaju kad protekne dva puta onoliko vremena koliko se po zakonu traži za izvršenje kazne, odnosno zaštitne mere.
 
-##### OSNOVNA NAČELA POSTUPKA
+## Deo drugi: PREKRŠAJNI POSTUPAK
+
+### Glava VIII: OSNOVNA NAČELA POSTUPKA
 
 ###### Član 86 – Načelo zakonitosti
 
@@ -854,7 +858,7 @@ o prekršajima
 
 <a id="cl99-st1"></a>Na prekršajni postupak shodno se primenjuju odredbe Zakonika o krivičnom postupku, ako ovim ili drugim zakonom nije drukčije određeno.
 
-##### ORGANI NADLEŽNI ZA VOĐENJE POSTUPKA
+### Glava IX: ORGANI NADLEŽNI ZA VOĐENJE POSTUPKA
 
 ###### Član 100 – Nadležnost
 
@@ -900,7 +904,7 @@ o prekršajima
 
 <a id="cl105-st1"></a>Ako je isto lice okrivljeno za više prekršaja pa su za vođenje prekršajnog postupka nadležna dva ili više sudova, nadležan je onaj sud koji je po zahtevu ovlašćenog organa prvi započeo postupak, a ako postupak još nije započet nadležan je sud kome je prvo podnesen zahtev za pokretanje prekršajnog postupka.
 
-##### Spajanje i razdvajanje prekršajnog postupka
+#### Spajanje i razdvajanje prekršajnog postupka
 
 ###### Član 106 – Spajanje
 
@@ -952,7 +956,7 @@ o prekršajima
 
 <a id="cl111-st3"></a>Protiv rešenja iz stava 1. ovog člana nije dozvoljena žalba.
 
-##### IZUZEĆE
+### Glava X: IZUZEĆE
 
 ###### Član 112 – Osnovi za izuzeće
 
@@ -1009,7 +1013,7 @@ o prekršajima
 
 <a id="cl117-st7"></a>Protiv rešenja kojim se zahtev za izuzeće usvaja nije dozvoljena žalba, a rešenje kojim se zahtev za izuzeće odbacuje ili odbija može se pobijati samo žalbom protiv presude.
 
-##### OKRIVLJENI
+### Glava XI: OKRIVLJENI
 
 ###### Član 118 – Okrivljeni i njegova prava
 
@@ -1071,7 +1075,7 @@ o prekršajima
 
 <a id="cl125-st2"></a>Branilac pravnog lica i odgovornog lica u tom pravnom licu ne može biti lice koje je u istom prekršajnom postupku imalo svojstvo predstavnika pravnog lica.
 
-##### OŠTEĆENI
+### Glava XII: OŠTEĆENI
 
 ###### Član 126
 
@@ -1090,7 +1094,7 @@ o prekršajima
 
 <a id="cl126-st5"></a>Žalba na rešenje kojim se izriče zabrana pristupa podnosi se u roku od tri dana od dana dostavljanja i ne odlaže izvršenje rešenja.
 
-##### JAVNI TUŽILAC I DRUGI ORGANI OVLAŠĆENI ZA PODNOŠENJE ZAHTEVA ZA POKRETANJE PREKRŠAJNOG POSTUPKA
+### Glava XIII: JAVNI TUŽILAC I DRUGI ORGANI OVLAŠĆENI ZA PODNOŠENJE ZAHTEVA ZA POKRETANJE PREKRŠAJNOG POSTUPKA
 
 ###### Član 127 – Javni tužilac kao stranka u postupku
 
@@ -1120,7 +1124,7 @@ o prekršajima
 
 <a id="cl128-st4"></a>Nadležni javni tužilac će o odluci iz stava 3. ovog člana pisanim putem obavestiti nadležni organ iz stava 1. ovog člana.
 
-##### PODNESCI I ZAPISNICI
+### Glava XIV: PODNESCI I ZAPISNICI
 
 ###### Član 129 – Podnesci
 
@@ -1202,7 +1206,7 @@ o prekršajima
 
 <a id="cl135-st5"></a>Zapisnik o većanju i glasanju zatvara se u poseban omot. Ovaj zapisnik može razgledati samo viši sud kad rešava o pravnom leku i u tom slučaju dužan je da zapisnik ponovo zatvori u poseban omot i da na omotu naznači da je razgledao zapisnik.
 
-##### Glava XV ROKOVI I VRAĆANJE U PREĐAŠNJE STANJE
+### Glava XV ROKOVI I VRAĆANJE U PREĐAŠNJE STANJE
 
 ###### Član 136 – Rokovi
 
@@ -1248,7 +1252,7 @@ o prekršajima
 
 <a id="cl139-st5"></a>Ako drugostepeni prekršajni sud dozvoli vraćanje u pređašnje stanje zbog propuštenog roka za žalbu, istom presudom će odlučiti o žalbi izjavljenoj protiv prvostepene odluke.
 
-##### TROŠKOVI PREKRŠAJNOG POSTUPKA
+### Glava XVI: TROŠKOVI PREKRŠAJNOG POSTUPKA
 
 ###### Član 140 – Šta obuhvataju troškovi
 
@@ -1317,7 +1321,7 @@ o prekršajima
 
 <a id="cl148-st1"></a>Propisi o naknadi troškova svedocima, veštacima i tumačima kao i drugi troškovi u krivičnom postupku shodno će se primenjivati u prekršajnom postupku.
 
-##### IMOVINSKOPRAVNI ZAHTEV
+### Glava XVII: IMOVINSKOPRAVNI ZAHTEV
 
 ###### Član 149 – Raspravljanje o imovinskopravnom zahtevu
 
@@ -1349,7 +1353,7 @@ o prekršajima
 
 <a id="cl152-st2"></a>Rok za naknadu štete i povraćaj stvari ne može biti duži od 15 dana od dana pravnosnažnosti presude.
 
-##### DONOŠENJE I SAOPŠTAVANJE ODLUKA
+### Glava XVIII: DONOŠENJE I SAOPŠTAVANJE ODLUKA
 
 ###### Član 153 – Vrste odluka
 
@@ -1395,7 +1399,7 @@ o prekršajima
 
 <a id="cl155-st6"></a>U prostoriji u kojoj se veća i glasa mogu biti prisutni samo članovi veća i zapisničar.
 
-##### DOSTAVLJANJE PISMENA I RAZMATRANJE SPISA
+### Glava XIX: DOSTAVLJANJE PISMENA I RAZMATRANJE SPISA
 
 ###### Član 156 – Dostavljanje pismena
 
@@ -1513,7 +1517,7 @@ o prekršajima
 
 <a id="cl166-st6"></a>Protiv rešenja o uskraćivanju razmatranja i prepisivanja spisa predmeta dozvoljena je žalba koja ne zadržava izvršenje rešenja.
 
-##### POKRETANJE PREKRŠAJNOG POSTUPKA
+### Glava XX: POKRETANJE PREKRŠAJNOG POSTUPKA
 
 ###### Član 167
 
@@ -1772,7 +1776,7 @@ o prekršajima
 
 <a id="cl185-st6"></a>Sud nije vezan za pravnu kvalifikaciju datu u zahtevu za pokretanje prekršajnog postupka odnosno u rešenju o pokretanju prekršajnog postupka.
 
-##### Glava XXI MERE ZA OBEZBEĐENJE PRISUSTVA OKRIVLJENOG
+### Glava XXI MERE ZA OBEZBEĐENJE PRISUSTVA OKRIVLJENOG
 
 ###### Član 186 – Vrste mera
 
@@ -1937,7 +1941,7 @@ o prekršajima
 
 <a id="cl199-st3"></a>O zadržavanju isprave izdaje se potvrda.
 
-##### SASLUŠANJE OKRIVLJENOG
+### Glava XXII: SASLUŠANJE OKRIVLJENOG
 
 ###### Član 200 – Način saslušanja
 
@@ -1997,7 +2001,7 @@ o prekršajima
 
 <a id="cl206-st2"></a>Ako okrivljeni ne razume jezik postupka, postaviće mu se pitanja preko prevodioca.
 
-##### SASLUŠANJE SVEDOKA
+### Glava XXIII: SASLUŠANJE SVEDOKA
 
 ###### Član 207 – Svojstvo svedoka
 
@@ -2105,7 +2109,7 @@ o prekršajima
 
 <a id="cl216-st9"></a>U slučaju da kažnjeno lice ne plati novčanu kaznu i troškove postupka, oni će se naplatiti prinudnim putem.
 
-##### UVIĐAJ I VEŠTAČENJE
+### Glava XXIV: UVIĐAJ I VEŠTAČENJE
 
 ###### Član 217 – Uviđaj
 
@@ -2175,7 +2179,7 @@ o prekršajima
 
 <a id="cl225-st1"></a>Odredbe ovog zakona koje se odnose na veštake primenjuju se shodno i na tumače.
 
-##### PRETRESANJE PROSTORIJA I LICA
+### Glava XXV: PRETRESANJE PROSTORIJA I LICA
 
 ###### Član 226 – Osnovi pretresanja
 
@@ -2233,7 +2237,7 @@ o prekršajima
 
 <a id="cl232-st2"></a>Ako se ne zna vlasnik, pa se ni u roku od jedne godine od dana objavljivanja oglasa niko ne javi za predmet, odnosno za novac dobijen prodajom predmeta, doneće se rešenje da predmet postaje javna svojina, ili da se novac unese u budžet Republike Srbije. Ovom odlukom ne dira se u pravo vlasnika da u parnici ostvaruje svojinska prava.
 
-##### SPORAZUM O PRIZNANJU PREKRŠAJA
+### Glava XXVI: SPORAZUM O PRIZNANJU PREKRŠAJA
 
 ###### Član 233 – Zaključivanje sporazuma
 
@@ -2298,7 +2302,7 @@ o prekršajima
 
 <a id="cl238-st4"></a>Ako je sporazumom o priznanju predviđeno odustajanje ovlašćenog podnosioca zahteva od prekršajnog gonjenja za prekršaje koji nisu obuhvaćeni sporazumom o priznanju, sud u odnosu na te prekršaje donosi presudu iz člana 253. ovog zakona.
 
-##### PRETRES
+### Glava XXVII: PRETRES
 
 ###### Član 239 – Određivanje pretresa
 
@@ -2360,7 +2364,7 @@ o prekršajima
 
 <a id="cl243-st6"></a>Kada u slučaju iz stava 5. ovog člana, okrivljeni i podnosilac zahteva izjave da ne traže da im se dostavi pismeno izrađena presuda i da se neće žaliti, okrivljenom će se uručiti, a podnosiocu zahteva dostaviti, samo prepis izreke presude.
 
-##### ODRŽAVANJE REDA
+### Glava XXVIII: ODRŽAVANJE REDA
 
 ###### Član 244 – Staranje o održavanju reda
 
@@ -2376,7 +2380,7 @@ o prekršajima
 
 <a id="cl244-st6"></a>Žalba protiv rešenja o kažnjavanju iz st. 2. do 4. ovog člana ne zadržava izvršenje rešenja.
 
-##### PREKID POSTUPKA
+### Glava XXIX: PREKID POSTUPKA
 
 ###### Član 245
 
@@ -2391,7 +2395,7 @@ o prekršajima
 
 <a id="cl245-st4"></a>O prekidu i nastavljanju postupka obavestiće se podnosilac zahteva, a u prekršajnom postupku iz oblasti carinskog, spoljnotrgovinskog i deviznog poslovanja i oštećeni.
 
-##### PRESUDA I DRUGE ODLUKE
+### Glava XXX: PRESUDA I DRUGE ODLUKE
 
 ###### Član 246 – Donošenje presude i drugih odluka
 
@@ -2511,7 +2515,7 @@ o prekršajima
 
 <a id="cl257-st2"></a>Zahtev okrivljenog u smislu stava 1. ovog člana unosi se u zapisnik uz njegov potpis.
 
-##### REDOVNI PRAVNI LEK
+### Glava XXXI: REDOVNI PRAVNI LEK
 
 ###### Član 258 – Izjavljivanje žalbe
 
@@ -2704,6 +2708,8 @@ o prekršajima
 
 <a id="cl279-st2"></a>Pri donošenju nove odluke sud je vezan zabranom propisanom u članu 96. ovog zakona.
 
+### Glava XXXII: VANREDNI PRAVNI LEKOVI
+
 #### 1. Zahtev za ponavljanje prekršajnog postupka
 
 ###### Član 280 – Razlozi za ponavljanje postupka
@@ -2812,7 +2818,7 @@ o prekršajima
 
 <a id="cl290-st5"></a>Zahtev za zaštitu zakonitosti ne odlaže izvršenje presude, ali Vrhovni kasacioni sud pri rešavanju o zahtevu može naložiti nadležnom sudu da odloži odnosno prekine izvršenje presude dok ne odluči o podignutom zahtevu.
 
-##### POSTUPAK PREMA MALOLETNICIMA
+### Glava XXXIII: POSTUPAK PREMA MALOLETNICIMA
 
 ###### Član 291 – Primena zakonskih odredbi
 
@@ -2876,7 +2882,7 @@ o prekršajima
 
 <a id="cl300-st1"></a>U postupku prema maloletniku uvek će se isključiti javnost.
 
-##### NAKNADA ŠTETE I VRAĆANJE NOVČANOG IZNOSA ZBOG NEOPRAVDANOG KAŽNJAVANJA
+### Glava XXXIV: NAKNADA ŠTETE I VRAĆANJE NOVČANOG IZNOSA ZBOG NEOPRAVDANOG KAŽNJAVANJA
 
 ###### Član 301 – Pravo na naknadu štete zbog neopravdanog kažnjavanja
 
@@ -2929,7 +2935,7 @@ o prekršajima
 
 <a id="cl306-st4"></a>Dok traje postupak kod nadležnog organa iz st. 1. do 3. ovog člana, ne teče zastarelost predviđena u članu 305. ovog zakona.
 
-##### IZVRŠENJE ODLUKA
+### Glava XXXV: IZVRŠENJE ODLUKA
 
 ###### Član 307 – Sticanje svojstva izvršnosti
 
@@ -3112,6 +3118,8 @@ o prekršajima
 
 <a id="cl323-st2"></a>Pravnosnažna presuda je izvršni naslov.
 
+### GLAVA XXXVI: JEDINSTVENI REGISTRI
+
 #### 1. Registar sankcija
 
 ###### Član 324
@@ -3235,7 +3243,7 @@ o prekršajima
 
 ###### Član 336 – Posledice upisa u registar novčanih kazni
 
-##### KOLIZIONE NORME I USTUPANJE PREDMETA NA IZVRŠENJE U ODNOSIMA IZMEĐU SUDOVA U REPUBLICI SRBIJI
+### Glava XXXVII: KOLIZIONE NORME I USTUPANJE PREDMETA NA IZVRŠENJE U ODNOSIMA IZMEĐU SUDOVA U REPUBLICI SRBIJI
 
 ###### Član 337 – Ustupanje izvršenja
 
@@ -3247,7 +3255,7 @@ o prekršajima
 
 <a id="cl338-st2"></a>Radi namirenja troškova izvršenja, sud koji je sproveo izvršenje zadržaće potrebnu sumu od naplaćenog iznosa.
 
-##### PRELAZNE I ZAVRŠNE ODREDBE
+### Glava XXXVIII: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 339
 

@@ -6,7 +6,7 @@ o učešću civila u međunarodnim misijama i operacijama van granica Republike 
 
 ### I. GLAVA PRVA
 
-#### 1. Predmet zakona i obim njegove primene
+#### OSNOVNE ODREDBE – 1. Predmet zakona i obim njegove primene
 
 ###### Član 1
 
@@ -102,7 +102,7 @@ o učešću civila u međunarodnim misijama i operacijama van granica Republike 
 
 ### II. GLAVA DRUGA
 
-#### 1. Planiranje
+#### PLANIRANJE, PRIPREMA, UPUĆIVANJE I POVLAČENJE IZ MEĐUNARODNIH MISIJA I OPERACIJA – 1. Planiranje
 
 ###### Član 14
 

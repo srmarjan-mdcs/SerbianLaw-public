@@ -120,7 +120,7 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Kraljevine Esva
 
 <a id="cl2-st39"></a>SAČINJENO U BEOGRADU, DANA 29. jula 2022. GODINE.
 
-#### KRALJEVINE ESVATINI
+#### ZA VLADU – REPUBLIKE SRBIJE – ZA VLADU – KRALJEVINE ESVATINI
 
 ###### Član 3
 

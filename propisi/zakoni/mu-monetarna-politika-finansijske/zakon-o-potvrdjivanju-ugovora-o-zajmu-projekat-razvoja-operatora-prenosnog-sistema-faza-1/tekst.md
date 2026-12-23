@@ -800,6 +800,194 @@ o potvrđivanju Ugovora o zajmu – Projekat razvoja operatora prenosnog sistema
 
 <a id="cl2-st380"></a>Ukupna cena projekta je (65) miliona američkih dolara, što je jednako (243,75) miliona saudijskih rijala, a očekuje se da će biti završen do kraja 2031. godine.
 
+<a id="cl2-st381"></a>PRILOG BR. (3) Plan otplate
+
+<a id="cl2-st382"></a>Broj rate
+
+<a id="cl2-st383"></a>Datum dospeća
+
+<a id="cl2-st384"></a>Iznos
+
+<a id="cl2-st385"></a>1
+
+<a id="cl2-st386"></a>01/02/2030
+
+<a id="cl2-st387"></a>8.125.000
+
+<a id="cl2-st388"></a>2
+
+<a id="cl2-st389"></a>01/08/2030
+
+<a id="cl2-st390"></a>8.125.000
+
+<a id="cl2-st391"></a>3
+
+<a id="cl2-st392"></a>01/02/2031
+
+<a id="cl2-st393"></a>8.125.000
+
+<a id="cl2-st394"></a>4
+
+<a id="cl2-st395"></a>01/08/2031
+
+<a id="cl2-st396"></a>8.125.000
+
+<a id="cl2-st397"></a>5
+
+<a id="cl2-st398"></a>01/02/2032
+
+<a id="cl2-st399"></a>8.125.000
+
+<a id="cl2-st400"></a>6
+
+<a id="cl2-st401"></a>01/08/2032
+
+<a id="cl2-st402"></a>8.125.000
+
+<a id="cl2-st403"></a>7
+
+<a id="cl2-st404"></a>01/02/2033
+
+<a id="cl2-st405"></a>8.125.000
+
+<a id="cl2-st406"></a>8
+
+<a id="cl2-st407"></a>01/08/2033
+
+<a id="cl2-st408"></a>8.125.000
+
+<a id="cl2-st409"></a>9
+
+<a id="cl2-st410"></a>01/02/2034
+
+<a id="cl2-st411"></a>8.125.000
+
+<a id="cl2-st412"></a>10
+
+<a id="cl2-st413"></a>01/08/2034
+
+<a id="cl2-st414"></a>8.125.000
+
+<a id="cl2-st415"></a>11
+
+<a id="cl2-st416"></a>01/02/2035
+
+<a id="cl2-st417"></a>8.125.000
+
+<a id="cl2-st418"></a>12
+
+<a id="cl2-st419"></a>01/08/2035
+
+<a id="cl2-st420"></a>8.125.000
+
+<a id="cl2-st421"></a>13
+
+<a id="cl2-st422"></a>01/02/2036
+
+<a id="cl2-st423"></a>8.125.000
+
+<a id="cl2-st424"></a>14
+
+<a id="cl2-st425"></a>01/08/2036
+
+<a id="cl2-st426"></a>8.125.000
+
+<a id="cl2-st427"></a>15
+
+<a id="cl2-st428"></a>01/02/2037
+
+<a id="cl2-st429"></a>8.125.000
+
+<a id="cl2-st430"></a>16
+
+<a id="cl2-st431"></a>01/08/2037
+
+<a id="cl2-st432"></a>8.125.000
+
+<a id="cl2-st433"></a>17
+
+<a id="cl2-st434"></a>01/02/2038
+
+<a id="cl2-st435"></a>8.125.000
+
+<a id="cl2-st436"></a>18
+
+<a id="cl2-st437"></a>01/08/2038
+
+<a id="cl2-st438"></a>8.125.000
+
+<a id="cl2-st439"></a>19
+
+<a id="cl2-st440"></a>01/02/2039
+
+<a id="cl2-st441"></a>8.125.000
+
+<a id="cl2-st442"></a>20
+
+<a id="cl2-st443"></a>01/08/2039
+
+<a id="cl2-st444"></a>8.125.000
+
+<a id="cl2-st445"></a>21
+
+<a id="cl2-st446"></a>01/02/2040
+
+<a id="cl2-st447"></a>8.125.000
+
+<a id="cl2-st448"></a>22
+
+<a id="cl2-st449"></a>01/08/2040
+
+<a id="cl2-st450"></a>8.125.000
+
+<a id="cl2-st451"></a>23
+
+<a id="cl2-st452"></a>01/02/2041
+
+<a id="cl2-st453"></a>8.125.000
+
+<a id="cl2-st454"></a>24
+
+<a id="cl2-st455"></a>01/08/2041
+
+<a id="cl2-st456"></a>8.125.000
+
+<a id="cl2-st457"></a>25
+
+<a id="cl2-st458"></a>01/02/2042
+
+<a id="cl2-st459"></a>8.125.000
+
+<a id="cl2-st460"></a>26
+
+<a id="cl2-st461"></a>01/08/2042
+
+<a id="cl2-st462"></a>8.125.000
+
+<a id="cl2-st463"></a>27
+
+<a id="cl2-st464"></a>01/02/2043
+
+<a id="cl2-st465"></a>8.125.000
+
+<a id="cl2-st466"></a>28
+
+<a id="cl2-st467"></a>01/08/2043
+
+<a id="cl2-st468"></a>8.125.000
+
+<a id="cl2-st469"></a>29
+
+<a id="cl2-st470"></a>01/02/2044
+
+<a id="cl2-st471"></a>8.125.000
+
+<a id="cl2-st472"></a>30
+
+<a id="cl2-st473"></a>01/08/2044
+
+<a id="cl2-st474"></a>8.125.000
+
 #### Ukupno
 
 ###### Član 3 – 243.750.000

@@ -4,7 +4,7 @@ o izvršenju vanzavodskih sankcija i mera
 
 "Službeni glasnik RS", br. 55 od 23. maja 2014, 87 od 13. novembra 2018.
 
-#### OSNOVNE ODREDBE
+### Glava prva: OSNOVNE ODREDBE
 
 ###### Član 1 – Sadržina zakona
 
@@ -32,7 +32,7 @@ o izvršenju vanzavodskih sankcija i mera
 
 <a id="cl3-st5"></a>Poverenička kancelarija može radi obavljanja poslova iz svoje nadležnosti angažovati stručnjake, kao i druga lica, u skladu sa zakonom.
 
-#### POLOŽAJ LICA UKLJUČENOG U IZVRŠENJE I OVLAŠĆENJA POVERENIKA
+### Glava druga: POLOŽAJ LICA UKLJUČENOG U IZVRŠENJE I OVLAŠĆENJA POVERENIKA
 
 ###### Član 4 – Položaj lica uključenog u izvršenje
 
@@ -124,7 +124,7 @@ o izvršenju vanzavodskih sankcija i mera
 
 <a id="cl10-st5"></a>Lice prema kojem se sprovodi izvršenje upoznaće se sa sadržinom pojedinačnog programa postupanja, kao i sa posledicama neizvršenja obaveza, prihvati ga svojim potpisom, posle čega je obavezno izvršavati utvrđene postupke i mere.
 
-#### NADZOR NAD IZVRŠENJEM OBAVEZA PREMA ODLUCI JAVNOG TUŽIOCA
+### Glava treća: NADZOR NAD IZVRŠENJEM OBAVEZA PREMA ODLUCI JAVNOG TUŽIOCA
 
 ###### Član 11 – Nadzor nad izvršenjem obaveza prema odluci javnog tužioca o odlaganju krivičnog gonjenja
 
@@ -160,7 +160,7 @@ o izvršenju vanzavodskih sankcija i mera
 
 <a id="cl16-st2"></a>Kada osumnjičeni ispuni obaveze Poverenik o tome, bez odlaganja, obaveštava nadležnog javnog tužioca i Povereničku službu.
 
-#### IZVRŠENJE VANZAVODSKIH SANKCIJA I MERA KOJE JE ODREDIO SUD
+### Glava četvrta: IZVRŠENJE VANZAVODSKIH SANKCIJA I MERA KOJE JE ODREDIO SUD
 
 ###### Član 17 – Nadzor nad izvršenjem mere kućnog pritvora
 
@@ -402,7 +402,7 @@ o izvršenju vanzavodskih sankcija i mera
 
 <a id="cl43-st2"></a>Ako osuđeni i posle upozorenja nastavi da grubo zanemaruje svoje radne obaveze, Poverenik će o tome izvestiti sud i Povereničku službu, uz navođenje činjenica, okolnosti i razloga.
 
-#### NADZOR NAD IZVRŠENJEM MERA ODREĐENIH UZ USLOVNI OTPUST
+### Glava peta: NADZOR NAD IZVRŠENJEM MERA ODREĐENIH UZ USLOVNI OTPUST
 
 ###### Član 44 – Izvršenje uslovnog otpusta
 
@@ -481,7 +481,7 @@ o izvršenju vanzavodskih sankcija i mera
 
 <a id="cl55-st3"></a>U slučaju iz stava 2. ovog člana nadležni sud će u roku od osam dana doneti odluku o opozivu uslovnog otpusta ili obavestiti Poverenika i osuđenog o nastavku izvršenja uslovnog otpusta.
 
-#### PRUŽANJE POMOĆI LICU POSLE IZVRŠENE KAZNE ZATVORA
+### Glava šesta: PRUŽANJE POMOĆI LICU POSLE IZVRŠENE KAZNE ZATVORA
 
 ###### Član 56 – Uslovi za izradu programa pomoći
 
@@ -505,7 +505,7 @@ o izvršenju vanzavodskih sankcija i mera
 
 <a id="cl57-st3"></a>Program se obustavlja, ako lice prema kojem se program pomoći sprovodi ne sarađuje.
 
-#### PRIMENA POSEBNIH MERA ZA SPREČAVANJE VRŠENJA KRIVIČNIH DELA PROTIV POLNE SLOBODE PREMA MALOLETNIM LICIMA
+### Glava sedma: PRIMENA POSEBNIH MERA ZA SPREČAVANJE VRŠENJA KRIVIČNIH DELA PROTIV POLNE SLOBODE PREMA MALOLETNIM LICIMA
 
 ###### Član 58 – Obavezno javljanje povereničkoj kancelariji
 
@@ -529,7 +529,7 @@ o izvršenju vanzavodskih sankcija i mera
 
 <a id="cl61-st1"></a>Organizaciju i rad Poverenika, izvršenje vanzavodskih sankcija i mera izrečenih u krivičnom, prekršajnom postupku ili drugom sudskom postupku koje se izvršavaju u zajednici uređuje ministar nadležan za poslove pravosuđa.
 
-#### NADZOR NAD IZVRŠENJEM VANZAVODSKIH SANKCIJA I MERA
+### Glava osma: NADZOR NAD IZVRŠENJEM VANZAVODSKIH SANKCIJA I MERA
 
 ###### Član 62 – Stručni nadzor
 
@@ -545,7 +545,7 @@ o izvršenju vanzavodskih sankcija i mera
 
 <a id="cl63-st1"></a>Propis o načinu vršenja nadzora nad izvršenjem vanzavodskih sankcija i mera donosi ministar nadležan za pravosuđe.
 
-#### ZAVRŠNE ODREDBE
+### Glava deveta: ZAVRŠNE ODREDBE
 
 ###### Član 64 – Rok za donošenje propisa za sprovođenje zakona
 

@@ -158,8 +158,6 @@ o Agenciji za privredne registre
 - 12b) imenuje stručna savetodavna tela za strateška, razvojna i metodološka pitanja, iz redova priznatih domaćih i međunarodnih stručnjaka iz oblasti koje se tiču poslova Agencije;**
 - 13) obavlja i druge poslove utvrđene zakonom i statutom.*
 
-#### **Službeni glasnik RS, broj 99/2011
-
 ###### Član 10a – Vođenje registara*
 
 <a id="cl10a-st1"></a>Agencija vodi registre preko registratora.*

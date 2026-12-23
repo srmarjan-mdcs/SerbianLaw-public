@@ -77,8 +77,6 @@ o ograničavanju raspolaganja imovinom u cilju sprečavanja terorizma i širenja
 
 <a id="cl4-st3"></a>Uprava o svakoj promeni na listi označenih lica iz stava 1. ovog člana obaveštava fizička i pravna lica koja su dužna da primenjuju radnje i mere za sprečavanje finansiranja terorizma, odnosno širenja oružja za masovno uništenje u skladu sa zakonom.
 
-##### **Službeni glasnik RS, broj 41/2018
-
 ###### Član 5 – Označavanje lica na predlog nadležnog državnog organa
 
 <a id="cl5-st1"></a>Ministarstvo nadležno za unutrašnje poslove ili nadležno javno tužilaštvo ili organ nadležan za bezbednosne i obaveštajne poslove ili Uprava podnosi Vladi pismeni i obrazloženi predlog akta za označavanje lica.

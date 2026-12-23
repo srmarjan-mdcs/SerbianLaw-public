@@ -4,7 +4,9 @@ o krivičnom postupku
 
 "Službeni glasnik RS", br. 72 od 28. septembra 2011, 101 od 30. decembra 2011, 121 od 24. decembra 2012, 32 od 8. aprila 2013, 45 od 22. maja 2013, 55 od 23. maja 2014, 35 od 21. maja 2019, 27 od 24. marta 2021 - US, 62 od 17. juna 2021 - US
 
-#### OSNOVNE ODREDBE
+## Deo prvi: OPŠTI DEO
+
+### Glava I: OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet zakonika
 
@@ -192,6 +194,8 @@ o krivičnom postupku
 
 <a id="cl20-st1"></a>Ako se u toku krivičnog postupka utvrdi da je okrivljeni umro, organ postupka će rešenjem obustaviti postupak.
 
+### Glava II: SUDSKA NADLEŽNOST
+
 #### 1. Sastav suda
 
 ###### Član 21 – Sastav sudskih veća
@@ -341,7 +345,7 @@ o krivičnom postupku
 
 <a id="cl36-st5"></a>Protiv rešenja donetog povodom sukoba nadležnosti žalba nije dozvoljena.
 
-##### IZUZEĆE
+### Glava III: IZUZEĆE
 
 ###### Član 37 – Razlozi za izuzeće
 
@@ -402,7 +406,7 @@ o krivičnom postupku
 
 <a id="cl42-st4"></a>Kad ovlašćena službena lica policije preduzimaju dokazne radnje na osnovu ovog zakonika, o njihovom izuzeću odlučuje javni tužilac. Ako prilikom preduzimanja ovih radnji učestvuje zapisničar, o njegovom izuzeću odlučuje ovlašćeno službeno lice policije koje preduzima radnju.
 
-##### JAVNI TUŽILAC
+### Glava IV: JAVNI TUŽILAC
 
 ###### Član 43 – Prava i dužnosti javnog tužioca
 
@@ -457,6 +461,8 @@ o krivičnom postupku
 - 2) na pretresu pred drugostepenim sudom u skladu sa članom 450. stav 5. ovog zakonika.
 
 <a id="cl49-st2"></a>U slučaju odustanka javnog tužioca u skladu sa stavom 1. ovog člana, oštećeni ima pravo da preuzme krivično gonjenje (član 52.).
+
+### Glava V: OŠTEĆENI, OŠTEĆENI KAO TUŽILAC I PRIVATNI TUŽILAC
 
 #### 1. Oštećeni
 
@@ -601,6 +607,8 @@ o krivičnom postupku
 ###### Član 67 – Shodna primena odredaba o oštećenom i oštećenom kao tužiocu
 
 <a id="cl67-st1"></a>Na privatnog tužioca shodno se primenjuju odredbe člana 53. stav 5, čl. 55. do 57. i člana 61. ovog zakonika.
+
+### Glava VI: OKRIVLJENI I BRANILAC
 
 #### 1. Okrivljeni
 
@@ -768,6 +776,8 @@ o krivičnom postupku
 
 <a id="cl81-st5"></a>O razrešenju branioca iz razloga navedenih u članu 80. stav 1. tač. 2) do 4) i stav 2. tačka 2) ovog zakonika javni tužilac ili predsednik suda će izvestiti nadležnu advokatsku komoru.
 
+### Glava VII: DOKAZI
+
 #### 1. Osnovne odredbe
 
 ###### Član 82 – Dokazivanje činjenica u postupku
@@ -846,7 +856,7 @@ o krivičnom postupku
 
 <a id="cl90-st4"></a>U skladu sa odredbama st. 1. do 3. ovog člana, prepoznavanje lica može se obaviti i na osnovu njegovog glasa.
 
-##### a. Osnovne odredbe
+##### b) Ispitivanje svedoka – a. Osnovne odredbe
 
 ###### Član 91 – Svedok
 
@@ -1053,7 +1063,7 @@ o krivičnom postupku
 
 <a id="cl112-st1"></a>Odredbe čl. 105. do 111. ovog zakonika shodno se primenjuju i na zaštitu prikrivenog islednika, veštaka, stručnog savetnika i stručno lice.
 
-##### a. Osnovne odredbe
+##### v) Veštačenje – a. Osnovne odredbe
 
 ###### Član 113 – Razlozi za veštačenje
 
@@ -1452,7 +1462,7 @@ o krivičnom postupku
 
 <a id="cl151-st3"></a>Javni tužilac i sud paze po službenoj dužnosti na postojanje razloga za privremeno oduzimanje predmeta.
 
-##### a. Osnovne odredbe
+##### i) Pretresanje – a. Osnovne odredbe
 
 ###### Član 152 – Predmet i osnov pretresanja
 
@@ -1575,8 +1585,6 @@ o krivičnom postupku
 <a id="cl162-st2"></a>Posebna dokazna radnja iz člana 183. ovog zakonika može se odrediti samo za krivično delo iz stava 1. tačka 1) ovog člana.
 
 <a id="cl162-st3"></a>Pod uslovima iz člana 161. ovog zakonika posebna dokazna radnja iz člana 166. ovog zakonika može se odrediti i za sledeća krivična dela: neovlašćeno iskorišćavanje autorskog dela ili predmeta srodnog prava (član 199. Krivičnog zakonika), oštećenje računarskih podataka i programa (član 298. stav 3. Krivičnog zakonika), računarska sabotaža (član 299. Krivičnog zakonika), računarska prevara (član 301. stav 3. Krivičnog zakonika) i neovlašćeni pristup zaštićenom računaru, računarskoj mreži i elektronskoj obradi podataka (član 302. Krivičnog zakonika).
-
-##### **Službeni glasnik RS, broj 35/2019
 
 ###### Član 163 – Postupanje sa prikupljenim materijalom
 
@@ -1772,6 +1780,8 @@ o krivičnom postupku
 <a id="cl187-st2"></a>Prikriveni islednik se poziva preko starešine (član 186. stav 1.) koji neposredno pre ispitivanja svojom izjavom pred sudom potvrđuje istovetnost prikrivenog islednika. Podaci o istovetnosti prikrivenog islednika koji se ispituje kao svedok predstavljaju tajne podatke.
 
 <a id="cl187-st3"></a>Sudska odluka se ne može zasnivati isključivo ili u odlučujućoj meri na iskazu prikrivenog islednika.
+
+### Glava VIII: MERE ZA OBEZBEĐENJE PRISUSTVA OKRIVLJENOG I ZA NESMETANO VOĐENJE KRIVIČNOG POSTUPKA
 
 #### 1. Osnovne odredbe
 
@@ -1974,7 +1984,7 @@ o krivičnom postupku
 
 <a id="cl209-st5"></a>Protiv rešenja kojim se određuje, produžava ili ukida mera iz stava 1. ovog člana stranke i branilac mogu izjaviti žalbu. Javni tužilac može izjaviti žalbu i protiv rešenja kojim je odbijen predlog za određivanje mere. Žalba ne zadržava izvršenje rešenja.
 
-##### a. Osnovne odredbe
+##### e) Pritvor – a. Osnovne odredbe
 
 ###### Član 210 – Osnovna pravila o određivanju pritvora
 
@@ -2107,6 +2117,8 @@ o krivičnom postupku
 
 <a id="cl223-st1"></a>Izvršenje mere pritvora bliže se uređuje aktom ministra nadležnog za poslove pravosuđa.
 
+### Glava IX: ROKOVI
+
 #### 1. Osnovne odredbe
 
 ###### Član 224 – Računanje rokova
@@ -2160,6 +2172,8 @@ o krivičnom postupku
 <a id="cl228-st2"></a>Protiv rešenja kojim se dozvoljava povraćaj u pređašnje stanje nije dozvoljena žalba.
 
 <a id="cl228-st3"></a>Kad je okrivljeni izjavio žalbu na rešenje kojim se ne dozvoljava povraćaj u pređašnje stanje, sud je dužan da ovu žalbu, zajedno sa žalbom protiv presude ili rešenja koje odgovara presudi, kao i sa odgovorom na žalbu i svim spisima, dostavi neposredno višem sudu na odlučivanje.
+
+### Glava X: PODNESCI I ZAPISNICI
 
 #### 1. Podnesci
 
@@ -2281,7 +2295,7 @@ o krivičnom postupku
 
 <a id="cl237-st3"></a>Posle završene istrage, sudija za prethodni postupak će postupiti po odredbama st. 1. i 2. ovog člana i u pogledu svih obaveštenja koja su, u smislu člana 282. stav 1. tačka 2) i stav 4. i člana 288. ovog zakonika, javnom tužiocu i policiji, dali građani, osim zapisnika iz člana 289. stav 4. ovog zakonika. Kad javni tužilac podigne optužnicu bez sprovođenja istrage (član 331. stav 5.), dostaviće spise u kojima se nalaze ovakva obaveštenja sudiji za prethodni postupak, koji će postupiti po odredbama ovog člana.
 
-##### a. Zapisnik o glavnom pretresu
+##### b) Posebne vrste zapisnika – a. Zapisnik o glavnom pretresu
 
 ###### Član 238 – Beleženje glavnog pretresa
 
@@ -2334,6 +2348,8 @@ o krivičnom postupku
 <a id="cl241-st5"></a>Zapisnik o većanju i glasanju zatvoriće se u poseban omot. Ovaj zapisnik može razgledati samo sud pravnog leka kad rešava o pravnom leku i u tom slučaju dužan je da zapisnik ponovo zatvori u poseban omot i da na omotu naznači da je razgledao zapisnik.
 
 <a id="cl241-st6"></a>Ako pisano obrazloženje nije dostavljeno predsedniku veća do isteka roka iz stava 4. ovog člana, zapisnik o većanju i glasanju će se zatvoriti u poseban omot bez pisanog obrazloženja.
+
+### Glava XI: DOSTAVLJANJE PISMENA I RAZMATRANJE SPISA
 
 #### 1. Dostavljanje pismena
 
@@ -2443,7 +2459,7 @@ o krivičnom postupku
 
 <a id="cl251-st2"></a>Pravo iz stava 1. ovog člana ima i oštećeni (član 50. stav 1. tačka 4) i stav 2.), oštećeni kao tužilac (član 58. stav 2.) i privatni tužilac (član 64. stav 2.).
 
-##### IMOVINSKOPRAVNI ZAHTEV
+### Glava XII: IMOVINSKOPRAVNI ZAHTEV
 
 ###### Član 252 – Opšti uslovi i predmet imovinskopravnog zahteva
 
@@ -2517,7 +2533,7 @@ o krivičnom postupku
 
 <a id="cl260-st2"></a>Ako se više oštećenih spore o svojini stvari, uputiće se na parnični postupak, a sud će u krivičnom postupku odrediti samo čuvanje stvari kao privremenu meru obezbeđenja.
 
-##### TROŠKOVI POSTUPKA
+### Glava XIII: TROŠKOVI POSTUPKA
 
 ###### Član 261 – Pojam i vrste troškova
 
@@ -2550,8 +2566,6 @@ o krivičnom postupku
 <a id="cl262-st2"></a>Ako nedostaju podaci o visini troškova, posebno rešenje o visini troškova doneće predsednik veća ili sudija pojedinac kada se ti podaci pribave.
 
 <a id="cl262-st3"></a>Kada je o troškovima krivičnog postupka odlučeno posebnim rešenjem, o žalbi protiv tog rešenja odlučuje veće (član 21. stav 4.).
-
-##### **Službeni glasnik RS, broj 27/2021 (Odluka US)
 
 ###### Član 263 – Skrivljeni troškovi
 
@@ -2596,6 +2610,8 @@ o krivičnom postupku
 ###### Član 268 – Donošenje podzakonskog propisa
 
 <a id="cl268-st1"></a>Naknada troškova postupka i visina paušalnog iznosa bliže se uređuje aktom ministra nadležnog za poslove pravosuđa.
+
+### Glava XIV: DONOŠENJE, SAOPŠTAVANJE I IZVRŠENJE ODLUKA
 
 #### 1. Donošenje i saopštavanje odluka
 
@@ -2688,6 +2704,10 @@ o krivičnom postupku
 ###### Član 279 – Donošenje podzakonskog propisa
 
 <a id="cl279-st1"></a>Način vođenja kaznene evidencije uređuje Vlada.
+
+## Deo drugi: TOK POSTUPKA
+
+### Glava XV: PREDISTRAŽNI POSTUPAK
 
 #### 1. Krivična prijava
 
@@ -2874,6 +2894,8 @@ o krivičnom postupku
 <a id="cl294-st4"></a>Osumnjičeni ima prava predviđena u članu 69. stav 1. ovog zakonika.
 
 <a id="cl294-st5"></a>Osumnjičeni mora imati branioca čim organ postupka iz stava 2. ovog člana donese rešenje o zadržavanju. Ako osumnjičeni sam, u roku od četiri časa, ne obezbedi branioca, javni tužilac će mu ga obezbediti po službenoj dužnosti, po redosledu sa spiska advokata koji dostavlja nadležna advokatska komora.
+
+### Glava XVI: ISTRAGA
 
 #### 1. Osnovne odredbe
 
@@ -3217,8 +3239,6 @@ o krivičnom postupku
 
 <a id="cl327-st4"></a>Sporazum o svedočenju se sačinjava u pisanom obliku i podnosi se sudu do završetka glavnog pretresa.
 
-##### **Službeni glasnik RS, broj 35/2019
-
 ###### Član 328 – Sadržaj sporazuma
 
 <a id="cl328-st1"></a>Sporazum o svedočenju osuđenog sadrži:
@@ -3242,7 +3262,7 @@ o krivičnom postupku
 
 <a id="cl330-st1"></a>Rešenje o prihvatanju sporazuma o svedočenju osuđenog obavezuje sud prilikom donošenja odluke o krivičnoj sankciji u ponovljenom postupku, pod uslovom da je osuđeni saradnik u potpunosti ispunio obaveze iz sporazuma.
 
-##### OPTUŽENJE
+### Glava XVII: OPTUŽENJE
 
 ###### Član 331 – Podizanje optužnice
 
@@ -3350,6 +3370,8 @@ o krivičnom postupku
 ###### Član 343 – Žalba na rešenje
 
 <a id="cl343-st1"></a>Protiv rešenja iz člana 337. stav 2. i čl. 338. i 339. ovog zakonika žalbu može izjaviti tužilac, a protiv rešenja iz člana 341. ovog zakonika žalbu može izjaviti okrivljeni.
+
+### Glava XVIII: GLAVNI PRETRES I PRESUDA
 
 #### 1. Glavni pretres
 
@@ -3525,7 +3547,7 @@ o krivičnom postupku
 
 <a id="cl361-st1"></a>Ako tužilac odustane od optužbe pre početka glavnog pretresa, predsednik veća će o tome obavestiti sva lica koja su bila pozvana na glavni pretres i rešenjem će obustaviti krivični postupak i dostaviti ga strankama, braniocu i oštećenom.
 
-##### a. Javnost glavnog pretresa
+##### b) Održavanje glavnog pretresa – a. Javnost glavnog pretresa
 
 ###### Član 362 – Opšte pravilo o javnosti
 
@@ -4261,9 +4283,11 @@ o krivičnom postupku
 
 <a id="cl431-st2"></a>Ako postoji nesaglasnost između overenog prepisa presude i njenog izvornika u pogledu podataka iz člana 424. ovog zakonika, rešenje o ispravci dostaviće se licima navedenim u članu 427. st. 5. i 6. ovog zakonika. U tom slučaju, rok za žalbu protiv presude teče od dana dostavljanja tog rešenja, protiv kojeg nije dozvoljena posebna žalba.
 
+### Glava XIX: POSTUPAK PO PRAVNIM LEKOVIMA
+
 #### 1. Redovni pravni lekovi
 
-##### a. Pravo na izjavljivanje žalbe
+##### a) Žalba protiv prvostepene presude – a. Pravo na izjavljivanje žalbe
 
 ###### Član 432 – Rok za izjavljivanje i suspenzivno dejstvo žalbe
 
@@ -4626,7 +4650,7 @@ o krivičnom postupku
 
 #### 2. Vanredni pravni lekovi
 
-##### a. Osnovne odredbe
+##### a) Zahtev za ponavljanje krivičnog postupka – a. Osnovne odredbe
 
 ###### Član 470 – O dozvoljenosti ponavljanja krivičnog postupka
 
@@ -4734,7 +4758,7 @@ o krivičnom postupku
 
 <a id="cl481-st3"></a>Pri izricanju nove presude, sud je vezan zabranom propisanom u članu 453. ovog zakonika.
 
-##### a. Osnovne odredbe
+##### b) Zahtev za zaštitu zakonitosti – a. Osnovne odredbe
 
 ###### Član 482 – O dozvoljenosti podnošenja zahteva
 
@@ -4840,6 +4864,10 @@ o krivičnom postupku
 <a id="cl494-st3"></a>Pred prvostepenim, odnosno apelacionim sudom, stranke mogu isticati nove činjenice i podnositi nove dokaze.
 
 <a id="cl494-st4"></a>Pri izricanju nove presude, sud je vezan zabranom propisanom u članu 453. ovog zakonika.
+
+## Deo treći: POSEBNI POSTUPCI
+
+### Glava XX: SKRAĆENI POSTUPAK
 
 #### 1. Opšte odredbe
 
@@ -5076,7 +5104,7 @@ o krivičnom postupku
 
 <a id="cl520-st2"></a>Ako je presuda objavljena u odsustvu optuženog, u obrazloženje će se uneti i upozorenje iz člana 519. stav 2. ovog zakonika.
 
-##### POSTUPCI ZA IZRICANJE MERA BEZBEDNOSTI
+### Glava XXI: POSTUPCI ZA IZRICANJE MERA BEZBEDNOSTI
 
 ###### Član 521 – Odredbe zakonika koje se primenjuju
 
@@ -5200,7 +5228,7 @@ o krivičnom postupku
 
 <a id="cl536-st2"></a>Protiv rešenja iz člana 535. st. 2. i 3. ovog zakonika vlasnik predmeta ima pravo na žalbu.
 
-##### POSTUPAK ZA ODUZIMANJE IMOVINSKE KORISTI
+### Glava XXII: POSTUPAK ZA ODUZIMANJE IMOVINSKE KORISTI
 
 ###### Član 537 – Odredbe zakonika koje se primenjuju
 
@@ -5248,7 +5276,7 @@ o krivičnom postupku
 
 <a id="cl543-st1"></a>Lice odnosno predstavnik pravnog lica (član 539. stav 1.) može podneti zahtev za ponavljanje krivičnog postupka u pogledu odluke o oduzimanju imovinske koristi.
 
-##### POSTUPCI ZA PREINAČENJE PRAVNOSNAŽNE PRESUDE
+### Glava XXIII: POSTUPCI ZA PREINAČENJE PRAVNOSNAŽNE PRESUDE
 
 ###### Član 544 – Odredbe zakonika koje se primenjuju
 
@@ -5377,7 +5405,7 @@ o krivičnom postupku
 
 <a id="cl561-st1"></a>Sud će presudom usvojiti zahtev za ublažavanje kazne i preinačiti pravnosnažnu osuđujuću presudu u pogledu odluke o kazni i osuđenom saradniku izreći kaznu u skladu sa članom 330. ovog zakonika.
 
-##### POSTUPCI ZA OSTVARIVANJE PRAVA OSUĐENOG
+### Glava XXIV: POSTUPCI ZA OSTVARIVANJE PRAVA OSUĐENOG
 
 ###### Član 562 – Odredbe zakonika koje se primenjuju
 
@@ -5435,7 +5463,7 @@ o krivičnom postupku
 
 #### 2. Postupci za rehabilitaciju i za prestanak mera bezbednosti ili pravne posledice osude
 
-##### a. Postupak za zakonsku rehabilitaciju
+##### a) Postupak za rehabilitaciju – a. Postupak za zakonsku rehabilitaciju
 
 ###### Član 569 – Pokretanje postupka
 
@@ -5556,6 +5584,8 @@ o krivičnom postupku
 
 <a id="cl582-st3"></a>Ako veće odbije molbu za prestanak mere bezbednosti ili pravne posledice osude, nova molba se može podneti po isteku jedne godine od dana pravnosnažnosti rešenja.
 
+### Glava XXV: POSTUPAK ZA OSTVARIVANJE PRAVA LICA NEOSNOVANO LIŠENOG SLOBODE ILI NEOSNOVANO OSUĐENOG
+
 #### 1. Opšte odredbe
 
 ###### Član 583 – Odredbe zakonika koje se primenjuju
@@ -5670,7 +5700,7 @@ o krivičnom postupku
 
 <a id="cl595-st5"></a>Staž osiguranja priznat u skladu sa članom 594. ovog zakonika u celini se uračunava u penzijski staž.
 
-##### POSTUPCI ZA IZDAVANJE POTERNICE ILI OBJAVE
+### Glava XXVI: POSTUPCI ZA IZDAVANJE POTERNICE ILI OBJAVE
 
 ###### Član 596 – Odredbe zakonika koje se primenjuju
 
@@ -5713,7 +5743,7 @@ o krivičnom postupku
 
 <a id="cl601-st1"></a>Organ koji je naredio izdavanje poternice ili objave dužan je da je odmah povuče kad se pronađe traženo lice ili predmet, ili kad nastupi zastarelost krivičnog gonjenja ili zastarelost izvršenja krivičnih sankcija ili drugi razlozi zbog kojih poternica ili objava nije više potrebna.
 
-##### PRELAZNE I ZAVRŠNE ODREDBE
+### Glava XXVII: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 602 – Računanje započetih rokova
 
@@ -5728,8 +5758,6 @@ o krivičnom postupku
 <a id="cl604-st1"></a>Zakonitost radnji preduzetih pre početka primene ovog zakonika ocenjivaće se po odredbama Zakonika o krivičnom postupku („Službeni list SRJ”, br. 70/01 i 68/02 i „Službeni glasnik RS”, br. 58/04, 85/05, 85/05 – dr. zakon, 115/05, 49/07, 122/08, 20/09 – dr. zakon, 72/09 i 76/10).
 
 <a id="cl604-st2"></a>Ako je u postupku za krivična dela za koja je posebnim zakonom određeno da postupa javno tužilaštvo posebne nadležnosti, koji je započet po odredbama ovog zakonika, a pre 1. oktobra 2013. godine rešenjem utvrđena nenadležnost posebnog odeljenja nadležnog višeg suda, zakonitost preduzetih radnji ocenjivaće se po odredbama ovog zakonika.
-
-##### **Službeni glasnik RS, broj 121/2012
 
 ###### Član 605 – Primena zakonika na lica koja su stekla status svedoka saradnika
 
@@ -5770,3 +5798,7 @@ o krivičnom postupku
 ###### Član 6
 
 <a id="izm-35-2019-cl6-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, izuzev odredaba čl. 1, 4. i 5. ovog zakona, koje stupaju na snagu 1. decembra 2019. godine.
+
+## Potpis i prilozi (posle člana 608)
+
+**Službeni glasnik RS, broj 121/2012

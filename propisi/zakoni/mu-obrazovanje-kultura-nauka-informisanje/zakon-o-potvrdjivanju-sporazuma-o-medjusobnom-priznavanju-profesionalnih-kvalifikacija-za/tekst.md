@@ -1601,6 +1601,16 @@ o potvrđivanju Sporazuma o međusobnom priznavanju profesionalnih kvalifikacija
 
 <a id="cl24-st267"></a>Ravnoteža između teorijske i praktične obuke, u pogledu svakog predmeta, obezbediti dovoljan značaj teoriji kako bi se održao univerzitetski karakter obuke.
 
+<a id="cl24-st268"></a>Član 4. Dokaz o formalnoj kvalifikaciji magistra farmacije
+
+<a id="cl24-st269"></a>Strana
+
+<a id="cl24-st270"></a>Dokaz o formalnim
+
+<a id="cl24-st271"></a>kvalifikacijama
+
+<a id="cl24-st272"></a>Organ koji dodeljuje dokaze o kvalifikacijama
+
 #### Potvrda koja prati dokaze o kvalifikacijama
 
 ###### Član 3 – Referenca

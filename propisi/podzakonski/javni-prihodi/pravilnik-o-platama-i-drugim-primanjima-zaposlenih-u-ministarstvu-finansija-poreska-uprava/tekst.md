@@ -40,6 +40,244 @@ o platama i drugim primanjima zaposlenih u Ministarstvu finansija – Poreska up
 
 <a id="cl5-st1"></a>Osnovni koeficijenti poreskih službenika jesu:
 
+<a id="cl5-st2"></a>Naziv zvanja
+
+<a id="cl5-st3"></a>Platna grupa
+
+<a id="cl5-st4"></a>Platni razred i visina koeficijenata
+
+<a id="cl5-st5"></a>1
+
+<a id="cl5-st6"></a>2
+
+<a id="cl5-st7"></a>3
+
+<a id="cl5-st8"></a>4
+
+<a id="cl5-st9"></a>5
+
+<a id="cl5-st10"></a>6
+
+<a id="cl5-st11"></a>7
+
+<a id="cl5-st12"></a>8
+
+<a id="cl5-st13"></a>Glavni poreski savetnik
+
+<a id="cl5-st14"></a>I
+
+<a id="cl5-st15"></a>3,74
+
+<a id="cl5-st16"></a>3,92
+
+<a id="cl5-st17"></a>4,12
+
+<a id="cl5-st18"></a>4,28
+
+<a id="cl5-st19"></a>4,47
+
+<a id="cl5-st20"></a>4,61
+
+<a id="cl5-st21"></a>4,78
+
+<a id="cl5-st22"></a>4,92
+
+<a id="cl5-st23"></a>Viši poreski savetnik
+
+<a id="cl5-st24"></a>II
+
+<a id="cl5-st25"></a>3,55
+
+<a id="cl5-st26"></a>3,68
+
+<a id="cl5-st27"></a>3,86
+
+<a id="cl5-st28"></a>3,99
+
+<a id="cl5-st29"></a>4,15
+
+<a id="cl5-st30"></a>4,30
+
+<a id="cl5-st31"></a>4,45
+
+<a id="cl5-st32"></a>4,73
+
+<a id="cl5-st33"></a>Poreski savetnik 1
+
+<a id="cl5-st34"></a>III
+
+<a id="cl5-st35"></a>3,36
+
+<a id="cl5-st36"></a>3,49
+
+<a id="cl5-st37"></a>3,62
+
+<a id="cl5-st38"></a>3,76
+
+<a id="cl5-st39"></a>3,88
+
+<a id="cl5-st40"></a>4,01
+
+<a id="cl5-st41"></a>4,14
+
+<a id="cl5-st42"></a>4,27
+
+<a id="cl5-st43"></a>Poreski savetnik
+
+<a id="cl5-st44"></a>IV
+
+<a id="cl5-st45"></a>3,18
+
+<a id="cl5-st46"></a>3,22
+
+<a id="cl5-st47"></a>3,26
+
+<a id="cl5-st48"></a>3,42
+
+<a id="cl5-st49"></a>3,52
+
+<a id="cl5-st50"></a>3,61
+
+<a id="cl5-st51"></a>3,75
+
+<a id="cl5-st52"></a>3,88
+
+<a id="cl5-st53"></a>Mlađi poreski savetnik
+
+<a id="cl5-st54"></a>V
+
+<a id="cl5-st55"></a>2,87
+
+<a id="cl5-st56"></a>2,96
+
+<a id="cl5-st57"></a>3,05
+
+<a id="cl5-st58"></a>3,14
+
+<a id="cl5-st59"></a>3,23
+
+<a id="cl5-st60"></a>3,32
+
+<a id="cl5-st61"></a>3,41
+
+<a id="cl5-st62"></a>3,58
+
+<a id="cl5-st63"></a>Viši poreski saradnik
+
+<a id="cl5-st64"></a>VI
+
+<a id="cl5-st65"></a>2,12
+
+<a id="cl5-st66"></a>2,21
+
+<a id="cl5-st67"></a>2,31
+
+<a id="cl5-st68"></a>2,41
+
+<a id="cl5-st69"></a>2,52
+
+<a id="cl5-st70"></a>2,64
+
+<a id="cl5-st71"></a>2,76
+
+<a id="cl5-st72"></a>2,89
+
+<a id="cl5-st73"></a>Poreski saradnik
+
+<a id="cl5-st74"></a>VII
+
+<a id="cl5-st75"></a>1,98
+
+<a id="cl5-st76"></a>2,04
+
+<a id="cl5-st77"></a>2,13
+
+<a id="cl5-st78"></a>2,22
+
+<a id="cl5-st79"></a>2,32
+
+<a id="cl5-st80"></a>2,43
+
+<a id="cl5-st81"></a>2,54
+
+<a id="cl5-st82"></a>2,65
+
+<a id="cl5-st83"></a>Mlađi poreski saradnik
+
+<a id="cl5-st84"></a>VIII
+
+<a id="cl5-st85"></a>1,83
+
+<a id="cl5-st86"></a>1,91
+
+<a id="cl5-st87"></a>2,00
+
+<a id="cl5-st88"></a>2,09
+
+<a id="cl5-st89"></a>2,19
+
+<a id="cl5-st90"></a>2,29
+
+<a id="cl5-st91"></a>2,40
+
+<a id="cl5-st92"></a>2,51
+
+<a id="cl5-st93"></a>Viši poreski referent
+
+<a id="cl5-st94"></a>IX
+
+<a id="cl5-st95"></a>1,74
+
+<a id="cl5-st96"></a>1,82
+
+<a id="cl5-st97"></a>1,90
+
+<a id="cl5-st98"></a>1,98
+
+<a id="cl5-st99"></a>2,07
+
+<a id="cl5-st100"></a>2,17
+
+<a id="cl5-st101"></a>2,26
+
+<a id="cl5-st102"></a>2,37
+
+<a id="cl5-st103"></a>Poreski referent
+
+<a id="cl5-st104"></a>X
+
+<a id="cl5-st105"></a>1,53
+
+<a id="cl5-st106"></a>1,60
+
+<a id="cl5-st107"></a>1,67
+
+<a id="cl5-st108"></a>1,75
+
+<a id="cl5-st109"></a>1,83
+
+<a id="cl5-st110"></a>1,92
+
+<a id="cl5-st111"></a>1,99
+
+<a id="cl5-st112"></a>2,08
+
+<a id="cl5-st113"></a>Mlađi poreski referent
+
+<a id="cl5-st114"></a>XI
+
+<a id="cl5-st115"></a>1,40
+
+<a id="cl5-st116"></a>1,47
+
+<a id="cl5-st117"></a>1,54
+
+<a id="cl5-st118"></a>1,62
+
+<a id="cl5-st119"></a>1,70
+
+<a id="cl5-st120"></a>1,79
+
 #### 1,88
 
 ###### Član 6 – 1,97

@@ -776,8 +776,6 @@ o osnovama sistema obrazovanja i vaspitanja
 
 <a id="cl43-st4"></a>Zavod je dužan da objavi izveštaj o rezultatima nacionalnih i međunarodnih ispita i istraživanja i nacionalne izveštaje o spoljašnjem vrednovanju kvaliteta rada ustanova, u roku od 30 dana od dana izrade izveštaja.
 
-##### **Službeni glasnik RS, broj 129/2021
-
 ###### Član 44 – Centar za osiguranje kvaliteta rada ustanova
 
 <a id="cl44-st1"></a>Zavod za vrednovanje kvaliteta obrazovanja i vaspitanja u okviru Centra za osiguranje kvaliteta rada ustanova obavlja sledeće stručne poslove:
@@ -1231,8 +1229,6 @@ o osnovama sistema obrazovanja i vaspitanja
 
 <a id="cl73-st19"></a>Razredni ispit polaže učenik koji nije ocenjen iz obaveznog predmeta, izbornog predmeta i aktivnosti, ukoliko nije pohađao nastavu više od trećine ukupnog godišnjeg broja časova tog obaveznog predmeta, izbornog predmeta i aktivnosti i ukoliko se ocenjivanjem utvrdi da nije dostigao obrazovne standarde na osnovnom nivou, u skladu sa posebnim zakonom.
 
-##### ***Službeni glasnik RS, broj 19/2025
-
 ###### Član 74 – Vladanje učenika
 
 <a id="cl74-st1"></a>Vladanje učenika prvog razreda osnovnog obrazovanja i vaspitanja ocenjuje se u toku i na kraju prvog i drugog polugodišta opisnom ocenom koja ne utiče na opšti uspeh učenika.
@@ -1296,8 +1292,6 @@ o osnovama sistema obrazovanja i vaspitanja
 <a id="cl76-st16"></a>Podatak da je obrazovanje stečeno u skladu sa stavom 6. tač. 2) i 3) ovog člana unosi se u odgovarajući deo obrasca javne isprave.
 
 <a id="cl76-st17"></a>Bliže uputstvo za ostvarivanje IOP-a, njegovu primenu i vrednovanje donosi ministar.
-
-##### **Službeni glasnik RS, broj 92/2023
 
 ###### Član 77 – Interresorna komisija
 
@@ -1446,8 +1440,6 @@ o osnovama sistema obrazovanja i vaspitanja
 <a id="cl82-st17"></a>Kada je poništen ispit direktor obrazuje novu komisiju u čijem sastavu ne mogu da budu članovi komisije čiji je ispit poništen.
 
 <a id="cl82-st18"></a>Ocena komisije je konačna.
-
-#### ***Službeni glasnik RS, broj 19/2025
 
 ###### Član 82a – Prigovor na ispite kojima se završava nivo obrazovanja
 
@@ -1796,8 +1788,6 @@ o osnovama sistema obrazovanja i vaspitanja
 
 <a id="cl98-st14"></a>Učenici mlađi od 15 godina ne mogu da se angažuju u proširenoj delatnosti ustanove, a učenici stariji od 15 i mlađi od 18 godina mogu se angažovati u skladu sa propisima u oblasti rada.
 
-##### **Službeni glasnik RS, broj 92/2023
-
 ###### Član 99 – Autonomija ustanove
 
 <a id="cl99-st1"></a>Autonomija ustanove, u smislu ovog zakona, podrazumeva izbor pojedinih sadržaja, načina ostvarivanja, saradnika u skladu sa potrebama, mogućnostima, interesovanjima, raspoloživim resursima, karakteristikama lokalne zajednice prilikom:
@@ -2068,8 +2058,6 @@ o osnovama sistema obrazovanja i vaspitanja
 
 <a id="cl117-st7"></a>Ako skupština jedinice lokalne samouprave ne pokrene postupak za preispitivanje akta o imenovanju, odnosno razrešenju organa upravljanja i ne usaglasi ga sa ovim zakonom, u roku iz stava 6. ovog člana, ministar razrešava postojeći i imenuje privremeni organ upravljanja ustanove najkasnije u roku od 15 dana.
 
-##### **Službeni glasnik RS, broj 92/2023
-
 ###### Član 118 – Privremeni organ upravljanja
 
 <a id="cl118-st1"></a>Ministar imenuje privremeni organ upravljanja ustanove ako jedinica lokalne samouprave ne imenuje organ upravljanja do isteka mandata prethodno imenovanim članovima organa upravljanja.
@@ -2135,8 +2123,6 @@ o osnovama sistema obrazovanja i vaspitanja
 <a id="cl120-st7"></a>Savet roditelja svoje predloge, pitanja i stavove upućuje organu upravljanja, direktoru, stručnim organima ustanove i učeničkom parlamentu.
 
 <a id="cl120-st8"></a>Način izbora saveta roditelja ustanove uređuje se statutom ustanove, a rad poslovnikom saveta.
-
-##### **Službeni glasnik RS, broj 129/2021
 
 ###### Član 121 – Lokalni savet roditelja
 
@@ -2400,8 +2386,6 @@ o osnovama sistema obrazovanja i vaspitanja
 
 <a id="cl130-st21"></a>Sednicama stručnih organa škole mogu da prisustvuju predstavnici učeničkog parlamenta, bez prava odlučivanja.
 
-##### **Službeni glasnik RS, broj 92/2023
-
 ###### Član 131 – Nadležnost stručnih organa, timova i pedagoškog kolegijuma
 
 <a id="cl131-st1"></a>Stručni organi, timovi i pedagoški kolegijum: staraju se o obezbeđivanju i unapređivanju kvaliteta obrazovno-vaspitnog rada ustanove; prate ostvarivanje školskog programa; staraju se o ostvarivanju ciljeva i standarda obrazovnih postignuća; razvoja kompetencija; vrednuju rezultate rada nastavnika, vaspitača i stručnog saradnika; prate i utvrđuju rezultate rada učenika i odraslih; preduzimaju mere za jedinstven i usklađen rad sa decom, učenicima i odraslima u procesu obrazovanja i vaspitanja i rešavaju druga stručna pitanja obrazovno-vaspitnog rada.
@@ -2559,8 +2543,6 @@ o osnovama sistema obrazovanja i vaspitanja
 
 <a id="cl139-st4"></a>Dokazi o ispunjenosti uslova iz stava tačke 1) i tač. 3)–6) ovog člana sastavni su deo prijave na konkurs, a dokaz iz stava 1. tač. 2) i 7) ovog člana pribavlja se pre zaključenja ugovora o radu.
 
-#### **Službeni glasnik RS, broj 19/2025
-
 ###### Član 140 – Obrazovanje nastavnika, vaspitača i stručnih saradnika
 
 <a id="cl140-st1"></a>Nastavnik, vaspitač i stručni saradnik jeste lice koje je steklo odgovarajuće visoko obrazovanje:
@@ -2607,8 +2589,6 @@ o osnovama sistema obrazovanja i vaspitanja
 <a id="cl141-st15"></a>Stepen i vrstu obrazovanja nastavnika verske nastave u školi, na predlog organa nadležnog za poslove odnosa sa crkvama i verskim zajednicama, po pribavljenom mišljenju tradicionalnih crkava i verskih zajednica, propisuje ministar.
 
 <a id="cl141-st16"></a>Izuzetno, poslove nastavnika određenih predmeta ili grupa predmeta u školi iz člana 89. st. 5. i 7. ovog zakona može da izvodi nastavnik ili asistent odgovarajuće visokoškolske ustanove ili zaposleni u naučnom institutu sa odgovarajućim zvanjem.
-
-#### **Službeni glasnik RS, broj 92/2023
 
 ###### Član 142 – Obrazovanje nastavnika, vaspitača i stručnih saradnika iz psiholoških, pedagoških i metodičkih disciplina
 
@@ -2787,8 +2767,6 @@ o osnovama sistema obrazovanja i vaspitanja
 
 <a id="cl151-st9"></a>Oblike stručnog usavršavanja, programe stalnog stručnog usavršavanja, sadržaj portfolija, način organizovanja i druga pitanja od značaja za stručno usavršavanje nastavnika verske nastave ministar propisuje na predlog organa nadležnog za poslove odnosa sa crkvama i verskim zajednicama, po pribavljenom mišljenju tradicionalnih crkava i verskih zajednica i Zavoda za unapređivanje obrazovanja i vaspitanja.
 
-#### **Službeni glasnik RS, broj 19/2025
-
 ###### Član 152 – Zasnivanje radnog odnosa u ustanovi
 
 <a id="cl152-st1"></a>Prijem u radni odnos u ustanovi čiji je osnivač Republika Srbija, autonomna pokrajina ili jedinica lokalne samouprave vrši se na osnovu preuzimanja zaposlenog sa liste zaposlenih za čijim radom je u potpunosti ili delimično prestala potreba i zaposlenih koji su zasnovali radni odnos sa nepunim radnim vremenom (u daljem tekstu: preuzimanje sa liste), kao i na osnovu preuzimanja zaposlenog koji nije na listi ili konkursa ako se nije moglo izvršiti preuzimanje.
@@ -2885,8 +2863,6 @@ o osnovama sistema obrazovanja i vaspitanja
 
 <a id="cl155-st10"></a>Radni odnos na određeno vreme nastavnika verske nastave prestaje pre isteka vremena na koje je zasnovan ako nadležni organ tradicionalne crkve ili verske zajednice povuče saglasnost za izvođenje verske nastave iz razloga navedenih u članu 139. stav 3. ovog zakona.
 
-#### ***Službeni glasnik RS, broj 19/2025
-
 ###### Član 156 – Probni rad
 
 <a id="cl156-st1"></a>Ustanova opštim aktom može da propiše obavezu ugovaranja probnog rada sa nastavnikom, vaspitačem i stručnim saradnikom koji ima licencu i koji se prima u radni odnos na neodređeno vreme.
@@ -2916,8 +2892,6 @@ o osnovama sistema obrazovanja i vaspitanja
 <a id="cl157-st7"></a>Izuzetno, obrazovno-vaspitni rad na srpskom jeziku u inostranstvu može da izvodi i lice koje nije u radnom odnosu na neodređeno vreme u školi u Republici Srbiji, a koje ima prebivalište na teritoriji zemlje u kojoj se ostvaruje obrazovno-vaspitni rad na srpskom jeziku u inostranstvu i koje ispunjava ostale uslove za lice koje ostvaruje obrazovno-vaspitni rad na srpskom jeziku u inostranstvu.
 
 <a id="cl157-st8"></a>Lice iz stava 6. ovog člana angažuje se na osnovu konkursa ili na predlog nadležnog diplomatsko-konzularnog predstavništva.
-
-#### **Službeni glasnik RS, broj 92/2023
 
 ###### Član 158 – Ugovor o izvođenju nastave
 
@@ -3217,8 +3191,6 @@ o osnovama sistema obrazovanja i vaspitanja
 
 <a id="cl176-st14"></a>Način dodele JOB-a i primene mera bezbednosti, propisuje ministar.
 
-#### **Službeni glasnik RS, broj 129/2021
-
 ###### Član 177 – Podaci u registru dece, učenika, odraslih i studenata
 
 <a id="cl177-st1"></a>Podaci iz evidencije o deci, učenicima i odraslima i o roditeljima, odnosno drugim zakonskim zastupnicima unose se u registar dece, učenika, odraslih i studenata preko JOB-a, u skladu sa ovim zakonom, i to:
@@ -3380,8 +3352,6 @@ o osnovama sistema obrazovanja i vaspitanja
 
 <a id="cl181a-st16"></a>Bliže uslove i način održavanja i administriranja informacionog sistema iz stava 1. ovog člana, zatim obrade, unosa i ažuriranja podataka, propisuje ministar.
 
-#### **Službeni glasnik RS, broj 19/2025
-
 ###### Član 182 – Primaoci podataka iz evidencija i registara
 
 <a id="cl182-st1"></a>Lice na koje se podaci odnose ostvaruje prava u skladu sa zakonom kojim se uređuje zaštita podataka o ličnosti.
@@ -3467,8 +3437,6 @@ o osnovama sistema obrazovanja i vaspitanja
 <a id="cl187-st4"></a>Bliže uslove i merila za utvrđivanje sredstava za ostvarivanje programa iz stava 2. tač. 1)–3) ovog člana propisuje ministar.
 
 <a id="cl187-st5"></a>Sredstva za ostvarivanje prava iz člana 79. stav 2. tačka 12) ovog zakona, za učenike koji pohađaju nastavu u školi iz člana 90. stav 2. ovog zakona, obezbeđuju se u budžetu Republike Srbije, na razdelu ministarstva nadležnog za unutrašnje poslove.
-
-#### **Službeni glasnik RS, broj 92/2023
 
 ###### Član 188 – Sredstva iz budžeta autonomne pokrajine
 

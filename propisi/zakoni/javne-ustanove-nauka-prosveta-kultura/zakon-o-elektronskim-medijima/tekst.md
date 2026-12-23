@@ -256,8 +256,6 @@ o elektronskim medijima
 - 3) razrešenjem iz razloga predviđenih ovim zakonom;
 - 4) podnošenjem ostavke Narodnoj skupštini u pismenoj formi, u kom slučaju mandat člana Saveta prestaje danom dostavljanja ostavke.*
 
-#### *vidi Autentično tumačenje - 63/2026-52
-
 ###### Član 19 – Prestanak mandata razrešenjem
 
 <a id="cl19-st1"></a>Narodna skupština može, na predlog najmanje 20 narodnih poslanika, razrešiti člana Saveta ako:

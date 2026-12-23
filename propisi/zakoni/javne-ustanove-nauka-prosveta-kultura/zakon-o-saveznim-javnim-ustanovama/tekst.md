@@ -213,8 +213,6 @@ o saveznim javnim ustanovama
 
 <a id="cl20-st4"></a>(4) Savezna javna ustanova, u obavljanju delatnosti od opšteg interesa koristi, upravlja i raspolaže sredstvima iz stava 1. ovog člana pod uslovima i na način utvrđen saveznim zakonom kojim je uređena imovina Savezne Republike Jugoslavije i ovim zakonom.*
 
-#### *Službeni list SRJ, broj 59/1998
-
 ###### Član 21 – Odlučivanje o sredstvima
 
 <a id="cl21-st1"></a>Savet savezne javne ustanove, uz prethodnu saglasnost Savezne vlade, odlučuje o:

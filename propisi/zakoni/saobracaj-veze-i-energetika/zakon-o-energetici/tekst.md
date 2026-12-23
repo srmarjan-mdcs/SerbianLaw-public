@@ -14,8 +14,6 @@ o energetici
 
 <a id="cl1-st3"></a>Ovim zakonom uređuju se proizvodnja, distribucija i snabdevanje toplotnom energijom kao energetske delatnosti.
 
-#### **Službeni glasnik RS, broj 94/2024
-
 ###### Član 2 – Značenje pojedinih izraza
 
 <a id="cl2-st1"></a>Pojedini izrazi koji se koriste u ovom zakonu imaju sledeće značenje:
@@ -452,8 +450,6 @@ o energetici
 - 7) pregled izvora snabdevanja sirovom naftom/derivatima nafte (uključujući geografsko poreklo uvezenih energenata koji su definisani u evropskim propisima o energetskoj statistici);
 - 8) podatke o kapacitetima za uvoz i izvoz sirove nafte i derivata nafte.
 
-#### **Službeni glasnik RS, broj 94/2024
-
 ###### Član 11a – Spremnost na rizike u elektroenergetskom sistemu
 
 <a id="cl11a-st1"></a>Za planiranje spremnosti na rizike i upravljanje rizicima u elektroenergetskom sektoru, identifikaciju nacionalnih scenarija elektroenergetske krize i izradu i sprovođenje plana spremnosti na rizik, nadležni organ je Ministarstvo.
@@ -723,8 +719,6 @@ o energetici
 <a id="cl16-st3"></a>Energetske delatnosti iz stava 1. tač. 3), 4), 9), 10), 11), 13), 15), 16), 24), 25) i 26) ovog člana su delatnosti od opšteg interesa u skladu sa posebnim zakonom.
 
 <a id="cl16-st4"></a>Energetska delatnost iz stava 1. tačka 5) ovog člana obavlja se u skladu sa odredbama ovog zakona.
-
-#### **Službeni glasnik RS, broj 94/2024
 
 ###### Član 17 – Uslovi za obavljanje energetskih delatnosti
 
@@ -1535,8 +1529,6 @@ o energetici
 <a id="cl57-st6"></a>U postupku odlučivanja o pojedinačnim pravima i obavezama pravnih i fizičkih lica, ukoliko ovim zakonom nije propisan poseban postupak, primenjuju se odredbe zakona kojim se uređuje opšti upravni postupak.
 
 <a id="cl57-st7"></a>Agencija je dužna da u skladu sa zakonom i drugim propisima čuva tajnost komercijalnih i drugih poverljivih poslovnih podataka koji su joj dostavljeni za obavljanje poslova iz njene nadležnosti.
-
-#### **Službeni glasnik RS, broj 94/2024
 
 ###### Član 58 – Izricanje mera i sankcija
 
@@ -2429,8 +2421,6 @@ o energetici
 <a id="cl116-st3"></a>Pravila iz stava 1. ovog člana se objavljuju na internet stranici operatora prenosnog sistema i Agencije.
 
 <a id="cl116-st4"></a>Agencija objavljuje odluku o davanju saglasnosti pravila iz stava 1. ovog člana u „Službenom glasniku Republike Srbije”.
-
-#### **Službeni glasnik RS, broj 94/2024
 
 ###### Član 117 – Priključenje na prenosni sistem
 

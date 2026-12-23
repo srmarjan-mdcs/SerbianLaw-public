@@ -139,7 +139,7 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Narodne Republi
 
 <a id="cl2-st49"></a>Sačinjeno u Beogradu, na dan 17. decembra 2014. godine, u dva primerka na srpskom, kineskom i engleskom jeziku, pri čemu su svi tekstovi jednako verodostojni. U slučaju razlike u tumačenju merodavan je tekst na engleskom jeziku.
 
-#### NARODNE REPUBLIKE KINE
+#### ZA VLADU – REPUBLIKE SRBIJE – ZA VLADU – NARODNE REPUBLIKE KINE
 
 ###### Član 3
 

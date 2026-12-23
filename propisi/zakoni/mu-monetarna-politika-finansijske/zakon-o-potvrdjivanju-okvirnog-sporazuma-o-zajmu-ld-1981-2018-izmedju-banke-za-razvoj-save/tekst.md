@@ -1484,6 +1484,18 @@ o potvrđivanju Okvirnog sporazuma o zajmu LD 1981 (2018) između Banke za razvo
 
 <a id="cl2-st672"></a>U POTVRDU TOGA, Strane su dovele do potpisivanja Sporazuma tako što su ga propisno ovlašćene potpisnice potpisale u četiri (4) primerka, od kojih je svaki jednako važeći. Jedan (1) primerak zadržava BRSE a tri (3) Zajmoprimac.
 
+<a id="cl2-st673"></a>Beograd, 4. april 2019. godine
+
+<a id="cl2-st674"></a>Za zajmoprimca
+
+<a id="cl2-st675"></a>Ime: Siniša Mali
+
+<a id="cl2-st676"></a>Titula: Ministar finansija
+
+<a id="cl2-st677"></a>Pariz, 15. april 2019. godine
+
+<a id="cl2-st678"></a>Za BRSE
+
 #### Ime: Rolf Wenzel
 
 ###### Član 3 – Titula: Guverner

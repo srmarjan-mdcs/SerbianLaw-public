@@ -110,7 +110,7 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Benin
 
 <a id="cl2-st32"></a>Sačinjeno u Kotonuu, dana 29. jula 2025. god. u dva originalna primerka, svaki na srpskom, francuskom i engleskom jeziku, pri čemu su svi tekstovi jednako verodostojni. U slučaju različitog tumačenja, verodostojan je tekst na engleskom jeziku.
 
-#### REPUBLIKE BENIN
+#### ZA VLADU – REPUBLIKE SRBIJE – ZA VLADU – REPUBLIKE BENIN
 
 ###### Član 3
 

@@ -242,6 +242,14 @@ o potvrđivanju Sporazuma o socijalnoj sigurnosti između Republike Srbije i Kan
 
 <a id="cl2-st62"></a>Sačinjeno u Beogradu, dana 12. aprila 2013. godine, u po dva originala na srpskom jeziku, engleskom jeziku i francuskom jeziku, pri čemu su svi tekstovi podjednako autentični.
 
+<a id="cl2-st63"></a>ZA REPUBLIKU SRBIJU
+
+<a id="cl2-st64"></a>potpredsednik Vlade i ministar rada, zapošljavanja i socijalne politike
+
+<a id="cl2-st65"></a>dr Jovan Krkobabić, s.r
+
+<a id="cl2-st66"></a>ZA KANADU
+
 #### ambasador Kanade u Republici Srbiji
 
 ###### Član 3 – Roman Vaščuk, s.r

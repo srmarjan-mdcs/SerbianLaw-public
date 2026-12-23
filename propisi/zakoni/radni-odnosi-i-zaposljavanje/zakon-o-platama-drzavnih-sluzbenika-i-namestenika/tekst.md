@@ -84,6 +84,206 @@ o platama državnih službenika i nameštenika
 
 <a id="cl13-st3"></a>Koeficijenti su sledeći:
 
+<a id="cl13-st4"></a>Grupe položaja i nazivi zvanja
+
+<a id="cl13-st5"></a>Platna grupa
+
+<a id="cl13-st6"></a>Platni razred
+
+<a id="cl13-st7"></a>1
+
+<a id="cl13-st8"></a>2
+
+<a id="cl13-st9"></a>3
+
+<a id="cl13-st10"></a>4
+
+<a id="cl13-st11"></a>5
+
+<a id="cl13-st12"></a>6
+
+<a id="cl13-st13"></a>7
+
+<a id="cl13-st14"></a>8
+
+<a id="cl13-st15"></a>Prva grupa položaja
+
+<a id="cl13-st16"></a>I
+
+<a id="cl13-st17"></a>9,00
+
+<a id="cl13-st18"></a>0
+
+<a id="cl13-st19"></a>Druga grupa položaja
+
+<a id="cl13-st20"></a>II
+
+<a id="cl13-st21"></a>8,00
+
+<a id="cl13-st22"></a>0
+
+<a id="cl13-st23"></a>Treća grupa položaja
+
+<a id="cl13-st24"></a>III
+
+<a id="cl13-st25"></a>7,11
+
+<a id="cl13-st26"></a>0
+
+<a id="cl13-st27"></a>Četvrta grupa položaja
+
+<a id="cl13-st28"></a>IV
+
+<a id="cl13-st29"></a>6,32
+
+<a id="cl13-st30"></a>0
+
+<a id="cl13-st31"></a>Peta grupa položaja
+
+<a id="cl13-st32"></a>V
+
+<a id="cl13-st33"></a>5,62
+
+<a id="cl13-st34"></a>0
+
+<a id="cl13-st35"></a>Viši savetnik
+
+<a id="cl13-st36"></a>VI
+
+<a id="cl13-st37"></a>3,96
+
+<a id="cl13-st38"></a>4,15
+
+<a id="cl13-st39"></a>4,36
+
+<a id="cl13-st40"></a>4,58
+
+<a id="cl13-st41"></a>4,81
+
+<a id="cl13-st42"></a>5,05
+
+<a id="cl13-st43"></a>5,30
+
+<a id="cl13-st44"></a>5,57
+
+<a id="cl13-st45"></a>Samostalni savetnik
+
+<a id="cl13-st46"></a>VII
+
+<a id="cl13-st47"></a>3,16
+
+<a id="cl13-st48"></a>3,32
+
+<a id="cl13-st49"></a>3,49
+
+<a id="cl13-st50"></a>3,66
+
+<a id="cl13-st51"></a>3,85
+
+<a id="cl13-st52"></a>4,04
+
+<a id="cl13-st53"></a>4,24
+
+<a id="cl13-st54"></a>4,45
+
+<a id="cl13-st55"></a>Savetnik
+
+<a id="cl13-st56"></a>VIII
+
+<a id="cl13-st57"></a>2,53
+
+<a id="cl13-st58"></a>2,66
+
+<a id="cl13-st59"></a>2,79
+
+<a id="cl13-st60"></a>2,93
+
+<a id="cl13-st61"></a>3,08
+
+<a id="cl13-st62"></a>3,23
+
+<a id="cl13-st63"></a>3,39
+
+<a id="cl13-st64"></a>3,56
+
+<a id="cl13-st65"></a>Saradnik
+
+<a id="cl13-st66"></a>IX
+
+<a id="cl13-st67"></a>1,90
+
+<a id="cl13-st68"></a>1,99
+
+<a id="cl13-st69"></a>2,09
+
+<a id="cl13-st70"></a>2,19
+
+<a id="cl13-st71"></a>2,30
+
+<a id="cl13-st72"></a>2,42
+
+<a id="cl13-st73"></a>2,54
+
+<a id="cl13-st74"></a>2,67
+
+<a id="cl13-st75"></a>Mlađi saradnik
+
+<a id="cl13-st76"></a>X
+
+<a id="cl13-st77"></a>1,65
+
+<a id="cl13-st78"></a>1,73
+
+<a id="cl13-st79"></a>1,82
+
+<a id="cl13-st80"></a>1,91
+
+<a id="cl13-st81"></a>2,00
+
+<a id="cl13-st82"></a>2,10
+
+<a id="cl13-st83"></a>2,21
+
+<a id="cl13-st84"></a>2,32
+
+<a id="cl13-st85"></a>Referent
+
+<a id="cl13-st86"></a>XI
+
+<a id="cl13-st87"></a>1,55
+
+<a id="cl13-st88"></a>1,63
+
+<a id="cl13-st89"></a>1,71
+
+<a id="cl13-st90"></a>1,79
+
+<a id="cl13-st91"></a>1,88
+
+<a id="cl13-st92"></a>1,98
+
+<a id="cl13-st93"></a>2,07
+
+<a id="cl13-st94"></a>2,18
+
+<a id="cl13-st95"></a>Mlađi referent
+
+<a id="cl13-st96"></a>XII
+
+<a id="cl13-st97"></a>1,40
+
+<a id="cl13-st98"></a>1,47
+
+<a id="cl13-st99"></a>1,54
+
+<a id="cl13-st100"></a>1,62
+
+<a id="cl13-st101"></a>1,70
+
+<a id="cl13-st102"></a>1,79
+
+<a id="cl13-st103"></a>1,88
+
 ##### 1,97
 
 ###### Član 14 – Rešenje o koeficijentu
@@ -311,7 +511,29 @@ o platama državnih službenika i nameštenika
 
 <a id="cl43-st2"></a>Koeficijenti su sledeći:
 
-##### **Službeni glasnik RS, broj 14/2022
+<a id="cl43-st3"></a>I platna grupa
+
+<a id="cl43-st4"></a>2.53
+
+<a id="cl43-st5"></a>II platna grupa
+
+<a id="cl43-st6"></a>2.03
+
+<a id="cl43-st7"></a>III platna grupa
+
+<a id="cl43-st8"></a>1,96
+
+<a id="cl43-st9"></a>IV platna grupa
+
+<a id="cl43-st10"></a>1,71
+
+<a id="cl43-st11"></a>V platna grupa
+
+<a id="cl43-st12"></a>1,38
+
+<a id="cl43-st13"></a>VI platna grupa
+
+##### 1,20
 
 ###### Član 44 – Koeficijent rukovodioca unutrašnje jedinice
 

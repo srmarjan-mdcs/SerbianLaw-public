@@ -296,7 +296,7 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Franc
 
 <a id="cl2-st135"></a>Potpisano u Beogradu, dana 12. aprila 2018. godine, u dva originala, svaki na srpskom i francuskom jeziku, pri čemu su obe verzije teksta sporazuma podjednako verodostojne.
 
-#### Za Vladu
+#### Za Vladu – Republike Srbije – Za Vladu
 
 ###### Član 3 – Republike Francuske
 

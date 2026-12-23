@@ -1214,6 +1214,14 @@ o potvrđivanju Ugovora o zajmu uz finansijski protokol potpisan 21. septembra 2
 
 <a id="cl2-st576"></a>Prijemni obrazac koji je Zajmoprimac propisno potpisao vraća se Zajmodavcu najkasnije do 14. juna 2024. godine.
 
+<a id="cl2-st577"></a>Sačinjeno u Beogradu dana, 13. juna 2024. godine
+
+<a id="cl2-st578"></a>(četiri originalna primerka, od kojih dva na francuskom, a dva na srpskom jeziku)
+
+<a id="cl2-st579"></a>REPUBLIKA SRBIJA
+
+<a id="cl2-st580"></a>KOJU ZASTUPA VLADA REPUBLIKE SRBIJE POSTUPAJUĆI PREKO MINISTARSTVA FINANSIJA
+
 #### BPIFRANCE ASSURANCE EXPORT
 
 ###### Član 3

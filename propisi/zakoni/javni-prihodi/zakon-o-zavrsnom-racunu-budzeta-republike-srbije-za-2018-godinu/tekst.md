@@ -936,6 +936,80 @@ o završnom računu budžeta Republike Srbije za 2018. godinu
 
 <a id="cl2-st455"></a>Primanja od emitovanja hartija od vrednosti na međunarodnom finansijskom tržištu (Evroobveznice - državne hartije od vrednosti emitovane na međunarodnom finansijskom tržištu u domaćoj i stranoj valuti – priliv po prodajnoj ceni)
 
+<a id="cl2-st456"></a>9121
+
+<a id="cl2-st457"></a>121.700.000.000
+
+<a id="cl2-st458"></a>Primanja od domaćeg i inostranog zaduživanja (primljeni krediti od domaćih i inostranih finansijskih komercijalnih i multilateralnih institucija i inostranih vlada)
+
+<a id="cl2-st459"></a>9112-9119 9122-9129
+
+<a id="cl2-st460"></a>129.000.000.000
+
+<a id="cl2-st461"></a>110.666.074.612
+
+<a id="cl2-st462"></a>Primanja od prodaje domaće finansijske imovine
+
+<a id="cl2-st463"></a>92
+
+<a id="cl2-st464"></a>800.000.000
+
+<a id="cl2-st465"></a>20.807.160.101
+
+<a id="cl2-st466"></a>Izdaci za otplatu glavnice i nabavku finansijske imovine
+
+<a id="cl2-st467"></a>6
+
+<a id="cl2-st468"></a>647.336.529.000
+
+<a id="cl2-st469"></a>462.459.900.941
+
+<a id="cl2-st470"></a>Izdaci za otplatu kredita
+
+<a id="cl2-st471"></a>61
+
+<a id="cl2-st472"></a>617.050.529.000
+
+<a id="cl2-st473"></a>454.442.890.845
+
+<a id="cl2-st474"></a>Otplata glavnice domaćim kreditorima
+
+<a id="cl2-st475"></a>611
+
+<a id="cl2-st476"></a>309.200.529.000
+
+<a id="cl2-st477"></a>256.580.614.634
+
+<a id="cl2-st478"></a>Otplata glavnice stranim kreditorima
+
+<a id="cl2-st479"></a>612
+
+<a id="cl2-st480"></a>303.200.000.000
+
+<a id="cl2-st481"></a>193.957.089.774
+
+<a id="cl2-st482"></a>Otplata glavnice po garancijama
+
+<a id="cl2-st483"></a>613
+
+<a id="cl2-st484"></a>4.650.000.000
+
+<a id="cl2-st485"></a>3.905.186.437
+
+<a id="cl2-st486"></a>Izdaci za nabavku finansijske imovine
+
+<a id="cl2-st487"></a>62
+
+<a id="cl2-st488"></a>30.286.000.000
+
+<a id="cl2-st489"></a>8.017.010.096
+
+<a id="cl2-st490"></a>Promena stanja na računu
+
+<a id="cl2-st491"></a>(pozitivna - povećanje gotovinskih sredstava
+
+<a id="cl2-st492"></a>negativna - smanjenje gotovinskih sredstava)
+
 #### 763.471.000
 
 ###### Član 3 – -5.053.938.189

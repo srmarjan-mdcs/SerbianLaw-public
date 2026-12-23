@@ -599,6 +599,13 @@ def strana_akta(k: Korpus, akt_id: str) -> str:
 {veze_clana(k, cid, ids)}
 </article>""")
 
+    # potpis i prilozi (tabele, spiskovi, obrasci) nisu odredbe sa brojem, ali su deo teksta akta
+    if cl.get("prilozi"):
+        redovi = "\n".join(e(x) for p in cl["prilozi"] for x in p["tekst"])
+        sadrzaj.append(f'<section class="prilozi" id="prilozi"><details><summary>Potpis i prilozi</summary>'
+                       f'<div class="tekst-priloga">{redovi}</div></details></section>')
+        tok.append((0, "prilozi", "Potpis i prilozi"))
+
     toc = "".join(f'<li class="nivo-{n}"><a href="#{e(sid)}">{e(t)}</a></li>' for n, sid, t in tok)
     objave = "".join(
         f"<li><b>{e(g['broj'])}</b> {e(g['opis'] or '')}"

@@ -199,3 +199,7 @@ Prestao je da važi član 10. ovog zakona danom početka primene Zakona o zaposl
 ###### Član 3
 
 <a id="izm-19-2025-cl3-st1"></a>Ovaj zakon stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
+
+## Potpis i prilozi (posle člana 16)
+
+ODREDBE KOJE NISU UNETE U PREČIŠĆENI TEKST ZAKONA

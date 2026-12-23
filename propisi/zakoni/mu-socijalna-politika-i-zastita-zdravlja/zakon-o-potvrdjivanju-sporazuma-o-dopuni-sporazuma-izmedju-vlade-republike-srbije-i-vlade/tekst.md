@@ -260,7 +260,7 @@ o potvrđivanju Sporazuma o dopuni Sporazuma između Vlade Republike Srbije i Vl
 
 <a id="cl2-st117"></a>Je vous prie de bien vouloir agréer, Monsieur l’Ambassadeur, l’expression de ma haute considération.
 
-#### S.E.M. Jean-Louis Falconi
+#### La Ministre – Prof dr Darija Kisić Tepavčević – S.E.M. Jean-Louis Falconi
 
 ###### Član 3 – Ambassadeur de la République Française en Serbie
 

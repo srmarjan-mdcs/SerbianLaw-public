@@ -350,6 +350,20 @@ o potvrđivanju Ugovora o garanciji (Spavaća kola Srbijavoz) između Republike 
 
 <a id="cl2-st162"></a>U POTVRDU NAPRED IZNETOG, ugovorne strane su, postupajući preko svojih uredno ovlašćenih predstavnika, potpisale ovaj ugovor u četiri primerka na engleskom jeziku i dostavile ga u Beogradu, Republika Srbija, gore navedenog datuma i godine.
 
+<a id="cl2-st163"></a>REPUBLIKA SRBIJA
+
+<a id="cl2-st164"></a>Potpisuje: ______________________________
+
+<a id="cl2-st165"></a>Ime: Siniša Mali
+
+<a id="cl2-st166"></a>Funkcija: Prvi potpredsednik Vlade i ministar finansija
+
+<a id="cl2-st167"></a>EVROPSKA BANKA
+
+<a id="cl2-st168"></a>ZA OBNOVU I RAZVOJ
+
+<a id="cl2-st169"></a>Potpisuje: ______________________________
+
 #### Ime: Jelena Čeperković
 
 ###### Član 3 – Funkcija: Zamenik direktora za Srbiju

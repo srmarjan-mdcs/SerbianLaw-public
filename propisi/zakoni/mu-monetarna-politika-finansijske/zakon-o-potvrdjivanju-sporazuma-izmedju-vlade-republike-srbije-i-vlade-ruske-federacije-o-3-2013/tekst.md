@@ -216,7 +216,7 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Ruske Federacij
 
 <a id="cl2-st77"></a>Pozivajući se na Zahtev za prihvatanje finansiranja ugovora od _________20__. godine, broj _____ Ministarstva finansija i privrede Republike Srbije, u ime Vlade Republike Srbije, Ministarstvo finansija Ruske Federacije, u ime Vlade Ruske Federacije, ovim obaveštava da se zbog (razlog odbijanja) finansiranje ugovora od _____, broj______, između (pun naziv, sedište srpske ovlašćene kompanije) i (pun naziv, sedište ruske ovlašćene kompanije) na iznos od ____________USD, odbija u skladu sa Sporazumom između Vlade Republike Srbije i Vlade Ruske Federacije o odobrenju državnog izvoznog kredita Vladi Republike Srbije od 11. januara 2013. godine.
 
-#### Za Ministarstvo finansija
+#### Datum – Za Ministarstvo finansija
 
 ###### Član 3 – Ruske Federacije
 

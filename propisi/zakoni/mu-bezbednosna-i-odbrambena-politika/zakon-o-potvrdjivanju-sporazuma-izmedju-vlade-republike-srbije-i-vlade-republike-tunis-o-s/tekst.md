@@ -166,6 +166,14 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Tunis
 
 <a id="cl2-st58"></a>Sačinjeno u Tunisu, 16. maja 2017. godine, u po dva originalna primerka na arapskom, srpskom i engleskom jeziku, pri čemu su svi primerci podjednako autentični. U slučaju različitog tumačenja ovog sporazuma, merodavan je tekst na engleskom jeziku.
 
+<a id="cl2-st59"></a>ZA VLADU REPUBLIKE SRBIJE
+
+<a id="cl2-st60"></a>_________________________
+
+<a id="cl2-st61"></a>Ministar odbrane
+
+<a id="cl2-st62"></a>ZA VLADU REPUBLIKE TUNIS
+
 #### _________________________
 
 ###### Član 3 – Ministar nacionalne odbrane

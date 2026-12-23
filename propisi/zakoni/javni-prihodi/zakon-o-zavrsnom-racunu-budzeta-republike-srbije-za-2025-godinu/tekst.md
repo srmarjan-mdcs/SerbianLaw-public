@@ -834,6 +834,76 @@ o završnom računu budžeta Republike Srbije za 2025. godinu
 
 <a id="cl2-st405"></a>Primanja od emitovanja hartija od vrednosti na međunarodnom finansijskom tržištu (Evroobveznice – državne hartije od vrednosti emitovane na međunarodnom finansijskom tržištu u domaćoj i stranoj valuti – priliv po prodajnoj ceni)
 
+<a id="cl2-st406"></a>9121
+
+<a id="cl2-st407"></a>240.000.000.000
+
+<a id="cl2-st408"></a>Primanja od domaćeg i inostranog zaduživanja (primljeni krediti od domaćih i inostranih finansijskih komercijalnih i multilateralnih institucija i inostranih vlada)
+
+<a id="cl2-st409"></a>9112-9119 9122-9129
+
+<a id="cl2-st410"></a>360.000.000.000
+
+<a id="cl2-st411"></a>298.399.364.049
+
+<a id="cl2-st412"></a>Primanja od prodaje finansijske imovine
+
+<a id="cl2-st413"></a>92
+
+<a id="cl2-st414"></a>6.600.000.000
+
+<a id="cl2-st415"></a>25.074.345.140
+
+<a id="cl2-st416"></a>Izdaci za otplatu glavnice i nabavku finansijske imovine
+
+<a id="cl2-st417"></a>6
+
+<a id="cl2-st418"></a>521.000.000.000
+
+<a id="cl2-st419"></a>406.450.390.994
+
+<a id="cl2-st420"></a>Izdaci za otplatu kredita
+
+<a id="cl2-st421"></a>61
+
+<a id="cl2-st422"></a>501.000.000.000
+
+<a id="cl2-st423"></a>400.007.614.763
+
+<a id="cl2-st424"></a>Otplata glavnice domaćim kreditorima
+
+<a id="cl2-st425"></a>611
+
+<a id="cl2-st426"></a>280.500.000.000
+
+<a id="cl2-st427"></a>237.375.528.244
+
+<a id="cl2-st428"></a>Otplata glavnice stranim kreditorima
+
+<a id="cl2-st429"></a>612
+
+<a id="cl2-st430"></a>218.000.000.000
+
+<a id="cl2-st431"></a>160.281.821.810
+
+<a id="cl2-st432"></a>Otplata glavnice po garancijama
+
+<a id="cl2-st433"></a>613
+
+<a id="cl2-st434"></a>2.500.000.000
+
+<a id="cl2-st435"></a>2.350.264.710
+
+<a id="cl2-st436"></a>Izdaci za nabavku finansijske imovine
+
+<a id="cl2-st437"></a>62
+
+<a id="cl2-st438"></a>20.000.000.000
+
+<a id="cl2-st439"></a>6.442.776.231
+
+<a id="cl2-st440"></a>Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
+
 #### 21.600.000.000
 
 ###### Član 3 – -90.348.709.404

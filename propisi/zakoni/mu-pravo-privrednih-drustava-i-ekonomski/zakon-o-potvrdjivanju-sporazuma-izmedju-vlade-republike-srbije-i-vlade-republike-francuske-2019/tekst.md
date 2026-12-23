@@ -288,7 +288,7 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Franc
 
 <a id="cl2-st131"></a>Sačinjeno u Beogradu, 25. februara 2019. godine, u dva originalna primerka, na srpskom i na francuskom jeziku, pri čemu su obe verzije merodavne.
 
-#### NATALI LOAZO, MINISTARKA PRI MINISTRU ZA EVROPU I SPOLJNE POSLOVE, ZADUŽENA ZA EVROPSKE POSLOVE
+#### ZA VLADU REPUBLIKE SRBIJE – SINIŠA MALI, MINISTAR FINANSIJA – JADRANKA JOKSIMOVIĆ, MINISTARKA ZA EVROPSKE INTEGRACIJE – ZA VLADU REPUBLIKE FRANCUSKE – NATALI LOAZO, MINISTARKA PRI MINISTRU ZA EVROPU I SPOLJNE POSLOVE, ZADUŽENA ZA EVROPSKE POSLOVE
 
 ###### Član 3
 

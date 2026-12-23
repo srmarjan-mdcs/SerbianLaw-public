@@ -4,6 +4,8 @@ o opštem upravnom postupku
 
 "Službeni glasnik RS", br. 18 od 1. marta 2016, 95 od 8. decembra 2018 – Autentično tumačenje, 2 od 13. januara 2023 – US
 
+## DEO PRVI: UVODNE ODREDBE I OSNOVNA NAČELA UPRAVNOG POSTUPKA
+
 ### I. UVODNE ODREDBE
 
 ###### Član 1 – Upravni postupak
@@ -102,6 +104,8 @@ o opštem upravnom postupku
 
 <a id="cl15-st2"></a>(2) Tajni i lični podaci štite se u upravnom postupku u skladu sa zakonom.
 
+## DEO DRUGI: UPRAVNO POSTUPANJE
+
 ### I. UPRAVNI AKT
 
 ###### Član 16 – Pojam i vrste
@@ -152,8 +156,6 @@ o opštem upravnom postupku
 <a id="cl22-st1"></a>(1) Upravni ugovor je dvostrano obavezan pisani akt koji, kad je to posebnim zakonom određeno, zaključuju organ i stranka i kojim se stvara, menja ili ukida pravni odnos u upravnoj stvari.
 
 <a id="cl22-st2"></a>(2) Sadržina upravnog ugovora ne sme biti protivna javnom interesu niti pravnom interesu trećih lica.
-
-#### (vidi Autentično tumačenje)
 
 ###### Član 23 – Izmena upravnog ugovora zbog promenjenih okolnosti
 
@@ -231,6 +233,8 @@ o opštem upravnom postupku
 ###### Član 32 – Prigovor zbog načina pružanja javnih usluga
 
 <a id="cl32-st1"></a>Prigovor može da se izjavi pružaocu javnih usluga koji ne obezbeđuje uredno i kvalitetno, pod jednakim uslovima, ostvarivanje prava građana i organizacija i zadovoljavanje potreba korisnika.
+
+## DEO TREĆI: OSNOVNA PRAVILA POSTUPKA
 
 ### I. UČESNICI U UPRAVNOM POSTUPKU
 
@@ -801,6 +805,8 @@ o opštem upravnom postupku
 
 <a id="cl89-st2"></a>(2) O zahtevu stranke odlučuje se rešenjem.
 
+## DEO ČETVRTI: PRVOSTEPENI POSTUPAK
+
 ### I. POKRETANJE POSTUPKA I ZAHTEVI STRANAKA
 
 #### 1. Način pokretanja postupka
@@ -1291,6 +1297,8 @@ o opštem upravnom postupku
 
 <a id="cl135-st9"></a>(9) Dokazi se izvode pred organom koji je odlučio o predlogu za obezbeđenje dokaza.
 
+## DEO PETI: REŠENJE I ZAKLJUČAK
+
 ### I. OSNOVNE ODREDBE O REŠENJU
 
 ###### Član 136 – Pojam rešenja
@@ -1396,6 +1404,8 @@ o opštem upravnom postupku
 <a id="cl146-st4"></a>(4) Zaključak se može pobijati žalbom, odnosno tužbom protiv rešenja.
 
 <a id="cl146-st5"></a>(5) Na zaključak se shodno primenjuju odredbe ovog zakona o rešenju.
+
+## DEO ŠESTI: PRAVNA SREDSTVA
 
 ### I. PRIGOVOR
 
@@ -1633,6 +1643,8 @@ o opštem upravnom postupku
 
 <a id="cl174-st1"></a>Rešenje kojim se odlučuje o žalbi izdaje se bez odlaganja, a najkasnije u roku od 60 dana od kada je predata uredna žalba, izuzev ako zakonom nije propisan kraći rok.
 
+## DEO SEDMI: POSEBNI SLUČAJEVI UKLANJANJA I MENJANJA REŠENJA
+
 ### I. MENJANJE I PONIŠTAVANJE REŠENJA U VEZI SA UPRAVNIM SPOROM
 
 ###### Član 175
@@ -1767,6 +1779,8 @@ o opštem upravnom postupku
 ###### Član 189 – Dužnost obaveštavanja
 
 <a id="cl189-st1"></a>Organ koji sazna za rešenje koje sadrži razlog za ponavljanje postupka ili za poništavanje i ukidanje rešenja, dužan je da o tome odmah obavesti organ koji je nadležan da po službenoj dužnosti pokrene odgovarajući postupak, kao i javnog tužioca.
+
+## DEO OSMI: IZVRŠENJE
 
 ### I. OSNOVNE ODREDBE
 
@@ -1913,7 +1927,7 @@ o opštem upravnom postupku
 
 <a id="cl206-st1"></a>Kad pravnosnažnim rešenjem o upravnoj stvari nije utvrđena obaveza radi čijeg obezbeđenja je doneto privremeno rešenje o obezbeđenju ili kad je predlog stranke za donošenje privremenog rešenja o obezbeđenju bio neosnovan iz drugih razloga, stranka je dužna da protivnoj stranci naknadi štetu nastalu izvršenjem privremenog rešenja o obezbeđenju.
 
-##### KAZNENE ODREDBE
+## DEO DEVETI: KAZNENE ODREDBE
 
 ###### Član 207 – Prekršajna odgovornost
 
@@ -1922,6 +1936,8 @@ o opštem upravnom postupku
 ###### Član 208
 
 <a id="cl208-st1"></a>Novčanom kaznom od 5.000 dinara do 50.000 dinara kazniće se za prekršaj ovlašćeno službeno lice, u smislu ovog zakona, koje ne prosledi žalbu sa odgovorom prvostepenog organa na žalbu i spisima drugostepenom organu u roku utvrđenom ovim zakonom (član 166. st. (1) i (2) ovog zakona), odnosno koje ne vodi službenu evidenciju o rešavanju u upravnim stvarima (član 211. ovog zakona).
+
+## DEO DESETI: SPROVOĐENJE ZAKONA I PRELAZNE I ZAVRŠNE ODREDBE
 
 ### I. SPROVOĐENJE ZAKONA
 

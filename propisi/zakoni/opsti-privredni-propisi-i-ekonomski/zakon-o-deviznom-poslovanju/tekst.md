@@ -475,8 +475,6 @@ o deviznom poslovanju
 
 <a id="cl36-st3"></a>Narodna banka Srbije propisuje način obavljanja poslova između Narodne banke Srbije i Uprave za trezor koji se obavljaju preko sistema konsolidovanog računa trezora iz stava 1. ovog člana.
 
-##### **Službeni glasnik RS, broj 30/2018
-
 ###### Član 37 – Izveštavanje po osnovu platnog prometa
 
 <a id="cl37-st1"></a>Narodna banka Srbije propisuje rezidentima obavezu izveštavanja o plaćanju, naplaćivanju i prenosu po poslovima platnog prometa iz čl. 32. i 34. ovog zakona.

@@ -526,6 +526,22 @@ o potvrđivanju Ugovora o garanciji između Evropskog društva za finansiranje �
 
 <a id="cl2-st231"></a>Funkcija:
 
+<a id="cl2-st232"></a>[ ]
+
+<a id="cl2-st233"></a>i ministar finansija
+
+<a id="cl2-st234"></a>EUROFIMA Evropsko društvo za finansiranje železničkih voznih sredstava
+
+<a id="cl2-st235"></a>___________________________
+
+<a id="cl2-st236"></a>___________________________
+
+<a id="cl2-st237"></a>Ime: Aurelia Gerber
+
+<a id="cl2-st238"></a>Ime: Dirk Dombrovski
+
+<a id="cl2-st239"></a>Funkcija: Rukovodilac tržišta kapitala, trezora i
+
 #### upravljanja imovinom
 
 ###### Član 3 – Funkcija: Šef srednje kancelarije

@@ -673,3 +673,7 @@ o finansiranju političkih aktivnosti
 ###### Član 27
 
 <a id="izm-63-2026-cl27-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
+
+## Potpis i prilozi (posle člana 50)
+
+ODREDBE ZAKONA KOJE NISU UNETE U "PREČIŠĆEN TEKST" ZAKONA

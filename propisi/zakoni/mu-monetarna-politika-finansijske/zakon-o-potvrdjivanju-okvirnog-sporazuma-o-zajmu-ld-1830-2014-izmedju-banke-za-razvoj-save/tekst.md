@@ -858,6 +858,20 @@ o potvrđivanju Okvirnog sporazuma o zajmu LD 1830 (2014) između Banke za razvo
 
 <a id="cl2-st408"></a>PRILOG 3 IZVEŠTAJI O PRAĆENJU (OBRASCI):
 
+<a id="cl2-st409"></a>– Narativni izveštaj o praćenju
+
+<a id="cl2-st410"></a>– Tabela 1: Troškovi
+
+<a id="cl2-st411"></a>– Tabela 2: Godišnji plan nabavke
+
+<a id="cl2-st412"></a>– Tabela 3: Lista dodeljenih ugovora
+
+<a id="cl2-st413"></a>– Tabela 4: Korišćenje Zajma BSE
+
+<a id="cl2-st414"></a>– Tabela 5: Pregled primljenih sredstava
+
+<a id="cl2-st415"></a>– Tabela 6: Plan aktivnosti
+
 #### PRILOG 4 POKAZATELJI USPEŠNOSTI PROJEKTA
 
 ###### Član 3

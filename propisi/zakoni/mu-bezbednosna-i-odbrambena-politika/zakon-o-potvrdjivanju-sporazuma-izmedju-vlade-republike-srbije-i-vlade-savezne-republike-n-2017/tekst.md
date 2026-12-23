@@ -197,6 +197,14 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Savezne Republi
 
 <a id="cl2-st46"></a>Sačinjeno u Berlinu, dana 22. 3. 2016. u dva originalna primerka, svaki na srpskom i nemačkom jeziku, pri čemu su oba teksta podjednako verodostojna.
 
+<a id="cl2-st47"></a>Za Vladu
+
+<a id="cl2-st48"></a>Republike Srbije
+
+<a id="cl2-st49"></a>dr Nebojša Stefanović
+
+<a id="cl2-st50"></a>Za Vladu
+
 #### Savezne Republike Nemačke
 
 ###### Član 3 – Tomas De Mezijer

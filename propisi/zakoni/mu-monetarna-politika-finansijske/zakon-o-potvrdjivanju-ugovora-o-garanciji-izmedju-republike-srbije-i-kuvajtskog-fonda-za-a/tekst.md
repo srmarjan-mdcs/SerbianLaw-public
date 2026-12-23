@@ -174,6 +174,14 @@ o potvrđivanju Ugovora o garanciji između Republike Srbije i Kuvajtskog fonda 
 
 <a id="cl2-st74"></a>POTVRĐUJUĆI NAVEDENO, Ugovorne strane koje postupaju preko svojih propisno ovlašćenih predstavnika, postarale su se da se ovaj ugovor potpiše na arapskom jeziku u njihovo ime i preda u Beogradu, u tri originalna primerka, na dan napisan na početku ovog ugovora.
 
+<a id="cl2-st75"></a>KUVAJTSKI FOND ZA ARAPSKI EKONOMSKI RAZVOJ
+
+<a id="cl2-st76"></a>REPUBLIKA SRBIJA
+
+<a id="cl2-st77"></a>Abdulwahab Al-Bader
+
+<a id="cl2-st78"></a>Ivica Dačić
+
 #### (Potpis ovlašćenog predstavnika)
 
 ###### Član 3 – (Potpis ovlašćenog predstavnika)

@@ -163,6 +163,38 @@ o vrednovanju radne uspešnosti državnih službenika
 
 <a id="cl7-st41"></a>Tabela 3.
 
+<a id="cl7-st42"></a>Ishod vrednovanja ponašajnih kompetencija
+
+<a id="cl7-st43"></a>(A)
+
+<a id="cl7-st44"></a>Opis ishoda vrednovanja
+
+<a id="cl7-st45"></a>ponašajnih komepetencija
+
+<a id="cl7-st46"></a>Učestalost ispoljavanja poželjnih ponašanja za sve ponašajne kompetencije (zbir bodova)
+
+<a id="cl7-st47"></a>1
+
+<a id="cl7-st48"></a>Nije ispunio većinu očekivanja u ispoljavanju ponašajnih kompetencija
+
+<a id="cl7-st49"></a>40–59
+
+<a id="cl7-st50"></a>2
+
+<a id="cl7-st51"></a>Potrebno poboljšanje u ispoljavanju ponašajnih kompetencija
+
+<a id="cl7-st52"></a>60–106
+
+<a id="cl7-st53"></a>3
+
+<a id="cl7-st54"></a>Ispunio očekivanja u ispoljavanju ponašajnih kompetencija
+
+<a id="cl7-st55"></a>107–139
+
+<a id="cl7-st56"></a>4
+
+<a id="cl7-st57"></a>Prevazišao očekivanja u ispoljavanju ponašajnih kompetencija
+
 #### 140–160
 
 ###### Član 8 – Način vrednovanja ponašajnih kompetencija u slučaju promene lica koje vrednuje radnu uspešnost u toku perioda vrednovanja
@@ -194,6 +226,38 @@ o vrednovanju radne uspešnosti državnih službenika
 <a id="cl9-st10"></a>Zbir ostvarenih bodova prenosi se na četvorostepenu skalu za vrednovanje rezultata rada organizacione jedinice, odnosno samostalnog izvršioca na sledeći način:
 
 <a id="cl9-st11"></a>Tabela 4.
+
+<a id="cl9-st12"></a>Ishod vrednovanja rezultata rada
+
+<a id="cl9-st13"></a>(B)
+
+<a id="cl9-st14"></a>Opis ishoda vrednovanja rezultata rada
+
+<a id="cl9-st15"></a>Stepen ostvarenja planiranih rezultata rada
+
+<a id="cl9-st16"></a>(u bodovima)
+
+<a id="cl9-st17"></a>1
+
+<a id="cl9-st18"></a>neprihvatljiv stepen ostvarenja godišnjih ciljeva
+
+<a id="cl9-st19"></a>1–59
+
+<a id="cl9-st20"></a>2
+
+<a id="cl9-st21"></a>nedovoljan stepen ostvarenja godišnjih ciljeva
+
+<a id="cl9-st22"></a>60–80
+
+<a id="cl9-st23"></a>3
+
+<a id="cl9-st24"></a>očekivan stepen ostvarenja godišnjih ciljeva
+
+<a id="cl9-st25"></a>81–100
+
+<a id="cl9-st26"></a>4
+
+<a id="cl9-st27"></a>premašena očekivanja u ostvarenju ciljeva
 
 #### 101–105
 
@@ -264,6 +328,26 @@ o vrednovanju radne uspešnosti državnih službenika
 <a id="cl12-st1"></a>Radna uspešnost državnog službenika utvrđuje se u odnosu na njegov ishod vrednovanja radne uspešnosti na sledeći način:
 
 <a id="cl12-st2"></a>Tabela 6.
+
+<a id="cl12-st3"></a>Ishod vrednovanja radne uspešnosti
+
+<a id="cl12-st4"></a>Ostvarena radna uspešnost
+
+<a id="cl12-st5"></a>1,0–1,7
+
+<a id="cl12-st6"></a>nije ispunio većinu očekivanja
+
+<a id="cl12-st7"></a>1,8–2,5
+
+<a id="cl12-st8"></a>potrebno poboljšanje
+
+<a id="cl12-st9"></a>2,6–3,4
+
+<a id="cl12-st10"></a>ispunio očekivanja
+
+<a id="cl12-st11"></a>3,5–4,0
+
+<a id="cl12-st12"></a>prevazišao očekivanja
 
 ### III. POSTUPAK VREDNOVANJA RADNE USPEŠNOSTI
 

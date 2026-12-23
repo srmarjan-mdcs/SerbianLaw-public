@@ -162,6 +162,12 @@ class TestSajt(unittest.TestCase):
             self.assertIn("eli", akt)
         self.assertTrue(p["stavovi"])
 
+    def test_prilozi_su_na_stranici(self):
+        """Tekst iza poslednjeg člana (spisak zaraznih bolesti u Zakonu o veterinarstvu) mora da se vidi."""
+        html = (DIST / "propisi" / "zakon-o-veterinarstvu" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('id="prilozi"', html)
+        self.assertIn("Leptospiroza", html)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -656,6 +656,8 @@ o stručnom osposobljavanju i usavršavanju u Ministarstvu unutrašnjih poslova
 
 <a id="cl43-st109"></a>23,1–
 
+<a id="cl43-st110"></a>28,0 s
+
 ##### 23,0 s
 
 ###### Član 44 – i manje
@@ -973,8 +975,6 @@ o stručnom osposobljavanju i usavršavanju u Ministarstvu unutrašnjih poslova
 
 <a id="cl73-st6"></a>Zaključna ocena za modul ne može biti pozitivna ako je jedna od zaključnih ocena za modularnu jedinicu nedovoljan.
 
-##### **Službeni glasnik RS, broj 49/2022
-
 ###### Član 74 – 6.3. Zahtev za preispitivanje zaključne ocene
 
 <a id="cl74-st1"></a>Polaznik obuke u roku od tri dana od dana zaključenja ocene, ima pravo da rukovodiocu Centra podnese zahtev za preispitivanje zaključne ocene.
@@ -1036,8 +1036,6 @@ o stručnom osposobljavanju i usavršavanju u Ministarstvu unutrašnjih poslova
 <a id="cl78-st2"></a>Izuzetno od stava 1. ovog člana, polaznici koji su svršeni studenti KPU, nakon uspešno realizovane pripremne nastave za polaganje završnog ispita za radno mesto policajca stiču mogućnost polaganja završnog ispita za navedeno radno mesto.
 
 <a id="cl78-st3"></a>Završni ispit može se sprovesti pismeno, praktično, usmeno i elektronskim putem − na platformi predviđenoj za učenje na daljinu, a u skladu sa Programom stručnog osposobljavanja polaznika osnovne policijske obuke.
-
-##### **Službeni glasnik RS, broj 11/2020
 
 ###### Član 79 – 7.2. Popravni završni ispit
 
@@ -1131,7 +1129,7 @@ o stručnom osposobljavanju i usavršavanju u Ministarstvu unutrašnjih poslova
 
 <a id="cl88-st8"></a>Stručna obuka za sticanje narednog čina/zvanja u okviru izvršilačkih radnih mesta i u okviru istog nivoa rukovođenja, sprovodi se kroz Program stručnog usavršavanja.
 
-#### 1. Prava polaznika stručnog osposobljavanja i usavršavanja
+#### 4. Prava i obaveze polaznika stručnog osposobljavanja i usavršavanja – 1. Prava polaznika stručnog osposobljavanja i usavršavanja
 
 ###### Član 89
 

@@ -189,7 +189,7 @@ o društvenoj brizi o deci
 
 <a id="cl72-st2"></a>Izuzetno od stava 1. ovog člana, nadzor nad poslovima ishrane mogu vršiti i lica sa višom školskom spremom odgovarajuće struke.
 
-### IX. KAZNENE ODREDBE
+### VIII. DEČJA NEDELJA – Čl. 73 do 75. Prestali su da važe (vidi član 56. Zakona - 113/2017-266) – IX. KAZNENE ODREDBE
 
 ###### Član 76
 

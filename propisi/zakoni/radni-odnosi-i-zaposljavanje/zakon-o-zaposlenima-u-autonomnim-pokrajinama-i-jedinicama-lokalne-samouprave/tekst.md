@@ -4,7 +4,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 "Službeni glasnik RS", br. 21 od 4. marta 2016, 113 od 17. decembra 2017, 113 od 17. decembra 2017 - dr. zakon, 95 od 8. decembra 2018, 114 od 30. novembra 2021, 92 od 27. oktobra 2023.
 
-#### UVODNE ODREDBE
+### Glava prva: UVODNE ODREDBE
 
 ###### Član 1 – Predmet uređivanja
 
@@ -75,7 +75,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl7-st2"></a>Ovlašćeni predstavnik sindikata uživa zaštitu u skladu sa opštim propisom o radu.
 
-#### POLOŽAJ FUNKCIONERA
+### Glava druga: POLOŽAJ FUNKCIONERA
 
 ###### Član 8
 
@@ -145,7 +145,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl15-st1"></a>Funkcioner ne može ostvariti pravo iz člana 14. ovog zakona, ukoliko je razrešen funkcije po osnovu odgovornosti za krivično delo za koje mu je pravnosnažnom presudom izrečena bezuslovna kazna zatvora u trajanju dužem od šest meseci, ukoliko mu je utvrđeno mirovanje radnog odnosa ili usled sprovođenja inicijative za razrešenje na osnovu mere javnog objavljivanja preporuke za razrešenje koju izrekne Agencija za sprečavanje korupcije ili gradski, odnosno opštinski zaštitnik prava građana.
 
-#### NAČELA DELOVANJA SLUŽBENIKA
+### Glava treća: NAČELA DELOVANJA SLUŽBENIKA
 
 ###### Član 16 – Zakonitost, nepristrasnost i politička neutralnost
 
@@ -179,7 +179,9 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl19-st3"></a>Pri zapošljavanju vodi se računa o tome da nacionalni sastav, zastupljenost polova i broj osoba sa invaliditetom, odražava među zaposlenima, u najvećoj mogućoj meri, strukturu stanovništva.
 
-### I. PRAVA SLUŽBENIKA
+### Glava četvrta: PRAVA I DUŽNOSTI SLUŽBENIKA
+
+#### I. PRAVA SLUŽBENIKA
 
 ###### Član 20 – Napredovanje u službi
 
@@ -231,7 +233,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl29-st1"></a>Kolektivnim ugovorom kod poslodavca, mogu da se utvrde veća prava koja ovim zakonom nisu utvrđena, u skladu sa ovim zakonom i opštim propisima o radu, osim plata zaposlenih.
 
-### II. DUŽNOSTI SLUŽBENIKA
+#### II. DUŽNOSTI SLUŽBENIKA
 
 ###### Član 30 – Profesionalno postupanje
 
@@ -287,7 +289,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl38-st1"></a>Službenik je dužan da postupi po pismenom nalogu kojim ga neposredni rukovodilac određuje za rad u radnoj grupi.
 
-### III. SPREČAVANJE SUKOBA INTERESA
+#### III. SPREČAVANJE SUKOBA INTERESA
 
 ###### Član 39
 
@@ -345,7 +347,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl46-st1"></a>Odredbe ovog zakona o sprečavanju sukoba interesa shodno se primenjuju i na nameštenike.
 
-#### VRSTE RADNIH MESTA SLUŽBENIKA
+### Glava peta: VRSTE RADNIH MESTA SLUŽBENIKA
 
 ###### Član 47 – Podela
 
@@ -363,7 +365,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl47-st7"></a>Da bi se popunilo slobodno radno mesto službenika potrebno je da je ono predviđeno Pravilnikom i da je njegovo popunjavanje predviđeno Kadrovskim planom.
 
-### I. POLOŽAJI
+#### I. POLOŽAJI
 
 ###### Član 48 – Pojam
 
@@ -472,7 +474,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl56-st7"></a>Po isteku roka iz st. 1, 2, 4. i 5. ovog člana postavljeni službenik se raspređuje na radno mesto na kome je bio raspoređen do postavljenja i nastavlja da ostvaruje pravo na platu koju je imao na tom radnom mestu.
 
-### II. IZVRŠILAČKA RADNA MESTA
+#### II. IZVRŠILAČKA RADNA MESTA
 
 ###### Član 57 – Pojam i razvrstavanje po zvanjima
 
@@ -493,8 +495,6 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 <a id="cl58-st4"></a>Načelnik uprave priprema objedinjen predlog Pravilnika iz stava 3. ovog člana, koji dostavlja Veću na usvajanje.
 
 <a id="cl58-st5"></a>U jedinicama lokalne samouprave u kojima je organ uprave organizovan u više uprava za pojedine oblasti, načelnik uprave u okviru koje se obavljaju opšti, pravni ili normativni poslovi, priprema objedinjen predlog Pravilnika iz stava 4. ovog člana, koji dostavlja Veću na usvajanje.
-
-#### **Službeni glasnik RS, broj 114/2021
 
 ###### Član 58a – Vrste kompetencija
 
@@ -583,8 +583,6 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl65-st2"></a>Za rad na poslovima u zvanju mlađeg saradnika službenik mora da ima stečeno visoko obrazovanje na osnovnim akademskim studijama u obimu od 180 ESPB bodova, osnovnim strukovnim studijama, odnosno na studijama u trajanju do tri godine i najmanje devet meseci radnog iskustva u struci ili najmanje pet godina provedenih u radnom odnosu kod poslodavca iz člana 1. st. 1. i 2. ovog zakona.
 
-#### **Službeni glasnik RS, broj 92/2023
-
 ###### Član 66 – Viši referent
 
 <a id="cl66-st1"></a>U zvanju višeg referenta obavljaju se administrativni, tehnički i drugi pretežno rutinski poslovi koji obuhvataju širok krug zadataka i mogu zahtevati poznavanje i primenu jednostavnijih metoda rada i postupaka, a rade se samostalno i uz povremeni nadzor neposrednog rukovodioca.
@@ -607,7 +605,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl68a-st1"></a>Pod radnim iskustvom u struci u smislu odredaba ovog zakona podrazumeva se radno iskustvo na poslovima u okviru zahtevane vrste i stepena stručne spreme, odnosno obrazovanja koje se zahteva za radno mesto čije poslove službenik obavlja.
 
-#### TRAJANJE RADNOG ODNOSA
+### Glava šesta: TRAJANJE RADNOG ODNOSA
 
 ###### Član 69 – Radni odnos na neodređeno vreme
 
@@ -664,7 +662,9 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl75-st1"></a>Odredbe ovog zakona o probnom radu odnose se i na nameštenike, osim obaveze polaganja državnog stručnog ispita.
 
-### I. KADROVSKI PLAN
+### Glava sedma: POPUNJAVANJE RADNIH MESTA
+
+#### I. KADROVSKI PLAN
 
 ###### Član 76
 
@@ -686,7 +686,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl78-st1"></a>Izmena Kadrovskog plana može se vršiti u slučaju izmene odluke o budžetu.
 
-### II. POSTUPAK POPUNE RADNIH MESTA
+#### II. POSTUPAK POPUNE RADNIH MESTA
 
 ###### Član 79 – Dopuštenost popunjavanja radnog mesta
 
@@ -722,7 +722,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl82-st5"></a>Ako ni javni konkurs nije uspeo, radno mesto se ne popunjava, ali poslodavac može odlučiti da ponovo sprovede postupak popunjavanja radnog mesta nezavisno od redosleda radnji propisanih odredbama ovog člana.
 
-### III. INTERNI KONKURS ZA POPUNU RADNIH MESTA
+#### III. INTERNI KONKURS ZA POPUNU RADNIH MESTA
 
 ###### Član 83
 
@@ -775,7 +775,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 ###### Član 90
 
-### IV. PREUZIMANJE
+#### IV. PREUZIMANJE
 
 ###### Član 91
 
@@ -793,7 +793,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 ###### Član 93
 
-### V. JAVNI KONKURS ZA POPUNU RADNIH MESTA
+#### V. JAVNI KONKURS ZA POPUNU RADNIH MESTA
 
 ###### Član 94
 
@@ -836,8 +836,6 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 <a id="cl99-st2"></a>Službenik na položaju može posle proteka vremena na koje je postavljen, biti ponovo postavljen na isti položaj bez javnog konkursa, ako je pohađao program obuke utvrđen za službenike koji se prvi put postavljaju na položaj.
 
 <a id="cl99-st3"></a>Ako konkursni postupak za popunjavanje položaja nije pokrenut u roku iz člana 95. stav 3. ovog zakona, službenik se posle proteka vremena na koji je postavljen, postavlja na isti položaj bez javnog konkursa.
-
-#### **Službeni glasnik RS, broj 92/2023
 
 ###### Član 100 – Primena odredaba ovog zakona o konkursu za izvršilačka radna mesta
 
@@ -967,7 +965,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl111-st5"></a>Odluka žalbene komisije je konačna i protiv nje može da se pokrene upravni spor.
 
-#### PREMEŠTAJ SLUŽBENIKA
+### Glava osma: PREMEŠTAJ SLUŽBENIKA
 
 ###### Član 112 – Pojam i vrste premeštaja
 
@@ -1025,7 +1023,9 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl115a-st5"></a>Rukovodilac organa u koji se službenik premešta ili preuzima, odnosno državni službenik preuzima, ima pravo uvida u izveštaj o njegovom ocenjivanju, odnosno izveštaj o vrednovanju njegove radne uspešnosti.
 
-### I. STRUČNO USAVRŠAVANJE
+### Glava deveta: STRUČNO USAVRŠAVANJE I OSPOSOBLJAVANJE
+
+#### I. STRUČNO USAVRŠAVANJE
 
 ###### Član 116 – Pojam
 
@@ -1167,8 +1167,6 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 - 9) način vrednovanja i verifikacije;
 - 10) trajanje programa.
 
-#### ***Službeni glasnik RS, broj 92/2023
-
 ###### Član 122đ – Donošenje programa stručnog usavršavanja
 
 <a id="cl122đ-st1"></a>Opšti program obuke i Program obuke rukovodilaca, za svaku godinu donosi Vlada, na predlog Nacionalne akademije, po pribavljenom mišljenju Saveta.
@@ -1283,7 +1281,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 - 1) sprovodiocima programa stručnog usavršavanja: naziv i sedište; ime i prezime lica odgovornog za realizaciju programa; broj i datum rešenja o akreditaciji; oblast akreditacije;
 - 2) predavačima, mentorima, koučima i drugim realizatorima programa stručnog usavršavanja: ime i prezime; broj i datum rešenja o akreditaciji; oblast akreditacije.
 
-### II. DODATNO OBRAZOVANJE
+#### II. DODATNO OBRAZOVANJE
 
 ###### Član 123
 
@@ -1305,7 +1303,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl124-st5"></a>Posle dodatnog obrazovanja službenik je obavezan da ostane na radu kod poslodavca najmanje dvostruko duže od trajanja dodatnog obrazovanja, inače je dužan da jednokratno nadoknadi poslodavcu sve troškove dodatnog obrazovanja.
 
-### III. PRIPRAVNICI
+#### III. PRIPRAVNICI
 
 ###### Član 125 – Pojam
 
@@ -1359,7 +1357,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl129-st4"></a>Posle okončanja pripravničkog staža, službenik iz člana 126. stav 4. ovog zakona, ima pravo da se vrati na radno mesto na koje je bio raspoređen pre obavljanja pripravničkog staža.
 
-### IV. STRUČNO OSPOSOBLJAVANJE
+#### IV. STRUČNO OSPOSOBLJAVANJE
 
 ###### Član 130 – Ugovor o stručnom osposobljavanju
 
@@ -1367,7 +1365,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl130-st2"></a>Ugovor iz stava 1. ovog člana sa licem sa visokim obrazovanjem zaključuje se najduže na godinu dana, a sa licem sa srednjim obrazovanjem najduže na šest meseci.
 
-### V. STRUČNI ISPIT
+#### V. STRUČNI ISPIT
 
 ###### Član 131 – Dužnost polaganja državnog stručnog ispita, odnosno posebnog stručnog ispita
 
@@ -1385,7 +1383,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl132-st1"></a>Državni stručni ispit se polaže na način, u postupku, pred organom, odnosno komisijom i u rokovima koji su propisani aktom Vlade kojim se uređuju program i način polaganja državnog stručnog ispita za sve državne organe.
 
-#### OCENJIVANJE SLUŽBENIKA I KRETANJE U SLUŽBI
+### Glava deseta: OCENJIVANJE SLUŽBENIKA I KRETANJE U SLUŽBI
 
 ###### Član 132a – Cilj i predmet ocenjivanja
 
@@ -1463,7 +1461,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 ###### Član 134 – Primena propisa o ocenjivanju
 
-#### DISCIPLINSKA ODGOVORNOST SLUŽBENIKA
+#### Glava jedanaest – DISCIPLINSKA ODGOVORNOST SLUŽBENIKA
 
 ###### Član 135 – Pojam
 
@@ -1471,7 +1469,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl135-st2"></a>Krivična odgovornost, odnosno odgovornost za prekršaj ne isključuje disciplinsku odgovornost službenika ako ta radnja predstavlja i povredu dužnosti iz radnog odnosa.
 
-### I. VRSTE POVREDA DUŽNOSTI IZ RADNOG ODNOSA
+#### I. VRSTE POVREDA DUŽNOSTI IZ RADNOG ODNOSA
 
 ###### Član 136
 
@@ -1514,7 +1512,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 - 20) dva puta ponovljena lakša povreda dužnosti utvrđena konačnim rešenjem kojim je izrečena disciplinska mera, u periodu od dve godine;
 - 21) ako je službenik prilikom zasnivanja radnog odnosa dao netačne podatake o ispunjenju uslova za prijem u radni odnos.
 
-### II. DISCIPLINSKI POSTUPAK
+#### II. DISCIPLINSKI POSTUPAK
 
 ###### Član 139 – Pokretanje disciplinskog postupka
 
@@ -1566,7 +1564,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl144-st3"></a>O tome da li je službeniku ranije već bila izrečena disciplinska mera vodi se računa samo ako ona nije još izbrisana iz kadrovskog lista.
 
-### III. VRSTE DISCIPLINSKIH MERA
+#### III. VRSTE DISCIPLINSKIH MERA
 
 ###### Član 145
 
@@ -1620,7 +1618,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl151-st1"></a>Odredbe ovog zakona o disciplinskoj odgovornosti službenika shodno se primenjuju i na nameštenike.
 
-### I. ODGOVORNOST SLUŽBENIKA ZA ŠTETU PROUZROKOVANU POSLODAVCU
+#### Glava dvanaest – ODGOVORNOST SLUŽBENIKA ZA ŠTETU – I. ODGOVORNOST SLUŽBENIKA ZA ŠTETU PROUZROKOVANU POSLODAVCU
 
 ###### Član 152 – Uslovi odgovornosti
 
@@ -1640,7 +1638,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl154-st1"></a>Službenik se oslobađa od odgovornosti za štetu koju je prouzrokovao izvršenjem naloga neposrednog rukovodioca ako mu je pismenim putem saopštio da izvršenje naloga može da prouzrokuje štetu.
 
-### II. ODGOVORNOST SLUŽBENIKA ZA ŠTETU PROUZROKOVANU TREĆEM LICU
+#### II. ODGOVORNOST SLUŽBENIKA ZA ŠTETU PROUZROKOVANU TREĆEM LICU
 
 ###### Član 155
 
@@ -1650,7 +1648,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl155-st3"></a>Oštećeno lice ima pravo da naknadu štete zahteva i neposredno od službenika, ako je on štetu prouzrokovao namerno.
 
-### III. ODGOVORNOST POSLODAVCA ZA ŠTETU PROUZROKOVANU SLUŽBENIKU
+#### III. ODGOVORNOST POSLODAVCA ZA ŠTETU PROUZROKOVANU SLUŽBENIKU
 
 ###### Član 156
 
@@ -1660,13 +1658,13 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl156-st3"></a>Ako poslodavac odbije da nadoknadi štetu, pravo na nadoknadu štete može da se ostvari u parničnom postupku.
 
-### IV. ODGOVORNOST NAMEŠTENIKA ZA ŠTETU
+#### IV. ODGOVORNOST NAMEŠTENIKA ZA ŠTETU
 
 ###### Član 157
 
 <a id="cl157-st1"></a>Odredbe ovog zakona o odgovornosti službenika za štetu shodno se primenjuju i na nameštenike.
 
-#### PRESTANAK RADNOG ODNOSA
+##### Glava trinaest – PRESTANAK RADNOG ODNOSA
 
 ###### Član 158 – Način prestanka radnog odnosa
 
@@ -1731,7 +1729,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl164-st2"></a>Protiv rešenja žalba nije dopuštena, ali može da se pokrene upravni spor.
 
-#### PRESTANAK POTREBE ZA RADOM SLUŽBENIKA
+##### Glava četrnaest – PRESTANAK POTREBE ZA RADOM SLUŽBENIKA
 
 ###### Član 165 – Svi razlozi
 
@@ -1777,8 +1775,6 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl168-st9"></a>U postupku pripreme pravilnika, poslodavac pribavlja mišljenje reprezentativnog sindikata.
 
-#### ***Službeni glasnik RS, broj 92/2023
-
 ###### Član 169 – Položaj neraspoređenih službenika
 
 <a id="cl169-st1"></a>Dok je neraspoređen, službenik ima pravo na naknadu plate prema zakonu kojim se uređuju plate u autonomnoj pokrajini i jedinici lokalne samouprave.
@@ -1793,7 +1789,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl169-st6"></a>Službenik na položaju kome prestane radni odnos protekom roka iz člana 54. stav 3. ovog zakona, ima pravo na otpremninu zbog odlaska u penziju prema zakonu kojim se uređuju plate u organima autonomne pokrajine i jedinice lokalne samouprave.
 
-### I. POSTUPAK PRED PRVOSTEPENIM ORGANOM
+#### Glava petnaest – ZAŠTITA PRAVA SLUŽBENIKA – I. POSTUPAK PRED PRVOSTEPENIM ORGANOM
 
 ###### Član 170 – Pravna priroda akata kojim se odlučuje
 
@@ -1805,7 +1801,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl171-st2"></a>Žalba ne odlaže izvršenje rešenja samo kad je to ovim zakonom izričito određeno.
 
-### II. ŽALBENA KOMISIJA
+#### II. ŽALBENA KOMISIJA
 
 ###### Član 172 – Pojam
 
@@ -1895,7 +1891,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl183-st2"></a>Na internet prezentaciji organa uprave koji obavlja stručno-tehničke i administrativne poslove za žalbenu komisiju, objavljuju se odluke žalbene komisije o pitanjima koja su najčešći predmet odlučivanja žalbene komisije u skladu sa propisom o zaštiti podataka o ličnosti.
 
-### III. POSTUPAK PRED INSPEKCIJSKIM ORGANOM
+#### III. POSTUPAK PRED INSPEKCIJSKIM ORGANOM
 
 ###### Član 184
 
@@ -1909,7 +1905,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl184-st5"></a>Poništaj rešenja o postavljenju na položaj, prijemu u radni odnos ili premeštaju ne utiče na punovažnost akata ili radnji koje je službenik doneo ili preduzeo do poništaja rešenja.
 
-#### POSEBNE ODREDBE O NAMEŠTENICIMA
+##### Glava šesnaest – POSEBNE ODREDBE O NAMEŠTENICIMA
 
 ###### Član 185 – Radna mesta nameštenika
 
@@ -1939,7 +1935,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl187-st5"></a>Nameštenik ne može da bude raspoređen, odnosno premešten na radno mesto službenika, osim ako nije izabrani kandidat na javnom konkursu za radna mesta službenika.
 
-#### UPRAVLJANJE LJUDSKIM RESURSIMA U LOKALNOJ SAMOUPRAVI
+##### Glava sedamnaest – UPRAVLJANJE LJUDSKIM RESURSIMA U LOKALNOJ SAMOUPRAVI
 
 ###### Član 188
 
@@ -1965,8 +1961,6 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 - 9) ostale poslove od značaja za karijerni razvoj službenika.
 
 <a id="cl189-st2"></a>U vršenju poslova iz stava 1. ovog člana, izuzev poslova stručnog osposobljavanja i stručnog usavršavanja, jedinica lokalne samouprave može ostvariti saradnju sa Službom za upravljanje kadrovima radi pružanja stručne i savetodavne pomoći u primeni odredaba ovog zakona i drugih propisa koji uređuju upravljanje ljudskim resursima u jedinicama lokalne samouprave.
-
-#### **Službeni glasnik RS, broj 114/2021
 
 ###### Član 190 – Kadrovska evidencija
 
@@ -2017,7 +2011,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl191-st3"></a>Prilikom preuzimanja, prethodni poslodavac je dužan da dostavi personalni dosije službenika novom poslodavcu.
 
-#### POSEBNE NADLEŽNOSTI I OVLAŠĆENJA ORGANA, SLUŽBI I ORGANIZACIJA AUTONOMNE POKRAJINE VOJVODINE
+##### Glava osamnaest – POSEBNE NADLEŽNOSTI I OVLAŠĆENJA ORGANA, SLUŽBI I ORGANIZACIJA AUTONOMNE POKRAJINE VOJVODINE
 
 ###### Član 192
 
@@ -2029,7 +2023,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 - 4) osnivanje, organizaciju i način rada žalbene komisije;
 - 5) upravljanje ljudskim resursima.
 
-#### NADZOR NAD PRIMENOM OVOG ZAKONA
+##### Glava devetnaest – NADZOR NAD PRIMENOM OVOG ZAKONA
 
 ###### Član 193 – Nadležnost
 
@@ -2037,7 +2031,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl193-st2"></a>Inspekcijski nadzor vrši organ državne uprave nadležan za poslove upravne inspekcije – preko upravnih inspektora.
 
-#### KAZNENE ODREDBE
+##### Glava dvadeset – KAZNENE ODREDBE
 
 ###### Član 194
 
@@ -2048,8 +2042,11 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 - 3) rukovodilac ako donese odluku o popuni radnog mesta protivno uslovima iz člana 79. ovog zakona;
 - 4) rukovodilac ako ne obrazuje konkursnu komisiju (član 85);
 - 5) rukovodilac ako ne obrazuje konkursnu komisiju (član 101).
+- 6) brisana je (vidi član 47. Zakona - 95/2018-377)
 
-#### PRELAZNE I ZAVRŠNE ODREDBE
+<a id="cl194-st2"></a>Glava dvadesetjedan
+
+##### PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 195 – Rok za donošenje propisa
 

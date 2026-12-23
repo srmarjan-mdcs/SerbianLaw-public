@@ -4,7 +4,7 @@ o ratnim memorijalima
 
 "Službeni glasnik RS", broj 50 od 29. juna 2018.
 
-#### UVODNE ODREDBE
+### Glava I: UVODNE ODREDBE
 
 ###### Član 1 – Sadržina zakona
 
@@ -27,7 +27,7 @@ o ratnim memorijalima
 - 8) investiciono održavanje podrazumeva rekonstrukciju, sanaciju i konzervaciju;
 - 9) uređenje ratnog memorijala podrazumeva obeležavanje prostora ratnog memorijala na vidljiv način, izgradnju ili postavljanje novog ratnog memorijala, radnje povodom ekshumacija, premeštanja na novu lokaciju u zemlji i inostranstvu, kao i koncentraciju posmrtnih ostataka.
 
-#### SAVET ZA NEGOVANJE TRADICIJE OSLOBODILAČKIH RATOVA SRBIJE
+### Glava II: SAVET ZA NEGOVANJE TRADICIJE OSLOBODILAČKIH RATOVA SRBIJE
 
 ###### Član 3
 
@@ -54,7 +54,7 @@ o ratnim memorijalima
 
 <a id="cl5-st3"></a>Savet donosi Poslovnik o svom radu.
 
-#### SPROVOĐENJE ZAŠTITE RATNIH MEMORIJALA
+### Glava III: SPROVOĐENJE ZAŠTITE RATNIH MEMORIJALA
 
 ###### Član 6
 
@@ -124,7 +124,7 @@ o ratnim memorijalima
 
 <a id="cl17-st2"></a>Strana diplomatsko-konzularna predstavništva za uređenje i uklanjanje ratnih memorijala pripadnika stranih oružanih snaga pribavljaju potrebne saglasnosti u skladu sa propisima Republike Srbije.
 
-#### UREĐENJE I UKLANJANJE RATNIH MEMORIJALA
+### Glava IV: UREĐENJE I UKLANJANJE RATNIH MEMORIJALA
 
 ###### Član 18
 
@@ -176,7 +176,7 @@ o ratnim memorijalima
 
 <a id="cl22-st2"></a>Pod licima iz stava 1. tačka 4) ovog člana ne smatraju se lica koja su rehabilitovana u skladu sa Zakonom o rehabilitaciji.
 
-#### EVIDENCIJE
+### Glava V: EVIDENCIJE
 
 ###### Član 23
 
@@ -213,7 +213,7 @@ o ratnim memorijalima
 
 <a id="cl24-st8"></a>Evidencije iz ovog člana čuvaju se trajno.
 
-#### KAZNENE ODREDBE
+### Glava VI: KAZNENE ODREDBE
 
 ###### Član 25
 
@@ -231,7 +231,7 @@ o ratnim memorijalima
 
 <a id="cl25-st7"></a>Za prekršaj iz st. 4. i 5. ovog člana kazniće se fizičko lice novčanom kaznom u visini od 100.000 do 150.000 dinara.
 
-#### PRELAZNE I ZAVRŠNE ODREDBE
+### Glava VII: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 26
 

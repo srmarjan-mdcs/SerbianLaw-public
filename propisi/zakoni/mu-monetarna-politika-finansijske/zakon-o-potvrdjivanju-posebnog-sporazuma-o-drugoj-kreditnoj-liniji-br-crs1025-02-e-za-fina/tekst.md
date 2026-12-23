@@ -750,7 +750,7 @@ o potvrđivanju Posebnog sporazuma o Drugoj kreditnoj liniji br. CRS1025 02 E za
 
 <a id="cl2-st340"></a>b) Broj izdatih integrisanih dozvola.
 
-##### b) 55 (2025. god.)
+##### a) 0 (2020. god.) – b) 36 (2020. god.) – a) 35% (2025. god.) – b) 55 (2025. god.)
 
 ###### Član 3
 

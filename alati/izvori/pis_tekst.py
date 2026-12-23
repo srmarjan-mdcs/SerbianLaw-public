@@ -31,9 +31,26 @@ import sys
 import time
 from pathlib import Path
 
-P_RE = re.compile(r"<p\b([^>]*)>(.*?)</p>", re.S | re.I)
+P_RE = re.compile(r"<p\b([^>]*)>|</p\s*>", re.I)
 TAG_RE = re.compile(r"<[^>]+>")
 SAKRIVENO_RE = re.compile(r'<span[^>]*class="[^"]*hide-change[^"]*"[^>]*>.*?</span>', re.S | re.I)
+# `hide-change` je oznaka napomena o izmeni, ali PIS njome ponegde greškom sakrije i važeću odredbu
+# (Pravilnik o PDV-u, čl. 249): duži sakriven tekst koji ne liči na napomenu ostaje u tekstu
+SAKRIVENA_NAPOMENA_RE = re.compile(r"лужбени|Брисан|Престал|[Вв]иди")
+SAKRIVENO_NAJVISE = 40  # znakova
+
+
+def je_sakrivena_odredba(tekst: str) -> bool:
+    """Rečenica ili tačka; sakriven naslov brisanog člana („4.2. Промена намене …“) nema interpunkciju na kraju."""
+    return (len(re.sub(r"[\W_]+", "", tekst)) > SAKRIVENO_NAJVISE and tekst.rstrip(" *\xa0\r\n\t").endswith((".", ";", ":", ","))
+            and not SAKRIVENA_NAPOMENA_RE.search(tekst))
+
+
+def _bez_sakrivenog(sadrzaj: str) -> str:
+    return SAKRIVENO_RE.sub(
+        lambda m: m.group(0) if je_sakrivena_odredba(html.unescape(TAG_RE.sub("", m.group(0)))) else "", sadrzaj)
+
+
 # napomena o izmeni ispod izmenjene odredbe; nije deo teksta propisa
 NAPOMENA_IZMENE_RE = re.compile(r"^\*\s*[„\"]?Службени гласник")
 SAMO_BROJ_GLASNIKA_RE = re.compile(r"[\d/\-–,.*()\sиi]*")
@@ -46,22 +63,33 @@ NEVIDLJIVO_RE = re.compile(r"<(style|script|head|title)\b.*?</\1\s*>|<!--.*?-->|
 BLOK_RE = re.compile(r"</?(?:div|li|ul|ol|table|tr|td|th|h[1-6]|br|hr|body)\b[^>]*>", re.I)
 
 
+# blok-element zatvara započet pasus (kao u pregledaču); <br> je prelom reda unutar pasusa
+BLOK_U_PASUSU_RE = re.compile(r"</?(?:div|li|ul|ol|table|tr|td|th|h[1-6]|hr|body)\b[^>]*>", re.I)
+
+
 def _pasusi(telo: str):
     """(atributi, sadržaj) redom kojim stoje u dokumentu: <p> pasusi, a između njih tekst van <p>
-    podeljen po blok-elementima (atributi su tada prazni)."""
+    podeljen po blok-elementima (atributi su tada prazni). Nov <p> zatvara prethodni i kad mu fali
+    </p>: stariji akti imaju „<p class="clan" /> Члан 3.<p /> …“, pa bi se inače spojili u jedan red."""
     telo = NEVIDLJIVO_RE.sub("", telo)
-    kraj = 0
-    for m in P_RE.finditer(telo):
-        yield from _van_pasusa(telo[kraj:m.start()])
-        yield m.group(1), m.group(2)
-        kraj = m.end()
-    yield from _van_pasusa(telo[kraj:])
+    kraj, atributi = 0, None
+    for m in [*P_RE.finditer(telo), None]:
+        deo = telo[kraj:m.start() if m else len(telo)]
+        if atributi is None:
+            yield from _van_pasusa(deo)
+        else:
+            u_pasusu = BLOK_U_PASUSU_RE.split(deo, maxsplit=1)
+            yield atributi, u_pasusu[0]
+            if len(u_pasusu) > 1:
+                yield from _van_pasusa(u_pasusu[1])
+        if m:
+            kraj, atributi = m.end(), m.group(1)
 
 
 def _van_pasusa(izmedju: str):
     if not TAG_RE.sub("", izmedju).strip():
         return
-    for blok in BLOK_RE.split(SAKRIVENO_RE.sub("", izmedju)):
+    for blok in BLOK_RE.split(_bez_sakrivenog(izmedju)):
         if TAG_RE.sub("", blok).strip():
             yield "", blok
 
@@ -72,7 +100,7 @@ def html_u_tekst(telo: str) -> str:
         if OZNAKA_PRECISCENOG.search(sadrzaj) or OZNAKA_PRECISCENOG.search(atributi):
             continue  # oznaka „Redakcijski prečišćen tekst“ ide u meta.json
         imao_napomenu = bool(SAKRIVENO_RE.search(sadrzaj))
-        sadrzaj = SAKRIVENO_RE.sub("", sadrzaj)
+        sadrzaj = _bez_sakrivenog(sadrzaj)
         sadrzaj = re.sub(r"<br\s*/?>", " ", sadrzaj, flags=re.I)
         t = html.unescape(TAG_RE.sub("", sadrzaj)).replace(" ", " ")
         t = re.sub(r"\s+", " ", t).strip()

@@ -1476,6 +1476,14 @@ o vrstama usluga koje pruža Ministarstvo unutrašnjih poslova i visini taksi za
 
 <a id="cl15-st168"></a>din.
 
+<a id="cl15-st169"></a>5)
+
+<a id="cl15-st170"></a>U uslovima leta noću, cena leta se uvećava za operacije, osim za nošenje spoljašnjeg tereta koje se noću, cena leta se uvećava za operacije
+
+<a id="cl15-st171"></a>6)
+
+<a id="cl15-st172"></a>Svaki dodatni start
+
 #### 6.278,00
 
 ###### Član 16 – din./po motoru

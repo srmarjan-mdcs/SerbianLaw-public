@@ -402,7 +402,7 @@ o potvrđivanju Sporazuma o izmenama i dopunama Sporazuma o zajmu između Vlade 
 
 <a id="cl2-st182"></a>Od strane:
 
-#### Funkcija: ministar ekonomije
+#### Ime: Shahin Mustafayev – Funkcija: ministar ekonomije
 
 ###### Član 3 – Republike Azerbejdžan
 

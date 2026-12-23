@@ -1333,7 +1333,7 @@ o radu
 
 <a id="cl147-st1"></a>U slučaju statusne promene, odnosno promene poslodavca, u skladu sa zakonom, poslodavac sledbenik preuzima od poslodavca prethodnika opšti akt i sve ugovore o radu koji važe na dan promene poslodavca.
 
-###### Član 148 – (vidi Autentično tumačenje)
+###### Član 148
 
 <a id="cl148-st1"></a>Poslodavac prethodnik dužan je da poslodavca sledbenika potpuno i istinito obavesti o pravima i obavezama iz opšteg akta i ugovora o radu koji se prenose.
 

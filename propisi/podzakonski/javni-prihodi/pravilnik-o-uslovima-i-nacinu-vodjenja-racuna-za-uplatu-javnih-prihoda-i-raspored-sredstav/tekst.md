@@ -157,8 +157,6 @@ o uslovima i načinu vođenja računa za uplatu javnih prihoda i raspored sredst
 
 <a id="cl15-st3"></a>Spisak računa za obezbeđivanje posebnih evidencija i objedinjavanja naplate prihoda iz stava 3. ovog člana odštampan je kao Prilog 1a uz ovaj pravilnik i čini njegov sastavni deo.
 
-##### **Službeni glasnik RS, broj 115/2025
-
 ###### Član 15a – 6a Način otvaranja, promene podataka i ukidanja računa za obezbeđivanje posebnih evidencija i objedinjavanja naplate prihoda
 
 <a id="cl15a-st1"></a>Računi iz člana 15. stav 1. ovog pravilnika otvaraju se na zahtev korisnika javnih sredstava koji vrši, odnosno prati naplatu određenih javnih prihoda i primanja, koji je upisan u Evidenciju korisnika javnih sredstava i ima dodeljen JB KJS.
@@ -350,8 +348,6 @@ o uslovima i načinu vođenja računa za uplatu javnih prihoda i raspored sredst
 <a id="cl28-st7"></a>Na osnovu navedene dokumentacije Poreska uprava , lokalna poreska administracija, odnosno drugi nadležni organ donosi rešenje za povraćaj više ili pogrešno uplaćenih javnih prihoda, i isto dostavlja Upravi za trezor na izvršenje.
 
 <a id="cl28-st8"></a>Uprava za trezor izvršava povraćaj javnih prihoda i primanja najkasnije pet radnih dana od dana prijema rešenja, odnosno drugog akta za povraćaj. Izuzetno, ukoliko se povraćaj javnih prihoda i primanja izvršava na osnovu rešenja više nadležnih organa, Uprava za trezor izvršava povraćaj najkasnije pet radnih dana od dana prijema poslednjeg rešenja, odnosno drugog akta za povraćaj.
-
-##### ****Službeni glasnik RS, broj 115/2025
 
 ###### Član 28a – 11a Uprava za trezor kao jedinstveno upravno mesto za povraćaj, odnosno preknjižavanje javnih prihoda i primanja
 

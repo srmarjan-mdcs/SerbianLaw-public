@@ -289,6 +289,10 @@ o posebnim ovlašćenjima radi efikasne zaštite prava intelektualne svojine
 
 <a id="cl44-st1"></a>Novčanom kaznom od 5.000 do 50.000 dinara, kazniće se za prekršaj fizičko lice:
 
+- 1) prestala je da važi (vidi član 225. Zakona - 104/2009-125)
+- 2) prestala je da važi (vidi član 81. Zakona - 104/2009-115)
+- 3) prestala je da važi (vidi član 225. Zakona - 104/2009-125)
+
 ### V. ZAVRŠNA ODREDBA
 
 ###### Član 45

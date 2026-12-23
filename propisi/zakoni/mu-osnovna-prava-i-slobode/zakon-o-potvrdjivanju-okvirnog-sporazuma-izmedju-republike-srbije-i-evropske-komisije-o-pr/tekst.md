@@ -5043,3 +5043,7 @@ o potvrđivanju Okvirnog sporazuma između Republike Srbije i Evropske komisije 
 <a id="cl3-st56"></a>110 To jest upućivanje na različite faze izveštavanja (kao što su nacrt revizorskih izveštaja, kontraditkorni postupak prema subjektu podvrgnutom reviziji i završni revizorski izveštaji), rokovi za izveštavanje, procesi praćenja.
 
 <a id="cl3-st57"></a>111 Uključiti upućivanje na postupke za praćenje primene preporuka i korektivnih mera koje proizilaze iz revizorskih izveštaja.
+
+## Potpis i prilozi (posle člana 3)
+
+112 Nomenklatura teritorijalnih jedinica za statističke podatke

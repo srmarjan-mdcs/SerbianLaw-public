@@ -260,6 +260,14 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Kipar
 
 <a id="cl2-st115"></a>Biće sačinjeno u Beogradu dana 2. jula 2021. godine, u dva originalna primerka na srpskom, grčkom i engleskom jeziku, pri čemu su svi tekstovi podjednako verodostojni. U slučaju razlika u tumačenju ili primeni odredbi ovog sporazuma, tekst na engleskom jeziku ima prednost.
 
+<a id="cl2-st116"></a>Za Vladu
+
+<a id="cl2-st117"></a>Republike Srbije
+
+<a id="cl2-st118"></a>________________________
+
+<a id="cl2-st119"></a>Za Vladu
+
 #### Republike Kipar
 
 ###### Član 3 – ________________________

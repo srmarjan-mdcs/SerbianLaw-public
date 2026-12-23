@@ -89,8 +89,6 @@ o zaštiti životne sredine
 - 33g) tražilac informacije o životnoj sredini može biti svako lice, u skladu sa zakonom kojim se uređuje pristup informacijama od javnog značaja;
 - 33d) informacija koja se odnosi na ugrožavanje odnosno zaštitu životne sredine jeste informacija o iznenadnoj opasnosti koja je prouzrokovana ljudskom aktivnošću ili je posledica prirodnih pojava, uključujući i informaciju o emisijama u životnu sredinu.
 
-#### **Službeni glasnik RS, broj 14/2016
-
 ###### Član 4 – Subjekti sistema zaštite životne sredine
 
 <a id="cl4-st1"></a>Sistem zaštite životne sredine, u okviru svojih ovlašćenja, obezbeđuju:
@@ -329,8 +327,6 @@ o zaštiti životne sredine
 
 <a id="cl23-st7"></a>Zaštita voda ostvaruje se preduzimanjem mera sistematskog i kontrolnog praćenja kvaliteta voda, smanjivanjem zagađivanja voda zagađujućim materijama ispod propisanih graničnih vrednosti i preduzimanjem tehničko-tehnoloških i drugih potrebnih mera za njihovo prečišćavanje, kako bi se sprečilo unošenje u vode opasnih, otpadnih i drugih štetnih materija, kao i praćenjem uticaja zagađenih voda na zdravlje ljudi, životinjski i biljni svet i životnu sredinu. Zaštita voda obuhvata i zaštitu voda od uticaja prekograničnog zagađenja, tako da se obezbeđuje očuvanje voda u celini.
 
-##### **Službeni glasnik RS, broj 14/2016
-
 ###### Član 24 – Zaštita vazduha
 
 <a id="cl24-st1"></a>Zaštita vazduha ostvaruje se preduzimanjem mera sistematskog praćenja kvaliteta vazduha, smanjenjem zagađivanja vazduha zagađujućim materijama ispod propisanih graničnih vrednosti i preduzimanjem tehničko-tehnoloških i drugih potrebnih mera za smanjenje emisije, praćenjem uticaja zagađenog vazduha na zdravlje ljudi i životnu sredinu. Mere zaštite vazduha obezbeđuju očuvanje atmosfere u celini sa svim njenim procesima i klimatskim obeležjima.
@@ -450,8 +446,6 @@ o zaštiti životne sredine
 - 3) utvrđivanje mera i uslova zaštite životne sredine prema kojima će se koristiti prostor namenjen eksploataciji mineralnih sirovina, odnosno vršiti izgradnja industrijskih i energetskih objekata, postrojenja za skladištenje, pripremu za ponovnu upotrebu, tretman, odnosno ponovno iskorišćenje i odlaganje otpada, objekata infrastrukture i drugih objekata čijom izgradnjom ili korišćenjem se može ugroziti životna sredina.
 
 <a id="cl34-st2"></a>Uslove za obezbeđenje mera iz stava 1. ovog člana daje Ministarstvo, organ autonomne pokrajine, odnosno jedinice lokalne samouprave, na zahtev organa nadležnog za pripremu i donošenje plana, a na osnovu uslova i mišljenja nadležnih stručnih organizacija.
-
-##### **Službeni glasnik RS, broj 14/2016
 
 ###### Član 35 – Strateška procena uticaja na životnu sredinu
 
@@ -902,8 +896,6 @@ o zaštiti životne sredine
 
 <a id="cl66-st5"></a>U slučaju prekoračenja propisanih nivoa emisija i drugih aktivnosti koje su dovele do degradacije životne sredine, zagađivač je dužan da o svom trošku uradi i realizuje sanacioni plan.
 
-##### **Službeni glasnik RS, broj 14/2016
-
 ###### Član 67 – Sadržina planova
 
 <a id="cl67-st1"></a>Akcioni i sanacioni planovi sadrže naročito: stanje, mere, procenu uticaja na zdravlje ljudi u slučaju ugrožene životne sredine, nosioce, način, dinamiku i sredstva za realizaciju plana.
@@ -983,8 +975,6 @@ o zaštiti životne sredine
 
 <a id="cl74-st10"></a>Vlada bliže propisuje sadržinu i način vođenja informacionog sistema, metodologiju, strukturu, zajedničke osnove, kategorije i nivoe sakupljanja podataka, kao i sadržinu informacija o kojima se redovno i obavezno obaveštava javnost.
 
-##### **Službeni glasnik RS, broj 14/2016
-
 ###### Član 75 – Registri izvora zagađivanja životne sredine
 
 <a id="cl75-st1"></a>Radi praćenja kvalitativnih i kvantitativnih promena u životnoj sredini i preduzimanja mera zaštite u životnoj sredini vode se nacionalni i lokalni registri izvora zagađivanja životne sredine u skladu sa ovim zakonom.
@@ -1014,8 +1004,6 @@ o zaštiti životne sredine
 <a id="cl76-st3"></a>Nadležni organ autonomne pokrajine, odnosno nadležni organ jedinice lokalne samouprave dužan je da Agenciji za zaštitu životne sredine tromesečno dostavlja podatke za izradu izveštaja iz stava 1. ovog člana i to za prvo, drugo i treće tromesečje najkasnije u roku od dva meseca po isteku tromesečja, a za poslednje tromesečje do 31. januara.
 
 <a id="cl76-st4"></a>Izveštaji o stanju životne sredine objavljuju se u službenim glasilima Republike Srbije, autonomne pokrajine i jedinice lokalne samouprave.
-
-##### **Službeni glasnik RS, broj 14/2016
 
 ###### Član 77 – Sadržaj izveštaja o stanju životne sredine
 
@@ -1165,8 +1153,6 @@ o zaštiti životne sredine
 <a id="cl90b-st6"></a>Vlada propisuje bliže uslove koje moraju da ispunjavaju korisnici sredstava, uslove i način raspodele sredstava, kriterijume i merila za ocenjivanje zahteva za raspodelu sredstava, način praćenja korišćenja sredstava i ugovorenih prava i obaveza, kao i druga pitanja od značaja za dodeljivanje i korišćenje sredstava Zelenog fonda Republike Srbije.
 
 <a id="cl90b-st7"></a>Ministar propisuje bliže uslove za dodelu i korišćenje sredstava Zelenog fonda Republike Srbije.
-
-##### **Službeni glasnik RS, broj 76/2018
 
 ###### Član 90v – Korišćenje sredstava
 
@@ -1356,8 +1342,6 @@ o zaštiti životne sredine
 - 20) da li se sprovode druge propisane mere i uslovi zaštite životne sredine.
 
 <a id="cl110-st2"></a>Kontrolu uvoza, izvoza ili tranzita iz stava 1. ovog člana vrši povremeno republički inspektor na granici.
-
-#### **Službeni glasnik RS, broj 14/2016
 
 ###### Član 111 – Ovlašćenja inspektora
 

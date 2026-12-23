@@ -1686,6 +1686,28 @@ o potvrđivanju Okvirnog sporazuma o zajmu LD 2251 (2025) između Banke za razvo
 
 <a id="cl2-st764"></a>U POTVRDU TOGA, Strane su učinile da Sporazum bude potpisan u četiri (4) primerka, od kojih je svaki jednako važeći. Jedan (1) primerak zadržava BRSE, a tri (3) Zajmoprimac.
 
+<a id="cl2-st765"></a>Za Zajmoprimca
+
+<a id="cl2-st766"></a>Beograd, 24. decembra 2025. godine
+
+<a id="cl2-st767"></a>______________________________
+
+<a id="cl2-st768"></a>Ime: Siniša Mali
+
+<a id="cl2-st769"></a>Titula: Prvi potpredsednik Vlade i ministar finansija
+
+<a id="cl2-st770"></a>Za BRSE
+
+<a id="cl2-st771"></a>Pariz, 18. decembra 2025. godine
+
+<a id="cl2-st772"></a>___________________________
+
+<a id="cl2-st773"></a>Ime: Cristian TABACARU
+
+<a id="cl2-st774"></a>Titula: Direktor za obuku i razvoj
+
+<a id="cl2-st775"></a>___________________________
+
 #### Ime: Andrea BUCCOMINO
 
 ###### Član 3 – Titula: Zamenik generalnog sekretara

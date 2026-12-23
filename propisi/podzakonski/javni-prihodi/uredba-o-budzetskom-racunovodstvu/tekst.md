@@ -213,8 +213,6 @@ o budžetskom računovodstvu
 
 <a id="cl18-st6"></a>Način i rokovi vršenja popisa i usklađivanje knjigovodstvenog stanja sa stvarnim stanjem obavljaju se u skladu sa pravilnikom kojim se uređuju način i rokovi vršenja popisa imovine i obaveza korisnika budžetskih sredstava Republike Srbije i usklađivanje knjigovodstvenog stanja sa stvarnim stanjem.**
 
-#### **Službeni glasnik RS, broj 27/2020
-
 ###### Član 19 – Uslovi za vođenje poslovnih knjiga
 
 <a id="cl19-st1"></a>Vođenje poslovnih knjiga, pripremu, podnošenje i objavljivanje finansijskih izveštaja korisnika budžetskih sredstava i organizacija obaveznog socijalnog osiguranja, kao i korisnika sredstava Republičkog fonda za zdravstveno osiguranje, obavlja stručno lice iz člana 4. tačka 8) ove uredbe.*

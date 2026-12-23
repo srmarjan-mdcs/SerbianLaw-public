@@ -4,6 +4,8 @@ o plovidbi i lukama na unutrašnjim vodama
 
 "Službeni glasnik RS", br. 73 od 12. oktobra 2010, 121 od 24. decembra 2012, 18 od 13. februara 2015, 96 od 26. novembra 2015 - dr. zakon, 92 od 14. novembra 2016, 104 od 23. decembra 2016 - dr. zakon, 113 od 17. decembra 2017 - dr. zakon, 41 od 31. maja 2018, 95 od 8. decembra 2018 - dr. zakon, 37 od 29. maja 2019 - dr. zakon, 9 od 4. februara 2020, 52 od 24. maja 2021.
 
+## Deo prvi
+
 ### I. UVODNE ODREDBE
 
 ###### Član 1 – Predmet uređenja
@@ -126,6 +128,8 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl4-st2"></a>Svi termini kojima su u ovom zakonu označeni položaji, profesije, odnosno zanimanja, izraženi u gramatičkom muškom rodu, podrazumevaju prirodni muški i ženski rod lica na koje se odnose.
 
+## Deo drugi
+
 ### I. BEZBEDNOST PLOVIDBE
 
 ###### Član 5
@@ -203,8 +207,6 @@ o plovidbi i lukama na unutrašnjim vodama
 <a id="cl11-st8"></a>Kategorizacija vodnih puteva za plovidbu plovila za rekreaciju vrši se na osnovu tehničkih i eksploatacionih karakteristika utvrđenih Rezolucijom broj 52. Ekonomske komisije Ujedinjenih nacija za Evropu.
 
 <a id="cl11-st9"></a>Kategorizaciju vodnih puteva za plovidbu plovila za rekreaciju utvrđuje ministar.
-
-##### **Službeni glasnik RS, broj 52/2021
 
 ###### Član 12 – Tehničko održavanje vodnih puteva
 
@@ -533,8 +535,6 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl40-st7"></a>Ako sektori vodnih puteva iz stava 4. ovog člana čine zajednički vodni put sa susednom državom, zajednički sektori vodnih puteva sa posebnim rizicima određuju se u saradnji sa susednom državom i Republika Srbija i susedna država o tome zajednički obaveštavaju Evropsku komisiju.
 
-##### **Službeni glasnik RS, broj 52/2021
-
 ###### Član 41 – Plovidba stranih plovila
 
 ###### Član 42
@@ -615,8 +615,6 @@ o plovidbi i lukama na unutrašnjim vodama
 <a id="cl51-st2"></a>Kada uplovljava na vodne puteve Republike Srbije plovilo koje prevozi opasnu robu dužno je da dostavi nadležnoj lučkoj kapetaniji dokumentaciju u skladu sa propisima iz stava 1. ovog člana.
 
 <a id="cl51-st3"></a>Lučka kapetanija odmah po dobijanju dokumentacije iz stava 2. ovog člana istu dostavlja nadležnim organima u skladu sa propisima iz stava 1. ovog člana.
-
-##### **Službeni glasnik RS, broj 18/2015
 
 ###### Član 52 – Vangabaritni predmeti na plovilu
 
@@ -886,6 +884,8 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl82-st2"></a>Ako ne može da se utvrdi vreme potonuća stvari, pretpostavka je da su plovilo, vazduhoplov ili njihovi delovi, teret i druge stvari koje su se na njima nalazile, potonuli narednog dana od dana kada je primljena poslednja vest o plovilu ili vazduhoplovu, a ostali predmeti onog dana kada je utvrđena pozicija na unutrašnjim vodama gde je predmet potonuo.
 
+## Deo treći
+
 ### I. BROD I POSADA
 
 #### 1. Brod
@@ -1151,8 +1151,6 @@ o plovidbi i lukama na unutrašnjim vodama
 ###### Član 97
 
 <a id="cl97-st1"></a>Odredbe ovog zakona o utvrđivanju sposobnosti broda za plovidbu, koje se odnose na brod i tehnički plovni objekat, odnose se i na skelu, premeštanje plutajućeg objekta u svrhu posebnog prevoza kao i na čamac za privredne svrhe.
-
-##### **Službeni glasnik RS, broj 18/2015
 
 ###### Član 98 – Baždarenje broda
 
@@ -1443,8 +1441,6 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl122-st1"></a>Ministar propisuje vrstu, sadržinu, obrasce i način vođenja brodskih isprava i knjiga, uslove za izdavanje i prestanak važenja brodskih isprava i knjiga, uslove i način obaveštavanja o promenama unetim u brodske isprave i knjige, rokove važenja brodskih isprava i knjiga, kao i način vođenja i sadržinu registra izdatih brodskih dnevnika, registra izdatih brodskih svedočanstava i svedočanstava o sposobnosti broda za plovidbu i određuje lice, odnosno organ koji je ovlašćen za unošenje podataka u brodske isprave i knjige.
 
-##### **Službeni glasnik RS, broj 52/2021
-
 ###### Član 123 – Utvrđivanje sposobnosti čamca i plovećeg tela za plovidbu i plutajućeg objekta za plutanje
 
 <a id="cl123-st1"></a>Čamci i ploveća tela mogu se koristiti u plovidbi, odnosno plutajući objekti za plutanje ako:
@@ -1491,8 +1487,6 @@ o plovidbi i lukama na unutrašnjim vodama
 <a id="cl125-st10"></a>Ministar propisuje vrstu i namenu čamaca i plutajućih objekata, način, postupak i sadržinu tehničkog nadzora, kao i način, postupak, sadržinu i rokove vršenja pregleda čamaca i plovećih tela, odnosno plutajućih objekata.
 
 <a id="cl125-st11"></a>Ministar utvrđuje Tehnička pravila za čamce, ploveća tela i plutajuće objekte.
-
-##### ***Službeni glasnik RS, broj 92/2016
 
 ###### Član 126 – Prihod od vršenja pregleda i tehničkog nadzora nad gradnjom čamca, plovećeg tela i plutajućeg objekta
 
@@ -2112,6 +2106,8 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl165a-st1"></a>Troškove izrade obrazaca knjiga i isprava za brodove i druga plovila, kao i isprava za brodarce i lica koja upravljaju drugim plovilima snosi korisnik.
 
+## Deo četvrti
+
 ### I. LUČKA KAPETANIJA, RIS, VTS I SIGURNOSNA ZAŠTITA BRODOVA, OBJEKATA BEZBEDNOSTI PLOVIDBE I LUKA
 
 #### 1. Lučka kapetanija
@@ -2361,6 +2357,8 @@ o plovidbi i lukama na unutrašnjim vodama
 ###### Član 202
 
 <a id="cl202-st1"></a>Vlada propisuje način ostvarivanja sigurnosne zaštite i lica koja preduzimaju mere sigurnosne zaštite brodova, luka i objekata bezbednosti plovidbe na međunarodnim vodnim putevima, nivo sigurnosti, obaveštavanje u slučaju promene nivoa sigurnosti, obaveznu sadržinu sigurnosnih planova broda, luke, odnosno objekata bezbednosti plovidbe, kao i sprovođenje vežbi provere pojedinih sigurnosnih mera.
+
+## Deo peti
 
 ### I. LUKE I PRISTANIŠTA
 
@@ -2989,8 +2987,6 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl227j-st10"></a>Bunker stanica za snabdevanje brodova gorivom mora da ispunjava uslove propisane ADN Sporazumom i propisom kojim se uređuju tehnički zahtevi u pogledu bezbednosti od požara i eksplozija stanica za snabdevanje brodova i tehničkih plovnih objekata tečnim gorivom.
 
-##### ***Službeni glasnik RS, broj 52/2021
-
 ###### Član 228 – Naknade za korišćenje luka i pristaništa
 
 <a id="cl228-st1"></a>Finansiranje rada Agencije vrši se iz sredstava lučkih i pristanišnih naknada, poklona (donacija), priloga pokrovitelja, budžeta Republike Srbije i drugih priloga i prihoda koje ostvari u skladu sa zakonom.
@@ -3223,6 +3219,8 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl244-st1"></a>Agencija, uz saglasnost lučke kapetanije, propisuje red u luci, odnosno pristaništu.
 
+## Deo šesti
+
 ### I. NADZOR
 
 ###### Član 245
@@ -3388,6 +3386,8 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl263-st1"></a>Ako u vršenju nadzora inspektor utvrdi da brod koji prevozi opasan teret nema ispravu o sposobnosti broda za prevoz opasnog tereta, da nema ukrcane članove posade koji su stručno osposobljeni za prevoz opasnog tereta, kao i ako nije propisno obeležen za prevoz opasnog tereta, zabraniće dalju plovidbu broda.
 
+## Deo sedmi
+
 ### I. MERODAVNO PRAVO
 
 ###### Član 264
@@ -3395,6 +3395,8 @@ o plovidbi i lukama na unutrašnjim vodama
 <a id="cl264-st1"></a>Na odnose vezane za primenu ovog zakona primenjuje se domaće pravo.
 
 <a id="cl264-st2"></a>Izuzetno od odredbe stava 1. ovog člana, dužnosti i prava zapovednika u upravljanju plovilom i u zasnivanju prava i obaveza za vlasnika plovila ili brodara ocenjuju se po pravu države čiju državnu pripadnost ima plovilo.
+
+## Deo osmi
 
 ### I. KAZNENE ODREDBE
 
@@ -3649,6 +3651,8 @@ o plovidbi i lukama na unutrašnjim vodama
 <a id="cl278-st1"></a>Pored kazne za prekršaje iz člana 271. tač. 2), 13), 16), 18) i 19) i člana 274. tačka 2) ovog zakona zapovedniku i drugom članu posade broda i drugog plovila, za prekršaj, može se, kao zaštitna mera, zabraniti vršenje svih ili pojedinih ovlašćenja za vršenje poslova određenog zvanja na bilo kom brodu, odnosno drugom plovilu u trajanju od 30 dana do jedne godine.
 
 ###### Član 279
+
+## Deo deveti
 
 ### I. PRELAZNE I ZAVRŠNE ODREDBE
 

@@ -964,7 +964,7 @@ o potvrđivanju Ugovora o zajmu (Projekat jačanja infrastrukture za navodnjavan
 
 <a id="cl2-st462"></a>01/08/2044.
 
-#### Ukupno
+#### 9.375.000 – Ukupno
 
 ###### Član 3 – 281.250.000
 

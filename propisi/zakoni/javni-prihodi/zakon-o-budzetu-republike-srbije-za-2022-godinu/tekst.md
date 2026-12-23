@@ -534,6 +534,60 @@ o budžetu Republike Srbije za 2022. godinu
 
 <a id="cl1-st257"></a>Primanja od emitovanja hartija od vrednosti na međunarodnom finansijskom tržištu (Evroobveznice – državne hartije od vrednosti emitovane na međunarodnom finansijskom tržištu u domaćoj i stranoj valuti – priliv po prodajnoj ceni)
 
+<a id="cl1-st258"></a>9121
+
+<a id="cl1-st259"></a>0
+
+<a id="cl1-st260"></a>Primanja od domaćeg i inostranog zaduživanja (primljeni krediti od domaćih i inostranih finansijskih komercijalnih i multilateralnih institucija i inostranih vlada)
+
+<a id="cl1-st261"></a>9112-9119
+
+<a id="cl1-st262"></a>9122-9129
+
+<a id="cl1-st263"></a>450.000.000.000
+
+<a id="cl1-st264"></a>Primanja od prodaje domaće finansijske imovine
+
+<a id="cl1-st265"></a>92
+
+<a id="cl1-st266"></a>6.600.000.000
+
+<a id="cl1-st267"></a>Izdaci za otplatu glavnice i nabavku finansijske imovine
+
+<a id="cl1-st268"></a>6
+
+<a id="cl1-st269"></a>538.784.874.000
+
+<a id="cl1-st270"></a>Izdaci za otplatu kredita
+
+<a id="cl1-st271"></a>61
+
+<a id="cl1-st272"></a>406.812.517.000
+
+<a id="cl1-st273"></a>Otplata glavnice domaćim kreditorima
+
+<a id="cl1-st274"></a>611
+
+<a id="cl1-st275"></a>279.195.626.000
+
+<a id="cl1-st276"></a>Otplata glavnice stranim kreditorima
+
+<a id="cl1-st277"></a>612
+
+<a id="cl1-st278"></a>123.916.891.000
+
+<a id="cl1-st279"></a>Otplata glavnice po garancijama
+
+<a id="cl1-st280"></a>613
+
+<a id="cl1-st281"></a>3.700.000.000
+
+<a id="cl1-st282"></a>Izdaci za nabavku finansijske imovine
+
+<a id="cl1-st283"></a>62
+
+<a id="cl1-st284"></a>131.972.357.000
+
 #### Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
 
 ###### Član 2 – -61.284.874.000
@@ -6610,6 +6664,1792 @@ o budžetu Republike Srbije za 2022. godinu
 
 <a id="cl2-st3009"></a>Dugoročni kredit za izgradnju gasovoda na teritoriji Republike Srbije od granice sa Republikom Bugarskom do granice sa Mađarskom i drugim susednim zemljama sa Republikom Srbijom kroz ulaganje u kapital akcionarskog društva South Stream Serbia AG, Zug, Švajcarska1
 
+<a id="cl2-st3010"></a>6.874.9861
+
+<a id="cl2-st3011"></a>806.907.4291
+
+<a id="cl2-st3012"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3013"></a>13.08.2021.1
+
+<a id="cl2-st3014"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3015"></a>13.05.2025.1
+
+<a id="cl2-st3016"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3017"></a>2.499.995 EUR1
+
+<a id="cl2-st3018"></a>Kamatna stopa1
+
+<a id="cl2-st3019"></a>3M EURIBOR + 1,75%1
+
+<a id="cl2-st3020"></a>1.131
+
+<a id="cl2-st3021"></a>Banca Intesa a.d. Beograd – JP „Srbijagas” – Investiciona izgradnja razvodnog gasovoda Aleksandrovac – Brus – Kopaonik-Raška – Novi Pazar – Tutin III faza1
+
+<a id="cl2-st3022"></a>16.000.0001
+
+<a id="cl2-st3023"></a>1.877.897.6001
+
+<a id="cl2-st3024"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3025"></a>09.01.2023.1
+
+<a id="cl2-st3026"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3027"></a>09.10.2025.1
+
+<a id="cl2-st3028"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3029"></a>0 EUR1
+
+<a id="cl2-st3030"></a>Kamatna stopa1
+
+<a id="cl2-st3031"></a>3M EURIBOR + 1,39%1
+
+<a id="cl2-st3032"></a>1.141
+
+<a id="cl2-st3033"></a>Raiffeisen banka a.d. Beograd – JP „Srbijagas” – Investiciona izgradnja razvodnog gasovoda Aleksandrovac – Brus – Kopaonik – Raška – Novi Pazar – Tutin III faza1
+
+<a id="cl2-st3034"></a>4.000.0001
+
+<a id="cl2-st3035"></a>469.474.4001
+
+<a id="cl2-st3036"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3037"></a>30.03.2023.1
+
+<a id="cl2-st3038"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3039"></a>30.12.2025.1
+
+<a id="cl2-st3040"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3041"></a>0 EUR1
+
+<a id="cl2-st3042"></a>Kamatna stopa1
+
+<a id="cl2-st3043"></a>3M EURIBOR + 1,45%1
+
+<a id="cl2-st3044"></a>1.151
+
+<a id="cl2-st3045"></a>UniCredit Bank Srbija a.d. Beograd – „JAT Tehnika” d.o.o. – Finansiranje realizacije projekta izgradnje Hangara 21
+
+<a id="cl2-st3046"></a>1.600.0001
+
+<a id="cl2-st3047"></a>187.789.7601
+
+<a id="cl2-st3048"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3049"></a>20.01.2017.1
+
+<a id="cl2-st3050"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3051"></a>20.07.2023.1
+
+<a id="cl2-st3052"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3053"></a>600.000 EUR1
+
+<a id="cl2-st3054"></a>Kamatna stopa1
+
+<a id="cl2-st3055"></a>1M EURIBOR + 3,35%1
+
+<a id="cl2-st3056"></a>1.161
+
+<a id="cl2-st3057"></a>UniCredit Bank Srbija a.d. Beograd -JP „Skijališta Srbije” – Izgradnja žičare-gondole Brzeće (Bela reka) -Mali Karaman na Kopaoniku, sa pratećim sadržajima1
+
+<a id="cl2-st3058"></a>27.214.2631
+
+<a id="cl2-st3059"></a>3.194.100.0001
+
+<a id="cl2-st3060"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3061"></a>10.09.2022.1
+
+<a id="cl2-st3062"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3063"></a>10.03.2027.1
+
+<a id="cl2-st3064"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3065"></a>319.410.000 RSD1
+
+<a id="cl2-st3066"></a>Kamatna stopa1
+
+<a id="cl2-st3067"></a>1M BELIBOR + 1,80%1
+
+<a id="cl2-st3068"></a>1.171
+
+<a id="cl2-st3069"></a>Banca Intesa a.d. Beograd – JP „Srbijagas” – Gasifikacija Kolubarskog okruga i izgradnju razvodnog gasovoda Beograd – Valjevo – Loznica1
+
+<a id="cl2-st3070"></a>75.000.0001
+
+<a id="cl2-st3071"></a>8.802.645.0001
+
+<a id="cl2-st3072"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3073"></a>21.09.2023.1
+
+<a id="cl2-st3074"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3075"></a>21.06.2029.1
+
+<a id="cl2-st3076"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3077"></a>0 EUR1
+
+<a id="cl2-st3078"></a>Kamatna stopa1
+
+<a id="cl2-st3079"></a>3M EURIBOR + 1,85%1
+
+<a id="cl2-st3080"></a>1.18 1
+
+<a id="cl2-st3081"></a>OTP banka Srbija a.d. Novi Sad – JP „Srbijagas” – Finansiranje razvodnog gasovoda Leskovac – Vranje1
+
+<a id="cl2-st3082"></a>28.000.0001
+
+<a id="cl2-st3083"></a>3.286.320.8001
+
+<a id="cl2-st3084"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3085"></a>19.10.2023.1
+
+<a id="cl2-st3086"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3087"></a>19.07.2029.1
+
+<a id="cl2-st3088"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3089"></a>0 EUR1
+
+<a id="cl2-st3090"></a>Kamatna stopa1
+
+<a id="cl2-st3091"></a>3M EURIBOR + 1,78%1
+
+<a id="cl2-st3092"></a>1.19 1
+
+<a id="cl2-st3093"></a>OTP banka Srbija a.d. Novi Sad – JP „Srbijagas” – Gasifikacija Borskog i Zaječarskog okruga i izgradnju razvodnog gasovoda Paraćin – Boljevac – Rgotina – Negotin – Prahovo1
+
+<a id="cl2-st3094"></a>66.000.0001
+
+<a id="cl2-st3095"></a>7.746.327.6001
+
+<a id="cl2-st3096"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3097"></a>20.01.2024.1
+
+<a id="cl2-st3098"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3099"></a>20.10.2029.1
+
+<a id="cl2-st3100"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3101"></a>0 EUR1
+
+<a id="cl2-st3102"></a>Kamatna stopa1
+
+<a id="cl2-st3103"></a>3M EURIBOR + 1,78%1
+
+<a id="cl2-st3104"></a>1.201
+
+<a id="cl2-st3105"></a>Raiffeisen banka a.d. Beograd – JP „Srbijagas” – Jačanje transportnih kapaciteta gasovoda u Republici Srbiji1
+
+<a id="cl2-st3106"></a>10.000.0001
+
+<a id="cl2-st3107"></a>1.173.686.0001
+
+<a id="cl2-st3108"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3109"></a>14.04.2024.1
+
+<a id="cl2-st3110"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3111"></a>14.01.2030.1
+
+<a id="cl2-st3112"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3113"></a>0 EUR1
+
+<a id="cl2-st3114"></a>Kamatna stopa1
+
+<a id="cl2-st3115"></a>3M EURIBOR + 1,48%1
+
+<a id="cl2-st3116"></a>1.211
+
+<a id="cl2-st3117"></a>Banca Intesa a.d. Beograd – JP „Srbijagas” – Jačanje transportnih kapaciteta gasovoda u Republici Srbiji1
+
+<a id="cl2-st3118"></a>01
+
+<a id="cl2-st3119"></a>01
+
+<a id="cl2-st3120"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3121"></a>-1
+
+<a id="cl2-st3122"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3123"></a>-1
+
+<a id="cl2-st3124"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3125"></a>0 EUR1
+
+<a id="cl2-st3126"></a>Kamatna stopa1
+
+<a id="cl2-st3127"></a>3M EURIBOR + 1,57%1
+
+<a id="cl2-st3128"></a>1.221
+
+<a id="cl2-st3129"></a>Raiffeisen banka a.d. Beograd – JP „Srbijagas” – Jačanje transportnih kapaciteta gasovoda u Republici Srbiji1
+
+<a id="cl2-st3130"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3131"></a>14.04.2024.1
+
+<a id="cl2-st3132"></a>10.000.0001
+
+<a id="cl2-st3133"></a>1.173.686.0001
+
+<a id="cl2-st3134"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3135"></a>14.01.2030.1
+
+<a id="cl2-st3136"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3137"></a>0 EUR1
+
+<a id="cl2-st3138"></a>Kamatna stopa1
+
+<a id="cl2-st3139"></a>3M EURIBOR + 1,53%1
+
+<a id="cl2-st3140"></a>1.231
+
+<a id="cl2-st3141"></a>Banca Intesa a.d. Beograd – JP „Srbijagas”1
+
+<a id="cl2-st3142"></a>30.000.0001
+
+<a id="cl2-st3143"></a>3.521.058.0001
+
+<a id="cl2-st3144"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3145"></a>01.09.2022.1
+
+<a id="cl2-st3146"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3147"></a>01.03.2024.1
+
+<a id="cl2-st3148"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3149"></a>8.571.429 EUR1
+
+<a id="cl2-st3150"></a>Kamatna stopa1
+
+<a id="cl2-st3151"></a>3M EURIBOR + 1,77%1
+
+<a id="cl2-st3152"></a>1.241
+
+<a id="cl2-st3153"></a>Banca Intesa a.d. Beograd – JP „Srbijagas”1
+
+<a id="cl2-st3154"></a>30.000.0001
+
+<a id="cl2-st3155"></a>3.521.058.0001
+
+<a id="cl2-st3156"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3157"></a>01.09.2022.1
+
+<a id="cl2-st3158"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3159"></a>01.03.2025.1
+
+<a id="cl2-st3160"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3161"></a>5.454.545 EUR1
+
+<a id="cl2-st3162"></a>Kamatna stopa1
+
+<a id="cl2-st3163"></a>3M EURIBOR + 1,80%1
+
+<a id="cl2-st3164"></a>1.251
+
+<a id="cl2-st3165"></a>Naša AIK Banka a.d. Beograd – JP „Srbijagas”1
+
+<a id="cl2-st3166"></a>10.000.0001
+
+<a id="cl2-st3167"></a>1.173.686.0001
+
+<a id="cl2-st3168"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3169"></a>07.09.2022.1
+
+<a id="cl2-st3170"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3171"></a>07.03.2024.1
+
+<a id="cl2-st3172"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3173"></a>2.857.143 EUR1
+
+<a id="cl2-st3174"></a>Kamatna stopa1
+
+<a id="cl2-st3175"></a>3M EURIBOR + 1,80%1
+
+<a id="cl2-st3176"></a>1.261
+
+<a id="cl2-st3177"></a>NLB Komercijalna banka a.d. Beograd – JP „Srbijagas”1
+
+<a id="cl2-st3178"></a>20.000.0001
+
+<a id="cl2-st3179"></a>2.347.372.0001
+
+<a id="cl2-st3180"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3181"></a>01.09.2022.1
+
+<a id="cl2-st3182"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3183"></a>01.03.2024.1
+
+<a id="cl2-st3184"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3185"></a>5.714.286 EUR1
+
+<a id="cl2-st3186"></a>Kamatna stopa1
+
+<a id="cl2-st3187"></a>3M EURIBOR + 1,71%1
+
+<a id="cl2-st3188"></a>1.271
+
+<a id="cl2-st3189"></a>OTP banka Srbija a.d. Novi Sad – JP „Srbijagas”1
+
+<a id="cl2-st3190"></a>10.000.0001
+
+<a id="cl2-st3191"></a>1.173.686.0001
+
+<a id="cl2-st3192"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3193"></a>01.09.2022.1
+
+<a id="cl2-st3194"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3195"></a>01.03.2025.1
+
+<a id="cl2-st3196"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3197"></a>1.818.182 EUR1
+
+<a id="cl2-st3198"></a>Kamatna stopa1
+
+<a id="cl2-st3199"></a>3M EURIBOR + 1,69%1
+
+<a id="cl2-st3200"></a>1.281
+
+<a id="cl2-st3201"></a>OTP banka Srbija a.d. Novi Sad – JP „Srbijagas”1
+
+<a id="cl2-st3202"></a>40.000.0001
+
+<a id="cl2-st3203"></a>4.694.744.0001
+
+<a id="cl2-st3204"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3205"></a>01.09.2022.1
+
+<a id="cl2-st3206"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3207"></a>01.03.2025.1
+
+<a id="cl2-st3208"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3209"></a>7.272.727 EUR1
+
+<a id="cl2-st3210"></a>Kamatna stopa1
+
+<a id="cl2-st3211"></a>3M EURIBOR + 1,82%1
+
+<a id="cl2-st3212"></a>1.291
+
+<a id="cl2-st3213"></a>Raiffeisen banka a.d. Beograd – JP „Srbijagas”1
+
+<a id="cl2-st3214"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3215"></a>01.09.2022.1
+
+<a id="cl2-st3216"></a>10.000.0001
+
+<a id="cl2-st3217"></a>1.173.686.0001
+
+<a id="cl2-st3218"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3219"></a>01.03.2025.1
+
+<a id="cl2-st3220"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3221"></a>1.818.182 EUR1
+
+<a id="cl2-st3222"></a>Kamatna stopa1
+
+<a id="cl2-st3223"></a>3M EURIBOR + 1,37% 1
+
+<a id="cl2-st3224"></a>1.301
+
+<a id="cl2-st3225"></a>Raiffeisen banka a.d. Beograd – JP „Srbijagas”1
+
+<a id="cl2-st3226"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3227"></a>01.09.2022.1
+
+<a id="cl2-st3228"></a>10.000.0001
+
+<a id="cl2-st3229"></a>1.173.686.0001
+
+<a id="cl2-st3230"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3231"></a>01.03.2025.1
+
+<a id="cl2-st3232"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3233"></a>1.818.182 EUR1
+
+<a id="cl2-st3234"></a>Kamatna stopa1
+
+<a id="cl2-st3235"></a>3M EURIBOR + 1,35% 1
+
+<a id="cl2-st3236"></a>1.311
+
+<a id="cl2-st3237"></a>Raiffeisen banka a.d. Beograd – JP „Srbijagas”1
+
+<a id="cl2-st3238"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3239"></a>01.09.2022.1
+
+<a id="cl2-st3240"></a>10.000.0001
+
+<a id="cl2-st3241"></a>1.173.686.0001
+
+<a id="cl2-st3242"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3243"></a>01.03.2025.1
+
+<a id="cl2-st3244"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3245"></a>1.818.182 EUR1
+
+<a id="cl2-st3246"></a>Kamatna stopa1
+
+<a id="cl2-st3247"></a>3M EURIBOR + 1,42% 1
+
+<a id="cl2-st3248"></a>1.321
+
+<a id="cl2-st3249"></a>Raiffeisen banka a.d. Beograd – JP „Srbijagas”1
+
+<a id="cl2-st3250"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3251"></a>01.09.2022.1
+
+<a id="cl2-st3252"></a>10.000.0001
+
+<a id="cl2-st3253"></a>1.173.686.0001
+
+<a id="cl2-st3254"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3255"></a>01.03.2025.1
+
+<a id="cl2-st3256"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3257"></a>1.818.182 EUR1
+
+<a id="cl2-st3258"></a>Kamatna stopa1
+
+<a id="cl2-st3259"></a>3M EURIBOR + 1,45% 1
+
+<a id="cl2-st3260"></a>UKUPNO INDIREKTNE OBAVEZE–UNUTRAŠNJI DUG1
+
+<a id="cl2-st3261"></a>519.689.2491
+
+<a id="cl2-st3262"></a>60.995.199.5871
+
+<a id="cl2-st3263"></a>II Indirektne obaveze – spoljni dug1
+
+<a id="cl2-st3264"></a>Red. broj1
+
+<a id="cl2-st3265"></a>Naziv duga1
+
+<a id="cl2-st3266"></a>Uslovi1
+
+<a id="cl2-st3267"></a>Stanje duga 1
+
+<a id="cl2-st3268"></a>u EUR1
+
+<a id="cl2-st3269"></a>Stanje duga 1
+
+<a id="cl2-st3270"></a>u RSD1
+
+<a id="cl2-st3271"></a>1.11
+
+<a id="cl2-st3272"></a>EBRD – JP „Putevi Srbije” -Obilaznica oko Beograda1
+
+<a id="cl2-st3273"></a>7.457.9131
+
+<a id="cl2-st3274"></a>875.324.7961
+
+<a id="cl2-st3275"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3276"></a>17.01.2012.1
+
+<a id="cl2-st3277"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3278"></a>17.07.2023.1
+
+<a id="cl2-st3279"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3280"></a>7.457.913 EUR1
+
+<a id="cl2-st3281"></a>Kamatna stopa1
+
+<a id="cl2-st3282"></a>6M EURIBOR + 1,00%1
+
+<a id="cl2-st3283"></a>1.21
+
+<a id="cl2-st3284"></a>EBRD – AD „Železnice Srbije” -Vozna sredstva – višedelne elektromotorne garniture1
+
+<a id="cl2-st3285"></a>21.449.3391
+
+<a id="cl2-st3286"></a>2.517.478.9211
+
+<a id="cl2-st3287"></a>1
+
+<a id="cl2-st3288"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3289"></a>09.09.2013.1
+
+<a id="cl2-st3290"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3291"></a>08.03.2024.1
+
+<a id="cl2-st3292"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3293"></a>10.724.670 EUR1
+
+<a id="cl2-st3294"></a>Kamatna stopa1
+
+<a id="cl2-st3295"></a>6M EURIBOR + 1,00%1
+
+<a id="cl2-st3296"></a>1.31
+
+<a id="cl2-st3297"></a>EBRD – JP „Elektroprivreda Srbije” – Nabavka i ugradnja elektronskih pametnih brojila1
+
+<a id="cl2-st3298"></a>01
+
+<a id="cl2-st3299"></a>01
+
+<a id="cl2-st3300"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3301"></a>02.09.2013.1
+
+<a id="cl2-st3302"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3303"></a>02.03.2022.1
+
+<a id="cl2-st3304"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3305"></a>348.984 EUR1
+
+<a id="cl2-st3306"></a>Kamatna stopa1
+
+<a id="cl2-st3307"></a>6M EURIBOR + 1,00%1
+
+<a id="cl2-st3308"></a>1.41
+
+<a id="cl2-st3309"></a>EBRD – JP „Srbijagas” – Refinansiranje kratkoročnih zajmova, održavanje i poboljšanje mreže i izgradnja podzemnog skladišta gasa1
+
+<a id="cl2-st3310"></a>01
+
+<a id="cl2-st3311"></a>01
+
+<a id="cl2-st3312"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3313"></a>30.04.2013.1
+
+<a id="cl2-st3314"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3315"></a>02.05.2022.1
+
+<a id="cl2-st3316"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3317"></a>2.631.579 EUR1
+
+<a id="cl2-st3318"></a>Kamatna stopa1
+
+<a id="cl2-st3319"></a>6M EURIBOR + 1,00%1
+
+<a id="cl2-st3320"></a>1.51
+
+<a id="cl2-st3321"></a>EBRD – JP „Elektroprivreda Srbije” – Projekat za male hidroelektrane1
+
+<a id="cl2-st3322"></a>9.418.7751
+
+<a id="cl2-st3323"></a>1.105.468.4851
+
+<a id="cl2-st3324"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3325"></a>30.04.2015.1
+
+<a id="cl2-st3326"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3327"></a>31.10.2023.1
+
+<a id="cl2-st3328"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3329"></a>6.282.602 EUR1
+
+<a id="cl2-st3330"></a>Kamatna stopa1
+
+<a id="cl2-st3331"></a>6M EURIBOR + 1,00%1
+
+<a id="cl2-st3332"></a>1.61
+
+<a id="cl2-st3333"></a>EBRD – AD „Infrastruktura železnice Srbije” – Rehabilitacija pruga duž Koridora X, uključujući nabavku mehanizacije1
+
+<a id="cl2-st3334"></a>10.740.2341
+
+<a id="cl2-st3335"></a>1.260.566.2811
+
+<a id="cl2-st3336"></a>Prvi datum otplate glavnice*1
+
+<a id="cl2-st3337"></a>10.11.2017.1
+
+<a id="cl2-st3338"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3339"></a>12.05.2025.1
+
+<a id="cl2-st3340"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3341"></a>3.580.078 EUR1
+
+<a id="cl2-st3342"></a>Kamatna stopa1
+
+<a id="cl2-st3343"></a>6M EURIBOR + 1,00%1
+
+<a id="cl2-st3344"></a>1.71
+
+<a id="cl2-st3345"></a>EBRD – AD „Srbija Kargo” – Nabavka novih i modernizacija postojećih elektrolokomotiva1
+
+<a id="cl2-st3346"></a>31.432.8501
+
+<a id="cl2-st3347"></a>3.689.229.6541
+
+<a id="cl2-st3348"></a>Prvi datum otplate glavnice*1
+
+<a id="cl2-st3349"></a>12.11.2018.1
+
+<a id="cl2-st3350"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3351"></a>12.05.2025.1
+
+<a id="cl2-st3352"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3353"></a>10.477.617 EUR1
+
+<a id="cl2-st3354"></a>Kamatna stopa1
+
+<a id="cl2-st3355"></a>6M EURIBOR + 1,00%1
+
+<a id="cl2-st3356"></a>1.81
+
+<a id="cl2-st3357"></a>EBRD – JP „Elektroprivreda Srbije” – Projekat za Kolubaru1
+
+<a id="cl2-st3358"></a>5.179.4661
+
+<a id="cl2-st3359"></a>607.906.6171
+
+<a id="cl2-st3360"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3361"></a>02.02.2015.1
+
+<a id="cl2-st3362"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3363"></a>31.01.2023.1
+
+<a id="cl2-st3364"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3365"></a>10.358.931 EUR1
+
+<a id="cl2-st3366"></a>Kamatna stopa1
+
+<a id="cl2-st3367"></a>6M EURIBOR + 1,00%1
+
+<a id="cl2-st3368"></a>1.91
+
+<a id="cl2-st3369"></a>EBRD – AD „Infrastruktura železnice Srbije” – Projekat rehabilitacije i modernizacija mreže pruga na Koridoru X1
+
+<a id="cl2-st3370"></a>45.044.5281
+
+<a id="cl2-st3371"></a>5.286.813.1501
+
+<a id="cl2-st3372"></a>Prvi datum otplate glavnice*1
+
+<a id="cl2-st3373"></a>10.08.2017.1
+
+<a id="cl2-st3374"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3375"></a>10.08.2026.1
+
+<a id="cl2-st3376"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3377"></a>10.708.673 EUR1
+
+<a id="cl2-st3378"></a>Kamatna stopa 1
+
+<a id="cl2-st3379"></a>6M EURIBOR + 1,00%1
+
+<a id="cl2-st3380"></a>1.101
+
+<a id="cl2-st3381"></a>EBRD – AD „Srbija Voz” – Remont i modernizacija pet elektromotornih garnitura1
+
+<a id="cl2-st3382"></a>1.761.6901
+
+<a id="cl2-st3383"></a>206.767.0511
+
+<a id="cl2-st3384"></a>Prvi datum otplate glavnice*1
+
+<a id="cl2-st3385"></a>10.08.2018.1
+
+<a id="cl2-st3386"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3387"></a>10.08.2026.1
+
+<a id="cl2-st3388"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3389"></a>440.422 EUR1
+
+<a id="cl2-st3390"></a>Kamatna stopa1
+
+<a id="cl2-st3391"></a>6M EURIBOR + 1,00%1
+
+<a id="cl2-st3392"></a>1.111
+
+<a id="cl2-st3393"></a>EBRD – Grad Subotica – Projekat unapređenja vodnih sistema u Subotici1
+
+<a id="cl2-st3394"></a>3.370.7701
+
+<a id="cl2-st3395"></a>395.622.5291
+
+<a id="cl2-st3396"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3397"></a>27.01.2016.1
+
+<a id="cl2-st3398"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3399"></a>29.07.2024.1
+
+<a id="cl2-st3400"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3401"></a>1.685.385 EUR1
+
+<a id="cl2-st3402"></a>Kamatna stopa1
+
+<a id="cl2-st3403"></a>6M EURIBOR + 1,00%1
+
+<a id="cl2-st3404"></a>1.121
+
+<a id="cl2-st3405"></a>EBRD – JP „Emisiona tehnika i veze” – Prelazak sa analognog na digitalni signal1
+
+<a id="cl2-st3406"></a>4.460.7641
+
+<a id="cl2-st3407"></a>523.553.6421
+
+<a id="cl2-st3408"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3409"></a>05.12.2016.1
+
+<a id="cl2-st3410"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3411"></a>05.06.2024.1
+
+<a id="cl2-st3412"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3413"></a>2.230.382 EUR1
+
+<a id="cl2-st3414"></a>Kamatna stopa1
+
+<a id="cl2-st3415"></a>6M EURIBOR + 1,00%1
+
+<a id="cl2-st3416"></a>1.131
+
+<a id="cl2-st3417"></a>EBRD – JP „Elektroprivreda Srbije” – Projekat restrukturiranja EPS-a 1
+
+<a id="cl2-st3418"></a>118.518.5181
+
+<a id="cl2-st3419"></a>13.910.352.5891
+
+<a id="cl2-st3420"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3421"></a>15.06.2017.1
+
+<a id="cl2-st3422"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3423"></a>17.06.2030.1
+
+<a id="cl2-st3424"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3425"></a>14.814.815 EUR1
+
+<a id="cl2-st3426"></a>Kamatna stopa1
+
+<a id="cl2-st3427"></a>6M EURIBOR + 1,00%1
+
+<a id="cl2-st3428"></a>1.141
+
+<a id="cl2-st3429"></a>EBRD – AD „Srbija Voz” – Projekat tehničko – putničke stanice Zemun – faza I1
+
+<a id="cl2-st3430"></a>26.478.5291
+
+<a id="cl2-st3431"></a>3.107.747.8941
+
+<a id="cl2-st3432"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3433"></a>17.05.2021.1
+
+<a id="cl2-st3434"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3435"></a>15.11.2032.1
+
+<a id="cl2-st3436"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3437"></a>2.521.765 EUR1
+
+<a id="cl2-st3438"></a>Kamatna stopa1
+
+<a id="cl2-st3439"></a>6M EURIBOR + 1,00%1
+
+<a id="cl2-st3440"></a>1.151
+
+<a id="cl2-st3441"></a>EBRD – AD „Srbija Voz” – Projekat tehničko – putničke stanice Zemun – faza II1
+
+<a id="cl2-st3442"></a>9.398.6181
+
+<a id="cl2-st3443"></a>1.103.102.5971
+
+<a id="cl2-st3444"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3445"></a>16.05.2022.1
+
+<a id="cl2-st3446"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3447"></a>15.11.2033.1
+
+<a id="cl2-st3448"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3449"></a>653.477 EUR1
+
+<a id="cl2-st3450"></a>Kamatna stopa1
+
+<a id="cl2-st3451"></a>6M EURIBOR + 1,00%1
+
+<a id="cl2-st3452"></a>1.161
+
+<a id="cl2-st3453"></a>EBRD – AD „Srbija Voz” – Nabavka voznih sredstava1
+
+<a id="cl2-st3454"></a>57.160.0001
+
+<a id="cl2-st3455"></a>6.708.789.1721
+
+<a id="cl2-st3456"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3457"></a>15.11.2023.1
+
+<a id="cl2-st3458"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3459"></a>15.05.2034.1
+
+<a id="cl2-st3460"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3461"></a>0 EUR1
+
+<a id="cl2-st3462"></a>Kamatna stopa1
+
+<a id="cl2-st3463"></a>6M EURIBOR + 1,00%1
+
+<a id="cl2-st3464"></a>1.171
+
+<a id="cl2-st3465"></a>EBRD – Elektrodistribucija Srbije d.o.o – Pametna brojila1
+
+<a id="cl2-st3466"></a>400.0001
+
+<a id="cl2-st3467"></a>46.947.4401
+
+<a id="cl2-st3468"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3469"></a>10.11.2025.1
+
+<a id="cl2-st3470"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3471"></a>10.05.2034.1
+
+<a id="cl2-st3472"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3473"></a>0 EUR1
+
+<a id="cl2-st3474"></a>Kamatna stopa1
+
+<a id="cl2-st3475"></a>6M EURIBOR + 1,00%1
+
+<a id="cl2-st3476"></a>11
+
+<a id="cl2-st3477"></a>Ukupno1
+
+<a id="cl2-st3478"></a>352.271.9941
+
+<a id="cl2-st3479"></a>41.345.670.8181
+
+<a id="cl2-st3480"></a>EIB1
+
+<a id="cl2-st3481"></a>2.11
+
+<a id="cl2-st3482"></a>EIB – AD „Železnice Srbije” – Obnova železničke infrastrukture1
+
+<a id="cl2-st3483"></a>4.613.9781
+
+<a id="cl2-st3484"></a>541.536.1811
+
+<a id="cl2-st3485"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3486"></a>13.12.2007.1
+
+<a id="cl2-st3487"></a>1
+
+<a id="cl2-st3488"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3489"></a>15.07.2025.1
+
+<a id="cl2-st3490"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3491"></a>4.627.957 EUR1
+
+<a id="cl2-st3492"></a>Kamatna stopa1
+
+<a id="cl2-st3493"></a>fiksna po tranšama1
+
+<a id="cl2-st3494"></a>2.21
+
+<a id="cl2-st3495"></a>EIB – JP „Putevi Srbije” – Rehabilitacija postojećih puteva1
+
+<a id="cl2-st3496"></a>17.246.6671
+
+<a id="cl2-st3497"></a>2.024.217.1101
+
+<a id="cl2-st3498"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3499"></a>15.02.2009.1
+
+<a id="cl2-st3500"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3501"></a>17.08.2026.1
+
+<a id="cl2-st3502"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3503"></a>6.333.333 EUR1
+
+<a id="cl2-st3504"></a>Kamatna stopa1
+
+<a id="cl2-st3505"></a>fiksna po tranšama1
+
+<a id="cl2-st3506"></a>2.31
+
+<a id="cl2-st3507"></a>EIB – AD „Elektromreža Srbije” -Rekonstrukcija energetskog sistema1
+
+<a id="cl2-st3508"></a>8.301.2441
+
+<a id="cl2-st3509"></a>974.305.4081
+
+<a id="cl2-st3510"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3511"></a>10.11.2011.1
+
+<a id="cl2-st3512"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3513"></a>10.11.2028.1
+
+<a id="cl2-st3514"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3515"></a>1.684.807 EUR1
+
+<a id="cl2-st3516"></a>Kamatna stopa1
+
+<a id="cl2-st3517"></a>fiksna po tranšama1
+
+<a id="cl2-st3518"></a>2.41
+
+<a id="cl2-st3519"></a>EIB – Grad Beograd – Projekat obnove Grada Beograda1
+
+<a id="cl2-st3520"></a>36.563.0761
+
+<a id="cl2-st3521"></a>4.291.357.0271
+
+<a id="cl2-st3522"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3523"></a>10.08.2010.1
+
+<a id="cl2-st3524"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3525"></a>10.09.2032.1
+
+<a id="cl2-st3526"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3527"></a>5.767.587 EUR1
+
+<a id="cl2-st3528"></a>Kamatna stopa1
+
+<a id="cl2-st3529"></a>fiksna po tranšama1
+
+<a id="cl2-st3530"></a>2.51
+
+<a id="cl2-st3531"></a>EIB – JP „Putevi Srbije” – Hitna sanacija saobraćaja1
+
+<a id="cl2-st3532"></a>789.2471
+
+<a id="cl2-st3533"></a>92.632.8681
+
+<a id="cl2-st3534"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3535"></a>05.07.2007.1
+
+<a id="cl2-st3536"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3537"></a>15.08.2023.1
+
+<a id="cl2-st3538"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3539"></a>1.778.495 EUR1
+
+<a id="cl2-st3540"></a>Kamatna stopa1
+
+<a id="cl2-st3541"></a>fiksna po tranšama1
+
+<a id="cl2-st3542"></a>2.61
+
+<a id="cl2-st3543"></a>EIB – JP „Elektroprivreda Srbije” – Uređaji za energetski sistem1
+
+<a id="cl2-st3544"></a>5.893.3331
+
+<a id="cl2-st3545"></a>691.692.2131
+
+<a id="cl2-st3546"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3547"></a>25.11.2010.1
+
+<a id="cl2-st3548"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3549"></a>09.12.2027.1
+
+<a id="cl2-st3550"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3551"></a>1.466.667 EUR1
+
+<a id="cl2-st3552"></a>Kamatna stopa1
+
+<a id="cl2-st3553"></a>fiksna po tranšama1
+
+<a id="cl2-st3554"></a>2.71
+
+<a id="cl2-st3555"></a>EIB – JP „Putevi Srbije” – Projekat evropskih puteva B1
+
+<a id="cl2-st3556"></a>75.771.1111
+
+<a id="cl2-st3557"></a>8.893.149.2281
+
+<a id="cl2-st3558"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3559"></a>15.02.2011.1
+
+<a id="cl2-st3560"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3561"></a>15.02.2038.1
+
+<a id="cl2-st3562"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3563"></a>6.720.000 EUR1
+
+<a id="cl2-st3564"></a>Kamatna stopa1
+
+<a id="cl2-st3565"></a>fiksna po tranšama1
+
+<a id="cl2-st3566"></a>2.81
+
+<a id="cl2-st3567"></a>EIB – Grad Novi Sad – Hitna obnova sistema vodosnabdevanja1
+
+<a id="cl2-st3568"></a>10.315.8021
+
+<a id="cl2-st3569"></a>1.210.751.2491
+
+<a id="cl2-st3570"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3571"></a>21.08.2017.1
+
+<a id="cl2-st3572"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3573"></a>22.08.2033.1
+
+<a id="cl2-st3574"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3575"></a>944.400 EUR1
+
+<a id="cl2-st3576"></a>Kamatna stopa1
+
+<a id="cl2-st3577"></a>fiksna po tranšama1
+
+<a id="cl2-st3578"></a>2.91
+
+<a id="cl2-st3579"></a>EIB – Agencija za kontrolu letenja Srbije i Crne Gore d.o.o.1
+
+<a id="cl2-st3580"></a>01
+
+<a id="cl2-st3581"></a>01
+
+<a id="cl2-st3582"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3583"></a>21.12.2010.1
+
+<a id="cl2-st3584"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3585"></a>01.07.2022.1
+
+<a id="cl2-st3586"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3587"></a>319.982 EUR1
+
+<a id="cl2-st3588"></a>Kamatna stopa1
+
+<a id="cl2-st3589"></a>fiksna po tranšama1
+
+<a id="cl2-st3590"></a>2.101
+
+<a id="cl2-st3591"></a>EIB – AD „Železnice Srbije” – Projekat obnove železnica II1
+
+<a id="cl2-st3592"></a>48.785.6581
+
+<a id="cl2-st3593"></a>5.725.904.4151
+
+<a id="cl2-st3594"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3595"></a>18.06.2014.1
+
+<a id="cl2-st3596"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3597"></a>06.07.2037.1
+
+<a id="cl2-st3598"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3599"></a>4.915.861 EUR1
+
+<a id="cl2-st3600"></a>Kamatna stopa1
+
+<a id="cl2-st3601"></a>fiksna/varijabilna1
+
+<a id="cl2-st3602"></a>po tranšama1
+
+<a id="cl2-st3603"></a>2.111
+
+<a id="cl2-st3604"></a>EIB – JP „Putevi Srbije” – Rehabilitacija mosta Gazela1
+
+<a id="cl2-st3605"></a>17.766.6671
+
+<a id="cl2-st3606"></a>2.085.248.7941
+
+<a id="cl2-st3607"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3608"></a>17.08.2015.1
+
+<a id="cl2-st3609"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3610"></a>17.02.2031.1
+
+<a id="cl2-st3611"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3612"></a>2.200.000 EUR1
+
+<a id="cl2-st3613"></a>Kamatna stopa1
+
+<a id="cl2-st3614"></a>fiksna po tranšama1
+
+<a id="cl2-st3615"></a>2.121
+
+<a id="cl2-st3616"></a>EIB – JP „Putevi Srbije” – Rehabilitacija puteva i mostova B21
+
+<a id="cl2-st3617"></a>18.800.0001
+
+<a id="cl2-st3618"></a>2.206.529.6801
+
+<a id="cl2-st3619"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3620"></a>16.02.2015.1
+
+<a id="cl2-st3621"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3622"></a>16.02.2033.1
+
+<a id="cl2-st3623"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3624"></a>2.200.000 EUR1
+
+<a id="cl2-st3625"></a>Kamatna stopa1
+
+<a id="cl2-st3626"></a>fiksna po tranšama1
+
+<a id="cl2-st3627"></a>2.131
+
+<a id="cl2-st3628"></a>EIB – JP „Putevi Srbije” – Obilaznica oko Beograda1
+
+<a id="cl2-st3629"></a>51.775.0001
+
+<a id="cl2-st3630"></a>6.076.759.2651
+
+<a id="cl2-st3631"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3632"></a>16.08.2017.1
+
+<a id="cl2-st3633"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3634"></a>16.08.2044.1
+
+<a id="cl2-st3635"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3636"></a>2.200.000 EUR1
+
+<a id="cl2-st3637"></a>Kamatna stopa1
+
+<a id="cl2-st3638"></a>fiksna po tranšama 1
+
+<a id="cl2-st3639"></a>2.141
+
+<a id="cl2-st3640"></a>EIB – AD „Elektromreža Srbije” – Projekat unapređenja elektromreže 1
+
+<a id="cl2-st3641"></a>15.808.3901
+
+<a id="cl2-st3642"></a>1.855.408.6571
+
+<a id="cl2-st3643"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3644"></a>15.04.2016.1
+
+<a id="cl2-st3645"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3646"></a>17.04.2034.1
+
+<a id="cl2-st3647"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3648"></a>1.463.075 EUR1
+
+<a id="cl2-st3649"></a>Kamatna stopa1
+
+<a id="cl2-st3650"></a>fiksna po tranšama1
+
+<a id="cl2-st3651"></a>2.151
+
+<a id="cl2-st3652"></a>EIB – JP „Putevi Srbije” – Obilaznica oko Beograda B1
+
+<a id="cl2-st3653"></a>36.222.2221
+
+<a id="cl2-st3654"></a>4.251.351.5141
+
+<a id="cl2-st3655"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3656"></a>16.02.2019.1
+
+<a id="cl2-st3657"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3658"></a>16.02.2043.1
+
+<a id="cl2-st3659"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3660"></a>1.166.667 EUR1
+
+<a id="cl2-st3661"></a>Kamatna stopa1
+
+<a id="cl2-st3662"></a>fiksna po tranšama1
+
+<a id="cl2-st3663"></a>2.161
+
+<a id="cl2-st3664"></a>EIB – Grad Beograd – Most na Savi A1
+
+<a id="cl2-st3665"></a>49.021.1911
+
+<a id="cl2-st3666"></a>5.753.548.5041
+
+<a id="cl2-st3667"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3668"></a>15.10.2015.1
+
+<a id="cl2-st3669"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3670"></a>15.04.2037.1
+
+<a id="cl2-st3671"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3672"></a>3.414.634 EUR1
+
+<a id="cl2-st3673"></a>Kamatna stopa1
+
+<a id="cl2-st3674"></a>fiksna/varijabilna1
+
+<a id="cl2-st3675"></a>po tranšama1
+
+<a id="cl2-st3676"></a>2.171
+
+<a id="cl2-st3677"></a>EIB – Grad Beograd – Most na Savi B1
+
+<a id="cl2-st3678"></a>70.054.6081
+
+<a id="cl2-st3679"></a>8.222.211.2121
+
+<a id="cl2-st3680"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3681"></a>17.04.2017.1
+
+<a id="cl2-st3682"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3683"></a>15.04.2042.1
+
+<a id="cl2-st3684"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3685"></a>4.278.522 EUR1
+
+<a id="cl2-st3686"></a>Kamatna stopa1
+
+<a id="cl2-st3687"></a>fiksna po tranšama1
+
+<a id="cl2-st3688"></a>21
+
+<a id="cl2-st3689"></a>Ukupno1
+
+<a id="cl2-st3690"></a>467.728.1941
+
+<a id="cl2-st3691"></a>54.896.603.3251
+
+<a id="cl2-st3692"></a>KfW1
+
+<a id="cl2-st3693"></a>3.11
+
+<a id="cl2-st3694"></a>KfW – JP „Elektroprivreda Srbije” – Mere ekološke zaštite u termoelektranama na lignit1
+
+<a id="cl2-st3695"></a>322.7341
+
+<a id="cl2-st3696"></a>37.878.8581
+
+<a id="cl2-st3697"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3698"></a>30.06.2013.1
+
+<a id="cl2-st3699"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3700"></a>30.12.2022.1
+
+<a id="cl2-st3701"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3702"></a>710.101 EUR1
+
+<a id="cl2-st3703"></a>Kamatna stopa1
+
+<a id="cl2-st3704"></a>1,00%1
+
+<a id="cl2-st3705"></a>3.21
+
+<a id="cl2-st3706"></a>KfW – JP „Elektroprivreda Srbije” – Revitalizacija HE Zvornik1
+
+<a id="cl2-st3707"></a>25.468.1701
+
+<a id="cl2-st3708"></a>2.989.163.4121
+
+<a id="cl2-st3709"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3710"></a>30.12.2018.1
+
+<a id="cl2-st3711"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3712"></a>30.06.2025.1
+
+<a id="cl2-st3713"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3714"></a>10.000.000 EUR1
+
+<a id="cl2-st3715"></a>Kamatna stopa1
+
+<a id="cl2-st3716"></a>KfW stopa – 0,50%1
+
+<a id="cl2-st3717"></a>3.31
+
+<a id="cl2-st3718"></a>KfW – JP „Elektroprivreda Srbije” – Projekat energetske efikasnosti putem ekološkog upravljanja kvalitetom uglja u RB Kolubara1
+
+<a id="cl2-st3719"></a>24.999.9331
+
+<a id="cl2-st3720"></a>2.934.207.1411
+
+<a id="cl2-st3721"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3722"></a>30.12.2018.1
+
+<a id="cl2-st3723"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3724"></a>30.12.2024.1
+
+<a id="cl2-st3725"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3726"></a>10.000.004 EUR1
+
+<a id="cl2-st3727"></a>Kamatna stopa1
+
+<a id="cl2-st3728"></a>KfW stopa + 1,15%1
+
+<a id="cl2-st3729"></a>3.41
+
+<a id="cl2-st3730"></a>KfW – JP „Elektroprivreda Srbije” – Modernizacija sistema za otpepeljivanje TE Nikola Tesla A1
+
+<a id="cl2-st3731"></a>01
+
+<a id="cl2-st3732"></a>01
+
+<a id="cl2-st3733"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3734"></a>14.02.2022.1
+
+<a id="cl2-st3735"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3736"></a>14.02.2022.1
+
+<a id="cl2-st3737"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3738"></a>146.748 EUR1
+
+<a id="cl2-st3739"></a>Kamatna stopa1
+
+<a id="cl2-st3740"></a>0,80%1
+
+<a id="cl2-st3741"></a>3.51
+
+<a id="cl2-st3742"></a>KfW – AD „Elektromreža Srbije” – Regionalni program za energetsku efikasnost u prenosnom sistemu1
+
+<a id="cl2-st3743"></a>10.953.8411
+
+<a id="cl2-st3744"></a>1.285.637.0341
+
+<a id="cl2-st3745"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3746"></a>30.12.2020.1
+
+<a id="cl2-st3747"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3748"></a>30.06.2031.1
+
+<a id="cl2-st3749"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3750"></a>1.477.025 EUR1
+
+<a id="cl2-st3751"></a>Kamatna stopa1
+
+<a id="cl2-st3752"></a>0,80%1
+
+<a id="cl2-st3753"></a>3.61
+
+<a id="cl2-st3754"></a>KfW – JP „Elektroprivreda Srbije” – Projekat obnovljivi izvori energije – Vetropark Kostolac1
+
+<a id="cl2-st3755"></a>26.495.7201
+
+<a id="cl2-st3756"></a>3.109.765.5151
+
+<a id="cl2-st3757"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3758"></a>30.12.2021.1
+
+<a id="cl2-st3759"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3760"></a>30.12.2034.1
+
+<a id="cl2-st3761"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3762"></a>0 EUR1
+
+<a id="cl2-st3763"></a>Kamatna stopa1
+
+<a id="cl2-st3764"></a>0,85%1
+
+<a id="cl2-st3765"></a>3.71
+
+<a id="cl2-st3766"></a>KfW – AD „Elektromreža Srbije” – Regionalni program za energetsku efikasnost u prenosnom sistemu II1
+
+<a id="cl2-st3767"></a>01
+
+<a id="cl2-st3768"></a>01
+
+<a id="cl2-st3769"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3770"></a>15.11.2025.1
+
+<a id="cl2-st3771"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3772"></a>15.11.2035.1
+
+<a id="cl2-st3773"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3774"></a>0 EUR1
+
+<a id="cl2-st3775"></a>Kamatna stopa1
+
+<a id="cl2-st3776"></a>KfW stopa + 0,45%1
+
+<a id="cl2-st3777"></a>31
+
+<a id="cl2-st3778"></a>Ukupno1
+
+<a id="cl2-st3779"></a>88.240.3981
+
+<a id="cl2-st3780"></a>10.356.651.9601
+
+<a id="cl2-st3781"></a>EUROFIMA1
+
+<a id="cl2-st3782"></a>4.11
+
+<a id="cl2-st3783"></a>Eurofima 2771 – AD „Železnice Srbije”1
+
+<a id="cl2-st3784"></a>15.404.5471
+
+<a id="cl2-st3785"></a>1.808.010.1531
+
+<a id="cl2-st3786"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3787"></a>11.08.2020.1
+
+<a id="cl2-st3788"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3789"></a>07.10.2022.1
+
+<a id="cl2-st3790"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3791"></a>31.159.200 CHF1
+
+<a id="cl2-st3792"></a>Kamatna stopa1
+
+<a id="cl2-st3793"></a>fiksna po tranšama1
+
+<a id="cl2-st3794"></a>41
+
+<a id="cl2-st3795"></a>Ukupno1
+
+<a id="cl2-st3796"></a>15.404.5471
+
+<a id="cl2-st3797"></a>1.808.010.1531
+
+<a id="cl2-st3798"></a>Ostali kreditori1
+
+<a id="cl2-st3799"></a>5.11
+
+<a id="cl2-st3800"></a>Vlada Poljske – JP „Elektroprivreda Srbije” – Obnova elektroprivrede Srbije1
+
+<a id="cl2-st3801"></a>1.347.7291
+
+<a id="cl2-st3802"></a>158.181.0141
+
+<a id="cl2-st3803"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3804"></a>15.12.2005.1
+
+<a id="cl2-st3805"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3806"></a>15.06.2024.1
+
+<a id="cl2-st3807"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3808"></a>1.126.713 USD1
+
+<a id="cl2-st3809"></a>Kamatna stopa1
+
+<a id="cl2-st3810"></a>0,75%1
+
+<a id="cl2-st3811"></a>5.21
+
+<a id="cl2-st3812"></a>IDA – 4090 – YF – JP „Elektroprivreda Srbije” – Program energetske zajednice Jugoistočne Evrope – Projekat za Srbiju1
+
+<a id="cl2-st3813"></a>4.596.6871
+
+<a id="cl2-st3814"></a>539.506.7271
+
+<a id="cl2-st3815"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3816"></a>15.09.2015.1
+
+<a id="cl2-st3817"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3818"></a>15.03.2025.1
+
+<a id="cl2-st3819"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3820"></a>1.179.885 SDR1
+
+<a id="cl2-st3821"></a>Kamatna stopa1
+
+<a id="cl2-st3822"></a>0,75 % troškovi servisiranja1
+
+<a id="cl2-st3823"></a>5.31
+
+<a id="cl2-st3824"></a>IDA – 4090 – YF – AD „Elektromreža Srbije” – Program energetske zajednice Jugoistočne Evrope – Projekat za Srbiju1
+
+<a id="cl2-st3825"></a>575.2131
+
+<a id="cl2-st3826"></a>67.511.9311
+
+<a id="cl2-st3827"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3828"></a>15.09.2015.1
+
+<a id="cl2-st3829"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3830"></a>15.03.2025.1
+
+<a id="cl2-st3831"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3832"></a>147.647 SDR1
+
+<a id="cl2-st3833"></a>Kamatna stopa1
+
+<a id="cl2-st3834"></a>0,75% troškovi servisiranja1
+
+<a id="cl2-st3835"></a>5.41
+
+<a id="cl2-st3836"></a>Davanje garancije Republike Srbije za obaveze JP „Jugoimport” – SDPR po osnovu izvoznog posla sa Ministarstvom odbrane NDR Alžir1
+
+<a id="cl2-st3837"></a>9.747.8471
+
+<a id="cl2-st3838"></a>1.144.091.1331
+
+<a id="cl2-st3839"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3840"></a>-1
+
+<a id="cl2-st3841"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3842"></a>-1
+
+<a id="cl2-st3843"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3844"></a>-1
+
+<a id="cl2-st3845"></a>Kamatna stopa1
+
+<a id="cl2-st3846"></a>-1
+
+<a id="cl2-st3847"></a>5.51
+
+<a id="cl2-st3848"></a>JICA – JP „Elektroprivreda Srbije” – Projekat za izgradnju postrojenja za odsumporavanje za TE „Nikola Tesla”1
+
+<a id="cl2-st3849"></a>154.521.2501
+
+<a id="cl2-st3850"></a>18.135.942.7511
+
+<a id="cl2-st3851"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3852"></a>20.11.2016.1
+
+<a id="cl2-st3853"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3854"></a>20.11.2026.1
+
+<a id="cl2-st3855"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3856"></a>3.120.481.144 JPY1
+
+<a id="cl2-st3857"></a>Kamatna stopa1
+
+<a id="cl2-st3858"></a>0,60% i 0,01%1
+
+<a id="cl2-st3859"></a>5.61
+
+<a id="cl2-st3860"></a>Kuvajtski fond za arapski ekonomski razvoj – AD „Železnice Srbije” – Projekat železnička stanica Beograd centar1
+
+<a id="cl2-st3861"></a>20.540.7641
+
+<a id="cl2-st3862"></a>2.410.840.6651
+
+<a id="cl2-st3863"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3864"></a>01.02.2018.1
+
+<a id="cl2-st3865"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3866"></a>01.08.2031.1
+
+<a id="cl2-st3867"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3868"></a>714.000 KWD1
+
+<a id="cl2-st3869"></a>Kamatna stopa1
+
+<a id="cl2-st3870"></a>3,00 % + 0,50% administrativni troškovi1
+
+<a id="cl2-st3871"></a>5.71
+
+<a id="cl2-st3872"></a>Nova Ljubljanska banka d.d. Ljubljana – JP „Srbijagas”1
+
+<a id="cl2-st3873"></a>20.000.0001
+
+<a id="cl2-st3874"></a>2.347.372.0001
+
+<a id="cl2-st3875"></a>Prvi datum otplate glavnice1
+
+<a id="cl2-st3876"></a>01.09.2022.1
+
+<a id="cl2-st3877"></a>Poslednji datum otplate glavnice1
+
+<a id="cl2-st3878"></a>01.03.2024.1
+
+<a id="cl2-st3879"></a>Rata glavnice za 2022. god.1
+
+<a id="cl2-st3880"></a>5.714.286 EUR1
+
+<a id="cl2-st3881"></a>Kamatna stopa1
+
+<a id="cl2-st3882"></a>3M EURIBOR + 1,71%1
+
+<a id="cl2-st3883"></a>51
+
+<a id="cl2-st3884"></a>Ukupno1
+
+<a id="cl2-st3885"></a>211.329.4901
+
+<a id="cl2-st3886"></a>24.803.446.2211
+
+<a id="cl2-st3887"></a>UKUPNO INDIREKTNE OBAVEZE – SPOLJNI DUG1
+
+<a id="cl2-st3888"></a>1.134.974.6231
+
+<a id="cl2-st3889"></a>133.210.382.4771
+
+<a id="cl2-st3890"></a>UKUPNO INDIREKTNE OBAVEZE (spoljni + unutrašnji)1
+
+<a id="cl2-st3891"></a>1.654.663.8721
+
+<a id="cl2-st3892"></a>194.205.582.0641
+
+<a id="cl2-st3893"></a>UKUPNO UNUTRAŠNJI DUG (direktne + indirektne obaveze) 1
+
+<a id="cl2-st3894"></a>11.585.964.0951
+
+<a id="cl2-st3895"></a>1.359.828.385.3321
+
+<a id="cl2-st3896"></a>UKUPNO SPOLJNI DUG (direktne + indirektne obaveze) 1
+
+<a id="cl2-st3897"></a>20.658.829.4271
+
+<a id="cl2-st3898"></a>2.424.697.887.2831
+
+<a id="cl2-st3899"></a>UKUPNO STANJE DUGA1
+
+<a id="cl2-st3900"></a>32.244.793.5221
+
+<a id="cl2-st3901"></a>3.784.526.272.6151
+
+<a id="cl2-st3902"></a>* Prema Ugovoru o novaciji1
+
 #### ** Posle realizovane swap transakcije prikazano u EUR”.1
 
 ###### Član 4 – 1 Službeni glasnik RS, broj 125/2022
@@ -6935,6 +8775,274 @@ o budžetu Republike Srbije za 2022. godinu
 <a id="cl4-st160"></a>72.000
 
 <a id="cl4-st161"></a>IPA prekogranična saradnja – Priprema stanovništva za akcije u slučaju katastrofe i poboljšanje kapaciteta stučnih timova za reagovanje u vanrednim situacijama u prekograničnom bugarsko-srpskom regionu
+
+<a id="cl4-st162"></a>MINISTARSTVO UNUTRAŠNJIH POSLOVA
+
+<a id="cl4-st163"></a>6.000
+
+<a id="cl4-st164"></a>IPA 2017 – Izgradnja gasnog interkonektora Srbija-Bugarska
+
+<a id="cl4-st165"></a>MINISTARSTVO RUDARSTVA I ENERGETIKE
+
+<a id="cl4-st166"></a>821.841.000
+
+<a id="cl4-st167"></a>1.164.391.000
+
+<a id="cl4-st168"></a>IPA prekogranična saradnja ukupno
+
+<a id="cl4-st169"></a>917.785.000
+
+<a id="cl4-st170"></a>1.252.320.000
+
+<a id="cl4-st171"></a>IPA članarine
+
+<a id="cl4-st172"></a>IPA Podrška za učešće u programima EU
+
+<a id="cl4-st173"></a>MINISTARSTVO ZA EVROPSKE INTEGRACIJE
+
+<a id="cl4-st174"></a>26.644.000
+
+<a id="cl4-st175"></a>MINISTARSTVO ZA LJUDSKA I MANJINSKA PRAVA I DRUŠTVENI DIJALOG
+
+<a id="cl4-st176"></a>1.000
+
+<a id="cl4-st177"></a>MINISTARSTVO KULTURE
+
+<a id="cl4-st178"></a>94.000.000
+
+<a id="cl4-st179"></a>MINISTARSTVO NAUKE, TEHNOLOŠKOG RAZVOJA I INOVACIJA
+
+<a id="cl4-st180"></a>145.000.000
+
+<a id="cl4-st181"></a>MINISTARSTVO PROSVETE
+
+<a id="cl4-st182"></a>2.452.000.000
+
+<a id="cl4-st183"></a>PORESKA UPRAVA
+
+<a id="cl4-st184"></a>12.500.000
+
+<a id="cl4-st185"></a>11.250.000
+
+<a id="cl4-st186"></a>UPRAVA CARINA
+
+<a id="cl4-st187"></a>20.990.000
+
+<a id="cl4-st188"></a>15.000.000
+
+<a id="cl4-st189"></a>IPA članarine ukupno
+
+<a id="cl4-st190"></a>2.724.491.000
+
+<a id="cl4-st191"></a>52.894.000
+
+<a id="cl4-st192"></a>IPA 2015
+
+<a id="cl4-st193"></a>IPA 2015 Saobraćaj
+
+<a id="cl4-st194"></a>MINISTARSTVO GRAĐEVINARSTVA, SAOBRAĆAJA I INFRASTRUKTURE
+
+<a id="cl4-st195"></a>295.172.000
+
+<a id="cl4-st196"></a>1.337.129.000
+
+<a id="cl4-st197"></a>IPA 2015 ukupno
+
+<a id="cl4-st198"></a>295.172.000
+
+<a id="cl4-st199"></a>1.337.129.000
+
+<a id="cl4-st200"></a>IPA 2016
+
+<a id="cl4-st201"></a>IPA 2016 Podrška vidljivosti EU pomoći
+
+<a id="cl4-st202"></a>MINISTARSTVO GRAĐEVINARSTVA, SAOBRAĆAJA I INFRASTRUKTURE
+
+<a id="cl4-st203"></a>27.750.000
+
+<a id="cl4-st204"></a>IPA 2016 – nealocirana sredstva
+
+<a id="cl4-st205"></a>UPRAVA ZA ŠUME
+
+<a id="cl4-st206"></a>49.299.000
+
+<a id="cl4-st207"></a>IPA 2016 ukupno
+
+<a id="cl4-st208"></a>27.750.000
+
+<a id="cl4-st209"></a>49.299.000
+
+<a id="cl4-st210"></a>IPA 2017
+
+<a id="cl4-st211"></a>IPA 2017 – Sektor zaštite životne sredine
+
+<a id="cl4-st212"></a>MINISTARSTVO ZAŠTITE ŽIVOTNE SREDINE
+
+<a id="cl4-st213"></a>168.766.000
+
+<a id="cl4-st214"></a>420.635.000
+
+<a id="cl4-st215"></a>REPUBLIČKA DIREKCIJA ZA VODE
+
+<a id="cl4-st216"></a>308.779.000
+
+<a id="cl4-st217"></a>253.666.000
+
+<a id="cl4-st218"></a>IPA 2017 – Podrška evropskim integracijama
+
+<a id="cl4-st219"></a>MINISTARSTVO RUDARSTVA I ENERGETIKE
+
+<a id="cl4-st220"></a>35.275.000
+
+<a id="cl4-st221"></a>MINISTARSTVO UNUTRAŠNJIH POSLOVA
+
+<a id="cl4-st222"></a>143.664.000
+
+<a id="cl4-st223"></a>IPA 2017 – Evaluacija IPA II pomoći i Nacionalnog programa IPA TAIB 2013 (nealocirana sredstva)
+
+<a id="cl4-st224"></a>MINISTARSTVO ZA EVROPSKE INTEGRACIJE
+
+<a id="cl4-st225"></a>5.760.000
+
+<a id="cl4-st226"></a>UPRAVA ZA AGRARNA PLAĆANJA
+
+<a id="cl4-st227"></a>43.476.000
+
+<a id="cl4-st228"></a>UPRAVA ZA ZAŠTITU BILJA
+
+<a id="cl4-st229"></a>56.783.000
+
+<a id="cl4-st230"></a>IPA 2017 ukupno
+
+<a id="cl4-st231"></a>477.545.000
+
+<a id="cl4-st232"></a>959.259.000
+
+<a id="cl4-st233"></a>IPA 2018
+
+<a id="cl4-st234"></a>IPA 2018 – Nacionalni program
+
+<a id="cl4-st235"></a>REPUBLIČKI ZAVOD ZA STATISTIKU
+
+<a id="cl4-st236"></a>1.398.750.000
+
+<a id="cl4-st237"></a>1.472.288.000
+
+<a id="cl4-st238"></a>IPA 2018 – Konkurentnost
+
+<a id="cl4-st239"></a>MINISTARSTVO NAUKE, TEHNOLOŠKOG RAZVOJA I INOVACIJA
+
+<a id="cl4-st240"></a>1.000
+
+<a id="cl4-st241"></a>464.897.000
+
+<a id="cl4-st242"></a>MINISTARSTVO PROSVETE
+
+<a id="cl4-st243"></a>151.963.935
+
+<a id="cl4-st244"></a>IPA 2018 – Sektor zaštite životne sredine
+
+<a id="cl4-st245"></a>MINISTARSTVO ZAŠTITE ŽIVOTNE SREDINE
+
+<a id="cl4-st246"></a>754.883.000
+
+<a id="cl4-st247"></a>1.152.814.000
+
+<a id="cl4-st248"></a>IPA 2018 – Podrška unapređenju kapaciteta relevantnih institucija u „SoHo” sistemu
+
+<a id="cl4-st249"></a>MINISTARSTVO ZDRAVLJA
+
+<a id="cl4-st250"></a>53.166.000
+
+<a id="cl4-st251"></a>131.787.000
+
+<a id="cl4-st252"></a>IPA 2018 – Demokratija i upravljanje
+
+<a id="cl4-st253"></a>MINISTARSTVO DRŽAVNE UPRAVE I LOKALNE SAMOUPRAVE
+
+<a id="cl4-st254"></a>22.982.000
+
+<a id="cl4-st255"></a>MINISTARSTVO POLJOPRIVREDE, ŠUMARSTVA I VODOPRIVREDE
+
+<a id="cl4-st256"></a>180.542.000
+
+<a id="cl4-st257"></a>IPA 2018 – Jačanje zaštite potrošača u Republici Srbiji kao odgovor na nove izazove na tržištu
+
+<a id="cl4-st258"></a>MINISTARSTVO UNUTRAŠNJE I SPOLJNE TRGOVINE
+
+<a id="cl4-st259"></a>37.036.000
+
+<a id="cl4-st260"></a>IPA 2018 ukupno
+
+<a id="cl4-st261"></a>2.358.763.935
+
+<a id="cl4-st262"></a>3.462.346.000
+
+<a id="cl4-st263"></a>IPA 2019
+
+<a id="cl4-st264"></a>Jačanje profesionalnih kapaciteta državnih službenika na položaju
+
+<a id="cl4-st265"></a>NACIONALNA AKADEMIJA ZA JAVNU UPRAVU
+
+<a id="cl4-st266"></a>59.992.000
+
+<a id="cl4-st267"></a>IPA 2019 – Konkurentnost i inovacije
+
+<a id="cl4-st268"></a>MINISTARSTVO NAUKE, TEHNOLOŠKOG RAZVOJA I INOVACIJA
+
+<a id="cl4-st269"></a>1.000
+
+<a id="cl4-st270"></a>1.000
+
+<a id="cl4-st271"></a>MINISTARSTVO PROSVETE
+
+<a id="cl4-st272"></a>108.429.427
+
+<a id="cl4-st273"></a>173.054.032
+
+<a id="cl4-st274"></a>IPA 2019 ukupno
+
+<a id="cl4-st275"></a>108.430.427
+
+<a id="cl4-st276"></a>233.047.032
+
+<a id="cl4-st277"></a>IPA 2020
+
+<a id="cl4-st278"></a>IPA 2020 – Modernizacija sistema socijalne zaštite
+
+<a id="cl4-st279"></a>MINISTARSTVO ZA RAD, ZAPOŠLJAVANJE, BORAČKA I SOCIJALNA PITANJA
+
+<a id="cl4-st280"></a>253.500.000
+
+<a id="cl4-st281"></a>IPA 2020 ukupno
+
+<a id="cl4-st282"></a>253.500.000
+
+<a id="cl4-st283"></a>IPA 2021
+
+<a id="cl4-st284"></a>IPA 2021 – Podržavanje integracije Srbije u jedinstveno tržište
+
+<a id="cl4-st285"></a>MINISTARSTVO UNUTRAŠNJE I SPOLJNE TRGOVINE
+
+<a id="cl4-st286"></a>320.000.000
+
+<a id="cl4-st287"></a>IPA 2021 ukupno
+
+<a id="cl4-st288"></a>320.000.000
+
+<a id="cl4-st289"></a>IPA 2022
+
+<a id="cl4-st290"></a>IPA 2022 – Nealocirana sredstva
+
+<a id="cl4-st291"></a>MINISTARSTVO UNUTRAŠNJE I SPOLJNE TRGOVINE
+
+<a id="cl4-st292"></a>8.050.000
+
+<a id="cl4-st293"></a>IPA 2022 ukupno
+
+<a id="cl4-st294"></a>8.050.000
+
+<a id="cl4-st295"></a>ukupno
 
 #### 7.140.752.761
 
@@ -7955,6 +10063,868 @@ o budžetu Republike Srbije za 2022. godinu
 <a id="cl5-st507"></a>5068
 
 <a id="cl5-st508"></a>Nabavka voznih sredstava za „Srbija Voz” a.d.
+
+<a id="cl5-st509"></a>3.052.528.000
+
+<a id="cl5-st510"></a>5069
+
+<a id="cl5-st511"></a>Projekat izgradnje obilaznica i tunela
+
+<a id="cl5-st512"></a>1.471.200.000
+
+<a id="cl5-st513"></a>5.800.000.000
+
+<a id="cl5-st514"></a>4.168.400.000
+
+<a id="cl5-st515"></a>5070
+
+<a id="cl5-st516"></a>Projekat izgradnje komunalne (kanalizacione) infrastrukture i infrastrukture za odlaganje komunalnog čvrstog otpada u Republici Srbiji
+
+<a id="cl5-st517"></a>5.750.000.000
+
+<a id="cl5-st518"></a>25.000.000.000
+
+<a id="cl5-st519"></a>103.583.624.000
+
+<a id="cl5-st520"></a>5071
+
+<a id="cl5-st521"></a>Projekat sakupljanja i prečišćavanja otpadnih voda Centralnog kanalizacionog sistema Grada Beograda
+
+<a id="cl5-st522"></a>2.000.000
+
+<a id="cl5-st523"></a>7.236.000.000
+
+<a id="cl5-st524"></a>5074
+
+<a id="cl5-st525"></a>Izgradnja severne obilaznice oko Kragujevca
+
+<a id="cl5-st526"></a>1.000.000
+
+<a id="cl5-st527"></a>5.500.000.000
+
+<a id="cl5-st528"></a>5076
+
+<a id="cl5-st529"></a>Brza saobraćajnica E-75, petlja Požarevac – Golubac
+
+<a id="cl5-st530"></a>7.700.000.000
+
+<a id="cl5-st531"></a>1.700.000.000
+
+<a id="cl5-st532"></a>2.800.000.000
+
+<a id="cl5-st533"></a>5077
+
+<a id="cl5-st534"></a>Izgradnja centra za obuku članova posade brodova
+
+<a id="cl5-st535"></a>376.020.000
+
+<a id="cl5-st536"></a>530.740.000
+
+<a id="cl5-st537"></a>530.740.000
+
+<a id="cl5-st538"></a>5078
+
+<a id="cl5-st539"></a>Modernizacija železničkog sektora u Srbiji
+
+<a id="cl5-st540"></a>190.001.000
+
+<a id="cl5-st541"></a>3.354.000.000
+
+<a id="cl5-st542"></a>2.399.000.000
+
+<a id="cl5-st543"></a>5079
+
+<a id="cl5-st544"></a>Realizacija projekta obilaznica oko Beograda, sektor C
+
+<a id="cl5-st545"></a>1.000.000
+
+<a id="cl5-st546"></a>3.200.000.000
+
+<a id="cl5-st547"></a>14.200.000.000
+
+<a id="cl5-st548"></a>5080
+
+<a id="cl5-st549"></a>Rekonstrukcija putnih mostova-na granici sa Republikom Hrvatskom
+
+<a id="cl5-st550"></a>1.000.000
+
+<a id="cl5-st551"></a>193.000.000
+
+<a id="cl5-st552"></a>193.000.000
+
+<a id="cl5-st553"></a>UKUPNO MINISTARSTVO GRAĐEVINARSTVA, SAOBRAĆAJA I INFRASTRUKTURE
+
+<a id="cl5-st554"></a>185.069.301.000
+
+<a id="cl5-st555"></a>265.911.354.000
+
+<a id="cl5-st556"></a>225.341.545.000
+
+<a id="cl5-st557"></a>23
+
+<a id="cl5-st558"></a>MINISTARSTVO PRAVDE
+
+<a id="cl5-st559"></a>1602
+
+<a id="cl5-st560"></a>5006
+
+<a id="cl5-st561"></a>Nabavka neophodne opreme za funkcionisanje pravosudnih organa
+
+<a id="cl5-st562"></a>261.200.000
+
+<a id="cl5-st563"></a>70.000.000
+
+<a id="cl5-st564"></a>200.000.000
+
+<a id="cl5-st565"></a>5009
+
+<a id="cl5-st566"></a>Rešavanje smeštajno-tehničkih uslova pravosudnih organa u Nišu
+
+<a id="cl5-st567"></a>335.000.000
+
+<a id="cl5-st568"></a>380.000.000
+
+<a id="cl5-st569"></a>100.000.000
+
+<a id="cl5-st570"></a>5010
+
+<a id="cl5-st571"></a>Unapređenje smeštajno-tehničkih uslova rada pravosudnih organa
+
+<a id="cl5-st572"></a>122.852.000
+
+<a id="cl5-st573"></a>50.000.000
+
+<a id="cl5-st574"></a>100.000.000
+
+<a id="cl5-st575"></a>5027
+
+<a id="cl5-st576"></a>Zgrada pravosudnih organa u ulici Ustanička Beograd
+
+<a id="cl5-st577"></a>15.206.000
+
+<a id="cl5-st578"></a>150.000.000
+
+<a id="cl5-st579"></a>150.000.000
+
+<a id="cl5-st580"></a>5028
+
+<a id="cl5-st581"></a>Izgradnja zgrade pravosudnih organa u Kruševcu
+
+<a id="cl5-st582"></a>2.000.000
+
+<a id="cl5-st583"></a>100.000.000
+
+<a id="cl5-st584"></a>200.000.000
+
+<a id="cl5-st585"></a>5030
+
+<a id="cl5-st586"></a>Rekonstrukcija zgrade trećeg osnovnog suda u Beogradu
+
+<a id="cl5-st587"></a>1.700.000
+
+<a id="cl5-st588"></a>100.000.000
+
+<a id="cl5-st589"></a>5031
+
+<a id="cl5-st590"></a>Izgradnja zgrade Upravnog suda u Beogradu
+
+<a id="cl5-st591"></a>354.580.000
+
+<a id="cl5-st592"></a>118.200.000
+
+<a id="cl5-st593"></a>5032
+
+<a id="cl5-st594"></a>Rekonstrukcija i adaptacija objekta Privrednog suda u Somboru
+
+<a id="cl5-st595"></a>6.000.000
+
+<a id="cl5-st596"></a>69.120.000
+
+<a id="cl5-st597"></a>69.120.000
+
+<a id="cl5-st598"></a>MINISTARSTVO PRAVDE
+
+<a id="cl5-st599"></a>743.958.000
+
+<a id="cl5-st600"></a>1.273.700.000
+
+<a id="cl5-st601"></a>937.320.000
+
+<a id="cl5-st602"></a>23.1
+
+<a id="cl5-st603"></a>UPRAVA ZA IZVRŠENJE KRIVIČNIH SANKCIJA
+
+<a id="cl5-st604"></a>1607
+
+<a id="cl5-st605"></a>5001
+
+<a id="cl5-st606"></a>Izrada projektno-tehničkih dokumentacija za nove objekte i objekte koje treba rekonstruisati
+
+<a id="cl5-st607"></a>29.800.000
+
+<a id="cl5-st608"></a>56.000.000
+
+<a id="cl5-st609"></a>55.000.000
+
+<a id="cl5-st610"></a>5003
+
+<a id="cl5-st611"></a>Adaptacija pritvoreničkih blokova u Okružnom zatvoru Beograd
+
+<a id="cl5-st612"></a>50.400.000
+
+<a id="cl5-st613"></a>88.000.000
+
+<a id="cl5-st614"></a>6.000.000
+
+<a id="cl5-st615"></a>5006
+
+<a id="cl5-st616"></a>Izgradnja novog zatvora u Kragujevcu
+
+<a id="cl5-st617"></a>1.540.587.000
+
+<a id="cl5-st618"></a>5008
+
+<a id="cl5-st619"></a>Rekonstrukcija smeštajnih kapaciteta po zavodima u okviru Uprave za izvršenje krivičnih sankcija
+
+<a id="cl5-st620"></a>37.000.000
+
+<a id="cl5-st621"></a>52.000.000
+
+<a id="cl5-st622"></a>52.000.000
+
+<a id="cl5-st623"></a>5009
+
+<a id="cl5-st624"></a>KPZ za žene u Požarevcu, izgradnja i rekonstrukcija objekata
+
+<a id="cl5-st625"></a>160.000.000
+
+<a id="cl5-st626"></a>210.000.000
+
+<a id="cl5-st627"></a>160.000.000
+
+<a id="cl5-st628"></a>5010
+
+<a id="cl5-st629"></a>Izgradnja i rekonstrukcija smeštajnih kapaciteta u KPZ Požarevac-Zabela
+
+<a id="cl5-st630"></a>500.000
+
+<a id="cl5-st631"></a>262.000.000
+
+<a id="cl5-st632"></a>382.000.000
+
+<a id="cl5-st633"></a>5011
+
+<a id="cl5-st634"></a>Radovi na rekonstrukciji i izgradnji objekata u okviru KPZ u Sremskoj Mitrovici
+
+<a id="cl5-st635"></a>53.000.000
+
+<a id="cl5-st636"></a>164.000.000
+
+<a id="cl5-st637"></a>92.000.000
+
+<a id="cl5-st638"></a>5014
+
+<a id="cl5-st639"></a>Izgradnja smeštajnih kapaciteta zatvorenog tipa
+
+<a id="cl5-st640"></a>7.000.000
+
+<a id="cl5-st641"></a>57.000.000
+
+<a id="cl5-st642"></a>43.000.000
+
+<a id="cl5-st643"></a>5015
+
+<a id="cl5-st644"></a>Izgradnja i opremanje novog zatvora u Kruševcu
+
+<a id="cl5-st645"></a>1.500.000
+
+<a id="cl5-st646"></a>10.000.000
+
+<a id="cl5-st647"></a>12.000.000
+
+<a id="cl5-st648"></a>5017
+
+<a id="cl5-st649"></a>Izgradnja i opremanje novog zatvora u Subotici
+
+<a id="cl5-st650"></a>12.814.000
+
+<a id="cl5-st651"></a>61.000.000
+
+<a id="cl5-st652"></a>30.000.000
+
+<a id="cl5-st653"></a>UPRAVA ZA IZVRŠENJE KRIVIČNIH SANKCIJA
+
+<a id="cl5-st654"></a>1.892.601.000
+
+<a id="cl5-st655"></a>960.000.000
+
+<a id="cl5-st656"></a>832.000.000
+
+<a id="cl5-st657"></a>UKUPNO MINISTARSTVO PRAVDE
+
+<a id="cl5-st658"></a>2.636.559.000
+
+<a id="cl5-st659"></a>2.233.700.000
+
+<a id="cl5-st660"></a>1.769.320.000
+
+<a id="cl5-st661"></a>24
+
+<a id="cl5-st662"></a>24.3
+
+<a id="cl5-st663"></a>REPUBLIČKA DIREKCIJA ZA VODE
+
+<a id="cl5-st664"></a>0401
+
+<a id="cl5-st665"></a>5001
+
+<a id="cl5-st666"></a>Izgradnja sistema za navodnjavanje – prva faza
+
+<a id="cl5-st667"></a>1.308.242.000
+
+<a id="cl5-st668"></a>157.225.000
+
+<a id="cl5-st669"></a>5003
+
+<a id="cl5-st670"></a>Brana sa akumulacijom „ARILJE” profil „SVRAČKOVO” Arilje
+
+<a id="cl5-st671"></a>1.180.921.000
+
+<a id="cl5-st672"></a>700.409.000
+
+<a id="cl5-st673"></a>700.409.000
+
+<a id="cl5-st674"></a>REPUBLIČKA DIREKCIJA ZA VODE
+
+<a id="cl5-st675"></a>2.489.163.000
+
+<a id="cl5-st676"></a>857.634.000
+
+<a id="cl5-st677"></a>700.409.000
+
+<a id="cl5-st678"></a>24.5
+
+<a id="cl5-st679"></a>DIREKCIJA ZA NACIONALNE REFERENTNE LABORATORIJE
+
+<a id="cl5-st680"></a>0109
+
+<a id="cl5-st681"></a>5003
+
+<a id="cl5-st682"></a>Unapređenje energetske efikasnosti laboratorije
+
+<a id="cl5-st683"></a>7.187.000
+
+<a id="cl5-st684"></a>538.000
+
+<a id="cl5-st685"></a>538.000
+
+<a id="cl5-st686"></a>UKUPNO MINISTARSTVO POLJOPRIVREDE, ŠUMARSTVA I VODOPRIVREDE
+
+<a id="cl5-st687"></a>2.496.350.000
+
+<a id="cl5-st688"></a>858.172.000
+
+<a id="cl5-st689"></a>700.947.000
+
+<a id="cl5-st690"></a>25
+
+<a id="cl5-st691"></a>MINISTARSTVO ZAŠTITE ŽIVOTNE SREDINE
+
+<a id="cl5-st692"></a>0406
+
+<a id="cl5-st693"></a>5003
+
+<a id="cl5-st694"></a>Nabavka opreme za sakupljanje i reciklažu
+
+<a id="cl5-st695"></a>360.000.000
+
+<a id="cl5-st696"></a>300.000.000
+
+<a id="cl5-st697"></a>300.000.000
+
+<a id="cl5-st698"></a>5004
+
+<a id="cl5-st699"></a>Izgradnja sistema za postrojenje za prečišćavanje otpadnih voda u Zubinom Potoku
+
+<a id="cl5-st700"></a>200.000.000
+
+<a id="cl5-st701"></a>250.000.000
+
+<a id="cl5-st702"></a>UKUPNO MINISTARSTVO ZAŠTITE ŽIVOTNE SREDINE
+
+<a id="cl5-st703"></a>560.000.000
+
+<a id="cl5-st704"></a>550.000.000
+
+<a id="cl5-st705"></a>300.000.000
+
+<a id="cl5-st706"></a>27
+
+<a id="cl5-st707"></a>MINISTARSTVO ZDRAVLJA
+
+<a id="cl5-st708"></a>1807
+
+<a id="cl5-st709"></a>5001
+
+<a id="cl5-st710"></a>Rekonstrukcija Univerzitetskog kliničkog centra Srbije, Beograd
+
+<a id="cl5-st711"></a>2.346.271.000
+
+<a id="cl5-st712"></a>UKUPNO MINISTARSTVO ZDRAVLJA
+
+<a id="cl5-st713"></a>2.346.271.000
+
+<a id="cl5-st714"></a>28
+
+<a id="cl5-st715"></a>28.1
+
+<a id="cl5-st716"></a>UPRAVA ZA REZERVE ENERGENATA
+
+<a id="cl5-st717"></a>2403
+
+<a id="cl5-st718"></a>5001
+
+<a id="cl5-st719"></a>Izgradnja rezervoara u skladištu derivata nafte u Smederevu
+
+<a id="cl5-st720"></a>1.110.000.000
+
+<a id="cl5-st721"></a>600.000.000
+
+<a id="cl5-st722"></a>UKUPNO MINISTARSTVO RUDARSTVA I ENERGETIKE
+
+<a id="cl5-st723"></a>1.110.000.000
+
+<a id="cl5-st724"></a>600.000.000
+
+<a id="cl5-st725"></a>29
+
+<a id="cl5-st726"></a>29.1
+
+<a id="cl5-st727"></a>USTANOVE KULTURE
+
+<a id="cl5-st728"></a>1202
+
+<a id="cl5-st729"></a>5004
+
+<a id="cl5-st730"></a>Istraživanje, zaštita i prezentacija arheološkog nalazišta Belo brdo u Vinči
+
+<a id="cl5-st731"></a>51.700.000
+
+<a id="cl5-st732"></a>262.000.000
+
+<a id="cl5-st733"></a>5005
+
+<a id="cl5-st734"></a>Adaptacija, sanacija i rekonstrukcija objekta i konstruktivna sanacija objekta i krova Arhiva Jugoslavije
+
+<a id="cl5-st735"></a>644.976.000
+
+<a id="cl5-st736"></a>176.424.000
+
+<a id="cl5-st737"></a>5006
+
+<a id="cl5-st738"></a>Konzervacija, restauracija i prezentacija arheološkog nalazišta „Caričin grad” u opštini Lebane
+
+<a id="cl5-st739"></a>900.000
+
+<a id="cl5-st740"></a>143.220.000
+
+<a id="cl5-st741"></a>167.830.000
+
+<a id="cl5-st742"></a>UKUPNO MINISTARSTVO KULTURE
+
+<a id="cl5-st743"></a>52.600.000
+
+<a id="cl5-st744"></a>1.050.196.000
+
+<a id="cl5-st745"></a>344.254.000
+
+<a id="cl5-st746"></a>30
+
+<a id="cl5-st747"></a>MINISTARSTVO ZA RAD, ZAPOŠLJAVANJE, BORAČKA I SOCIJALNA PITANJA
+
+<a id="cl5-st748"></a>0802
+
+<a id="cl5-st749"></a>5001
+
+<a id="cl5-st750"></a>Dogradnja EDMS sistema sa integracijom sa drugim sistemima
+
+<a id="cl5-st751"></a>70.000.000
+
+<a id="cl5-st752"></a>UKUPNO MINISTARSTVO ZA RAD, ZAPOŠLJAVANJE, BORAČKA I SOCIJALNA PITANJA
+
+<a id="cl5-st753"></a>70.000.000
+
+<a id="cl5-st754"></a>32
+
+<a id="cl5-st755"></a>MINISTARSTVO UNUTRAŠNJE I SPOLJNE TRGOVINE
+
+<a id="cl5-st756"></a>0703
+
+<a id="cl5-st757"></a>5004
+
+<a id="cl5-st758"></a>Digitalizacija turističke ponude Srbije
+
+<a id="cl5-st759"></a>13.185.000
+
+<a id="cl5-st760"></a>UKUPNO MINISTARSTVO UNUTRAŠNJE I SPOLJNE TRGOVINE
+
+<a id="cl5-st761"></a>13.185.000
+
+<a id="cl5-st762"></a>36
+
+<a id="cl5-st763"></a>BEZBEDNOSNO-INFORMATIVNA AGENCIJA
+
+<a id="cl5-st764"></a>1405
+
+<a id="cl5-st765"></a>5001
+
+<a id="cl5-st766"></a>Kapitalni projekti Bezbednosno-informativne agencije
+
+<a id="cl5-st767"></a>416.001.000
+
+<a id="cl5-st768"></a>416.000.000
+
+<a id="cl5-st769"></a>416.000.000
+
+<a id="cl5-st770"></a>UKUPNO BEZBEDNOSNO-INFORMATIVNA AGENCIJA
+
+<a id="cl5-st771"></a>416.001.000
+
+<a id="cl5-st772"></a>416.000.000
+
+<a id="cl5-st773"></a>416.000.000
+
+<a id="cl5-st774"></a>40
+
+<a id="cl5-st775"></a>REPUBLIČKI HIDROMETEOROLOŠKI ZAVOD
+
+<a id="cl5-st776"></a>0108
+
+<a id="cl5-st777"></a>5001
+
+<a id="cl5-st778"></a>Modernizacija mreže meteoroloških radara Republike Srbije
+
+<a id="cl5-st779"></a>105.000.000
+
+<a id="cl5-st780"></a>5002
+
+<a id="cl5-st781"></a>Izgradnja, opremanje objekata radarskih centara Valjevo, Užice, Petrovac, Bešnjaja, Kruševac
+
+<a id="cl5-st782"></a>74.000.000
+
+<a id="cl5-st783"></a>5003
+
+<a id="cl5-st784"></a>Osavremenjavanje automatskog sistema sprovođenja metodologije odbrane od grada
+
+<a id="cl5-st785"></a>12.000.000
+
+<a id="cl5-st786"></a>UKUPNO REPUBLIČKI HIDROMETEOROLOŠKI ZAVOD
+
+<a id="cl5-st787"></a>86.000.000
+
+<a id="cl5-st788"></a>105.000.000
+
+<a id="cl5-st789"></a>43
+
+<a id="cl5-st790"></a>REPUBLIČKA DIREKCIJA ZA IMOVINU REPUBLIKE SRBIJE
+
+<a id="cl5-st791"></a>0605
+
+<a id="cl5-st792"></a>5003
+
+<a id="cl5-st793"></a>Izgradnja GP Kotroman – druga faza
+
+<a id="cl5-st794"></a>157.476.000
+
+<a id="cl5-st795"></a>5004
+
+<a id="cl5-st796"></a>Izgradnja GP Kusjak
+
+<a id="cl5-st797"></a>71.995.000
+
+<a id="cl5-st798"></a>107.000.000
+
+<a id="cl5-st799"></a>112.000.000
+
+<a id="cl5-st800"></a>5005
+
+<a id="cl5-st801"></a>Izgradnja GP Neštin
+
+<a id="cl5-st802"></a>54.000.000
+
+<a id="cl5-st803"></a>107.000.000
+
+<a id="cl5-st804"></a>112.000.000
+
+<a id="cl5-st805"></a>UKUPNO REPUBLIČKA DIREKCIJA ZA IMOVINU REPUBLIKE SRBIJE
+
+<a id="cl5-st806"></a>283.471.000
+
+<a id="cl5-st807"></a>214.000.000
+
+<a id="cl5-st808"></a>224.000.000
+
+<a id="cl5-st809"></a>55
+
+<a id="cl5-st810"></a>UPRAVA ZA ZAJEDNIČKE POSLOVE REPUBLIČKIH ORGANA
+
+<a id="cl5-st811"></a>0606
+
+<a id="cl5-st812"></a>5010
+
+<a id="cl5-st813"></a>Rekonstrukcija i dogradnja ugostiteljsko-rezidencijalnog objekta „Klub poslanika”
+
+<a id="cl5-st814"></a>277.623.000
+
+<a id="cl5-st815"></a>UKUPNO UPRAVA ZA ZAJEDNIČKE POSLOVE REPUBLIČKIH ORGANA
+
+<a id="cl5-st816"></a>277.623.000
+
+<a id="cl5-st817"></a>57
+
+<a id="cl5-st818"></a>REPUBLIČKA DIREKCIJA ZA ROBNE REZERVE
+
+<a id="cl5-st819"></a>2401
+
+<a id="cl5-st820"></a>5002
+
+<a id="cl5-st821"></a>Skladište naftnih derivata „Smederevo” u Smederevu
+
+<a id="cl5-st822"></a>450.000.000
+
+<a id="cl5-st823"></a>450.000.000
+
+<a id="cl5-st824"></a>5003
+
+<a id="cl5-st825"></a>Nabavka robnih rezervi
+
+<a id="cl5-st826"></a>13.200.000.000
+
+<a id="cl5-st827"></a>5.000.000.000
+
+<a id="cl5-st828"></a>UKUPNO REPUBLIČKA DIREKCIJA ZA ROBNE REZERVE
+
+<a id="cl5-st829"></a>13.650.000.000
+
+<a id="cl5-st830"></a>5.450.000.000
+
+<a id="cl5-st831"></a>61
+
+<a id="cl5-st832"></a>MINISTARSTVO NAUKE, TEHNOLOŠKOG RAZVOJA I INOVACIJA
+
+<a id="cl5-st833"></a>0201
+
+<a id="cl5-st834"></a>5002
+
+<a id="cl5-st835"></a>Naučno tehnološki park u Novom Sadu
+
+<a id="cl5-st836"></a>137.000.000
+
+<a id="cl5-st837"></a>5003
+
+<a id="cl5-st838"></a>Izgradnja Obrazovno-istraživačkog centra u Beloj Crkvi
+
+<a id="cl5-st839"></a>500.000
+
+<a id="cl5-st840"></a>149.971.000
+
+<a id="cl5-st841"></a>45.600.000
+
+<a id="cl5-st842"></a>UKUPNO MINISTARSTVO NAUKE, TEHNOLOŠKOG RAZVOJA I INOVACIJA
+
+<a id="cl5-st843"></a>137.500.000
+
+<a id="cl5-st844"></a>149.971.000
+
+<a id="cl5-st845"></a>45.600.000
+
+<a id="cl5-st846"></a>62
+
+<a id="cl5-st847"></a>MINISTARSTVO TURIZMA I OMLADINE
+
+<a id="cl5-st848"></a>1507
+
+<a id="cl5-st849"></a>5002
+
+<a id="cl5-st850"></a>Unapređenje infrastrukture u oblasti nautičkog turizma
+
+<a id="cl5-st851"></a>60.000.000
+
+<a id="cl5-st852"></a>235.740.000
+
+<a id="cl5-st853"></a>UKUPNO MINISTARSTVO TURIZMA I OMLADINE
+
+<a id="cl5-st854"></a>60.000.000
+
+<a id="cl5-st855"></a>235.740.000
+
+<a id="cl5-st856"></a>63
+
+<a id="cl5-st857"></a>MINISTARSTVO INFORMISANJA I TELEKOMUNIKACIJA
+
+<a id="cl5-st858"></a>0703
+
+<a id="cl5-st859"></a>5004
+
+<a id="cl5-st860"></a>Digitalizacija turističke ponude Srbije
+
+<a id="cl5-st861"></a>1.776.000
+
+<a id="cl5-st862"></a>254.942.000
+
+<a id="cl5-st863"></a>UKUPNO MINISTARSTVO INFORMISANJA I TELEKOMUNIKACIJA
+
+<a id="cl5-st864"></a>1.776.000
+
+<a id="cl5-st865"></a>254.942.000
+
+<a id="cl5-st866"></a>65
+
+<a id="cl5-st867"></a>KANCELARIJA ZA INFORMACIONE TEHNOLOGIJE I ELEKTRONSKU UPRAVU
+
+<a id="cl5-st868"></a>0614
+
+<a id="cl5-st869"></a>5001
+
+<a id="cl5-st870"></a>Održavanje softverskih licenci
+
+<a id="cl5-st871"></a>133.101.000
+
+<a id="cl5-st872"></a>1.340.000.000
+
+<a id="cl5-st873"></a>1.340.000.000
+
+<a id="cl5-st874"></a>5002
+
+<a id="cl5-st875"></a>Uspostavljanje CERT-a
+
+<a id="cl5-st876"></a>6.000
+
+<a id="cl5-st877"></a>170.000.000
+
+<a id="cl5-st878"></a>170.000.000
+
+<a id="cl5-st879"></a>5003
+
+<a id="cl5-st880"></a>Implementacija elektronskih registara organa i organizacija javne uprave i ljudskih resursa u sistemu javne uprave
+
+<a id="cl5-st881"></a>315.395.000
+
+<a id="cl5-st882"></a>1.100.000.000
+
+<a id="cl5-st883"></a>1.358.000.000
+
+<a id="cl5-st884"></a>5004
+
+<a id="cl5-st885"></a>Uspostavljanje Data centra za registre, „Backup” centar i „Disaster Recovery”
+
+<a id="cl5-st886"></a>150.000.000
+
+<a id="cl5-st887"></a>410.000.000
+
+<a id="cl5-st888"></a>1.008.319.000
+
+<a id="cl5-st889"></a>5005
+
+<a id="cl5-st890"></a>Implementacija „Oracle” tehnologije
+
+<a id="cl5-st891"></a>671.829.000
+
+<a id="cl5-st892"></a>720.000.000
+
+<a id="cl5-st893"></a>720.000.000
+
+<a id="cl5-st894"></a>5006
+
+<a id="cl5-st895"></a>Izgradnja Data centra u Kragujevcu
+
+<a id="cl5-st896"></a>1.095.363.000
+
+<a id="cl5-st897"></a>1.500.000.000
+
+<a id="cl5-st898"></a>5007
+
+<a id="cl5-st899"></a>Unapređenje usluga elektronske uprave
+
+<a id="cl5-st900"></a>245.915.000
+
+<a id="cl5-st901"></a>5008
+
+<a id="cl5-st902"></a>Specijalizovana platforma za sigurnu razmenu zvaničnih elektronskih dokumenata između organa državne uprave
+
+<a id="cl5-st903"></a>72.000.000
+
+<a id="cl5-st904"></a>5009
+
+<a id="cl5-st905"></a>Integralni „CRM”, „TICKETING” i multikanalni komunikacioni sistem
+
+<a id="cl5-st906"></a>28.800.000
+
+<a id="cl5-st907"></a>5010
+
+<a id="cl5-st908"></a>Softversko rešenje za obradu i čuvanje elektronskih faktura
+
+<a id="cl5-st909"></a>84.610.000
+
+<a id="cl5-st910"></a>96.000.000
+
+<a id="cl5-st911"></a>96.000.000
+
+<a id="cl5-st912"></a>5013
+
+<a id="cl5-st913"></a>VM WARE licence
+
+<a id="cl5-st914"></a>432.091.000
+
+<a id="cl5-st915"></a>432.000.000
+
+<a id="cl5-st916"></a>5014
+
+<a id="cl5-st917"></a>Jedinstvena informaciona komunikaciona mreža e Uprave
+
+<a id="cl5-st918"></a>253.041.000
+
+<a id="cl5-st919"></a>1.000.000.000
+
+<a id="cl5-st920"></a>576.000.000
+
+<a id="cl5-st921"></a>5015
+
+<a id="cl5-st922"></a>SMART CITY
+
+<a id="cl5-st923"></a>750.000.000
+
+<a id="cl5-st924"></a>750.000.000
+
+<a id="cl5-st925"></a>5016
+
+<a id="cl5-st926"></a>IBM licence
+
+<a id="cl5-st927"></a>290.000.000
+
+<a id="cl5-st928"></a>290.000.000
+
+<a id="cl5-st929"></a>5018
+
+<a id="cl5-st930"></a>Kreativno inovativni/multifunkcionalni centar „Ložionica”
+
+<a id="cl5-st931"></a>376.000
+
+<a id="cl5-st932"></a>1.700.000.000
+
+<a id="cl5-st933"></a>2.800.000.000
+
+<a id="cl5-st934"></a>UKUPNO KANCELARIJA ZA INFORMACIONE TEHNOLOGIJE I ELEKTRONSKU UPRAVU
+
+<a id="cl5-st935"></a>3.482.527.000
+
+<a id="cl5-st936"></a>9.076.000.000
+
+<a id="cl5-st937"></a>9.540.319.000
+
+<a id="cl5-st938"></a>UKUPNO
+
+<a id="cl5-st939"></a>244.470.667.710
 
 #### 333.881.264.000
 

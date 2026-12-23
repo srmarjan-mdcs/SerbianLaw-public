@@ -107,6 +107,18 @@ o potvrđivanju Sporazuma između Republike Srbije i Republike Portugal o zapoš
 
 <a id="cl2-st23"></a>Sačinjeno u Lisabonu, na dan 5. februar 2014. godine, u dva originala, svaki na srpskom, portugalskom i engleskom jeziku, pri čemu su svi tekstovi jednako verodostojni. U slučaju različitog tumačenja, merodavan je tekst na engleskom jeziku.
 
+<a id="cl2-st24"></a>ZA REPUBLIKU SRBIJU
+
+<a id="cl2-st25"></a>Mirko Stefanović
+
+<a id="cl2-st26"></a>izvanredni i opunomoćeni ambasador
+
+<a id="cl2-st27"></a>Republike Srbije u Republici Portugalu
+
+<a id="cl2-st28"></a>ZA REPUBLIKU PORTUGAL
+
+<a id="cl2-st29"></a>Ana Martinjo
+
 #### generalni sekretar
 
 ###### Član 3 – Ministarstva spoljnih poslova

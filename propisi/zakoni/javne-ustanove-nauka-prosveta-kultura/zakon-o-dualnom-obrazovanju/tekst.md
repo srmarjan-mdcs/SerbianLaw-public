@@ -450,8 +450,6 @@ o dualnom obrazovanju
 
 <a id="cl29-st7"></a>Broj učenika s kojima instruktor realizuje učenje kroz rad propisan je planom i programom nastave i učenja.
 
-#### **Službeni glasnik RS, broj 76/2023
-
 ###### Član 30 – Obuka i licenca za instruktora
 
 <a id="cl30-st1"></a>Obuku za instruktora sprovodi Privredna komora Srbije.

@@ -606,6 +606,130 @@ o završnom računu budžeta Republike Srbije za 2011. godinu
 
 <a id="cl2-st291"></a>Primanja i izdaci ostvareni su u Računu finansiranja u sledećim iznosima:
 
+<a id="cl2-st292"></a>u dinarima
+
+<a id="cl2-st293"></a>B. RAČUN FINANSIRANJA
+
+<a id="cl2-st294"></a>Ekonomska klasifikacija
+
+<a id="cl2-st295"></a>PLAN
+
+<a id="cl2-st296"></a>Ostvarenje/ izvršenje
+
+<a id="cl2-st297"></a>Neto finansiranje
+
+<a id="cl2-st298"></a>133.746.802.519
+
+<a id="cl2-st299"></a>127.351.078.406
+
+<a id="cl2-st300"></a>Primanja od prodaje finansijske imovine i zaduživanja
+
+<a id="cl2-st301"></a>9
+
+<a id="cl2-st302"></a>537.400.000.000
+
+<a id="cl2-st303"></a>460.484.102.644
+
+<a id="cl2-st304"></a>Primanja od zaduživanja
+
+<a id="cl2-st305"></a>91
+
+<a id="cl2-st306"></a>537.400.000.000
+
+<a id="cl2-st307"></a>456.333.097.308
+
+<a id="cl2-st308"></a>Primanja od emitovanja domaćih hartija od vrednosti (zapisi i obveznice emitovane na domaćem tržištu u domaćoj i stranoj valuti –diskontovana vrednost)
+
+<a id="cl2-st309"></a>9111
+
+<a id="cl2-st310"></a>385.000.000.000
+
+<a id="cl2-st311"></a>331.512.386.095
+
+<a id="cl2-st312"></a>Primanja od emitovanja inostranih hartija od vrednosti (Evroobveznice – državne hartije od vrednosti emitovane na inostranom tržištu u domaćoj i stranoj valuti – priliv po prodajnoj ceni)
+
+<a id="cl2-st313"></a>9121
+
+<a id="cl2-st314"></a>102.400.000.000
+
+<a id="cl2-st315"></a>77.855.225.317
+
+<a id="cl2-st316"></a>Primanja od domaćeg i inostranog zaduživanja primljeni krediti od domaćih i stranih finansijskih komercijalnih i multilateralnih instituacija i inostranih vlada)
+
+<a id="cl2-st317"></a>9112 – 9119 9122 – 9129
+
+<a id="cl2-st318"></a>50.000.000.000
+
+<a id="cl2-st319"></a>46.965.485.896
+
+<a id="cl2-st320"></a>Primanja od prodaje finansijske imovine
+
+<a id="cl2-st321"></a>92
+
+<a id="cl2-st322"></a>4.151.005.336
+
+<a id="cl2-st323"></a>Primanja od otplate kredita
+
+<a id="cl2-st324"></a>9214 – 9218
+
+<a id="cl2-st325"></a>1.137.469.103
+
+<a id="cl2-st326"></a>Primanja od prodaje domaćih akcija i ostalog kapitala
+
+<a id="cl2-st327"></a>9219
+
+<a id="cl2-st328"></a>3.013.536.233
+
+<a id="cl2-st329"></a>Izdaci za nabavku finansijske imovine i otplate zajmova
+
+<a id="cl2-st330"></a>6
+
+<a id="cl2-st331"></a>316.111.711.000
+
+<a id="cl2-st332"></a>293.949.453.317
+
+<a id="cl2-st333"></a>Izdaci za otplatu kredita
+
+<a id="cl2-st334"></a>61
+
+<a id="cl2-st335"></a>312.219.211.000
+
+<a id="cl2-st336"></a>290.540.334.075
+
+<a id="cl2-st337"></a>Otplata glavnice domaćim kreditorima
+
+<a id="cl2-st338"></a>611
+
+<a id="cl2-st339"></a>278.719.860.000
+
+<a id="cl2-st340"></a>264.552.351.093
+
+<a id="cl2-st341"></a>Otplata glavnice stranim kreditorima
+
+<a id="cl2-st342"></a>612
+
+<a id="cl2-st343"></a>26.501.275.000
+
+<a id="cl2-st344"></a>20.042.687.546
+
+<a id="cl2-st345"></a>Otplata glavnice po garancijama
+
+<a id="cl2-st346"></a>613
+
+<a id="cl2-st347"></a>6.998.076.000
+
+<a id="cl2-st348"></a>5.945.295.436
+
+<a id="cl2-st349"></a>Izdaci za nabavku finansijske imovine
+
+<a id="cl2-st350"></a>62
+
+<a id="cl2-st351"></a>3.892.500.000
+
+<a id="cl2-st352"></a>3.409.119.242
+
+<a id="cl2-st353"></a>Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
+
 #### 87.541.486.481
 
 ###### Član 3 – 39.183.570.921

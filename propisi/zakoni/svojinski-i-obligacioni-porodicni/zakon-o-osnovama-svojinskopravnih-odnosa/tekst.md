@@ -6,7 +6,7 @@ o osnovama svojinskopravnih odnosa
 
 *Službeni list SRJ, broj 29/1996
 
-#### OSNOVNA NAČELA
+### Glava I: OSNOVNA NAČELA
 
 ###### Član 1
 
@@ -45,6 +45,8 @@ o osnovama svojinskopravnih odnosa
 ###### Član 8
 
 <a id="cl8-st1"></a>Pravo svojine se može oduzeti ili ograničiti u skladu sa ustavom i zakonom.*
+
+### Glava II: PRAVO SVOJINE
 
 #### 1. Predmet prava svojine
 
@@ -334,7 +336,7 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl48-st1"></a>Pravo svojine prestaje i u drugim slučajevima određenim zakonom.
 
-##### PRAVO SLUŽBENOSTI
+### Glava III: PRAVO SLUŽBENOSTI
 
 ###### Član 49
 
@@ -404,7 +406,7 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl60-st1"></a>Pravo plodouživanja, pravo upotrebe, pravo stanovanja, kao i pravo stvarnog tereta uređuju se zakonom.
 
-##### PRAVO ZALOGE
+### Glava IV: PRAVO ZALOGE
 
 ###### Član 61
 
@@ -416,7 +418,7 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl62-st1"></a>Na pravo zaloge na pokretnim stvarima i pravo zaloge na pravima primenjuju se odredbe o zalozi sadržane u propisima kojima su uređeni obligacioni odnosi.
 
-##### DRŽAVINA
+### Glava V: DRŽAVINA
 
 ###### Član 70
 
@@ -480,7 +482,7 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl81-st1"></a>Nezavisno od spora zbog smetanja državine (član 77) može se tražiti sudska zaštita državine po osnovu prava na državinu.
 
-##### PRAVA STRANIH LICA
+### Glava VI: PRAVA STRANIH LICA
 
 ###### Član 82
 
@@ -536,7 +538,7 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl85b-st1"></a>Odredbe ovog zakona primenjuju se i na strana fizička i pravna lica, ako saveznim zakonom nije drukčije određeno.
 
-##### MERODAVNO PRAVO U SLUČAJU SUKOBA REPUBLIČKIH ZAKONA
+### Glava VII: MERODAVNO PRAVO U SLUČAJU SUKOBA REPUBLIČKIH ZAKONA
 
 ###### Član 86
 
@@ -556,7 +558,7 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl88-st2"></a>Odredba iz stava 1. ovog člana primenjuje se i na strana fizička i pravna lica.
 
-##### ZAVRŠNE ODREDBE
+### Glava VIII: ZAVRŠNE ODREDBE
 
 ###### Član 89
 

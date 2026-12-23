@@ -28,8 +28,6 @@ o preuzimanju akcionarskih društava
 - 8) Centralni registar, depo i kliring hartija od vrednosti (u daljem tekstu: Centralni registar) je pravno lice čije su poslovanje i nadležnost uređeni zakonom kojim se uređuje tržište hartija od vrednosti i ovim zakonom;
 - 9) Komisija za hartije od vrednosti (u daljem tekstu: Komisija) je pravno lice čija je nadležnost uređena zakonom kojim se uređuje tržište hartija od vrednosti i ovim zakonom.
 
-#### **Službeni glasnik RS, broj 108/2016
-
 ###### Član 3 – Opšta načela
 
 <a id="cl3-st1"></a>Opšta načela ovog zakona su sledeća:
@@ -283,8 +281,6 @@ o preuzimanju akcionarskih društava
 
 <a id="cl16-st11"></a>Ako je ponuđač lice sa prebivalištem, odnosno sedištem van teritorije Republike, dužan je da sredstva iz stava 1. alineja 1. ovog člana položi na račun kod banke sa sedištem u Republici, ili da obezbeđenja iz stava 1. al. 2. i 3. ovog člana pribavi od banke sa sedištem u Republici.
 
-#### **Službeni glasnik RS, broj 108/2016
-
 ###### Član 17 – Obezbeđenje poslova deponovanja akcija
 
 <a id="cl17-st1"></a>Pre podnošenja zahteva za odobrenje objavljivanja ponude za preuzimanje, ponuđač je obavezan da otvori poseban račun hartija od vrednosti kod Centralnog registra, a preko člana Centralnog registra, na koji akcionari ciljnog društva polažu svoje akcije radi prihvatanja ponude za preuzimanje.
@@ -522,8 +518,6 @@ o preuzimanju akcionarskih društava
 <a id="cl37-st7"></a>O donetom rešenju Komisije iz stava 3. ovog člana lice na koje se rešenje odnosi obaveštava javnost.
 
 <a id="cl37-st8"></a>Formu i sadržinu obaveštenja, kao i način obaveštavanja iz st. 3. i 4. ovog člana propisuje Komisija.
-
-#### **Službeni glasnik RS, broj 108/2016
 
 ###### Član 38 – Obaveze ciljnog društva
 

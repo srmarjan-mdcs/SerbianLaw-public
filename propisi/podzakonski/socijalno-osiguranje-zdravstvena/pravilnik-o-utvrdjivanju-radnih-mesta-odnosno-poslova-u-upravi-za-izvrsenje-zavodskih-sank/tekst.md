@@ -9494,6 +9494,10 @@ o utvrđivanju radnih mesta, odnosno poslova u Upravi za izvršenje zavodskih sa
 
 <a id="cl2-st4710"></a>53.
 
+<a id="cl2-st4711"></a>Služba za opšte poslove
+
+<a id="cl2-st4712"></a>Odsek za materijalno-finansijske poslove
+
 #### 1563
 
 ###### Član 3 – za poslove depozita i kantine

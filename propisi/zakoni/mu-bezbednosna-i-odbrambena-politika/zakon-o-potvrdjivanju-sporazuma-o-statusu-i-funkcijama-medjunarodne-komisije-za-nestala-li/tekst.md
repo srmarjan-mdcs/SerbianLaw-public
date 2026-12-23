@@ -344,7 +344,7 @@ o potvrđivanju Sporazuma o statusu i funkcijama Međunarodne komisije za nestal
 
 <a id="cl2-st113"></a>SAČINJENO u Briselu, dana 15. decembra 2014. godine, na engleskom jeziku, u samo jednom primerku.
 
-#### Ministarstva spoljnih poslova
+#### Overena kopija originala – Direktor Sporazuma – Ministarstva spoljnih poslova
 
 ###### Član 3 – Kraljevine Holandije
 

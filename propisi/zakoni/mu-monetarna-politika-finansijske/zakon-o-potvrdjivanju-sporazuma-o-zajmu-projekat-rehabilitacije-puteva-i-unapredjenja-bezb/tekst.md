@@ -786,6 +786,58 @@ o potvrđivanju Sporazuma o zajmu (Projekat rehabilitacije puteva i unapređenja
 
 <a id="cl2-st371"></a>(II) Banka ne dobije dokaz o završenoj Reviziji bezbednosti saobraćaja za projekte koji su urađeni za deonice puteva iz Kategorije 4.
 
+<a id="cl2-st372"></a>Dodatak uz Prilog 2
+
+<a id="cl2-st373"></a>Kategorija
+
+<a id="cl2-st374"></a>Opis
+
+<a id="cl2-st375"></a>Iznos
+
+<a id="cl2-st376"></a>% troškova koji se finansira
+
+<a id="cl2-st377"></a>Kategorija 1
+
+<a id="cl2-st378"></a>Građevinski radovi za Deo A – Deonica puta 1
+
+<a id="cl2-st379"></a>27.853.000 EUR
+
+<a id="cl2-st380"></a>100% (ne uključuje poreze i takse)
+
+<a id="cl2-st381"></a>Kategorija 2
+
+<a id="cl2-st382"></a>Građevinski radovi za Deo A – Deonica puta 2
+
+<a id="cl2-st383"></a>20.053.000 EUR
+
+<a id="cl2-st384"></a>100% (ne uključuje poreze i takse)
+
+<a id="cl2-st385"></a>Kategorija 3
+
+<a id="cl2-st386"></a>Građevinski radovi za Deo A – Deonica puta 3
+
+<a id="cl2-st387"></a>41.260.000 EUR
+
+<a id="cl2-st388"></a>100% (ne uključuje poreze i takse)
+
+<a id="cl2-st389"></a>Kategorija 4
+
+<a id="cl2-st390"></a>Građevinski radovi za Deo A – Deonica puta 4
+
+<a id="cl2-st391"></a>9.834.000 EUR
+
+<a id="cl2-st392"></a>100% (ne uključuje poreze i takse)
+
+<a id="cl2-st393"></a>Kategorija 5
+
+<a id="cl2-st394"></a>Pristupna provizija
+
+<a id="cl2-st395"></a>1.000.000 EUR
+
+<a id="cl2-st396"></a>100%
+
+<a id="cl2-st397"></a>Ukupan iznos Zajma
+
 #### 100.000.000 EUR
 
 ###### Član 3

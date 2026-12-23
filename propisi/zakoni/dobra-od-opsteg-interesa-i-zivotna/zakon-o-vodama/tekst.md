@@ -256,8 +256,6 @@ o vodama
 
 <a id="cl10đ-st4"></a>Prihodi ostvareni od ustanovljavanja prava stvarne službenosti na vodnom zemljištu i vodnom objektu u javnoj svojini prihod su javnog vodoprivrednog preduzeća osnovanog za obavljanje vodne delatnosti na određenoj teritoriji koje zaključuje ugovor kojim se ustanovljava pravo stvarne službenosti na vodnom zemljištu i vodnom objektu u javnoj svojini.
 
-#### **Službeni glasnik RS, broj 95/2018
-
 ###### Član 11 – Određivanje granica vodnog zemljišta
 
 <a id="cl11-st1"></a>Ministarstvo, a na teritoriji autonomne pokrajine nadležni organ autonomne pokrajine, određuje granice vodnog zemljišta.
@@ -1212,7 +1210,7 @@ o vodama
 
 <a id="cl91-st2"></a>Rešenje iz stava 1. ovog člana je konačno u upravnom postupku i protiv tog rešenja može se pokrenuti upravni spor.
 
-##### 4.3.1. Pojam, granične vrednosti i standardi kvaliteta životne sredine
+##### 4.3. Zaštita voda od zagađivanja – 4.3.1. Pojam, granične vrednosti i standardi kvaliteta životne sredine
 
 ###### Član 92 – Pojam
 
@@ -1561,8 +1559,6 @@ o vodama
 
 <a id="cl115-st2"></a>Vodnim uslovima određuju se tehnički i drugi zahtevi koji moraju da se ispune pri izgradnji, dogradnji i rekonstrukciji objekata, izradi planskih dokumenata i izvođenju drugih radova iz stava 1. ovog člana, radi usklađivanja sa odredbama ovog zakona i propisima donetim na osnovu njega.
 
-##### **Službeni glasnik RS, broj 95/2018
-
 ###### Član 116 – Važenje vodnih uslova koji se izdaju van objedinjene procedure
 
 <a id="cl116-st1"></a>Vodni uslovi koji se izdaju van objedinjene procedure prestaju da važe po isteku godinu dana od dana njihovog izdavanja, ako u tom roku nije podnet zahtev za izdavanje vodne saglasnosti.
@@ -1664,8 +1660,6 @@ o vodama
 <a id="cl119-st3"></a>Vodna saglasnost iz stava 1. ovog člana nije uslov za izdavanje građevinske dozvole i upotrebne dozvole.
 
 <a id="cl119-st4"></a>Vodnu saglasnost izdaje organ, odnosno javno vodoprivredno preduzeće, koji je izdao vodne uslove.
-
-##### **Službeni glasnik RS, broj 95/2018
 
 ###### Član 120 – Rok važnosti i prenošenje prava
 
@@ -2168,8 +2162,6 @@ o vodama
 - 2) od naknada za vode iz člana 153. tač. 1), 2), 4), 5) i 6) ovog zakona, ostvarenih na teritoriji autonomne pokrajine;
 - 2a) brisana je (vidi član 9. Zakona - 95/2018-388)
 - 3) od prihoda od upravljanja slobodnim novčanim sredstvima Pokrajinskog fonda.
-
-##### **Službeni glasnik RS, broj 101/2016
 
 ###### Član 190 – Korišćenje sredstava Pokrajinskog fonda
 

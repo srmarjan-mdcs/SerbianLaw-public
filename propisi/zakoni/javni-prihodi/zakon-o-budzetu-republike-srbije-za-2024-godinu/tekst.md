@@ -522,6 +522,60 @@ o budžetu Republike Srbije za 2024. godinu
 
 <a id="cl1-st251"></a>Primanja od emitovanja hartija od vrednosti na međunarodnom finansijskom tržištu (Evroobveznice – državne hartije od vrednosti emitovane na međunarodnom finansijskom tržištu u domaćoj i stranoj valuti – priliv po prodajnoj ceni)
 
+<a id="cl1-st252"></a>9121
+
+<a id="cl1-st253"></a>170.000.000.000
+
+<a id="cl1-st254"></a>Primanja od domaćeg i inostranog zaduživanja (primljeni krediti od domaćih i inostranih finansijskih komercijalnih i multilateralnih institucija i inostranih vlada)
+
+<a id="cl1-st255"></a>9112-9119
+
+<a id="cl1-st256"></a>9122-9129
+
+<a id="cl1-st257"></a>545.000.000.000
+
+<a id="cl1-st258"></a>Primanja od prodaje finansijske imovine
+
+<a id="cl1-st259"></a>92
+
+<a id="cl1-st260"></a>8.000.000.000
+
+<a id="cl1-st261"></a>Izdaci za otplatu glavnice i nabavku finansijske imovine
+
+<a id="cl1-st262"></a>6
+
+<a id="cl1-st263"></a>713.449.116.000
+
+<a id="cl1-st264"></a>Otplata glavnice
+
+<a id="cl1-st265"></a>61
+
+<a id="cl1-st266"></a>695.000.000.000
+
+<a id="cl1-st267"></a>Otplata glavnice domaćim kreditorima
+
+<a id="cl1-st268"></a>611
+
+<a id="cl1-st269"></a>225.000.000.000
+
+<a id="cl1-st270"></a>Otplata glavnice stranim kreditorima
+
+<a id="cl1-st271"></a>612
+
+<a id="cl1-st272"></a>465.000.000.000
+
+<a id="cl1-st273"></a>Otplata glavnice po garancijama
+
+<a id="cl1-st274"></a>613
+
+<a id="cl1-st275"></a>5.000.000.000
+
+<a id="cl1-st276"></a>Nabavka finansijske imovine
+
+<a id="cl1-st277"></a>62
+
+<a id="cl1-st278"></a>18.449.116.000
+
 #### Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
 
 ###### Član 2 – 36.550.884.000
@@ -5904,6 +5958,14 @@ o budžetu Republike Srbije za 2024. godinu
 
 <a id="cl4-st273"></a>–
 
+<a id="cl4-st274"></a>IPA članarine ukupno
+
+<a id="cl4-st275"></a>4.039.942.000
+
+<a id="cl4-st276"></a>32.828.000
+
+<a id="cl4-st277"></a>ukupno
+
 #### 9.159.148.000
 
 ###### Član 5 – 11.902.072.000
@@ -8094,6 +8156,138 @@ o budžetu Republike Srbije za 2024. godinu
 
 <a id="cl5-st1093"></a>–
 
+<a id="cl5-st1094"></a>5009
+
+<a id="cl5-st1095"></a>Integralni „CRM”, „TICKETING” i multikanalni komunikacioni sistem
+
+<a id="cl5-st1096"></a>1.330.000
+
+<a id="cl5-st1097"></a>600.000.000
+
+<a id="cl5-st1098"></a>600.000.000
+
+<a id="cl5-st1099"></a>5010
+
+<a id="cl5-st1100"></a>Softversko rešenje za obradu i čuvanje elektronskih faktura
+
+<a id="cl5-st1101"></a>96.000.000
+
+<a id="cl5-st1102"></a>96.000.000
+
+<a id="cl5-st1103"></a>96.000.000
+
+<a id="cl5-st1104"></a>5013
+
+<a id="cl5-st1105"></a>VM WARE licence
+
+<a id="cl5-st1106"></a>600.000.000
+
+<a id="cl5-st1107"></a>600.000.000
+
+<a id="cl5-st1108"></a>600.000.000
+
+<a id="cl5-st1109"></a>5014
+
+<a id="cl5-st1110"></a>Jedinstvena informaciona komunikaciona mreža e Uprave
+
+<a id="cl5-st1111"></a>450.000.000
+
+<a id="cl5-st1112"></a>400.000.000
+
+<a id="cl5-st1113"></a>400.000.000
+
+<a id="cl5-st1114"></a>5015
+
+<a id="cl5-st1115"></a>SMART CITY
+
+<a id="cl5-st1116"></a>157.857.000
+
+<a id="cl5-st1117"></a>750.000.000
+
+<a id="cl5-st1118"></a>750.000.000
+
+<a id="cl5-st1119"></a>5016
+
+<a id="cl5-st1120"></a>IBM licence
+
+<a id="cl5-st1121"></a>289.622.000
+
+<a id="cl5-st1122"></a>290.000.000
+
+<a id="cl5-st1123"></a>290.000.000
+
+<a id="cl5-st1124"></a>5018
+
+<a id="cl5-st1125"></a>Kreativno inovativni/multifunkcionalni centar „Ložionica”
+
+<a id="cl5-st1126"></a>3.692.143.000
+
+<a id="cl5-st1127"></a>2.400.000.000
+
+<a id="cl5-st1128"></a>700.000.000
+
+<a id="cl5-st1129"></a>5019
+
+<a id="cl5-st1130"></a>Inovacioni distrikt Kragujevac
+
+<a id="cl5-st1131"></a>528.670.000
+
+<a id="cl5-st1132"></a>1.000.000.000
+
+<a id="cl5-st1133"></a>1.950.000.000
+
+<a id="cl5-st1134"></a>KANCELARIJA ZA INFORMACIONE TEHNOLOGIJE I ELEKTRONSKU UPRAVU
+
+<a id="cl5-st1135"></a>14.049.359.000
+
+<a id="cl5-st1136"></a>14.301.000.000
+
+<a id="cl5-st1137"></a>13.801.000.000
+
+<a id="cl5-st1138"></a>UKUPNO KANCELARIJA ZA INFORMACIONE TEHNOLOGIJE I ELEKTRONSKU UPRAVU
+
+<a id="cl5-st1139"></a>14.049.359.000
+
+<a id="cl5-st1140"></a>14.301.000.000
+
+<a id="cl5-st1141"></a>13.801.000.000
+
+<a id="cl5-st1142"></a>56
+
+<a id="cl5-st1143"></a>AGENCIJA ZA SPREČAVANJE KORUPCIJE
+
+<a id="cl5-st1144"></a>1601
+
+<a id="cl5-st1145"></a>5001
+
+<a id="cl5-st1146"></a>Izrada jedinstvenog informacionog sistema Agencije za sprečavanje korupcije
+
+<a id="cl5-st1147"></a>14.000.000
+
+<a id="cl5-st1148"></a>38.000.000
+
+<a id="cl5-st1149"></a>6.500.000
+
+<a id="cl5-st1150"></a>AGENCIJA ZA SPREČAVANJE KORUPCIJE
+
+<a id="cl5-st1151"></a>14.000.000
+
+<a id="cl5-st1152"></a>38.000.000
+
+<a id="cl5-st1153"></a>6.500.000
+
+<a id="cl5-st1154"></a>UKUPNO AGENCIJA ZA SPREČAVANJE KORUPCIJE
+
+<a id="cl5-st1155"></a>14.000.000
+
+<a id="cl5-st1156"></a>38.000.000
+
+<a id="cl5-st1157"></a>6.500.000
+
+<a id="cl5-st1158"></a>UKUPNO
+
+<a id="cl5-st1159"></a>409.887.446.000
+
 #### 425.785.052.000
 
 ###### Član 6 – 419.407.869.000
@@ -8150,7 +8344,7 @@ o budžetu Republike Srbije za 2024. godinu
 
 <a id="cl8-st1"></a>Ukupni rashodi i izdaci, uključujući izdatke za otplatu glavnice duga, u iznosu od 3.149.798.310.000 dinara, finansirani iz svih izvora finansiranja raspoređuju se po korisnicima i programima i iskazuju u koloni 8.
 
-### III. IZVRŠAVANJE BUDŽETA
+### Član 8* – III. IZVRŠAVANJE BUDŽETA
 
 ###### Član 9
 

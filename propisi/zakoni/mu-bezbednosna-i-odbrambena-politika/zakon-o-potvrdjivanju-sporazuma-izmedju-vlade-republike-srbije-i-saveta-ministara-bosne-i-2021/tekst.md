@@ -153,6 +153,10 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Saveta ministara Bosn
 
 <a id="cl2-st47"></a>Sačinjeno u Zvorniku, dana 27. jula 2021, u dva primerka, na srpskom jeziku i na službenim jezicima u Bosni i Hercegovini (bosanskom, hrvatskom i srpskom), pri čemu su svi tekstovi jednako verodostojni.
 
+<a id="cl2-st48"></a>Za Vladu Republike Srbije
+
+<a id="cl2-st49"></a>__________________________
+
 #### Za Savet ministara Bosne i Hercegovine
 
 ###### Član 3 – __________________________

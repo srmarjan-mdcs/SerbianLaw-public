@@ -272,6 +272,24 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Sever
 
 <a id="cl2-st115"></a>U slučaju razlike u tumačenju, merodavna je verzija na engleskom jeziku.
 
+<a id="cl2-st116"></a>ZA VLADU
+
+<a id="cl2-st117"></a>REPUBLIKE SRBIJE
+
+<a id="cl2-st118"></a>___________________________
+
+<a id="cl2-st119"></a>Ivica Dačić
+
+<a id="cl2-st120"></a>potpredsednik Vlade i
+
+<a id="cl2-st121"></a>ministar unutrašnjih poslova
+
+<a id="cl2-st122"></a>ZA VLADU
+
+<a id="cl2-st123"></a>REPUBLIKE SEVERNE MAKEDONIJE
+
+<a id="cl2-st124"></a>______________________
+
 #### Panče Toškovski
 
 ###### Član 3 – ministar unutrašnjih poslova

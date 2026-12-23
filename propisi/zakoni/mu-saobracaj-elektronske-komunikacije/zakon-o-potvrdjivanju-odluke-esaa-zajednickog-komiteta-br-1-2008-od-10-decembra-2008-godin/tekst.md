@@ -974,6 +974,12 @@ o potvrđivanju Odluke ESAA Zajedničkog komiteta br. 1/2008 od 10. decembra 200
 
 <a id="cl2-st482"></a>izmenjena i dopunjena:
 
+<a id="cl2-st483"></a>· Uredbom Komisije (EZ) br. 158/2007 od 16. februara 2007. godine kojom se menja i dopunjuje Uredba Komisije (EZ) br. 1358/2003 u pogledu liste aerodroma Zajednice
+
+<a id="cl2-st484"></a>Odredbe koje se primenjuju: čl. 1. do 4, Aneksi I do III
+
+<a id="cl2-st485"></a>Br. 2003/96
+
 #### Uputstvo Saveta 2003/96/EZ od 27. oktobra 2003. godine kojim se reorganizuje šema Zajednice za oporezivanje energetskih proizvoda i električne energije
 
 ###### Član 3 – Odredbe koje se primenjuju: član 14. (1) (b) i 14 (2).“

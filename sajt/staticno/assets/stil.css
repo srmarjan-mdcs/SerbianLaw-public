@@ -134,6 +134,8 @@ mark { background: #FDEBB8; color: inherit; padding: 0 2px; border-radius: 2px; 
 .istorija[open] ul { position: absolute; z-index: 4; background: var(--povrsina); border: 1px solid var(--linija-jaca); border-radius: 10px; padding: 12px 12px 12px 30px; width: min(520px, 90vw); font-weight: 400; font-size: 14px; box-shadow: 0 8px 24px rgba(22,25,29,.12); }
 .akt-raspored { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; margin: 16px 0 32px; }
 .sadrzaj-akta { flex: 1 1 100%; min-width: 0; font-size: 14px; }
+.prilozi summary { cursor: pointer; font-weight: 600; padding: 12px 0; }
+.tekst-priloga { white-space: pre-line; overflow-wrap: anywhere; }
 .sadrzaj-akta details { background: var(--povrsina); border: 1px solid var(--linija); border-radius: var(--radijus); padding: 12px 14px; }
 .sadrzaj-akta summary { font-weight: 600; cursor: pointer; min-height: 32px; }
 .sadrzaj-akta ol { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }

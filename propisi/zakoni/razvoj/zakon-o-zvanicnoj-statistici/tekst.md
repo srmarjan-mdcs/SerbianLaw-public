@@ -4,7 +4,7 @@ o zvaničnoj statistici
 
 "Službeni glasnik RS", broj 109 od 4. decembra 2025.
 
-#### OSNOVNE ODREDBE
+### GLAVA I: OSNOVNE ODREDBE
 
 ###### Član 1 – Sadržina Zakona
 
@@ -84,7 +84,7 @@ o zvaničnoj statistici
 
 <a id="cl4-st3"></a>Ovaj zakon primenjuje se i na podatke iz stava 2. ovog člana od trenutka kada ih preuzmu odgovorni proizvođači zvanične statistike.
 
-#### ORGANIZACIJA SISTEMA ZVANIČNE STATISTIKE REPUBLIKE SRBIJE
+### GLAVA II: ORGANIZACIJA SISTEMA ZVANIČNE STATISTIKE REPUBLIKE SRBIJE
 
 ###### Član 5 – Sistem zvanične statistike Republike Srbije
 
@@ -214,7 +214,7 @@ o zvaničnoj statistici
 
 <a id="cl18-st2"></a>Razvoj zvanične statistike, proizvodnja i diseminacija rezultata zvanične statistike sprovode se na osnovu statističkih standarda, u skladu sa potrebama korisnika, principima određenim u članu 3. ovog zakona, kao i međunarodnim statističkim standardima i preporukama, s ciljem ostvarivanja kvaliteta.
 
-#### PROGRAM I PLAN ZVANIČNE STATISTIKE
+### GLAVA III: PROGRAM I PLAN ZVANIČNE STATISTIKE
 
 ###### Član 19 – Svrha Programa i Plana
 
@@ -275,7 +275,7 @@ o zvaničnoj statistici
 
 <a id="cl26-st2"></a>Podaci prikupljeni sprovođenjem pilot-istraživanja nisu rezultati zvanične statistike i na njih se ne odnose odredbe ovog zakona o diseminaciji podataka, ali se na njih primenjuju sve odredbe ovog zakona koje se odnose na statističku poverljivost.
 
-#### STATISTIČKI SAVET I DRUGA SAVETODAVNA TELA
+### GLAVA IV: STATISTIČKI SAVET I DRUGA SAVETODAVNA TELA
 
 ###### Član 27 – Statistički savet
 
@@ -311,7 +311,7 @@ o zvaničnoj statistici
 
 <a id="cl28-st1"></a>Direktor može da osniva i druga savetodavna tela kao podršku strateškim i metodološkim aktivnostima zvanične statistike.
 
-#### KOORDINACIJA SISTEMA ZVANIČNE STATISTIKE
+### GLAVA V: KOORDINACIJA SISTEMA ZVANIČNE STATISTIKE
 
 ###### Član 29 – Koordinacija Sistema zvanične statistike
 
@@ -361,7 +361,7 @@ o zvaničnoj statistici
 
 <a id="cl32-st3"></a>Narodna banka Srbije za potrebe obavljanja poslova iz člana 15. stav 1. ovog zakona ima pravo pristupa individualnim podacima kojima raspolaže Zavod, a koji su neophodni i srazmerni svrsi nameravane obrade, uz prethodnu saglasnost direktora Zavoda, u skladu sa zakonom.
 
-#### PRIKUPLJANJE PODATAKA
+### GLAVA VI: PRIKUPLJANJE PODATAKA
 
 ###### Član 33 – Ovlašćenje odgovornih proizvođača zvanične statistike za prikupljanje podataka
 
@@ -430,7 +430,7 @@ o zvaničnoj statistici
 
 <a id="cl38-st5"></a>Direktor Zavoda donosi propis kojim se bliže uređuju pitanja koja se odnose na formiranje, razvoj, održavanje i upotrebu statističkih registara.
 
-#### OBRADA I ČUVANJE PODATAKA
+### GLAVA VII: OBRADA I ČUVANJE PODATAKA
 
 ###### Član 39 – Bezbedna obrada i čuvanje podataka
 
@@ -456,7 +456,7 @@ o zvaničnoj statistici
 
 <a id="cl42-st1"></a>Direktor donosi Pravilnik kojim se bliže uređuju mere zaštite, čuvanje, organizovanje i korišćenje poverljivih podataka kojima Zavod raspolaže, s ciljem sprečavanja njihovog uništavanja, zloupotrebe, krađe ili nelegalnog pristupa, u skladu sa ovim zakonom, zakonom koji uređuje oblast zaštite podataka o ličnosti i zakonom koji uređuje oblast informacione bezbednosti, uz saglasnost Vlade.
 
-#### STATISTIČKA POVERLJIVOST
+### GLAVA VIII: STATISTIČKA POVERLJIVOST
 
 ###### Član 43 – Podaci koji podležu statističkoj poverljivosti
 
@@ -496,7 +496,7 @@ o zvaničnoj statistici
 
 <a id="cl49-st1"></a>Lica iz člana 48. ovog zakona dužna su da potpišu izjavu o poverljivosti kojom se garantuje ispunjenje svih obaveza iz člana 48. ovog zakona.
 
-#### DISEMINACIJA
+### GLAVA IX: DISEMINACIJA
 
 ###### Član 50 – Diseminacija rezultata zvanične statistike
 
@@ -548,7 +548,7 @@ o zvaničnoj statistici
 
 <a id="cl54-st8"></a>Odredbe ovog zakona o statističkoj poverljivosti u potpunosti se primenjuju na pružanje usluga.
 
-#### MEĐUNARODNA SARADNJA
+### GLAVA X: MEĐUNARODNA SARADNJA
 
 ###### Član 55 – Saradnja sa međunarodnim statističkim i drugim organizacijama
 
@@ -560,7 +560,7 @@ o zvaničnoj statistici
 
 <a id="cl56-st2"></a>U izvršavanju međunarodnih obaveza, Zavod i drugi odgovorni proizvođači zvanične statistike dužni su da obezbede uporedivost statističkih podataka sa drugim državama i sprovode saradnju sa međunarodnim organizacijama i proizvođačima zvanične statistike iz drugih država, zaključenjem ugovora i sporazuma o međunarodnoj saradnji, uz obavezu poštovanja i primene međunarodnih standarda.
 
-#### KAZNENE ODREDBE
+### GLAVA XI: KAZNENE ODREDBE
 
 ###### Član 57
 
@@ -614,7 +614,7 @@ o zvaničnoj statistici
 
 <a id="cl63-st1"></a>Novčanom kaznom u iznosu od 15.000 do 120.000 dinara kazniće se za prekršaj fizičko lice ovlašćeno za obavljanje poslova u vezi sa aktivnostima zvanične statistike, ukoliko u obavljanju navedenih poslova postupa protivno odredbama člana 48. ovog zakona.
 
-#### PRELAZNE I ZAVRŠNE ODREDBE
+### GLAVA XII: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 64 – Rok za donošenje podzakonskih akata
 

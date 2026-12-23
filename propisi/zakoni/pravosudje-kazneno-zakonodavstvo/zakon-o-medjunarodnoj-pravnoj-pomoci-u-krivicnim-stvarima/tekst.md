@@ -160,6 +160,8 @@ o međunarodnoj pravnoj pomoći u krivičnim stvarima
 
 <a id="cl17-st2"></a>Odluka iz stava 1. ovog člana mora biti obrazložena.
 
+- 2) Postupak za izručenje
+
 ##### a) Postupak pred istražnim sudijom
 
 ###### Član 18 – Postupanje sa zamolnicom

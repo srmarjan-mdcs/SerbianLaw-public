@@ -4,7 +4,7 @@ o finansijskom lizingu
 
 „Službeni glasnik RS”, br. 55 od 27. maja 2003, 61 od 18. jula 2005, 31 od 9. maja 2011, 99 od 27. decembra 2011 - dr. zakoni
 
-#### OSNOVNE ODREDBE
+### Glava I: OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet zakona*
 
@@ -74,7 +74,7 @@ o finansijskom lizingu
 
 <a id="cl8-st5"></a>U upravnom sporu protiv konačnog rešenja iz stava 3. ovog člana sud ne može rešiti upravnu stvar.*
 
-#### SUBJEKTI U POSLU FINANSIJSKOG LIZINGA
+### Glava II: SUBJEKTI U POSLU FINANSIJSKOG LIZINGA
 
 ###### Član 9 – Određenje subjekata
 
@@ -234,6 +234,8 @@ o finansijskom lizingu
 
 ###### Član 13
 
+### Glava IIA*
+
 #### DOZVOLA ZA OBAVLJANJE POSLOVA FINANSIJSKOG LIZINGA I NADZOR NAD OBAVLJANJEM TIH POSLOVA*
 
 ###### Član 13a – Dozvola za obavljanje poslova finansijskog lizinga*
@@ -365,8 +367,6 @@ o finansijskom lizingu
 
 <a id="cl13e-st3"></a>Narodna banka Srbije propisuje minimalne uslove na osnovu kojih davalac lizinga zaključuje ugovore o lizingu u skladu sa ovim zakonom, kao i način iskazivanja lizing naknade i drugih troškova koji nastaju zaključenjem ugovora o lizingu.*
 
-#### **Službeni glasnik RS, broj 31/2011
-
 ###### Član 13ž – Nadzor nad obavljanjem poslova davaoca lizinga*
 
 <a id="cl13ž-st1"></a>Nadzor nad obavljanjem poslova davaoca lizinga vrši Narodna banka Srbije.*
@@ -482,7 +482,7 @@ o finansijskom lizingu
 
 <a id="cl13k-st5"></a>Postupak dobrovoljne likvidacije sprovodi se, uz saglasnost Narodne banke Srbije, nad davaocem lizinga, čija je skupština donela odluku o prestanku rada tog lica. Na postupak dobrovoljne likvidacije davaoca lizinga shodno se primenjuju odredbe zakona kojim se uređuje postupak dobrovoljne likvidacije društava za osiguranje.*
 
-#### PRAVA I OBAVEZE DAVAOCA LIZINGA
+### Glava III: PRAVA I OBAVEZE DAVAOCA LIZINGA
 
 ###### Član 14 – Obaveza pribavljanja predmeta lizinga
 
@@ -542,7 +542,7 @@ o finansijskom lizingu
 
 <a id="cl22-st4"></a>Prenos prava svojine na predmetu lizinga na treće lice može se ugovorom isključiti ili drukčije predvideti.
 
-#### PRAVA I OBAVEZE PRIMAOCA LIZINGA
+### Glava IV: PRAVA I OBAVEZE PRIMAOCA LIZINGA
 
 ###### Član 23 – Preuzimanje predmeta lizinga
 
@@ -652,7 +652,7 @@ o finansijskom lizingu
 
 <a id="cl35-st5"></a>Predaja predmeta lizinga na korišćenje trećem licu može se ugovorom isključiti ili drukčije predvideti.
 
-#### PRAVA I OBAVEZE ISPORUČIOCA
+### Glava V: PRAVA I OBAVEZE ISPORUČIOCA
 
 ###### Član 36 – Isporuka predmeta lizinga
 
@@ -674,7 +674,7 @@ o finansijskom lizingu
 
 <a id="cl39-st1"></a>Ako je davalac lizinga izvršio izbor isporučioca, solidarno sa njim odgovara primaocu lizinga ako predmet lizinga nije isporučen primaocu lizinga, ako je isporučen sa docnjom, ili ako predmet lizinga ima materijalni nedostatak.
 
-#### PRESTANAK UGOVORA O LIZINGU
+### Glava VI: PRESTANAK UGOVORA O LIZINGU
 
 ###### Član 40 – Protek roka
 
@@ -692,6 +692,8 @@ o finansijskom lizingu
 
 <a id="cl42-st3"></a>Primalac lizinga je dužan da davaoca lizinga obavesti o svojoj odluci da otkupi predmet lizinga ili da produži ugovor o lizingu, najkasnije mesec dana pre isteka roka na koji je ugovor zaključen.
 
+### Glava VIA*
+
 #### PRIMENA ZAKONA KOJI UREĐUJE SPREČAVANJE PRANJA NOVCA I FINANSIRANJE TERORIZMA*
 
 ###### Član 42a
@@ -700,7 +702,7 @@ o finansijskom lizingu
 
 <a id="cl42a-st2"></a>Narodna banka Srbije može propisati bliže uslove i način na koji davalac lizinga utvrđuje i proverava identitet stranke i preduzima druge radnje u svojstvu obveznika iz zakona kojim se uređuje sprečavanje pranja novca i finansiranje terorizma.*
 
-#### REGISTAR FINANSIJSKOG LIZINGA
+### Glava VII: REGISTAR FINANSIJSKOG LIZINGA
 
 ###### Član 43 – Pojam
 
@@ -783,6 +785,8 @@ o finansijskom lizingu
 
 ###### Član 51đ
 
+### Glava VIIA*
+
 #### KAZNENE ODREDBE*
 
 ###### Član 51e – Privredni prestupi*
@@ -806,7 +810,7 @@ o finansijskom lizingu
 
 <a id="cl51ž-st2"></a>Za radnje iz stava 1. ovog člana kazniće se za prekršaj i odgovorno lice u davaocu lizinga novčanom kaznom od 10.000 do 50.000 dinara.*
 
-#### PRELAZNE I ZAVRŠNE ODREDBE
+### Glava VIII: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 52
 

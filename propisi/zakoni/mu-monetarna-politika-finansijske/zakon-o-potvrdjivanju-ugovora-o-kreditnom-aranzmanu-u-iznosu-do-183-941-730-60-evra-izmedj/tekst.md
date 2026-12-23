@@ -6822,6 +6822,8 @@ o potvrđivanju Ugovora o kreditnom aranžmanu u iznosu do 183.941.730,60 evra i
 
 <a id="cl2-st3222"></a>Potpis:
 
+<a id="cl2-st3223"></a>_________________________
+
 #### Ime: ZHAO Yi
 
 ###### Član 3 – Funkcija: Pomoćnik generalnog direktora

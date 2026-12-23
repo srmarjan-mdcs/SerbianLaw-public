@@ -769,7 +769,7 @@ o policiji
 
 <a id="cl71-st2"></a>Policijski službenik dužan je da o postupanju prema licu iz stava 1. ovog člana, bez odlaganja, obavesti neposrednog rukovodioca.
 
-#### Upozorenje i naređenje
+#### Uslovi i način primene pojedinih policijskih ovlašćenja – Upozorenje i naređenje
 
 ###### Član 72 – Uslovi za primenu upozorenja
 
@@ -2157,8 +2157,6 @@ o policiji
 
 <a id="cl187-st2"></a>Ako su se istovremeno stekli uslovi po više osnova za dodatak na osnovnu platu, procenat uvećanja ne može biti niži od zbira procenata po svakom od osnova za uvećanje.
 
-#### **Službeni glasnik RS, broj 87/2018
-
 ###### Član 187a – Zadržavanje plata
 
 <a id="cl187a-st1"></a>Policijski službenik čija bi osnovna plata, nakon raspoređivanja po aktu iz člana 9. stav 2. i člana 22. stav 6. ovog zakona na ekvivalentno radno mesto i primenom akta iz člana 187d ovog zakona, bila različita od osnovne plate koju je imao do raspoređivanja, zadržava zatečenu osnovnu platu, sve dok njegova zatečena osnovna plata ne dostigne osnovnu platu utvrđenu novim sistemom vrednovanja poslova policijskih službenika (u daljem tekstu: utvrđena osnovna plata).
@@ -2237,8 +2235,6 @@ o policiji
 <a id="cl189-st4"></a>Promena prebivališta/boravišta policijskog službenika nakon zasnivanja radnog odnosa, ne može da utiče na uvećanje naknade za prevoz, osim ako promena prebivališta/boravišta nije posledica nastala premeštajem, odnosno raspoređivanjem policijskog službenika na zahtev Ministarstva zbog potrebe službe, odnosno organizacije rada.
 
 <a id="cl189-st5"></a>Način ostvarivanja prava na naknadu troškova za dolazak i odlazak sa rada, propisuje Vlada.
-
-#### **Službeni glasnik RS, broj 87/2018
 
 ###### Član 190 – Pravo na naknadu u slučaju privremene sprečenosti za rad
 

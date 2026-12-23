@@ -444,8 +444,6 @@ o zapošljavanju i osiguranju za slučaj nezaposlenosti
 
 <a id="cl43-st3"></a>Nacionalna služba opštim aktom bliže uređuje kriterijume, način i druga pitanja od značaja za sprovođenje mera aktivne politike zapošljavanja.
 
-##### ***Službeni glasnik RS, broj 49/2021
-
 ###### Član 44 – 4.1. Posredovanje u zapošljavanju
 
 <a id="cl44-st1"></a>Posredovanjem u zapošljavanju, u smislu ovog zakona, smatraju se poslovi povezivanja lica koje traži zaposlenje sa poslodavcem radi zasnivanja radnog odnosa ili drugog radnog angažovanja.

@@ -243,6 +243,26 @@ o potvrđivanju Sporazuma o saradnji u oblasti bezbednosti i javnog reda između
 
 <a id="cl2-st85"></a>U slučaju neslaganja u tumačenju, tekst na engleskom jeziku je merodavan.
 
+<a id="cl2-st86"></a>ZA VLADU
+
+<a id="cl2-st87"></a>REPUBLIKE SRBIJE
+
+<a id="cl2-st88"></a>_______________________
+
+<a id="cl2-st89"></a>Ivica Dačić
+
+<a id="cl2-st90"></a>potpredsednik Vlade i ministar
+
+<a id="cl2-st91"></a>unutrašnjnih poslova
+
+<a id="cl2-st92"></a>ZA VLADU
+
+<a id="cl2-st93"></a>REPUBLIKE EKVATORIJALNE GVINEJE
+
+<a id="cl2-st94"></a>_______________________
+
+<a id="cl2-st95"></a>Huan Antonio Bibang Nćućuma
+
 #### ministar u Predsedništvu Republike
 
 ###### Član 3 – zadužen za spoljnu bezbednost

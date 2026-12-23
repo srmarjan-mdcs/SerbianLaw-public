@@ -477,6 +477,18 @@ o poreskom računovodstvu
 
 <a id="cl35-st6"></a>Knjiženja promena iz stava 3. ovog člana vrše se na osnovu sledeće šeme knjiženja:
 
+<a id="cl35-st7"></a>Klasa
+
+<a id="cl35-st8"></a>Duguje
+
+<a id="cl35-st9"></a>Potražuje
+
+<a id="cl35-st10"></a>Klasa „2”
+
+<a id="cl35-st11"></a>C
+
+<a id="cl35-st12"></a>A
+
 ### IV. RAČUNOVODSTVENA NAČELA
 
 ###### Član 36
@@ -605,6 +617,56 @@ o poreskom računovodstvu
 <a id="cl41-st32"></a>– slovo označava mogućnost bližeg objašnjenja načina plaćanja poreske obaveze u platnom prometu a sastoji se od jednog ili dva slova u zavisnosti od opisa.
 
 <a id="cl41-st33"></a>Slova definisana ovim pravilnikom označavaju mogućnost upisa dve latinične slovne oznake, gde je svakoj pojedinačno dodeljen broj, i to:
+
+<a id="cl41-st34"></a>A = 10
+
+<a id="cl41-st35"></a>G = 16
+
+<a id="cl41-st36"></a>M = 22
+
+<a id="cl41-st37"></a>S = 28
+
+<a id="cl41-st38"></a>Y = 34
+
+<a id="cl41-st39"></a>B = 11
+
+<a id="cl41-st40"></a>H = 17
+
+<a id="cl41-st41"></a>N = 23
+
+<a id="cl41-st42"></a>T = 29
+
+<a id="cl41-st43"></a>Z = 35
+
+<a id="cl41-st44"></a>C = 12
+
+<a id="cl41-st45"></a>I = 18
+
+<a id="cl41-st46"></a>O = 24
+
+<a id="cl41-st47"></a>U = 30
+
+<a id="cl41-st48"></a>D = 13
+
+<a id="cl41-st49"></a>J = 19
+
+<a id="cl41-st50"></a>P = 25
+
+<a id="cl41-st51"></a>V = 31
+
+<a id="cl41-st52"></a>E = 14
+
+<a id="cl41-st53"></a>K = 20
+
+<a id="cl41-st54"></a>Q = 26
+
+<a id="cl41-st55"></a>W = 32
+
+<a id="cl41-st56"></a>F = 15
+
+<a id="cl41-st57"></a>L = 21
+
+<a id="cl41-st58"></a>R = 27
 
 ##### X= 33
 

@@ -1142,6 +1142,40 @@ o potvrđivanju Ugovora o zajmu (Železnički koridor X u Srbiji – deonica od 
 
 <a id="cl2-st541"></a>Ukupno za Nerezervisane tranše zajma:
 
+<a id="cl2-st542"></a>99.000.000
+
+<a id="cl2-st543"></a>1.000.000
+
+<a id="cl2-st544"></a>100.000.000
+
+<a id="cl2-st545"></a>54.450.000
+
+<a id="cl2-st546"></a>550.000
+
+<a id="cl2-st547"></a>55.000.000
+
+<a id="cl2-st548"></a>108.900.000
+
+<a id="cl2-st549"></a>1.100.000
+
+<a id="cl2-st550"></a>110.000.000
+
+<a id="cl2-st551"></a>490.000.000
+
+<a id="cl2-st552"></a>100%
+
+<a id="cl2-st553"></a>(isključujući PDV i carinske troškove)
+
+<a id="cl2-st554"></a>100%
+
+<a id="cl2-st555"></a>100%
+
+<a id="cl2-st556"></a>(isključujući PDV i carinske troškove)
+
+<a id="cl2-st557"></a>100%
+
+<a id="cl2-st558"></a>100%
+
 #### (isključujući PDV i carinske troškove)
 
 ###### Član 3 – 100%

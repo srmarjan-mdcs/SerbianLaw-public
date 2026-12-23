@@ -768,6 +768,10 @@ o završnom računu budžeta Republike Srbije za 2009. godinu
 
 <a id="cl2-st375"></a>1.3.
 
+<a id="cl2-st376"></a>Otplata duga po osnovu aktiviranih garancija
+
+<a id="cl2-st377"></a>613
+
 #### 3.930.048.000
 
 ###### Član 3 – 3.790.119.088

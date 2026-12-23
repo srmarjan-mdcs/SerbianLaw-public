@@ -98,6 +98,14 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Uzbek
 
 <a id="cl2-st25"></a>U slučaju bilo kakvog neslaganja u pogledu tumačenja, engleski tekst će imati prednost.
 
+<a id="cl2-st26"></a>ZA VLADU
+
+<a id="cl2-st27"></a>REPUBLIKE SRBIJE
+
+<a id="cl2-st28"></a>______________________
+
+<a id="cl2-st29"></a>ZA VLADU
+
 #### REPUBLIKE UZBEKISTAN
 
 ###### Član 3 – ______________________

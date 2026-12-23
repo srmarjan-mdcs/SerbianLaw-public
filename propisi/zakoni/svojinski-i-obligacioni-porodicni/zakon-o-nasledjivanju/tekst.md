@@ -6,7 +6,7 @@ o nasleđivanju
 
 „Službeni glasnik RS”, br. 46 od 4. novembra 1995, 101 od 17. oktobra 2003 - USRS, 6 od 22. januara 2015.
 
-#### OPŠTE ODREDBE
+### Glava prva: OPŠTE ODREDBE
 
 ###### Član 1 – Predmet nasleđivanja
 
@@ -58,7 +58,9 @@ o nasleđivanju
 
 <a id="cl7-st1"></a>Strani državljani u Republici Srbiji imaju, pod uslovom uzajamnosti, isti nasledni položaj kao i domaći državljani, ako međunarodnim ugovorom nije drukčije određeno.
 
-### I. ZAKONSKI NASLEDNICI
+### Glava druga: NASLEĐIVANJE NA OSNOVU ZAKONA
+
+#### I. ZAKONSKI NASLEDNICI
 
 ###### Član 8 – Krug zakonskih naslednika
 
@@ -70,7 +72,7 @@ o nasleđivanju
 
 <a id="cl8-st4"></a>Republika Srbija je poslednji zakonski naslednik.
 
-#### 1. Prvi nasledni red
+##### 1. Prvi nasledni red
 
 ###### Član 9 – Ostaviočevi potomci i bračni drug
 
@@ -88,7 +90,7 @@ o nasleđivanju
 
 <a id="cl11-st1"></a>Kad ostavilac nema potomstva, bračni drug ne nasleđuje u prvom naslednom redu.
 
-#### 2. Drugi nasledni red
+##### 2. Drugi nasledni red
 
 ###### Član 12 – Ostaviočev bračni drug i roditelji
 
@@ -112,7 +114,7 @@ o nasleđivanju
 
 <a id="cl15-st1"></a>Ako ostaviočevi roditelji nemaju potomstva a ne mogu ili neće da naslede, bračni drug nasleđuje celokupnu zaostavštinu.
 
-#### 3. Treći nasledni red
+##### 3. Treći nasledni red
 
 ###### Član 16 – Ostaviočevi dedovi i babe
 
@@ -132,7 +134,7 @@ o nasleđivanju
 
 <a id="cl18-st1"></a>Ako deda i baba iste loze nemaju potomstva a ne mogu ili neće da naslede, njihov deo nasleđuju deda i baba druge loze, njihova deca i unuci i njihovi dalji potomci, onako kako je određeno u prethodnom članu.
 
-#### 4. Četvrti nasledni red
+##### 4. Četvrti nasledni red
 
 ###### Član 19 – Ostaviočevi pradedovi i prababe
 
@@ -144,13 +146,13 @@ o nasleđivanju
 
 <a id="cl19-st4"></a>Ako par predaka iste loze ne može ili neće da nasledi, njihov deo nasleđuje drugi par predaka iste loze.
 
-#### 5. Ostali nasledni redovi
+##### Ako pradedovi i prababe jedne loze ne mogu ili neće da naslede, njihov deo nasleđuju pradedovi i prababe druge loze – 5. Ostali nasledni redovi
 
 ###### Član 20 – Ostaviočevi ostali preci
 
 <a id="cl20-st1"></a>Posle ostaviočevih pradedova i prababa, zaostavštinu nasleđuju njegovi dalji preci, redom, shodno pravilima pod kojima nasleđuju njegovi pradedovi i prababe.
 
-#### 6. Republika Srbija kao zakonski naslednik
+##### 6. Republika Srbija kao zakonski naslednik
 
 ###### Član 21 – Kad i kako Republika Srbija nasleđuje
 
@@ -160,9 +162,9 @@ o nasleđivanju
 
 <a id="cl21-st3"></a>Zaostavština koju Republika Srbija nasledi postaje državna imovina.
 
-### II. POSEBNA PRAVILA ZA NEKE ZAKONSKE NASLEDNIKE
+#### II. POSEBNA PRAVILA ZA NEKE ZAKONSKE NASLEDNIKE
 
-#### 1. Ostaviočev bračni drug
+##### 1. Ostaviočev bračni drug
 
 ###### Član 22 – Kada bračni drug gubi pravo zakonskog nasleđivanja
 
@@ -226,7 +228,7 @@ o nasleđivanju
 
 <a id="cl30-st1"></a>Bračni drug i ostali naslednici uvek mogu sporazumom doživotno uživanje preinačiti u doživotnu rentu.
 
-#### 2. Ostaviočevi roditelji
+##### 2. Ostaviočevi roditelji
 
 ###### Član 31 – Uslovi za povećanje naslednog dela roditelja
 
@@ -246,7 +248,7 @@ o nasleđivanju
 
 <a id="cl33-st1"></a>Ako ostaviočevi roditelji umru pre ostvarenja prava na povećanje naslednog dela, to pravo ne prelazi na njihove naslednike.
 
-#### 3. Usvojenik
+##### 3. Usvojenik
 
 ###### Član 34 – Usvojenik iz potpunog usvojenja
 
@@ -264,7 +266,7 @@ o nasleđivanju
 
 <a id="cl36-st1"></a>Usvojenik iz nepotpunog usvojenja i njegovi potomci ne nasleđuju usvojioca ako je usvojilac bio podneo zahtev za prestanak usvojenja a posle njegove smrti se utvrdi da je zahtev bio osnovan.
 
-#### 4. Usvojilac
+##### 4. Usvojilac
 
 ###### Član 37 – Usvojilac iz potpunog usvojenja
 
@@ -280,9 +282,9 @@ o nasleđivanju
 
 <a id="cl38-st4"></a>Ako usvojilac umre pre ostvarenja prava na nasleđivanje, to pravo ne prelazi na njegove naslednike.
 
-### III. NUŽNI NASLEDNICI
+#### III. NUŽNI NASLEDNICI
 
-#### 1. Položaj nužnih naslednika i priroda nužnog dela
+##### 1. Položaj nužnih naslednika i priroda nužnog dela
 
 ###### Član 39 – Ko su nužni naslednici
 
@@ -340,7 +342,7 @@ o nasleđivanju
 
 <a id="cl47-st2"></a>Kad ostavilac nužnom nasledniku zavešta više od nužnog dela i nečim ga optereti, nužni naslednik može izabrati uvećani deo, uz ispunjenje tereta, ili samo nužni deo, bez tereta.
 
-#### 2. Izračunavanje nužnog dela
+##### 2. Izračunavanje nužnog dela
 
 ###### Član 48 – Utvrđivanje vrednosti zaostavštine na osnovu koje se izračunava nužni deo
 
@@ -370,7 +372,7 @@ o nasleđivanju
 
 <a id="cl52-st2"></a>Ako je zbir uplaćenih premija veći od osigurane sume, kao vrednost poklona uzima se osigurana suma.
 
-#### 3. Pravila ako je nužni deo stvarno pravo
+##### 3. Pravila ako je nužni deo stvarno pravo
 
 ###### Član 53 – Smanjenje zaveštajnih raspolaganja i vraćanje poklona
 
@@ -400,7 +402,7 @@ o nasleđivanju
 
 <a id="cl57-st1"></a>Poklonoprimac se smatra savesnim držaocem sve dokle ne sazna za zahtev za vraćanje poklona.
 
-#### 4. Zastarelost prava
+##### 4. Zastarelost prava
 
 ###### Član 58 – Ako je nužni deo obligaciono pravo
 
@@ -414,7 +416,7 @@ o nasleđivanju
 
 <a id="cl59-st2"></a>Vraćanje poklona može se zahtevati u roku od tri godine od smrti ostaviočeve.
 
-#### 5. Ko može zahtevati nužni deo i nasledivost prava
+##### 5. Ko može zahtevati nužni deo i nasledivost prava
 
 ###### Član 60
 
@@ -422,9 +424,7 @@ o nasleđivanju
 
 <a id="cl60-st2"></a>Ako ostaviočev potomak ili usvojenik koji nije zahtevao nužni deo umre pre isteka roka za postavljanje zahteva, to pravo pripada njegovim naslednicima, u roku od šest meseci od njegove smrti.
 
-#### 6. Razbaštinjenje nužnih naslednika
-
-##### a) Isključenje nužnih naslednika
+##### 6. Razbaštinjenje nužnih naslednika – a) Isključenje nužnih naslednika
 
 ###### Član 61 – Uzroci isključenja
 
@@ -462,7 +462,7 @@ o nasleđivanju
 
 <a id="cl65-st2"></a>Isto važi i ako lišeni ima punoletno dete ili punoletnog unuka od ranije umrlog deteta, koji su nesposobni za privređivanje.
 
-### IV. URAČUNAVANJE POKLONA I ISPORUKA U NASLEDNI DEO
+#### IV. URAČUNAVANJE POKLONA I ISPORUKA U NASLEDNI DEO
 
 ###### Član 66 – Uračunavanje poklona
 
@@ -526,7 +526,9 @@ o nasleđivanju
 
 <a id="cl77-st1"></a>Zahtevati da se u nasledni deo jednog naslednika uračunavaju pokloni i isporuke mogu samo njegovi sanaslednici.
 
-### I. ZAVEŠTANJE
+### Glava treća: NASLEĐIVANJE NA OSNOVU ZAVEŠTANJA (TESTAMENTA, POSLEDNJE VOLJE)
+
+#### I. ZAVEŠTANJE
 
 ###### Član 78 – Pojam zaveštanja
 
@@ -556,11 +558,9 @@ o nasleđivanju
 
 <a id="cl83-st1"></a>Zaveštanje mora biti sačinjeno u obliku i pod uslovima određenim zakonom.
 
-### II. OBLICI ZAVEŠTANJA
+#### II. OBLICI ZAVEŠTANJA
 
-#### 1. Vrste oblika
-
-##### a) Svojeručno zaveštanje
+##### 1. Vrste oblika – a) Svojeručno zaveštanje
 
 ###### Član 84
 
@@ -730,7 +730,7 @@ o nasleđivanju
 
 <a id="cl111a-st1"></a>Javnobeležničko zaveštanje sačinjava javni beležnik u obliku javnobeležničkog zapisa.*
 
-#### 2. Pravila o zaveštajnim svedocima
+##### 2. Pravila o zaveštajnim svedocima
 
 ###### Član 112 – Ko može biti svedok
 
@@ -744,9 +744,9 @@ o nasleđivanju
 
 <a id="cl113-st2"></a>To ne važi za usmeno zaveštanje.
 
-### III. SADRŽINA ZAVEŠTANJA
+#### III. SADRŽINA ZAVEŠTANJA
 
-#### 1. Postavljanje naslednika
+##### 1. Postavljanje naslednika
 
 ###### Član 114
 
@@ -768,13 +768,13 @@ o nasleđivanju
 
 <a id="cl116-st2"></a>Isto važi i za isporuku.
 
-#### 2. Ostavljanje isporuke
+##### 2. Ostavljanje isporuke
 
 ###### Član 117
 
 <a id="cl117-st1"></a>Zaveštanjem može biti ostavljena jedna ili više isporuka.
 
-#### 3. Raspolaganje u dozvoljene svrhe i osnivanje zadužbine
+##### 3. Raspolaganje u dozvoljene svrhe i osnivanje zadužbine
 
 ###### Član 118
 
@@ -782,7 +782,7 @@ o nasleđivanju
 
 <a id="cl118-st2"></a>Zaveštalac može narediti osnivanje zadužbine i odrediti sredstva za postizanje njenog cilja.
 
-#### 4. Uslovi i rokovi
+##### 4. Uslovi i rokovi
 
 ###### Član 119
 
@@ -868,7 +868,7 @@ o nasleđivanju
 
 <a id="cl131-st2"></a>Ako postavljeni naslednik ne doživi ostvarenje raskidnog uslova, zaostavštinu u svojinu nasleđuju njegovi naslednici.
 
-#### 5. Nalozi
+##### 5. Nalozi
 
 ###### Član 132
 
@@ -890,7 +890,7 @@ o nasleđivanju
 
 <a id="cl134-st2"></a>Pravo na tužbu za utvrđenje prestanka prava zbog neispunjenja naloga ima izvršilac zaveštanja i lice koje za to ima pravni interes.
 
-#### 6. Tumačenje zaveštanja
+##### 6. Tumačenje zaveštanja
 
 ###### Član 135
 
@@ -932,9 +932,9 @@ o nasleđivanju
 
 <a id="cl140-st3"></a>Kad zaveštalac postavi naslednike i svima odredi nasledne delove, deo naslednika koji ne može ili neće da nasledi pripada zakonskim naslednicima.
 
-### IV. ISPORUKA
+#### IV. ISPORUKA
 
-#### 1. Opšta pravila
+##### 1. Opšta pravila
 
 ###### Član 141 – Sadržina isporuke
 
@@ -990,7 +990,7 @@ o nasleđivanju
 
 <a id="cl149-st2"></a>Isporuka pada i ako posle smrti zaveštaoca njeno ispunjenje postane nemoguće zbog događaja za koje dužnik isporuke ne odgovara.
 
-#### 2. Posebne vrste isporuke
+##### 2. Posebne vrste isporuke
 
 ###### Član 150 – Isporuka ostavljena zaveštaočevom poveriocu
 
@@ -1014,15 +1014,15 @@ o nasleđivanju
 
 <a id="cl153-st3"></a>Isporuka pada ako su predmet isporuke stvari određene po rodu, a nema ih u zaostavštini, niti je njihova količina određena ili odrediva.
 
-#### 3. Zastarelost isporuke
+##### 3. Zastarelost isporuke
 
 ###### Član 154
 
 <a id="cl154-st1"></a>Pravo da se zahteva isporuka zastareva za jednu godinu od dana kada je isporukoprimac saznao za to pravo i bio ovlašćen da traži isporuku.
 
-### V. NEVAŽNOST ZAVEŠTANJA
+#### V. NEVAŽNOST ZAVEŠTANJA
 
-#### 1. Ništavost zaveštanja
+##### 1. Ništavost zaveštanja
 
 ###### Član 155 – Ništavost zaveštanja zbog povrede prinudnih propisa, javnog poretka ili dobrih običaja
 
@@ -1070,7 +1070,7 @@ o nasleđivanju
 
 <a id="cl163-st1"></a>Ništavo zaveštanje smatra se zaveštanjem koje nikada nije ni bilo sačinjeno.
 
-#### 2. Rušljivost zaveštanja
+##### 2. Rušljivost zaveštanja
 
 ###### Član 164 – Kada je zaveštanje rušljivo
 
@@ -1110,13 +1110,13 @@ o nasleđivanju
 
 <a id="cl170-st2"></a>Rok od jedne godine ne može početi da teče pre proglašenja zaveštanja.
 
-### VI. DOKAZIVANJE UNIŠTENOG, IZGUBLJENOG ILI SKRIVENOG ZAVEŠTANJA
+#### VI. DOKAZIVANJE UNIŠTENOG, IZGUBLJENOG ILI SKRIVENOG ZAVEŠTANJA
 
 ###### Član 171
 
 <a id="cl171-st1"></a>Zaveštanje koje je uništeno, izgubljeno ili skriveno posle smrti zaveštaočeve, ili pre njegove smrti ali bez njegovog znanja i volje, proizvodi dejstvo punovažnog zaveštanja ako zainteresovano lice dokaže da je zaveštanje postojalo, da je uništeno, izgubljeno ili skriveno, da je bilo sačinjeno u obliku propisanom zakonom i ako dokaže sadržinu zaveštanja.
 
-### VII. IZVRŠIOCI ZAVEŠTANJA
+#### VII. IZVRŠIOCI ZAVEŠTANJA
 
 ###### Član 172 – Određivanje izvršioca zaveštanja
 
@@ -1144,7 +1144,7 @@ o nasleđivanju
 
 <a id="cl175-st1"></a>Sud može, na predlog ili po službenoj dužnosti, opozvati izvršioca zaveštanja ako njegov rad nije u skladu s voljom zaveštaočevom ili sa zakonom.
 
-### VIII. OPOZIV ZAVEŠTANJA
+#### VIII. OPOZIV ZAVEŠTANJA
 
 ###### Član 176 – Pojam opoziva
 
@@ -1164,7 +1164,9 @@ o nasleđivanju
 
 <a id="cl178-st1"></a>Zaveštaočevo raspolaganje individualno određenom zaveštalom stvari ili pravom ima dejstvo opoziva zaveštanja te stvari ili prava.
 
-### I. UGOVOR O NASLEĐIVANJU I UGOVOR O BUDUĆEM NASLEDSTVU ILI ISPORUCI
+### Glava četvrta: UGOVORI U NASLEDNOM PRAVU
+
+#### I. UGOVOR O NASLEĐIVANJU I UGOVOR O BUDUĆEM NASLEDSTVU ILI ISPORUCI
 
 ###### Član 179 – Ništavost ugovora o nasleđivanju
 
@@ -1180,7 +1182,7 @@ o nasleđivanju
 
 <a id="cl181-st1"></a>Ništav je ugovor kojim se zaveštalac obavezuje da unese ili ne unese kakvu odredbu u zaveštanje ili da kakvu odredbu iz svog zaveštanja opozove ili ne opozove.
 
-### II. UGOVOR O USTUPANJU I RASPODELI IMOVINE ZA ŽIVOTA
+#### II. UGOVOR O USTUPANJU I RASPODELI IMOVINE ZA ŽIVOTA
 
 ###### Član 182
 
@@ -1254,7 +1256,7 @@ o nasleđivanju
 
 <a id="cl193-st2"></a>Pri utvrđivanju njegovog nužnog dela delovi imovine koje je ostavilac ustupio ostalim potomcima i bračnom drugu smatraće se kao poklon.
 
-### III. UGOVOR O DOŽIVOTNOM IZDRŽAVANJU
+#### III. UGOVOR O DOŽIVOTNOM IZDRŽAVANJU
 
 ###### Član 194 – Pojam ugovora
 
@@ -1334,7 +1336,9 @@ o nasleđivanju
 
 <a id="cl205-st2"></a>Sud će tu naknadu odrediti po slobodnoj oceni ceneći imovno stanje primaoca izdržavanja i onih koji su bili ovlašćeni na produženje ugovora.
 
-### I. OTVARANJE NASLEĐA
+### Glava peta: PRELAZAK ZAOSTAVŠTINE NA NASLEDNIKE
+
+#### I. OTVARANJE NASLEĐA
 
 ###### Član 206 – Smrt i proglašenje lica za umrlo
 
@@ -1374,9 +1378,9 @@ o nasleđivanju
 
 <a id="cl211-st1"></a>Privremeni staralac zaostavštine je ovlašćen da u ime naslednika tuži i bude tužen, da naplaćuje potraživanja, isplaćuje dugove i isporuke i uopšte da zastupa naslednike.
 
-### II. STICANJE ZAOSTAVŠTINE
+#### II. STICANJE ZAOSTAVŠTINE
 
-#### 1. Prelazak zaostavštine na naslednike
+##### 1. Prelazak zaostavštine na naslednike
 
 ###### Član 212
 
@@ -1442,7 +1446,7 @@ o nasleđivanju
 
 <a id="cl220-st4"></a>Naslednik koji se primio nasleđa može zahtevati poništaj izjave o prijemu ako je ona posledica prinude, pretnje, prevare ili zablude.
 
-#### 2. Nezastarivost prava na zahtevanje zaostavštine
+##### 2. Nezastarivost prava na zahtevanje zaostavštine
 
 ###### Član 221
 
@@ -1450,7 +1454,7 @@ o nasleđivanju
 
 <a id="cl221-st2"></a>Time se ne dira u pravila o održaju, sticanju od nevlasnika i zastarelosti potraživanja.
 
-### III. ODGOVORNOST NASLEDNIKA ZA DUGOVE OSTAVIOČEVE
+#### III. ODGOVORNOST NASLEDNIKA ZA DUGOVE OSTAVIOČEVE
 
 ###### Član 222 – Obim naslednikove odgovornosti za dugove
 
@@ -1482,7 +1486,7 @@ o nasleđivanju
 
 <a id="cl227-st2"></a>Odvojenoj zaostavštini sud može postaviti staraoca.
 
-### IV. DEOBA NASLEDSTVA
+#### IV. DEOBA NASLEDSTVA
 
 ###### Član 228 – Pravo na deobu
 
@@ -1544,7 +1548,7 @@ o nasleđivanju
 
 <a id="cl236-st1"></a>Obaveza jemstva za postojanje i naplativost potraživanja traje tri godine po završenoj deobi, a za potraživanja koja dospevaju posle deobe – tri godine posle dospelosti obaveze.
 
-#### PRELAZNE I ZAVRŠNE ODREDBE
+### Glava šesta: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 237
 

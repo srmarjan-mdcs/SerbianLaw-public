@@ -9158,6 +9158,34 @@ o potvrđivanju Ugovora o kreditu u iznosu do 700.000.000 evra koji se odnosi na
 
 <a id="cl2-st4368"></a>Potpis ………………………….
 
+<a id="cl2-st4369"></a>Ime Karolina Glinka
+
+<a id="cl2-st4370"></a>Funkcija Potpredsednik
+
+<a id="cl2-st4371"></a>KONTAKT PODACI
+
+<a id="cl2-st4372"></a>Adresa: J.P. Morgan SE
+
+<a id="cl2-st4373"></a>Taunustor 1 (TaunusTurm)
+
+<a id="cl2-st4374"></a>60310 Frankfurt am Main
+
+<a id="cl2-st4375"></a>Germany
+
+<a id="cl2-st4376"></a>Kopija: Global Trade – Product Solutions Delivery (Export Finance)
+
+<a id="cl2-st4377"></a>JPMorgan Chase Bank, N.A., London Branch
+
+<a id="cl2-st4378"></a>25 Bank Street Canary Wharf
+
+<a id="cl2-st4379"></a>London E14 5JP
+
+<a id="cl2-st4380"></a>United Kingdom
+
+<a id="cl2-st4381"></a>Telefon: +44 20 7742 5859
+
+<a id="cl2-st4382"></a>+44 20 71344029
+
 #### Email: romina.coates@jpmorgan.com raj.subba@jpmorgan.com shelly.j.robbs@jpmorgan.com lewis.giugliano@jpmorgan.com
 
 ###### Član 3 – Za: Romina Coates Raj Subba

@@ -978,7 +978,7 @@ o železnici
 
 <a id="cl46-st3"></a>Poštujući načela iz pograničnog sporazuma, upravljač infrastrukture može sa upravljačem infrastrukture iz susedne države zaključiti sporazum kojim se uređuje međusobna saradnja.
 
-#### 1. Izgradnja i rekonstrukcija železničke infrastrukture
+#### IIIA IZGRADNJA, REKONSTRUKCIJA, OBNOVA I ODRŽAVANJE JAVNE ŽELEZNIČKE INFRASTRUKTURE – 1. Izgradnja i rekonstrukcija železničke infrastrukture
 
 ###### Član 47 – Izgradnja železničke infrastrukture
 
@@ -2301,3 +2301,7 @@ o železnici
 ###### Član 57
 
 <a id="izm-62-2023-cl57-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, osim odredaba čl. 39. i 40. ovog zakona, koje se primenjuju po isteku godinu dana od dana stupanja na snagu ovog zakona i odredaba člana 38. ovog zakona, koje se primenjuju od dana pristupanja Republike Srbije Evropskoj uniji, odnosno od dana početka pune primene Transportne zajednice u skladu sa članom 40. Ugovora o osnivanju Transportne zajednice i članom 1. Protokola VI – Prelazni aranžmani između Evropske unije, sa jedne strane, i Republike Srbije, sa druge strane („Službeni glasnik RS”, broj 11/17), ako puna primena Transportne zajednice počne pre pristupanja Republike Srbije Evropskoj uniji.
+
+## Potpis i prilozi (posle člana 147)
+
+ODREDBE ZAKONA KOJE NISU UNETE U "PREČIŠĆEN TEKST" ZAKONA

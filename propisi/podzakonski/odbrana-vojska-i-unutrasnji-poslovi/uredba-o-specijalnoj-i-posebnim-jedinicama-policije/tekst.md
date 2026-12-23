@@ -269,8 +269,6 @@ o specijalnoj i posebnim jedinicama policije
 
 <a id="cl20-st2"></a>Ministar može u skladu sa Zakonom o policiji raspisati javni konkurs za pohađanje Selekcione i Osnovne obuke za Žandarmeriju radi popune radnog mesta „žandarm I” − pod uslovima iz člana 22a.
 
-##### **Službeni glasnik RS, broj 90/2024
-
 ###### Član 21 – Selekciona i Osnovna obuka za Žandarmeriju
 
 <a id="cl21-st1"></a>Direkcija policije, na zahtev Žandarmerije, obaveštava organizacionu jedinicu nadležnu za poslove upravljanja ljudskim resursima o potrebi popune radnog mesta u Žandarmeriji.
@@ -705,8 +703,6 @@ o specijalnoj i posebnim jedinicama policije
 <a id="cl44đ-st7"></a>Rezultati koje policijski službenik JZO ostvari na poslednjoj godišnjoj proveri psihofizičke sposobnosti i proveri drugih kompetencija predviđenih Programom stručnog usavršavanja policijskih službenika JZO koji obavljaju poslove neposredne fizičke zaštite određenih ličnosti, priznaće se za ostvareni rezultat Selekcionog testiranja za JZO, o čemu odlučuje Komisija koja realizuje Selekciono testiranje za JZO po Programu stručnog usavršavanja policijskih službenika JZO koji obavljaju poslove neposredne fizičke zaštite određenih ličnosti.
 
 <a id="cl44đ-st8"></a>Policijski službenik JZO koji se nije odazvao poslednjoj godišnjoj proveri psihofizičke sposobnosti i proveri drugih kompetencija predviđenih Programom stručnog usavršavanja policijskih službenika JZO koji obavljaju poslove neposredne fizičke zaštite određenih ličnosti, dužan je da učestvuje u postupku Selekcionog testiranja za JZO.
-
-##### **Službeni glasnik RS, broj 49/2026
 
 ###### Član 44e – Popunjavanje tipičnog radnog mesta „pratilac I”, „pratilac II” i „pratilac III” putem javnog konkursa
 

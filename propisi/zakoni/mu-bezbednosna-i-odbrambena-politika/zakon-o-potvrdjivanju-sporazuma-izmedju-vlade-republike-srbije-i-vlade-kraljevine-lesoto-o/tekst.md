@@ -155,6 +155,14 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Kraljevine Leso
 
 <a id="cl2-st57"></a>Sačinjeno u Beogradu, 21. oktobra 2019. godine, u dva istovetna primerka, svaki na srpskom i engleskom jeziku. U slučaju različitog tumačenja ovog sporazuma, merodavan je tekst na engleskom jeziku.
 
+<a id="cl2-st58"></a>ZA VLADU
+
+<a id="cl2-st59"></a>REPUBLIKE SRBIJE
+
+<a id="cl2-st60"></a>___________________
+
+<a id="cl2-st61"></a>ZA VLADU
+
 #### KRALJEVINE LESOTO
 
 ###### Član 3 – ____________________

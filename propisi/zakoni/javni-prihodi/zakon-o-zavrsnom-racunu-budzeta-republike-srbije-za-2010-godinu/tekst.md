@@ -636,6 +636,118 @@ o završnom računu budžeta Republike Srbije za 2010. godinu
 
 <a id="cl2-st306"></a>Primanja i izdaci ostvareni su u Računu finansiranja u sledećim iznosima:
 
+<a id="cl2-st307"></a>OPIS
+
+<a id="cl2-st308"></a>PLAN
+
+<a id="cl2-st309"></a>Ostvarenje / izvršenje
+
+<a id="cl2-st310"></a>1
+
+<a id="cl2-st311"></a>2
+
+<a id="cl2-st312"></a>3
+
+<a id="cl2-st313"></a>Neto finansiranje
+
+<a id="cl2-st314"></a>120.122.727.052
+
+<a id="cl2-st315"></a>105.014.114.022
+
+<a id="cl2-st316"></a>Primanja od prodaje finansijske imovine i zaduživanja
+
+<a id="cl2-st317"></a>369.806.994.052
+
+<a id="cl2-st318"></a>350.146.829.440
+
+<a id="cl2-st319"></a>Primanja od prodaje finansijske imovine
+
+<a id="cl2-st320"></a>15.460.601.569
+
+<a id="cl2-st321"></a>Primanja od prodaje hartija od vrednosti
+
+<a id="cl2-st322"></a>258.470.263.000
+
+<a id="cl2-st323"></a>254.779.433.333
+
+<a id="cl2-st324"></a>Trezorski zapisi (diskontovano)
+
+<a id="cl2-st325"></a>253.220.263.000
+
+<a id="cl2-st326"></a>254.779.433.333
+
+<a id="cl2-st327"></a>Obveznice
+
+<a id="cl2-st328"></a>5.250.000.000
+
+<a id="cl2-st329"></a>Primanja od zaduživanja
+
+<a id="cl2-st330"></a>111.336.731.052
+
+<a id="cl2-st331"></a>79.906.794.538
+
+<a id="cl2-st332"></a>Primljeni krediti od inostranih vlada i međunarodnih organizacija
+
+<a id="cl2-st333"></a>44.785.200.000
+
+<a id="cl2-st334"></a>30.282.109.258
+
+<a id="cl2-st335"></a>Primljeni krediti od banaka i finansijskih institucija izvan javnog sektora
+
+<a id="cl2-st336"></a>42.340.800.000
+
+<a id="cl2-st337"></a>42.186.849.525
+
+<a id="cl2-st338"></a>Neutrošena sredstva iz prethodne godine
+
+<a id="cl2-st339"></a>24.210.731.052
+
+<a id="cl2-st340"></a>7.437.835.755
+
+<a id="cl2-st341"></a>Izdaci za nabavku finansijske imovine i otplate zajmova
+
+<a id="cl2-st342"></a>249.684.267.000
+
+<a id="cl2-st343"></a>245.132.715.418
+
+<a id="cl2-st344"></a>Izdaci za otplatu glavnice za emitovane hartije od vrednosti
+
+<a id="cl2-st345"></a>228.649.267.000
+
+<a id="cl2-st346"></a>224.990.789.532
+
+<a id="cl2-st347"></a>Trezorski zapisi (diskontovano)
+
+<a id="cl2-st348"></a>185.149.000.000
+
+<a id="cl2-st349"></a>185.148.628.976
+
+<a id="cl2-st350"></a>Obveznice (Londonski klub, Stara devizna štednja građana i Dugoročne obveznice duga Republike Srbije prema NBS
+
+<a id="cl2-st351"></a>43.500.267.000
+
+<a id="cl2-st352"></a>39.842.160.556
+
+<a id="cl2-st353"></a>Izdaci za otplatu glavnice primljenih kredita
+
+<a id="cl2-st354"></a>21.035.000.000
+
+<a id="cl2-st355"></a>20.141.925.886
+
+<a id="cl2-st356"></a>Otplata glavnice domaćim kreditorima
+
+<a id="cl2-st357"></a>360.000.000
+
+<a id="cl2-st358"></a>270.167.547
+
+<a id="cl2-st359"></a>Otplata glavnice stranim kreditorima
+
+<a id="cl2-st360"></a>15.550.000.000
+
+<a id="cl2-st361"></a>15.040.725.355
+
+<a id="cl2-st362"></a>Otplata glavnice po garancijama
+
 #### 5.125.000.000
 
 ###### Član 3 – 4.831.032.984

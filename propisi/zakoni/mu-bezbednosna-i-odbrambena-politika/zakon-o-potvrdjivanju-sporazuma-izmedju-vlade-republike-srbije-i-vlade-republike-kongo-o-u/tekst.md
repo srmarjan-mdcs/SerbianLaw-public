@@ -108,6 +108,14 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Kongo
 
 <a id="cl2-st32"></a>Sačinjeno u Beogradu, 22. aprila 2025. godine, u dva originalna primerka, svaki na srpskom, francuskom i engleskom jeziku, pri čemu su svi tekstovi jednako verodostojni. U slučaju različitog tumačenja, merodavan je tekst na engleskom jeziku.
 
+<a id="cl2-st33"></a>ZA VLADU
+
+<a id="cl2-st34"></a>REPUBLIKE SRBIJE
+
+<a id="cl2-st35"></a>_________________________
+
+<a id="cl2-st36"></a>ZA VLADU
+
 #### REPUBLIKE KONGO
 
 ###### Član 3 – _________________________

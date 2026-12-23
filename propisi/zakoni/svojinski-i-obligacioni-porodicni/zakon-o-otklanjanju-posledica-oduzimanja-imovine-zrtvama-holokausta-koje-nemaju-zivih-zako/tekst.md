@@ -4,7 +4,7 @@ o otklanjanju posledica oduzimanja imovine žrtvama holokausta koje nemaju živi
 
 "Službeni glasnik RS", broj 13 od 19. februara 2016.
 
-#### OSNOVNE ODREDBE
+### Glava prva: OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet uređivanja
 
@@ -56,7 +56,7 @@ o otklanjanju posledica oduzimanja imovine žrtvama holokausta koje nemaju živi
 
 <a id="cl8-st1"></a>Ne može se zahtevati vraćanje plodova, niti naknada štete po osnovu izgubljene dobiti zbog nemogućnosti korišćenja, odnosno upravljanja podržavljenom imovinom, kao i po osnovu njenog održavanja u vremenu od dana podržavljenja do vraćanja imovine.
 
-#### FINANSIJSKA PODRŠKA REPUBLIKE SRBIJE
+### Glava druga: FINANSIJSKA PODRŠKA REPUBLIKE SRBIJE
 
 ###### Član 9 – Oblik i ukupan iznos finansijske podrške
 
@@ -74,7 +74,7 @@ o otklanjanju posledica oduzimanja imovine žrtvama holokausta koje nemaju živi
 
 <a id="cl10-st4"></a>Izuzetno od stava 3. ovog člana, podnosilac zahteva nije u obavezi da plati troškove za rad i pružanje usluga Republičkog geodetskog zavoda, lokalnih arhiva, Arhiva Srbije i Arhiva Jugoslavije, već oni padaju na teret tih organa.
 
-#### POSTUPAK ZA VRAĆANJE IMOVINE
+### Glava treća: POSTUPAK ZA VRAĆANJE IMOVINE
 
 ###### Član 11 – Stranke u postupku
 
@@ -161,7 +161,7 @@ o otklanjanju posledica oduzimanja imovine žrtvama holokausta koje nemaju živi
 
 <a id="cl21-st5"></a>U slučaju postojanja zakupa na nepokretnosti iz stava 3. ovog člana, zakupac će stupiti u zakupodavni odnos sa naslednikom iz stava 3. ovog člana pod uslovima iz ugovora o zakupu sa jevrejskom opštinom, do isteka roka od tri godine od dana prenosa prava svojine sa jevrejske opštine na naslednika.
 
-#### USMERAVANJE SREDSTAVA OSTVARENIH VRAĆANJEM NEPOKRETNOSTI I PRIMANJEM FINANSIJSKE PODRŠKE REPUBLIKE SRBIJE
+### Glava četvrta: USMERAVANJE SREDSTAVA OSTVARENIH VRAĆANJEM NEPOKRETNOSTI I PRIMANJEM FINANSIJSKE PODRŠKE REPUBLIKE SRBIJE
 
 ###### Član 22 – Upravljanje prihodima
 
@@ -232,7 +232,7 @@ o otklanjanju posledica oduzimanja imovine žrtvama holokausta koje nemaju živi
 
 <a id="cl25-st1"></a>Savez je dužan da vodi stalnu i ažurnu javnosti dostupnu evidenciju bivših vlasnika i vraćene imovine, kao i evidenciju prihoda koji su ostvareni primenom ovog zakona.
 
-#### PRELAZNE I ZAVRŠNE ODREDBE
+### Glava peta: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 26 – Zabrana otuđenja i opterećenja podržavljene imovine
 

@@ -14,8 +14,6 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 
 <a id="cl1-st3"></a>Ovim zakonom osniva se Akcionarski fond i uređuje prenos građanima akcija bez naknade Akcionarskog fonda.*
 
-#### **Službeni glasnik RS, broj 115/2014
-
 ###### Član 2 – Nosioci prava
 
 <a id="cl2-st1"></a>Prava u skladu sa ovim zakonom ostvaruju lica koja ispunjavaju sledeće uslove:
@@ -175,8 +173,6 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 - 7) radi zastupanja Fonda u postupcima pred sudovima, arbitražama, organima uprave i drugim nadležnim organima, daje punomoćje Državnom pravobranilaštvu ili advokatima sa kojima se zaključuje ugovor o pružanju advokatskih usluga;**
 - 8) obavlja i druge poslove od značaja za rad Fonda.**
 
-#### **Službeni glasnik RS, broj 112/2015
-
 ###### Član 10e – Program Fonda*
 
 <a id="cl10e-st1"></a>Programom Fonda uređuje se:*
@@ -234,8 +230,6 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 
 - 1) okončanja postupka prodaje svih akcija tog društva u skladu sa ovim zakonom;*
 - 2) okončanja postupka isplate Fonda u slučaju da je* ministarstvo nadležno za poslove privatizacije** u obavljanju poslova u ime i za račun Fonda koristilo pravo nesaglasnog akcionara.*
-
-#### **Službeni glasnik RS, broj 112/2015
 
 ###### Član 15 – Dividenda
 

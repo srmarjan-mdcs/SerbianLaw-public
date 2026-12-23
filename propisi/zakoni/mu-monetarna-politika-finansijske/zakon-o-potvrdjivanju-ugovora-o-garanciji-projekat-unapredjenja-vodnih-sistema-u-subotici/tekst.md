@@ -314,6 +314,18 @@ o potvrđivanju Ugovora o garanciji (Projekat unapređenja vodnih sistema u Subo
 
 <a id="cl2-st144"></a>POTVRĐUJUĆI NAPRED NAVEDENO, strane su preko svojih uredno ovlašćenih predstavnika potpisale ovaj ugovor u osam (8) primeraka na engleskom jeziku i zaključile ga u Beogradu, Republika Srbija, gore navedenog datuma i godine.
 
+<a id="cl2-st145"></a>REPUBLIKA SRBIJA
+
+<a id="cl2-st146"></a>Potpisao: ______________________________
+
+<a id="cl2-st147"></a>Ime: Dušan Nikezić
+
+<a id="cl2-st148"></a>Funkcija: Državni sekretar u Ministarstvu finansija
+
+<a id="cl2-st149"></a>EVROPSKA BANKA ZA OBNOVU I RAZVOJ
+
+<a id="cl2-st150"></a>Potpisao: ______________________________
+
 #### Ime: Lin O’ Grady
 
 ###### Član 3 – Funkcija: Zamenik direktora

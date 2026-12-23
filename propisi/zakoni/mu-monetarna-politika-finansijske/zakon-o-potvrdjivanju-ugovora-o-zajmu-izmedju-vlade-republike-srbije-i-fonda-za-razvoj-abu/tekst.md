@@ -272,9 +272,21 @@ o potvrđivanju Ugovora o zajmu između Vlade Republike Srbije i Fonda za razvoj
 
 <a id="cl2-st90"></a>Projekat se sastoji od prenosa dodeljenog iznosa kredita za podršku budžetskom deficitu, obezbeđivanju tekuće likvidnosti, refinansiranje dospelih obaveza po osnovu javnog duga Republike Srbije.
 
-#### 3. Lista dobara
+- 3. Lista dobara
 
-##### Ukupno u USD
+<a id="cl2-st91"></a>Stavka
+
+<a id="cl2-st92"></a>Iznos u USD
+
+<a id="cl2-st93"></a>% finansiranja
+
+<a id="cl2-st94"></a>Podrška budžetu
+
+<a id="cl2-st95"></a>1.000.000.000
+
+<a id="cl2-st96"></a>100%
+
+#### Ukupno u USD
 
 ###### Član 3 – 1.000.000.000
 

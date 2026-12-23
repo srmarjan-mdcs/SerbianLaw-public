@@ -1490,6 +1490,18 @@ o potvrđivanju Okvirnog sporazuma o zajmu LD 2009 (2019) između Banke za razvo
 
 <a id="cl2-st675"></a>U POTVRDU TOGA, Strane su učinile da Sporazum bude potpisan od strane propisno ovlašćenih potpisnika u četiri (4) primerka, od kojih je svaki jednako važeći. Jedan (1) primerak zadržava BRSE a tri (3) Zajmoprimac.
 
+<a id="cl2-st676"></a>Beograd, dana 18. novembra 2019. godine
+
+<a id="cl2-st677"></a>Za zajmoprimca
+
+<a id="cl2-st678"></a>Ime: Siniša Mali
+
+<a id="cl2-st679"></a>Titula: Ministar finansija
+
+<a id="cl2-st680"></a>Pariz, dana 20. novembra 2019. godine
+
+<a id="cl2-st681"></a>Za BRSE
+
 #### Ime: Tomaš Boček
 
 ###### Član 3 – Titula: Viceguverner

@@ -204,6 +204,14 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Mađarske o una
 
 <a id="cl2-st66"></a>Potpisano u Paliću, dana 20.6.2023. godine, u dva originalna primerka, svaki na srpskom, mađarskom i engleskom jeziku, pri čemu su svi tekstovi jednako verodostojni. U slučaju bilo kakvih razlika u tumačenju, merodavan je tekst na engleskom jeziku.
 
+<a id="cl2-st67"></a>ZA VLADU
+
+<a id="cl2-st68"></a>REPUBLIKE SRBIJE
+
+<a id="cl2-st69"></a>____________________
+
+<a id="cl2-st70"></a>ZA VLADU
+
 #### MAĐARSKE
 
 ###### Član 3 – ____________________

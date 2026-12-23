@@ -1,4 +1,6 @@
-Na osnovu člana 123. tačka 3. Ustava Republike Srbije („Službeni glasnik RS”, broj 98/06), člana 42. stav. 1. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07 i 65/08), a u vezi sa čl. 5. i 11. Zakona o osnovama uređenja službi bezbednosti Republike Srbije („Službeni glasnik RS”, br. 116/07), članom 2. Zakona o Bezbednosno-informativnoj agenciji („Službeni glasnik RS”, br. 42/02 i 111/09), članom 6. Zakona o Vojnobezbednosnoj agenciji i Vojnoobaveštajnoj agenciji („Službeni glasnik RS”, br. 88/09), članom 10. stav 1. tačka 7. Zakona o policiji („Službeni glasnik RS”, br. 101/05 i 63/09) i članom 2. i članom 53. stav 1. Zakona o Vojsci Srbije („Službeni glasnik RS”, br. 116/07 i 88/09), Vlada donosi
+Na osnovu člana 123. tačka 3. Ustava Republike Srbije („Službeni glasnik RS”, broj 98/06), člana 42. stav. 1. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07 i 65/08), a u vezi sa čl. 5. i 11. Zakona o osnovama uređenja službi bezbednosti Republike Srbije („Službeni glasnik RS”, br. 116/07), članom 2. Zakona o Bezbednosno-informativnoj agenciji („Službeni glasnik RS”, br. 42/02 i 111/09), članom 6. Zakona o Vojnobezbednosnoj agenciji i Vojnoobaveštajnoj agenciji („Službeni glasnik RS”, br. 88/09), članom 10. stav 1. tačka 7. Zakona o policiji („Službeni glasnik RS”, br. 101/05 i 63/09) i članom 2. i članom 53. stav 1. Zakona o Vojsci Srbije („Službeni glasnik RS”, br. 116/07 i 88/09),
+
+Vlada donosi
 
 UREDBU
 

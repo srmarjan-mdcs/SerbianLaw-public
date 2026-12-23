@@ -305,6 +305,32 @@ o zaduživanju Republike Srbije kod UniCredit Bank Srbija a.d. Beograd za potreb
 
 <a id="cl2-st146"></a>13.4 Ovaj ugovor stupa na snagu potpisivanjem od strane ovlašćenih predstavnika Ugovornih strana i nakon objavljivanja u „Službenom glasniku Republike Srbije”.
 
+<a id="cl2-st147"></a>Mesto i datum 30. novembar 2020. godine
+
+<a id="cl2-st148"></a>Mesto i datum 26. novembar 2020. godine
+
+<a id="cl2-st149"></a>ZA KLIJENTA
+
+<a id="cl2-st150"></a>ZA BANKU
+
+<a id="cl2-st151"></a>REPUBLIKA SRBIJA – Ministarstvo finansija
+
+<a id="cl2-st152"></a>UNICREDIT BANK SRBIJA A.D. BEOGRAD
+
+<a id="cl2-st153"></a>__________________________
+
+<a id="cl2-st154"></a>___________________________
+
+<a id="cl2-st155"></a>Siniša Mali
+
+<a id="cl2-st156"></a>Feza Tan
+
+<a id="cl2-st157"></a>Ministar finansija u Vladi Republike Srbije
+
+<a id="cl2-st158"></a>Predsednica Izvršnog odbora Banke
+
+<a id="cl2-st159"></a>___________________________
+
 #### Nikola Vuletić
 
 ###### Član 3 – Član Izvršnog odbora Banke

@@ -47,8 +47,6 @@ o podsticajima u poljoprivredi i ruralnom razvoju
 
 <a id="cl3-st4"></a>Ministar nadležan za poslove poljoprivrede (u daljem tekstu: ministar) propisuje područja iz stava 3. ovog člana za period od tri godine.
 
-#### **Službeni glasnik RS, broj 35/2023
-
 ###### Član 4 – Obim, namena i raspodela po vrsti podsticaja
 
 <a id="cl4-st1"></a>Vlada propisuje za svaku budžetsku godinu obim sredstava, vrste i maksimalne iznose po vrsti podsticaja, u skladu sa ovim zakonom i zakonom kojim se uređuje budžet Republike Srbije, u roku od 30 dana od dana stupanja na snagu zakona kojim se uređuje budžet Republike Srbije.
@@ -151,8 +149,6 @@ o podsticajima u poljoprivredi i ruralnom razvoju
 
 <a id="cl7v-st6"></a>Broj poljoprivrednog gazdinstva korisnika podsticaja iz Registra, kao i ostvareni iznos podsticaja po vrsti podsticaja, objavljuje se na zvaničnoj internet stranici ministarstva, odnosno Uprave.
 
-#### **Službeni glasnik RS, broj 92/2023
-
 ###### Član 7g – Primena drugih zakona
 
 <a id="cl7g-st1"></a>Na postupak za ostvarivanje prava na podsticaje primenjuju se odredbe zakona kojim se uređuje upravni postupak, ako ovim zakonom nije drukčije određeno.
@@ -193,8 +189,6 @@ o podsticajima u poljoprivredi i ruralnom razvoju
 <a id="cl10-st5"></a>Korisnik podsticaja dužan je da vrati novčana sredstva i plati zateznu kamatu počev od dana isplate podsticaja srazmerno vrednosti predmeta podsticaja na koju se odnosi nepridržavanje obaveze iz stava 1. tač. 2)–4) ovog člana.
 
 <a id="cl10-st6"></a>Korisnik koji je ostvario pravo na podsticaje za biljnu proizvodnju za poljoprivredno zemljište koje je obrađivalo drugo lice u svoje ime i za svoj račun dužan je da vrati novčana sredstva i plati zateznu kamatu počev od dana isplate podsticaja, za ukupan iznos koji je ostvario po osnovu prava na podsticaje za biljnu proizvodnju za tu kalendarsku godinu.
-
-#### ***Službeni glasnik RS, broj 92/2023
 
 ###### Član 11 – Registar podsticaja u poljoprivredi i ruralnom razvoju
 
@@ -314,8 +308,6 @@ o podsticajima u poljoprivredi i ruralnom razvoju
 
 <a id="cl18-st6"></a>Ministar bliže propisuje način ostvarivanja prava na osnovne podsticaje, kao i obrasce zahteva za ostvarivanje tih podsticaja.
 
-##### ***Službeni glasnik RS, broj 92/2023
-
 ###### Član 19 – Proizvodno vezani podsticaji
 
 <a id="cl19-st1"></a>Proizvodno vezani podsticaji ostvaruju se po površini biljne proizvodnje uz minimalno ostvareni prinos po hektaru za određenu vrstu biljne proizvodnje i određene kulture poljoprivrednih proizvoda.
@@ -352,8 +344,6 @@ o podsticajima u poljoprivredi i ruralnom razvoju
 
 <a id="cl20-st3"></a>Ministar bliže propisuje uslove i način ostvarivanja prava na podsticaje u stočarstvu, kao i obrasce zahteva za ostvarivanje tih podsticaja.
 
-##### ****Službeni glasnik RS, broj 92/2023
-
 ###### Član 21 – Kvalitetne priplodne mlečne krave
 
 <a id="cl21-st1"></a>Podsticaji za kvalitetne priplodne mlečne krave utvrđuju se u minimalnom iznosu od 20.000 dinara po grlu.
@@ -367,8 +357,6 @@ o podsticajima u poljoprivredi i ruralnom razvoju
 <a id="cl21a-st2"></a>Pravo na podsticaje iz stava 1. ovog člana ostvaruje se jednom u toku godine za isto grlo.
 
 <a id="cl21a-st3"></a>Ako je ostvareno pravo na podsticaje iz stava 1. ovog člana ne može se ostvariti i pravo na podsticaje za kvalitetne priplodne mlečne krave za ista grla.
-
-##### **Službeni glasnik RS, broj 35/2023
 
 ###### Član 21b – Krave za uzgoj teladi za tov
 

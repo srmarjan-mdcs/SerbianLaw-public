@@ -74,8 +74,6 @@ o načinu obračunavanja i plaćanja akcize, vrsti, sadržini i načinu vođenja
 
 <a id="cl5-st7"></a>Obračunata akciza iz stava 1. ovog člana plaća se u rokovima iz člana 23. stav 3. Zakona.
 
-##### *6Službeni glasnik RS, broj 59/2025
-
 ###### Član 5a – 2a Obračunavanje minimalne akcize na cigarete, duvan za pušenje i ostale duvanske prerađevine, osim nesagorevajućeg duvana
 
 <a id="cl5a-st1"></a>Ako je ukupna akciza na cigarete, duvan za pušenje i ostale duvanske prerađevine, osim nesagorevajućeg duvana (u daljem tekstu: duvanske prerađevine), koja je obračunata na način propisan u članu 4. st. 2. do 4. i članu 5. st. 2. do 4. ovog pravilnika manja od iznosa minimalne akcize koji objavljuje Vlada Republike Srbije, saglasno propisu kojim se uređuje način i postupakutvrđivanja iznosa prosečne ponderisane maloprodajne cene cigareta, duvana za pušenje i ostalih duvanskih prerađevina , obračunava se minimalna akciza.

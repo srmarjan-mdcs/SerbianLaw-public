@@ -808,6 +808,20 @@ o potvrđivanju Okvirnog sporazuma o zajmu LD 1768 (2012) između Banke za razvo
 
 <a id="cl2-st382"></a>DODATAK 3 IZVEŠTAJI O PRAĆENJU (OBRASCI):
 
+<a id="cl2-st383"></a>– Narativni izveštaj o praćenju
+
+<a id="cl2-st384"></a>– Tabela 1: Troškovi/izvori finansiranja
+
+<a id="cl2-st385"></a>– Tabela 2: Godišnji plan nabavke
+
+<a id="cl2-st386"></a>– Tabela 3: Lista dodeljenih ugovora
+
+<a id="cl2-st387"></a>– Tabela 4: Korišćenje zajma
+
+<a id="cl2-st388"></a>– Tabela 5: Finansijski izvori
+
+<a id="cl2-st389"></a>– Tabela 6: Pregled primljenih sredstava
+
 #### DODATAK 4 TEHNIČKI POKAZATELJI PROJEKTA
 
 ###### Član 3

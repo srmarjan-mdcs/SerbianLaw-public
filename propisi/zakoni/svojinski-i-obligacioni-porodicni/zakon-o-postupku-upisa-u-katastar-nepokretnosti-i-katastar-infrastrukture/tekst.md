@@ -94,8 +94,6 @@ o postupku upisa u katastar nepokretnosti i katastar infrastrukture
 
 <a id="cl5-st14"></a>Kada za objekat nije izdata građevinska ili upotrebna dozvola, kada je objekat izgrađen prekoračenjem ovlašćenja iz građevinske dozvole ili je objekat privremenog karaktera, istovremeno se upisuje i odgovarajuća zabeležba.
 
-##### **Službeni glasnik RS, broj 92/2023
-
 ###### Član 5a – Utvrđivanje jedinstvenog matičnog broja nepokretnosti
 
 <a id="cl5a-st1"></a>Za svaku nepokretnost pojedinačno određuje se i upisuje jedinstveni matični broj nepokretnosti (u daljem tekstu: JMBN).
@@ -851,8 +849,6 @@ o postupku upisa u katastar nepokretnosti i katastar infrastrukture
 <a id="cl57-st4"></a>Po odredbama ovog zakona vršiće se upis na osnovu odluka sudova i drugih nadležnih organa i vršilaca javnih ovlašćenja donetih posle stupanja na snagu ovog zakona, kao i na osnovu isprava sastavljenih, odnosno potvrđenih od strane javnih beležnika, odnosno sudova koji su te isprave sastavili, odnosno potvrdili umesto javnih beležnika, od dana stupanja na snagu Zakona o javnom beležništvu („Službeni glasnik RS”, broj 31/11).
 
 <a id="cl57-st5"></a>Izuzetno od stava 1. ovog člana, odredbe člana 15. stav 1. tačka 19) i člana 35. stav 3. ovog zakona, primenjivaće se i na postupke započete pre stupanja na snagu ovog zakona.
-
-#### **Službeni glasnik RS, broj 15/2020
 
 ###### Član 58 – Brisanje držaoca i državine
 

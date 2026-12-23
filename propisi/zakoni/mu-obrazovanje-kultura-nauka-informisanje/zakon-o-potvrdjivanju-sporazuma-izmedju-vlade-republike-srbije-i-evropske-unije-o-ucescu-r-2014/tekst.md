@@ -314,3 +314,7 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Evropske unije o uče
 ###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u ,,Službenom glasniku Republike Srbije – Međunarodni ugovori”.
+
+## Potpis i prilozi (posle člana 3)
+
+MINISTARSTVO SPOLJNIH POSLOVA
