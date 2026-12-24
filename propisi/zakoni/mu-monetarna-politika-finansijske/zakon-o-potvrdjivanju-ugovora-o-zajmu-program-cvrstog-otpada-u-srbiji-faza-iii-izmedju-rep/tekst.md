@@ -778,6 +778,8 @@ o potvrđivanju Ugovora o zajmu Program čvrstog otpada u Srbiji, faza III izme�
 
 <a id="cl2-st368"></a>Ukupno:
 
-###### Član 3 – 75.000.000
+<a id="cl2-st369"></a>75.000.000
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

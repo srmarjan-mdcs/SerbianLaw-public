@@ -1102,9 +1102,11 @@ o završnom računu budžeta Republike Srbije za 2012. godinu
 
 <a id="cl2-st539"></a>Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
 
-#### 43.966.964
+<a id="cl2-st540"></a>43.966.964
 
-###### Član 3 – 19.861.090.979
+<a id="cl2-st541"></a>19.861.090.979
+
+###### Član 3
 
 <a id="cl3-st1"></a>Sredstva za finansiranje budžetskog deficita (181.239.560.789 dinara), nabavku finansijske imovine u cilju sprovođenja javnih politika (15.197.559.554 dinara) i izdatke za nabavku finansijske imovine i otplatu glavnice po osnovu dugova domaćim i stranim kreditorima (339.304.069.978 dinara) za direktne i indirektne obaveze Republike Srbije ostvarena u ukupnom iznosu od 535.741.190.321 dinar i obezbeđena su iz kredita domaćih i stranih finansijskih komercijalnih i multilateralnih institucija i inostranih vlada, kroz emitovanje državnih hartija od vrednosti (zapisi i obveznice emitovane na domaćem tržištu u domaćoj i stranoj valuti), iz primanja ostvarenih od emisije evroobveznica (državnih hartija od vrednosti emitovanih na inostranom tržištu u domaćoj i stranoj valuti) u ukupnom iznosu od 497.209.373.887 dinara i iz neraspoređenog viška prihoda budžeta iz ranijih godina, neutrošenih sredstva od donacija iz prethodnih godina, primanja od otplate kredita i neutrošenih sredstava od privatizacije iz prethodnih godina u ukupnom iznosu od 38.531.816.434 dinara.
 

@@ -135,8 +135,10 @@ Boris Tadić, s.r.
 
 <a id="cl2-st37"></a>Mihajlo JEŽELJ, s.r.
 
-#### ministar odbrane
+<a id="cl2-st38"></a>ministar odbrane
 
-###### Član 3 – ministar odbrane
+<a id="cl2-st39"></a>ministar odbrane
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

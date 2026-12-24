@@ -284,7 +284,7 @@ o izgledu i upotrebi grba, zastave i himne Republike Srbije
 
 <a id="cl34-st32"></a>Bože spasi, Bože brani
 
-#### moli ti se srpski rod!”
+<a id="cl34-st33"></a>moli ti se srpski rod!”
 
 ###### Član 35 – Kad se izvodi himna Republike Srbije
 

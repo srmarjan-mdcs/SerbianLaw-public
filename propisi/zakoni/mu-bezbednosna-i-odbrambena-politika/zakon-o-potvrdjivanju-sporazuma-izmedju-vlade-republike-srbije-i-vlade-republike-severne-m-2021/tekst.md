@@ -205,8 +205,10 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Sever
 
 <a id="cl2-st53"></a>VLADU
 
-#### REPUBLIKE SEVERNE MAKEDONIJE
+<a id="cl2-st54"></a>REPUBLIKE SEVERNE MAKEDONIJE
 
-###### Član 3 – ___________________________
+<a id="cl2-st55"></a>___________________________
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

@@ -904,9 +904,11 @@ o završnom računu budžeta Republike Srbije za 2025. godinu
 
 <a id="cl2-st440"></a>Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
 
-#### 21.600.000.000
+<a id="cl2-st441"></a>21.600.000.000
 
-###### Član 3 – -90.348.709.404
+<a id="cl2-st442"></a>-90.348.709.404
+
+###### Član 3
 
 <a id="cl3-st1"></a>Sredstva za finansiranje budžetskog deficita (216.466.243.705 dinara), izdataka za otplatu glavnice u cilju sprovođenja javnih politika (23.258.526.066 dinara), nabavku finansijske imovine u cilju sprovođenja javnih politika (29.289.060.927 dinara) i izdataka za nabavku finansijske imovine i otplatu glavnice po osnovu dugova domaćim i stranim kreditorima (406.450.390.994 dinara) za direktne i indirektne obaveze Republike Srbije, u ukupnom iznosu od 675.464.221.692 dinara, obezbeđena su iz zajmova domaćih i međunarodnih komercijalnih i multilateralnih finansijskih institucija i inostranih vlada, kroz emitovanje državnih hartija od vrednosti i primanja od prodaje finansijske imovine, u ukupnom iznosu od 585.115.512.288 dinara, pa je ostvarena negativna promena stanja na računu (smanjenje gotovinskih sredstava) u iznosu od 90.348.709.404 dinara.
 

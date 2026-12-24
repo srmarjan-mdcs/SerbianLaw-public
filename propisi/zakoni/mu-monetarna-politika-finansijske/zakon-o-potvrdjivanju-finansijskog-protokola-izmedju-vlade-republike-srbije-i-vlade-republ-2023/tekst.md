@@ -220,8 +220,10 @@ o potvrđivanju Finansijskog protokola između Vlade Republike Srbije i Vlade Re
 
 <a id="cl2-st97"></a>Ministar za spoljnu trgovinu i
 
-#### ekonomsku promociju Francuske
+<a id="cl2-st98"></a>ekonomsku promociju Francuske
 
-###### Član 3 – __________________________
+<a id="cl2-st99"></a>__________________________
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

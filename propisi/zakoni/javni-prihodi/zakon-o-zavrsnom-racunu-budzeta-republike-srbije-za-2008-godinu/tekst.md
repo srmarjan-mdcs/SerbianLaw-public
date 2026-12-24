@@ -656,9 +656,11 @@ o završnom računu budžeta Republike Srbije za 2008. godinu
 
 <a id="cl2-st319"></a>613
 
-#### 3.337.359.000
+<a id="cl2-st320"></a>3.337.359.000
 
-###### Član 3 – 2.799.830.969
+<a id="cl2-st321"></a>2.799.830.969
+
+###### Član 3
 
 <a id="cl3-st1"></a>Sredstva za finansiranje rezultata koji je utvrđen u članu 2. ovog zakona i sadrži budžetski deficit (20.195.632.323), izdatke za nabavku finansijske imovine (20.312.838.460) i izdatke po osnovu otplate glavnice duga (43.912.124.071 dinara), iznose 84.420.594.854 dinara i obezbeđena su se iz:
 

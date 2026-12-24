@@ -1002,8 +1002,12 @@ o potvrđivanju Ugovora o zajmu (Projekat izgradnje BIO4 Kampusa u Beogradu), iz
 
 <a id="cl2-st481"></a>01/08/2044.
 
-#### 8.125.000 – Ukupno
+<a id="cl2-st482"></a>8.125.000
 
-###### Član 3 – 243.750.000
+<a id="cl2-st483"></a>Ukupno
+
+<a id="cl2-st484"></a>243.750.000
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

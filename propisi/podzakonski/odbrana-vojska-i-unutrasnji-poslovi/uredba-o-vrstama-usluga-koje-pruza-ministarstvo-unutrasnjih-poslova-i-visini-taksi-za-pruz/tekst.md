@@ -1484,9 +1484,11 @@ o vrstama usluga koje pruža Ministarstvo unutrašnjih poslova i visini taksi za
 
 <a id="cl15-st172"></a>Svaki dodatni start
 
-#### 6.278,00
+<a id="cl15-st173"></a>6.278,00
 
-###### Član 16 – din./po motoru
+<a id="cl15-st174"></a>din./po motoru
+
+###### Član 16
 
 <a id="cl16-st1"></a>Ronilačko izviđanje i pretraživanje terena i objekata, pronalaženje i vađenje potonulih predmeta.
 

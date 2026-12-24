@@ -4245,7 +4245,7 @@ Boris Tadić, s.r.
 
 <a id="cl2-st1869"></a>Proizvodnja aluminijuma pomoću Soderbergovog procesa.
 
-#### 12
+<a id="cl2-st1870"></a>12
 
 ###### Član 3 – Postrojenja za zaštitu drveta, osim za Strane za koje ova kategorija ne čini značajan doprinos ukupnim emisijama PAH (kako je definisano u Aneksu III)
 

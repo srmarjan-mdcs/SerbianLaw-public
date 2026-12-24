@@ -964,8 +964,12 @@ o potvrđivanju Ugovora o zajmu (Projekat jačanja infrastrukture za navodnjavan
 
 <a id="cl2-st462"></a>01/08/2044.
 
-#### 9.375.000 – Ukupno
+<a id="cl2-st463"></a>9.375.000
 
-###### Član 3 – 281.250.000
+<a id="cl2-st464"></a>Ukupno
+
+<a id="cl2-st465"></a>281.250.000
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

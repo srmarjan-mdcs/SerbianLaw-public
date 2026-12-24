@@ -958,9 +958,11 @@ o završnom računu budžeta Republike Srbije za 2021. godinu
 
 <a id="cl2-st467"></a>2.400.000.000
 
-#### 76.086.899.874
+<a id="cl2-st468"></a>76.086.899.874
 
-###### Član 3 – negativna - smanjenje gotovinskih sredstava)
+<a id="cl2-st469"></a>negativna - smanjenje gotovinskih sredstava)
+
+###### Član 3
 
 <a id="cl3-st1"></a>Sredstva za finansiranje budžetskog deficita (227.049.014.135 dinara), izdaci za otplatu glavnice u cilju sprovođenja javnih politika (7.653.030.433 dinara), nabavku finansijske imovine u cilju sprovođenja javnih politika (49.187.698.138 dinara) i izdatke za nabavku finansijske imovine i otplatu glavnice po osnovu dugova domaćim i stranim kreditorima (312.846.565.850 dinara) za direktne i indirektne obaveze Republike Srbije, u ukupnom iznosu od 596.736.308.556 dinara, obezbeđena su iz zajmova domaćih i međunarodnih komercijalnih i multilateralnih finansijskih institucija i inostranih vlada, kroz emitovanje državnih hartija od vrednosti (zapisi i obveznice emitovane na domaćem finansijskom tržištu u domaćoj i stranoj valuti) i primanja od prodaje finansijske imovine, u ukupnom iznosu od 672.823.208.430 dinara, pa je ostvarena pozitivna promena stanja na računu (povećanje gotovinskih sredstava) u iznosu od 76.086.899.874 dinara.
 

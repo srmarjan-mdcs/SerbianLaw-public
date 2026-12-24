@@ -278,9 +278,11 @@ o platama i drugim primanjima zaposlenih u Ministarstvu finansija – Poreska up
 
 <a id="cl5-st120"></a>1,79
 
-#### 1,88
+<a id="cl5-st121"></a>1,88
 
-###### Član 6 – 1,97
+<a id="cl5-st122"></a>1,97
+
+###### Član 6
 
 <a id="cl6-st1"></a>Osnovni koeficijenti za položaje utvrđeni su zakonom koji uređuje plate državnih službenika i nameštenika.
 

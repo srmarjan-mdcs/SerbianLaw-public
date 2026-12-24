@@ -150,9 +150,11 @@ o tržišnom dodatku
 
 <a id="cl2-st68"></a>20.
 
-#### Obezbeđenje vazduhoplova i objekata (IV grupa)
+<a id="cl2-st69"></a>Obezbeđenje vazduhoplova i objekata (IV grupa)
 
-###### Član 3 – 1,06
+<a id="cl2-st70"></a>1,06
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ova uredba stupa na snagu osmog dana od dana objavljivanja u ,,Službenom glasniku Republike Srbije”, a primenjuje se od obračuna plate za februar 2026. godine.
 

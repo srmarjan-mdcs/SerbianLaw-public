@@ -946,9 +946,11 @@ o završnom računu budžeta Republike Srbije za 2024. godinu
 
 <a id="cl2-st461"></a>36.550.884.000
 
-#### 70.368.196.322
+<a id="cl2-st462"></a>70.368.196.322
 
-###### Član 3 – negativna – smanjenje gotovinskih sredstava)
+<a id="cl2-st463"></a>negativna – smanjenje gotovinskih sredstava)
+
+###### Član 3
 
 <a id="cl3-st1"></a>Sredstva za finansiranje budžetskog deficita (158.554.892.922 dinara), izdataka za otplatu glavnice u cilju sprovođenja javnih politika (27.933.131.455 dinara), nabavku finansijske imovine u cilju sprovođenja javnih politika (24.001.816.938 dinara) i izdataka za nabavku finansijske imovine i otplatu glavnice po osnovu dugova domaćim i stranim kreditorima (345.074.738.620 dinara) za direktne i indirektne obaveze Republike Srbije, u ukupnom iznosu od 555.564.579.935 dinara, obezbeđena su iz zajmova domaćih i međunarodnih komercijalnih i multilateralnih finansijskih institucija i inostranih vlada, kroz emitovanje državnih hartija od vrednosti i primanja od prodaje finansijske imovine, u ukupnom iznosu od 625.932.776.257 dinara, pa je ostvarena pozitivna promena stanja na računu (povećanje gotovinskih sredstava) u iznosu od 70.368.196.322 dinara.
 

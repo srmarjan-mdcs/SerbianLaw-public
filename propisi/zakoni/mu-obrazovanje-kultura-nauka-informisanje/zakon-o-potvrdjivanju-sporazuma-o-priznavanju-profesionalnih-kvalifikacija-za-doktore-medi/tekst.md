@@ -2029,9 +2029,11 @@ o potvrđivanju Sporazuma o priznavanju profesionalnih kvalifikacija za doktore 
 
 <a id="cl24-st362"></a>Referentna
 
-#### akademska
+<a id="cl24-st363"></a>akademska
 
-###### Član 3 – godina
+<a id="cl24-st364"></a>godina
+
+###### Član 3
 
 <a id="cl3-st1"></a>Prilikom potpisivanja Sporazuma o priznavanju profesionalnih kvalifikacija za doktore medicine, doktore stomatologije, i arhitekte u kontekstu Centralno Evropskog Sporazuma o slobodnoj trgovini, Republika Srbija je podnela depozitaru Izjavu, koja u originalu na engleskom jeziku i prevodu na srpski jezik glasi:
 

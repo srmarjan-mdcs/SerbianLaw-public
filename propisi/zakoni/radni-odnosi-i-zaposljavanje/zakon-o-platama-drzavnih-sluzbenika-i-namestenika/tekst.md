@@ -284,7 +284,7 @@ o platama državnih službenika i nameštenika
 
 <a id="cl13-st103"></a>1,88
 
-##### 1,97
+<a id="cl13-st104"></a>1,97
 
 ###### Član 14 – Rešenje o koeficijentu
 
@@ -533,7 +533,7 @@ o platama državnih službenika i nameštenika
 
 <a id="cl43-st13"></a>VI platna grupa
 
-##### 1,20
+<a id="cl43-st14"></a>1,20
 
 ###### Član 44 – Koeficijent rukovodioca unutrašnje jedinice
 

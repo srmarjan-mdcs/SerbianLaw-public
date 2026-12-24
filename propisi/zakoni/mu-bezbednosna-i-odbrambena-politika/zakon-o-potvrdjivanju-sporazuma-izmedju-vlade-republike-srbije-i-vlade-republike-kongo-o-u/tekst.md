@@ -116,8 +116,10 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Kongo
 
 <a id="cl2-st36"></a>ZA VLADU
 
-#### REPUBLIKE KONGO
+<a id="cl2-st37"></a>REPUBLIKE KONGO
 
-###### Član 3 – _________________________
+<a id="cl2-st38"></a>_________________________
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

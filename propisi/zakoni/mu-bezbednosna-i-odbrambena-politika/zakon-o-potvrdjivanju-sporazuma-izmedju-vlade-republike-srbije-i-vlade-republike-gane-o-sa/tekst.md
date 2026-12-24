@@ -173,8 +173,10 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Gane 
 
 <a id="cl2-st66"></a>REPUBLIKE GANE
 
-#### ___________________________
+<a id="cl2-st67"></a>___________________________
 
-###### Član 3 – ___________________________
+<a id="cl2-st68"></a>___________________________
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

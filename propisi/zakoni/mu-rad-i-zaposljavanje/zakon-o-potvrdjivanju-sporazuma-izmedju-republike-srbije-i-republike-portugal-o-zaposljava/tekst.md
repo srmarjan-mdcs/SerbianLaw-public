@@ -119,7 +119,7 @@ o potvrđivanju Sporazuma između Republike Srbije i Republike Portugal o zapoš
 
 <a id="cl2-st29"></a>Ana Martinjo
 
-#### generalni sekretar
+<a id="cl2-st30"></a>generalni sekretar
 
 ###### Član 3 – Ministarstva spoljnih poslova
 

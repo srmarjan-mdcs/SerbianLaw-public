@@ -1010,9 +1010,11 @@ o završnom računu budžeta Republike Srbije za 2018. godinu
 
 <a id="cl2-st492"></a>negativna - smanjenje gotovinskih sredstava)
 
-#### 763.471.000
+<a id="cl2-st493"></a>763.471.000
 
-###### Član 3 – -5.053.938.189
+<a id="cl2-st494"></a>-5.053.938.189
+
+###### Član 3
 
 <a id="cl3-st1"></a>Sredstva za finansiranje nabavke finansijske imovine i otplatu glavnice po osnovu dugova domaćim i stranim zajmodavcima za direktne i indirektne obaveze Republike Srbije u ukupnom iznosu od 488.949.308.926 dinara, obezbeđena su iz ostvarenog suficita, zajmova domaćih i međunarodnih komercijalnih i multilateralnih finansijskih institucija i inostranih vlada u iznosu od 110.666.074.612 dinara, emitovanja državnih hartija od vrednosti (državnih zapisa i obveznica na domaćem finansijskom tržištu u domaćoj i stranoj valuti) u iznosu od 293.040.598.615 dinara i primanja od prodaje domaće finansijske imovine u iznosu od 20.807.160.101 dinar.
 

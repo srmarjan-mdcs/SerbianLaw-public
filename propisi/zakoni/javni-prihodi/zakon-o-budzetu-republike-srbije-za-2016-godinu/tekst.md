@@ -592,9 +592,11 @@ o budžetu Republike Srbije za 2016. godinu
 
 <a id="cl1-st285"></a>4.945.500.000
 
-#### Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
+<a id="cl1-st286"></a>Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
 
-###### Član 2 – 1.179.775.000
+<a id="cl1-st287"></a>1.179.775.000
+
+###### Član 2
 
 <a id="cl2-st1"></a>Potrebna sredstva za finansiranje budžetskog deficita, nabavku finansijske imovine i otplatu glavnice po osnovu dugova domaćim i stranim zajmodavcima za direktne i indirektne obaveze Republike Srbije iz člana 1. ovog zakona u ukupnom iznosu od 662.250.047.000 dinara, planirano je da se obezbede iz zajmova domaćih i međunarodnih komercijalnih i multilateralnih finansijskih institucija i inostranih vlada u iznosu od najviše 90.129.822.000 dinara, kroz emitovanje državnih hartija od vrednosti (državnih zapisa i obveznica na domaćem finansijskom tržištu u domaćoj i stranoj valuti) u iznosu od najviše 450.000.000.000 dinara i iz primanja ostvarenih od emisije evroobveznica (državnih hartija od vrednosti emitovanih na međunarodnom finansijskom tržištu u domaćoj i stranoj valuti) u iznosu od najviše 122.500.000.000 dinara.
 
@@ -6870,9 +6872,11 @@ o budžetu Republike Srbije za 2016. godinu
 
 <a id="cl3-st3120"></a>UKUPNO STANJE DUGA
 
-#### 24.328.169.856
+<a id="cl3-st3121"></a>24.328.169.856
 
-###### Član 4 – 2.937.884.388.722
+<a id="cl3-st3122"></a>2.937.884.388.722
+
+###### Član 4
 
 <a id="cl4-st1"></a>U okviru prve komponente Instrumenta za pretpristupnu pomoć Evropske unije – podrška tranziciji i izgradnja institucija za 2008, 2009, 2010, 2011, 2012, 2013. i 2014. godinu – centralizovano upravljanje i deo Nacionalnog akcionog programa IPA 2014 – direktno upravljanje od strane Delegacije EU i indirektno od strane međunarodnih organizacija, Republika Srbija očekuje u 2016. godini bespovratna sredstva razvojne pomoći u iznosu od 29.717.478 evra, odnosno 3.640.391.000 dinara, uz obavezu obezbeđivanja budžetskih sredstava za finansiranje učešća Republike Srbije u sprovođenju finansijske pomoći Evropske unije u iznosu od 8.130.163 evra, odnosno 995.945.000 dinara.
 
@@ -8432,9 +8436,11 @@ o budžetu Republike Srbije za 2016. godinu
 
 <a id="cl5-st446"></a>16.599.929.000
 
-#### 20.812.975.000
+<a id="cl5-st447"></a>20.812.975.000
 
-###### Član 6 – 20.731.322.000
+<a id="cl5-st448"></a>20.731.322.000
+
+###### Član 6
 
 <a id="cl6-st1"></a>U okviru Razdela 20 – Ministarstvo privrede, Program 1510 – Privlačenje investicija, Funkcija 410 – Opšti ekonomski i komercijalni poslovi i poslovi po pitanju rada, Programska aktivnost/Projekat 0003 – Ulaganja od posebnog značaja, planirana su sredstva za izmirenje obaveza po ugovorima radi podsticanja investicija u privredi, i to:
 
@@ -9520,7 +9526,9 @@ o budžetu Republike Srbije za 2016. godinu
 
 <a id="cl31-st441"></a>UKUPNO:
 
-###### Član 32 – 33.307.366.000
+<a id="cl31-st442"></a>33.307.366.000
+
+###### Član 32
 
 <a id="cl32-st1"></a>Naloge za izvršavanje izdataka na teritoriji Autonomne pokrajine Kosovo i Metohija, koji se finansiraju iz budžeta Republike Srbije zajednički izdaju ministar u čijem su razdelu obezbeđena sredstva za te izdatke i direktor Kancelarije za Kosovo i Metohiju.
 

@@ -948,9 +948,11 @@ o završnom računu budžeta Republike Srbije za 2022. godinu
 
 <a id="cl2-st462"></a>negativna – smanjenje gotovinskih sredstava)
 
-#### -61.284.874.000
+<a id="cl2-st463"></a>-61.284.874.000
 
-###### Član 3 – 95.429.131.941
+<a id="cl2-st464"></a>95.429.131.941
+
+###### Član 3
 
 <a id="cl3-st1"></a>Sredstva za finansiranje budžetskog deficita (13.588.229.341 dinar), izdaci za otplatu glavnice u cilju sprovođenja javnih politika (17.744.736.953 dinara), nabavku finansijske imovine u cilju sprovođenja javnih politika (202.178.134.899 dinara) i izdatke za nabavku finansijske imovine i otplatu glavnice po osnovu dugova domaćim i stranim kreditorima (325.479.157.807 dinara) za direktne i indirektne obaveze Republike Srbije, u ukupnom iznosu od 558.990.259.000 dinara, obezbeđena su iz zajmova domaćih i međunarodnih komercijalnih i multilateralnih finansijskih institucija i inostranih vlada, kroz emitovanje državnih hartija od vrednosti (zapisi i obveznice emitovane na domaćem finansijskom tržištu u domaćoj i stranoj valuti) i primanja od prodaje finansijske imovine, u ukupnom iznosu od 654.419.390.941 dinar, pa je ostvarena pozitivna promena stanja na računu (povećanje gotovinskih sredstava) u iznosu od 95.429.131.941 dinar.
 

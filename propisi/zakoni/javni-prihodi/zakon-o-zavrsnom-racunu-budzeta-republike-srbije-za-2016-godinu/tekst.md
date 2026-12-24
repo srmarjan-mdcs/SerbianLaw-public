@@ -1116,9 +1116,11 @@ o završnom računu budžeta Republike Srbije za 2016. godinu
 
 <a id="cl2-st545"></a>negativna - smanjenje gotovinskih sredstava)
 
-#### 1.179.775.000
+<a id="cl2-st546"></a>1.179.775.000
 
-###### Član 3 – -41.485.643.852
+<a id="cl2-st547"></a>-41.485.643.852
+
+###### Član 3
 
 <a id="cl3-st1"></a>Sredstva za finansiranje nabavke finansijske imovine i otplatu glavnice po osnovu dugova domaćim i stranim zajmodavcima za direktne i indirektne obaveze Republike Srbije u ukupnom iznosu od 540.190.090.452 dinara, obezbeđena su iz ostvarenog suficita, zajmova domaćih i međunarodnih komercijalnih i multilateralnih finansijskih institucija i inostranih vlada u iznosu od 29.303.837.017 dinara, emitovanja državnih hartija od vrednosti (državnih zapisa i obveznica na domaćem finansijskom tržištu u domaćoj i stranoj valuti) u iznosu od 415.942.392.883 dinara i primanja od prodaje domaće finansijske imovine u iznosu od 5.806.871.184 dinara.
 

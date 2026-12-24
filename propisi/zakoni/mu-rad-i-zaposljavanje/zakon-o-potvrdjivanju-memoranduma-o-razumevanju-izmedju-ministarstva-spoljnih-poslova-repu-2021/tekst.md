@@ -93,8 +93,10 @@ o potvrđivanju Memoranduma o razumevanju između Ministarstva spoljnih poslova 
 
 <a id="cl2-st20"></a>POSLOVA I MEĐUNARODNE
 
-#### SARADNJE REPUBLIKE ITALIJE
+<a id="cl2-st21"></a>SARADNJE REPUBLIKE ITALIJE
 
-###### Član 3 – __________________________
+<a id="cl2-st22"></a>__________________________
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

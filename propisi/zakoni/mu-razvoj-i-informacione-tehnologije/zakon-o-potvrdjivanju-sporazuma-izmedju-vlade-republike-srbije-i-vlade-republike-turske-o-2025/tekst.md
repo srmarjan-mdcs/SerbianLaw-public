@@ -148,7 +148,7 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Tursk
 
 <a id="cl2-st52"></a>Za Vladu Republike Turske
 
-#### _________________________
+<a id="cl2-st53"></a>_________________________
 
 ###### Član 3 – Mustafa Varank, Ministar industrije i tehnologije
 

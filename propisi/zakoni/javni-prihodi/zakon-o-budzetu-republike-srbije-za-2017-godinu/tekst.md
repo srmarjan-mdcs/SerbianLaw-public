@@ -610,9 +610,11 @@ o budžetu Republike Srbije za 2017. godinu
 
 <a id="cl1-st295"></a>(pozitivna – povećanje gotovinskih sredstava
 
-#### negativna – smanjenje gotovinskih sredstava)
+<a id="cl1-st296"></a>negativna – smanjenje gotovinskih sredstava)
 
-###### Član 2 – 198.242.000
+<a id="cl1-st297"></a>198.242.000
+
+###### Član 2
 
 <a id="cl2-st1"></a>Potrebna sredstva za finansiranje budžetskog deficita, nabavku finansijske imovine i otplatu glavnice po osnovu dugova domaćim i stranim zajmodavcima za direktne i indirektne obaveze Republike Srbije iz člana 1. ovog zakona u ukupnom iznosu od 858.870.388.000 dinara, planirano je da se obezbede iz zajmova domaćih i međunarodnih komercijalnih i multilateralnih finansijskih institucija i inostranih vlada u iznosu od najviše 150.268.630.000 dinara, kroz emitovanje državnih hartija od vrednosti (državnih zapisa i obveznica na domaćem finansijskom tržištu u domaćoj i stranoj valuti) u iznosu od najviše 583.500.000.000 dinara i iz primanja ostvarenih od emisije evroobveznica (državnih hartija od vrednosti emitovanih na međunarodnom finansijskom tržištu u domaćoj i stranoj valuti) u iznosu od najviše 124.500.000.000 dinara.
 
@@ -7138,9 +7140,11 @@ o budžetu Republike Srbije za 2017. godinu
 
 <a id="cl4-st344"></a>ukupno
 
-#### 3.588.490.000
+<a id="cl4-st345"></a>3.588.490.000
 
-###### Član 5 – 7.918.603.000
+<a id="cl4-st346"></a>7.918.603.000
+
+###### Član 5
 
 <a id="cl5-st1"></a>Pregled planiranih kapitalnih izdataka budžetskih korisnika za tekuću i naredne dve budžetske godine:
 
@@ -8070,9 +8074,11 @@ o budžetu Republike Srbije za 2017. godinu
 
 <a id="cl5-st464"></a>63.532.267.000
 
-#### 67.626.751.000
+<a id="cl5-st465"></a>67.626.751.000
 
-###### Član 6 – 68.345.656.000
+<a id="cl5-st466"></a>68.345.656.000
+
+###### Član 6
 
 <a id="cl6-st1"></a>U okviru Razdela 20 – Ministarstvo privrede, Program 1510 – Privlačenje investicija, Funkcija 410 – Opšti ekonomski i komercijalni poslovi i poslovi po pitanju rada, Programska aktivnost/Projekat 0003 – Ulaganja od posebnog značaja, planirana su sredstva za izmirenje obaveza po ugovorima radi podsticanja investicija u privredi, i to:
 
@@ -9166,7 +9172,9 @@ o budžetu Republike Srbije za 2017. godinu
 
 <a id="cl32-st441"></a>UKUPNO:
 
-###### Član 33 – 33.307.366.000
+<a id="cl32-st442"></a>33.307.366.000
+
+###### Član 33
 
 <a id="cl33-st1"></a>Naloge za izvršavanje izdataka na teritoriji Autonomne pokrajine Kosovo i Metohija, koji se finansiraju iz budžeta Republike Srbije zajednički izdaju ministar u čijem su razdelu obezbeđena sredstva za te izdatke i direktor Kancelarije za Kosovo i Metohiju.
 

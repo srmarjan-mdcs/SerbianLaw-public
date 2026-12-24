@@ -934,9 +934,11 @@ o Završnom računu budžeta Republike Srbije za 2020. godinu
 
 <a id="cl2-st455"></a>negativna – smanjenje gotovinskih sredstava)
 
-#### 9.861.433.574
+<a id="cl2-st456"></a>9.861.433.574
 
-###### Član 3 – -25.183.882.306
+<a id="cl2-st457"></a>-25.183.882.306
+
+###### Član 3
 
 <a id="cl3-st1"></a>Sredstva za finansiranje budžetskog deficita (407.445.446.637 dinara), izdaci za otplatu glavnice u cilju sprovođenja javnih politika (7.473.388.672 dinara), nabavku finansijske imovine u cilju sprovođenja javnih politika (43.335.884.370 dinara) i izdatke za nabavku finansijske imovine i otplatu glavnice po osnovu dugova domaćim i stranim kreditorima (384.272.043.472 dinara) za direktne i indirektne obaveze Republike Srbije, u ukupnom iznosu od 842.526.763.151 dinara, obezbeđena su iz zajmova domaćih i međunarodnih komercijalnih i multilateralnih finansijskih institucija i inostranih vlada, kroz emitovanje državnih hartija od vrednosti (zapisi i obveznice emitovane na domaćem finansijskom tržištu u domaćoj i stranoj valuti) i primanja od prodaje finansijske imovine, u ukupnom iznosu od 817.342.880.845 dinara, pa je ostvarena negativna promena stanja na računu (smanjenje gotovinskih sredstava) u iznosu od 25.183.882.306 dinara.
 
@@ -114006,8 +114008,10 @@ o Završnom računu budžeta Republike Srbije za 2020. godinu
 
 <a id="cl4-st56531"></a>192.965.920
 
-#### 100,00
+<a id="cl4-st56532"></a>100,00
 
-###### Član 5 – 100,00
+<a id="cl4-st56533"></a>100,00
+
+###### Član 5
 
 <a id="cl5-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.

@@ -570,9 +570,11 @@ o budžetu Republike Srbije za 2020. godinu
 
 <a id="cl1-st275"></a>18.381.887.000
 
-#### Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
+<a id="cl1-st276"></a>Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
 
-###### Član 2 – 9.861.433.574
+<a id="cl1-st277"></a>9.861.433.574
+
+###### Član 2
 
 <a id="cl2-st1"></a>Potrebna sredstva za finansiranje budžetskog deficita, nabavku finansijske imovine i otplatu glavnice po osnovu dugova domaćim i stranim zajmodavcima za direktne i indirektne obaveze Republike Srbije (uključujući i operacije sa zamenom duga pre roka dospeća) iz člana 1. ovog zakona u ukupnom iznosu od 901.638.566.426 dinara, planirano je da se obezbede iz zajmova domaćih i međunarodnih komercijalnih i multilateralnih finansijskih institucija i inostranih vlada u iznosu od najviše 71.000.000.000 dinara, kroz emitovanje državnih hartija od vrednosti (državnih zapisa i obveznica na domaćem finansijskom tržištu u domaćoj i stranoj valuti) u iznosu od najviše 455.000.000.000 dinara, iz primanja ostvarenih od emisije evroobveznica (državnih hartija od vrednosti emitovanih na međunarodnom finansijskom tržištu u domaćoj i stranoj valuti) u iznosu od najviše 377.000.000.000 dinara i iz primanja od prodaje domaće finansijske imovine u iznosu od najviše 8.500.000.000 dinara.
 
@@ -1760,7 +1762,9 @@ o budžetu Republike Srbije za 2020. godinu
 
 <a id="cl38-st441"></a>UKUPNO:
 
-###### Član 39 – 33.307.366.000
+<a id="cl38-st442"></a>33.307.366.000
+
+###### Član 39
 
 <a id="cl39-st1"></a>Naloge za izvršavanje izdataka na teritoriji Autonomne pokrajine Kosovo i Metohija, koji se finansiraju iz budžeta Republike Srbije zajednički izdaju ministar u čijem su razdelu obezbeđena sredstva za te izdatke i direktor Kancelarije za Kosovo i Metohiju.
 

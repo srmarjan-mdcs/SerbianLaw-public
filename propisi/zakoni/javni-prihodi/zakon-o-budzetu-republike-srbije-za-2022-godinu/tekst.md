@@ -588,9 +588,11 @@ o budžetu Republike Srbije za 2022. godinu
 
 <a id="cl1-st284"></a>131.972.357.000
 
-#### Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
+<a id="cl1-st285"></a>Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
 
-###### Član 2 – -61.284.874.000
+<a id="cl1-st286"></a>-61.284.874.000
+
+###### Član 2
 
 <a id="cl2-st1"></a>Potrebna sredstva za finansiranje budžetskog deficita, nabavku finansijske imovine i otplatu glavnice po osnovu dugova domaćim i stranim zajmodavcima za direktne i indirektne obaveze Republike Srbije (uključujući i operacije sa zamenom duga pre roka dospeća) iz člana 1. ovog zakona iznose ukupno 817.884.874.000 dinara. Navedena sredstva obezbediće se iz zajmova domaćih i međunarodnih komercijalnih i multilateralnih finansijskih institucija i inostranih vlada, kao i iz sredstava opšte alokacije specijalnih prava vučenja odobrenih Republici Srbiji odlukom Odbora guvernera Međunarodnog monetarnog fonda o opštoj alokaciji specijalnih prava vučenja, u iznosu od najviše 450.000.000.000 dinara, kroz emitovanje državnih hartija od vrednosti (državnih zapisa i obveznica na domaćem finansijskom tržištu u domaćoj i stranoj valuti) u iznosu od najviše 300.000.000.000 dinara i po potrebi, u zavisnosti od uslova na finansijskom tržištu, od primanja ostvarenih od emisije evroobveznica (državnih hartija od vrednosti emitovanih na međunarodnom finansijskom tržištu u domaćoj i stranoj valuti), kao i iz primanja od prodaje domaće finansijske imovine u iznosu od najviše 6.600.000.000 dinara.
 
@@ -9044,9 +9046,11 @@ o budžetu Republike Srbije za 2022. godinu
 
 <a id="cl4-st295"></a>ukupno
 
-#### 7.140.752.761
+<a id="cl4-st296"></a>7.140.752.761
 
-###### Član 5 – 8.896.080.353
+<a id="cl4-st297"></a>8.896.080.353
+
+###### Član 5
 
 <a id="cl5-st1"></a>Pregled planiranih kapitalnih izdataka budžetskih korisnika za tekuću i naredne dve budžetske godine:
 
@@ -10926,9 +10930,11 @@ o budžetu Republike Srbije za 2022. godinu
 
 <a id="cl5-st939"></a>244.470.667.710
 
-#### 333.881.264.000
+<a id="cl5-st940"></a>333.881.264.000
 
-###### Član 6 – 273.114.592.000
+<a id="cl5-st941"></a>273.114.592.000
+
+###### Član 6
 
 <a id="cl6-st1"></a>U okviru Razdela 21 – Ministarstvo privrede, Program 1510 – Privlačenje investicija, Funkcija 410 – Opšti ekonomski i komercijalni poslovi i poslovi po pitanju rada, Programska aktivnost/Projekat 0003 – Ulaganja od posebnog značaja, planirana su sredstva za izmirenje obaveza po ugovorima radi podsticanja investicija u privredi, i to:
 
@@ -12100,7 +12106,9 @@ o budžetu Republike Srbije za 2022. godinu
 
 <a id="cl38-st441"></a>UKUPNO:
 
-###### Član 39 – 33.307.366.000
+<a id="cl38-st442"></a>33.307.366.000
+
+###### Član 39
 
 <a id="cl39-st1"></a>Naloge za izvršavanje izdataka na teritoriji Autonomne pokrajine Kosovo i Metohija, koji se finansiraju iz budžeta Republike Srbije zajednički izdaju ministar u čijem su razdelu obezbeđena sredstva za te izdatke i direktor Kancelarije za Kosovo i Metohiju.
 

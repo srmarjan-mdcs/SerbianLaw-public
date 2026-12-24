@@ -50,7 +50,7 @@ PODTACKA_RE = re.compile(r"^(?:\(\d+\)|[a-zа-я]\)) +\S")
 NEUNETE_RE = re.compile(r"^ODREDBE KOJE NISU UNETE U .*PREČIŠĆEN TEKST", re.I)
 # „Zakon o izmenama …: „Službeni glasnik RS“, broj 47/2026-3“: početak samostalnih članova jednog zakona
 # (i „Zakona o …“, navodnik “, „Službeni list SFRJ“/„Službeni glasnik SRS“ i bez „broj“, npr. „…: „Službeni glasnik RS”, 62/2023-29“)
-SAMOSTALNI_RE = re.compile(r'^(?P<naziv>(?:Zakono?|Zakona|Zakonik|Ustavni zakon|Akt|Uredba|Pravilnik|Odluka|Poslovnik|Uputstvo|Naredba|Statut)\b[^:]*):'
+SAMOSTALNI_RE = re.compile(r'^(?P<naziv>(?:Zakono?|Zakona|Zakonik|Ustavni zakon|Akt|Uredba|Pravilni+k|Odluka|Poslovnik|Uputstvo|Naredba|Statut)\b[^:]*):'
                            r'\s*[„"“]?Službeni (?:glasnik (?:RS|SRS)|list (?:SRJ|SCG|SFRJ|FNRJ))[“”"]?,?\s*(?:(?:broj|br\.)\s*)?(?P<broj>\d+/\d{4})')
 # ostatak linije posle naslova „ODREDBE KOJE NISU UNETE …“ (naslov i prvi zakon ponekad su u istom pasusu)
 NEUNETE_OSTATAK_RE = re.compile(r'^[\s"“”„]*(?:[A-ZČĆŠŽĐ]+[\s"“”„]+)*')
@@ -67,7 +67,7 @@ NAPOMENA_IZDAVACA_RE = re.compile(r"^\d*\**\s*NAPOMENA IZDAVAČA\s*:")
 # napomena spojena sa naslovom sledećeg člana: „Brisan je (vidi član 45. Zakona - 24/2018-95)Pravo na …“
 # fusnota PIS-a o izmeni („**Službeni glasnik RS, broj 24/2018“, „*6Službeni …“) na kraju člana; ispred sledećeg
 # člana ne sme postati njegov naslov
-FUSNOTA_GLASNIK_RE = re.compile(r"^\*+\d*\s*Službeni\b[^*]*$")
+FUSNOTA_GLASNIK_RE = re.compile(r"^\*+\d*\s*[„\"“]?Službeni\b[^*]*$")
 NAPOMENA_SPOJENA_RE = re.compile(r"^((?:Brisan[aoei]?|Presta(?:o|la|lo|li|le)) (?:je|su)\b[^()]*\([Vv]idi[^()]*\)\.?)\s*([A-ZČĆŠŽĐ].*)$")
 # oznaka opsega članova ispred napomene („Čl. 153-177đ“, „Čl. 178. do 182.“, „Čl. 28. i 29.“):
 # izdvaja se samo kad odmah iza nje sledi napomena
@@ -255,7 +255,7 @@ def primeni_naslove(hs: list[str], struktura: dict, spoji: bool = False) -> tupl
 # „2. Vanredni pravni lekovi“, „7.1.1. Sastav“, „a. Osnovne odredbe“, „g1) Utvrđivanje identiteta“ (ne „24) …“)
 OZNAKA_NASLOVA_RE = re.compile(r"^(?:(?:\d+\.)+|[a-zčćžšđ]\d?[.)]) *\S")
 # redakcijski red između članova: „***Službeni glasnik RS, broj 62/2023“, „*vidi Autentično tumačenje …“, „(Vidi Pravilnik …)“
-REDAKCIJSKI_RED_RE = re.compile(r"^\*+\d*\s*(?:Služb|[Vv]idi\b)|^\((?:[Vv]idi\b[^()]*|[Aa]utentično tumačenje|Odluka US)\)$")
+REDAKCIJSKI_RED_RE = re.compile(r"^\*+\d*\s*(?:[„\"“]?Služb|[Vv]idi\b)|^\((?:[Vv]idi\b[^()]*|[Aa]utentično tumačenje|Odluka US)\)$")
 MAX_NIZ_NASLOVA = 6  # deo, glava, odeljak, pododeljak (oznaka i naziv u dva reda) i naslov člana
 
 
@@ -263,6 +263,19 @@ def je_niz_naslova(redovi: list[str]) -> bool:
     """Naslovi, a ne tabela ili tačke člana („4) brisana je (vidi …)“, „24) Pomoć u slučaju smrti“, „132,00 dinara“)."""
     return len(redovi) <= MAX_NIZ_NASLOVA and all(
         x[0].isalpha() and not x[0].islower() or OZNAKA_NASLOVA_RE.match(x) for x in redovi)
+
+
+def kraj_tabele(redovi: list[str]) -> int:
+    """Broj početnih redova koji su ćelije tabele, a ne naslovi: poslednji red bez slova („3,282“), red
+    malim slovom („teritorija Republike Srbije“) ili rimski broj odmah ispred sledećeg člana."""
+    kraj = 0
+    for k, x in enumerate(redovi):
+        poslednji = k == len(redovi) - 1
+        if not any(z.isalpha() for z in x) or (poslednji and _RIMSKI_RE.match(x)):
+            kraj = k + 1
+        elif x[0].islower() and not OZNAKA_NASLOVA_RE.match(x) and (not poslednji or (k and kraj == k)):
+            kraj = k + 1
+    return kraj
 
 
 def odvoji_naslove(body: list[str], j: int, struktura: dict, napomene: list[dict], broj: str) -> tuple[list[str], list[str]]:
@@ -275,6 +288,9 @@ def odvoji_naslove(body: list[str], j: int, struktura: dict, napomene: list[dict
         else:
             trailing.append(b)
     naslovi = [x for x in trailing if x != NAPOMENA_MESTO]
+    if tabela := kraj_tabele(naslovi):
+        content += naslovi[:tabela]
+        naslovi = trailing = naslovi[tabela:]
     while naslovi:
         # struktura se menja za vreme obrade, pa se redovi proveravaju na kopiji
         izgubljeni = primeni_naslove(naslovi, struktura, spoji=je_niz_naslova(naslovi))[2]

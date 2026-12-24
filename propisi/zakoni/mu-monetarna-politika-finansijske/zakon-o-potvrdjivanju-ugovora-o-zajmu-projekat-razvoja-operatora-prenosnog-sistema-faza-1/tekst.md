@@ -988,8 +988,10 @@ o potvrđivanju Ugovora o zajmu – Projekat razvoja operatora prenosnog sistema
 
 <a id="cl2-st474"></a>8.125.000
 
-#### Ukupno
+<a id="cl2-st475"></a>Ukupno
 
-###### Član 3 – 243.750.000
+<a id="cl2-st476"></a>243.750.000
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

@@ -826,15 +826,7 @@ Boris Tadić, s.r.
 
 <a id="cl2-st401"></a>guverner / viceguverner
 
-<a id="cl2-st402"></a>SPISAK PRILOGA
-
-<a id="cl2-st403"></a>PRILOG 1 OPIS PROJEKTA
-
-<a id="cl2-st404"></a>PRILOG 2 PROPRATNO PISMO (OBRASCI): – Prilog 2a: Propratno pismo za zajam u evrima sa fiksnom kamatnom stopom – Prilog 2b: Propratno pismo za zajam u evrima sa varijabilnom kamatnom stopom
-
-<a id="cl2-st405"></a>PRILOG 3 IZVEŠTAJI O PRAĆENJU (OBRASCI) – Tabela 1: Ukupni troškovi – Tabela 2a: Plan nabavki – Tabela 2b: Spisak dodeljenih ugovora – Tabela 3: Korišćenje zajma – Tabela 4: Izvori finansiranja
-
-#### PRILOG 4 TEHNIČKI INDIKATORI
+#### SPISAK PRILOGA – PRILOG 1 OPIS PROJEKTA – PRILOG 2 PROPRATNO PISMO (OBRASCI): – Prilog 2a: Propratno pismo za zajam u evrima sa fiksnom kamatnom stopom – Prilog 2b: Propratno pismo za zajam u evrima sa varijabilnom kamatnom stopom – PRILOG 3 IZVEŠTAJI O PRAĆENJU (OBRASCI) – Tabela 1: Ukupni troškovi – Tabela 2a: Plan nabavki – Tabela 2b: Spisak dodeljenih ugovora – Tabela 3: Korišćenje zajma – Tabela 4: Izvori finansiranja – PRILOG 4 TEHNIČKI INDIKATORI
 
 ###### Član 3
 

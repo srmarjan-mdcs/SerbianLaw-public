@@ -642,6 +642,8 @@ o potvrđivanju Ugovora o zajmu (Program za otpornost na klimatske promene i nav
 
 <a id="cl2-st298"></a>Ukupan Zajam:
 
-###### Član 3 – 15.000.000
+<a id="cl2-st299"></a>15.000.000
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

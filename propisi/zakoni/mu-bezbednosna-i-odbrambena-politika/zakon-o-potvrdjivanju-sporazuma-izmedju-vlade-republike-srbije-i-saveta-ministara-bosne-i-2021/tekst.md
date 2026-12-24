@@ -157,8 +157,10 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Saveta ministara Bosn
 
 <a id="cl2-st49"></a>__________________________
 
-#### Za Savet ministara Bosne i Hercegovine
+<a id="cl2-st50"></a>Za Savet ministara Bosne i Hercegovine
 
-###### Član 3 – __________________________
+<a id="cl2-st51"></a>__________________________
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

@@ -380,9 +380,11 @@ Boris Tadić, s.r.
 
 <a id="cl2-st99"></a>Snežana Malović, s.r.
 
-#### predsednik Međunarodnog krivičnog suda
+<a id="cl2-st100"></a>predsednik Međunarodnog krivičnog suda
 
-###### Član 3 – ministar pravde
+<a id="cl2-st101"></a>ministar pravde
+
+###### Član 3
 
 <a id="cl3-st1"></a>O izvršavanju ovog zakona stara se ministarstvo nadležno za pravosuđe.
 

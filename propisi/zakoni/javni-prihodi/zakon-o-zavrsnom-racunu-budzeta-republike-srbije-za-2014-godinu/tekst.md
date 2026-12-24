@@ -1080,9 +1080,11 @@ o završnom računu budžeta Republike Srbije za 2014. godinu
 
 <a id="cl2-st528"></a>negativna - smanjenje gotovinskih sredstava)
 
-#### 57.383.118.739
+<a id="cl2-st529"></a>57.383.118.739
 
-###### Član 3 – -7.019.733.483
+<a id="cl2-st530"></a>-7.019.733.483
+
+###### Član 3
 
 <a id="cl3-st1"></a>Sredstva za finansiranje budžetskog deficita (160.543.212.938 dinara), nabavku finansijske imovine u cilju sprovođenja javnih politika (13.741.988.061 dinar) i izdatke za nabavku finansijske imovine i otplatu glavnice po osnovu dugova domaćim i stranim kreditorima (439.390.315.556 dinara) za direktne i indirektne obaveze Republike Srbije, u ukupnom iznosu od 613.675.516.555 dinara, obezbeđena su iz kredita domaćih i stranih finansijskih komercijalnih i multilateralnih institucija i inostranih vlada, kroz emitovanje državnih hartija od vrednosti (zapisi i obveznice emitovane na domaćem finansijskom tržištu u domaćoj i stranoj valuti) i primanja od prodaje finansijske imovine, u ukupnom iznosu od 606.655.783.072 dinara, pa je ostvarena negativna promena stanja na računu (smanjenje gotovinskih sredstava) u iznosu od 7.019.733.483 dinara.
 

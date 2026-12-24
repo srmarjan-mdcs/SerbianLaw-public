@@ -167,7 +167,7 @@ o potvrđivanju Sporazuma o saradnji u oblasti odbrane između Vlade Republike S
 
 <a id="cl2-st35"></a>i obnove Vojske
 
-#### ___________________________
+<a id="cl2-st36"></a>___________________________
 
 ###### Član 3 – Ramo-Klod Biro
 

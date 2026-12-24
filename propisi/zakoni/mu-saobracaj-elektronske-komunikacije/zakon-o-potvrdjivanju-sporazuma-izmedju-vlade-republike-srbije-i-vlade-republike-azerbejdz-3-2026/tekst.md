@@ -112,8 +112,10 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Azerb
 
 <a id="cl2-st43"></a>________________________
 
-#### U ime Vlade Republike Azerbejdžan
+<a id="cl2-st44"></a>U ime Vlade Republike Azerbejdžan
 
-###### Član 3 – ______________________
+<a id="cl2-st45"></a>______________________
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

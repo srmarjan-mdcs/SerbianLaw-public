@@ -52,7 +52,9 @@ o utvrđivanju opreme i objekata za vršenje delatnosti i o načinu utvrđivanja
 
 <a id="cl2-st19"></a>–––––––––––––––––––––––––––––––––––––––
 
-###### Član 3 – 100
+<a id="cl2-st20"></a>100
+
+###### Član 3
 
 <a id="cl3-st1"></a>Oprema za vršenje delatnosti, u smislu Zakona, jeste dobro pojedinačne vrednosti najmanje 500.000 dinara, bez PDV, koje ima karakter opreme, čiji je vek upotrebe duži od jedne godine, a koje se koristi ili će se koristiti za vršenje delatnosti.
 

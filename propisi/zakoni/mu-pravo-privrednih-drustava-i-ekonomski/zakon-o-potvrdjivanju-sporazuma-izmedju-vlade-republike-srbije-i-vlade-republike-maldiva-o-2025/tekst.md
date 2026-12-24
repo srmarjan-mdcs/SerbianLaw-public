@@ -262,8 +262,10 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Maldi
 
 <a id="cl2-st118"></a>ZA VLADU
 
-#### REPUBLIKE MALDIVA
+<a id="cl2-st119"></a>REPUBLIKE MALDIVA
 
-###### Član 3 – ___________________________
+<a id="cl2-st120"></a>___________________________
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

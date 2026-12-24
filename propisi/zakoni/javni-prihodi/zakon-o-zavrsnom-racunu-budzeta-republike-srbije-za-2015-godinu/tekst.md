@@ -1110,9 +1110,11 @@ o završnom računu budžeta Republike Srbije za 2015. godinu
 
 <a id="cl2-st542"></a>negativna – smanjenje gotovinskih sredstava)
 
-#### 3.633.333.000
+<a id="cl2-st543"></a>3.633.333.000
 
-###### Član 3 – -27.942.297.782
+<a id="cl2-st544"></a>-27.942.297.782
+
+###### Član 3
 
 <a id="cl3-st1"></a>Sredstva za finansiranje budžetskog deficita (38.021.012.165 dinara), otplatu glavnice u cilju sprovođenja javnih politika (30.107.313.369 dinara), nabavku finansijske imovine u cilju sprovođenja javnih politika (2.250.401.508 dinara) i izdatke za nabavku finansijske imovine i otplatu glavnice po osnovu dugova domaćim i stranim kreditorima (488.603.311.234 dinara) za direktne i indirektne obaveze Republike Srbije, u ukupnom iznosu od 558.982.038.276 dinara, obezbeđena su iz kredita domaćih i stranih finansijskih komercijalnih i multilateralnih institucija i inostranih vlada, kroz emitovanje državnih hartija od vrednosti (zapisi i obveznice emitovane na domaćem finansijskom tržištu u domaćoj i stranoj valuti) i primanja od prodaje finansijske imovine, u ukupnom iznosu od 531.039.740.494 dinara, pa je ostvarena negativna promena stanja na računu (smanjenje gotovinskih sredstava) u iznosu od 27.942.297.782 dinara.
 

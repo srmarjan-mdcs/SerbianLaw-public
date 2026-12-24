@@ -36,9 +36,11 @@ o završnom računu budžeta Republike Srbije za 2007. godinu
 
 <a id="cl1-st14"></a>Budžetski suficit/deficit
 
-#### -13.676.280.331
+<a id="cl1-st15"></a>-13.676.280.331
 
-###### Član 2 – 13.235.794.909
+<a id="cl1-st16"></a>13.235.794.909
+
+###### Član 2
 
 <a id="cl2-st1"></a>FINANSIRANJE BUDŽETA REPUBLIKE SRBIJE
 

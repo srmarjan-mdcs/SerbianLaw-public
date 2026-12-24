@@ -92,8 +92,10 @@ o potvrđivanju Izmene Sporazuma o poljoprivrednim proizvodima između Republike
 
 <a id="cl2-st27"></a>___________________________
 
-#### za Republiku Srbiju
+<a id="cl2-st28"></a>za Republiku Srbiju
 
-###### Član 3 – za Kraljevinu Norvešku
+<a id="cl2-st29"></a>za Kraljevinu Norvešku
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

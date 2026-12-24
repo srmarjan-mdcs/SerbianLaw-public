@@ -796,6 +796,8 @@ o potvrđivanju Ugovora o zajmu (Projekat unapređenja kvaliteta vazduha u Srbij
 
 <a id="cl2-st382"></a>Ukupno:
 
-###### Član 3 – 50.000.000
+<a id="cl2-st383"></a>50.000.000
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

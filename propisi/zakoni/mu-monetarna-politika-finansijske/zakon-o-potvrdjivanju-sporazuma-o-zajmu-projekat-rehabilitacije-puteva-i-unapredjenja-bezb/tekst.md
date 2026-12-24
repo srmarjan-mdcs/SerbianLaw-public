@@ -836,9 +836,7 @@ o potvrđivanju Sporazuma o zajmu (Projekat rehabilitacije puteva i unapređenja
 
 <a id="cl2-st396"></a>100%
 
-<a id="cl2-st397"></a>Ukupan iznos Zajma
-
-#### 100.000.000 EUR
+#### Ukupan iznos Zajma – 100.000.000 EUR
 
 ###### Član 3
 

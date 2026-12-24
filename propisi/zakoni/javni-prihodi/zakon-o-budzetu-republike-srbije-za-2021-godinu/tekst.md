@@ -588,9 +588,11 @@ o budžetu Republike Srbije za 2021. godinu
 
 <a id="cl1-st284"></a>7.000.000.000
 
-#### Promena stanja na računu (pozitivna - povećanje gotovinskih sredstava negativna - smanjenje gotovinskih sredstava)
+<a id="cl1-st285"></a>Promena stanja na računu (pozitivna - povećanje gotovinskih sredstava negativna - smanjenje gotovinskih sredstava)
 
-###### Član 2 – 2.400.000.000
+<a id="cl1-st286"></a>2.400.000.000
+
+###### Član 2
 
 <a id="cl2-st1"></a>Potrebna sredstva za finansiranje budžetskog deficita, nabavku finansijske imovine i otplatu glavnice po osnovu dugova domaćim i stranim zajmodavcima za direktne i indirektne obaveze Republike Srbije (uključujući i operacije sa zamenom duga pre roka dospeća) iz člana 1. ovog zakona iznose ukupno 705.500.000.000 dinara. Navedena sredstva obezbediće se iz zajmova domaćih i međunarodnih komercijalnih i multilateralnih finansijskih institucija i inostranih vlada u iznosu od najviše 165.000.000.000 dinara, kroz emitovanje državnih hartija od vrednosti (državnih zapisa i obveznica na domaćem finansijskom tržištu u domaćoj i stranoj valuti) u iznosu od najviše 210.000.000.000 dinara, iz primanja ostvarenih od emisije evroobveznica (državnih hartija od vrednosti emitovanih na međunarodnom finansijskom tržištu u domaćoj i stranoj valuti) u iznosu od najviše 325.000.000.000 dinara i iz primanja od prodaje domaće finansijske imovine u iznosu od najviše 7.900.000.000 dinara.
 
@@ -1796,7 +1798,9 @@ o budžetu Republike Srbije za 2021. godinu
 
 <a id="cl40-st441"></a>UKUPNO:
 
-###### Član 41 – 33.307.366.000
+<a id="cl40-st442"></a>33.307.366.000
+
+###### Član 41
 
 <a id="cl41-st1"></a>Naloge za izvršavanje izdataka na teritoriji Autonomne pokrajine Kosovo i Metohija, koji se finansiraju iz budžeta Republike Srbije zajednički izdaju ministar u čijem su razdelu obezbeđena sredstva za te izdatke i direktor Kancelarije za Kosovo i Metohiju.
 

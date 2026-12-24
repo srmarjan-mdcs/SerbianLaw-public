@@ -954,9 +954,11 @@ o završnom računu budžeta Republike Srbije za 2023. godinu
 
 <a id="cl2-st465"></a>negativna – smanjenje gotovinskih sredstava)
 
-#### 347.700.000.000
+<a id="cl2-st466"></a>347.700.000.000
 
-###### Član 3 – 136.548.399.996
+<a id="cl2-st467"></a>136.548.399.996
+
+###### Član 3
 
 <a id="cl3-st1"></a>Sredstva za finansiranje budžetskog deficita (84.259.301.440 dinara), izdaci za otplatu glavnice u cilju sprovođenja javnih politika (23.827.126.761 dinar), nabavku finansijske imovine u cilju sprovođenja javnih politika (70.639.110.908 dinara) i izdatke za nabavku finansijske imovine i otplatu glavnice po osnovu dugova domaćim i stranim kreditorima (528.855.149.125 dinara) za direktne i indirektne obaveze Republike Srbije, u ukupnom iznosu od 707.580.688.234 dinara, obezbeđena su iz zajmova domaćih i međunarodnih komercijalnih i multilateralnih finansijskih institucija i inostranih vlada, kroz emitovanje državnih hartija od vrednosti (zapisi i obveznice emitovane na domaćem finansijskom tržištu u domaćoj i stranoj valuti) i primanja od prodaje finansijske imovine, u ukupnom iznosu od 844.129.088.230 dinara, pa je ostvarena pozitivna promena stanja na računu (povećanje gotovinskih sredstava) u iznosu od 136.548.399.996 dinara.
 

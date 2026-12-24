@@ -558,9 +558,11 @@ o budžetu Republike Srbije za 2025. godinu
 
 <a id="cl1-st269"></a>20.000.000.000
 
-#### Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
+<a id="cl1-st270"></a>Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
 
-###### Član 2 – 21.600.000.000
+<a id="cl1-st271"></a>21.600.000.000
+
+###### Član 2
 
 <a id="cl2-st1"></a>Potrebna sredstva za finansiranje budžetskog deficita, nabavku finansijske imovine i otplatu glavnice po osnovu dugova domaćim i stranim zajmodavcima za direktne i indirektne obaveze Republike Srbije (uključujući i operacije sa zamenom duga pre roka dospeća) iz člana 1. ovog zakona iznose ukupno 835.000.000.000 dinara. Navedena sredstva obezbediće se iz zajmova domaćih i međunarodnih komercijalnih i multilateralnih finansijskih institucija i inostranih vlada, kao i iz sredstava opšte alokacije specijalnih prava vučenja odobrenih Republici Srbiji odlukom Odbora guvernera Međunarodnog monetarnog fonda o opštoj alokaciji specijalnih prava vučenja, u iznosu od najviše 360.000.000.000 dinara, kroz emitovanje državnih hartija od vrednosti (državnih zapisa i obveznica na domaćem finansijskom tržištu u domaćoj i stranoj valuti) u iznosu od najviše 250.000.000.000 dinara, i po potrebi, u zavisnosti od uslova na finansijskom tržištu, i od primanja ostvarenih od emisije evroobveznica (državnih hartija od vrednosti emitovanih na međunarodnom finansijskom tržištu u domaćoj i stranoj valuti) u iznosu od najviše 240.000.000.000 dinara kao i iz primanja od prodaje domaće finansijske imovine u iznosu od najviše 6.600.000.000 dinara.
 
@@ -9178,9 +9180,11 @@ o budžetu Republike Srbije za 2025. godinu
 
 <a id="cl4-st266"></a>ukupno
 
-#### 10.740.791.000
+<a id="cl4-st267"></a>10.740.791.000
 
-###### Član 5 – 14.077.897.000
+<a id="cl4-st268"></a>14.077.897.000
+
+###### Član 5
 
 <a id="cl5-st1"></a>Pregled planiranih kapitalnih izdataka budžetskih korisnika za tekuću i naredne dve budžetske godine radi preuzimanja obaveza po ugovorima koji se odnose na kapitalne izdatke i zahtevaju plaćanja u više godina:
 
@@ -11364,9 +11368,15 @@ o budžetu Republike Srbije za 2025. godinu
 
 <a id="cl5-st1091"></a>–
 
-#### UKUPNO – 445.144.608.000 – 437.097.596.000
+<a id="cl5-st1092"></a>UKUPNO
 
-###### Član 6 – 287.853.768.000
+<a id="cl5-st1093"></a>445.144.608.000
+
+<a id="cl5-st1094"></a>437.097.596.000
+
+<a id="cl5-st1095"></a>287.853.768.000
+
+###### Član 6
 
 <a id="cl6-st1"></a>U okviru Razdela 21 – Ministarstvo privrede, Program 1510 – Privlačenje investicija, Funkcija 410 – Opšti ekonomski i komercijalni poslovi i poslovi po pitanju rada, Programska aktivnost/Projekat 0003 – Ulaganja od posebnog značaja, planirana su sredstva za izmirenje obaveza po ugovorima radi podsticanja investicija u privredi, i to:
 
@@ -12544,7 +12554,9 @@ o budžetu Republike Srbije za 2025. godinu
 
 <a id="cl38-st441"></a>UKUPNO:
 
-###### Član 39 – 33.307.366.000
+<a id="cl38-st442"></a>33.307.366.000
+
+###### Član 39
 
 <a id="cl39-st1"></a>Naloge za izvršavanje izdataka na teritoriji Autonomne pokrajine Kosovo i Metohija, koji se finansiraju iz budžeta Republike Srbije zajednički izdaju ministar u čijem su razdelu obezbeđena sredstva za te izdatke i direktor Kancelarije za Kosovo i Metohiju.
 
@@ -13176,8 +13188,10 @@ o budžetu Republike Srbije za 2025. godinu
 
 <a id="cl49-st270"></a>UKUPNO:
 
-#### 2.791.075.000.000
+<a id="cl49-st271"></a>2.791.075.000.000
 
-###### Član 50 – 2.959.100.000.000
+<a id="cl49-st272"></a>2.959.100.000.000
+
+###### Član 50
 
 <a id="cl50-st1"></a>Ovaj zakon stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. januara 2025. godine.

@@ -1202,6 +1202,8 @@ o potvrđivanju Sporazuma o zajmu između KfW, Frankfurt na Majni i Republike Sr
 
 <a id="cl2-st529"></a>30.12.2016.
 
-###### Član 3 – 15.000.000,00
+<a id="cl2-st530"></a>15.000.000,00
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

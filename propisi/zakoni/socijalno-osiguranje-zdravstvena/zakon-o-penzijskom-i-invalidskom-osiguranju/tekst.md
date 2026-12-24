@@ -435,7 +435,9 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl39-st18"></a>8.
 
-###### Član 40 – 30%
+<a id="cl39-st19"></a>30%
+
+###### Član 40
 
 <a id="cl40-st1"></a>Kada kod osiguranika kod koga je ranije nastalo telesno oštećenje prouzrokovano povredom na radu ili profesionalnom bolešću ispod 30% dođe do pogoršanja tog telesnog oštećenja ili nastane nov slučaj telesnog oštećenja prouzrokovanog povredom na radu ili profesionalnom bolešću, tako da ukupno telesno oštećenje iznosi 30% ili više, osiguranik stiče pravo na novčanu naknadu za telesno oštećenje u odgovarajućem procentu prema novom stepenu telesnog oštećenja koji se određuje na osnovu novog stanja ukupnog telesnog oštećenja.
 

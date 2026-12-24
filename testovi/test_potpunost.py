@@ -16,6 +16,8 @@ STRANICA = """<html><head><title>x</title><style>p{}</style></head><body>
 <p><span class="hide-change">*Службени гласник РС, број 30/2010</span></p>
 <div>Члан 2.</div><div>Овај закон ступа на снагу осмог дана.</div></body></html>"""
 
+ZAGLAVLJE = "ПРАВИЛНИК\nо објектима\n„Службени гласник РС“, број 18 од 4. априла 2020.\n"
+
 
 class Stranica(unittest.TestCase):
     def test_potpun_tekst(self):
@@ -75,6 +77,27 @@ class Struktura(unittest.TestCase):
         doc = self.razlozi(f"ЗАКОН\nЧлан 1.\nОпштине су:\n{redovi}\nЗавршна одредба\nЧлан 2.\nСтупа на снагу.\n")
         self.assertEqual(doc["clanovi"][0]["stavovi"][7]["tekst"], "Naselje 7")
         self.assertEqual(doc["clanovi"][1]["naslov"], "Završna odredba")
+
+    def test_celije_tabele_nisu_naslovi(self):
+        for celije in ("УКУПНО\n2,918\n3,100\n5,444", "Објекат\n20.000\nодобрен објекат\nтериторија Републике Србије",
+                       "Дунав\nIV"):
+            doc = self.razlozi(f"{ZAGLAVLJE}Члан 1.\nТабела:\n{celije}\nЧлан 2.\nДруги.\n")
+            c1, c2 = doc["clanovi"]
+            self.assertEqual(len(c1["stavovi"]), 1 + len(celije.splitlines()))
+            self.assertEqual((c2["naslov"], c2["odeljak"], c2["glava"]), (None, None, None))
+        doc = self.razlozi(f"{ZAGLAVLJE}Члан 1.\nТабела:\nтериторија општине\nУслови за објекте\nЧлан 2.\nДруги.\n")
+        self.assertEqual(doc["clanovi"][1]["naslov"], "Uslovi za objekte")
+        self.assertIsNone(doc["clanovi"][1]["odeljak"])
+
+    def test_zaglavlja_samostalnih_clanova(self):
+        for naziv in ("Правилник о соковима: „Службени гласник РС“, број 94/2019-80/153",
+                      "Правилниик о допуни: „Службени гласник РС“, број 101/2022-5"):
+            doc = self.razlozi(f"ПРАВИЛНИК\nЧлан 1.\nПрви.\n{naziv}\nЧлан 2.\nДруги.\n")
+            self.assertIn("samostalni_clan", doc["clanovi"][1])
+
+    def test_fusnota_sa_navodnikom(self):
+        doc = self.razlozi("ПРАВИЛНИК\nЧлан 1.\nПрви.\n* „Службени лист СФРЈ\", број 52/83\nЧлан 2.\nДруги.\n")
+        self.assertIsNone(doc["clanovi"][1]["naslov"])
 
     def test_spisak_iza_poslednjeg_clana_ide_u_prilog(self):
         doc = self.razlozi("ЗАКОН\nЧлан 1.\nСтупа на снагу.\nСПИСАК БОЛЕСТИ\n1) Беснило\n2) Сап\n")

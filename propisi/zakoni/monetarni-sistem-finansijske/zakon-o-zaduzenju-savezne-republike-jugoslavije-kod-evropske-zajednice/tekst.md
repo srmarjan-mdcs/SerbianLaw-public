@@ -142,7 +142,9 @@ o zaduženju Savezne Republike Jugoslavije kod Evropske zajednice
 
 <a id="cl5-st50"></a>UKUPNO:
 
-###### Član 6 – 225,643,188.43
+<a id="cl5-st51"></a>225,643,188.43
+
+###### Član 6
 
 <a id="cl6-st1"></a>Narodna banka Jugoslavije izmirivaće prema Evropskoj zajednici dospele obaveze po zajmu iz člana 2. ovog zakona, sredstvima sa računa iz člana 3. stav 3. ovog zakona.
 

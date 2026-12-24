@@ -40,7 +40,7 @@ sys.path.insert(0, str(ROOT / "alati" / "izvori"))
 import pis_tekst  # noqa: E402
 
 ZNAK_RE = re.compile(r"[^\W_]+")
-STRANA_GLASNIKA_RE = re.compile(r"^(?:\s*[-–]\s*\d+)+(?:,\s*\d+/\d{4}\s*[-–]\s*\d+)*\s*(?:\(ispravka\))?\s*$")  # „…, broj 47/2026-3“
+STRANA_GLASNIKA_RE = re.compile(r"^(?:\s*[-–/]\s*\d+)+(?:,\s*\d+/\d{4}\s*[-–]\s*\d+)*\s*(?:\(ispravka\))?\s*$")  # „…, broj 47/2026-3“
 NEVIDLJIVE = {"style", "script", "head", "title"}
 BEZ_KRAJA = {"br", "hr", "img", "input", "meta", "link", "col", "wbr", "area", "base", "source"}
 # redakcijski dodaci PIS-a koje konvertor namerno izostavlja (poredi se niz slova i cifara, bez razmaka)

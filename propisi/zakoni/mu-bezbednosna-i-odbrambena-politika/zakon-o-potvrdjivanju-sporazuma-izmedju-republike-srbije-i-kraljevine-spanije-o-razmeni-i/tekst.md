@@ -215,8 +215,10 @@ o potvrđivanju Sporazuma između Republike Srbije i Kraljevine Španije o razme
 
 <a id="cl2-st53"></a>državni sekretar
 
-#### direktor Nacionalnog
+<a id="cl2-st54"></a>direktor Nacionalnog
 
-###### Član 3 – obaveštajnog centra
+<a id="cl2-st55"></a>obaveštajnog centra
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

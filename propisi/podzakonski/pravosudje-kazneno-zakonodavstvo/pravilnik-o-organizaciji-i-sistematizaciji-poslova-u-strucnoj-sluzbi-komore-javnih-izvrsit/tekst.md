@@ -190,9 +190,11 @@ o organizaciji i sistematizaciji poslova u Stručnoj službi Komore javnih izvr�
 
 <a id="cl12-st30"></a>7.
 
-#### Poslovni sekretar
+<a id="cl12-st31"></a>Poslovni sekretar
 
-###### Član 13 – 3
+<a id="cl12-st32"></a>3
+
+###### Član 13
 
 <a id="cl13-st1"></a>Pored utvrđenog stručnog naziva posla, dodaje se konkretna vrsta posla koja proizilazi iz sadržaja poslova, ukoliko sam stručni naziv ne određuje sadržaj posla.
 

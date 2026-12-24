@@ -341,8 +341,10 @@ o potvrđivanju Ugovora između Republike Srbije i Kraljevine Maroko o izbegavan
 
 <a id="cl2-st54"></a>ministar
 
-#### nadležan za opšte poslove i
+<a id="cl2-st55"></a>nadležan za opšte poslove i
 
-###### Član 3 – upravljanje
+<a id="cl2-st56"></a>upravljanje
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

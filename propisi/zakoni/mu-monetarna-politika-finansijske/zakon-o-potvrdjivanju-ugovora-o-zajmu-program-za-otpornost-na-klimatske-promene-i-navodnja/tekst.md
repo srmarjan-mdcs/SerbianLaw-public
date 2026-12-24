@@ -1062,8 +1062,10 @@ o potvrđivanju Ugovora o zajmu (Program za otpornost na klimatske promene i nav
 
 <a id="cl2-st509"></a>Ukupno produženje kredita:
 
-#### 18.000.000
+<a id="cl2-st510"></a>18.000.000
 
-###### Član 3 – 100%
+<a id="cl2-st511"></a>100%
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.

@@ -542,7 +542,7 @@ o potvrđivanju Ugovora o garanciji između Evropskog društva za finansiranje �
 
 <a id="cl2-st239"></a>Funkcija: Rukovodilac tržišta kapitala, trezora i
 
-#### upravljanja imovinom
+<a id="cl2-st240"></a>upravljanja imovinom
 
 ###### Član 3 – Funkcija: Šef srednje kancelarije
 
