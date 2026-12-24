@@ -1,3 +1,5 @@
+Stručni komentari
+
 Na osnovu člana 30a stav 4. Zakona o poreskom postupku i poreskoj administraciji („Službeni glasnik RS”, br. 80/02, 84/02 – ispravka, 23/03 – ispravka, 70/03, 55/04, 61/05, 85/05 – dr. zakon, 62/06 – dr. zakon, 61/07, 20/09, 72/09 – dr. zakon, 53/10, 101/11, 2/12 – ispravka i 93/12),
 
 Ministar finansija i privrede donosi

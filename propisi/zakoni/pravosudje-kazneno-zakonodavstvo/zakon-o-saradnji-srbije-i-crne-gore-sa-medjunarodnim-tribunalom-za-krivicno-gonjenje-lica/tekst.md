@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 ZAKON
 
 o saradnji Srbije i Crne Gore* sa Međunarodnim tribunalom za krivično gonjenje lica odgovornih za teška kršenja međunarodnog humanitarnog prava počinjena na teritoriji bivše Jugoslavije od 1991. godine

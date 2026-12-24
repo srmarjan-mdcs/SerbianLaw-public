@@ -602,9 +602,11 @@ o finansiranju političkih aktivnosti
 
 <a id="cl43-st2"></a>Za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice u pravnom licu novčanom kaznom od 50.000 do 150.000 dinara.
 
-<a id="cl43-st3"></a>Za prekršaj iz stava 1. ovog člana kazniće se preduzetnik novčanom kaznom od 100.000 do 500.000 dinara./p> ZZa prekršaj iz stava 1. ovog člana kazniće se fizičko lice novčanom kaznom od 50.000 do 150.000 dinara.
+<a id="cl43-st3"></a>Za prekršaj iz stava 1. ovog člana kazniće se preduzetnik novčanom kaznom od 100.000 do 500.000 dinara./p>
 
-<a id="cl43-st4"></a>Sredstva pribavljena izvršenjem prekršaja iz stava 1. tačka 1) ovog člana oduzeće se.
+<a id="cl43-st4"></a>ZZa prekršaj iz stava 1. ovog člana kazniće se fizičko lice novčanom kaznom od 50.000 do 150.000 dinara.
+
+<a id="cl43-st5"></a>Sredstva pribavljena izvršenjem prekršaja iz stava 1. tačka 1) ovog člana oduzeće se.
 
 ###### Član 43a
 
@@ -612,7 +614,9 @@ o finansiranju političkih aktivnosti
 
 <a id="cl43a-st2"></a>Zastarelost pokretanja prekršajnog postupka
 
-<a id="cl43a-st3"></a>Član 44./p> Prekršajni postupak za prekršaje iz čl. 41, 42. i 43. ovog zakona ne može se pokrenuti ako protekne pet godina od dana kada je prekršaj učinjen.
+<a id="cl43a-st3"></a>Član 44./p>
+
+<a id="cl43a-st4"></a>Prekršajni postupak za prekršaje iz čl. 41, 42. i 43. ovog zakona ne može se pokrenuti ako protekne pet godina od dana kada je prekršaj učinjen.
 
 ###### Član 45 – Gubitak prava na dobijanje sredstava iz javnih izvora
 
@@ -654,7 +658,9 @@ o finansiranju političkih aktivnosti
 
 <a id="cl48-st6"></a>VIII. PRELAZNE I ZAVRŠNE ODREDBE
 
-<a id="cl48-st7"></a>Član 49./p> Postupci kontrole rada političkih subjekata započeti do dana stupanja na snagu ovog zakona okončaće se po odredbama Zakona o finansiranju političkih aktivnosti („Službeni glasnik RS”, br. 43/11, 123/14 i 88/19).
+<a id="cl48-st7"></a>Član 49./p>
+
+<a id="cl48-st8"></a>Postupci kontrole rada političkih subjekata započeti do dana stupanja na snagu ovog zakona okončaće se po odredbama Zakona o finansiranju političkih aktivnosti („Službeni glasnik RS”, br. 43/11, 123/14 i 88/19).
 
 ###### Član 50
 

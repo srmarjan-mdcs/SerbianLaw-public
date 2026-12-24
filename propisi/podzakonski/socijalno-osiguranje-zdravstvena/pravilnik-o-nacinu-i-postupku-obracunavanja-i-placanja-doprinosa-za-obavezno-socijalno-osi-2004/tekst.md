@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 Na osnovu člana 45. stav 7. Zakona o doprinosima za obavezno socijalno osiguranje („Službeni glasnik RS”, broj 84/04),
 
 Ministar finansija i ministar rada, zapošljavanja i socijalne politike sporazumno donose

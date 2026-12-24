@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 Na osnovu člana 41. stav 7, a u vezi sa članom 2. stav 1. Zakona o poreskom postupku i poreskoj administraciji („Službeni glasnik RS", br. 80/02, 84/02, 23/03, 70/03 i 55/04),
 
 Ministar finansija donosi

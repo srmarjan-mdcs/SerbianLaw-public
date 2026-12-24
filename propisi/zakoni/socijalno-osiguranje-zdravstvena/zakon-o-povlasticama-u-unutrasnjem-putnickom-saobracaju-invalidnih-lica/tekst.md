@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 ZAKON
 
 o povlasticama u unutrašnjem putničkom saobraćaju invalidnih lica

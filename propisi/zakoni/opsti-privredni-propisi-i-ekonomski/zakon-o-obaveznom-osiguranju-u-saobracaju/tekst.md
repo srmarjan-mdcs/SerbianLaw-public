@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 ZAKON
 
 o obaveznom osiguranju u saobraćaju
@@ -644,11 +642,72 @@ o obaveznom osiguranju u saobraćaju
 
 <a id="cl62-st2"></a>Najniža suma osiguranja iz stava 1. ovog člana ne može biti niža od:
 
-- 1) za štete pričinjene trećim licima: (1) za motorne jedrilice kojima MTOM iznosi više od 20 kg 10.000 SDR (2) za slobodne balone sa posadom 20.000 SDR (3) za vazduhoplove kojima MTOM iznosi: – manje od 500 kg 750.000 SDR – manje od 1.000 kg 1.500.000 SDR – manje od 2.700 kg 3.000.000 SDR – manje od 6.000 kg 7.000.000 SDR – manje od 12.000 kg 18.000.000 SDR – manje od 25.000 kg 80.000.000 SDR – manje od 50.000 kg 150.000.000 SDR – manje od 200.000 kg 300.000.000 SDR – manje od 500.000 kg 500.000.000 SDR – 500.000 kg i više 700.000.000 SDR 2) za pojedinog putnika 250.000 SDR 3) za lične stvari putnika koje se nalaze u kabini vazduhoplova 1.000 SDR 4) za teret i registrovan prtljag, po kg 17 SDR
+- 1) za štete pričinjene trećim licima:
+  - (1) za motorne jedrilice kojima MTOM iznosi više od 20 kg
 
-<a id="cl62-st3"></a>Izuzetno od stava 2. tačka 2) ovog člana, najniža suma osiguranja, po jednom štetnom događaju, određena ugovorom o osiguranju iz člana 61. stav 1. ovog zakona za vazduhoplove kojima MTOM iznosi 2.700 kg ili manje, koji se ne koriste u komercijalne svrhe, za pojedinog putnika iznosi 100.000 SDR .
+<a id="cl62-st3"></a>10.000 SDR
 
-<a id="cl62-st4"></a>Odluka iz stava 1. ovog člana objavljuje se u „Službenom glasniku Republike Srbije”.
+<a id="cl62-st4"></a>(2) za slobodne balone sa posadom
+
+<a id="cl62-st5"></a>20.000 SDR
+
+<a id="cl62-st6"></a>(3) za vazduhoplove kojima MTOM iznosi:
+
+<a id="cl62-st7"></a>– manje od 500 kg
+
+<a id="cl62-st8"></a>750.000 SDR
+
+<a id="cl62-st9"></a>– manje od 1.000 kg
+
+<a id="cl62-st10"></a>1.500.000 SDR
+
+<a id="cl62-st11"></a>– manje od 2.700 kg
+
+<a id="cl62-st12"></a>3.000.000 SDR
+
+<a id="cl62-st13"></a>– manje od 6.000 kg
+
+<a id="cl62-st14"></a>7.000.000 SDR
+
+<a id="cl62-st15"></a>– manje od 12.000 kg
+
+<a id="cl62-st16"></a>18.000.000 SDR
+
+<a id="cl62-st17"></a>– manje od 25.000 kg
+
+<a id="cl62-st18"></a>80.000.000 SDR
+
+<a id="cl62-st19"></a>– manje od 50.000 kg
+
+<a id="cl62-st20"></a>150.000.000 SDR
+
+<a id="cl62-st21"></a>– manje od 200.000 kg
+
+<a id="cl62-st22"></a>300.000.000 SDR
+
+<a id="cl62-st23"></a>– manje od 500.000 kg
+
+<a id="cl62-st24"></a>500.000.000 SDR
+
+<a id="cl62-st25"></a>– 500.000 kg i više
+
+<a id="cl62-st26"></a>700.000.000 SDR
+
+- 2) za pojedinog putnika
+
+<a id="cl62-st27"></a>250.000 SDR
+
+- 3) za lične stvari putnika koje se nalaze u kabini vazduhoplova
+
+<a id="cl62-st28"></a>1.000 SDR
+
+- 4) za teret i registrovan prtljag, po kg
+
+<a id="cl62-st29"></a>17 SDR
+
+<a id="cl62-st30"></a>Izuzetno od stava 2. tačka 2) ovog člana, najniža suma osiguranja, po jednom štetnom događaju, određena ugovorom o osiguranju iz člana 61. stav 1. ovog zakona za vazduhoplove kojima MTOM iznosi 2.700 kg ili manje, koji se ne koriste u komercijalne svrhe, za pojedinog putnika iznosi 100.000 SDR .
+
+<a id="cl62-st31"></a>Odluka iz stava 1. ovog člana objavljuje se u „Službenom glasniku Republike Srbije”.
 
 ###### Član 63 – Primena odredaba o naknadi štete
 

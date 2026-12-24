@@ -1,4 +1,8 @@
-ZAKON o davanju garancije Republike Srbije u korist Societe Generale Vanke Srbija a.d. Beograd i UniSredit Bank Srbija a.d. Beograd po zaduženju Akcionarskog društva za vazdušni saobraćaj „JAT AIRWAYS” a.d. Beograd "Službeni glasnik RS", broj 88 od 23. novembra 2010.
+ZAKON
+
+o davanju garancije Republike Srbije u korist Societe Generale Vanke Srbija a.d. Beograd i UniSredit Bank Srbija a.d. Beograd po zaduženju Akcionarskog društva za vazdušni saobraćaj „JAT AIRWAYS” a.d. Beograd
+
+"Službeni glasnik RS", broj 88 od 23. novembra 2010.
 
 ###### Član 1
 

@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 Na osnovu člana 58a stav 6. Zakona o doprinosima za obavezno socijalno osiguranje („Službeni glasnik RS”, br. 84/04 i 61/05),
 
 Ministar finansija donosi

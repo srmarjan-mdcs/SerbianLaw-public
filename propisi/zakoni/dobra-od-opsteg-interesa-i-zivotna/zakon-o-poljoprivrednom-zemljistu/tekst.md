@@ -836,7 +836,7 @@ o poljoprivrednom zemljištu
 
 <a id="cl72d-st1"></a>Sredstva ostvarena od prodaje poljoprivrednog zemljišta u državnoj svojini prihod su budžeta Republike Srbije.
 
-###### Član 72đ – Uslovi za promet poljoprivrednog zemljišta u privatnoj svojini *Službeni glasnik RS, broj 80/2017
+###### Član 72đ – Uslovi za promet poljoprivrednog zemljišta u privatnoj svojini
 
 <a id="cl72đ-st1"></a>Državljanin države članice Evropske unije poljoprivredno zemljište u privatnoj svojini, polazeći od Sporazuma, može steći pravnim poslom uz naknadu ili bez naknade pod uslovima propisanim ovim zakonom.
 

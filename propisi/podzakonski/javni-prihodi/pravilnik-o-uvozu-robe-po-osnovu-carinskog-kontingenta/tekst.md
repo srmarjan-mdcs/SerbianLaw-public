@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 Na osnovu člana 397. stav 2. Carinskog zakona („Službeni glasnik RS”, br. 73/03, 61/05, 85/05 – dr. zakon i 62/06 – dr. zakon),
 
 Ministar finansija donosi

@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 ZAKON
 
 o davanju kontragarancije Republike Srbije Srbiji i Crnoj Gori po zajmu Evropske investicione banke za finansiranje Projekta upravljanja elektroenergetskim sistemom

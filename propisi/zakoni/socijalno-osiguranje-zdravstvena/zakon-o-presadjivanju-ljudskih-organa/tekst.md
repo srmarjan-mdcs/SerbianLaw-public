@@ -305,9 +305,19 @@ o presađivanju ljudskih organa
 
 ###### Član 22b
 
-<a id="cl22b-st1"></a>Uslovi za darivanje ljudskih organa umrlog lica
+<a id="cl22b-st1"></a>Sa umrlog maloletnog lica, koje je za života bilo pod roditeljskim staranjem, dozvoljeno je uzimanje ljudskih organa samo na osnovu saglasnosti oba roditelja, odnosno jednog roditelja ukoliko je drugi roditelj nepoznat, ili je umro, ili je potpuno lišen roditeljskog prava u odnosu na umrlo maloletno lice, ili je potpuno lišen poslovne sposobnosti, ili sudskom odlukom o delimičnom lišenju poslovne sposobnosti nije određeno da može samostalno da daje takvu saglasnost.
 
-###### Član 23
+<a id="cl22b-st2"></a>Sa umrlog maloletnog lica koje je za života bilo bez roditeljskog staranja, i nalazilo se pod starateljstvom, dozvoljeno je uzimanje ljudskih organa samo na osnovu saglasnosti lica koje je za života umrlog lica obavljalo poslove staratelja, a po pribavljenoj saglasnosti etičkog odbora zdravstvene ustanove.
+
+<a id="cl22b-st3"></a>Sa umrlog punoletnog lica kome je za života, na osnovu odluke nadležnog organa, delimično ili potpuno oduzeta poslovna sposobnost, dozvoljeno je uzimanje ljudskih organa samo na osnovu saglasnosti lica koje je za života umrlog lica obavljalo poslove staratelja, a po pribavljenoj saglasnosti etičkog odbora zdravstvene ustanove.
+
+<a id="cl22b-st4"></a>Roditelji, odnosno staratelji iz st. 1–3. ovog člana, stiču pravo da daju ili odbiju saglasnost nakon što budu obavešteni o smrti potencijalnog davaoca.
+
+<a id="cl22b-st5"></a>Koordinator, odnosno član koordinacionog tima iz člana 22a stav 20. ovog zakona, dužan je da zahteva da se roditelji, odnosno staratelji iz st. 1–3. ovog člana, izjasne o davanju ili odbijanju saglasnosti odmah nakon što budu obavešteni o smrti potencijalnog davaoca, kako se ne bi ugrozila mogućnost uzimanja ljudskih organa i njihova bezbednost radi presađivanja drugom licu s obzirom na klinički status potencijalnog davaoca.
+
+<a id="cl22b-st6"></a>Ukoliko se roditelji, odnosno staratelji iz st. 1–3. ovog člana, odmah po obaveštavanju ne izjasne o davanju ili odbijanju saglasnosti, smatra se da su odbili da daju saglasnost.
+
+###### Član 23 – Uslovi za darivanje ljudskih organa umrlog lica
 
 ###### Član 24 – Provera identiteta i postupanje sa telom davaoca ljudskih organa
 

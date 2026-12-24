@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 Na osnovu člana 39b st. 2. i 3. Zakona o akcizama („Službeni glasnik RS”, br. 22/01, 73/01, 80/02, 43/03, 72/03, 43/04, 55/04, 135/04 i 46/05),
 
 Ministar finansija donosi

@@ -355,6 +355,20 @@ o bližim uslovima, načinu i postupku za ostvarivanje prava na refakciju plaće
 
 <a id="izm-68-2025-cl10-st7"></a>Pravilnikom o izmenama i dopunama Pravilnika o bližim uslovima, načinu i postupku za ostvarivanje prava na refakciju plaćene akcize na derivate nafte iz člana 9. stav 1. tač. 3), 5) i 7) Zakona o akcizama, koji se koriste za transportne svrhe i za grejanje ("Službeni glasnik RS", broj 68/2025), Obrazac REF-T i Obrazac REF-G zamenjeni su novim obrascima (vidi član 9. Pravilnika - 68/2025-61).
 
+<a id="izm-68-2025-cl10-st8"></a>Obrazac REF-T - Zahtev za refakciju plaćene akcize na derivate nafte, odnosno biogoriva iz člana 9. stav 1. tač. 3), 5) i 7) Zakona o akcizama
+
+<a id="izm-68-2025-cl10-st9"></a>Obrazac REF-BP - Zahtev za refakciju plaćene akcize na derivate nafte iz člana 9. stav 1. tačka 3) Zakona o akcizama
+
+<a id="izm-68-2025-cl10-st10"></a>Obrazac REF-PG -Zahtev za refakciju akcize za gasna ulja
+
+<a id="izm-68-2025-cl10-st11"></a>Obrazac REF-G -Zahtev za refakciju plaćene akcize na derivate nafte, odnosno biotečnosti iz člana 9. stav 1. tač. 3), 5) i 7) Zakona o akcizama
+
+<a id="izm-68-2025-cl10-st12"></a>Obrazac REF-1 -Zahtev za refakciju plaćene akcize na ostale derivate nafte iz člana 9. stav 1. tačka 6) Zakona o akcizama
+
+<a id="izm-68-2025-cl10-st13"></a>Obrazac REF-1a -Refakcija plaćene akcize na ostale derivate nafte koji se koriste ili će se koristiti za industrijske svrhe (podaci o plaćenim računima)
+
+<a id="izm-68-2025-cl10-st14"></a>Obrazac REF-1b -Refakcija plaćene akcize na ostale derivate nafte koji se koriste ili će se koristiti za industrijske svrhe (podaci iz carinskih dokumenata)
+
 ## Potpis i prilozi (posle člana 36)
 
 05 broj 110-00-232/2012-04

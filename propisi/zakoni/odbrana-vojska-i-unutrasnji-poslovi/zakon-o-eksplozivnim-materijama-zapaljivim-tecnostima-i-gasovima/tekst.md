@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 ZAKON
 
 o eksplozivnim materijama, zapaljivim tečnostima i gasovima

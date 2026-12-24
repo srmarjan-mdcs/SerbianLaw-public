@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 ZAKON
 
 o Agenciji za osiguranje i finansiranje izvoza Republike Srbije

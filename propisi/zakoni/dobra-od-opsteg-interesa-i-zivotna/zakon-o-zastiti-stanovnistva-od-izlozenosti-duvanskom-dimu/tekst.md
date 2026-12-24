@@ -1,4 +1,8 @@
-ZAKON o zaštiti stanovništva od izloženosti duvanskom dimu „Službeni glasnik RS“, broj 30 od 7. maja 2010.
+ZAKON
+
+o zaštiti stanovništva od izloženosti duvanskom dimu
+
+„Službeni glasnik RS“, broj 30 od 7. maja 2010.
 
 ### I. OSNOVNE ODREDBE
 

@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 ZAKON
 
 o posebnim ovlašćenjima radi efikasne zaštite prava intelektualne svojine
