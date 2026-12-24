@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-obrascima-prijava-za-naknadu-za-upotrebu-obale-naknadu-za-pristajanje-i-lezari",
+  "naziv": "Pravilnik o obrascima prijava za naknadu za upotrebu obale, naknadu za pristajanje i ležarinu",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Agencije za upravljanje lukama",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-naknadama-za-koriscenje-javnih-dobara",
+      "clanovi": [
+        "169",
+        "173",
+        "177"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "3. Takse i druge dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "96/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-12-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "96/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/41a12069-4784-4696-a91d-6272bc757144",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/41a12069-4784-4696-a91d-6272bc757144?lawActId=437906",
+    "pis_guid": "41a12069-4784-4696-a91d-6272bc757144",
+    "pis_id": 437906,
+    "verzija_guid": "a7e173b2-7002-4154-8d62-93350e81e92b",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2024/96/1",
+    "glasnici_u_pis": [
+      "96/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "12e3056eb6581f5d1adb28e6ff63523571b49b5f4109aba76a123b739c2accde",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

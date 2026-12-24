@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-nacinu-naplate-odredjenih-iznosa-sredstava-crvenog-krsta-srbije",
+  "naziv": "Pravilnik o načinu naplate određenih iznosa sredstava Crvenog krsta Srbije",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 10. stava 2. Zakona o vršenju javnih ovlašćenja i načinu obezbeđenja sredstava Crvenog krsta Srbije („Službeni glasnik SRS“, br. 6/79), Republički sekretarijat za finansije, donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "13. Humanitarne organizacije, donacije i humanitarna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/1979",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1979-03-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/1979",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a263906c-522a-44e7-941c-634572a5db97",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a263906c-522a-44e7-941c-634572a5db97?lawActId=280125",
+    "pis_guid": "a263906c-522a-44e7-941c-634572a5db97",
+    "pis_id": 280125,
+    "verzija_guid": "E195F059-560F-4E41-AD22-3DA4E20A9465",
+    "eli": "/eli/rep/sgsrs/ministarstva/pravilnik/1979/13/2",
+    "glasnici_u_pis": [
+      "13/1979"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "122c2b4377aa7441794f19b9f54a1b980f1e6b198cf0fa347a09ce6d28e9e794",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-jedinstvenom-registru-pravnih-subjekata-upisanih-u-knjigu-izvrsnih-duznika",
+  "naziv": "Pravilnik o jedinstvenom registru pravnih subjekata upisanih u knjigu izvršnih dužnika",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar pravde",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-izvrsenju-i-obezbedjenju",
+      "clanovi": [
+        "67"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "11. Postupci u oblasti građanskog prava, upravni i ostali postupci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "77/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-10-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "77/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dea7767f-8c69-4a6b-ade1-4442f3205798",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dea7767f-8c69-4a6b-ade1-4442f3205798?lawActId=419870",
+    "pis_guid": "dea7767f-8c69-4a6b-ade1-4442f3205798",
+    "pis_id": 419870,
+    "verzija_guid": "B830ACF8-B2D2-4C84-8D06-C195626F8A97",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2011/77/2",
+    "glasnici_u_pis": [
+      "77/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e8fe0ad7e1508ee7abdcec9e36efc62fc020d162fadfba5f605fcf9a8d848010",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

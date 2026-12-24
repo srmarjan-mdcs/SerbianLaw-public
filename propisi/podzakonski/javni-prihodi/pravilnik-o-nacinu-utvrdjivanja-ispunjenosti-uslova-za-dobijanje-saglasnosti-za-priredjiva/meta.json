@@ -1,0 +1,69 @@
+{
+  "id": "pravilnik-o-nacinu-utvrdjivanja-ispunjenosti-uslova-za-dobijanje-saglasnosti-za-priredjiva",
+  "naziv": "Pravilnik o načinu utvrđivanja ispunjenosti uslova za dobijanje saglasnosti za priređivanje nagradne igre u robi i uslugama i načinu izveštavanja o rezultatima nagradne igre",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-igrama-na-srecu",
+      "clanovi": [
+        "103",
+        "104",
+        "108"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "7. Igre na sreću"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "152/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-18"
+    },
+    {
+      "broj": "103/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-11-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "103/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/22899f2f-1f59-4a98-90f8-095f17b66568",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/22899f2f-1f59-4a98-90f8-095f17b66568?lawActId=439266",
+    "pis_guid": "22899f2f-1f59-4a98-90f8-095f17b66568",
+    "pis_id": 439266,
+    "verzija_guid": "d833d3cd-6853-40da-bc44-d82eb51742af",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2020/152/18",
+    "glasnici_u_pis": [
+      "152/2020",
+      "103/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ae4cea0b1606c0fabb56bc685eba7cc0bfc4b0b77a9a3c667418627c7a1c8fee",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

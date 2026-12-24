@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-sadrzaju-informacije-o-opasnostima-merama-i-postupcima-u-slucaju-udesa",
+  "naziv": "Pravilnik o sadržaju informacije o opasnostima, merama i postupcima u slučaju udesa",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar unutrašnjih poslova",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 81. stav 2. Zakona o vanrednim situacijama („Službeni glasnik RS”, broj 111/09)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "12. Vanredne situacije (civilna zaštita, elementarne i druge nepogode)"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-03-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1856eaba-11c5-4f39-b0fe-560d83e9efee",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1856eaba-11c5-4f39-b0fe-560d83e9efee?lawActId=423511",
+    "pis_guid": "1856eaba-11c5-4f39-b0fe-560d83e9efee",
+    "pis_id": 423511,
+    "verzija_guid": "BBB20F2E-E68B-4C8C-B91E-85C878EB3849",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2012/18/5",
+    "glasnici_u_pis": [
+      "18/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0892caedfe5dd1ce6feea2cb007252e01dbe0fe3990640c0422f2b8139fad365",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

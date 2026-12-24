@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-unutrasnjem-redu-i-cuvarskoj-sluzbi-specijalnog-rezervata-prirode-ludasko-jeze",
+  "naziv": "Pravilnik o unutrašnjem redu i čuvarskoj službi Specijalnog rezervata prirode „Ludaško jezero”",
+  "vrsta": "pravilnik",
+  "donosilac": "Nadzorni odbor",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "56"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "70/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-07-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "70/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5cb95496-7732-4482-ad0f-95903d22d48e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5cb95496-7732-4482-ad0f-95903d22d48e?lawActId=375290",
+    "pis_guid": "5cb95496-7732-4482-ad0f-95903d22d48e",
+    "pis_id": 375290,
+    "verzija_guid": "F0F36BB9-F931-45E2-9F67-75D5A522ED6F",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2014/70/3",
+    "glasnici_u_pis": [
+      "70/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0e8fd076f81ef6895fec927e9511af5ee5277c3ee2aed50827c39da13814a1f2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+{
+ "akt": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p",
+ "verzija": "11/2020",
+ "uvod": [
+  "Na osnovu člana 11. stav 9. Zakona o informacionoj bezbednosti („Službeni glasnik RS”, br. 6/16, 94/17 i 77/19) i člana 42. stav 1. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 7/14 – US, 44/14 i 30/18 – dr. zakon),",
+  "Vlada donosi",
+  "UREDBU",
+  "o postupku obaveštavanja o incidentima u informaciono-komunikacionim sistemima od posebnog značaja",
+  "\"Službeni glasnik RS\", broj 11 od 7. februara 2020."
+ ],
+ "sluzbeni_glasnik": [
+  "11/2020"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet Uredbe",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovom uredbom uređuje se postupak obaveštavanja o incidentima u informaciono-komunikacionim sistemima od posebnog značaja (u daljem tekstu: IKT sistemi od posebnog značaja) koji mogu da imaju značajan uticaj na narušavanje informacione bezbednosti.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-1/st-1"
+    },
+    {
+     "tekst": "Uredbom se uređuje i lista, vrste i značaj incidenata prema nivou opasnosti, kao i postupanje i razmena informacija o incidentima između organa čiji su predstavnici imenovani u Telo za koordinaciju poslova informacione bezbednosti (u daljem tekstu: Telo za koordinaciju).",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-1/st-2"
+    }
+   ],
+   "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Postupak obaveštavanja o incidentima",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Operatori IKT sistema od posebnog značaja dostavljaju obaveštenja o incidentima u IKT sistemu koji mogu da imaju značajan uticaj na narušavanje informacione bezbednosti bez odlaganja, a najkasnije narednog radnog dana od dana saznanja o nastanku incidenta, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-2/st-1"
+    },
+    {
+     "tekst": "Obaveštenja o incidentima dostavljaju se preko veb stranice ministarstva nadležnog za informacionu bezbednost (u daljem tekstu: Ministarstvo) ili Nacionalnog centra za prevenciju bezbednosnih rizika u IKT sistemima (u daljem tekstu: Nacionalni CERT) u jedinstveni sistem za prijem obaveštenja o incidentima (u daljem tekstu: jedinstveni sistem) kojeg održava Ministarstvo.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-2/st-2"
+    },
+    {
+     "tekst": "Operatori IKT sistema od posebnog značaja koji obavljaju poslove finansijskih institucija i poslove vođenja registra podataka o obavezama fizičkih i pravnih lica prema finansijskim institucijama obaveštenja o incidentima dostavljaju Narodnoj banci Srbije, bez odlaganja, najkasnije narednog radnog dana od dana saznanja o nastanku incidenta.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-2/st-3"
+    },
+    {
+     "tekst": "Operatori IKT sistema od posebnog značaja koji obavljaju delatnosti u oblasti elektronskih komunikacija obaveštenja o incidentima dostavljaju regulatornom telu za elektronske komunikacije (u daljem tekstu: RATEL), bez odlaganja, najkasnije narednog radnog dana od dana saznanja o nastanku incidenta.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-2/st-4"
+    },
+    {
+     "tekst": "Narodna banka Srbije i RATEL primljena obaveštenja iz st. 3. i 4. ovog člana dostavljaju u jedinstveni sistem, bez odlaganja, a najkasnije narednog radnog dana od dana prijema tih obaveštenja, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-2/st-5"
+    },
+    {
+     "tekst": "Organi koji, u skladu sa ovom uredbom, postupaju u slučaju incidenata u IKT sistemima od posebnog značaja i razmenjuju podatke o tim incidentima dužni su da obezbede zaštitu podataka o tim incidentima u skladu sa propisima i da te podatke koriste isključivo u svrhu za koju su pribavljeni.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-2/st-6"
+    }
+   ],
+   "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Sadržaj obaveštenja o incidentu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Obaveštenje o incidentu mora da sadrži sledeće podatke:",
+     "tacke": [
+      {
+       "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-3/st-1/t-1",
+       "tekst": "1) naziv podnosioca prijave, broj telefona i adresa elektronske pošte,"
+      },
+      {
+       "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-3/st-1/t-2",
+       "tekst": "2) vrstu i opis incidenta,"
+      },
+      {
+       "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-3/st-1/t-3",
+       "tekst": "3) datum i vreme početka incidenta i trajanje incidenta,"
+      },
+      {
+       "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-3/st-1/t-4",
+       "tekst": "4) posledice koje je incident izazvao,"
+      },
+      {
+       "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-3/st-1/t-5",
+       "tekst": "5) preduzete aktivnosti radi ublažavanja posledica incidenta,"
+      },
+      {
+       "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-3/st-1/t-6",
+       "tekst": "6) po potrebi, druge relevantne informacije."
+      }
+     ],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-3/st-1"
+    },
+    {
+     "tekst": "U slučaju hitnosti obaveštenje o incidentu se dodatno prijavljuje telefonskim putem, putem elektronske pošte ili na drugi odgovarajući način.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-3/st-2"
+    },
+    {
+     "tekst": "Ministarstvo, Narodna banka Srbije i RATEL mogu bliže urediti postupak obaveštavanja o incidentima, u skladu sa ovom uredbom.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-3/st-3"
+    }
+   ],
+   "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Lista incidenata prema vrstama",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vrste incidenata u IKT sistemima od posebnog značaja koji mogu da imaju značajan uticaj na narušavanje informacione bezbednosti svrstavaju se u grupe incidenata, u skladu sa Listom incidenata prema vrstama koja je data u Prilogu 1. koji je odštampan uz ovu uredbu i čini njen sastavni deo.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-4/st-1"
+    }
+   ],
+   "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Značaj incidenata",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Incidenti u IKT sistemima od posebnog značaja koji mogu da imaju značajan uticaj na narušavanje informacione bezbednosti svrstavaju se prema nivou opasnosti, imajući u vidu posledice incidenta, u skladu sa Klasifikacijom incidenta prema nivou opasnosti (u daljem tekstu: Klasifikacija) koja je data u Prilogu 2. koji je odštampan uz ovu uredbu i čini njen sastavni deo.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-5/st-1"
+    }
+   ],
+   "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Prikupljanje, analiza i razmena informacija o rizicima za bezbednost IKT sistema",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Po prijemu obaveštenja o incidentu u IKT sistemu od posebnog značaja, Nacionalni CERT postupa u skladu sa nadležnostima utvrđenim zakonom, odnosno prikuplja, analizira i razmenjuje informacije o rizicima za bezbednost IKT sistema, kao i incidentu, i u vezi toga obaveštava, pruža podršku, upozorava i savetuje operatora IKT sistema od posebnog značaja i vrši druge poslove iz svoje nadležnosti.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-6/st-1"
+    },
+    {
+     "tekst": "Nacionalni CERT, nakon izvršene analize, utvrđuje nivo opasnosti od incidenta, u skladu sa Klasifikacijom incidenata prema značaju nivoa opasnosti (Prilog 2).",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-6/st-2"
+    },
+    {
+     "tekst": "Upozoravanje i savetovanje javnosti o incidentima koji mogu da imaju značajan uticaj na narušavanje informacione bezbednosti IKT sistema od posebnog značaja u Republici Srbiji, Nacionalni CERT preduzima nakon dobijene saglasnosti Ministarstva.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-6/st-3"
+    }
+   ],
+   "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Postupanje u slučaju incidenta koji je vezan za izvršenje krivičnog dela, ugrožavanje odbrane Republike Srbije ili ugrožavanje nacionalne bezbednosti",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organi iz člana 2. ove uredbe bez odlaganja dostavljaju obaveštenja o incidentima nadležnim organima, u skladu sa zakonom, ako je incident povezan sa:",
+     "tacke": [
+      {
+       "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-7/st-1/t-1",
+       "tekst": "1) izvršenjem krivičnih dela koja se gone po službenoj dužnosti,"
+      },
+      {
+       "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-7/st-1/t-2",
+       "tekst": "2) značajnim narušavanjem informacione bezbednosti, koje ima ili može imati za posledicu ugrožavanje odbrane Republike Srbije,"
+      },
+      {
+       "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-7/st-1/t-3",
+       "tekst": "3) značajnim narušavanjem informacione bezbednosti, koje ima ili može imati za posledicu ugrožavanje nacionalne bezbednosti."
+      }
+     ],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-7/st-1"
+    }
+   ],
+   "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Postupanje u slučaju incidenta nivoa opasnosti „veoma visokˮ",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju incidenta kojem je u skladu sa Klasifikacijom utvrđen nivo opasnosti „veoma visokˮ Nacionalni CERT bez odlaganja obaveštava o tome Ministarstvo koje potom obaveštava Republički štab za vanredne situacije koji postupa u skladu sa nadležnostima utvrđenim propisima.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-8/st-1"
+    },
+    {
+     "tekst": "U slučaju incidenta iz stava 1. ovog člana Ministarstvo saziva sednicu Tela za koordinaciju.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-8/st-2"
+    },
+    {
+     "tekst": "Tokom trajanja incidenta Nacionalni CERT redovno obaveštava Ministarstvo i Telo za koordinaciju o preduzetim aktivnostima, a po završetku incidenta dostavlja izveštaj o ishodu incidenta najkasnije u roku od tri dana, putem jedinstvenog sistema.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-8/st-3"
+    }
+   ],
+   "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Postupanje u slučaju incidenta nivoa opasnosti „visokˮ",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju incidenta kojem je u skladu sa Klasifikacijom utvrđen nivo opasnosti „visok” Nacionalni CERT bez odlaganja obaveštava o tome Ministarstvo koje potom saziva sednicu Tela za koordinaciju.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-9/st-1"
+    },
+    {
+     "tekst": "Nacionalni CERT saziva sastanak sa predstavnicima Ministarstva, CERT-a organa vlasti i CERT-ovima samostalnih operatora radi međusobne koordinacije tokom reagovanja po prijavljenom incidentu, a u skladu sa nadležnostima.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-9/st-2"
+    },
+    {
+     "tekst": "Po potrebi, sastancima iz stava 2. ovog člana prisustvuju i predstavnici posebnih CERT-ova, kao i druga lica.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-9/st-3"
+    },
+    {
+     "tekst": "U slučaju da je neophodno, inspektor za informacionu bezbednost može da zabrani korišćenje postupaka i tehničkih sredstava kojima se ugrožava ili narušava informaciona bezbednost u IKT sistemu od posebnog značaja i za to ostavi rok, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-9/st-4"
+    },
+    {
+     "tekst": "Tokom trajanja incidenta Nacionalni CERT redovno obaveštava Ministarstvo i Telo za koordinaciju o preduzetim aktivnostima, a po završetku incidenta dostavlja izveštaj o incidentu najkasnije u roku od tri dana, putem jedinstvenog sistema.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-9/st-5"
+    },
+    {
+     "tekst": "Po izvršenoj proceni, Ministarstvo može da obavesti javnost o incidentu, ili dati saglasnost Nacionalnom CERT-u za obaveštavanje javnosti.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-9/st-6"
+    }
+   ],
+   "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Postupanje u slučaju incidenta nivoa opasnosti „srednjiˮ",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju incidenta kojem je u skladu sa Klasifikacijom utvrđen nivo „srednjiˮ Nacionalni CERT bez odlaganja obaveštava o tome Ministarstvo koje potom, u slučaju da se proceni da je potrebno, saziva sednicu Tela za koordinaciju.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-10/st-1"
+    },
+    {
+     "tekst": "Nacionalni CERT priprema predlog preporuka za postupanje i stupa u kontakt sa IKT sistemom od posebnog značaja u kome se desio incident u cilju primene predloženih preporuka za postupanje.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-10/st-2"
+    },
+    {
+     "tekst": "Tokom trajanja incidenta Nacionalni CERT redovno obaveštava Ministarstvo o preduzetim aktivnostima, a po završetku incidenta dostavlja izveštaj o incidentu najkasnije u roku od tri dana, putem jedinstvenog sistema.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-10/st-3"
+    },
+    {
+     "tekst": "Po izvršenoj proceni, Ministarstvo može obavestiti javnost o incidentu, ili dati saglasnost Nacionalnom CERT-u za obaveštavanje javnosti.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-10/st-4"
+    }
+   ],
+   "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Postupanje u slučaju incidenta nivoa opasnosti „nizakˮ",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju incidenta kojem je u skladu sa Klasifikacijom utvrđen nivo opasnosti „nizak” Nacionalni CERT obaveštava o tome Ministarstvo.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-11/st-1"
+    },
+    {
+     "tekst": "Nacionalni CERT po potrebi priprema predlog preporuka za postupanje i stupa u kontakt sa IKT sistemom od posebnog značaja u kome se desio incident.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-11/st-2"
+    },
+    {
+     "tekst": "Tokom trajanja incidenta Nacionalni CERT redovno obaveštava Ministarstvo o preduzetim merama, a po završetku incidenta dostavlja izveštaj o incidentu najkasnije u roku od tri dana, putem jedinstvenog sistema.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-11/st-3"
+    }
+   ],
+   "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Prestanak važenja ranijeg propisa",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ove uredbe prestaje da važi Uredba o postupku dostavljanja podataka, listi, vrstama i značaju incidenata i postupku obaveštavanja o incidentima u informaciono-komunikacionim sistemima od posebnog značaja („Službeni glasnik RS”, broj 94/16).",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-12/st-1"
+    }
+   ],
+   "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Završna odredba",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ova uredba stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-13/st-1"
+    }
+   ],
+   "id": "uredba-o-postupku-obavestavanja-o-incidentima-u-informaciono-komunikacionim-sistemima-od-p/cl-13"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "13",
+   "tekst": [
+    "05 broj 110-364/2020-1",
+    "U Beogradu, 6. februara 2020. godine",
+    "Vlada",
+    "Predsednik,",
+    "Ana Brnabić, s.r.",
+    "Prilog 1.",
+    "LISTA INCIDENATA PREMA VRSTAMA",
+    "Grupa incidenata",
+    "Vrsta incidenta",
+    "Instaliranje zlonamernog softvera u okviru IKT sistema (malver, engl. „malware”)",
+    "Virus",
+    "Crv",
+    "(engl. „worm”)",
+    "Ransomver",
+    "(engl. „ransomware”)",
+    "Trojanac",
+    "Špijunski softver",
+    "(engl. „spyware”)",
+    "Rutkit",
+    "(engl. „rootkit”)",
+    "Neovlašćeno prikupljanje podataka",
+    "Skeniranje portova",
+    "Presretanje podataka između računara i servera",
+    "(engl. „sniffing”)",
+    "Socijalni inženjering",
+    "(lažno predstavljanje i drugi oblici)",
+    "Kompromitovanje ili curenje podataka",
+    "(engl. „data breaches”)",
+    "Prevara",
+    "Fišing",
+    "(engl. „phishing”)",
+    "Neovlašćeno korišćenje resursa",
+    "(engl. „cryptojacking” i drugi oblici)",
+    "Pokušaji upada u IKT sistem",
+    "Pokušaj iskorišćavanja ranjivosti sistema",
+    "Pokušaj otkrivanja kredencijala",
+    "(engl. „brute force attack”, „dictionary attack” i sl.)",
+    "Upad u IKT sistem",
+    "Otkrivanje ili neovlašćeno korišćenje privilegovanih naloga",
+    "(engl. „privileged account compromise”)",
+    "Otkrivanje ili neovlašćeno korišćenje neprivilegovanih naloga",
+    "(engl. „unprivileged account compromise”)",
+    "Neovlašćeni pristup aplikaciji",
+    "Mreža zaraženih uređaja",
+    "(engl. „botnet”)",
+    "Nedostupnost ili ograničena dostupnost IKT sistema",
+    "Napad sa ciljem onemogućavanja ili ometanja funkcionisanja IKT sistema",
+    "(engl. „denial-of-service attack” – DoS)",
+    "Distribuirani napad sa ciljem onemogućavanja ili ometanja funkcionisanja IKT sistema",
+    "(engl. „distributed denial-of-service attack” – DDoS)",
+    "Sabotaža",
+    "Prekid u funkcionisanju sistema ili dela sistema",
+    "(engl. „outage”)",
+    "Ugrožavanje bezbednosti podataka",
+    "Neovlašćen pristup podacima",
+    "Neovlašćena izmena ili brisanje podataka",
+    "Kriptografski napad",
+    "Operativni incidenti",
+    "Otkazivanje hardverskih komponenti",
+    "Problemi u radu sa softverskim komponentama",
+    "Incidenti fizičko-tehničke bezbednosti",
+    "Krađa hardverskih komponenti",
+    "Požar",
+    "Poplava",
+    "Ostali incidenti",
+    "Incidenti koji ne spadaju u gore navedene kategorije",
+    "Prilog 2.",
+    "KLASIFIKACIJA INCIDENTA PREMA NIVOU",
+    "OPASNOSTI",
+    "Nivo opasnosti",
+    "Posledice incidenta",
+    "Veoma visok",
+    "U slučaju nastupanja okolnosti ugrožavanja, ometanja rada ili onemogućavanja rada IKT sistema od posebnog značaja, a kada su rizici, pretnje ili nastale posledice incidenta po stanovništvo, materijalna dobra ili životnu sredinu takvog obima i intenziteta da njihov nastanak ili posledice nije moguće sprečiti ili otkloniti redovnim delovanjem nadležnih organa i službi, zbog čega je za njihovo ublažavanje i otklanjanje neophodno upotrebiti posebne mere, dodatne snage i sredstva uz pojačan režim rada.",
+    "Visok",
+    "Kada su rizici i pretnje ili nastale posledice incidenta po stanovništvo, materijalna dobra ili životnu sredinu takvog obima i intenziteta da je njihov nastanak ili posledice moguće sprečiti ili otkloniti redovnim delovanjem nadležnih organa i službi.",
+    "Srednji",
+    "Kada su rizici, pretnje ili nastale posledice incidenta takvog obima i intenziteta da mogu biti otklonjena zajedničkim delovanjem IKT sistema od posebnog značaja u kome se incident desio i Nacionalnog CERT-a.",
+    "Nizak",
+    "Kada su rizici, pretnje ili nastale posledice incidenta takvog obima i intenziteta da mogu biti otklonjene delovanjem IKT sistema od posebnog značaja."
+   ]
+  }
+ ]
+}

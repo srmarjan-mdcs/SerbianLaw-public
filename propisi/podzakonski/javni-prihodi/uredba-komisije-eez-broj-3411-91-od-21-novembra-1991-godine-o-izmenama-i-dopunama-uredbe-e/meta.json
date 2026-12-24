@@ -1,0 +1,68 @@
+{
+  "id": "uredba-komisije-eez-broj-3411-91-od-21-novembra-1991-godine-o-izmenama-i-dopunama-uredbe-e",
+  "naziv": "Uredba Komisije (EEZ) broj 3411/91 od 21. novembra 1991. godine, o izmenama i dopunama Uredbe (EEZ) broj 964/91 od 18. aprila 1991. u vezi sa svrstavanjem određene robe u Kombinovanoj nomenklaturi",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "8. Propisi Evropske unije",
+    "8.14 Propisi objavljeni u 2013. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "84/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-09-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "84/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/686e5570-f63a-45a2-8112-21095431ce0d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/686e5570-f63a-45a2-8112-21095431ce0d?lawActId=417286",
+    "pis_guid": "686e5570-f63a-45a2-8112-21095431ce0d",
+    "pis_id": 417286,
+    "verzija_guid": "97DB2833-B825-43DB-A099-F2117E4E9B95",
+    "eli": "/eli/rep/sgrs/ministarstva/uredba/2013/84/16",
+    "glasnici_u_pis": [
+      "84/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d58e59f9ba8a50b54a1504993f185b916b9319e5344ea011538fdb85ff39c173",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "uredba-o-nomenklaturi-statistickih-teritorijalnih-jedinica",
+  "naziv": "Uredba o nomenklaturi statističkih teritorijalnih jedinica",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "123"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zvanicnoj-statistici",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-regionalnom-razvoju",
+      "clanovi": [
+        "4",
+        "5",
+        "6"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "2. Statistika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-12-25"
+    },
+    {
+      "broj": "46/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-07-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "46/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/59d7d701-6572-43b3-bace-d46eb29be1b5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/59d7d701-6572-43b3-bace-d46eb29be1b5?lawActId=420078",
+    "pis_guid": "59d7d701-6572-43b3-bace-d46eb29be1b5",
+    "pis_id": 420078,
+    "verzija_guid": "A7E4B032-A32C-402A-B80B-1948591AF967",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2009/109/10",
+    "glasnici_u_pis": [
+      "109/2009",
+      "46/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2a714f49f59c9516edb39932240b582982ffe0d8caf2d3b532892a54493ce95b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

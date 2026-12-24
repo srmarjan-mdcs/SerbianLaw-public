@@ -1,0 +1,82 @@
+{
+  "id": "pravilnik-o-tehnickom-pregledu-vozila",
+  "naziv": "Pravilnik o tehničkom pregledu vozila",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar unutrašnjih poslova",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-bezbednosti-saobracaja-na-putevima",
+      "clanovi": [
+        "254",
+        "256"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-04-27"
+    },
+    {
+      "broj": "70/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-09-21"
+    },
+    {
+      "broj": "62/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-05-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cfc04175-2ac2-4692-b6ba-551fc7230370",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cfc04175-2ac2-4692-b6ba-551fc7230370?lawActId=434029",
+    "pis_guid": "cfc04175-2ac2-4692-b6ba-551fc7230370",
+    "pis_id": 434029,
+    "verzija_guid": "23FAE39A-C91A-486D-BC97-740E491657E0",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2018/31/1",
+    "glasnici_u_pis": [
+      "31/2018",
+      "70/2018",
+      "62/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cd67a06195d437d5e5b1929fd3e6f294e5a1756e736e3efee2ce3ae316509c10",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

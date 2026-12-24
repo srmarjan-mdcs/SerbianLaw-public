@@ -1,0 +1,61 @@
+{
+  "id": "pravilnik-o-premeru-i-katastru-vodova",
+  "naziv": "Pravilnik o premeru i katastru vodova",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Republičkog geodetskog zavoda",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "181"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "1. Premer i katastar"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-01-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a1e941b1-1981-42ff-befa-6a0291c4764f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a1e941b1-1981-42ff-befa-6a0291c4764f?lawActId=429794",
+    "pis_guid": "a1e941b1-1981-42ff-befa-6a0291c4764f",
+    "pis_id": 429794,
+    "verzija_guid": "172BF74B-2420-4FE6-9E97-1488B8E965E9",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2020/7/2",
+    "glasnici_u_pis": [
+      "7/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0b629f86916ff632beb667d4e2b8f7d56093aee02d4b6411bb73bc6cad317d1f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

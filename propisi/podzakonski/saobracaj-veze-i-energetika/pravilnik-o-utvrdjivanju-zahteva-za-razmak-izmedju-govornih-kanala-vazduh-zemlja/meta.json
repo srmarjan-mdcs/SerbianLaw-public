@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-utvrdjivanju-zahteva-za-razmak-izmedju-govornih-kanala-vazduh-zemlja",
+  "naziv": "Pravilnik o utvrđivanju zahteva za razmak između govornih kanala vazduh-zemlja",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "239",
+        "265"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "102/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-10-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "102/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5a434e06-49fc-4ebc-9733-bec55624735d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5a434e06-49fc-4ebc-9733-bec55624735d?lawActId=432941",
+    "pis_guid": "5a434e06-49fc-4ebc-9733-bec55624735d",
+    "pis_id": 432941,
+    "verzija_guid": "6E52BD91-90B3-4B5B-81B3-A8421E373B2F",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2021/102/1",
+    "glasnici_u_pis": [
+      "102/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e8337d45801d03535b186525ecd8ac4319b1620fd7f55cb14fddcaca494f95d5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

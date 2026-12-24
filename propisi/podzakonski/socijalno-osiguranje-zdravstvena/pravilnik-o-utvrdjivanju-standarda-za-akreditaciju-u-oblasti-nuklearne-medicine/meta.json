@@ -1,0 +1,76 @@
+{
+  "id": "pravilnik-o-utvrdjivanju-standarda-za-akreditaciju-u-oblasti-nuklearne-medicine",
+  "naziv": "Pravilnik o utvrđivanju Standarda za akreditaciju u oblasti nuklearne medicine",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Agencije za akreditaciju zdravstvenih ustanova Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-agencijama",
+      "clanovi": [
+        "37"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "198"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "2. Zdravstvena zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "90/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-12-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "90/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cbd2d32c-96f3-4324-8d8e-f72e06379a8c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cbd2d32c-96f3-4324-8d8e-f72e06379a8c?lawActId=429517",
+    "pis_guid": "cbd2d32c-96f3-4324-8d8e-f72e06379a8c",
+    "pis_id": 429517,
+    "verzija_guid": "0B329EF1-F554-4137-965C-9E98C3B08AE7",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2019/90/1",
+    "glasnici_u_pis": [
+      "90/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "428196823e39bf7821f01eb8509b6e0d78cd695a33a2e4ad6e38f5189a6daed8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

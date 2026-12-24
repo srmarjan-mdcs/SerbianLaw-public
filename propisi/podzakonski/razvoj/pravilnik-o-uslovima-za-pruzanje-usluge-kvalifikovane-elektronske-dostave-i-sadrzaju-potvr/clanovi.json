@@ -1,0 +1,675 @@
+{
+ "akt": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr",
+ "verzija": "74/2021",
+ "uvod": [
+  "Na osnovu člana 55. stav 7. Zakona o elektronskom dokumentu, elektronskoj identifikaciji i usluga od poverenja u elektronskom poslovanju („Službeni glasnik RSˮ, broj 94/17),",
+  "Ministar trgovine, turizma i telekomunikacija donosi",
+  "PRAVILNIK",
+  "o uslovima za pružanje usluge kvalifikovane elektronske dostave i sadržaju potvrde o prijemu i dostavi elektronske poruke",
+  "\"Službeni glasnik RS\", br. 99 od 15. jula 2020, 74 od 23. jula 2021."
+ ],
+ "sluzbeni_glasnik": [
+  "99/2020",
+  "74/2021"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet Pravilnika",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se uređuju uslovi za pružanje usluge kvalifikovane elektronske dostave i sadržaj potvrde o prijemu i dostavi elektronske poruke koju izdaje pružalac usluge kvalifikovane elektronske dostave.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Obavljanje usluge kvalifikovane elektronske dostave u skladu sa propisima standardima i preporukama",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružalac usluge kvalifikovane elektronske dostave (u daljem tekstu: pružalac usluge) dužan je da pruža uslugu saglasno zahtevima sledećih standarda:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-2/st-1/t-1",
+       "tekst": "1) ETSI EN 319 401 – „General Policy requirements for Trust Service Providers”;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-2/st-1/t-2",
+       "tekst": "2) ETSI EN 319 521 – „Electronic Signatures and Infrastructures (ESI); Policy and security requirements for Electronic Registered Delivery Service Providers” (u daljem tekstu: EN 319 521);"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-2/st-1/t-3",
+       "tekst": "3) ETSI EN 319 522 – „Electronic Signatures and Infrastructures (ESI); Electronic Registered Delivery Services” (u daljem tekstu: EN 319 522), uključujući:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-2/st-1/t-3/pt-1",
+         "tekst": "(1) Part 1: Framework and Architecture,"
+        },
+        {
+         "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-2/st-1/t-3/pt-2",
+         "tekst": "(2) Part 2: Semantic Contents,"
+        },
+        {
+         "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-2/st-1/t-3/pt-3",
+         "tekst": "(3) Part 3: Formats,"
+        },
+        {
+         "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-2/st-1/t-3/pt-4",
+         "tekst": "(4) Part 4: Bindings:"
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-2/st-1"
+    },
+    {
+     "tekst": "– 319 522-4-1: message delivery binding,",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-2/st-2"
+    },
+    {
+     "tekst": "– 319 522-4-2: evidence and identification binding,",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-2/st-3"
+    },
+    {
+     "tekst": "– 319 522-4-3: capability/requirements binding;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-2/st-4/t-1",
+       "tekst": "4) ETSI EN 119 524-1 – „Electronic Signatures and Infrastructures (ESI); Testing Conformance and Interoperability of Electronic Registered Delivery Services; Part 1: Testing conformance”;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-2/st-4/t-2",
+       "tekst": "5) ETSI EN 119 524-2 – „Electronic Signatures and Infrastructures (ESI); Testing Conformance and Interoperability of Electronic Registered Delivery Services; Part 2: Test suites for interoperability testing of Electronic Registered Delivery Service Providers”;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-2/st-4/t-3",
+       "tekst": "6) zahtevima iz drugih standarda na koji standardi iz tač. 1)–5) ovog stava direktno i indirektno upućuju, kao i saglasno drugim standardima, dokumentima i preporukama koje se odnose na pružanje kvalifikovanih usluga od poverenja, utvrđenim ovim pravilnikom i drugim propisima donetim na osnovu Zakona o elektronskom dokumentu, elektronskoj identifikaciji i uslugama od poverenja u elektronskom poslovanju (u daljem tekstu: Zakon)."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-2/st-4"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Primena opštih odredbi za pružanje kvalifikovanih usluga od poverenja",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružalac usluge kvalifikovane elektronske dostave dužan je da, u skladu sa propisima koji uređuju uslove za pružanje kvalifikovanih usluga od poverenja, primenjuje opšte odredbe za pružanje kvalifikovanih usluga od poverenja koji se odnose na:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-3/st-1/t-1",
+       "tekst": "1) obavljanje kvalifikovanih usluga od poverenja u skladu sa propisima standardima i preporukama;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-3/st-1/t-2",
+       "tekst": "2) ugovor o pružanju kvalifikovanih usluga od poverenja;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-3/st-1/t-3",
+       "tekst": "3) sadržaj akata pružaoca usluge;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-3/st-1/t-4",
+       "tekst": "4) opšte uslove za pružanje usluga;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-3/st-1/t-5",
+       "tekst": "5) politiku pružanja usluge i praktična pravila za pružanje usluge;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-3/st-1/t-6",
+       "tekst": "6) informacionu bezbednost;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-3/st-1/t-7",
+       "tekst": "7) ljudske resurse;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-3/st-1/t-8",
+       "tekst": "8) osiguranje od odgovornosti za štetu nastalu vršenjem kvalifikovane usluge od poverenja;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-3/st-1/t-9",
+       "tekst": "9) korišćenje sigurnih uređaja i proizvoda;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-3/st-1/t-10",
+       "tekst": "10) čuvanje relevantnih informacija;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-3/st-1/t-11",
+       "tekst": "11) plan završetka rada pružaoca usluge."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Politika i praktična pravila pružanja usluge kvalifikovane elektronske dostave",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Politika pružanja usluge kvalifikovane elektronske dostave definiše zahteve koje treba da ispunjava usluga kvalifikovane elektronske dostave, dok praktična pravila pružanja usluge kvalifikovane elektronske dostave definišu operativne procedure u cilju ispunjenja tih zahteva, tj. način na koji pružalac usluge ispunjava tehničke, organizacione i proceduralne zahteve poslovanja koji su određeni u politici pružanja usluge kvalifikovane elektronske dostave, saglasno Zakonu i propisima kojima se uređuju uslovi za pružanje kvalifikovanih usluga od poverenja.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-4/st-1"
+    },
+    {
+     "tekst": "Politika pružanja usluge kvalifikovane elektronske dostave se definiše nezavisno od specifičnog operativnog okruženja pružaoca usluge, dok praktična pravila pružanja usluge kvalifikovane elektronske dostave daju detaljan opis organizacione strukture, operativnih procedura, kao i fizičko i računarsko okruženje pružaoca usluge, saglasno Zakonu i propisima kojima se uređuju uslovi za pružanje kvalifikovanih usluga od poverenja.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-4/st-2"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Uslovi koje treba da ispunjavaju politika i praktična pravila",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Politika pružanja usluge kvalifikovane elektronske dostave i praktična pravila pružanja usluge kvalifikovane elektronske dostave moraju biti usklađeni sa odredbama Zakona, odredbama propisa donetih na osnovu zakona, kao i zahtevima standarda koji su tim propisima propisani da se primenjuju.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-5/st-1"
+    },
+    {
+     "tekst": "Politika pružanja usluge kvalifikovane elektronske dostave i praktična pravila pružanja usluge kvalifikovane elektronske dostave treba da ispunjavaju zahteve iz standarda EN 319 521, uključujući zahteve iz drugih standarda na koje se iz tog standarda direktno i indirektno upućuje, a koji se odnose na politiku i praktična pravila pružanja usluge kvalifikovane elektronske dostave.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-5/st-2"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Uslovi za pružanje usluge kvalifikovane elektronske dostave",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružalac usluge dužan je da za pružanje usluge obezbedi sledeće uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-6/st-1/t-1",
+       "tekst": "1) zaključi ugovor o pružanju usluge kvalifikovane elektronske dostave sa korisnikom;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-6/st-1/t-2",
+       "tekst": "2) izvrši proveru identiteta korisnika prilikom registracije;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-6/st-1/t-3",
+       "tekst": "3) proveri identitet korisnika, odnosno izvrši autentikaciju i autorizaciju prilikom pristupa usluzi kvalifikovane elektronske dostave, na osnovu šeme identifikacije srednjeg ili višeg nivoa pouzdanosti u skladu sa Zakonom;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-6/st-1/t-4",
+       "tekst": "4) vrši proveru identiteta pošiljaoca pre izvršene kvalifikovane elektronske dostave;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-6/st-1/t-5",
+       "tekst": "5) vrši proveru identiteta primaoca pre izvršene kvalifikovane elektronske dostave;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-6/st-1/t-6",
+       "tekst": "6) poseduje podatke da je sadržaj elektronske poruke primljen, prosleđen i preuzet;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-6/st-1/t-7",
+       "tekst": "7) obezbedi da elektronska poruka sadrži sve propisane elemente;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-6/st-1/t-8",
+       "tekst": "8) obezbedi da u toku vršenja kvalifikovane elektronske dostave nije bilo promene sadržaja podataka;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-6/st-1/t-9",
+       "tekst": "9) obavesti primaoca i pošiljaoca u slučaju izmene sadržaja podataka prilikom pružanja usluge kvalifikovane elektronske dostave;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-6/st-1/t-10",
+       "tekst": "10) obezbedi da vreme slanja, primanja, prosleđivanja i preuzimanja elektronske poruke bude potvrđeno kvalifikovanim elektronskim vremenskim žigom;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-6/st-1/t-11",
+       "tekst": "11) obezbedi elektronsko čuvanje podataka o izvršenju kvalifikovane elektronske dostave odnosno o pojedinačnim dostavama u skladu sa standardom ETSI TS 119 511 – „Policy&security requirements for trust service providers providing long-term preservation of digital signatures or unsigned data using signature techniques” i standardom ETSI TS 119 512 – „Protocols for trust service providers providing long-term preservation of digital signatures or unsigned data using signature techniques”;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-6/st-1/t-12",
+       "tekst": "12) obezbedi čuvanje relevantnih informacija;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-6/st-1/t-13",
+       "tekst": "13) brisana je (vidi član 1. Pravilnika - 74/2021-40)"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-6/st-1/t-14",
+       "tekst": "14) obezbedi ažuran spisak korisnika usluge i servis putem koga drugi pružaoci usluge izvršavaju proveru adrese korisnika;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-6/st-1/t-15",
+       "tekst": "15) da u okviru svoje usluge omoguće prijem i slanje poruka i kada je pošiljalac ili primalac poruke korisnik drugog pružaoca usluge kvalifikovane elektronske dostave;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-6/st-1/t-16",
+       "tekst": "16) da omoguće obaveštavanje pošiljaoca o prosleđivanju i preuzimanju dostavljene elektronske poruke koja je izvršena na platformi drugog pružaoca usluge."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-6/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Provera identiteta i registracija korisnika",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Registracija korisnika usluge kvalifikovane elektronske dostave vrši se na zahtev korisnika, tako što je pružalac usluge dužan da pri registraciji korisnika obezbedi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-7/st-1/t-1",
+       "tekst": "1) da pre uspostavljanja ugovornog odnosa sa korisnikom, javno informiše korisnika na jasnom i razumljivom jeziku o relevantnim uslovima korišćenja usluge kvalifikovane elektronske dostave;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-7/st-1/t-2",
+       "tekst": "2) da se, ukoliko se korisnik identifikuje kao fizičko lice, utvrdi i proveri identitet korisnika, i to:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-7/st-1/t-2/pt-1",
+         "tekst": "(1) uz fizičko prisustvo, a na osnovu lične karte, putne isprave, strane putne isprave, putne isprave za strance ili lične karte za strance, ili"
+        },
+        {
+         "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-7/st-1/t-2/pt-2",
+         "tekst": "(2) putem javne isprave koja služi kao sredstvo identifikacije na daljinu, u skladu sa zakonom, ili"
+        },
+        {
+         "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-7/st-1/t-2/pt-3",
+         "tekst": "(3) putem identifikacije na daljinu u skladu sa zakonom;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-7/st-1/t-3",
+       "tekst": "3) da se, ukoliko se korisnik identifikuje kao pravno lice:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-7/st-1/t-3/pt-1",
+         "tekst": "(1) u skladu sa tačkom 2) ovog stava utvrdi i proveri identitet ovlašćenog lica korisnika koje u ime korisnika podnosi zahtev za uslugu kvalifikovane elektronske dostave;"
+        },
+        {
+         "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-7/st-1/t-3/pt-2",
+         "tekst": "(2) proveri ovlašćenje na bazi akta korisnika kojim se ovlašćeno lice ovlašćuje da u ime korisnika zahteva uslugu kvalifikovane elektronske dostave;"
+        },
+        {
+         "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-7/st-1/t-3/pt-3",
+         "tekst": "(3) proveri podatke o korisniku kao pravnom licu na bazi uvida u podatke Agencije za privredne registre ili na bazi akta nadležnog organa o registraciji pravnog lica;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-7/st-1/t-4",
+       "tekst": "4) da se od korisnika pribave tačne i pouzdane informacije o fizičkoj adresi, ili drugim atributima, koji opisuju kako se korisnik može kontaktirati;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-7/st-1/t-5",
+       "tekst": "5) da se sa korisnikom zaključi ugovor."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-7/st-1"
+    },
+    {
+     "tekst": "Prilikom registracije korisnika pružalac usluge dužan je da ispuni i druge uslove predviđene propisom kojim se uređuju uslovi za pružanje kvalifikovanih usluga od poverenja.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Slanje elektronske poruke",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Slanje elektronske poruke u okviru usluge kvalifikovane elektronske dostave vrši se tako što pošiljalac elektronsku poruku šalje pružaocu usluge sa kojim ima zaključen ugovor radi slanja primaocu.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-8/st-1"
+    },
+    {
+     "tekst": "Pružalac usluge je u obavezi da prilikom pružanja usluge kvalifikovane elektronske dostave izda dve potvrde pošiljaocu, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-8/st-2/t-1",
+       "tekst": "1) potvrdu da je primio elektronsku poruku pošiljaoca i prosledio je primaocu;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-8/st-2/t-2",
+       "tekst": "2) potvrdu da je primalac preuzeo dostavljenu elektronsku poruku."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-8/st-2"
+    },
+    {
+     "tekst": "Ukoliko pošiljalac i primalac imaju zaključen ugovor sa istim pružaocem usluge, elektronska poruka se prosleđuje direktno primaocu.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-8/st-3"
+    },
+    {
+     "tekst": "Ukoliko pošiljalac i primalac nemaju zaključen ugovor sa istim pružaocem usluge, elektronska poruka se prosleđuje pružaocu usluge sa kojim primalac ima zaključen ugovor.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-8/st-4"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Sadržaj potvrde prijema elektronske poruke od strane pružaoca usluge",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Potvrda o prijemu elektronske poruke iz člana 8. stav 2. tačka 1) ovog pravilnika sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-9/st-1/t-1",
+       "tekst": "1) identifikacionu oznaku elektronske poruke koju je dodelio pružalac usluge;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-9/st-1/t-2",
+       "tekst": "2) podatke o pošiljaocu i primaocu, i to:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-9/st-1/t-2/pt-1",
+         "tekst": "(1) za fizičko lice: ime i prezime,"
+        },
+        {
+         "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-9/st-1/t-2/pt-2",
+         "tekst": "(2) za pravno lice: naziv, matični broj, odnosno jedinstvenu identifikacionu oznaku u skladu sa pravnom regulativom države,"
+        },
+        {
+         "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-9/st-1/t-2/pt-3",
+         "tekst": "(3) adresu za elektronsku dostavu;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-9/st-1/t-3",
+       "tekst": "3) podatke koji povezuju potvrdu sa sadržajem elektronske poruke;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-9/st-1/t-4",
+       "tekst": "4) datum i vreme kada je pružalac usluge primio elektronsku poruku pošiljaoca;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-9/st-1/t-5",
+       "tekst": "5) datum i vreme kada je elektronska poruka prosleđena primaocu, odnosno njegovom pružaocu usluge."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Sadržaj potvrde dostave elektronske poruke primaocu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružalac usluge je dužan da u okviru softverskog rešenja za elektronsku dostavu obezbedi primaocu da potvrdi dostavu, odnosno prijem elektronske poruke, čime se elektronska poruka smatra dostavljenom.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-10/st-1"
+    },
+    {
+     "tekst": "Nakon dobijanja potvrde o prijemu elektronske poruke od strane primaoca, pružalac usluge je u obavezi da bez odlaganja o tome obavesti pošiljaoca.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-10/st-2"
+    },
+    {
+     "tekst": "Potvrda iz stava 2. ovog člana mora najmanje da sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-10/st-3/t-1",
+       "tekst": "1) identifikacionu oznaku elektronske poruke koju je dodelio pružalac usluge;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-10/st-3/t-2",
+       "tekst": "2) podatke o pošiljaocu i primaocu, i to:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-10/st-3/t-2/pt-1",
+         "tekst": "(1) za fizičko lice: ime i prezime,"
+        },
+        {
+         "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-10/st-3/t-2/pt-2",
+         "tekst": "(2) za pravno lice: naziv, matični broj, odnosno jedinstvenu identifikacionu oznaku u skladu sa pravnom regulativom države,"
+        },
+        {
+         "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-10/st-3/t-2/pt-3",
+         "tekst": "(3) adresu za elektronsku dostavu;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-10/st-3/t-3",
+       "tekst": "3) podatke koji povezuju potvrdu sa sadržajem elektronske poruke;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-10/st-3/t-4",
+       "tekst": "4) datum i vreme kada je prosleđena elektronska poruka dostavljena, odnosno preuzeta od strane primaoca."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-10/st-3"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Upotreba naprednog elektronskog pečata",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Potvrde iz čl. 9 i 10. ovog pravilnika pružalac usluge dostavlja automatski u elektronskom obliku potpisane naprednim elektronskim pečatom, a na zahtev ih može izdati u elektronskom ili papirnom obliku.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-11/st-1"
+    },
+    {
+     "tekst": "Napredni elektronski pečat iz stava 1. ovog člana mora da ispunjava uslove definisane zakonom koji uređuje kvalifikovane usluge od poverenja.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-11/st-2"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Čuvanje relevantnih informacija",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružalac usluge je dužan da potvrde iz člana 8. stav 2. ovog pravilnika čuva i učini dostupnim korisniku.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-12/st-1"
+    },
+    {
+     "tekst": "Pored potvrda iz stava 1. ovog člana, pružalac usluge je dužan da čuva i:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-12/st-2/t-1",
+       "tekst": "1) podatke o utvrđivanju i potvrdi identiteta korisnika;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-12/st-2/t-2",
+       "tekst": "2) podatke o utvrđivanju identiteta pošiljaoca pre izvršene kvalifikovane elektronske dostave;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-12/st-2/t-3",
+       "tekst": "3) podatke o proveri i utvrđivanju identiteta primaoca pre izvršene kvalifikovane elektronske dostave;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-12/st-2/t-4",
+       "tekst": "4) podatke da je sadržaj elektronske poruke primljen i prosleđen;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-12/st-2/t-5",
+       "tekst": "5) podatke da je sadržaj dostavljene elektronske poruke preuzet;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-12/st-2/t-6",
+       "tekst": "6) dokaze da nije bilo promene sadržaja podataka u toku vršenja kvalifikovane elektronske dostave;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-12/st-2/t-7",
+       "tekst": "7) podatke o vremenu slanja, primanja, prosleđivanja i preuzimanja elektronske poruke, koji su potvrđeni kvalifikovanim elektronskim vremenskim žigom."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-12/st-2"
+    },
+    {
+     "tekst": "Pružalac usluge je dužan da obezbedi poverljivost, integritet i dostupnost podataka iz st. 1. i 2. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-12/st-3"
+    },
+    {
+     "tekst": "Podaci iz st. 1. i 2. ovog člana se čuvaju trajno.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-12/st-4"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Ljudski resursi koje zapošljava pružalac usluge",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružalac usluge obezbeđuje neophodne ljudske resurse, odnosno zaposlene koji moraju da poseduju ekspertsko znanje, iskustvo i neophodnu kvalifikaciju za uslugu koja se pruža, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-13/st-1/t-1",
+       "tekst": "1) najmanje dva zaposlena sa stečenim obrazovanjem iz oblasti informaciono-komunikacionih tehnologija na osnovnim akademskim ili osnovnim strukovnim studijama i radnim iskustvom od najmanje tri godine u oblasti održavanja i bezbednosti informacionih sistema i položen najmanje jedan od ispita: CompTIA Security+, ISC2 CISSP ili SANS GSEC, kao i da zaposleni redovno, a najmanje jednom godišnje pohađaju obuke i seminare u cilju obnavljanja znanja o novim bezbednosnim pretnjama i aktuelnim bezbednosnim procedurama;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-13/st-1/t-2",
+       "tekst": "2) najmanje dva zaposlena sa stečenim obrazovanjem iz oblasti informacionih sistema na osnovnim akademskim studijama i pet godina radnog iskustva u oblasti informacionih sistema i položen najmanje jedan od ispita: ISC2 CISSP ispit ili SANS GSEC, kao i da zaposleni redovno, a najmanje jednom godišnje pohađaju obuke i seminare u cilju obnavljanja znanja o novim bezbednosnim pretnjama i aktuelnim bezbednosnim procedurama."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Razmena elektronskih poruka između pružalaca usluge kvalifikovane elektronske dostave",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Razmena elektronskih poruka između pružalaca usluge kvalifikovane elektronske dostave omogućava pružaocima usluge da vrše proveru adresa korisnika drugog pružaoca usluge, čime se omogućava prijem i slanje poruka i kada je pošiljalac ili primalac poruke korisnik drugog pružaoca usluge kvalifikovane elektronske dostave.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-14/st-1"
+    },
+    {
+     "tekst": "Pružalac usluge je dužan da svim drugim pružaocima usluge dostavi parametre za pristup servisu za proveru podataka o adresama svojih korisnika, koji na upit daje informaciju o postojanju konkretne adrese u spisku korisnika pružaoca usluge.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-14/st-2"
+    },
+    {
+     "tekst": "Pristup servisu mora da funkcioniše na principu autorizovanog upita za proveru podataka o adresi korisnika usluge.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-14/st-3"
+    },
+    {
+     "tekst": "Svaki pružalac usluge dužan je da drugom pružaocu usluge omogući pristup servisu za proveru podataka o adresi korisnika, na osnovu autorizovanog upita.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-14/st-4"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Završna odredba",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbijeˮ.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-15/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-pruzanje-usluge-kvalifikovane-elektronske-dostave-i-sadrzaju-potvr/cl-15"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "15",
+   "tekst": [
+    "Broj 110-00-74/2020-12",
+    "U Beogradu, 30. juna 2020. godine",
+    "Ministar,",
+    "dr Rasim Ljajić, s.r."
+   ]
+  }
+ ]
+}

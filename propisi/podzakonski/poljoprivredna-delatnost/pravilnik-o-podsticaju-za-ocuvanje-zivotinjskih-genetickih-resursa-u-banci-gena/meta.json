@@ -1,0 +1,71 @@
+{
+  "id": "pravilnik-o-podsticaju-za-ocuvanje-zivotinjskih-genetickih-resursa-u-banci-gena",
+  "naziv": "Pravilnik o podsticaju za očuvanje životinjskih genetičkih resursa u banci gena",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-podsticajima-u-poljoprivredi-i-ruralnom-razvoju",
+      "clanovi": [
+        "34"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "7. Poljoprivreda i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-11-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "99/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e68bc8e5-64d0-4915-8826-f0a449e561c2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e68bc8e5-64d0-4915-8826-f0a449e561c2?lawActId=436470",
+    "pis_guid": "e68bc8e5-64d0-4915-8826-f0a449e561c2",
+    "pis_id": 436470,
+    "verzija_guid": "ACA13ABD-10C0-43A9-83F7-5D32038A9028",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2023/99/5",
+    "glasnici_u_pis": [
+      "99/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3fea11fa9f4a1fb47ed174b6c6166fd23d70097e24b3832315f5f1e94ee2c4d1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

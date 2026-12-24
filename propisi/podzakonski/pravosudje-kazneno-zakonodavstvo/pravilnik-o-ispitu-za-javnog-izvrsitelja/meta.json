@@ -1,0 +1,70 @@
+{
+  "id": "pravilnik-o-ispitu-za-javnog-izvrsitelja",
+  "naziv": "Pravilnik o ispitu za javnog izvršitelja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar pravde",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-izvrsenju-i-obezbedjenju",
+      "clanovi": [
+        "472",
+        "473"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "11. Postupci u oblasti građanskog prava, upravni i ostali postupci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "58/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-06-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "58/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/95694c0a-6535-48ca-ae1e-6cc8ead9d14d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/95694c0a-6535-48ca-ae1e-6cc8ead9d14d?lawActId=405099",
+    "pis_guid": "95694c0a-6535-48ca-ae1e-6cc8ead9d14d",
+    "pis_id": 405099,
+    "verzija_guid": "BC4291C5-BEAD-454F-82DA-6E83F8293D5F",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2016/58/3",
+    "glasnici_u_pis": [
+      "58/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e6b40bad06a63fec43663ecdf752882f977a8a52c1a004532be420814c3d131b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-unutrasnjem-redu-i-cuvarskoj-sluzbi-specijalnog-rezervata-prirode-slano-kopovo",
+  "naziv": "Pravilnik o unutrašnjem redu i čuvarskoj službi Specijalnog rezervata prirode ,,Slano kopovo”",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor ,,Lovačkog udruženja Novi Bečej”",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "56"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "80/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-09-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e4768a4a-62b4-43dd-8bfe-7d68cbdf00d1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e4768a4a-62b4-43dd-8bfe-7d68cbdf00d1?lawActId=425166",
+    "pis_guid": "e4768a4a-62b4-43dd-8bfe-7d68cbdf00d1",
+    "pis_id": 425166,
+    "verzija_guid": "9E4EE720-EB12-45DF-A213-390615F916A9",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2013/80/1",
+    "glasnici_u_pis": [
+      "80/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8875f65adf78b2e6a5a668f3458b1bc81bc3cdac829c186ec91c90b8774de4cb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

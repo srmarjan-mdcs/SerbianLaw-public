@@ -1,0 +1,71 @@
+{
+  "id": "pravilnik-o-nacinu-obucavanja-osposobljavanja-nastavnim-planovima-i-programima-subjekata-i",
+  "naziv": "Pravilnik o načinu obučavanja, osposobljavanja, nastavnim planovima i programima subjekata i snaga sistema smanjenja rizika od katastrofa i upravljanja vanrednim situacijama",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar unutrašnjih poslova",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-smanjenju-rizika-od-katastrofa-i-upravljanju-vanrednim-situacijama",
+      "clanovi": [
+        "101"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "12. Vanredne situacije (civilna zaštita, elementarne i druge nepogode)"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "128/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-10-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "128/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b44d02f3-16af-4fdd-8d33-8f6e08de956a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b44d02f3-16af-4fdd-8d33-8f6e08de956a?lawActId=431082",
+    "pis_guid": "b44d02f3-16af-4fdd-8d33-8f6e08de956a",
+    "pis_id": 431082,
+    "verzija_guid": "EC07F656-F267-4A08-A9E6-7F14A3A364E3",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2020/128/3",
+    "glasnici_u_pis": [
+      "128/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "320d203e8c2241b901383b7bb6cf72e25bc519da9b49794b72ccfa313f331652",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

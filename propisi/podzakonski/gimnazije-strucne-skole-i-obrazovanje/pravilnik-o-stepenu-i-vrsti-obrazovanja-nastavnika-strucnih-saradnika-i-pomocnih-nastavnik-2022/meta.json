@@ -1,0 +1,80 @@
+{
+  "id": "pravilnik-o-stepenu-i-vrsti-obrazovanja-nastavnika-strucnih-saradnika-i-pomocnih-nastavnik-2022",
+  "naziv": "Pravilnik o stepenu i vrsti obrazovanja nastavnika, stručnih saradnika i pomoćnih nastavnika u stručnim školama u području rada Hidrometeorologija",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar prosvete, nauke i tehnološkog razvoja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja",
+      "clanovi": [
+        "141"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "PROPISI IZ OBLASTI PROSVETE",
+    "III GIMNAZIJE, STRUČNE ŠKOLE I OBRAZOVANjE ODRASLIH",
+    "2. Stručne škole",
+    "2.4 Prirodno-matematička struka"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/04471db5-2063-44c4-8c04-f22127061e8e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/04471db5-2063-44c4-8c04-f22127061e8e?lawActId=433967",
+    "pis_guid": "04471db5-2063-44c4-8c04-f22127061e8e",
+    "pis_id": 433967,
+    "verzija_guid": "95AE2D2A-3E87-4C56-B15E-DA405AE7CC42",
+    "eli": "/eli/rep/pg/ministarstva/pravilnik/2022/4/9",
+    "glasnici_u_pis": [
+      "4/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0ca066b1dc69858a9badde5c19b4cc2379163ed1be1d6dc1e5b189e99c18943e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[4/2022].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

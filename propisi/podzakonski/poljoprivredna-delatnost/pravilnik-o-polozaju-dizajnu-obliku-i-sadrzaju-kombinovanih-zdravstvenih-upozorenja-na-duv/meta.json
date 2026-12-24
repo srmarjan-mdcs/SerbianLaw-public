@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-polozaju-dizajnu-obliku-i-sadrzaju-kombinovanih-zdravstvenih-upozorenja-na-duv",
+  "naziv": "Pravilnik o položaju, dizajnu, obliku i sadržaju kombinovanih zdravstvenih upozorenja na duvanskim proizvodima",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-duvanu",
+      "clanovi": [
+        "77v"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "6. Duvan"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "92/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-09-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ccd5d88f-137c-4138-bce0-6075c859b81e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ccd5d88f-137c-4138-bce0-6075c859b81e?lawActId=440665",
+    "pis_guid": "ccd5d88f-137c-4138-bce0-6075c859b81e",
+    "pis_id": 440665,
+    "verzija_guid": "e3a863ac-aed5-4755-8b79-f2715d36dc41",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2026/92/3",
+    "glasnici_u_pis": [
+      "92/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "21c5a3b3cb612abebb152fa9ebe491b2282d03a85191437a17447a3b3f5c5900",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

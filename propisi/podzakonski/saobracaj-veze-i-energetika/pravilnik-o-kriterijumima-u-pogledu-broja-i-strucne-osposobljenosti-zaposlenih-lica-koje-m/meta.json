@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-kriterijumima-u-pogledu-broja-i-strucne-osposobljenosti-zaposlenih-lica-koje-m",
+  "naziv": "Pravilnik o kriterijumima u pogledu broja i stručne osposobljenosti zaposlenih lica koje moraju da ispune korisnici i imenovana tela u oblasti opreme pod pritiskom",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rudarstva i energetike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "367v"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "114/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-11-30"
+    },
+    {
+      "broj": "46/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-04-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "46/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/49b30217-1a79-42fd-8da8-945d822a87c3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/49b30217-1a79-42fd-8da8-945d822a87c3?lawActId=433857",
+    "pis_guid": "49b30217-1a79-42fd-8da8-945d822a87c3",
+    "pis_id": 433857,
+    "verzija_guid": "E6531DCB-CA56-4FD0-92CC-9B59470CB7A8",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2021/114/4",
+    "glasnici_u_pis": [
+      "114/2021",
+      "46/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2e39bece2766e3b3365ae5926ef93960b7c879280934285f7b81468a32d96c70",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

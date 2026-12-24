@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-uslovima-zastite-zivotne-sredine-koje-moraju-da-ispune-korisnici-ipard-podstic",
+  "naziv": "Pravilnik o uslovima zaštite životne sredine koje moraju da ispune korisnici IPARD podsticaja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zaštite životne sredine i ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-zivotne-sredine",
+      "clanovi": [
+        "101a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-04-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "26/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bff165eb-8de7-49ea-827e-fd458b500b9c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bff165eb-8de7-49ea-827e-fd458b500b9c?lawActId=428170",
+    "pis_guid": "bff165eb-8de7-49ea-827e-fd458b500b9c",
+    "pis_id": 428170,
+    "verzija_guid": "61740AC8-DE58-42D0-8747-44BE1F2470FA",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/26/2",
+    "glasnici_u_pis": [
+      "26/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2d900e706e0dee5123e8532693c8fa50fb4fca528a0859e3e2cd05ac23dff034",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

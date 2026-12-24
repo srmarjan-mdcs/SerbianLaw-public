@@ -1,0 +1,68 @@
+{
+  "id": "uredba-komisije-ez-broj-547-99-od-12-marta-1999-godine-kojom-se-menja-uredba-komisije-ez-b",
+  "naziv": "Uredba Komisije (EZ) broj 547/99 od 12. marta 1999. godine kojom se menja Uredba Komisije (EZ) broj 2802/95  u vezi sa svrstavanjem određenih roba prema Kombinovanoj nomenklaturi",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "8. Propisi Evropske unije",
+    "8.15 Propisi objavljeni u 2012. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "90/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-09-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "90/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/44accff2-b00b-4a21-8eec-f7bfd87215ed",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/44accff2-b00b-4a21-8eec-f7bfd87215ed?lawActId=417413",
+    "pis_guid": "44accff2-b00b-4a21-8eec-f7bfd87215ed",
+    "pis_id": 417413,
+    "verzija_guid": "8A60BD26-B6FA-4879-9383-5CDC5CD31C47",
+    "eli": "/eli/rep/sgrs/ministarstva/uredba/2012/90/10",
+    "glasnici_u_pis": [
+      "90/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4f12c6cf374307efd8be3e39824b98856190afc24cce6ecec9b9148fbe7c90db",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

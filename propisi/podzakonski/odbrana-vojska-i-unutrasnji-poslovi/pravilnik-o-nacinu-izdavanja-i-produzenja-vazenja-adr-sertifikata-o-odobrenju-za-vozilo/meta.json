@@ -1,0 +1,70 @@
+{
+  "id": "pravilnik-o-nacinu-izdavanja-i-produzenja-vazenja-adr-sertifikata-o-odobrenju-za-vozilo",
+  "naziv": "Pravilnik o načinu izdavanja i produženja važenja ADR sertifikata o odobrenju za vozilo",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-transportu-opasne-robe",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "5. Oružje, municija, opasne i eksplozivne materije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "16/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-03-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c69fd9aa-04c5-424f-a683-b13ed70c74e6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c69fd9aa-04c5-424f-a683-b13ed70c74e6?lawActId=436952",
+    "pis_guid": "c69fd9aa-04c5-424f-a683-b13ed70c74e6",
+    "pis_id": 436952,
+    "verzija_guid": "5ebd2f69-c7b4-4eb0-9403-6a048807aad0",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2024/16/3",
+    "glasnici_u_pis": [
+      "16/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "57c38f201019080a8e82bf1696c4e7a9e9553beb9471d2d3b2d6e2910ef16b55",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

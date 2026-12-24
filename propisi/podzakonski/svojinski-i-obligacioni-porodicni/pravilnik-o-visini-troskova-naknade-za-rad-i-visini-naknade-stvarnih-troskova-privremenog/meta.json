@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-visini-troskova-naknade-za-rad-i-visini-naknade-stvarnih-troskova-privremenog",
+  "naziv": "Pravilnik o visini troškova naknade za rad i visini naknade stvarnih troškova privremenog zastupnika kapitala",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privatizaciji",
+      "clanovi": [
+        "44"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "2. Privatizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b541dff2-8bbf-4939-bbcd-b10283721bd6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b541dff2-8bbf-4939-bbcd-b10283721bd6?lawActId=420142",
+    "pis_guid": "b541dff2-8bbf-4939-bbcd-b10283721bd6",
+    "pis_id": 420142,
+    "verzija_guid": "8490C177-BCB1-4F02-B9C9-7E56463D9528",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2016/109/3",
+    "glasnici_u_pis": [
+      "109/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "804d26af8e401ad51bcf3a5b392bdcb2fc6beb9eefba6a660b381d9f00237d5f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-organizovanju-sluzbe-trazenja-u-crvenom-krstu-srbije",
+  "naziv": "Pravilnik o organizovanju Službe traženja u Crvenom krstu Srbije",
+  "vrsta": "pravilnik",
+  "donosilac": "Skupština Crvenog krsta Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu Zakona o vršenju javnih ovlašćenja i načinu obezbeđivanja sredstava Crvenog krsta Srbije („Službeni glasnik SRS“, broj 6/79), člana 11. stav 2. Pravilnika o organizovanju Službe traženja u Crvenom krstu Jugoslavije („Službeni list SFRJ“, broj 13/80) i člana 80. Statuta Crvenog krsta Srbije",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "13. Humanitarne organizacije, donacije i humanitarna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/1984",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1984-01-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/1984",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cc2433c4-bdc9-4ca5-b0b9-b26bd12d6ea1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cc2433c4-bdc9-4ca5-b0b9-b26bd12d6ea1?lawActId=280124",
+    "pis_guid": "cc2433c4-bdc9-4ca5-b0b9-b26bd12d6ea1",
+    "pis_id": 280124,
+    "verzija_guid": "BEF3A45C-ADD5-457E-A508-6E1CB93B42A4",
+    "eli": "/eli/rep/sgsrs/drugeorganizacije/pravilnik/1984/1/1",
+    "glasnici_u_pis": [
+      "1/1984"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d71dded8111afb5befe9e5fc1ab3182506aa05a7f4e52e4822f88120a4940657",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

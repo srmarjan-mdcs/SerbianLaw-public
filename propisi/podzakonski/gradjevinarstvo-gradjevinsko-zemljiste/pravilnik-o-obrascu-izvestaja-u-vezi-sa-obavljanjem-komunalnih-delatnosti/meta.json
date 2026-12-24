@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-obrascu-izvestaja-u-vezi-sa-obavljanjem-komunalnih-delatnosti",
+  "naziv": "Pravilnik o obrascu izveštaja u vezi sa obavljanjem komunalnih delatnosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-komunalnim-delatnostima",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "4. Komunalne delatnosti"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6e24428c-2845-41f0-a2d2-d464d7943211",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6e24428c-2845-41f0-a2d2-d464d7943211?lawActId=439929",
+    "pis_guid": "6e24428c-2845-41f0-a2d2-d464d7943211",
+    "pis_id": 439929,
+    "verzija_guid": "478d898e-19c5-4dd4-b83e-fb36396132bf",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2026/31/2",
+    "glasnici_u_pis": [
+      "31/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9547046a3ed22bceea8935f112ca9f5b9a8d53307fb1d30ef6a3c875ba06056b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

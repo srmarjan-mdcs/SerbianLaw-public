@@ -1,0 +1,102 @@
+{
+  "id": "pravilnik-o-odredjivanju-sidrista",
+  "naziv": "Pravilnik o određivanju sidrišta",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama",
+      "clanovi": [
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-03-27"
+    },
+    {
+      "broj": "55/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-07-16"
+    },
+    {
+      "broj": "96/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-10-08"
+    },
+    {
+      "broj": "78/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-07-13"
+    },
+    {
+      "broj": "88/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-08-05"
+    },
+    {
+      "broj": "137/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-12-09"
+    },
+    {
+      "broj": "81/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-09-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "81/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/beac2194-6853-4386-a9f1-a3ad13026c83",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/beac2194-6853-4386-a9f1-a3ad13026c83?lawActId=436061",
+    "pis_guid": "beac2194-6853-4386-a9f1-a3ad13026c83",
+    "pis_id": 436061,
+    "verzija_guid": "63B8AFBA-6A17-4D10-9DAF-152C185933EC",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2015/30/4",
+    "glasnici_u_pis": [
+      "30/2015",
+      "55/2018",
+      "96/2021",
+      "78/2022",
+      "88/2022",
+      "137/2022",
+      "81/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5cd943d486de9975788baa16d8d8378a1acc55fef8ae3de56d31d8a6e8c09d49",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

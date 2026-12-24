@@ -1,0 +1,68 @@
+{
+  "id": "uredba-komisije-eez-broj-2723-90-od-24-septembra-1991-godine-kojom-se-zamenjuju-oznake-ust",
+  "naziv": "Uredba Komisije (EEZ) broj 2723/90 od 24. septembra 1991. godine kojom se zamenjuju oznake ustanovljene na osnovu nomenklature Zajedničke carinske tarife na snazi od 31. decembra 1987. godine sa oznakama koje su ustanovljene na osnovu Kombinovane nomenklature, u određenim Uredbama u vezi sa svrstavanjem robe",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "8. Propisi Evropske unije",
+    "8.14 Propisi objavljeni u 2013. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "112/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-12-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "112/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/baf14cfb-ce0c-4c42-a9ce-20eb3b21bcde",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/baf14cfb-ce0c-4c42-a9ce-20eb3b21bcde?lawActId=417264",
+    "pis_guid": "baf14cfb-ce0c-4c42-a9ce-20eb3b21bcde",
+    "pis_id": 417264,
+    "verzija_guid": "5BDE5358-0305-44F6-976B-D9DAD8301867",
+    "eli": "/eli/rep/sgrs/ministarstva/uredba/2013/112/11",
+    "glasnici_u_pis": [
+      "112/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b12750ec2b6406b32627a47ed78add95b347666d9d353beae3a1f1c171d09e72",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

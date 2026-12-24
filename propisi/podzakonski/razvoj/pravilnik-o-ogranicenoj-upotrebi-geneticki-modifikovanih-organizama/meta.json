@@ -1,0 +1,79 @@
+{
+  "id": "pravilnik-o-ogranicenoj-upotrebi-geneticki-modifikovanih-organizama",
+  "naziv": "Pravilnik o ograničenoj upotrebi genetički modifikovanih organizama",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-geneticki-modifikovanim-organizmima",
+      "clanovi": [
+        "3",
+        "4"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "4. Kvalitet predmeta opšte upotrebe i životnih namirnica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-11-15"
+    },
+    {
+      "broj": "69/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-07-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "69/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cccff2ec-dc8d-481b-af16-ea1f36a4ed3b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cccff2ec-dc8d-481b-af16-ea1f36a4ed3b?lawActId=319423",
+    "pis_guid": "cccff2ec-dc8d-481b-af16-ea1f36a4ed3b",
+    "pis_id": 319423,
+    "verzija_guid": "BFBF83A1-85FB-4D8A-ABD6-1CDAFEFA6B3B",
+    "eli": "/eli/rep/slsrj/ministarstva/pravilnik/2002/62/2",
+    "glasnici_u_pis": [
+      "62/2002",
+      "69/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ebf27047f13727b25698696eeb0c29eb58bd161cd854c60bf65ec6a4051afe3d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 10 brojeva članova: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

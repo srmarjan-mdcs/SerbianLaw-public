@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb",
+  "naziv": "Pravilnik o zajedničkoj bezbednosnoj metodi za procenu i ocenu rizika i uslovima koje treba da ispuni telo za ocenu rizika",
+  "vrsta": "pravilnik",
+  "donosilac": "Vršilac dužnosti direktora Direkcije za železnice",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-u-zeleznickom-saobracaju",
+      "clanovi": [
+        "7"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-05-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e157583e-f353-4784-b6f7-f6bb561c901a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e157583e-f353-4784-b6f7-f6bb561c901a?lawActId=434032",
+    "pis_guid": "e157583e-f353-4784-b6f7-f6bb561c901a",
+    "pis_id": 434032,
+    "verzija_guid": "9DD399C1-CBF3-4F0C-A4CE-894C8A36EBBA",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2022/62/1",
+    "glasnici_u_pis": [
+      "62/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b15d1908a6e2f1c1f4844fd032aef779a419749837c8a9a542dcbc82b4bb27cb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

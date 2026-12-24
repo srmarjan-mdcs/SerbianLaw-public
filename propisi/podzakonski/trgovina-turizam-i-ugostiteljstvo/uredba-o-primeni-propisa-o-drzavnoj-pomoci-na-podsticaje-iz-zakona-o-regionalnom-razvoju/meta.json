@@ -1,0 +1,75 @@
+{
+  "id": "uredba-o-primeni-propisa-o-drzavnoj-pomoci-na-podsticaje-iz-zakona-o-regionalnom-razvoju",
+  "naziv": "Uredba o primeni propisa o državnoj pomoći na podsticaje iz Zakona o regionalnom razvoju",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kontroli-drzavne-pomoci",
+      "clanovi": [
+        "25"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-regionalnom-razvoju",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "3. Zaštita konkurencije i kontrola državne pomoći"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "116/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-12-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "116/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f451bc2f-6018-488f-af4a-f583b067f624",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f451bc2f-6018-488f-af4a-f583b067f624?lawActId=227579",
+    "pis_guid": "f451bc2f-6018-488f-af4a-f583b067f624",
+    "pis_id": 227579,
+    "verzija_guid": "B9D42161-1699-4C79-BC59-6E6EC2591E00",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2012/116/1",
+    "glasnici_u_pis": [
+      "116/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a0860b0738acb6076215e7e7747dfc97e82d20a4c0616dd87167c06de1a60fc2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-uslovima-nacinu-i-organizaciji-vrsenja-imunizacije-seroprofilakse-i-hemioprofi",
+  "naziv": "Pravilnik o uslovima, načinu i organizaciji vršenja imunizacije, seroprofilakse i hemioprofilakse protiv zaraznih bolesti",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "2. Zdravstvena zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "28/1977",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1977-07-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "28/1977",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f043ecc6-b0a5-40bd-9b22-07267cdb9a49",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f043ecc6-b0a5-40bd-9b22-07267cdb9a49?lawActId=418403",
+    "pis_guid": "f043ecc6-b0a5-40bd-9b22-07267cdb9a49",
+    "pis_id": 418403,
+    "verzija_guid": "70874E16-6373-4903-A784-DBC97BE5170E",
+    "eli": "/eli/rep/sgsrs/ministarstva/pravilnik/1977/28/2",
+    "glasnici_u_pis": [
+      "28/1977"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7911cb5d36df950ab788997718404dfe9b05c1986dc3d6e7e9a3e1fd72bceffc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

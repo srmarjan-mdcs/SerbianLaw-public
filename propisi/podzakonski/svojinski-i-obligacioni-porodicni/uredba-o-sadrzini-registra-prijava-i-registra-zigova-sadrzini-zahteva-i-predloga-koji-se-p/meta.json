@@ -1,0 +1,90 @@
+{
+  "id": "uredba-o-sadrzini-registra-prijava-i-registra-zigova-sadrzini-zahteva-i-predloga-koji-se-p",
+  "naziv": "Uredba o sadržini Registra prijava i Registra žigova, sadržini zahteva i predloga koji se podnose u postupku za priznanje i zaštitu žiga i podacima koji se objavljuju u službenom glasilu nadležnog organa",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zigovima",
+      "clanovi": [
+        "8",
+        "12",
+        "18",
+        "25",
+        "30",
+        "31",
+        "33",
+        "37",
+        "45",
+        "47",
+        "48",
+        "49",
+        "53",
+        "54",
+        "61",
+        "67"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "7. Industrijska svojina i tehnička unapređenja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "43/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-06-25"
+    },
+    {
+      "broj": "44/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ed25ea4d-ee12-41c4-b42d-d949a63b6e39",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ed25ea4d-ee12-41c4-b42d-d949a63b6e39?lawActId=426128",
+    "pis_guid": "ed25ea4d-ee12-41c4-b42d-d949a63b6e39",
+    "pis_id": 426128,
+    "verzija_guid": "8401499A-9E67-4AEA-90F5-2FDB4A8A83F9",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2010/43/9",
+    "glasnici_u_pis": [
+      "43/2010",
+      "44/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5b4f9258a01ac5bef856e9225a56ae4436cb477195d3ec6ca8494e6f440f62b4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

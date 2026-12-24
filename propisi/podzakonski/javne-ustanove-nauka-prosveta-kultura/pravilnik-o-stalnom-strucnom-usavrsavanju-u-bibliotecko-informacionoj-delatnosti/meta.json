@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-stalnom-strucnom-usavrsavanju-u-bibliotecko-informacionoj-delatnosti",
+  "naziv": "Pravilnik o stalnom stručnom usavršavanju u bibliotečko-informacionoj delatnosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar kulture i informisanja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bibliotecko-informacionoj-delatnosti",
+      "clanovi": [
+        "49"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "13. Biblioteke, muzeji i arhivi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-02-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dd3269bd-ae7c-416d-bf1c-d54ef2d7605e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dd3269bd-ae7c-416d-bf1c-d54ef2d7605e?lawActId=424317",
+    "pis_guid": "dd3269bd-ae7c-416d-bf1c-d54ef2d7605e",
+    "pis_id": 424317,
+    "verzija_guid": "B0F08664-D205-4F27-A6D0-DD02691A179A",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2013/18/1",
+    "glasnici_u_pis": [
+      "18/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "01a19435d4425afcf98f5328663c6c6a70169c5bb8ddf58d7a53ae9e2084c23a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

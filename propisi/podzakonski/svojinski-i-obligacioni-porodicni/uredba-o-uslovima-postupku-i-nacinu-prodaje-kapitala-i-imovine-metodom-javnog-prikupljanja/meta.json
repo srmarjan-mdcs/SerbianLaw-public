@@ -1,0 +1,89 @@
+{
+  "id": "uredba-o-uslovima-postupku-i-nacinu-prodaje-kapitala-i-imovine-metodom-javnog-prikupljanja",
+  "naziv": "Uredba o uslovima, postupku i načinu prodaje kapitala i imovine metodom javnog prikupljanja ponuda sa javnim nadmetanjem",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privatizaciji",
+      "clanovi": [
+        "35"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "2. Privatizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "122/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-11-07"
+    },
+    {
+      "broj": "61/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-07-10"
+    },
+    {
+      "broj": "12/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-02-12"
+    },
+    {
+      "broj": "68/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-07-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "68/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cbb4da02-fbbd-4d5e-9e29-cef1a0711fce",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cbb4da02-fbbd-4d5e-9e29-cef1a0711fce?lawActId=423417",
+    "pis_guid": "cbb4da02-fbbd-4d5e-9e29-cef1a0711fce",
+    "pis_id": 423417,
+    "verzija_guid": "96E897E6-CB48-40DA-8B04-561B5625058D",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2014/122/1",
+    "glasnici_u_pis": [
+      "122/2014",
+      "61/2015",
+      "12/2016",
+      "68/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ded0d31a236cb657cc025636fa11a9a7c79fa554de51b9995ac6103f93ccc085",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

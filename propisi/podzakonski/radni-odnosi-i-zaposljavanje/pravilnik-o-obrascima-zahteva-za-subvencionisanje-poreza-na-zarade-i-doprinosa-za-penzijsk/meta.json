@@ -1,0 +1,73 @@
+{
+  "id": "pravilnik-o-obrascima-zahteva-za-subvencionisanje-poreza-na-zarade-i-doprinosa-za-penzijsk",
+  "naziv": "Pravilnik o obrascima zahteva za subvencionisanje poreza na zarade i doprinosa za penzijsko i invalidsko osiguranje",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 4. stav 2. Uredbe o podsticanju zapošljavanja („Službeni glasnik RS”, br. 32/11 i 34/11)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "3. Zapošljavanje i upućivanje zaposlenih na privremeni rad u inostranstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-05-27"
+    },
+    {
+      "broj": "74/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-08-21"
+    },
+    {
+      "broj": "118/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "118/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ad683480-d64b-49e0-83e6-135aa73b4e90",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ad683480-d64b-49e0-83e6-135aa73b4e90?lawActId=426221",
+    "pis_guid": "ad683480-d64b-49e0-83e6-135aa73b4e90",
+    "pis_id": 426221,
+    "verzija_guid": "217D99EE-8228-43A1-B580-675ECCD9D5A1",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2011/36/5",
+    "glasnici_u_pis": [
+      "36/2011",
+      "74/2013",
+      "118/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "60a2098bcdaba23309c342b2337079e3e809ab80b097764fc590ede963d2828d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

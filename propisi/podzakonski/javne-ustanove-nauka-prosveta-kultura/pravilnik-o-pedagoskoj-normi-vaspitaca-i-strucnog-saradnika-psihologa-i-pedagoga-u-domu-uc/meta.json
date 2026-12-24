@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-pedagoskoj-normi-vaspitaca-i-strucnog-saradnika-psihologa-i-pedagoga-u-domu-uc",
+  "naziv": "Pravilnik o pedagoškoj normi vaspitača i stručnog saradnika psihologa i pedagoga u domu učenika",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar prosvete, nauke i tehnološkog razvoja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-ucenickom-i-studentskom-standardu",
+      "clanovi": [
+        "60"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "8. Učenički i studentski standard"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-05-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4d90a062-3a44-4275-8314-217c51e994bd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4d90a062-3a44-4275-8314-217c51e994bd?lawActId=428445",
+    "pis_guid": "4d90a062-3a44-4275-8314-217c51e994bd",
+    "pis_id": 428445,
+    "verzija_guid": "2491CED6-F19D-4D4D-BD10-4007A9438CBF",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/36/7",
+    "glasnici_u_pis": [
+      "36/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "31219e3a91570f4ba74b44a7762633da266e7b4fab109b4e4fddb8b4b59f8290",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-merama-carinskog-nadzora-i-o-nacinu-vodjenja-evidencije-u-slobodnim-carinskim",
+  "naziv": "Pravilnik o merama carinskog nadzora i o načinu vođenja evidencije u slobodnim carinskim zonama",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 11. stav 2. i člana 27. stav 2 Zakona o slobodnim carinskim zonama („Službeni list SFRJ“, br. 3/90), direktor Savezne uprave carina donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "6. Slobodne zone"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "42/1990",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1990-07-27"
+    },
+    {
+      "broj": "49/1992",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1992-12-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/1992",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/273ab2df-8d77-43b7-91f3-3a2f80c44b42",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/273ab2df-8d77-43b7-91f3-3a2f80c44b42?lawActId=419286",
+    "pis_guid": "273ab2df-8d77-43b7-91f3-3a2f80c44b42",
+    "pis_id": 419286,
+    "verzija_guid": "2E31EE94-1913-4425-8C2F-BF6DE4E6BBFB",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1990/42/1",
+    "glasnici_u_pis": [
+      "42/1990",
+      "49/1992"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8ac59007eaa915a441d40b5234c9b7629fe9a41a813d190c3a01058c04efbfdf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

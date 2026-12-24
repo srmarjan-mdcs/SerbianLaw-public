@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-unutrasnjem-redu-i-cuvarskoj-sluzbi-specijalnog-rezervata-prirode-titelski-bre",
+  "naziv": "Pravilnik o unutrašnjem redu i čuvarskoj službi Specijalnog rezervata prirode „Titelski breg”",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Javnog preduzeća „Titelski breg”",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "56"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-04-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "41/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c2f5ac4c-9792-4d6c-8c76-c8ace8358c2b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c2f5ac4c-9792-4d6c-8c76-c8ace8358c2b?lawActId=424068",
+    "pis_guid": "c2f5ac4c-9792-4d6c-8c76-c8ace8358c2b",
+    "pis_id": 424068,
+    "verzija_guid": "E8172761-B837-4268-8F02-DB9A67EEC2E8",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2014/41/1",
+    "glasnici_u_pis": [
+      "41/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3f3f9b3c43495c2f8db9220dc16e24e44c86899e3003bb2f4288c33a8d753f0c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

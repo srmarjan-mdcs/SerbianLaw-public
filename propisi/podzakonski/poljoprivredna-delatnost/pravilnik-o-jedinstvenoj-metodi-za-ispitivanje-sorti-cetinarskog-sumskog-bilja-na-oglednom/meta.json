@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-jedinstvenoj-metodi-za-ispitivanje-sorti-cetinarskog-sumskog-bilja-na-oglednom",
+  "naziv": "Pravilnik o jedinstvenoj metodi za ispitivanje sorti četinarskog šumskog bilja na oglednom polju i u laboratoriji i jedinstvenoj metodi za obradu rezultata ispitivanja dobijenih na oglednom polju i u laboratoriji",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 22. stav 1. i člana 24. stav 2. Zakona o priznavanju novostvorenih, odobravanju uvođenja u proizvodnju stranih i zaštiti sorti poljoprivrednog i šumskog bilja („Službeni list SFRJ“, br 38/80), Savezni komitet za poljoprivredu propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/1989",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/1989",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f5a06f98-e40b-41a0-91fc-ed247d3a128c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f5a06f98-e40b-41a0-91fc-ed247d3a128c?lawActId=425698",
+    "pis_guid": "f5a06f98-e40b-41a0-91fc-ed247d3a128c",
+    "pis_id": 425698,
+    "verzija_guid": "F2A68DAE-8CC1-47F7-A4FD-6D2CAA7A8233",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1989/9/4",
+    "glasnici_u_pis": [
+      "9/1989"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b0e2d1bb09ec22649be3126bdd21709684242cdc2e7fbbbe276f9fc6f652f73b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[9/1989].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

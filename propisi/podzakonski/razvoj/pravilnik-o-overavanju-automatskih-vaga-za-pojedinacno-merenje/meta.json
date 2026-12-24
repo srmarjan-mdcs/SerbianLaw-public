@@ -1,0 +1,73 @@
+{
+  "id": "pravilnik-o-overavanju-automatskih-vaga-za-pojedinacno-merenje",
+  "naziv": "Pravilnik o overavanju automatskih vaga za pojedinačno merenje",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-metrologiji",
+      "clanovi": [
+        "23",
+        "25"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "3. Metrologija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-04-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9883943d-8636-4c31-8759-73543b78313a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9883943d-8636-4c31-8759-73543b78313a?lawActId=437109",
+    "pis_guid": "9883943d-8636-4c31-8759-73543b78313a",
+    "pis_id": 437109,
+    "verzija_guid": "f85d51a4-163e-42ed-a885-1aebe1515b98",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2024/31/1",
+    "glasnici_u_pis": [
+      "31/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e51f405172ca56f263a534d120f2ca3535ab32432b3283d15cc63ef5d707b055",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

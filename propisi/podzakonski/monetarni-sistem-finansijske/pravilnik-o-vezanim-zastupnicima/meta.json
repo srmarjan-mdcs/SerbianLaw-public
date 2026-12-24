@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-vezanim-zastupnicima",
+  "naziv": "Pravilnik o vezanim zastupnicima",
+  "vrsta": "pravilnik",
+  "donosilac": "Komisija za hartije od vrednosti sa sedištem u Beogradu, Zorana Žunkovića 5",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-trzistu-kapitala",
+      "clanovi": [
+        "352"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "54/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "54/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7324fc74-9521-4c29-99e1-11b82c1dbd52",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7324fc74-9521-4c29-99e1-11b82c1dbd52?lawActId=440245",
+    "pis_guid": "7324fc74-9521-4c29-99e1-11b82c1dbd52",
+    "pis_id": 440245,
+    "verzija_guid": "fe55a172-2f84-4fe5-bf13-0a6904eba054",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2026/54/1",
+    "glasnici_u_pis": [
+      "54/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d16a8eba35fde2b6c99d31fc4a5a82871264707ac5fc77924e4dc8e5054017b8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

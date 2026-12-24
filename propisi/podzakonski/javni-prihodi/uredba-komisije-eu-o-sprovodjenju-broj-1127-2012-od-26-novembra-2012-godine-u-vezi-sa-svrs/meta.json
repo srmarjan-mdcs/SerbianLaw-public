@@ -1,0 +1,68 @@
+{
+  "id": "uredba-komisije-eu-o-sprovodjenju-broj-1127-2012-od-26-novembra-2012-godine-u-vezi-sa-svrs",
+  "naziv": "Uredba Komisije (EU) o sprovođenju broj 1127/2012  od 26. novembra 2012. godine u vezi sa svrstavanjem određenih roba prema Kombinovanoj nomenklaturi",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "8. Propisi Evropske unije",
+    "8.14 Propisi objavljeni u 2013. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-01-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4d4d4f55-f1d8-40bb-b1f9-4a2ce3f9e0ba",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4d4d4f55-f1d8-40bb-b1f9-4a2ce3f9e0ba?lawActId=417371",
+    "pis_guid": "4d4d4f55-f1d8-40bb-b1f9-4a2ce3f9e0ba",
+    "pis_id": 417371,
+    "verzija_guid": "BD23B9B1-9535-4C20-AADC-7A5820F1B467",
+    "eli": "/eli/rep/sgrs/ministarstva/uredba/2013/9/13",
+    "glasnici_u_pis": [
+      "9/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d4f33d6cebcc031ddfe1f533817491a794edebc347a31a1c4bd66d44ce0bc5bb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

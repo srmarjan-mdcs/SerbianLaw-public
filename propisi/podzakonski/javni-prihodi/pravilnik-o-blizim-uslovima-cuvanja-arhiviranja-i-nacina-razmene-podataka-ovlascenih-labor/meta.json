@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-blizim-uslovima-cuvanja-arhiviranja-i-nacina-razmene-podataka-ovlascenih-labor",
+  "naziv": "Pravilnik o bližim uslovima čuvanja, arhiviranja i načina razmene podataka ovlašćenih laboratorija i lica za popravku stolova i automata za igre na sreću sa Upravom za igre na sreću",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-igrama-na-srecu",
+      "clanovi": [
+        "115a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "7. Igre na sreću"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "47/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-05-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "47/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d4b98f04-a62b-448b-87c2-cc8ae9eb0ee0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d4b98f04-a62b-448b-87c2-cc8ae9eb0ee0?lawActId=440122",
+    "pis_guid": "d4b98f04-a62b-448b-87c2-cc8ae9eb0ee0",
+    "pis_id": 440122,
+    "verzija_guid": "b6e70ecf-77dc-40d9-8d64-4b10f7c75baf",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2026/47/1",
+    "glasnici_u_pis": [
+      "47/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "73597f0514b358f7df0342121f2555c5e138fb41e0d716e23f46c8d014c5d0cf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

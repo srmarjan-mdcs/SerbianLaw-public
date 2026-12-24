@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-blizim-uslovima-za-rad-zdravstvenih-i-drugih-organizacija-koje-vrse-pregled-i",
+  "naziv": "Pravilnik o bližim uslovima za rad zdravstvenih i drugih organizacija koje vrše pregled i utvrđuju zdravstvenu ispravnost vode za piće",
+  "vrsta": "pravilnik",
+  "donosilac": "Republički komitet za zdravlje i socijalnu politiku",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 11. stav 3. Zakona o zdravstvenom nadzoru nad životnim namirnicama i predmetima opšte upotrebe („Službeni glasnik SRS“, br. 48/77 i 19/88)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "4. Kvalitet predmeta opšte upotrebe i životnih namirnica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/1988",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1988-12-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/1988",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/40ade422-cdc5-4c1e-9b52-088cc1c8b28e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/40ade422-cdc5-4c1e-9b52-088cc1c8b28e?lawActId=351396",
+    "pis_guid": "40ade422-cdc5-4c1e-9b52-088cc1c8b28e",
+    "pis_id": 351396,
+    "verzija_guid": "CC0480B0-4479-4B65-BB4C-1F9E76F59810",
+    "eli": "/eli/rep/sgsrs/drugidrzavniorganiorganizacije/pravilnik/1988/48/1",
+    "glasnici_u_pis": [
+      "48/1988"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0d1edbfcd1fed9d5e2278fb9e747c9939d134448032099f44b66eaeebac31d63",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

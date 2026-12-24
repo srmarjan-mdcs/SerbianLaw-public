@@ -1,0 +1,548 @@
+{
+ "akt": "pravilnik-o-automatskim-merilima-nivoa-tecnosti",
+ "verzija": "21/2026",
+ "uvod": [
+  "Na osnovu člana 22. stav 8, člana 23. stav 7. i člana 25. stav 3. Zakona o metrologiji („Službeni glasnik RS”, broj 15/16),",
+  "Ministar privrede donosi",
+  "PRAVILNIK",
+  "o automatskim merilima nivoa tečnosti",
+  "\"Službeni glasnik RS\", broj 21 od 6. marta 2026."
+ ],
+ "sluzbeni_glasnik": [
+  "21/2026"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se propisuju zahtevi za automatska merila nivoa tečnosti u nepokretnim rezervoarima, označavanje automatskih merila nivoa tečnosti u nepokretnim rezervoarima, tehnička dokumentacija, način utvrđivanja ispunjenosti zahteva za automatska merila nivoa tečnosti u nepokretnim rezervoarima, način ispitivanja tipa automatskih merila nivoa tečnosti u nepokretnim rezervoarima, metode merenja, kao i način i uslovi overavanja automatskih merila nivoa tečnosti u nepokretnim rezervoarima.",
+     "tacke": [],
+     "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Primena",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik primenjuje se na automatska merila nivoa tečnosti namenjena za merenje nivoa tečnosti u nepokretnim rezervoarima (u daljem tekstu: merila), odnosno za merenje zapremine (količine) tečnosti uskladištene u rezervoaru uz korišćenje tabela zapremine rezervoara.",
+     "tacke": [],
+     "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Značenje pojedinih izraza",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi koji se upotrebljavaju u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3/st-1/t-1",
+       "tekst": "1) nivo je razdelna površina (međupovršina) između dve sredine s različitim fizičkohemijskim osobinama (tečna–gasna faza, gorivo–voda i sl.);"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3/st-1/t-2",
+       "tekst": "2) nivo tečnosti je vertikalno rastojanje između donje referentne ravni i međupovršine tečna–gasna faza;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3/st-1/t-3",
+       "tekst": "3) donja referentna ravan je horizontalna ravan u kojoj leži gornja površina referentne ploče u odnosu na koju se meri nivo tečnosti;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3/st-1/t-4",
+       "tekst": "4) referentna ploča je horizontalna ploča nerazdvojivo (fiksno) povezana sa donjim delom plašta rezervoara ili sa vođicom elementa za detekciju nivoa tečnosti;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3/st-1/t-5",
+       "tekst": "5) najmanja visina merenja je visina koja se pri prijemu ili izdavanju tečnosti može merilom izmeriti sa greškom koja ne prelazi najveću dozvoljenu grešku (u daljem tekstu: NDG) merila propisanu ovim pravilnikom;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3/st-1/t-6",
+       "tekst": "6) najveća visina merenja je rastojanje između donje referentne ravni i maksimalnog nivoa tečnosti, odnosno najveće dozvoljene visine punjenja rezervoara;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3/st-1/t-7",
+       "tekst": "7) visina punjenja je visina stuba tečnosti od referentne ploče do nivoa tečnosti;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3/st-1/t-8",
+       "tekst": "8) merilo sa elementom za direktnu detekciju nivoa tečnosti je merilo opremljeno elementom za neposredno otkrivanje nivoa tečnosti (plovak, uranjajući klip, kugla). Informacije o nivou tečnosti zasnivaju se na pomeranju elementa za detekciju;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3/st-1/t-9",
+       "tekst": "9) merilo sa elementom za indirektnu detekciju nivoa tečnosti je svako merilo koje nije opremljeno elementom za neposrednu identifikaciju nivoa tečnosti, odnosno merilo kod kojeg su ugrađeni kapacitivni, ultrazvučni ili slični indirektni elementi za detekciju nivoa tečnosti;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3/st-1/t-10",
+       "tekst": "10) element za detekciju nivoa tečnosti je element koji prati vertikalno kretanje nivoa tečnosti i preko mernog pretvarača daje informaciju o nivou tečnosti pokaznom uređaju;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3/st-1/t-11",
+       "tekst": "11) plovak je element za direktnu detekciju nivoa tečnosti koji prati nivo tečnosti i ima masu manju od mase istisnute tečnosti;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3/st-1/t-12",
+       "tekst": "12) uranjajući klip, kugla je element za direktnu detekciju nivoa tečnosti koji prati nivo tečnosti i ima masu veću od mase istisnute tečnosti;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3/st-1/t-13",
+       "tekst": "13) pokazni uređaj je deo merila koji prikazuje rezultate merenja;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3/st-1/t-14",
+       "tekst": "14) greška pokazivanja merila je razlika između vrednosti merenog nivoa tečnosti izmerene merilom i vrednosti izmerene etalonom pokazane vrednosti merila i prave (etalonom izmerene) vrednosti merenog nivoa;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3/st-1/t-15",
+       "tekst": "15) osnovna greška je greška koju merilo ima kada radi u referentnim uslovima;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3/st-1/t-16",
+       "tekst": "16) referentna visina merila je rastojanje između najmanje visine merenja koju merilo može da izmeri i donje referentne ploče;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3/st-1/t-17",
+       "tekst": "17) uticajna veličina je veličina koja ne podleže merenju, ali utiče na vrednost merene veličine ili na pokazivanje merila;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3/st-1/t-18",
+       "tekst": "18) kontrolni sistem je sistem priključen ili ugrađen u merilo koji omogućava da merilo otkrije i reaguje na znatnije poremećaje;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3/st-1/t-19",
+       "tekst": "19) osetljivost je najveća promena merene veličine koja ne proizvodi vidljivu promenu u odzivu merila odnosno u prikazivanju rezultata merila;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3/st-1/t-20",
+       "tekst": "20) poremećaj je razlika između greške prikazivanja i osnovne greške elektronskog merila koja nastaje usled neželjene promene podataka sadržanih u merilu ili koji protiču kroz merilo;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3/st-1/t-21",
+       "tekst": "21) značajan poremećaj je poremećaj koji uzrokuje greške merila veće od NDG propisanih ovim pravilnikom;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3/st-1/t-22",
+       "tekst": "22) zakonski relevantan softver čine programi, podaci i parametri koji su sastavni deo merila i koji određuju ili izvršavaju funkcije koje su predmet zakonske kontrole merila."
+      }
+     ],
+     "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3/st-1"
+    },
+    {
+     "tekst": "Drugi izrazi koji se upotrebljavaju u ovom pravilniku, a nisu definisani u stavu 1. ovog člana, imaju značenje definisano zakonima kojima se uređuju metrologija i standardizacija.",
+     "tacke": [],
+     "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3/st-2"
+    }
+   ],
+   "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Merne jedinice",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Rezultat merenja merilom izražava se u zakonskim mernim jedinicama dužine u skladu sa zakonom kojim se uređuje metrologija i propisom donetim na osnovu tog zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Zahtevi",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtevi za merila dati su u Prilogu 1 – Zahtevi, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Tehnička dokumentacija",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Proizvođač merila sačinjava tehničku dokumentaciju koja omogućava utvrđivanje ispunjenosti zahteva iz člana 5. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-6/st-1"
+    },
+    {
+     "tekst": "Tehnička dokumentacija sadrži naročito:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-6/st-2/t-1",
+       "tekst": "1) uputstvo za upotrebu, uključujući i podatke o uslovima za instalaciju, upotrebu i čuvanje merila;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-6/st-2/t-2",
+       "tekst": "2) tehničke i metrološke karakteristike merila (npr. tip, merni opseg, osetljivost, rezolucija, naznačeni uslovi rada, vrsta merila i princip rada – magnetostriktivno, radarsko i sl.);"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-6/st-2/t-3",
+       "tekst": "3) listu elektronskih podsklopova merila sa njihovim osnovnim karakteristikama;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-6/st-2/t-4",
+       "tekst": "4) tehničke crteže;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-6/st-2/t-5",
+       "tekst": "5) opšte informacije o softveru merila;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-6/st-2/t-6",
+       "tekst": "6) izlaze za ispitivanje, njihovo korišćenje, kao i njihov odnos sa parametrima koji se mere;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-6/st-2/t-7",
+       "tekst": "7) drugu dokumentaciju i dokaze koji potvrđuju usaglašenost merila sa zahtevima ovog pravilnika."
+      }
+     ],
+     "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-6/st-2"
+    }
+   ],
+   "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Natpisi i oznake",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na merilo se postavljaju sledeći natpisi i oznake:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-7/st-1/t-1",
+       "tekst": "1) službena oznaka tipa iz uverenja o odobrenju tipa merila;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-7/st-1/t-2",
+       "tekst": "2) poslovno ime, odnosno naziv proizvođača merila;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-7/st-1/t-3",
+       "tekst": "3) oznaka osnovnog tipa (modela) merila;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-7/st-1/t-4",
+       "tekst": "4) serijski broj i godina proizvodnje merila;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-7/st-1/t-5",
+       "tekst": "5) merni opseg merila."
+      }
+     ],
+     "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-7/st-1"
+    },
+    {
+     "tekst": "Na daljinski pokazni uređaj merila postavljaju se sledeći natpisi i oznake:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-7/st-2/t-1",
+       "tekst": "1) identifikaciona oznaka ili broj rezervoara na koji je merilo postavljeno;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-7/st-2/t-2",
+       "tekst": "2) službena oznaka tipa iz uverenja o odobrenju tipa merila."
+      }
+     ],
+     "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-7/st-2"
+    },
+    {
+     "tekst": "Ukoliko se merilo sastoji od nekoliko odvojenih jedinica, svaka jedinica se označava u skladu sa st. 1. i 2. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-7/st-3"
+    },
+    {
+     "tekst": "Natpisi i oznake iz st. 1. i 2. ovog člana postavljaju se tako da budu vidljive, čitljive i neizbrisive, odnosno da ih nije moguće ukloniti bez trajnog oštećenja.",
+     "tacke": [],
+     "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-7/st-4"
+    }
+   ],
+   "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Kontrola merila",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Merilo podleže odobrenju tipa i prvom, periodičnom ili vanrednom overavanju u skladu sa zakonom kojim se uređuje metrologija i propisima donetim na osnovu tog zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-8/st-1"
+    }
+   ],
+   "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Način utvrđivanja ispunjenosti zahteva",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Utvrđivanje ispunjenosti zahteva za merila vrši se ispitivanjem tipa merila.",
+     "tacke": [],
+     "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-9/st-1"
+    },
+    {
+     "tekst": "Ispitivanje tipa merila obuhvata ispitivanje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-9/st-2/t-1",
+       "tekst": "1) funkcionalnosti merila;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-9/st-2/t-2",
+       "tekst": "2) greške merila;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-9/st-2/t-3",
+       "tekst": "3) nepovratnosti (histerezisa);"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-9/st-2/t-4",
+       "tekst": "4) osetljivosti;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-9/st-2/t-5",
+       "tekst": "5) uticaja promene uslova okoline;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-9/st-2/t-6",
+       "tekst": "6) uticaja promene napona napajanja;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-9/st-2/t-7",
+       "tekst": "7) uticaja zračenih radiofrekvencijskih polja;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-9/st-2/t-8",
+       "tekst": "8) uticaja kondukcionih radiofrekvencijskih polja;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-9/st-2/t-9",
+       "tekst": "9) uticaja elektrostatičkog pražnjenja;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-9/st-2/t-10",
+       "tekst": "10) imunosti na električni brzi tranzijent/rafal (linije za prenos i kontrolu signala i podataka);"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-9/st-2/t-11",
+       "tekst": "11) imunosti na naponske udare (linije za prenos i kontrolu signala i podataka);"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-9/st-2/t-12",
+       "tekst": "12) imunosti na propade napona, kratke prekide i varijacije napona kod AC (naizmeničnog) napajanja;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-9/st-2/t-13",
+       "tekst": "13) imunosti na električni brzi tranzijent/rafal (AC i DC napajanje);"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-9/st-2/t-14",
+       "tekst": "14) imunosti na propade napona, kratke prekide i varijacije napona kod DC (jednosmernog) napajanja;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-9/st-2/t-15",
+       "tekst": "15) imunosti na talasnost napona kod DC napajanja;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-9/st-2/t-16",
+       "tekst": "16) imunosti na naponske udare (AC i DC napajanje)."
+      }
+     ],
+     "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-9/st-2"
+    },
+    {
+     "tekst": "Način ispitivanja tipa merila, odnosno metode merenja i ispitivanja iz stava 2. ovog člana date su u Prilogu 2 – Ispitivanje tipa merila, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-9/st-3"
+    }
+   ],
+   "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Overavanje",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Overavanje merila obuhvata sledeće provere i ispitivanja:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-10/st-1/t-1",
+       "tekst": "1) vizuelni pregled i proveru funkcionalnosti;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-10/st-1/t-2",
+       "tekst": "2) ispitivanje greške merila;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-10/st-1/t-3",
+       "tekst": "3) ispitivanje nepovratnosti (histerezisa);"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-10/st-1/t-4",
+       "tekst": "4) ispitivanje osetljivosti;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-10/st-1/t-5",
+       "tekst": "5) proveru pokaznog uređaja;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-10/st-1/t-6",
+       "tekst": "6) proveru softvera;"
+      },
+      {
+       "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-10/st-1/t-7",
+       "tekst": "7) proveru ispravnosti ugradnje merila u rezervoar."
+      }
+     ],
+     "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-10/st-1"
+    },
+    {
+     "tekst": "Merila se overavaju pojedinačno.",
+     "tacke": [],
+     "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-10/st-2"
+    },
+    {
+     "tekst": "Način i uslovi overavanja iz stava 1. ovog člana dati su u Prilogu 3 – Overavanje merila, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-10/st-3"
+    }
+   ],
+   "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Klauzula o jedinstvenom tržištu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtevi ovog propisa za stavljanje na tržište merila ne primenjuju se na merila koja su zakonito stavljena na tržište ostalih zemalja Evropske unije ili Turske, odnosno zakonito proizvedena u državi potpisnici EFTA Sporazuma.",
+     "tacke": [],
+     "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-11/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana, može se ograničiti stavljanje na tržište ili povući sa tržišta merila iz stava 1. ovog člana, ukoliko se posle sprovedenog postupka iz Uredbe EU br. 2019/515, utvrdi da merilo iz stava 1. ovog člana ne može da ispuni zahteve ekvivalentne zahtevima koji su propisani ovim propisom.",
+     "tacke": [],
+     "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-11/st-2"
+    }
+   ],
+   "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Prelazne i završne odredbe",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o automatskim merilima nivoa tečnosti u nepokretnim rezervoarima („Službeni glasnik RS”, broj 114/13).",
+     "tacke": [],
+     "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-12/st-1"
+    }
+   ],
+   "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Merilo za koje je do dana stupanja na snagu ovog pravilnika izdato uverenje o odobrenju tipa može se i dalje overavati ukoliko, u pogledu zahteva za overavanje, ispunjava zahteve ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, osim člana 11. koji se primenjuje danom pristupanja Republike Srbije Evropskoj uniji.",
+     "tacke": [],
+     "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-14/st-1"
+    }
+   ],
+   "id": "pravilnik-o-automatskim-merilima-nivoa-tecnosti/cl-14"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "14",
+   "tekst": [
+    "Broj 004976746 2025 10810 007 000 012 001",
+    "U Beogradu, 23. februara 2026. godine",
+    "Ministar,",
+    "Adrijana Mesarović, s.r.",
+    "Prilozi",
+    "Prilog 1 - Zahtevi za merila",
+    "Prilog 2 - Ispitivanje tipa merila",
+    "Prilog 3 - Overavanje merila"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-nacinu-predaje-i-vracanja-hladnog-i-vatrenog-oruzja-i-municije-i-pretresu-lica",
+  "naziv": "Pravilnik o načinu predaje i vraćanja hladnog i vatrenog oružja i municije i pretresu lica i stvari u javnom avio-transportu",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "19"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2000",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2000",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3cbc93c9-c8ca-4140-befd-a97df0dfa5bb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3cbc93c9-c8ca-4140-befd-a97df0dfa5bb?lawActId=413710",
+    "pis_guid": "3cbc93c9-c8ca-4140-befd-a97df0dfa5bb",
+    "pis_id": 413710,
+    "verzija_guid": "073219E5-72BD-47E8-B50A-B03D278077AB",
+    "eli": "/eli/rep/slsrj/ministarstva/pravilnik/2000/13/3",
+    "glasnici_u_pis": [
+      "13/2000"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dae4c095ab3e64ea2fff9568f9addcadd0b4a23543a9046d9bfaf5aab3bda9b2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[13/2000].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,6823 @@
+{
+ "akt": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji",
+ "verzija": "95/2012",
+ "uvod": [
+  "Na osnovu člana 181. tač. 13) i 17) Zakona o državnom premeru i katastru („Službeni glasnik RS”, br. 72/09 i 18/10),",
+  "Direktor Republičkog geodetskog zavoda donosi",
+  "PRAVILNIK",
+  "o podeli na listove karata i planova u državnoj projekciji",
+  "\"Službeni glasnik RS\", br. 8 od 3. februara 2012, 95 od 1. oktobra 2012."
+ ],
+ "sluzbeni_glasnik": [
+  "8/2012",
+  "95/2012"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuje se način i postupak podele na listove karata i planova i određivanje oznaka za službene razmere u državnoj projekciji i određivanje naziva za listove karata razmere 1:250 000, 1:100 000, 1:50 000, 1:25 000 i 1:20 000*, u skladu sa Zakonom o državnom premeru i katastru („Službeni glasnik RS”, br. 72/09 i 18/10 – u daljem tekstu: Zakon).",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedine skraćenice i oznake upotrebljene u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-2/st-1/t-1",
+       "tekst": "1) „UTM (Universal Transverse Mercator Projection)” – Univerzalna transverzalna Merkatorova projekcija;"
+      },
+      {
+       "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-2/st-1/t-2",
+       "tekst": "2) „ETRS89 (European Terrestrial Reference System 1989)” – Evropski terestrički referentni sistem 1989;"
+      },
+      {
+       "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-2/st-1/t-3",
+       "tekst": "3) „SRB_ETRS89” jeste oznaka srpskog prostornog referentnog sistema;"
+      },
+      {
+       "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-2/st-1/t-4",
+       "tekst": "4) „SRB_ETRS89/UTM” jeste oznaka državne projekcije;"
+      },
+      {
+       "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-2/st-1/t-5",
+       "tekst": "5) „STRS00”jeste skraćena oznaka Srpskog prostornog referentnog sistema;"
+      },
+      {
+       "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-2/st-1/t-6",
+       "tekst": "6) „ETRF2000 jeste referentni okvir za realizaciju Srpskog prostornog referentnog sistema;"
+      },
+      {
+       "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-2/st-1/t-7",
+       "tekst": "7) „GNSS (Global Navigation Satellite System)” – Globalni navigacioni satelitski sistem;"
+      },
+      {
+       "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-2/st-1/t-8",
+       "tekst": "8) „IGS (International GNSS Service)” – Međunarodni GNSS servis;"
+      },
+      {
+       "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-2/st-1/t-9",
+       "tekst": "9) „EPN (EUREF Permanent Network)” – Evropska mreža permanentnih stanica;"
+      },
+      {
+       "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-2/st-1/t-10",
+       "tekst": "10) „GRS80 (Geodetic Reference System 1980)” – Geodetski referentni sistem epoha1980;"
+      },
+      {
+       "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-2/st-1/t-11",
+       "tekst": "11) „EUREF (European Reference Frame)” – Evropski referentni okvir;"
+      },
+      {
+       "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-2/st-1/t-12",
+       "tekst": "12) „SREF” – Referentna mreža Republike Srbije;"
+      },
+      {
+       "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-2/st-1/t-13",
+       "tekst": "13) „AGROS (Aktivna geodetska referentna osnova Srbije)” predstavlja mrežu permanentnih GNSS stanica za teritoriju Republike Srbije."
+      }
+     ],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DRŽAVNI REFERENTNI SISTEM I DRŽAVNA PROJEKCIJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Državni referentni sistemi (prostorni, horizontalni, vertikalni, gravimetrijski i astronomski) za Republiku Srbiju i njihova materijalizacija uređeni su čl. 31–33. i 35–38. Zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-3/st-1"
+    },
+    {
+     "tekst": "Državna projekcija za Republiku Srbiju, shodno članu 34. Zakona, jeste Univerzalna transverzalna Merkatorova projekcija – UTM na elipsoid GRS80.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-3/st-2"
+    },
+    {
+     "tekst": "UTM projekcija jeste konformna, poprečna cilindrična projekcija u kojoj se položaj tačaka izražava dvodimenzionalnim, pravolinijskim, pravouglim koordinatama.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-3/st-3"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DRŽAVNI REFERENTNI SISTEM I DRŽAVNA PROJEKCIJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Oznaka za prostorni referentni sistem za Republiku Srbiju, koji se naziva Srpski prostorni referentni sistem, je SRB_ETRS89.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-4/st-1"
+    },
+    {
+     "tekst": "Oznaka za državnu projekciju Republike Srbije je SRB_ETRS89/UTM.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-4/st-2"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DRŽAVNI REFERENTNI SISTEM I DRŽAVNA PROJEKCIJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Referentna površ za prostorni referentni sistem SRB_ETRS89 je elipsoid geodetskog referentnog sistema GRS80.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-5/st-1"
+    },
+    {
+     "tekst": "Državna projekcija SRB_ETRS89/UTM ima jedinstven koordinatni sistem za čitavo područje Republike Srbije.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-5/st-2"
+    },
+    {
+     "tekst": "Koordinatni sistem SRB_ETRS89/UTM projekcije, sa srednjim meridijanom 21° i linearnim razmerom na srednjem meridijanu od 0.9996, određuje se projekcionim koordinatnim sistemom Republike Srbije za potrebe državnog premera i kartografije.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-5/st-3"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DRŽAVNI REFERENTNI SISTEM I DRŽAVNA PROJEKCIJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Parametri koji opisuju Srpski prostorni referentni sistem i državnu projekciju prema međunarodnoj normi ISO 19111:2007 Geografske informacije – Definisanje prostora koordinatama (ISO 19111:2007 – Geographic information – Spatial referencing by coordinates) pregledno su dati u tabeli 1.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-1"
+    },
+    {
+     "tekst": "Tabela 1. Prikaz parametara koji opisuju Srpski prostorni referentni sistem i državnu projekciju",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-2"
+    },
+    {
+     "tekst": "Opis Srpskog prostornog referentnog sistema i državne projekcije",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-3"
+    },
+    {
+     "tekst": "Država",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-4"
+    },
+    {
+     "tekst": "Republika Srbija",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-5"
+    },
+    {
+     "tekst": "Oznaka države",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-6"
+    },
+    {
+     "tekst": "SRB",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-7"
+    },
+    {
+     "tekst": "Srpski prostorni referentni sistem",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-8"
+    },
+    {
+     "tekst": "Šifra vrste referentnog sistema",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-9"
+    },
+    {
+     "tekst": "1 (geodetski)",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-10"
+    },
+    {
+     "tekst": "Oznaka",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-11"
+    },
+    {
+     "tekst": "SRB-ETRS89",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-12"
+    },
+    {
+     "tekst": "Realizacija",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-13"
+    },
+    {
+     "tekst": "ETRF2000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-14"
+    },
+    {
+     "tekst": "Epoha",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-15"
+    },
+    {
+     "tekst": "2010.63",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-16"
+    },
+    {
+     "tekst": "Skraćena oznaka",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-17"
+    },
+    {
+     "tekst": "STRS00",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-18"
+    },
+    {
+     "tekst": "Područje primene",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-19"
+    },
+    {
+     "tekst": "Republika Srbija",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-20"
+    },
+    {
+     "tekst": "Primena",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-21"
+    },
+    {
+     "tekst": "državni premer i kartografija za razmeru 1:250 000 i krupnije",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-22"
+    },
+    {
+     "tekst": "Geodetski datum",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-23"
+    },
+    {
+     "tekst": "Oznaka",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-24"
+    },
+    {
+     "tekst": "ETRS89",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-25"
+    },
+    {
+     "tekst": "Bliži opis datuma",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-26"
+    },
+    {
+     "tekst": "Evropski terestrički referentni sistem u epohi 1989.0",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-27"
+    },
+    {
+     "tekst": "Tip",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-28"
+    },
+    {
+     "tekst": "geodetski",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-29"
+    },
+    {
+     "tekst": "Koordinatni početak",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-30"
+    },
+    {
+     "tekst": "geocentar",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-31"
+    },
+    {
+     "tekst": "Epoha realizacije",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-32"
+    },
+    {
+     "tekst": "1989.0",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-33"
+    },
+    {
+     "tekst": "Područje primene",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-34"
+    },
+    {
+     "tekst": "Evropa",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-35"
+    },
+    {
+     "tekst": "Oznaka početnog meridijana",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-36"
+    },
+    {
+     "tekst": "Grinič (Greenwich)",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-37"
+    },
+    {
+     "tekst": "Geodetska (elipsoidna) dužina početnog meridijana",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-38"
+    },
+    {
+     "tekst": "0°",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-39"
+    },
+    {
+     "tekst": "Napomena uz početni meridijan",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-40"
+    },
+    {
+     "tekst": "geodetske (elipsoidne) dužine pozitivne prema istoku",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-41"
+    },
+    {
+     "tekst": "Elipsoid",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-42"
+    },
+    {
+     "tekst": "Oznaka",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-43"
+    },
+    {
+     "tekst": "GRS80 (Geodetic Reference System 1980)",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-44"
+    },
+    {
+     "tekst": "Oblik",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-45"
+    },
+    {
+     "tekst": "normalni",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-46"
+    },
+    {
+     "tekst": "Velika poluosa (a)",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-47"
+    },
+    {
+     "tekst": "6378137m",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-48"
+    },
+    {
+     "tekst": "Mala poluosa ( b)",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-49"
+    },
+    {
+     "tekst": "6356752.3141 m",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-50"
+    },
+    {
+     "tekst": "f - spljoštenost",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-51"
+    },
+    {
+     "tekst": "0.00335281068118",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-52"
+    },
+    {
+     "tekst": "Inverzna spljoštenost elipsoida (1/f)",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-53"
+    },
+    {
+     "tekst": "298.257222101",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-54"
+    },
+    {
+     "tekst": "Linearni ekscentricitet (E)",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-55"
+    },
+    {
+     "tekst": "521854.0097 m",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-56"
+    },
+    {
+     "tekst": "Polarni poluprečnik krivine (c)",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-57"
+    },
+    {
+     "tekst": "6399593.6259 m",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-58"
+    },
+    {
+     "tekst": "Prvi numerički ekscentricet (e2)",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-59"
+    },
+    {
+     "tekst": "0.00669438002290",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-60"
+    },
+    {
+     "tekst": "Drugi numerički ekscentricet (e')",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-61"
+    },
+    {
+     "tekst": "0.00673949677548",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-62"
+    },
+    {
+     "tekst": "Državna projekcija i horizontalni referentni sistem",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-63"
+    },
+    {
+     "tekst": "Oznaka koordinatnog sistema",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-64"
+    },
+    {
+     "tekst": "SRB-ETRS89/UTM",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-65"
+    },
+    {
+     "tekst": "Skraćena oznaka",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-66"
+    },
+    {
+     "tekst": "STRS00/UTM",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-67"
+    },
+    {
+     "tekst": "Tip koordinatnog sistema",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-68"
+    },
+    {
+     "tekst": "koordinatni sistem u ravni kartografske projekcije",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-69"
+    },
+    {
+     "tekst": "Dimenzija koordinatnog sistema",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-70"
+    },
+    {
+     "tekst": "2 (dvodimenzionalni)",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-71"
+    },
+    {
+     "tekst": "Ime vertikalne ose koordinatnog sistema",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-72"
+    },
+    {
+     "tekst": "N",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-73"
+    },
+    {
+     "tekst": "Smer vertikalne ose koordinatnog sistema",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-74"
+    },
+    {
+     "tekst": "sever",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-75"
+    },
+    {
+     "tekst": "Jedinica vertikalne ose koordinatnog sistema",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-76"
+    },
+    {
+     "tekst": "metar",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-77"
+    },
+    {
+     "tekst": "Ime horizontalne ose koordinatnog sistema",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-78"
+    },
+    {
+     "tekst": "E",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-79"
+    },
+    {
+     "tekst": "Smer horizontalne ose koordinatnog sistema",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-80"
+    },
+    {
+     "tekst": "istok",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-81"
+    },
+    {
+     "tekst": "Jedinica horizontalne ose koordinatnog sistema",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-82"
+    },
+    {
+     "tekst": "metar",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-83"
+    },
+    {
+     "tekst": "Identifikator projekcije",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-84"
+    },
+    {
+     "tekst": "UTM",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-85"
+    },
+    {
+     "tekst": "Područje projekcije",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-86"
+    },
+    {
+     "tekst": "Republika Srbija",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-87"
+    },
+    {
+     "tekst": "Primena projekcije",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-88"
+    },
+    {
+     "tekst": "državni premer i kartografija za razmere krupnije od 1:500 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-89"
+    },
+    {
+     "tekst": "Naziv projekcije",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-90"
+    },
+    {
+     "tekst": "Univerzalna transverzalna Merkatorova projekcija",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-91"
+    },
+    {
+     "tekst": "Oznaka zone",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-92"
+    },
+    {
+     "tekst": "34",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-93"
+    },
+    {
+     "tekst": "Širina zone",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-94"
+    },
+    {
+     "tekst": "6°",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-95"
+    },
+    {
+     "tekst": "Broj parametara projekcije",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-96"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-97"
+    },
+    {
+     "tekst": "Naziv parametra projekcije",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-98"
+    },
+    {
+     "tekst": "geodetska (elipsoidna) širina koordinatnog početka",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-99"
+    },
+    {
+     "tekst": "Vrednost parametra projekcije",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-100"
+    },
+    {
+     "tekst": "0°",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-101"
+    },
+    {
+     "tekst": "Napomena o parametru projekcije",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-102"
+    },
+    {
+     "tekst": "ekvator",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-103"
+    },
+    {
+     "tekst": "Naziv parametra projekcije",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-104"
+    },
+    {
+     "tekst": "geodetska (elipsoidna) dužina koordinatnog početka",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-105"
+    },
+    {
+     "tekst": "Vrednost parametra projekcije",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-106"
+    },
+    {
+     "tekst": "21° istočno od Griniča",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-107"
+    },
+    {
+     "tekst": "Napomena o parametru projekcije",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-108"
+    },
+    {
+     "tekst": "istovremeno geodetska (elipsoidna) dužina srednjeg meridijana područja preslikavanja",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-109"
+    },
+    {
+     "tekst": "Naziv parametra projekcije",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-110"
+    },
+    {
+     "tekst": "razmera duž srednjeg meridijana",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-111"
+    },
+    {
+     "tekst": "Vrednost parametra projekcije",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-112"
+    },
+    {
+     "tekst": "0.9996",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-113"
+    },
+    {
+     "tekst": "Naziv parametra projekcije",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-114"
+    },
+    {
+     "tekst": "konstanta – pomeranje u pravcu ose E (u pravcu istoka)",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-115"
+    },
+    {
+     "tekst": "Vrednost parametra projekcije",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-116"
+    },
+    {
+     "tekst": "500 000 m",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-117"
+    },
+    {
+     "tekst": "Naziv parametra projekcije",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-118"
+    },
+    {
+     "tekst": "konstanta – pomeranje u pravcu ose N (u pravcu severa)",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-119"
+    },
+    {
+     "tekst": "Vrednost parametra projekcije",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-120"
+    },
+    {
+     "tekst": "0 m",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6/st-121"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "1. Osnove podele na listove",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podela na listove karata i planova vrši se u ravni državne projekcije STRS00/UTM i uključuje službene razmere karata 1:250 000, 1:100 000, 1:50 000, 1:25 000, 1:20 000, 1:10 000 i 1:5 000, digitalnog ortofotoa 1:5 000, 1:2 500 i 1:1 000 i planova 1:5 000, 1:2 500, 1:1 000 i 1:500.*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-7/st-1"
+    },
+    {
+     "tekst": "Veličina lista karte, ortofotoa, odnosno plana jednaka je za sve razmere i iznosi 600 h 400 mm.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "1. Osnove podele na listove",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Topografske karte, katastarski planovi, topografski planovi, planovi vodova i digitalni ortofoto (u daljem tekstu: proizvodi) imaju istu podelu i oznaku za određenu razmeru.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-1"
+    },
+    {
+     "tekst": "Nazivi proizvoda sa oznakom, razmerom i oznakom razmere pregledno su dati u tabeli 2.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-2"
+    },
+    {
+     "tekst": "Tabela 2: Službene razmere i proizvodi*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-3"
+    },
+    {
+     "tekst": "Naziv proizvoda*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-4"
+    },
+    {
+     "tekst": "Razmera*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-5"
+    },
+    {
+     "tekst": "Oznaka razmere*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-6"
+    },
+    {
+     "tekst": "Oznaka proizvoda*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-7"
+    },
+    {
+     "tekst": "Topografska karta*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-8"
+    },
+    {
+     "tekst": "1:250 000*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-9"
+    },
+    {
+     "tekst": "250k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-10"
+    },
+    {
+     "tekst": "TK250*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-11"
+    },
+    {
+     "tekst": "Topografska karta*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-12"
+    },
+    {
+     "tekst": "1:100 000*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-13"
+    },
+    {
+     "tekst": "100k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-14"
+    },
+    {
+     "tekst": "TK100*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-15"
+    },
+    {
+     "tekst": "Topografska karta*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-16"
+    },
+    {
+     "tekst": "1:50 000*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-17"
+    },
+    {
+     "tekst": "50k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-18"
+    },
+    {
+     "tekst": "TK50*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-19"
+    },
+    {
+     "tekst": "Topografska karta*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-20"
+    },
+    {
+     "tekst": "1:25 000*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-21"
+    },
+    {
+     "tekst": "25k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-22"
+    },
+    {
+     "tekst": "TK25*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-23"
+    },
+    {
+     "tekst": "Topografska karta*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-24"
+    },
+    {
+     "tekst": "1:20 000*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-25"
+    },
+    {
+     "tekst": "20k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-26"
+    },
+    {
+     "tekst": "TK20*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-27"
+    },
+    {
+     "tekst": "Osnovna državna karta*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-28"
+    },
+    {
+     "tekst": "1:10 000*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-29"
+    },
+    {
+     "tekst": "10k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-30"
+    },
+    {
+     "tekst": "ODK10*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-31"
+    },
+    {
+     "tekst": "Osnovna državna karta*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-32"
+    },
+    {
+     "tekst": "1:5 000*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-33"
+    },
+    {
+     "tekst": "5k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-34"
+    },
+    {
+     "tekst": "ODK5*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-35"
+    },
+    {
+     "tekst": "Katastarski plan*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-36"
+    },
+    {
+     "tekst": "1:5 000*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-37"
+    },
+    {
+     "tekst": "5k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-38"
+    },
+    {
+     "tekst": "KP5*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-39"
+    },
+    {
+     "tekst": "Topografski plan*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-40"
+    },
+    {
+     "tekst": "1:5 000*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-41"
+    },
+    {
+     "tekst": "5k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-42"
+    },
+    {
+     "tekst": "TP5*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-43"
+    },
+    {
+     "tekst": "Plan vodova*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-44"
+    },
+    {
+     "tekst": "1:5 000*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-45"
+    },
+    {
+     "tekst": "5k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-46"
+    },
+    {
+     "tekst": "PV5*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-47"
+    },
+    {
+     "tekst": "Digitalni ortofoto*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-48"
+    },
+    {
+     "tekst": "1:5 000*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-49"
+    },
+    {
+     "tekst": "5k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-50"
+    },
+    {
+     "tekst": "DOF5*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-51"
+    },
+    {
+     "tekst": "Katastarski plan*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-52"
+    },
+    {
+     "tekst": "1:2 500*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-53"
+    },
+    {
+     "tekst": "2.5k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-54"
+    },
+    {
+     "tekst": "KP2.5*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-55"
+    },
+    {
+     "tekst": "Topografski plan*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-56"
+    },
+    {
+     "tekst": "1:2 500*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-57"
+    },
+    {
+     "tekst": "2.5k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-58"
+    },
+    {
+     "tekst": "TP2.5*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-59"
+    },
+    {
+     "tekst": "Plan vodova*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-60"
+    },
+    {
+     "tekst": "1:2 500*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-61"
+    },
+    {
+     "tekst": "2.5k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-62"
+    },
+    {
+     "tekst": "PV2.5*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-63"
+    },
+    {
+     "tekst": "Digitalni ortofoto*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-64"
+    },
+    {
+     "tekst": "1:2 500*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-65"
+    },
+    {
+     "tekst": "2.5k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-66"
+    },
+    {
+     "tekst": "DOF2.5*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-67"
+    },
+    {
+     "tekst": "Katastarski plan*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-68"
+    },
+    {
+     "tekst": "1:1 000*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-69"
+    },
+    {
+     "tekst": "1k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-70"
+    },
+    {
+     "tekst": "KP1*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-71"
+    },
+    {
+     "tekst": "Topografski plan*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-72"
+    },
+    {
+     "tekst": "1:1 000*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-73"
+    },
+    {
+     "tekst": "1k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-74"
+    },
+    {
+     "tekst": "TP1*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-75"
+    },
+    {
+     "tekst": "Plan vodova*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-76"
+    },
+    {
+     "tekst": "1:1 000*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-77"
+    },
+    {
+     "tekst": "1k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-78"
+    },
+    {
+     "tekst": "PV1*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-79"
+    },
+    {
+     "tekst": "Digitalni ortofoto*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-80"
+    },
+    {
+     "tekst": "1:1 000*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-81"
+    },
+    {
+     "tekst": "1k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-82"
+    },
+    {
+     "tekst": "DOF1*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-83"
+    },
+    {
+     "tekst": "Katastarski plan*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-84"
+    },
+    {
+     "tekst": "1:500*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-85"
+    },
+    {
+     "tekst": "0.5k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-86"
+    },
+    {
+     "tekst": "KP0.5*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-87"
+    },
+    {
+     "tekst": "Topografski plan*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-88"
+    },
+    {
+     "tekst": "1:500*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-89"
+    },
+    {
+     "tekst": "0.5k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-90"
+    },
+    {
+     "tekst": "TP0.5*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-91"
+    },
+    {
+     "tekst": "Plan vodova*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-92"
+    },
+    {
+     "tekst": "1:500*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8/st-93"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "1. Osnove podele na listove",
+   "pododeljak": "0.5k* – PV0.5*",
+   "stavovi": [
+    {
+     "tekst": "Početak područja podele na listove je tačka sa koordinatama E=200 000 m i N= 4 600 000 m, koja se nalazi u donjem levom uglu podele (slika 1).",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-9/st-1"
+    },
+    {
+     "tekst": "Područje podele obuhvata po istočnoj koordinati područje od E=200 000 m do E=800 000 m (širina 600 000 m) i po severnoj koordinati područje od N=4 600 000 m do N=5 200 000 m (visina 600 000 m).",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-9/st-2"
+    },
+    {
+     "tekst": "Kolone se označavaju od početka podele ka istoku od E1 do En, a redovi od početka podele ka severu od N1 do Nn.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-9/st-3"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "1. Osnove podele na listove",
+   "pododeljak": "0.5k* – PV0.5*",
+   "stavovi": [
+    {
+     "tekst": "Podela na listove za razmere 1:250 000, 1:100 000 i 1:50 000 dobija se deljenjem područja podele.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-10/st-1"
+    },
+    {
+     "tekst": "Podela na listove za razmeru 1:20 000 izvodi se iz razmere 1:100 000.*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-10/st-2"
+    },
+    {
+     "tekst": "Podela na listove za razmere 1:25 000, 1:10 000 i 1:5 000 izvodi se iz razmere 1:50 000.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-10/st-3"
+    },
+    {
+     "tekst": "Podela na listove za razmere 1:2 500 i 1:1 000 izvodi se iz razmere 1:5 000. Podela na listove za razmeru 1:500 izvodi se iz razmere 1:1 000.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-10/st-4"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "2.1. Razmera 1:250 000",
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "2. Podela na listove",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Listovi topografske karte razmere 1:250 000 dobijaju se deljenjem područja podele na četiri kolone (od E1 do E4) i šest redova (od N1 do N6). Dimenzija jednog lista je 150 000 m po horizontalnoj osi E i 100 000 m po vertikalnoj osi N (slika 3).",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "2. Podela na listove",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Karakteristike podele na listove topografske karte razmere 1:250 000 pregledno su date u tabeli 3.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-1"
+    },
+    {
+     "tekst": "Tabela 3: Karakteristike podele na listove razmere 1:250 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-2"
+    },
+    {
+     "tekst": "Pregled podataka podele na listove razmere 1:250 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-3"
+    },
+    {
+     "tekst": "Razmera",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-4"
+    },
+    {
+     "tekst": "1:250 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-5"
+    },
+    {
+     "tekst": "Oznaka razmere",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-6"
+    },
+    {
+     "tekst": "250k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-7"
+    },
+    {
+     "tekst": "Naziv proizvoda",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-8"
+    },
+    {
+     "tekst": "topografska karta 1:250 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-9"
+    },
+    {
+     "tekst": "Oznaka proizvoda",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-10"
+    },
+    {
+     "tekst": "TK250",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-11"
+    },
+    {
+     "tekst": "Početak podele na listove",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-12"
+    },
+    {
+     "tekst": "donji levi ugao područja podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-13"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora po E osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-14"
+    },
+    {
+     "tekst": "600 mm",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-15"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora po N osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-16"
+    },
+    {
+     "tekst": "400 mm",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-17"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora u prirodi po E osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-18"
+    },
+    {
+     "tekst": "150 000 m",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-19"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora u prirodi po N osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-20"
+    },
+    {
+     "tekst": "100 000 m",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-21"
+    },
+    {
+     "tekst": "Površina korisnog prostora lista",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-22"
+    },
+    {
+     "tekst": "0.24 m2",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-23"
+    },
+    {
+     "tekst": "Površina korisnog prostora u prirodi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-24"
+    },
+    {
+     "tekst": "15 000 000 000 m2",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-25"
+    },
+    {
+     "tekst": "Broj redova u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-26"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-27"
+    },
+    {
+     "tekst": "Broj kolona u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-28"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-29"
+    },
+    {
+     "tekst": "Oznake redova",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-30"
+    },
+    {
+     "tekst": "N1 - N6",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-31"
+    },
+    {
+     "tekst": "Oznake kolona",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-32"
+    },
+    {
+     "tekst": "E1 - E4",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-33"
+    },
+    {
+     "tekst": "Ukupan broj listova u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-34"
+    },
+    {
+     "tekst": "24",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-35"
+    },
+    {
+     "tekst": "Broj listova koji pokrivaju teritoriju RS",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-36"
+    },
+    {
+     "tekst": "14",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-37"
+    },
+    {
+     "tekst": "Oznaka lista",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-38"
+    },
+    {
+     "tekst": "250k – kolona – red",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-39"
+    },
+    {
+     "tekst": "Naziv lista",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-40"
+    },
+    {
+     "tekst": "toponim 250k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-41"
+    },
+    {
+     "tekst": "Oznaka lista topografske karte razmere 1:250 000 sastoji se od: oznake razmere 250k, oznake kolone i oznake reda.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12/st-42"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "2.2. Razmera 1:100 000",
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "2. Podela na listove",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Listovi topografske karte razmere 1:100 000 dobijaju se deljenjem područja podele na 10 kolona (od E1 do E10) i 15 redova (od N1 do N15). Dimenzija jednog lista je 60 000 m po horizontalnoj osi E i 40 000 m po vertikalnoj osi N (slika 4).",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "2. Podela na listove",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Karakteristike podele na listove topografske karte razmere 1:100 000 pregledno su date u tabeli 4.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-1"
+    },
+    {
+     "tekst": "Tabela 4: Karakteristike podele na listove razmere 1:100 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-2"
+    },
+    {
+     "tekst": "Pregled podataka podele na listove razmere 1:100 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-3"
+    },
+    {
+     "tekst": "Razmera",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-4"
+    },
+    {
+     "tekst": "1:100 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-5"
+    },
+    {
+     "tekst": "Oznaka razmere",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-6"
+    },
+    {
+     "tekst": "100k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-7"
+    },
+    {
+     "tekst": "Naziv proizvoda",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-8"
+    },
+    {
+     "tekst": "topografska karta 1:100 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-9"
+    },
+    {
+     "tekst": "Oznaka proizvoda",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-10"
+    },
+    {
+     "tekst": "TK100",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-11"
+    },
+    {
+     "tekst": "Početak podele na listove",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-12"
+    },
+    {
+     "tekst": "donji levi ugao područja podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-13"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora po E osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-14"
+    },
+    {
+     "tekst": "600 mm",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-15"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora po N osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-16"
+    },
+    {
+     "tekst": "400 mm",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-17"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora u prirodi po E osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-18"
+    },
+    {
+     "tekst": "60 000 m",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-19"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora u prirodi po N osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-20"
+    },
+    {
+     "tekst": "40 000 m",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-21"
+    },
+    {
+     "tekst": "Površina korisnog prostora lista",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-22"
+    },
+    {
+     "tekst": "0.24 m2",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-23"
+    },
+    {
+     "tekst": "Površina korisnog prostora u prirodi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-24"
+    },
+    {
+     "tekst": "2 400 000 000 m2",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-25"
+    },
+    {
+     "tekst": "Broj redova u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-26"
+    },
+    {
+     "tekst": "15",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-27"
+    },
+    {
+     "tekst": "Broj kolona u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-28"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-29"
+    },
+    {
+     "tekst": "Oznake redova",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-30"
+    },
+    {
+     "tekst": "N1 - N15",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-31"
+    },
+    {
+     "tekst": "Oznake kolona",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-32"
+    },
+    {
+     "tekst": "E1 -E10",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-33"
+    },
+    {
+     "tekst": "Ukupan broj listova u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-34"
+    },
+    {
+     "tekst": "150",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-35"
+    },
+    {
+     "tekst": "Broj listova koji pokrivaju teritoriju RS",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-36"
+    },
+    {
+     "tekst": "58",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-37"
+    },
+    {
+     "tekst": "Oznaka lista",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-38"
+    },
+    {
+     "tekst": "100k – kolona – red",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-39"
+    },
+    {
+     "tekst": "Naziv lista",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-40"
+    },
+    {
+     "tekst": "toponim 100k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-41"
+    },
+    {
+     "tekst": "Oznaka lista topografske karte razmere 1:100 000 sastoji se od: oznake razmere 100k, oznake kolone i oznake reda.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14/st-42"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "2.3. Razmera 1:50 000",
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "2. Podela na listove",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Listovi topografske karte razmere 1:50 000 dobijaju se deljenjem područja podele na 20 kolona (od E1 do E20) i 30 redova (od N1 do N30). Dimenzija jednog lista je 30 000 m po horizontalnoj osi E i 20 000 m po vertikalnoj osi N (slika 5).",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-15/st-1"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "2. Podela na listove",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Karakteristike podele na listove topografske karte razmere 1:50 000 pregledno su date u tabeli 5.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-1"
+    },
+    {
+     "tekst": "Tabela 5: Karakteristike podele na listove razmere 1:50 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-2"
+    },
+    {
+     "tekst": "Pregled podataka podele na listove razmere 1:50 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-3"
+    },
+    {
+     "tekst": "Razmera",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-4"
+    },
+    {
+     "tekst": "1:50 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-5"
+    },
+    {
+     "tekst": "Oznaka razmere",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-6"
+    },
+    {
+     "tekst": "50k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-7"
+    },
+    {
+     "tekst": "Naziv proizvoda",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-8"
+    },
+    {
+     "tekst": "topografska karta 1:50 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-9"
+    },
+    {
+     "tekst": "Oznaka proizvoda",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-10"
+    },
+    {
+     "tekst": "TK50",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-11"
+    },
+    {
+     "tekst": "Početak podele na listove",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-12"
+    },
+    {
+     "tekst": "donji levi ugao područja podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-13"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora po E osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-14"
+    },
+    {
+     "tekst": "600 mm",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-15"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora po N osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-16"
+    },
+    {
+     "tekst": "400 mm",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-17"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora u prirodi po E osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-18"
+    },
+    {
+     "tekst": "30 000 m",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-19"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora u prirodi po N osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-20"
+    },
+    {
+     "tekst": "20 000 m",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-21"
+    },
+    {
+     "tekst": "Površina korisnog prostora lista",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-22"
+    },
+    {
+     "tekst": "0.24 m2",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-23"
+    },
+    {
+     "tekst": "Površina korisnog prostora u prirodi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-24"
+    },
+    {
+     "tekst": "600 000 000 m2",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-25"
+    },
+    {
+     "tekst": "Broj redova u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-26"
+    },
+    {
+     "tekst": "30",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-27"
+    },
+    {
+     "tekst": "Broj kolona u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-28"
+    },
+    {
+     "tekst": "20",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-29"
+    },
+    {
+     "tekst": "Oznake redova",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-30"
+    },
+    {
+     "tekst": "N1 - N30",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-31"
+    },
+    {
+     "tekst": "Oznake kolona",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-32"
+    },
+    {
+     "tekst": "E1 - E20",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-33"
+    },
+    {
+     "tekst": "Ukupan broj listova u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-34"
+    },
+    {
+     "tekst": "600",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-35"
+    },
+    {
+     "tekst": "Broj listova koji pokrivaju teritoriju RS",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-36"
+    },
+    {
+     "tekst": "195",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-37"
+    },
+    {
+     "tekst": "Oznaka lista",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-38"
+    },
+    {
+     "tekst": "50k – kolona – red",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-39"
+    },
+    {
+     "tekst": "Naziv lista",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-40"
+    },
+    {
+     "tekst": "toponim 50k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-41"
+    },
+    {
+     "tekst": "Oznaka lista topografske karte razmere 1:50 000 sastoji se od: oznake razmere 50k, oznake kolone i oznake reda.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16/st-42"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "2.4. Razmera 1:25 000",
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "2. Podela na listove",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podela na listove topografske karte razmere 1:25 000 izvodi se iz lista razmere 1:50 000 tako što se list razmere 1:50 000 deli na četiri lista razmere 1:25 000 (dva reda i dve kolone). Dimenzija jednog lista razmere 1:25 000 je 15 000 m po horizontalnoj osi E i 10 000 m po vertikalnoj osi N.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-17/st-1"
+    },
+    {
+     "tekst": "Listovi razmere 1:25 000 dobijaju oznake od 1 do 4 unutar lista razmere 1:50 000 počevši od gornjeg levog lista do donjeg desnog lista po redovima (slika 6).",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-17/st-2"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "2. Podela na listove",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Karakteristike podele na listove topografske karte razmere 1:25 000 pregledno su date u tabeli 6.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-1"
+    },
+    {
+     "tekst": "Tabela 6: Karakteristike podele na listove razmere 1:25 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-2"
+    },
+    {
+     "tekst": "Pregled podataka podele na listove razmere 1:25 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-3"
+    },
+    {
+     "tekst": "Razmera",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-4"
+    },
+    {
+     "tekst": "1:25 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-5"
+    },
+    {
+     "tekst": "Oznaka razmere",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-6"
+    },
+    {
+     "tekst": "25k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-7"
+    },
+    {
+     "tekst": "Naziv proizvoda",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-8"
+    },
+    {
+     "tekst": "topografska karta 1:25 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-9"
+    },
+    {
+     "tekst": "Oznaka proizvoda",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-10"
+    },
+    {
+     "tekst": "TK25",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-11"
+    },
+    {
+     "tekst": "Početak podele na listove",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-12"
+    },
+    {
+     "tekst": "gornji levi ugao lista razmere 1:50 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-13"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora po E osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-14"
+    },
+    {
+     "tekst": "600 mm",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-15"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora po N osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-16"
+    },
+    {
+     "tekst": "400 mm",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-17"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora u prirodi po E osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-18"
+    },
+    {
+     "tekst": "15 000 m",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-19"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora u prirodi po N osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-20"
+    },
+    {
+     "tekst": "10 000 m",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-21"
+    },
+    {
+     "tekst": "Površina korisnog prostora lista",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-22"
+    },
+    {
+     "tekst": "0.24 m2",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-23"
+    },
+    {
+     "tekst": "Površina korisnog prostora u prirodi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-24"
+    },
+    {
+     "tekst": "150 000 000 m2",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-25"
+    },
+    {
+     "tekst": "Oznake listova unutar lista 50k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-26"
+    },
+    {
+     "tekst": "1 - 4",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-27"
+    },
+    {
+     "tekst": "Broj redova u jednom listu 50k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-28"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-29"
+    },
+    {
+     "tekst": "Broj kolona u jednom listu 50k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-30"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-31"
+    },
+    {
+     "tekst": "Broj listova u jednom listu 50k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-32"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-33"
+    },
+    {
+     "tekst": "Broj redova u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-34"
+    },
+    {
+     "tekst": "60",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-35"
+    },
+    {
+     "tekst": "Broj kolona u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-36"
+    },
+    {
+     "tekst": "40",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-37"
+    },
+    {
+     "tekst": "Ukupan broj listova u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-38"
+    },
+    {
+     "tekst": "2400",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-39"
+    },
+    {
+     "tekst": "Broj listova koji pokrivaju teritoriju RS",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-40"
+    },
+    {
+     "tekst": "685",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-41"
+    },
+    {
+     "tekst": "Oznaka lista",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-42"
+    },
+    {
+     "tekst": "25k-25k broj lista-50k kolona-50k red",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-43"
+    },
+    {
+     "tekst": "Naziv lista",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-44"
+    },
+    {
+     "tekst": "toponim 25k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-45"
+    },
+    {
+     "tekst": "Oznaka lista topografske karte razmere 1:25 000 sastoji se od: oznake razmere 25k, broja lista 25k u okviru lista 50k, oznake kolone i reda lista 50k.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18/st-46"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18"
+  },
+  {
+   "broj": "18a",
+   "naslov": "2.4a Razmera 1:20 000*",
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "2. Podela na listove",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podela na listove topografske karte razmere 1:20 000 izvodi se iz lista razmere 1:100 000 tako što se list razmere 1:100 000 deli na 25 listova razmere 1:20 000 (pet redova i pet kolona). Dimenzija jednog lista razmere 1:20 000 je 12 000 m po horizontalnoj osi E i 8 000 m po vertikalnoj osi N.*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18a/st-1"
+    },
+    {
+     "tekst": "Listovi razmere 1:20 000 dobijaju oznake od 1 do 25 unutar lista razmere 1:100 000 počevši od gornjeg levog lista do donjeg desnog lista po redovima (slika 6a).*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18a/st-2"
+    },
+    {
+     "tekst": "*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18a/st-3"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18a"
+  },
+  {
+   "broj": "18b",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "2. Podela na listove",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Karakteristike podele na listove topografske karte razmere 1:20 000 pregledno su date u tabeli 6a.*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-1"
+    },
+    {
+     "tekst": "Tabela 6a: Karakteristike podele na listove razmere 1:20 000*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-2"
+    },
+    {
+     "tekst": "Pregled podataka podele na listove razmere 1:20 000*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-3"
+    },
+    {
+     "tekst": "Razmera*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-4"
+    },
+    {
+     "tekst": "1:20 000*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-5"
+    },
+    {
+     "tekst": "Oznaka razmere*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-6"
+    },
+    {
+     "tekst": "20k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-7"
+    },
+    {
+     "tekst": "Naziv proizvoda *",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-8"
+    },
+    {
+     "tekst": "topografska karta 1:20 000*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-9"
+    },
+    {
+     "tekst": "Oznaka proizvoda *",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-10"
+    },
+    {
+     "tekst": "TK20*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-11"
+    },
+    {
+     "tekst": "Početak podele na listove *",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-12"
+    },
+    {
+     "tekst": "gornji levi ugao lista razmere 1:100 000*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-13"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora po E osi*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-14"
+    },
+    {
+     "tekst": "600 mm*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-15"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora po N osi*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-16"
+    },
+    {
+     "tekst": "400 mm*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-17"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora u prirodi po E osi*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-18"
+    },
+    {
+     "tekst": "12 000 m*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-19"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora u prirodi po N osi *",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-20"
+    },
+    {
+     "tekst": "8 000 m*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-21"
+    },
+    {
+     "tekst": "Površina korisnog prostora lista*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-22"
+    },
+    {
+     "tekst": "0.24 m²*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-23"
+    },
+    {
+     "tekst": "Površina korisnog prostora u prirodi*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-24"
+    },
+    {
+     "tekst": "96 000 000 m²*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-25"
+    },
+    {
+     "tekst": "Oznake listova unutar lista 100k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-26"
+    },
+    {
+     "tekst": "1 - 25*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-27"
+    },
+    {
+     "tekst": "Broj redova u jednom listu 100k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-28"
+    },
+    {
+     "tekst": "5*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-29"
+    },
+    {
+     "tekst": "Broj kolona u jednom listu 100k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-30"
+    },
+    {
+     "tekst": "5*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-31"
+    },
+    {
+     "tekst": "Broj listova u jednom listu 100k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-32"
+    },
+    {
+     "tekst": "25*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-33"
+    },
+    {
+     "tekst": "Broj redova u području podele*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-34"
+    },
+    {
+     "tekst": "75*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-35"
+    },
+    {
+     "tekst": "Broj kolona u području podele*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-36"
+    },
+    {
+     "tekst": "50*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-37"
+    },
+    {
+     "tekst": "Ukupan broj listova u području podele*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-38"
+    },
+    {
+     "tekst": "3750*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-39"
+    },
+    {
+     "tekst": "Broj listova koji pokrivaju teritoriju RS*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-40"
+    },
+    {
+     "tekst": "1047*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-41"
+    },
+    {
+     "tekst": "Oznaka lista*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-42"
+    },
+    {
+     "tekst": "20k-20k broj lista – 100k kolona – 100k red*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-43"
+    },
+    {
+     "tekst": "Naziv lista*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-44"
+    },
+    {
+     "tekst": "Toponim 100k – broj lista 20k u okviru 100k*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-45"
+    },
+    {
+     "tekst": "Oznaka lista topografske karte razmere 1:20 000 sastoji se od: oznake razmere 20k, broja lista 20k u okviru lista 100k, oznake kolone i reda lista 100k.*",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b/st-46"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-18b"
+  },
+  {
+   "broj": "19",
+   "naslov": "2.5. Razmera 1:10 000",
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "2. Podela na listove",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podela na listove osnovne državne karte razmere 1:10 000 izvodi se iz lista razmere 1:50 000 tako što se list razmere 1:50 000 deli na 25 listova razmere 1:10 000 (pet redova i pet kolona). Dimenzija jednog lista razmere 1:10 000 je 6 000 m po horizontalnoj osi E i 4 000 m po vertikalnoj osi N.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-19/st-1"
+    },
+    {
+     "tekst": "Listovi razmere 1:10 000 dobijaju oznake od 1 do 25 unutar lista razmere 1:50 000 počevši od gornjeg levog lista do donjeg desnog lista po redovima (slika 7).",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-19/st-2"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "2. Podela na listove",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Karakteristike podele na listove osnovne državne karte razmere 1:10 000 pregledno su date u tabeli 7.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-1"
+    },
+    {
+     "tekst": "Tabela 7: Karakteristike podele na listove razmere 1:10 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-2"
+    },
+    {
+     "tekst": "Pregled podataka podele na listove razmere 1:10 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-3"
+    },
+    {
+     "tekst": "Razmera",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-4"
+    },
+    {
+     "tekst": "1:10 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-5"
+    },
+    {
+     "tekst": "Oznaka razmere",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-6"
+    },
+    {
+     "tekst": "10k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-7"
+    },
+    {
+     "tekst": "Naziv proizvoda",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-8"
+    },
+    {
+     "tekst": "osnovna državna karta 1:10 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-9"
+    },
+    {
+     "tekst": "Oznaka proizvoda",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-10"
+    },
+    {
+     "tekst": "ODK10",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-11"
+    },
+    {
+     "tekst": "Početak podele na listove",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-12"
+    },
+    {
+     "tekst": "gornji levi ugao lista razmere 1:50 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-13"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora po E osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-14"
+    },
+    {
+     "tekst": "600 mm",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-15"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora po N osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-16"
+    },
+    {
+     "tekst": "400 mm",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-17"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora u prirodi po E osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-18"
+    },
+    {
+     "tekst": "6 000 m",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-19"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora u prirodi po N osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-20"
+    },
+    {
+     "tekst": "4 000 m",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-21"
+    },
+    {
+     "tekst": "Površina korisnog prostora lista",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-22"
+    },
+    {
+     "tekst": "0.24 m2",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-23"
+    },
+    {
+     "tekst": "Površina korisnog prostora u prirodi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-24"
+    },
+    {
+     "tekst": "24 000 000 m2",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-25"
+    },
+    {
+     "tekst": "Oznake listova unutar lista 50k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-26"
+    },
+    {
+     "tekst": "1 - 25",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-27"
+    },
+    {
+     "tekst": "Broj redova u jednom listu 50k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-28"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-29"
+    },
+    {
+     "tekst": "Broj kolona u jednom listu 50k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-30"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-31"
+    },
+    {
+     "tekst": "Broj listova u jednom listu 50k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-32"
+    },
+    {
+     "tekst": "25",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-33"
+    },
+    {
+     "tekst": "Broj redova u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-34"
+    },
+    {
+     "tekst": "150",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-35"
+    },
+    {
+     "tekst": "Broj kolona u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-36"
+    },
+    {
+     "tekst": "100",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-37"
+    },
+    {
+     "tekst": "Ukupan broj listova u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-38"
+    },
+    {
+     "tekst": "15000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-39"
+    },
+    {
+     "tekst": "Broj listova koji pokrivaju teritoriju RS",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-40"
+    },
+    {
+     "tekst": "3951",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-41"
+    },
+    {
+     "tekst": "Oznaka lista",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-42"
+    },
+    {
+     "tekst": "10k – 10k broj lista – 50k kolona – 50k red",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-43"
+    },
+    {
+     "tekst": "Naziv lista",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-44"
+    },
+    {
+     "tekst": "toponim 50k – broj lista 10k u okviru 50k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-45"
+    },
+    {
+     "tekst": "Oznaka lista osnovne državne karte razmere 1:10 000 sastoji se od: oznake razmere 10k, broja lista 10k u okviru lista 50k, oznake kolone i reda lista 50k.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20/st-46"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": "2.6. Razmera 1:5 000",
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "2. Podela na listove",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podela na listove razmere 1:5 000 izvodi se iz lista razmere 1:50 000 tako što se list razmere 1:50 000 deli na 100 listova razmere 1:5 000 (10 redova i 10 kolona). Dimenzija jednog lista razmere 1:5 000 je 3 000 m po horizontalnoj osi E i 2 000 m po vertikalnoj osi N.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-21/st-1"
+    },
+    {
+     "tekst": "Listovi razmere 1:5 000 dobijaju oznake od 1 do 100 unutar lista razmere 1:50 000 počevši od gornjeg levog lista do donjeg desnog lista po redovima (slika 8).",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-21/st-2"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "2. Podela na listove",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Karakteristike podele na listove osnovne državne karte, katastarskog plana, topografskog plana, plana vodova i digitalnog ortofotoa razmere 1:5 000 pregledno su date u tabeli 8.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-1"
+    },
+    {
+     "tekst": "Tabela 8: Karakteristike podele na listove razmere 1:5 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-2"
+    },
+    {
+     "tekst": "Pregled podataka podele na listove razmere 1:5 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-3"
+    },
+    {
+     "tekst": "Razmera",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-4"
+    },
+    {
+     "tekst": "1:5 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-5"
+    },
+    {
+     "tekst": "Oznaka razmere",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-6"
+    },
+    {
+     "tekst": "5k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-7"
+    },
+    {
+     "tekst": "Naziv proizvoda",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-8"
+    },
+    {
+     "tekst": "osnovna državna karta 1:5 000 katastarski plan 1:5 000 topografski plan 1:5 000 plan vodova 1:5 000 digitalni ortofoto 1:5 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-9"
+    },
+    {
+     "tekst": "Oznaka proizvoda",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-10"
+    },
+    {
+     "tekst": "ODK5, KP5, TP5, PV5, DOF5",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-11"
+    },
+    {
+     "tekst": "Početak podele na listove",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-12"
+    },
+    {
+     "tekst": "gornji levi ugao lista razmere 1:50 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-13"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora po E osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-14"
+    },
+    {
+     "tekst": "600 mm",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-15"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora po N osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-16"
+    },
+    {
+     "tekst": "400 mm",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-17"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora u prirodi po E osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-18"
+    },
+    {
+     "tekst": "3 000 m",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-19"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora u prirodi po N osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-20"
+    },
+    {
+     "tekst": "2 000 m",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-21"
+    },
+    {
+     "tekst": "Površina korisnog prostora lista",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-22"
+    },
+    {
+     "tekst": "0.24 m2",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-23"
+    },
+    {
+     "tekst": "Površina korisnog prostora u prirodi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-24"
+    },
+    {
+     "tekst": "6 000 000 m2",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-25"
+    },
+    {
+     "tekst": "Oznake listova unutar lista 50k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-26"
+    },
+    {
+     "tekst": "1 - 100",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-27"
+    },
+    {
+     "tekst": "Broj redova u jednom listu 50k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-28"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-29"
+    },
+    {
+     "tekst": "Broj kolona u jednom listu 50k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-30"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-31"
+    },
+    {
+     "tekst": "Broj listova u jednom listu 50k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-32"
+    },
+    {
+     "tekst": "100",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-33"
+    },
+    {
+     "tekst": "Broj redova u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-34"
+    },
+    {
+     "tekst": "300",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-35"
+    },
+    {
+     "tekst": "Broj kolona u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-36"
+    },
+    {
+     "tekst": "200",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-37"
+    },
+    {
+     "tekst": "Ukupan broj listova u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-38"
+    },
+    {
+     "tekst": "60000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-39"
+    },
+    {
+     "tekst": "Broj listova koji pokrivaju teritoriju RS",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-40"
+    },
+    {
+     "tekst": "15289",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-41"
+    },
+    {
+     "tekst": "Oznaka lista",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-42"
+    },
+    {
+     "tekst": "5k – 5k broj lista – 50k kolona – 50k red",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-43"
+    },
+    {
+     "tekst": "Naziv lista",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-44"
+    },
+    {
+     "tekst": "toponim 50k – broj lista 5k u okviru 50k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-45"
+    },
+    {
+     "tekst": "Oznaka lista osnovne državne karte, katastarskog plana, topografskog plana, plana vodova i digitalnog ortofotoa razmere 1:5 000 sastoji se od: oznake razmere 5k, broja lista 5k u okviru lista 50k, oznake kolone i reda lista 50k.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22/st-46"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": "2.7. Razmera 1:2 500",
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "2. Podela na listove",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podela na listove razmere 1:2 500 izvodi se iz lista razmere 1:5 000 tako što se list razmere 1:5 000 deli na četiri lista razmere 1:2 500 (dva reda i dve kolone). Dimenzija jednog lista razmere 1:2 500 je 1 500 m po horizontalnoj osi E i 1 000 m po vertikalnoj osi N.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-23/st-1"
+    },
+    {
+     "tekst": "Listovi razmere 1:2 500 dobijaju oznake od 1 do 4 unutar lista razmere 1:5 000, počevši od gornjeg levog lista do donjeg desnog lista po redovima (slika 9).",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-23/st-2"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "2. Podela na listove",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Karakteristike podele na listove katastarskog plana, topografskog plana, plana vodova i digitalnog ortofotoa razmere 1:2 500 pregledno su date u tabeli 9.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-1"
+    },
+    {
+     "tekst": "Tabela 9: Karakteristike podele na listove razmere 1:2 500",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-2"
+    },
+    {
+     "tekst": "Pregled podataka podele na listove razmere 1:2 500",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-3"
+    },
+    {
+     "tekst": "Razmera",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-4"
+    },
+    {
+     "tekst": "1:2 500",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-5"
+    },
+    {
+     "tekst": "Oznaka razmere",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-6"
+    },
+    {
+     "tekst": "2.5k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-7"
+    },
+    {
+     "tekst": "Naziv proizvoda",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-8"
+    },
+    {
+     "tekst": "katastarski plan 1:2 500 topografski plan 1:2 500 plan vodova 1:2 500 digitalni ortofoto 1:2 500",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-9"
+    },
+    {
+     "tekst": "Oznaka proizvoda",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-10"
+    },
+    {
+     "tekst": "KP2.5, TP2.5, PV2.5, DOF2.5",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-11"
+    },
+    {
+     "tekst": "Početak podele na listove",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-12"
+    },
+    {
+     "tekst": "gornji levi ugao lista razmere 1:5 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-13"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora po E osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-14"
+    },
+    {
+     "tekst": "600 mm",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-15"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora po N osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-16"
+    },
+    {
+     "tekst": "400 mm",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-17"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora u prirodi po E osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-18"
+    },
+    {
+     "tekst": "1 500 m",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-19"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora u prirodi po N osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-20"
+    },
+    {
+     "tekst": "1 000 m",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-21"
+    },
+    {
+     "tekst": "Površina korisnog prostora lista",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-22"
+    },
+    {
+     "tekst": "0.24 m2",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-23"
+    },
+    {
+     "tekst": "Površina korisnog prostora u prirodi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-24"
+    },
+    {
+     "tekst": "1 500 000 m2",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-25"
+    },
+    {
+     "tekst": "Oznake listova unutar lista 5k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-26"
+    },
+    {
+     "tekst": "1 - 4",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-27"
+    },
+    {
+     "tekst": "Broj redova u jednom listu 5k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-28"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-29"
+    },
+    {
+     "tekst": "Broj kolona u jednom listu 5k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-30"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-31"
+    },
+    {
+     "tekst": "Broj listova u jednom listu 5k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-32"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-33"
+    },
+    {
+     "tekst": "Broj redova u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-34"
+    },
+    {
+     "tekst": "600",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-35"
+    },
+    {
+     "tekst": "Broj kolona u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-36"
+    },
+    {
+     "tekst": "400",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-37"
+    },
+    {
+     "tekst": "Ukupan broj listova u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-38"
+    },
+    {
+     "tekst": "240000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-39"
+    },
+    {
+     "tekst": "Broj listova koji pokrivaju teritoriju RS",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-40"
+    },
+    {
+     "tekst": "-",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-41"
+    },
+    {
+     "tekst": "Oznaka lista",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-42"
+    },
+    {
+     "tekst": "2.5k – 2.5k broj lista – 5k broj lista – 50k kolona – 50k red",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-43"
+    },
+    {
+     "tekst": "Oznaka lista katastarskog plana, topografskog plana, plana vodova i digitalnog ortofotoa razmere 1:2 500 sastoji se od: oznake razmere 2.5k, broja lista 2.5k u okviru lista 5k, broja lista 5k i oznake kolone i reda lista 50k.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24/st-44"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": "2.8. Razmera 1:1 000",
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "2. Podela na listove",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podela na listove razmere 1:1 000 izvodi se iz lista razmere 1:5 000 tako što se list razmere 1:5 000 deli na 25 listova razmere 1:1 000 (pet redova i pet kolona). Dimenzija jednog lista razmere 1:1 000 je 600 m po horizontalnoj osi E i 400 m po vertikalnoj osi N.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-25/st-1"
+    },
+    {
+     "tekst": "Listovi razmere 1:1 000 dobijaju oznake od 1 do 25 unutar lista razmere 1:5 000, počevši od gornjeg levog lista do donjeg desnog lista po redovima (slika 10).",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-25/st-2"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "2. Podela na listove",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Karakteristike podele na listove katastarskog plana, topografskog plana, plana vodova i digitalnog ortofotoa razmere 1:1 000 pregledno su date u tabeli 10.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-1"
+    },
+    {
+     "tekst": "Tabela 10: Karakteristike podele na listove razmere 1:1 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-2"
+    },
+    {
+     "tekst": "Pregled podataka podele na listove razmere 1:1 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-3"
+    },
+    {
+     "tekst": "Razmera",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-4"
+    },
+    {
+     "tekst": "1:1 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-5"
+    },
+    {
+     "tekst": "Oznaka razmere",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-6"
+    },
+    {
+     "tekst": "1k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-7"
+    },
+    {
+     "tekst": "Naziv proizvoda",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-8"
+    },
+    {
+     "tekst": "katastarski plan 1: 1 000 topografski plan 1:1 000 plan vodova 1: 1 000 digitalni ortofoto 1: 1 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-9"
+    },
+    {
+     "tekst": "Oznaka proizvoda",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-10"
+    },
+    {
+     "tekst": "KP1, TP1, PV1, DOF1",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-11"
+    },
+    {
+     "tekst": "Početak podele na listove",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-12"
+    },
+    {
+     "tekst": "gornji levi ugao lista razmere 1:5 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-13"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora po E osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-14"
+    },
+    {
+     "tekst": "600 mm",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-15"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora po N osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-16"
+    },
+    {
+     "tekst": "400 mm",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-17"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora u prirodi po E osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-18"
+    },
+    {
+     "tekst": "600 m",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-19"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora u prirodi po N osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-20"
+    },
+    {
+     "tekst": "400 m",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-21"
+    },
+    {
+     "tekst": "Površina korisnog prostora lista",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-22"
+    },
+    {
+     "tekst": "0.24 m2",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-23"
+    },
+    {
+     "tekst": "Površina korisnog prostora u prirodi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-24"
+    },
+    {
+     "tekst": "240 000 m2",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-25"
+    },
+    {
+     "tekst": "Oznake listova unutar lista 5k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-26"
+    },
+    {
+     "tekst": "1 – 25",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-27"
+    },
+    {
+     "tekst": "Broj redova u jednom listu 5k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-28"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-29"
+    },
+    {
+     "tekst": "Broj kolona u jednom listu 5k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-30"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-31"
+    },
+    {
+     "tekst": "Broj listova u jednom listu 5k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-32"
+    },
+    {
+     "tekst": "25",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-33"
+    },
+    {
+     "tekst": "Broj redova u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-34"
+    },
+    {
+     "tekst": "1 500",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-35"
+    },
+    {
+     "tekst": "Broj kolona u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-36"
+    },
+    {
+     "tekst": "1 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-37"
+    },
+    {
+     "tekst": "Ukupan broj listova u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-38"
+    },
+    {
+     "tekst": "1500 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-39"
+    },
+    {
+     "tekst": "Broj listova koji pokrivaju teritoriju RS",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-40"
+    },
+    {
+     "tekst": "-",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-41"
+    },
+    {
+     "tekst": "Oznaka lista",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-42"
+    },
+    {
+     "tekst": "1k – 1k broj lista – 5k broj lista – 50k kolona – 50k red",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-43"
+    },
+    {
+     "tekst": "Oznaka lista katastarskog plana, topografskog plana, plana vodova i digitalnog ortofotoa razmere 1:1 000 sastoji se od: oznake razmere 1k, broja lista 1k u okviru lista 5k, broja lista 5k i oznake kolone i reda lista 50k.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26/st-44"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": "2.9. Razmera 1:500",
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "2. Podela na listove",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podela na listove razmere 1:500 izvodi se iz lista razmere 1:1 000 tako što se list razmere 1:1 000 deli na četiri lista razmere 1:500 (dva reda i dve kolone). Dimenzija jednog lista razmere 1:500 je 300 m po horizontalnoj osi E i 200 m po vertikalnoj osi N.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-27/st-1"
+    },
+    {
+     "tekst": "Listovi razmere 1:500 dobijaju oznake od 1 do 4 unutar lista razmere 1:1 000, počevši od gornjeg levog lista do donjeg desnog lista po redovima (slika 11).",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-27/st-2"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "2. Podela na listove",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Karakteristike podele na listove katastarskog plana, topografskog plana i plana vodova razmere 1:500 pregledno su date u tabeli 11.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-1"
+    },
+    {
+     "tekst": "Tabela 11: Karakteristike podele na listove razmere 1:500",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-2"
+    },
+    {
+     "tekst": "Pregled podataka podele na listove razmere 1:500",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-3"
+    },
+    {
+     "tekst": "Razmera",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-4"
+    },
+    {
+     "tekst": "1:500",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-5"
+    },
+    {
+     "tekst": "Oznaka razmere",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-6"
+    },
+    {
+     "tekst": "0.5k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-7"
+    },
+    {
+     "tekst": "Naziv proizvoda",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-8"
+    },
+    {
+     "tekst": "katastarski plan 1:500 topografski plan 1:500 plan vodova 1:500",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-9"
+    },
+    {
+     "tekst": "Oznaka proizvoda",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-10"
+    },
+    {
+     "tekst": "KP0.5, TP0.5, PV0.5",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-11"
+    },
+    {
+     "tekst": "Početak podele na listove",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-12"
+    },
+    {
+     "tekst": "gornji levi ugao lista razmere 1:1 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-13"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora po E osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-14"
+    },
+    {
+     "tekst": "600 mm",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-15"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora po N osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-16"
+    },
+    {
+     "tekst": "400 mm",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-17"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora u prirodi po E",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-18"
+    },
+    {
+     "tekst": "300 m",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-19"
+    },
+    {
+     "tekst": "osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-20"
+    },
+    {
+     "tekst": "Dimenzija korisnog prostora u prirodi po N",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-21"
+    },
+    {
+     "tekst": "200 m",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-22"
+    },
+    {
+     "tekst": "osi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-23"
+    },
+    {
+     "tekst": "Površina korisnog prostora lista",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-24"
+    },
+    {
+     "tekst": "0.24 m2",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-25"
+    },
+    {
+     "tekst": "Površina korisnog prostora u prirodi",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-26"
+    },
+    {
+     "tekst": "60 000 m2",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-27"
+    },
+    {
+     "tekst": "Oznake listova unutar lista 1k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-28"
+    },
+    {
+     "tekst": "1 – 4",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-29"
+    },
+    {
+     "tekst": "Broj redova u jednom listu 1k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-30"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-31"
+    },
+    {
+     "tekst": "Broj kolona u jednom listu 1k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-32"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-33"
+    },
+    {
+     "tekst": "Broj listova u jednom listu 1k",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-34"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-35"
+    },
+    {
+     "tekst": "Broj redova u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-36"
+    },
+    {
+     "tekst": "3 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-37"
+    },
+    {
+     "tekst": "Broj kolona u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-38"
+    },
+    {
+     "tekst": "2 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-39"
+    },
+    {
+     "tekst": "Ukupan broj listova u području podele",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-40"
+    },
+    {
+     "tekst": "6 000 000",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-41"
+    },
+    {
+     "tekst": "Broj listova koji pokrivaju teritoriju RS",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-42"
+    },
+    {
+     "tekst": "-",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-43"
+    },
+    {
+     "tekst": "Oznaka lista",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-44"
+    },
+    {
+     "tekst": "0.5k – 0.5k broj lista – 1k broj lista – 5k broj lista – 50k kolona – 50k red",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-45"
+    },
+    {
+     "tekst": "Oznaka lista katastarskog plana, topografskog plana i plana vodova razmere 1:500 sastoji se od: oznake razmere 0.5k, broja lista 0.5k u okviru lista 1k, broja lista 1k u okviru lista 5k, broja lista 5k i oznake kolone i reda 50k.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28/st-46"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. PODELA NA LISTOVE KARATA I PLANOVA ZA SVE SLUŽBENE RAZMERE",
+   "odeljak": "3. Opis listova",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kada se sadržaj proizvoda iz člana 8. ovog pravilnika prikazuje u grafičkom (analognom) obliku vanokvirni prostor lista opisuje se prema katalogu katastarsko-topografskih simbola, odnosno katalogu kartografskih simbola, a u zavisnosti od vrste proizvoda.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-29/st-1"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. NAZIVI LISTOVA TOPOGRAFSKIH KARATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U skladu sa podelom na listove topografskih karata za razmere 1:250 000, 1:100 000, 1:50 000 i 1:25 000, listovima se dodeljuju pripadajući nazivi.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-30/st-1"
+    },
+    {
+     "tekst": "Naziv lista topografske karte određen je prema najpoznatijem toponimu na posmatranom listu karte.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-30/st-2"
+    },
+    {
+     "tekst": "U prilozima od 1 do 4, koji su odštampani uz ovaj pravilnik i čine njegov sastavni deo, dati su nazivi za listove karata razmere 1:250 000, 1:100 000, 1:50 000 i 1:25 000.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-30/st-3"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. ZAVRŠNA ODREDBA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-31/st-1"
+    }
+   ],
+   "id": "pravilnik-o-podeli-na-listove-karata-i-planova-u-drzavnoj-projekciji/cl-31"
+  }
+ ],
+ "napomene_redakcije": [
+  {
+   "posle_clana": "10",
+   "tekst": "NAPOMENA IZDAVAČA: Zamenjena je slika 2 Hijerarhija podele na listove ( vidi član 4. Pravilnika - 95/2012-16)"
+  }
+ ],
+ "prilozi": [
+  {
+   "posle_clana": "31",
+   "tekst": [
+    "01 broj 95-310/2011",
+    "U Beogradu, 20. januara 2012. godine",
+    "Direktor,",
+    "Nenad Tesla, s.r.",
+    "Prilog 1",
+    "Redni broj",
+    "Naziv lista TK250",
+    "Oznaka lista TK250",
+    "1",
+    "PRIZREN",
+    "250-E2-N1",
+    "2",
+    "PREŠEVO",
+    "250-E3-N1",
+    "3",
+    "NOVI PAZAR",
+    "250-E2-N2",
+    "4",
+    "NIŠ",
+    "250-E3-N2",
+    "5",
+    "DONJI KRIVODOL",
+    "250-E4-N2",
+    "6",
+    "KRAGUJEVAC",
+    "250-E2-N3",
+    "7",
+    "KRUŠEVAC",
+    "250-E3-N3",
+    "8",
+    "JAMENA",
+    "250-E1-N4",
+    "9",
+    "BEOGRAD",
+    "250-E2-N4",
+    "10",
+    "POŽAREVAC",
+    "250-E3-N4",
+    "11",
+    "APATIN",
+    "250-E1-N5",
+    "12",
+    "NOVI SAD",
+    "250-E2-N5",
+    "13",
+    "PLANDIŠTE",
+    "250-E3-N5",
+    "14",
+    "SUBOTICA",
+    "250-E2-N6",
+    "Prilog 2",
+    "Redni broj",
+    "Naziv lista TK100",
+    "Oznaka lista TK100",
+    "1",
+    "ŠAR PLANINA JUG",
+    "100-E5-N1",
+    "2",
+    "PRIZREN",
+    "100-E5-N2",
+    "3",
+    "KAČANIK",
+    "100-E6-N2",
+    "4",
+    "GARSKA MAHALA",
+    "100-E7-N2",
+    "5",
+    "VISOKI DEČANI",
+    "100-E4-N3",
+    "6",
+    "ORAHOVAC",
+    "100-E5-N3",
+    "7",
+    "GNJILANE",
+    "100-E6-N3",
+    "8",
+    "VRANJE",
+    "100-E7-N3",
+    "9",
+    "BOSILEGRAD",
+    "100-E8-N3",
+    "10",
+    "BOGE",
+    "100-E4-N4",
+    "11",
+    "KOSOVSKA MITROVICA",
+    "100-E5-N4",
+    "12",
+    "PRIŠTINA",
+    "100-E6-N4",
+    "13",
+    "CRNA TRAVA",
+    "100-E7-N4",
+    "14",
+    "ZVONCE",
+    "100-E8-N4",
+    "15",
+    "DONJA VLAKA",
+    "100-E3-N5",
+    "16",
+    "SJENICA",
+    "100-E4-N5",
+    "17",
+    "NOVI PAZAR",
+    "100-E5-N5",
+    "18",
+    "PROKUPLJE",
+    "100-E6-N5",
+    "19",
+    "NIŠ",
+    "100-E7-N5",
+    "20",
+    "PIROT",
+    "100-E8-N5",
+    "21",
+    "RITOŠIĆI",
+    "100-E3-N6",
+    "22",
+    "PRIJEPOLJE",
+    "100-E4-N6",
+    "23",
+    "VRNJAČKA BANJA",
+    "100-E5-N6",
+    "24",
+    "KRUŠEVAC",
+    "100-E6-N6",
+    "25",
+    "KNJAŽEVAC",
+    "100-E7-N6",
+    "26",
+    "STARA PLANINA",
+    "100-E8-N6",
+    "27",
+    "PERUĆAC",
+    "100-E3-N7",
+    "28",
+    "UŽICE",
+    "100-E4-N7",
+    "29",
+    "KRAGUJEVAC",
+    "100-E5-N7",
+    "30",
+    "JAGODINA",
+    "100-E6-N7",
+    "31",
+    "ZAJEČAR",
+    "100-E7-N7",
+    "32",
+    "ŠIPIKOVO",
+    "100-E8-N7",
+    "33",
+    "MALI ZVORNIK",
+    "100-E3-N8",
+    "34",
+    "VALJEVO",
+    "100-E4-N8",
+    "35",
+    "TOPOLA",
+    "100-E5-N8",
+    "36",
+    "SVILAJNAC",
+    "100-E6-N8",
+    "37",
+    "BOR",
+    "100-E7-N8",
+    "38",
+    "NEGOTIN",
+    "100-E8-N8",
+    "39",
+    "LOZNICA",
+    "100-E3-N9",
+    "40",
+    "ŠABAC",
+    "100-E4-N9",
+    "41",
+    "BEOGRAD JUG",
+    "100-E5-N9",
+    "42",
+    "POŽAREVAC",
+    "100-E6-N9",
+    "43",
+    "DONJI MILANOVAC",
+    "100-E7-N9",
+    "44",
+    "KLADOVO",
+    "100-E8-N9",
+    "45",
+    "ŠID",
+    "100-E3-N10",
+    "46",
+    "RUMA",
+    "100-E4-N10",
+    "47",
+    "BEOGRAD SEVER",
+    "100-E5-N10",
+    "48",
+    "VRŠAC",
+    "100-E6-N10",
+    "49",
+    "BAČKA PALANKA",
+    "100-E3-N11",
+    "50",
+    "NOVI SAD",
+    "100-E4-N11",
+    "51",
+    "ZRENJANIN",
+    "100-E5-N11",
+    "52",
+    "PLANDIŠTE",
+    "100-E6-N11",
+    "53",
+    "SOMBOR",
+    "100-E3-N12",
+    "54",
+    "BEČEJ",
+    "100-E4-N12",
+    "55",
+    "KIKINDA",
+    "100-E5-N12",
+    "56",
+    "BAJMOK",
+    "100-E3-N13",
+    "57",
+    "SUBOTICA",
+    "100-E4-N13",
+    "58",
+    "MOKRIN",
+    "100-E5-N13",
+    "Prilog 3",
+    "Redni broj",
+    "Naziv lista TK50",
+    "Oznaka lista TK50",
+    "1",
+    "KALABAK",
+    "50-E9-N2",
+    "2",
+    "RADIKA",
+    "50-E10-N2",
+    "3",
+    "KRSTAC",
+    "50-E9-N3",
+    "4",
+    "DRAGAŠ",
+    "50-E10-N3",
+    "5",
+    "GORNJE VODE",
+    "50-E11-N3",
+    "6",
+    "VRBNICA",
+    "50-E9-N4",
+    "7",
+    "PRIZREN",
+    "50-E10-N4",
+    "8",
+    "KAČANIK",
+    "50-E11-N4",
+    "9",
+    "ZLOKUKJANE",
+    "50-E12-N4",
+    "10",
+    "AŠANE",
+    "50-E13-N4",
+    "11",
+    "MORINA",
+    "50-E8-N5",
+    "12",
+    "ĐAKOVICA",
+    "50-E9-N5",
+    "13",
+    "ORAHOVAC",
+    "50-E10-N5",
+    "14",
+    "UROŠEVAC",
+    "50-E11-N5",
+    "15",
+    "PREŠEVO",
+    "50-E12-N5",
+    "16",
+    "TRGOVIŠTE",
+    "50-E13-N5",
+    "17",
+    "RADOVNICA",
+    "50-E14-N5",
+    "18",
+    "RIBARCI",
+    "50-E15-N5",
+    "19",
+    "VISOKI DEČANI",
+    "50-E8-N6",
+    "20",
+    "DEČANI",
+    "50-E9-N6",
+    "21",
+    "GLOGOVAC",
+    "50-E10-N6",
+    "22",
+    "GRAČANICA",
+    "50-E11-N6",
+    "23",
+    "GNJILANE",
+    "50-E12-N6",
+    "24",
+    "VRANJE",
+    "50-E13-N6",
+    "25",
+    "KRIVA FEJA",
+    "50-E14-N6",
+    "26",
+    "BOSILEGRAD",
+    "50-E15-N6",
+    "27",
+    "BOGE",
+    "50-E8-N7",
+    "28",
+    "PEĆ",
+    "50-E9-N7",
+    "29",
+    "SRBICA",
+    "50-E10-N7",
+    "30",
+    "PRIŠTINA",
+    "50-E11-N7",
+    "31",
+    "SIJARINSKA BANJA",
+    "50-E12-N7",
+    "32",
+    "VLADIČIN HAN",
+    "50-E13-N7",
+    "33",
+    "SURDULICA",
+    "50-E14-N7",
+    "34",
+    "MUČIBABA",
+    "50-E15-N7",
+    "35",
+    "DOLOVO",
+    "50-E8-N8",
+    "36",
+    "TUTIN",
+    "50-E9-N8",
+    "37",
+    "KOSOVSKA MITROVICA",
+    "50-E10-N8",
+    "38",
+    "PODUJEVO",
+    "50-E11-N8",
+    "39",
+    "MEDVEĐA",
+    "50-E12-N8",
+    "40",
+    "GRDELICA",
+    "50-E13-N8",
+    "41",
+    "VLASOTINCE",
+    "50-E14-N8",
+    "42",
+    "RUJ",
+    "50-E15-N8",
+    "43",
+    "BARE",
+    "50-E7-N9",
+    "44",
+    "PEŠTER",
+    "50-E8-N9",
+    "45",
+    "NOVI PAZAR",
+    "50-E9-N9",
+    "46",
+    "LEPOSAVIĆ",
+    "50-E10-N9",
+    "47",
+    "KURŠUMLIJA",
+    "50-E11-N9",
+    "48",
+    "PROLOM BANJA",
+    "50-E12-N9",
+    "49",
+    "LESKOVAC",
+    "50-E13-N9",
+    "50",
+    "BABUŠNICA",
+    "50-E14-N9",
+    "51",
+    "DIMITROVGRAD",
+    "50-E15-N9",
+    "52",
+    "DONJI KRIVODOL",
+    "50-E16-N9",
+    "53",
+    "DONJA VLAKA",
+    "50-E6-N10",
+    "54",
+    "BRODAREVO",
+    "50-E7-N10",
+    "55",
+    "SJENICA",
+    "50-E8-N10",
+    "56",
+    "RAŠKA",
+    "50-E9-N10",
+    "57",
+    "KOPAONIK JUG",
+    "50-E10-N10",
+    "58",
+    "BLACE",
+    "50-E11-N10",
+    "59",
+    "PROKUPLJE",
+    "50-E12-N10",
+    "60",
+    "NIŠ",
+    "50-E13-N10",
+    "61",
+    "BELA PALANKA",
+    "50-E14-N10",
+    "62",
+    "PIROT",
+    "50-E15-N10",
+    "63",
+    "STARA PLANINA JUG",
+    "50-E16-N10",
+    "64",
+    "RITOŠIĆI",
+    "50-E6-N11",
+    "65",
+    "PRIJEPOLJE",
+    "50-E7-N11",
+    "66",
+    "GOLIJA",
+    "50-E8-N11",
+    "67",
+    "UŠĆE",
+    "50-E9-N11",
+    "68",
+    "KOPAONIK SEVER",
+    "50-E10-N11",
+    "69",
+    "ALEKSANDROVAC",
+    "50-E11-N11",
+    "70",
+    "JASTREBAC",
+    "50-E12-N11",
+    "71",
+    "LALINAC",
+    "50-E13-N11",
+    "72",
+    "SVRLJIG",
+    "50-E14-N11",
+    "73",
+    "MIDŽOR",
+    "50-E15-N11",
+    "74",
+    "UVAC",
+    "50-E6-N12",
+    "75",
+    "PRIBOJ",
+    "50-E7-N12",
+    "76",
+    "IVANJICA",
+    "50-E8-N12",
+    "77",
+    "MATARUŠKA BANJA",
+    "50-E9-N12",
+    "78",
+    "VRNJAČKA BANJA",
+    "50-E10-N12",
+    "79",
+    "KRUŠEVAC",
+    "50-E11-N12",
+    "80",
+    "ALEKSINAC",
+    "50-E12-N12",
+    "81",
+    "SOKOBANJA",
+    "50-E13-N12",
+    "82",
+    "KNJAŽEVAC",
+    "50-E14-N12",
+    "83",
+    "STARA PLANINA SEVER",
+    "50-E15-N12",
+    "84",
+    "MOKRA GORA",
+    "50-E6-N13",
+    "85",
+    "UŽICE",
+    "50-E7-N13",
+    "86",
+    "POŽEGA",
+    "50-E8-N13",
+    "87",
+    "ČAČAK",
+    "50-E9-N13",
+    "88",
+    "KRALJEVO",
+    "50-E10-N13",
+    "89",
+    "VARVARIN",
+    "50-E11-N13",
+    "90",
+    "PARAĆIN",
+    "50-E12-N13",
+    "91",
+    "BOLJEVAC",
+    "50-E13-N13",
+    "92",
+    "BELI TIMOK",
+    "50-E14-N13",
+    "93",
+    "PERUĆAC",
+    "50-E6-N14",
+    "94",
+    "BAJINA BAŠTA",
+    "50-E7-N14",
+    "95",
+    "KOSJERIĆ",
+    "50-E8-N14",
+    "96",
+    "GORNJI MILANOVAC",
+    "50-E9-N14",
+    "97",
+    "KRAGUJEVAC",
+    "50-E10-N14",
+    "98",
+    "JAGODINA",
+    "50-E11-N14",
+    "99",
+    "RESAVICA",
+    "50-E12-N14",
+    "100",
+    "ZLOT",
+    "50-E13-N14",
+    "101",
+    "ZAJEČAR",
+    "50-E14-N14",
+    "102",
+    "ŠIPIKOVO",
+    "50-E15-N14",
+    "103",
+    "LJUBOVIJA",
+    "50-E6-N15",
+    "104",
+    "LELIĆ",
+    "50-E7-N15",
+    "105",
+    "DIVČIBARE",
+    "50-E8-N15",
+    "106",
+    "RUDNIK",
+    "50-E9-N15",
+    "107",
+    "RAČA",
+    "50-E10-N15",
+    "108",
+    "SVILAJNAC",
+    "50-E11-N15",
+    "109",
+    "DESPOTOVAC",
+    "50-E12-N15",
+    "110",
+    "BOR",
+    "50-E13-N15",
+    "111",
+    "DELI JOVAN",
+    "50-E14-N15",
+    "112",
+    "NEGOTIN",
+    "50-E15-N15",
+    "113",
+    "MALI ZVORNIK",
+    "50-E5-N16",
+    "114",
+    "KRUPANJ",
+    "50-E6-N16",
+    "115",
+    "OSEČINA",
+    "50-E7-N16",
+    "116",
+    "VALJEVO",
+    "50-E8-N16",
+    "117",
+    "LAZAREVAC",
+    "50-E9-N16",
+    "118",
+    "SMEDEREVSKA PALANKA",
+    "50-E10-N16",
+    "119",
+    "VELIKA PLANA",
+    "50-E11-N16",
+    "120",
+    "PETROVAC NA MLAVI",
+    "50-E12-N16",
+    "121",
+    "MAJDANPEK",
+    "50-E13-N16",
+    "122",
+    "JABUKOVAC",
+    "50-E14-N16",
+    "123",
+    "PRAHOVO",
+    "50-E15-N16",
+    "124",
+    "LOZNICA",
+    "50-E6-N17",
+    "125",
+    "KOCELJEVA",
+    "50-E7-N17",
+    "126",
+    "UB",
+    "50-E8-N17",
+    "127",
+    "KOSMAJ",
+    "50-E9-N17",
+    "128",
+    "MLADENOVAC",
+    "50-E10-N17",
+    "129",
+    "LOZOVIK",
+    "50-E11-N17",
+    "130",
+    "KUČEVO",
+    "50-E12-N17",
+    "131",
+    "LEPENSKI VIR",
+    "50-E13-N17",
+    "132",
+    "DONJI MILANOVAC",
+    "50-E14-N17",
+    "133",
+    "KORBOVO",
+    "50-E15-N17",
+    "134",
+    "CER",
+    "50-E6-N18",
+    "135",
+    "ŠABAC",
+    "50-E7-N18",
+    "136",
+    "OBRENOVAC",
+    "50-E8-N18",
+    "137",
+    "BEOGRAD JUG",
+    "50-E9-N18",
+    "138",
+    "SMEDEREVO",
+    "50-E10-N18",
+    "139",
+    "POŽAREVAC",
+    "50-E11-N18",
+    "140",
+    "VELIKO GRADIŠTE",
+    "50-E12-N18",
+    "141",
+    "DOBRA",
+    "50-E13-N18",
+    "142",
+    "TEKIJA",
+    "50-E14-N18",
+    "143",
+    "KLADOVO",
+    "50-E15-N18",
+    "144",
+    "JAMENA",
+    "50-E5-N19",
+    "145",
+    "CRNA BARA",
+    "50-E6-N19",
+    "146",
+    "BOGATIĆ",
+    "50-E7-N19",
+    "147",
+    "PEĆINCI",
+    "50-E8-N19",
+    "148",
+    "BEOGRAD SEVER",
+    "50-E9-N19",
+    "149",
+    "PANČEVO",
+    "50-E10-N19",
+    "150",
+    "DELIBLATO",
+    "50-E11-N19",
+    "151",
+    "BELA CRKVA",
+    "50-E12-N19",
+    "152",
+    "OPRECAVA BARA",
+    "50-E5-N20",
+    "153",
+    "ŠID",
+    "50-E6-N20",
+    "154",
+    "RUMA",
+    "50-E7-N20",
+    "155",
+    "INĐIJA",
+    "50-E8-N20",
+    "156",
+    "OPOVO",
+    "50-E9-N20",
+    "157",
+    "ALIBUNAR",
+    "50-E10-N20",
+    "158",
+    "VRŠAC",
+    "50-E11-N20",
+    "159",
+    "JABLANKA",
+    "50-E12-N20",
+    "160",
+    "CUNJEVO",
+    "50-E5-N21",
+    "161",
+    "BAČKA PALANKA",
+    "50-E6-N21",
+    "162",
+    "NOVI SAD ZAPAD",
+    "50-E7-N21",
+    "163",
+    "NOVI SAD ISTOK",
+    "50-E8-N21",
+    "164",
+    "TITEL",
+    "50-E9-N21",
+    "165",
+    "SAMOŠ",
+    "50-E10-N21",
+    "166",
+    "PLANDIŠTE",
+    "50-E11-N21",
+    "167",
+    "GUDURICA",
+    "50-E12-N21",
+    "168",
+    "ŽIVA",
+    "50-E5-N22",
+    "169",
+    "BAČ",
+    "50-E6-N22",
+    "170",
+    "BAČKI PETROVAC",
+    "50-E7-N22",
+    "171",
+    "TEMERIN",
+    "50-E8-N22",
+    "172",
+    "ZRENJANIN",
+    "50-E9-N22",
+    "173",
+    "SEČANJ",
+    "50-E10-N22",
+    "174",
+    "BOGUNOVO",
+    "50-E11-N22",
+    "175",
+    "APATIN",
+    "50-E5-N23",
+    "176",
+    "ODŽACI",
+    "50-E6-N23",
+    "177",
+    "VRBAS",
+    "50-E7-N23",
+    "178",
+    "BEČEJ",
+    "50-E8-N23",
+    "179",
+    "BANATSKO KARAĐORĐEVO",
+    "50-E9-N23",
+    "180",
+    "SRPSKI ITEBEJ",
+    "50-E10-N23",
+    "181",
+    "BAČKI MONOŠTOR",
+    "50-E5-N24",
+    "182",
+    "SOMBOR",
+    "50-E6-N24",
+    "183",
+    "BAČKA TOPOLA",
+    "50-E7-N24",
+    "184",
+    "PADEJ",
+    "50-E8-N24",
+    "185",
+    "KIKINDA",
+    "50-E9-N24",
+    "186",
+    "SRPSKA CRNJA",
+    "50-E10-N24",
+    "187",
+    "BAČKI BREG",
+    "50-E5-N25",
+    "188",
+    "BAJMOK",
+    "50-E6-N25",
+    "189",
+    "ČANTAVIR",
+    "50-E7-N25",
+    "190",
+    "SENTA",
+    "50-E8-N25",
+    "191",
+    "MOKRIN",
+    "50-E9-N25",
+    "192",
+    "KECELJIN KRAJ",
+    "50-E6-N26",
+    "193",
+    "SUBOTICA",
+    "50-E7-N26",
+    "194",
+    "HORGOŠ",
+    "50-E8-N26",
+    "195",
+    "BANATSKO ARANĐELOVO",
+    "50-E9-N26",
+    "Prilog 4",
+    "Redni broj",
+    "Naziv lista TK25",
+    "Oznaka lista TK25",
+    "1",
+    "KALABAK",
+    "25-2-E9-N2",
+    "2",
+    "RADIKA",
+    "25-1-E10-N2",
+    "3",
+    "VRANIŠTE",
+    "25-2-E9-N3",
+    "4",
+    "ŠERUPA",
+    "25-4-E9-N3",
+    "5",
+    "DRAGAŠ",
+    "25-1-E10-N3",
+    "6",
+    "VRTOP",
+    "25-2-E10-N3",
+    "7",
+    "RASTELICA",
+    "25-3-E10-N3",
+    "8",
+    "GORNJE VODE",
+    "25-2-E11-N3",
+    "9",
+    "ĐONAJ",
+    "25-2-E9-N4",
+    "10",
+    "VRBNICA",
+    "25-4-E9-N4",
+    "11",
+    "PRIZREN",
+    "25-1-E10-N4",
+    "12",
+    "OŠLJAK",
+    "25-2-E10-N4",
+    "13",
+    "BRODOSAVCE",
+    "25-3-E10-N4",
+    "14",
+    "DONJE LJUBINJE",
+    "25-4-E10-N4",
+    "15",
+    "ŠTRPCE",
+    "25-1-E11-N4",
+    "16",
+    "KAČANIK",
+    "25-2-E11-N4",
+    "17",
+    "DOBROŠTE",
+    "25-3-E11-N4",
+    "18",
+    "ĐENERAL JANKOVIĆ",
+    "25-4-E11-N4",
+    "19",
+    "DEBELDE",
+    "25-1-E12-N4",
+    "20",
+    "MIRATOVAC",
+    "25-2-E12-N4",
+    "21",
+    "AŠANE",
+    "25-1-E13-N4",
+    "22",
+    "MORINA",
+    "25-2-E8-N5",
+    "23",
+    "RESTUŠA",
+    "25-4-E8-N5",
+    "24",
+    "ĐAKOVICA",
+    "25-1-E9-N5",
+    "25",
+    "RATKOVAC",
+    "25-2-E9-N5",
+    "26",
+    "ŽUB",
+    "25-3-E9-N5",
+    "27",
+    "ROGOVO",
+    "25-4-E9-N5",
+    "28",
+    "ORAHOVAC",
+    "25-1-E10-N5",
+    "29",
+    "DULJE",
+    "25-2-E10-N5",
+    "30",
+    "STUDENČANE",
+    "25-3-E10-N5",
+    "31",
+    "SUVAREKA",
+    "25-4-E10-N5",
+    "32",
+    "UROŠEVAC",
+    "25-1-E11-N5",
+    "33",
+    "POŽARANJE",
+    "25-2-E11-N5",
+    "34",
+    "VAROŠ SELO",
+    "25-3-E11-N5",
+    "35",
+    "DONJA SLATINA",
+    "25-4-E11-N5",
+    "36",
+    "PASJANE",
+    "25-1-E12-N5",
+    "37",
+    "LUČANE",
+    "25-2-E12-N5",
+    "38",
+    "STUBLA",
+    "25-3-E12-N5",
+    "39",
+    "PREŠEVO",
+    "25-4-E12-N5",
+    "40",
+    "SVETA PETKA",
+    "25-1-E13-N5",
+    "41",
+    "TRGOVIŠTE",
+    "25-2-E13-N5",
+    "42",
+    "BILJAČA",
+    "25-3-E13-N5",
+    "43",
+    "VOGANCE",
+    "25-4-E13-N5",
+    "44",
+    "RADOVNICA",
+    "25-1-E14-N5",
+    "45",
+    "NAZARICA",
+    "25-2-E14-N5",
+    "46",
+    "DONJA LEŠNICA",
+    "25-3-E14-N5",
+    "47",
+    "ZLATANOVCI",
+    "25-4-E14-N5",
+    "48",
+    "RIBARCI",
+    "25-1-E15-N5",
+    "49",
+    "BELI KAMEN",
+    "25-3-E15-N5",
+    "50",
+    "DEČANSKA BISTRICA",
+    "25-1-E8-N6",
+    "51",
+    "VISOKI DEČANI",
+    "25-2-E8-N6",
+    "52",
+    "ĐERAVICA",
+    "25-4-E8-N6",
+    "53",
+    "GORNJI BARANI",
+    "25-1-E9-N6",
+    "54",
+    "KLINA",
+    "25-2-E9-N6",
+    "55",
+    "DEČANI",
+    "25-3-E9-N6",
+    "56",
+    "KRALJANE",
+    "25-4-E9-N6",
+    "57",
+    "MLEČANE",
+    "25-1-E10-N6",
+    "58",
+    "GLOGOVAC",
+    "25-2-E10-N6",
+    "59",
+    "MALIŠEVO",
+    "25-3-E10-N6",
+    "60",
+    "PETRAŠTICE",
+    "25-4-E10-N6",
+    "61",
+    "ČAGLAVICA",
+    "25-1-E11-N6",
+    "62",
+    "GRAČANICA",
+    "25-2-E11-N6",
+    "63",
+    "LIPLJAN",
+    "25-3-E11-N6",
+    "64",
+    "GORNJE GADIMLJE",
+    "25-4-E11-N6",
+    "65",
+    "NOVO BRDO",
+    "25-1-E12-N6",
+    "66",
+    "KOSOVSKA KAMENICA",
+    "25-2-E12-N6",
+    "67",
+    "GNJILANE",
+    "25-3-E12-N6",
+    "68",
+    "KONČULJ",
+    "25-4-E12-N6",
+    "69",
+    "VRANJE",
+    "25-1-E13-N6",
+    "70",
+    "VRANJSKA BANJA",
+    "25-2-E13-N6",
+    "71",
+    "BUJANOVAC",
+    "25-3-E13-N6",
+    "72",
+    "ZLATOKOP",
+    "25-4-E13-N6",
+    "73",
+    "KRIVA FEJA",
+    "25-1-E14-N6",
+    "74",
+    "GORNJA LISINA",
+    "25-2-E14-N6",
+    "75",
+    "BESNA KOBILA",
+    "25-3-E14-N6",
+    "76",
+    "GORNJA LJUBATA",
+    "25-4-E14-N6",
+    "77",
+    "GRUINCI",
+    "25-1-E15-N6",
+    "78",
+    "BOSILEGRAD",
+    "25-3-E15-N6",
+    "79",
+    "BOGE",
+    "25-1-E8-N7",
+    "80",
+    "HAJLA",
+    "25-2-E8-N7",
+    "81",
+    "KUĆIŠTE",
+    "25-3-E8-N7",
+    "82",
+    "RUGOVA",
+    "25-4-E8-N7",
+    "83",
+    "KALIČANE",
+    "25-1-E9-N7",
+    "84",
+    "ISTOK",
+    "25-2-E9-N7",
+    "85",
+    "PEĆ",
+    "25-3-E9-N7",
+    "86",
+    "BUDISAVCI",
+    "25-4-E9-N7",
+    "87",
+    "SRBICA",
+    "25-1-E10-N7",
+    "88",
+    "OŠLJANE",
+    "25-2-E10-N7",
+    "89",
+    "DONJE OBRINJE",
+    "25-3-E10-N7",
+    "90",
+    "BAKS",
+    "25-4-E10-N7",
+    "91",
+    "KOZARICA",
+    "25-1-E11-N7",
+    "92",
+    "TRNAVA",
+    "25-2-E11-N7",
+    "93",
+    "PRIŠTINA",
+    "25-3-E11-N7",
+    "94",
+    "BUSINJE",
+    "25-4-E11-N7",
+    "95",
+    "TULARE",
+    "25-1-E12-N7",
+    "96",
+    "SIJARINSKA BANJA",
+    "25-2-E12-N7",
+    "97",
+    "KRILJEVO",
+    "25-3-E12-N7",
+    "98",
+    "ĐURIŠEVCE",
+    "25-4-E12-N7",
+    "99",
+    "BARJE",
+    "25-1-E13-N7",
+    "100",
+    "VLAJNA",
+    "25-2-E13-N7",
+    "101",
+    "VLASE",
+    "25-3-E13-N7",
+    "102",
+    "VLADIČIN HAN",
+    "25-4-E13-N7",
+    "103",
+    "MAČKATICA",
+    "25-1-E14-N7",
+    "104",
+    "STREZIMIROVCI",
+    "25-2-E14-N7",
+    "105",
+    "SURDULICA",
+    "25-3-E14-N7",
+    "106",
+    "VLASINSKO JEZERO",
+    "25-4-E14-N7",
+    "107",
+    "MUČIBABA",
+    "25-1-E15-N7",
+    "108",
+    "KRVAVI KAMEN",
+    "25-3-E15-N7",
+    "109",
+    "DOLOVSKAREKA",
+    "25-2-E8-N8",
+    "110",
+    "SEJNOVA",
+    "25-4-E8-N8",
+    "111",
+    "TUTIN",
+    "25-1-E9-N8",
+    "112",
+    "RIBARIĆE",
+    "25-2-E9-N8",
+    "113",
+    "VRBA",
+    "25-3-E9-N8",
+    "114",
+    "STROPAC",
+    "25-4-E9-N8",
+    "115",
+    "ZUBIN POTOK",
+    "25-1-E10-N8",
+    "116",
+    "ZVEČAN",
+    "25-2-E10-N8",
+    "117",
+    "KOŠUTOVO",
+    "25-3-E10-N8",
+    "118",
+    "KOSOVSKA MITROVICA",
+    "25-4-E10-N8",
+    "119",
+    "VELIKAREKA",
+    "25-1-E11-N8",
+    "120",
+    "PODUJEVO",
+    "25-2-E11-N8",
+    "121",
+    "LUŽANE",
+    "25-3-E11-N8",
+    "122",
+    "BATLAVA",
+    "25-4-E11-N8",
+    "123",
+    "ĐAVOLJA VAROŠ",
+    "25-1-E12-N8",
+    "124",
+    "LEBANE",
+    "25-2-E12-N8",
+    "125",
+    "LECE",
+    "25-3-E12-N8",
+    "126",
+    "MEDVEĐA",
+    "25-4-E12-N8",
+    "127",
+    "BOŠNJACE",
+    "25-1-E13-N8",
+    "128",
+    "VELIKA GRABOVICA",
+    "25-2-E13-N8",
+    "129",
+    "VUČJE",
+    "25-3-E13-N8",
+    "130",
+    "GRDELICA",
+    "25-4-E13-N8",
+    "131",
+    "VLASOTINCE",
+    "25-1-E14-N8",
+    "132",
+    "DOBROVIŠ",
+    "25-2-E14-N8",
+    "133",
+    "PREDEJANE",
+    "25-3-E14-N8",
+    "134",
+    "CRNA TRAVA",
+    "25-4-E14-N8",
+    "135",
+    "ZVONCE",
+    "25-1-E15-N8",
+    "136",
+    "POGANOVO",
+    "25-2-E15-N8",
+    "137",
+    "RUJ",
+    "25-3-E15-N8",
+    "138",
+    "PETAČINCI",
+    "25-4-E15-N8",
+    "139",
+    "BARE",
+    "25-2-E7-N9",
+    "140",
+    "BUĐEVO",
+    "25-1-E8-N9",
+    "141",
+    "RASNO",
+    "25-2-E8-N9",
+    "142",
+    "BALJEN",
+    "25-3-E8-N9",
+    "143",
+    "BOROŠTICA",
+    "25-4-E8-N9",
+    "144",
+    "SOPOĆANI",
+    "25-1-E9-N9",
+    "145",
+    "NOVI PAZAR",
+    "25-2-E9-N9",
+    "146",
+    "CRKVINE",
+    "25-3-E9-N9",
+    "147",
+    "JELEČ",
+    "25-4-E9-N9",
+    "148",
+    "LEPOSAVIĆ",
+    "25-1-E10-N9",
+    "149",
+    "ŠATORICA",
+    "25-2-E10-N9",
+    "150",
+    "SOČANICA",
+    "25-3-E10-N9",
+    "151",
+    "SELJANCE",
+    "25-4-E10-N9",
+    "152",
+    "LUKOVSKA BANJA",
+    "25-1-E11-N9",
+    "153",
+    "KURŠUMLIJA",
+    "25-2-E11-N9",
+    "154",
+    "PALATNA",
+    "25-3-E11-N9",
+    "155",
+    "KURŠUMLIJSKA BANJA",
+    "25-4-E11-N9",
+    "156",
+    "GORNJI STATOVAC",
+    "25-1-E12-N9",
+    "157",
+    "STARO MOMČILOVO",
+    "25-2-E12-N9",
+    "158",
+    "PROLOM BANJA",
+    "25-3-E12-N9",
+    "159",
+    "BOJNIK",
+    "25-4-E12-N9",
+    "160",
+    "BRESTOVAC",
+    "25-1-E13-N9",
+    "161",
+    "PEČENJEVCE",
+    "25-2-E13-N9",
+    "162",
+    "LAPOTINCE",
+    "25-3-E13-N9",
+    "163",
+    "LESKOVAC",
+    "25-4-E13-N9",
+    "164",
+    "VELIKI KRČIMIR",
+    "25-1-E14-N9",
+    "165",
+    "ŠLJIVOVIK",
+    "25-2-E14-N9",
+    "166",
+    "CRNA BARA",
+    "25-3-E14-N9",
+    "167",
+    "BABUŠNICA",
+    "25-4-E14-N9",
+    "168",
+    "POLJSKA RŽANA",
+    "25-1-E15-N9",
+    "169",
+    "KRUPAC",
+    "25-2-E15-N9",
+    "170",
+    "VLASI",
+    "25-3-E15-N9",
+    "171",
+    "DIMITROVGRAD",
+    "25-4-E15-N9",
+    "172",
+    "DONJI KRIVODOL",
+    "25-1-E16-N9",
+    "173",
+    "BREBEVNICA",
+    "25-3-E16-N9",
+    "174",
+    "DONJA VLAKA",
+    "25-2-E6-N10",
+    "175",
+    "KAMENA GORA",
+    "25-1-E7-N10",
+    "176",
+    "SOPOTNICA",
+    "25-2-E7-N10",
+    "177",
+    "KOMARINSKA REKA",
+    "25-3-E7-N10",
+    "178",
+    "BRODAREVO",
+    "25-4-E7-N10",
+    "179",
+    "SJENICA",
+    "25-1-E8-N10",
+    "180",
+    "ŠTAVALJ",
+    "25-2-E8-N10",
+    "181",
+    "BREZA",
+    "25-3-E8-N10",
+    "182",
+    "DUGA POLJANA",
+    "25-4-E8-N10",
+    "183",
+    "GOLIJA JUG",
+    "25-1-E9-N10",
+    "184",
+    "RAŠKA",
+    "25-2-E9-N10",
+    "185",
+    "KUZMIČEVO",
+    "25-3-E9-N10",
+    "186",
+    "MIŠČIĆI",
+    "25-4-E9-N10",
+    "187",
+    "KOPAONIK CENTAR",
+    "25-1-E10-N10",
+    "188",
+    "BRZEĆE",
+    "25-2-E10-N10",
+    "189",
+    "JARINJE",
+    "25-3-E10-N10",
+    "190",
+    "BABICA",
+    "25-4-E10-N10",
+    "191",
+    "BATOTE",
+    "25-1-E11-N10",
+    "192",
+    "BLACE",
+    "25-2-E11-N10",
+    "193",
+    "CRNA ČUKA",
+    "25-3-E11-N10",
+    "194",
+    "BARBATOVAC",
+    "25-4-E11-N10",
+    "195",
+    "MEROVAC",
+    "25-1-E12-N10",
+    "196",
+    "MEROŠINA",
+    "25-2-E12-N10",
+    "197",
+    "MALA PLANA",
+    "25-3-E12-N10",
+    "198",
+    "PROKUPLJE",
+    "25-4-E12-N10",
+    "199",
+    "NIŠ",
+    "25-1-E13-N10",
+    "200",
+    "NIŠKA BANJA",
+    "25-2-E13-N10",
+    "201",
+    "DOLJEVAC",
+    "25-3-E13-N10",
+    "202",
+    "GADŽIN HAN",
+    "25-4-E13-N10",
+    "203",
+    "SIĆEVAČKA KLISURA",
+    "25-1-E14-N10",
+    "204",
+    "BABIN KAL",
+    "25-2-E14-N10",
+    "205",
+    "TOPONICA",
+    "25-3-E14-N10",
+    "206",
+    "BELA PALANKA",
+    "25-4-E14-N10",
+    "207",
+    "TEMSKA",
+    "25-1-E15-N10",
+    "208",
+    "GOSTUŠA",
+    "25-2-E15-N10",
+    "209",
+    "PIROT",
+    "25-3-E15-N10",
+    "210",
+    "ZAVOJSKO JEZERO",
+    "25-4-E15-N10",
+    "211",
+    "SIROVIŠTICA",
+    "25-1-E16-N10",
+    "212",
+    "ROSOMAČ",
+    "25-3-E16-N10",
+    "213",
+    "RITOŠIĆI",
+    "25-1-E6-N11",
+    "214",
+    "BUČJE",
+    "25-2-E6-N11",
+    "215",
+    "GORNJE BABINE",
+    "25-4-E6-N11",
+    "216",
+    "LIM",
+    "25-1-E7-N11",
+    "217",
+    "KOKINBROD",
+    "25-2-E7-N11",
+    "218",
+    "PRIJEPOLJE",
+    "25-3-E7-N11",
+    "219",
+    "ZLATAR",
+    "25-4-E7-N11",
+    "220",
+    "STITKOVO",
+    "25-1-E8-N11",
+    "221",
+    "ROVINE",
+    "25-2-E8-N11",
+    "222",
+    "UVAC",
+    "25-3-E8-N11",
+    "223",
+    "JAVOR",
+    "25-4-E8-N11",
+    "224",
+    "KOMADINE",
+    "25-1-E9-N11",
+    "225",
+    "STUDENICA",
+    "25-2-E9-N11",
+    "226",
+    "GOLIJA SEVER",
+    "25-3-E9-N11",
+    "227",
+    "GRADAC",
+    "25-4-E9-N11",
+    "228",
+    "ŽELJIN",
+    "25-1-E10-N11",
+    "229",
+    "PLOČE",
+    "25-2-E10-N11",
+    "230",
+    "JOŠANIČKA BANJA",
+    "25-3-E10-N11",
+    "231",
+    "KRIVA REKA",
+    "25-4-E10-N11",
+    "232",
+    "ALEKSANDROVAC",
+    "25-1-E11-N11",
+    "233",
+    "VELIKA LOMNICA",
+    "25-2-E11-N11",
+    "234",
+    "ĆELIJE",
+    "25-3-E11-N11",
+    "235",
+    "PRIDVORICA",
+    "25-4-E11-N11",
+    "236",
+    "DVORANE",
+    "25-1-E12-N11",
+    "237",
+    "ŽITKOVAC",
+    "25-2-E12-N11",
+    "238",
+    "JASTREBAC",
+    "25-3-E12-N11",
+    "239",
+    "MALI JASTREBAC",
+    "25-4-E12-N11",
+    "240",
+    "VRELO",
+    "25-1-E13-N11",
+    "241",
+    "RADMIROVAC",
+    "25-2-E13-N11",
+    "242",
+    "GORNJA TOPONICA",
+    "25-3-E13-N11",
+    "243",
+    "DONJI MATEJEVAC",
+    "25-4-E13-N11",
+    "244",
+    "DRAJINAC",
+    "25-1-E14-N11",
+    "245",
+    "DONJA KAMENICA",
+    "25-2-E14-N11",
+    "246",
+    "SVRLJIG",
+    "25-3-E14-N11",
+    "247",
+    "VRTOVAC",
+    "25-4-E14-N11",
+    "248",
+    "ORLOV KAMEN",
+    "25-1-E15-N11",
+    "249",
+    "CRNI VRH",
+    "25-3-E15-N11",
+    "250",
+    "MIDŽOR",
+    "25-4-E15-N11",
+    "251",
+    "MRAVAC",
+    "25-2-E6-N12",
+    "252",
+    "JAVORJE",
+    "25-3-E6-N12",
+    "253",
+    "BATKOVIĆI",
+    "25-4-E6-N12",
+    "254",
+    "TORNIK",
+    "25-1-E7-N12",
+    "255",
+    "SIROGOJNO",
+    "25-2-E7-N12",
+    "256",
+    "PRIBOJ",
+    "25-3-E7-N12",
+    "257",
+    "ČIGOTA",
+    "25-4-E7-N12",
+    "258",
+    "BREKOVO",
+    "25-1-E8-N12",
+    "259",
+    "DOBRAČE",
+    "25-2-E8-N12",
+    "260",
+    "MUČANJ",
+    "25-3-E8-N12",
+    "261",
+    "IVANJICA",
+    "25-4-E8-N12",
+    "262",
+    "DUBAC",
+    "25-1-E9-N12",
+    "263",
+    "MATARUŠKA BANJA",
+    "25-2-E9-N12",
+    "264",
+    "ČEMERNO",
+    "25-3-E9-N12",
+    "265",
+    "STOLOVI",
+    "25-4-E9-N12",
+    "266",
+    "ŽIČA",
+    "25-1-E10-N12",
+    "267",
+    "VRNJAČKA BANJA",
+    "25-2-E10-N12",
+    "268",
+    "GOČ",
+    "25-3-E10-N12",
+    "269",
+    "TRSTENIK",
+    "25-4-E10-N12",
+    "270",
+    "VELIKA DRENOVA",
+    "25-1-E11-N12",
+    "271",
+    "VELIKA KRUŠEVICA",
+    "25-2-E11-N12",
+    "272",
+    "SELIŠTE",
+    "25-3-E11-N12",
+    "273",
+    "KRUŠEVAC",
+    "25-4-E11-N12",
+    "274",
+    "STALAĆ",
+    "25-1-E12-N12",
+    "275",
+    "BOVAN",
+    "25-2-E12-N12",
+    "276",
+    "KAONIK",
+    "25-3-E12-N12",
+    "277",
+    "ALEKSINAC",
+    "25-4-E12-N12",
+    "278",
+    "SOKOBANJA",
+    "25-1-E13-N12",
+    "279",
+    "MILUŠINAC",
+    "25-2-E13-N12",
+    "280",
+    "LESKOVIK",
+    "25-3-E13-N12",
+    "281",
+    "DEVICA",
+    "25-4-E13-N12",
+    "282",
+    "RAVNA",
+    "25-1-E14-N12",
+    "283",
+    "NOVO KORITO",
+    "25-2-E14-N12",
+    "284",
+    "KNJAŽEVAC",
+    "25-3-E14-N12",
+    "285",
+    "RADIĆEVAC",
+    "25-4-E14-N12",
+    "286",
+    "GOLEMA GLAMA",
+    "25-1-E15-N12",
+    "287",
+    "ŠIPKOV DEL",
+    "25-3-E15-N12",
+    "288",
+    "ZAOVINE",
+    "25-1-E6-N13",
+    "289",
+    "TARA",
+    "25-2-E6-N13",
+    "290",
+    "MOKRA GORA",
+    "25-4-E6-N13",
+    "291",
+    "ŠARGAN",
+    "25-1-E7-N13",
+    "292",
+    "UŽICE",
+    "25-2-E7-N13",
+    "293",
+    "ZLATIBOR ZAPAD",
+    "25-3-E7-N13",
+    "294",
+    "ZLATIBOR ISTOK",
+    "25-4-E7-N13",
+    "295",
+    "POŽEGA",
+    "25-1-E8-N13",
+    "296",
+    "LUČANI",
+    "25-2-E8-N13",
+    "297",
+    "DREZNIK",
+    "25-3-E8-N13",
+    "298",
+    "ARILJE",
+    "25-4-E8-N13",
+    "299",
+    "ČAČAK JUG",
+    "25-1-E9-N13",
+    "300",
+    "MRČAJEVCI",
+    "25-2-E9-N13",
+    "301",
+    "VICA",
+    "25-3-E9-N13",
+    "302",
+    "KAČULICE",
+    "25-4-E9-N13",
+    "303",
+    "CVETKE",
+    "25-1-E10-N13",
+    "304",
+    "GLEDIĆ",
+    "25-2-E10-N13",
+    "305",
+    "KRALJEVO",
+    "25-3-E10-N13",
+    "306",
+    "GODAČICA",
+    "25-4-E10-N13",
+    "307",
+    "REKOVAC",
+    "25-1-E11-N13",
+    "308",
+    "JUHOR",
+    "25-2-E11-N13",
+    "309",
+    "OPARIĆ",
+    "25-3-E11-N13",
+    "310",
+    "VARVARIN",
+    "25-4-E11-N13",
+    "311",
+    "PARAĆIN",
+    "25-1-E12-N13",
+    "312",
+    "KLAČEVICA",
+    "25-2-E12-N13",
+    "313",
+    "ĆIĆEVAC",
+    "25-3-E12-N13",
+    "314",
+    "SMILOVAC",
+    "25-4-E12-N13",
+    "315",
+    "LUKOVO",
+    "25-1-E13-N13",
+    "316",
+    "BOLJEVAC",
+    "25-2-E13-N13",
+    "317",
+    "RTANJ",
+    "25-3-E13-N13",
+    "318",
+    "ILINO",
+    "25-4-E13-N13",
+    "319",
+    "GRLIŠTE",
+    "25-1-E14-N13",
+    "320",
+    "VRŠKA ČUKA",
+    "25-2-E14-N13",
+    "321",
+    "BELI TIMOK",
+    "25-3-E14-N13",
+    "322",
+    "VRATARNICA JUG",
+    "25-4-E14-N13",
+    "323",
+    "KOVAČEVIĆI",
+    "25-1-E6-N14",
+    "324",
+    "ORLOV VIS",
+    "25-2-E6-N14",
+    "325",
+    "GALINE",
+    "25-3-E6-N14",
+    "326",
+    "PERUĆAC",
+    "25-4-E6-N14",
+    "327",
+    "BAJINA BAŠTA SEVER",
+    "25-1-E7-N14",
+    "328",
+    "VARDA",
+    "25-2-E7-N14",
+    "329",
+    "BAJINA BAŠTA JUG",
+    "25-3-E7-N14",
+    "330",
+    "KADINJAČA",
+    "25-4-E7-N14",
+    "331",
+    "KOSJERIĆ",
+    "25-1-E8-N14",
+    "332",
+    "PRANJANI",
+    "25-2-E8-N14",
+    "333",
+    "KARAN",
+    "25-3-E8-N14",
+    "334",
+    "OVČAR – KABLAR",
+    "25-4-E8-N14",
+    "335",
+    "TAKOVO",
+    "25-1-E9-N14",
+    "336",
+    "GORNJI MILANOVAC",
+    "25-2-E9-N14",
+    "337",
+    "ČAČAK SEVER",
+    "25-3-E9-N14",
+    "338",
+    "OSTRICA",
+    "25-4-E9-N14",
+    "339",
+    "ROGOJEVAC",
+    "25-1-E10-N14",
+    "340",
+    "KRAGUJEVAC",
+    "25-2-E10-N14",
+    "341",
+    "GRUŽA",
+    "25-3-E10-N14",
+    "342",
+    "VELIKE PČELICE",
+    "25-4-E10-N14",
+    "343",
+    "GORNJE KOMARICE",
+    "25-1-E11-N14",
+    "344",
+    "JAGODINA SEVER",
+    "25-2-E11-N14",
+    "345",
+    "BELICA",
+    "25-3-E11-N14",
+    "346",
+    "JAGODINA JUG",
+    "25-4-E11-N14",
+    "347",
+    "VIRINE",
+    "25-1-E12-N14",
+    "348",
+    "RESAVICA",
+    "25-2-E12-N14",
+    "349",
+    "RAVANICA",
+    "25-3-E12-N14",
+    "350",
+    "SISEVAC",
+    "25-4-E12-N14",
+    "351",
+    "LAZAREV KANJON",
+    "25-1-E13-N14",
+    "352",
+    "ZLOT",
+    "25-2-E13-N14",
+    "353",
+    "MALINIK",
+    "25-3-E13-N14",
+    "354",
+    "PODGORAC",
+    "25-4-E13-N14",
+    "355",
+    "RGOTINA",
+    "25-1-E14-N14",
+    "356",
+    "GRADSKOVO",
+    "25-2-E14-N14",
+    "357",
+    "ZAJEČAR",
+    "25-3-E14-N14",
+    "358",
+    "VRAŽOGRNAC",
+    "25-4-E14-N14",
+    "359",
+    "ŠIPIKOVO",
+    "25-1-E15-N14",
+    "360",
+    "LJUBOVIJA",
+    "25-2-E6-N15",
+    "361",
+    "VRH POLJE",
+    "25-4-E6-N15",
+    "362",
+    "BOBIJA",
+    "25-1-E7-N15",
+    "363",
+    "LELIĆ",
+    "25-2-E7-N15",
+    "364",
+    "PAŠINA RAVAN",
+    "25-3-E7-N15",
+    "365",
+    "POVLEN",
+    "25-4-E7-N15",
+    "366",
+    "RAJKOVIĆ",
+    "25-1-E8-N15",
+    "367",
+    "LJIG",
+    "25-2-E8-N15",
+    "368",
+    "DIVČIBARE",
+    "25-3-E8-N15",
+    "369",
+    "RAVNA GORA",
+    "25-4-E8-N15",
+    "370",
+    "TRUDELJ",
+    "25-1-E9-N15",
+    "371",
+    "JARMENOVCI",
+    "25-2-E9-N15",
+    "372",
+    "BOLJKOVCI",
+    "25-3-E9-N15",
+    "373",
+    "RUDNIK",
+    "25-4-E9-N15",
+    "374",
+    "OPLENAC",
+    "25-1-E10-N15",
+    "375",
+    "RAČA",
+    "25-2-E10-N15",
+    "376",
+    "STRAGARI",
+    "25-3-E10-N15",
+    "377",
+    "BADNJEVAC",
+    "25-4-E10-N15",
+    "378",
+    "LAPOVO",
+    "25-1-E11-N15",
+    "379",
+    "SVILAJNAC",
+    "25-2-E11-N15",
+    "380",
+    "BATOČINA",
+    "25-3-E11-N15",
+    "381",
+    "JASENOVO",
+    "25-4-E11-N15",
+    "382",
+    "BLIZNAK",
+    "25-1-E12-N15",
+    "383",
+    "KRUPAJA",
+    "25-2-E12-N15",
+    "384",
+    "DESPOTOVAC",
+    "25-3-E12-N15",
+    "385",
+    "BELJANICA",
+    "25-4-E12-N15",
+    "386",
+    "ŽAGUBICA",
+    "25-1-E13-N15",
+    "387",
+    "VELIKI KRŠ",
+    "25-2-E13-N15",
+    "388",
+    "PRERAST",
+    "25-3-E13-N15",
+    "389",
+    "BOR",
+    "25-4-E13-N15",
+    "390",
+    "DELIJOVAN",
+    "25-1-E14-N15",
+    "391",
+    "KARBULOVO",
+    "25-2-E14-N15",
+    "392",
+    "DONJA BELA REKA",
+    "25-3-E14-N15",
+    "393",
+    "BRUSNIK",
+    "25-4-E14-N15",
+    "394",
+    "NEGOTIN",
+    "25-1-E15-N15",
+    "395",
+    "RAJAC",
+    "25-3-E15-N15",
+    "396",
+    "MALI ZVORNIK",
+    "25-2-E5-N16",
+    "397",
+    "RADALJ",
+    "25-1-E6-N16",
+    "398",
+    "KRUPANJ",
+    "25-2-E6-N16",
+    "399",
+    "BANJEVIĆ",
+    "25-3-E6-N16",
+    "400",
+    "POSTENJE",
+    "25-4-E6-N16",
+    "401",
+    "OSEČINA",
+    "25-1-E7-N16",
+    "402",
+    "GORNJA BUKOVICA",
+    "25-2-E7-N16",
+    "403",
+    "PECKA",
+    "25-3-E7-N16",
+    "404",
+    "PRIČEVIĆ",
+    "25-4-E7-N16",
+    "405",
+    "BRANKOVINA",
+    "25-1-E8-N16",
+    "406",
+    "LAJKOVAC",
+    "25-2-E8-N16",
+    "407",
+    "VALJEVO",
+    "25-3-E8-N16",
+    "408",
+    "BOGOVAĐA",
+    "25-4-E8-N16",
+    "409",
+    "LAZAREVAC",
+    "25-1-E9-N16",
+    "410",
+    "RANILOVIČ",
+    "25-2-E9-N16",
+    "411",
+    "BRAJKOVAC",
+    "25-3-E9-N16",
+    "412",
+    "ARANĐELOVAC",
+    "25-4-E9-N16",
+    "413",
+    "JAGNJILO",
+    "25-1-E10-N16",
+    "414",
+    "SMEDEREVSKA PALANKA",
+    "25-2-E10-N16",
+    "415",
+    "TOPOLA",
+    "25-3-E10-N16",
+    "416",
+    "BAŠIN",
+    "25-4-E10-N16",
+    "417",
+    "VELIKO ORAŠJE",
+    "25-1-E11-N16",
+    "418",
+    "ŽABARI",
+    "25-2-E11-N16",
+    "419",
+    "VELIKA PLANA",
+    "25-3-E11-N16",
+    "420",
+    "KUŠILJEVO",
+    "25-4-E11-N16",
+    "421",
+    "PETROVAC NA MLAVI",
+    "25-1-E12-N16",
+    "422",
+    "HOMOLJE ZAPAD",
+    "25-2-E12-N16",
+    "423",
+    "GORNJAČKA KLISURA",
+    "25-3-E12-N16",
+    "424",
+    "KREPOLJIN",
+    "25-4-E12-N16",
+    "425",
+    "MAJDANPEK ZAPAD",
+    "25-1-E13-N16",
+    "426",
+    "BLIZNA",
+    "25-2-E13-N16",
+    "427",
+    "HOMOLJE ISTOK",
+    "25-3-E13-N16",
+    "428",
+    "VLAOLE",
+    "25-4-E13-N16",
+    "429",
+    "KLOKOČEVAC",
+    "25-1-E14-N16",
+    "430",
+    "JABUKOVAC",
+    "25-2-E14-N16",
+    "431",
+    "PLAVNA",
+    "25-3-E14-N16",
+    "432",
+    "ŠTUBIK",
+    "25-4-E14-N16",
+    "433",
+    "PODIŠOR",
+    "25-1-E15-N16",
+    "434",
+    "PRAHOVO",
+    "25-3-E15-N16",
+    "435",
+    "LOZNICA",
+    "25-1-E6-N17",
+    "436",
+    "JADRANSKA LEŠNICA",
+    "25-2-E6-N17",
+    "437",
+    "GUČEVO",
+    "25-3-E6-N17",
+    "438",
+    "BREZJAK",
+    "25-4-E6-N17",
+    "439",
+    "TEKERIŠ",
+    "25-1-E7-N17",
+    "440",
+    "DRAGINJE",
+    "25-2-E7-N17",
+    "441",
+    "DONJE CRNILJEVO",
+    "25-3-E7-N17",
+    "442",
+    "KOCELJEVA",
+    "25-4-E7-N17",
+    "443",
+    "BANJANI",
+    "25-1-E8-N17",
+    "444",
+    "STUBLINE",
+    "25-2-E8-N17",
+    "445",
+    "NOVACI",
+    "25-3-E8-N17",
+    "446",
+    "UB",
+    "25-4-E8-N17",
+    "447",
+    "BARAJEVO",
+    "25-1-E9-N17",
+    "448",
+    "RALJA",
+    "25-2-E9-N17",
+    "449",
+    "VREOCI",
+    "25-3-E9-N17",
+    "450",
+    "KOSMAJ",
+    "25-4-E9-N17",
+    "451",
+    "UMČARI",
+    "25-1-E10-N17",
+    "452",
+    "KOLARI",
+    "25-2-E10-N17",
+    "453",
+    "MLADENOVAC",
+    "25-3-E10-N17",
+    "454",
+    "SELEVAC",
+    "25-4-E10-N17",
+    "455",
+    "OSIPAONICA",
+    "25-1-E11-N17",
+    "456",
+    "MALO CRNIĆE",
+    "25-2-E11-N17",
+    "457",
+    "LOZOVIK",
+    "25-3-E11-N17",
+    "458",
+    "ORLJEVO",
+    "25-4-E11-N17",
+    "459",
+    "BOŽEVAC",
+    "25-1-E12-N17",
+    "460",
+    "RAKOVA BARA",
+    "25-2-E12-N17",
+    "461",
+    "RANOVAC",
+    "25-3-E12-N17",
+    "462",
+    "KUČEVO",
+    "25-4-E12-N17",
+    "463",
+    "DUBOČKA",
+    "25-1-E13-N17",
+    "464",
+    "LEPENSKI VIR",
+    "25-2-E13-N17",
+    "465",
+    "BRODICA",
+    "25-3-E13-N17",
+    "466",
+    "VELIKI ZATON",
+    "25-4-E13-N17",
+    "467",
+    "GOLUBINJE",
+    "25-1-E14-N17",
+    "468",
+    "KLJUČ CENTAR",
+    "25-2-E14-N17",
+    "469",
+    "DONJI MILANOVAC",
+    "25-3-E14-N17",
+    "470",
+    "BRZA PALANKA",
+    "25-4-E14-N17",
+    "471",
+    "MILUTINOVAC",
+    "25-1-E15-N17",
+    "472",
+    "KORBOVO",
+    "25-2-E15-N17",
+    "473",
+    "LJUBIČEVAC",
+    "25-3-E15-N17",
+    "474",
+    "PANJIK",
+    "25-1-E6-N18",
+    "475",
+    "PRNJAVOR",
+    "25-2-E6-N18",
+    "476",
+    "JELAV",
+    "25-3-E6-N18",
+    "477",
+    "CER",
+    "25-4-E6-N18",
+    "478",
+    "BOGOSAVAC",
+    "25-1-E7-N18",
+    "479",
+    "ŠABAC",
+    "25-2-E7-N18",
+    "480",
+    "SINOŠEVIĆ",
+    "25-3-E7-N18",
+    "481",
+    "VLADIMIRCI",
+    "25-4-E7-N18",
+    "482",
+    "OBREŽ",
+    "25-1-E8-N18",
+    "483",
+    "BOLJEVCI",
+    "25-2-E8-N18",
+    "484",
+    "DEBRC",
+    "25-3-E8-N18",
+    "485",
+    "OBRENOVAC",
+    "25-4-E8-N18",
+    "486",
+    "ŽARKOVO",
+    "25-1-E9-N18",
+    "487",
+    "ZVEZDARA",
+    "25-2-E9-N18",
+    "488",
+    "SREMČICA",
+    "25-3-E9-N18",
+    "489",
+    "RUŠANJ",
+    "25-4-E9-N18",
+    "490",
+    "OMOLJICA",
+    "25-1-E10-N18",
+    "491",
+    "KOVIN",
+    "25-2-E10-N18",
+    "492",
+    "GROCKA",
+    "25-3-E10-N18",
+    "493",
+    "SMEDEREVO",
+    "25-4-E10-N18",
+    "494",
+    "KOSTOLAC",
+    "25-1-E11-N18",
+    "495",
+    "DRMNO",
+    "25-2-E11-N18",
+    "496",
+    "POŽAREVAC",
+    "25-3-E11-N18",
+    "497",
+    "BABUŠINAC",
+    "25-4-E11-N18",
+    "498",
+    "VELIKO GRADIŠTE",
+    "25-1-E12-N18",
+    "499",
+    "VINCI",
+    "25-2-E12-N18",
+    "500",
+    "SREDNJEVO",
+    "25-3-E12-N18",
+    "501",
+    "GOLUBAC",
+    "25-4-E12-N18",
+    "502",
+    "DOBRA",
+    "25-3-E13-N18",
+    "503",
+    "KOŽICA",
+    "25-4-E13-N18",
+    "504",
+    "ORŠAVA",
+    "25-2-E14-N18",
+    "505",
+    "KAZAN",
+    "25-3-E14-N18",
+    "506",
+    "TEKIJA",
+    "25-4-E14-N18",
+    "507",
+    "KLADOVO",
+    "25-3-E15-N18",
+    "508",
+    "MALA VRBICA",
+    "25-4-E15-N18",
+    "509",
+    "JAMENA",
+    "25-2-E5-N19",
+    "510",
+    "BOGAZ",
+    "25-4-E5-N19",
+    "511",
+    "SREMSKA RAČA",
+    "25-1-E6-N19",
+    "512",
+    "RAVNJE",
+    "25-2-E6-N19",
+    "513",
+    "KLENJE",
+    "25-4-E6-N19",
+    "514",
+    "NOĆAJ",
+    "25-1-E7-N19",
+    "515",
+    "JARAK",
+    "25-2-E7-N19",
+    "516",
+    "BOGATIĆ",
+    "25-3-E7-N19",
+    "517",
+    "PLATIČEVO",
+    "25-4-E7-N19",
+    "518",
+    "PEĆINCI",
+    "25-1-E8-N19",
+    "519",
+    "NOVA PAZOVA",
+    "25-2-E8-N19",
+    "520",
+    "SUBOTIŠTE",
+    "25-3-E8-N19",
+    "521",
+    "DOBANOVCI",
+    "25-4-E8-N19",
+    "522",
+    "BATAJNICA",
+    "25-1-E9-N19",
+    "523",
+    "PADINSKA SKELA",
+    "25-2-E9-N19",
+    "524",
+    "ZEMUN",
+    "25-3-E9-N19",
+    "525",
+    "PALILULA",
+    "25-4-E9-N19",
+    "526",
+    "KAČAREVO",
+    "25-1-E10-N19",
+    "527",
+    "DOLOVO",
+    "25-2-E10-N19",
+    "528",
+    "PANČEVO",
+    "25-3-E10-N19",
+    "529",
+    "BAVANIŠTE",
+    "25-4-E10-N19",
+    "530",
+    "ŠUŠARA",
+    "25-1-E11-N19",
+    "531",
+    "GREBENAC",
+    "25-2-E11-N19",
+    "532",
+    "DELIBLATO",
+    "25-3-E11-N19",
+    "533",
+    "BANATSKA PALANKA",
+    "25-4-E11-N19",
+    "534",
+    "BELA CRKVA",
+    "25-1-E12-N19",
+    "535",
+    "KUSIĆ",
+    "25-3-E12-N19",
+    "536",
+    "DUBRAVA",
+    "25-2-E5-N20",
+    "537",
+    "OPRECAVA BARA",
+    "25-4-E5-N20",
+    "538",
+    "ŠID",
+    "25-1-E6-N20",
+    "539",
+    "ERDEVIK",
+    "25-2-E6-N20",
+    "540",
+    "MOROVIĆ",
+    "25-3-E6-N20",
+    "541",
+    "KUZMIN",
+    "25-4-E6-N20",
+    "542",
+    "GRGUREVCI",
+    "25-1-E7-N20",
+    "543",
+    "VRDNIK",
+    "25-2-E7-N20",
+    "544",
+    "SREMSKA MITROVICA",
+    "25-3-E7-N20",
+    "545",
+    "RUMA",
+    "25-4-E7-N20",
+    "546",
+    "IRIG",
+    "25-1-E8-N20",
+    "547",
+    "BEŠKA",
+    "25-2-E8-N20",
+    "548",
+    "PUTINCI",
+    "25-3-E8-N20",
+    "549",
+    "INĐIJA",
+    "25-4-E8-N20",
+    "550",
+    "ČENTA",
+    "25-1-E9-N20",
+    "551",
+    "DEBELJAČA",
+    "25-2-E9-N20",
+    "552",
+    "BELEGIŠ",
+    "25-3-E9-N20",
+    "553",
+    "OPOVO",
+    "25-4-E9-N20",
+    "554",
+    "KOVAČICA",
+    "25-1-E10-N20",
+    "555",
+    "ALIBUNAR",
+    "25-2-E10-N20",
+    "556",
+    "CREPAJA",
+    "25-3-E10-N20",
+    "557",
+    "VLADIMIROVAC",
+    "25-4-E10-N20",
+    "558",
+    "LOKVE",
+    "25-1-E11-N20",
+    "559",
+    "VRŠAC",
+    "25-2-E11-N20",
+    "560",
+    "BANATSKI KARLOVAC",
+    "25-3-E11-N20",
+    "561",
+    "VOJVODINCI",
+    "25-4-E11-N20",
+    "562",
+    "JABLANKA",
+    "25-1-E12-N20",
+    "563",
+    "KUŠTILJ",
+    "25-3-E12-N20",
+    "564",
+    "ILINCI",
+    "25-4-E5-N21",
+    "565",
+    "MLADENOVO",
+    "25-1-E6-N21",
+    "566",
+    "BAČKA PALANKA",
+    "25-2-E6-N21",
+    "567",
+    "BERKASOVO",
+    "25-3-E6-N21",
+    "568",
+    "SOT",
+    "25-4-E6-N21",
+    "569",
+    "ČELAREVO",
+    "25-1-E7-N21",
+    "570",
+    "NOVI SAD",
+    "25-2-E7-N21",
+    "571",
+    "BANOŠTOR",
+    "25-3-E7-N21",
+    "572",
+    "BEOČIN",
+    "25-4-E7-N21",
+    "573",
+    "KAĆ",
+    "25-1-E8-N21",
+    "574",
+    "ŠAJKAŠ",
+    "25-2-E8-N21",
+    "575",
+    "SREMSKI KARLOVCI",
+    "25-3-E8-N21",
+    "576",
+    "GARDINOVCI",
+    "25-4-E8-N21",
+    "577",
+    "BELO JEZERO",
+    "25-1-E9-N21",
+    "578",
+    "EČKA",
+    "25-2-E9-N21",
+    "579",
+    "TITEL",
+    "25-3-E9-N21",
+    "580",
+    "FARKAŽDIN",
+    "25-4-E9-N21",
+    "581",
+    "JARKOVAC",
+    "25-1-E10-N21",
+    "582",
+    "HAJDUČICA",
+    "25-2-E10-N21",
+    "583",
+    "UZDIN",
+    "25-3-E10-N21",
+    "584",
+    "DOBRICA",
+    "25-4-E10-N21",
+    "585",
+    "BANATSKI SOKOLAC",
+    "25-1-E11-N21",
+    "586",
+    "OBROVAC",
+    "25-2-E11-N21",
+    "587",
+    "PLANDIŠTE",
+    "25-3-E11-N21",
+    "588",
+    "MALI ŽAM",
+    "25-4-E11-N21",
+    "589",
+    "GUDURICA",
+    "25-3-E12-N21",
+    "590",
+    "ŽIVA",
+    "25-2-E5-N22",
+    "591",
+    "BERAVA",
+    "25-4-E5-N22",
+    "592",
+    "DERONJE",
+    "25-1-E6-N22",
+    "593",
+    "RATKOVO",
+    "25-2-E6-N22",
+    "594",
+    "BAČ",
+    "25-3-E6-N22",
+    "595",
+    "GAJDOBRA",
+    "25-4-E6-N22",
+    "596",
+    "RAVNO SELO",
+    "25-1-E7-N22",
+    "597",
+    "ZMAJEVO",
+    "25-2-E7-N22",
+    "598",
+    "BAČKI PETROVAC",
+    "25-3-E7-N22",
+    "599",
+    "KISAČ",
+    "25-4-E7-N22",
+    "600",
+    "TEMERIN",
+    "25-1-E8-N22",
+    "601",
+    "ČURUG",
+    "25-2-E8-N22",
+    "602",
+    "GOSPOĐINCI",
+    "25-3-E8-N22",
+    "603",
+    "ŽABALJ",
+    "25-4-E8-N22",
+    "604",
+    "ELEMIR",
+    "25-1-E9-N22",
+    "605",
+    "ŽITIŠTE",
+    "25-2-E9-N22",
+    "606",
+    "ZRENJANIN",
+    "25-3-E9-N22",
+    "607",
+    "LAZAREVO",
+    "25-4-E9-N22",
+    "608",
+    "KRAJIŠNIK",
+    "25-1-E10-N22",
+    "609",
+    "JAŠA TOMIĆ",
+    "25-2-E10-N22",
+    "610",
+    "SEČANJ",
+    "25-3-E10-N22",
+    "611",
+    "BOKA",
+    "25-4-E10-N22",
+    "612",
+    "BOGUNOVO",
+    "25-3-E11-N22",
+    "613",
+    "APATIN",
+    "25-2-E5-N23",
+    "614",
+    "STARO SELO",
+    "25-4-E5-N23",
+    "615",
+    "STAPAR",
+    "25-1-E6-N23",
+    "616",
+    "CRVENKA",
+    "25-2-E6-N23",
+    "617",
+    "ODŽACI",
+    "25-3-E6-N23",
+    "618",
+    "RUSKI KRSTUR",
+    "25-4-E6-N23",
+    "619",
+    "KULA",
+    "25-1-E7-N23",
+    "620",
+    "FEKETIĆ",
+    "25-2-E7-N23",
+    "621",
+    "VRBAS",
+    "25-3-E7-N23",
+    "622",
+    "SRBOBRAN",
+    "25-4-E7-N23",
+    "623",
+    "BEČEJ",
+    "25-1-E8-N23",
+    "624",
+    "NOVI BEČEJ",
+    "25-2-E8-N23",
+    "625",
+    "BAČKO GRADIŠTE",
+    "25-3-E8-N23",
+    "626",
+    "KUMANE",
+    "25-4-E8-N23",
+    "627",
+    "BAŠAID",
+    "25-1-E9-N23",
+    "628",
+    "ALEKSANDROVO",
+    "25-2-E9-N23",
+    "629",
+    "MELENCI",
+    "25-3-E9-N23",
+    "630",
+    "BANATSKI DVOR",
+    "25-4-E9-N23",
+    "631",
+    "VOJVODA STEPA",
+    "25-1-E10-N23",
+    "632",
+    "SRPSKI ITEBEJ",
+    "25-3-E10-N23",
+    "633",
+    "MEĐA",
+    "25-4-E10-N23",
+    "634",
+    "SAKALOŠ",
+    "25-1-E5-N24",
+    "635",
+    "BEZDAN",
+    "25-2-E5-N24",
+    "636",
+    "KUPUSINA",
+    "25-4-E5-N24",
+    "637",
+    "SOMBOR SEVER",
+    "25-1-E6-N24",
+    "638",
+    "TELEČKA",
+    "25-2-E6-N24",
+    "639",
+    "SOMBOR JUG",
+    "25-3-E6-N24",
+    "640",
+    "SIVAC",
+    "25-4-E6-N24",
+    "641",
+    "BAČKA TOPOLA",
+    "25-1-E7-N24",
+    "642",
+    "NOVO ORAHOVO",
+    "25-2-E7-N24",
+    "643",
+    "LIPAR",
+    "25-3-E7-N24",
+    "644",
+    "MALI IĐOŠ",
+    "25-4-E7-N24",
+    "645",
+    "UTRINE",
+    "25-1-E8-N24",
+    "646",
+    "ADA",
+    "25-2-E8-N24",
+    "647",
+    "BLAZOVIH",
+    "25-3-E8-N24",
+    "648",
+    "BAČKO PETROVO SELO",
+    "25-4-E8-N24",
+    "649",
+    "IĐOŠ",
+    "25-1-E9-N24",
+    "650",
+    "KIKINDA",
+    "25-2-E9-N24",
+    "651",
+    "NOVO MILOŠEVO",
+    "25-3-E9-N24",
+    "652",
+    "RUSKO SELO",
+    "25-4-E9-N24",
+    "653",
+    "NOVI KOZARCI",
+    "25-1-E10-N24",
+    "654",
+    "SRPSKA CRNJA",
+    "25-3-E10-N24",
+    "655",
+    "RADOJEVO",
+    "25-4-E10-N24",
+    "656",
+    "RASTINA",
+    "25-2-E5-N25",
+    "657",
+    "DUBOŠEVICA",
+    "25-3-E5-N25",
+    "658",
+    "BAČKI BREG",
+    "25-4-E5-N25",
+    "659",
+    "RIĐICA",
+    "25-1-E6-N25",
+    "660",
+    "BAJMOK",
+    "25-2-E6-N25",
+    "661",
+    "STANIŠIĆ",
+    "25-3-E6-N25",
+    "662",
+    "ALEKSA ŠANTIĆ",
+    "25-4-E6-N25",
+    "663",
+    "MALA BOSNA",
+    "25-1-E7-N25",
+    "664",
+    "BIKOVO",
+    "25-2-E7-N25",
+    "665",
+    "STARI ŽEDNIK",
+    "25-3-E7-N25",
+    "666",
+    "ČANTAVIR",
+    "25-4-E7-N25",
+    "667",
+    "TREŠNJEVAC",
+    "25-1-E8-N25",
+    "668",
+    "NOVI KNEŽEVAC",
+    "25-2-E8-N25",
+    "669",
+    "GORNJI BREG",
+    "25-3-E8-N25",
+    "670",
+    "SENTA",
+    "25-4-E8-N25",
+    "671",
+    "VRBICA",
+    "25-1-E9-N25",
+    "672",
+    "VELIKI RITIĆ",
+    "25-2-E9-N25",
+    "673",
+    "MOKRIN",
+    "25-3-E9-N25",
+    "674",
+    "NAKOVO",
+    "25-4-E9-N25",
+    "675",
+    "SALAŠIĆ",
+    "25-3-E6-N26",
+    "676",
+    "TAVANKUT",
+    "25-4-E6-N26",
+    "677",
+    "KELEBIJA",
+    "25-1-E7-N26",
+    "678",
+    "SUBOTICA",
+    "25-2-E7-N26",
+    "679",
+    "LJUTOVO",
+    "25-3-E7-N26",
+    "680",
+    "PALIĆ",
+    "25-4-E7-N26",
+    "681",
+    "HORGOŠ",
+    "25-1-E8-N26",
+    "682",
+    "ĐALA",
+    "25-2-E8-N26",
+    "683",
+    "BAČKI VINOGRADI",
+    "25-3-E8-N26",
+    "684",
+    "KANJIŽA",
+    "25-4-E8-N26",
+    "685",
+    "BANATSKO",
+    "ARANĐELOVO",
+    "25-3-E9-N26"
+   ]
+  }
+ ]
+}

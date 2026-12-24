@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-nacinu-pruzanja-i-sadrzini-informacija-o-osiguranju-depozita-koje-banke-daju-k",
+  "naziv": "Pravilnik o načinu pružanja i sadržini informacija o osiguranju depozita koje banke daju klijentima",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Agencije za osiguranje depozita",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-agenciji-za-osiguranje-depozita",
+      "clanovi": [
+        "13"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-osiguranju-depozita",
+      "clanovi": [
+        "19"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "94/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-11-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "94/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d67a0eaf-78ef-4aa2-be60-117e1db56b56",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d67a0eaf-78ef-4aa2-be60-117e1db56b56?lawActId=423871",
+    "pis_guid": "d67a0eaf-78ef-4aa2-be60-117e1db56b56",
+    "pis_id": 423871,
+    "verzija_guid": "290CB203-99E6-4765-BD00-19C1FE443418",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2015/94/1",
+    "glasnici_u_pis": [
+      "94/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "93ca7879911f10bdfc03f522e7ce421544fb089f04036253ee050de8d93cd598",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

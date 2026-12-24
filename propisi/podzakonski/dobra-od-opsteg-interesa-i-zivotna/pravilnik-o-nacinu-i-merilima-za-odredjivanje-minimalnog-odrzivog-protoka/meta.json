@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-nacinu-i-merilima-za-odredjivanje-minimalnog-odrzivog-protoka",
+  "naziv": "Pravilnik o načinu i merilima za određivanje minimalnog održivog protoka",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede i ministar zaštite životne sredine",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vodama",
+      "clanovi": [
+        "81"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "2. Vode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "96/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-11-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "96/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/aec0f00f-712a-438d-a534-d153e95fe6e9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/aec0f00f-712a-438d-a534-d153e95fe6e9?lawActId=436391",
+    "pis_guid": "aec0f00f-712a-438d-a534-d153e95fe6e9",
+    "pis_id": 436391,
+    "verzija_guid": "6A6BC2CA-8115-4D56-8C11-3B789D717F11",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2023/96/2",
+    "glasnici_u_pis": [
+      "96/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eda37d5cb89bb4a0f4c5e893224019fdce9c6780cf90c0ef555fc72a32ce81ae",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

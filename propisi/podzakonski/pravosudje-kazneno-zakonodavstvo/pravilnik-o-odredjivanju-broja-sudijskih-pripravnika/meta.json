@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-odredjivanju-broja-sudijskih-pripravnika",
+  "naziv": "Pravilnik o određivanju broja sudijskih pripravnika",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar pravde",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-uredjenju-sudova",
+      "clanovi": [
+        "65"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "1. Sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "108/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-12-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "108/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8a191e04-e7dc-4d55-9d67-73b7281f0b5e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8a191e04-e7dc-4d55-9d67-73b7281f0b5e?lawActId=424414",
+    "pis_guid": "8a191e04-e7dc-4d55-9d67-73b7281f0b5e",
+    "pis_id": 424414,
+    "verzija_guid": "87C2CC1C-A330-49AF-B013-90A638A3C381",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2017/108/6",
+    "glasnici_u_pis": [
+      "108/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "78682cd0b76be72e6c7d5d780877eb1fb623b09da3a79cbcd3d52e069839d7be",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

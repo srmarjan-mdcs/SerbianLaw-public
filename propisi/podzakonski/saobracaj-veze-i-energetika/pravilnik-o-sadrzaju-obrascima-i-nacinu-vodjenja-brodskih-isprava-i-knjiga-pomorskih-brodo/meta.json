@@ -1,0 +1,71 @@
+{
+  "id": "pravilnik-o-sadrzaju-obrascima-i-nacinu-vodjenja-brodskih-isprava-i-knjiga-pomorskih-brodo",
+  "naziv": "Pravilnik o sadržaju, obrascima i načinu vođenja brodskih isprava i knjiga pomorskih brodova",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-pomorskoj-plovidbi",
+      "clanovi": [
+        "40"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "94/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-08-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "94/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/61cecb24-03e2-45b9-be30-bb51509550a8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/61cecb24-03e2-45b9-be30-bb51509550a8?lawActId=434351",
+    "pis_guid": "61cecb24-03e2-45b9-be30-bb51509550a8",
+    "pis_id": 434351,
+    "verzija_guid": "D8431C45-5327-4B9C-82F2-FEAD8B86F359",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2022/94/1",
+    "glasnici_u_pis": [
+      "94/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9393f4721b74ee77f34afc3a8562855a38b345c9ad6112f7515ba3299784ce01",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

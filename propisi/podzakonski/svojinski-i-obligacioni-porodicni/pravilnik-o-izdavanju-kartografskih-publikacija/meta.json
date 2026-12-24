@@ -1,0 +1,61 @@
+{
+  "id": "pravilnik-o-izdavanju-kartografskih-publikacija",
+  "naziv": "Pravilnik o izdavanju kartografskih publikacija",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Republičkog geodetskog zavoda",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "181"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "1. Premer i katastar"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "95/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-10-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/400d1376-61d9-44c9-ba34-e01bd3c660be",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/400d1376-61d9-44c9-ba34-e01bd3c660be?lawActId=440688",
+    "pis_guid": "400d1376-61d9-44c9-ba34-e01bd3c660be",
+    "pis_id": 440688,
+    "verzija_guid": "2baf042a-1452-474c-b146-ec5f0b5df6ab",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2026/95/2",
+    "glasnici_u_pis": [
+      "95/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a8eff20694394dd7746f97010afee061dc6814c1cbba1ef3014575eaddbc1048",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

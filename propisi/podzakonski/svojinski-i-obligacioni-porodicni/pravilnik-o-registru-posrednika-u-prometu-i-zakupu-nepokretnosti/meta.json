@@ -1,0 +1,76 @@
+{
+  "id": "pravilnik-o-registru-posrednika-u-prometu-i-zakupu-nepokretnosti",
+  "naziv": "Pravilnik o Registru posrednika u prometu i zakupu nepokretnosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar trgovine, turizma i telekomunikacija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-posredovanju-u-prometu-i-zakupu-nepokretnosti",
+      "clanovi": [
+        "30"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "13. Promet nepokretnosti"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "75/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-07-21"
+    },
+    {
+      "broj": "88/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "105/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-08-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "105/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/611d0abb-6b3e-40b7-9ae8-c1beedb34b01",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/611d0abb-6b3e-40b7-9ae8-c1beedb34b01?lawActId=430819",
+    "pis_guid": "611d0abb-6b3e-40b7-9ae8-c1beedb34b01",
+    "pis_id": 430819,
+    "verzija_guid": "B69E0B48-1827-4868-A9DB-E74F17248348",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2014/75/1",
+    "glasnici_u_pis": [
+      "75/2014",
+      "88/2018",
+      "105/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c2094170430e4a1b856f22b19c53e4079c5d72d02f24caa9126fb2fe83a5d901",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[88/2018].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

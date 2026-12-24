@@ -1,0 +1,75 @@
+{
+  "id": "pravilnik-o-unapredjenju-znanja-iz-bezbednosti-saobracaja-za-vozace-kojima-je-oduzeta-voza",
+  "naziv": "Pravilnik o unapređenju znanja iz bezbednosti saobraćaja za vozače kojima je oduzeta vozačka dozvola",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Agencije za bezbednost saobraćaja 28. jula 2011. godine",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-agencijama",
+      "clanovi": [
+        "3"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-bezbednosti-saobracaja-na-putevima",
+      "clanovi": [
+        "9",
+        "199"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "59/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-08-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "59/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8eaed6c5-190c-4c00-94a3-b9941b2b547a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8eaed6c5-190c-4c00-94a3-b9941b2b547a?lawActId=423479",
+    "pis_guid": "8eaed6c5-190c-4c00-94a3-b9941b2b547a",
+    "pis_id": 423479,
+    "verzija_guid": "FCABEC4D-5CBC-405F-92B5-512DDD387775",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2011/59/1",
+    "glasnici_u_pis": [
+      "59/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "562cb4fb5826f20fef3b388f232770c9c5f5e1fdeda1b4855e5267031c01bfbc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

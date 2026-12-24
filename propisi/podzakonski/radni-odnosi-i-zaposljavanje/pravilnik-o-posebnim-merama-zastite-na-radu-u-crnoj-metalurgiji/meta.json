@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-posebnim-merama-zastite-na-radu-u-crnoj-metalurgiji",
+  "naziv": "Pravilnik o posebnim merama zaštite na radu u crnoj metalurgiji",
+  "vrsta": "pravilnik",
+  "donosilac": "Republički komitet za rad",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 90. Zakona o zaštiti na radu (\"Službeni glasnik SR Srbije\", br. 21/78, 23/78, 22/79 i 10/85), a po pribavljenom mišljenju Saveza sindikata Srbije, Privredne komore Srbije i nadležnih republičkih organa",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "25/1987",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1987-06-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "25/1987",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7e52b7d6-9986-495b-bcca-719693b81fbd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7e52b7d6-9986-495b-bcca-719693b81fbd?lawActId=410276",
+    "pis_guid": "7e52b7d6-9986-495b-bcca-719693b81fbd",
+    "pis_id": 410276,
+    "verzija_guid": "70D73EBB-A53E-4DC9-9214-39F158BC0593",
+    "eli": "/eli/rep/sgsrs/drugidrzavniorganiorganizacije/pravilnik/1987/25/1",
+    "glasnici_u_pis": [
+      "25/1987"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4a9953b4c05fda5997ff8623d65671b593a8fcaf1594b4b77552c3c6f57bdefc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

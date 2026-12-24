@@ -1,0 +1,81 @@
+{
+  "id": "pravilnik-o-tehnickim-pravilima-za-statutarnu-sertifikaciju-brodova-unutrasnje-plovidbe",
+  "naziv": "Pravilnik o tehničkim pravilima za statutarnu sertifikaciju brodova unutrašnje plovidbe",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama",
+      "clanovi": [
+        "90"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "76/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-10-12"
+    },
+    {
+      "broj": "80/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-11-08"
+    },
+    {
+      "broj": "52/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-06-23"
+    },
+    {
+      "broj": "28/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "28/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/89e3211e-ede1-47a2-a3f9-257849fcbd01",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/89e3211e-ede1-47a2-a3f9-257849fcbd01?lawActId=438461",
+    "pis_guid": "89e3211e-ede1-47a2-a3f9-257849fcbd01",
+    "pis_id": 438461,
+    "verzija_guid": "6e78806a-021a-4f89-a403-d2342d279ac8",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2018/76/1",
+    "glasnici_u_pis": [
+      "76/2018",
+      "80/2019",
+      "52/2023",
+      "28/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1e0f2f7f44187d00fc8523e2b07dd751d3609763142a93a3ea4ba2cea21e52a1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

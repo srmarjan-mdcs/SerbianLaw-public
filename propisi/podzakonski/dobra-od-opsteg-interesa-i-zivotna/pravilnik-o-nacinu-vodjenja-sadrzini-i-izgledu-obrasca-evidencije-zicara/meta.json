@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-nacinu-vodjenja-sadrzini-i-izgledu-obrasca-evidencije-zicara",
+  "naziv": "Pravilnik o načinu vođenja, sadržini i izgledu obrasca evidencije žičara",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zicarama-za-transport-lica",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "7. Skijališta i žičare"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "106/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "106/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ebb4f29e-50fe-43c5-9869-c879eb63c0bc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ebb4f29e-50fe-43c5-9869-c879eb63c0bc?lawActId=419906",
+    "pis_guid": "ebb4f29e-50fe-43c5-9869-c879eb63c0bc",
+    "pis_id": 419906,
+    "verzija_guid": "59573E67-BC5C-4EED-9A5E-BFEE8D74CAB8",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2016/106/1",
+    "glasnici_u_pis": [
+      "106/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "441b6b23baf0081b973e98109c150caf1774c19f990e61843e886188c0095901",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

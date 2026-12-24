@@ -1,0 +1,78 @@
+{
+  "id": "pravilnik-o-unutrasnjem-redu-i-cuvarskoj-sluzbi-specijalnog-rezervata-prirode-klisura-reke",
+  "naziv": "Pravilnik o unutrašnjem redu i čuvarskoj službi Specijalnog rezervata prirode „Klisura reke Mileševke”",
+  "vrsta": "pravilnik",
+  "donosilac": "Nadzorni odbor Javnog preduzeća za gazdovanje šumama „Srbijašume”",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "56"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-preduzecima",
+      "clanovi": [
+        "4",
+        "5",
+        "6",
+        "11",
+        "18"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-05-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/44a16b19-84fb-4cd7-bbc7-da7f8520b5df",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/44a16b19-84fb-4cd7-bbc7-da7f8520b5df?lawActId=424054",
+    "pis_guid": "44a16b19-84fb-4cd7-bbc7-da7f8520b5df",
+    "pis_id": 424054,
+    "verzija_guid": "D882CD86-20E1-469A-B906-F078C37401FD",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2015/44/6",
+    "glasnici_u_pis": [
+      "44/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e4f6804abd0d2e61616bb32a8d82d380abdd0540bc59d516840682d7fb923385",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

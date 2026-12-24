@@ -1,0 +1,89 @@
+{
+  "id": "uredba-o-nacinu-kriterijumima-i-merilima-za-davanje-stanova-u-zakup-i-dodeljivanje-stamben",
+  "naziv": "Uredba o načinu, kriterijumima i merilima za davanje stanova u zakup i dodeljivanje stambenih zajmova za rešavanje stambenih pitanja zaposlenih u saveznim organima",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 22. stav 2. i člana 23. stav 4. Zakona o imovini SRJ (“Službeni list SRJ”, br. 41/93 i 30/96), Savezna vlada donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "1. Oblici svojine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-12-25"
+    },
+    {
+      "broj": "2/1999",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1999-01-08"
+    },
+    {
+      "broj": "75/1999",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1999-12-31"
+    },
+    {
+      "broj": "12/2001",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2001-03-16"
+    },
+    {
+      "broj": "14/2001",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2001-03-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/03738ca9-da9d-4871-93e9-3d2c4249598c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/03738ca9-da9d-4871-93e9-3d2c4249598c?lawActId=421764",
+    "pis_guid": "03738ca9-da9d-4871-93e9-3d2c4249598c",
+    "pis_id": 421764,
+    "verzija_guid": "277710C8-D761-428E-B3F5-C947FB40287A",
+    "eli": "/eli/rep/slsrj/vlada/uredba/1998/63/1",
+    "glasnici_u_pis": [
+      "63/1998",
+      "2/1999",
+      "75/1999",
+      "12/2001",
+      "14/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f535367c8db1dd89f512a65d49dadae37619dc5a4f6b88a920333add179072a7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

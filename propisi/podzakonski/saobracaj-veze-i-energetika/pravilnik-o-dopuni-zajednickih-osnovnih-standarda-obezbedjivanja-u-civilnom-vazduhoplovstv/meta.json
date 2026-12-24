@@ -1,0 +1,70 @@
+{
+  "id": "pravilnik-o-dopuni-zajednickih-osnovnih-standarda-obezbedjivanja-u-civilnom-vazduhoplovstv",
+  "naziv": "Pravilnik o dopuni zajedničkih osnovnih standarda obezbeđivanja u civilnom vazduhoplovstvu",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "265",
+        "237"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-03-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/172f7f63-573a-41a7-8456-dc152f522357",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/172f7f63-573a-41a7-8456-dc152f522357?lawActId=413680",
+    "pis_guid": "172f7f63-573a-41a7-8456-dc152f522357",
+    "pis_id": 413680,
+    "verzija_guid": "E39D636A-7A29-4FB8-B42D-14038CC850BE",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2011/19/2",
+    "glasnici_u_pis": [
+      "19/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ec271676309ab142fdd43988d0104105fe80bc468c51fcd87428d6b2963ae2cf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 19/2011, 10/2014; registar: 19/2011"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "uredba-o-saveznoj-javnoj-ustanovi-jugoslovenski-registar-brodova-unutrasnje-plovidbe",
+  "naziv": "Uredba o Saveznoj javnoj ustanovi Jugoslovenski registar brodova unutrašnje plovidbe",
+  "vrsta": "uredba",
+  "donosilac": "Savezna vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-saveznim-javnim-ustanovama",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "2. Javne službe i javne ustanove"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1997-05-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c4a74db1-2ff7-493a-aa67-8640544a0f2b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c4a74db1-2ff7-493a-aa67-8640544a0f2b?lawActId=362371",
+    "pis_guid": "c4a74db1-2ff7-493a-aa67-8640544a0f2b",
+    "pis_id": 362371,
+    "verzija_guid": "CB55CB6B-00F4-4B41-8328-0B77E698095F",
+    "eli": "/eli/rep/slsrj/vlada/uredba/1997/14/2",
+    "glasnici_u_pis": [
+      "14/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "99ac96158c803bb1a15b6cde460395d670bbaafa8435004dc8bb25d8ccf8e1db",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

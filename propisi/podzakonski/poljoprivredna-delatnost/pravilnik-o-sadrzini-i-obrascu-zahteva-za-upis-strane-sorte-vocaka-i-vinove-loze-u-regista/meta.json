@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-sadrzini-i-obrascu-zahteva-za-upis-strane-sorte-vocaka-i-vinove-loze-u-regista",
+  "naziv": "Pravilnik o sadržini i obrascu zahteva za upis strane sorte voćaka i vinove loze u Registar sorti poljoprivrednog bilja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-priznavanju-sorti-poljoprivrednog-bilja",
+      "clanovi": [
+        "22"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "3. Seme i sadni materijal"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-10-08"
+    },
+    {
+      "broj": "44/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9dd1ce30-4713-4027-8358-17b0c1a541f9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9dd1ce30-4713-4027-8358-17b0c1a541f9?lawActId=427159",
+    "pis_guid": "9dd1ce30-4713-4027-8358-17b0c1a541f9",
+    "pis_id": 427159,
+    "verzija_guid": "9FE6553E-3E15-47FE-A89E-7C7E3B1BB3B8",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/72/2",
+    "glasnici_u_pis": [
+      "72/2010",
+      "44/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "608a32a09549283cd61a8fda8f5c5069f7f07e1885771ee2ff91cec169151d75",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

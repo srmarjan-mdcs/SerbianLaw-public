@@ -1,0 +1,83 @@
+{
+  "id": "pravilnik-o-kriterijumima-i-pokazateljima-vrednovanja-rada-glavnog-javnog-tuzioca-i-javnog",
+  "naziv": "Pravilnik o kriterijumima i pokazateljima vrednovanja rada glavnog javnog tužioca i javnog tužioca",
+  "vrsta": "pravilnik",
+  "donosilac": "Visoki savet tužilaštva",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-visokom-savetu-tuzilastva",
+      "clanovi": [
+        "17"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnom-tuzilastvu",
+      "clanovi": [
+        "109"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "2. Tužilaštvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-04-18"
+    },
+    {
+      "broj": "45/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-05-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "45/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a1a95892-61c1-4875-9ab7-5e4fa70c9e4b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a1a95892-61c1-4875-9ab7-5e4fa70c9e4b?lawActId=437223",
+    "pis_guid": "a1a95892-61c1-4875-9ab7-5e4fa70c9e4b",
+    "pis_id": 437223,
+    "verzija_guid": "f8c5d95c-9914-4cf6-8c48-a083c95ce65b",
+    "eli": "/eli/rep/sgrs/pravosudje/pravilnik/2024/33/3",
+    "glasnici_u_pis": [
+      "33/2024",
+      "45/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7dd19429a7a041ae64a4387aacded60021e929da58fad420313e19c887593373",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

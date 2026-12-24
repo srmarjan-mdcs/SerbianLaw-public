@@ -1,0 +1,94 @@
+{
+  "id": "pravilnik-o-pedagoskoj-normi-svih-oblika-obrazovno-vaspitnog-rada-nastavnika-i-strucnih-sa",
+  "naziv": "Pravilnik o pedagoškoj normi svih oblika obrazovno-vaspitnog rada nastavnika i stručnih saradnika u srednjoj školi",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar prosvete",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-srednjoj-skoli",
+      "clanovi": [
+        "81"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "PROPISI IZ OBLASTI PROSVETE",
+    "I OSNOVI OBRAZOVANjA I VASPITANjA, UDžBENICI",
+    "1. Obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/1992",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1992-08-24"
+    },
+    {
+      "broj": "23/1997",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1997-12-10"
+    },
+    {
+      "broj": "2/2000",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2000-08-31"
+    },
+    {
+      "broj": "15/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-10-21"
+    },
+    {
+      "broj": "4/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8db8be5b-03bc-4f42-a394-0ffa8916dae1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8db8be5b-03bc-4f42-a394-0ffa8916dae1?lawActId=408065",
+    "pis_guid": "8db8be5b-03bc-4f42-a394-0ffa8916dae1",
+    "pis_id": 408065,
+    "verzija_guid": "2B5CFA8F-2A61-4101-B5CE-6CCF5FEFE9AE",
+    "eli": "/eli/rep/pg/ministarstva/pravilnik/1992/1/6",
+    "glasnici_u_pis": [
+      "1/1992",
+      "23/1997",
+      "2/2000",
+      "15/2019",
+      "4/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4ee770a178d1fa2b92e0c09fbedb209aabe6be1411471b4300350d0c5361e42e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

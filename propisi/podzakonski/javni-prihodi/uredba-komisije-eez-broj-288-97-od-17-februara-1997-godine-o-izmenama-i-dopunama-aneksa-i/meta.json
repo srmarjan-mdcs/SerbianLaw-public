@@ -1,0 +1,68 @@
+{
+  "id": "uredba-komisije-eez-broj-288-97-od-17-februara-1997-godine-o-izmenama-i-dopunama-aneksa-i",
+  "naziv": "Uredba Komisije (EEZ) broj 288/97 od 17. februara 1997. godine o izmenama i dopunama Aneksa I Uredbe Saveta (EEZ) broj 2658/87 o tarifnoj i statističkoj nomenklaturi i Zajedničkoj carinskoj tarifi i stavljanju van snage jednog broja uredaba o svrstavanju",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "8. Propisi Evropske unije",
+    "8.14 Propisi objavljeni u 2013. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "112/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-12-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "112/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f2f7e982-9b66-45ba-98bd-0f2798092e6c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f2f7e982-9b66-45ba-98bd-0f2798092e6c?lawActId=417262",
+    "pis_guid": "f2f7e982-9b66-45ba-98bd-0f2798092e6c",
+    "pis_id": 417262,
+    "verzija_guid": "547AF51A-8AAE-4C6D-99AD-0A4C5E676C5E",
+    "eli": "/eli/rep/sgrs/ministarstva/uredba/2013/112/13",
+    "glasnici_u_pis": [
+      "112/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bccaa5d34e4f9ac6d021eebdbbb4bea8ff3d86044ea881824cfa10f6dae09c32",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

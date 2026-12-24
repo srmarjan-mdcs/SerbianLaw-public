@@ -1,0 +1,87 @@
+{
+  "id": "pravilnik-o-uslovima-koje-mora-ispunjavati-naseljeno-mesto-u-kojem-se-obavlja-polaganje-pr",
+  "naziv": "Pravilnik o uslovima koje mora ispunjavati naseljeno mesto u kojem se obavlja polaganje praktičnog ispita kandidata za vozače i vođenju evidencija o mestima koja ispunjavaju propisane uslove",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar unutrašnjih poslova",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-saobracaja-na-putevima",
+      "clanovi": [
+        "240"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-06-25"
+    },
+    {
+      "broj": "65/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-06-27"
+    },
+    {
+      "broj": "50/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-06-09"
+    },
+    {
+      "broj": "36/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-04-13"
+    },
+    {
+      "broj": "65/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-06-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bd8896f0-e75b-49e2-8abf-80b74a813ec5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bd8896f0-e75b-49e2-8abf-80b74a813ec5?lawActId=423371",
+    "pis_guid": "bd8896f0-e75b-49e2-8abf-80b74a813ec5",
+    "pis_id": 423371,
+    "verzija_guid": "9D31760C-C8B4-430A-99BE-0C10E50B6B62",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2013/55/1",
+    "glasnici_u_pis": [
+      "55/2013",
+      "65/2014",
+      "50/2015",
+      "36/2017",
+      "65/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bd06f3b54ec001b814d4a571f188b5787b26111747bd06f6daa06fa4c859948f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

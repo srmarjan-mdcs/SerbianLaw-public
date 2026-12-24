@@ -1,0 +1,81 @@
+{
+  "id": "pravilnik-o-nacinu-unistavanja-lekova-pomocnih-lekovitih-sredstava-i-medicinskih-sredstava",
+  "naziv": "Pravilnik o načinu uništavanja lekova, pomoćnih lekovitih sredstava i medicinskih sredstava",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 64. tačka 3. Zakona o proizvodnji i prometu lekova („Službeni list SRJ“, br. 18/93), savezni ministar za rad, zdravstvo i socijalnu politiku donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "16/1994",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1994-02-11"
+    },
+    {
+      "broj": "22/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-03-14"
+    },
+    {
+      "broj": "78/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-10-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "78/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6146a9f8-5b59-4a17-af12-fbbe23f91949",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6146a9f8-5b59-4a17-af12-fbbe23f91949?lawActId=422841",
+    "pis_guid": "6146a9f8-5b59-4a17-af12-fbbe23f91949",
+    "pis_id": 422841,
+    "verzija_guid": "AF1EA8D9-26ED-49F2-ABBA-CF25B77259A7",
+    "eli": "/eli/rep/slsrj/ministarstva/pravilnik/1994/16/5",
+    "glasnici_u_pis": [
+      "16/1994",
+      "22/1994",
+      "78/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "608cf9af15907ad05c49cd5322468a5c174714b8e0f02ba117fa38d8be99805e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

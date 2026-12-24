@@ -1,0 +1,68 @@
+{
+  "id": "uredba-komisije-ez-broj-834-95-od-12-aprila-1995-godine-u-vezi-sa-svrstavanjem-odredjenih",
+  "naziv": "Uredba Komisije (EZ) broj 834/95 od 12. aprila 1995. godine  u vezi sa svrstavanjem određenih roba prema Kombinovanoj nomenklaturi",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "8. Propisi Evropske unije",
+    "8.15 Propisi objavljeni u 2012. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "90/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-09-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "90/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d167eaca-c9af-47f5-8bc4-d35453ff4058",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d167eaca-c9af-47f5-8bc4-d35453ff4058?lawActId=417420",
+    "pis_guid": "d167eaca-c9af-47f5-8bc4-d35453ff4058",
+    "pis_id": 417420,
+    "verzija_guid": "64BF6449-FCBF-48CD-BA67-BCE60395E292",
+    "eli": "/eli/rep/sgrs/ministarstva/uredba/2012/90/2",
+    "glasnici_u_pis": [
+      "90/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "958105b16050aba986bb05abb042b1c33085b03aed2a44f8161a2fd1e5ef849a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

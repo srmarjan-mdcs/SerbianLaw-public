@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-tehnickim-uslovima-i-odrzavanju-zeleznicke-telekomunikacione-mreze",
+  "naziv": "Pravilnik o tehničkim uslovima i održavanju železničke telekomunikacione mreže",
+  "vrsta": "pravilnik",
+  "donosilac": "Vršilac dužnosti direktora Direkcije za železnice",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-u-zeleznickom-saobracaju",
+      "clanovi": [
+        "37",
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "68/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-07-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "68/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1b11bbc8-5081-49d5-92e1-1e5deb55e4e7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1b11bbc8-5081-49d5-92e1-1e5deb55e4e7?lawActId=432475",
+    "pis_guid": "1b11bbc8-5081-49d5-92e1-1e5deb55e4e7",
+    "pis_id": 432475,
+    "verzija_guid": "C0D12BA0-FE48-4B86-9E9D-8B006E411D5C",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2021/68/1",
+    "glasnici_u_pis": [
+      "68/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "07ef50ab3c0e08d30ec8006d50d28d5ea5f8d558d344285d41744d4aa3309519",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "pravilnik-o-znaku-proizvodjaca-uvoznika-odnosno-zastupnika-i-oznaci-finoce",
+  "naziv": "Pravilnik o znaku proizvođača, uvoznika, odnosno zastupnika i oznaci finoće",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-predmetima-od-dragocenih-metala",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "4. Kontrola predmeta od dragocenih metala i akreditacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "84/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-07-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "84/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b1fbb87d-22f1-4e02-bb98-077bec45e341",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b1fbb87d-22f1-4e02-bb98-077bec45e341?lawActId=434282",
+    "pis_guid": "b1fbb87d-22f1-4e02-bb98-077bec45e341",
+    "pis_id": 434282,
+    "verzija_guid": "4774ADEA-F8CE-437C-9684-FB67AA5881D3",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2022/84/2",
+    "glasnici_u_pis": [
+      "84/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a4e4c3ceb4b3b9a9627965ff32d16869fd86df24eb3a8cb5a587e9711464d03d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

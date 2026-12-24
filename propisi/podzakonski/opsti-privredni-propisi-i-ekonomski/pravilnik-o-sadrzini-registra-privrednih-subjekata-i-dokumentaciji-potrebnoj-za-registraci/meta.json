@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-sadrzini-registra-privrednih-subjekata-i-dokumentaciji-potrebnoj-za-registraci",
+  "naziv": "Pravilnik o sadržini Registra privrednih subjekata i dokumentaciji potrebnoj za registraciju",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija, koji na osnovu Odluke predsednika Vlade 01 broj 119-00-48/2023 od 22. juna 2023. godine, objavljene u „Službenom glasniku RS”, broj 51/23, vrši ovlašćenja ministra privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-postupku-registracije-u-agenciji-za-privredne-registre",
+      "clanovi": [
+        "44"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "11. Registracija privrednih subjekata"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-07-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/36b385a4-dade-45b9-b19d-8f5e0beae8d9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/36b385a4-dade-45b9-b19d-8f5e0beae8d9?lawActId=435818",
+    "pis_guid": "36b385a4-dade-45b9-b19d-8f5e0beae8d9",
+    "pis_id": 435818,
+    "verzija_guid": "A5FF370C-73F0-4D60-A448-F66ED40DC6DC",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2023/63/1",
+    "glasnici_u_pis": [
+      "63/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5b3a69e8dd99fd7d2b07e4c732e4e870e262510cb98a6b7595f2c86f5b0bfc9c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

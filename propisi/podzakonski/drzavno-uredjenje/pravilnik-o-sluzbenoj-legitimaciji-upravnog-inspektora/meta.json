@@ -1,0 +1,81 @@
+{
+  "id": "pravilnik-o-sluzbenoj-legitimaciji-upravnog-inspektora",
+  "naziv": "Pravilnik o službenoj legitimaciji upravnog inspektora",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za ljudska i manjinska prava, državnu upravu i lokalnu samoupravu",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-upravnoj-inspekciji",
+      "clanovi": [
+        "11"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.2 Upravna inspekcija i inspekcijski nadzor"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-01-25"
+    },
+    {
+      "broj": "94/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-09-28"
+    },
+    {
+      "broj": "43/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-05-15"
+    },
+    {
+      "broj": "81/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-09-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "81/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2d10d1b7-d125-44c8-b06e-6392020244f6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2d10d1b7-d125-44c8-b06e-6392020244f6?lawActId=422109",
+    "pis_guid": "2d10d1b7-d125-44c8-b06e-6392020244f6",
+    "pis_id": 422109,
+    "verzija_guid": "AD91D560-0894-4C7B-B5F3-E4A5BB27FFCC",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2012/5/2",
+    "glasnici_u_pis": [
+      "5/2012",
+      "94/2012",
+      "43/2015",
+      "81/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "aaaf4af54e5936300873a3ad1cdfb96ae1e17bfbd33e9c54620a8525b5147678",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-obrascu-i-sadrzaju-sluzbene-legitimacije-strucnih-radnika-centra-za-socijalni",
+  "naziv": "Pravilnik o obrascu i sadržaju službene legitimacije stručnih radnika centra za socijalni rad",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za rad, zapošljavanje, boračka i socijalna pitanja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-socijalnoj-zastiti",
+      "clanovi": [
+        "139"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "10. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-02-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fd303d45-d689-435c-8e85-7e355f456e8f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fd303d45-d689-435c-8e85-7e355f456e8f?lawActId=439777",
+    "pis_guid": "fd303d45-d689-435c-8e85-7e355f456e8f",
+    "pis_id": 439777,
+    "verzija_guid": "20e44c8d-bab7-4d16-b71e-45d5682ce355",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2026/18/4",
+    "glasnici_u_pis": [
+      "18/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "138fd33068f1c59386d970abb0aae759946471c11960e15c04bc0df95d14ed21",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

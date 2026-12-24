@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-evidenciji-i-dokumentaciji-o-sticenicima",
+  "naziv": "Pravilnik o evidenciji i dokumentaciji o štićenicima",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za brigu o porodici i demografiju",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "porodicni-zakon",
+      "clanovi": [
+        "340"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "15. Brak, porodica i sprečavanje nasilja u porodici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "88/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/890c7e35-1ce4-4fe8-bdf3-b6191b9ee3eb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/890c7e35-1ce4-4fe8-bdf3-b6191b9ee3eb?lawActId=436180",
+    "pis_guid": "890c7e35-1ce4-4fe8-bdf3-b6191b9ee3eb",
+    "pis_id": 436180,
+    "verzija_guid": "1F29310B-2EC6-48EC-A3D1-76A5C3EF9DA8",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2023/88/6",
+    "glasnici_u_pis": [
+      "88/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b4c143ce8449bdf1aed53c3f6e70bf350086421fed3f1fe3c05cfa5836662f72",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

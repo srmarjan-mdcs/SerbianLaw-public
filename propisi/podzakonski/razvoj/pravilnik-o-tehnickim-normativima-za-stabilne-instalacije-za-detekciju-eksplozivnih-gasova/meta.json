@@ -1,0 +1,64 @@
+{
+  "id": "pravilnik-o-tehnickim-normativima-za-stabilne-instalacije-za-detekciju-eksplozivnih-gasova",
+  "naziv": "Pravilnik o tehničkim normativima za stabilne instalacije za detekciju eksplozivnih gasova i para",
+  "vrsta": "pravilnik",
+  "donosilac": "Ha osnovu člana 80 Zakona o standardizaciji („Službeni list SFRJ”, br 37/88 i 23/91), direktor Saveznog zavoda za standardizaciju",
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/1993",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1993-05-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/1993",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/86ae2f46-9a92-49b6-b456-83b330660b46",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/86ae2f46-9a92-49b6-b456-83b330660b46?lawActId=421365",
+    "pis_guid": "86ae2f46-9a92-49b6-b456-83b330660b46",
+    "pis_id": 421365,
+    "verzija_guid": "B7F38FB8-B734-41BF-B531-C6C925FC6735",
+    "eli": "/eli/rep/slsrj/drugidrzavniorganiorganizacije/pravilnik/1993/24/1",
+    "glasnici_u_pis": [
+      "24/1993"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "82da0d2e074b23a136efba302417d1ac4fe28ed5087195bde85140f676faf057",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 36"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

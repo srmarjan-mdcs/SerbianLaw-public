@@ -1,0 +1,804 @@
+{
+ "akt": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p",
+ "verzija": "18/2024",
+ "uvod": [
+  "Na osnovu člana 93. stav 11. Zakona o veterinarstvu („Službeni glasnik RSˮ, br. 91/05, 30/10, 93/12 i 17/19) i člana 17. stav 4. i člana 24. stav 2. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 7/14 – US, 44/14 i 30/18 – dr. zakon),",
+  "Ministar poljoprivrede, šumarstva i vodoprivrede donosi",
+  "PRAVILNIK",
+  "o uslovima za stavljanje životinja u promet, načinu pregleda pošiljke životinja pre utovara, obrascu uverenja o zdravstvenom stanju životinja, obrascu potvrde o zdravstvenom stanju pošiljke životinja u prometu, sadržini i načinu vođenja evidencije o izdatim uverenjima i potvrdama",
+  "\"Službeni glasnik RS\", broj 18 od 8. marta 2024."
+ ],
+ "sluzbeni_glasnik": [
+  "18/2024"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet uređenja",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se propisuju uslovi za stavljanje životinja u promet, način pregleda pošiljke životinja pre utovara, obrazac uverenja o zdravstvenom stanju životinja, obrazac potvrde o zdravstvenom stanju pošiljke životinja u prometu, sadržina i način vođenja evidencije o izdatim uverenjima i potvrdama.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Značenje pojedinih izraza",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-2/st-1/t-1",
+       "tekst": "1) Ministarstvo poljoprivrede, šumarstva i vodoprivrede (u daljem tekstu: Ministarstvo) jeste organ nadležan za poslove veterinarstva;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-2/st-1/t-2",
+       "tekst": "2) Informacioni sistem Ministarstva (u daljem tekstu: Informacioni sistem) jeste skup kompjuterskih aplikacija povezanih u jedinstven integrisani informacioni sistem u cilju efikasne razmene podataka;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-2/st-1/t-3",
+       "tekst": "3) Centralna baza podataka o obeležavanju životinja (u daljem tekstu: Centralna baza) jeste elektronska baza podataka koju vodi Ministarstvo u skladu sa zakonom kojim se uređuje veterinarstvo;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-2/st-1/t-4",
+       "tekst": "4) vlasnik životinje jeste pravno ili fizičko lice, odnosno preduzetnik, koji ima pravo čuvanja, držanja, uzgoja, gajenja, reprodukcije, transporta, korišćenja i prodaje životinje, koji je odgovoran za život, zaštitu zdravlja i dobrobit životinje;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-2/st-1/t-5",
+       "tekst": "5) držalac životinje jeste pravno ili fizičko lice, odnosno preduzetnik koji ima pravo čuvanja, držanja, uzgoja, gajenja, reprodukcije, transporta, korišćenja, prodaje na osnovu pismenog odobrenja vlasnika životinje i koji je odgovoran za život, zaštitu zdravlja i dobrobit životinje;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-2/st-1/t-6",
+       "tekst": "6) gazdinstvo sa životinjama (u daljem tekstu: gazdinstvo) jeste svaki zatvoreni ili otvoreni prostor, farma, objekat u kome se životinje drže, čuvaju, uzgajaju i stavljaju u promet, trajno ili privremeno;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-2/st-1/t-7",
+       "tekst": "7) epizootiološka jedinica jeste područje koje obuhvata teritoriju opštine ili njen deo;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-2/st-1/t-8",
+       "tekst": "8) zdravstveno stanje životinja jeste stanje životinja u pogledu zaraznih bolesti životinja utvrđeno prema kriterijuma koje su definisale odgovarajuće međunarodne organizacije;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-2/st-1/t-9",
+       "tekst": "9) Program mera zdravstvene zaštite životinja (u daljem tekstu: Program mera) jeste skup aktivnosti koje imaju za cilj sprečavanje pojave, rano otkrivanje, sprečavanje širenja, praćenje i suzbijanje ili iskorenjivanje zaraznih bolesti životinja, i obezbeđivanje sistema obeležavanja, registracije i sledljivosti životinja;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-2/st-1/t-10",
+       "tekst": "10) nadležna veterinarska organizacija jeste veterinarska ambulanta, veterinarska stanica i veterinarska služba koja obavlja poslove i sprovode mere iz Programa mera;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-2/st-1/t-11",
+       "tekst": "11) nadležni veterinar jeste veterinar zaposlen u nadležnoj veterinarskoj organizaciji, odnosno veterinar koje izdaje uverenje o zdravstvenom stanju životinja u skladu sa zakonom kojim se uređuje veterinarstvo;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-2/st-1/t-12",
+       "tekst": "12) ovlašćena veterinarska organizacija jeste veterinarski subjekt koji je od strane Ministarstva ovlašćen da obavlja pojedine stručne poslove veterinarske inspekcije;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-2/st-1/t-13",
+       "tekst": "13) ovlašćeni veterinar jeste veterinar koji obavlja pojedine stručne poslove veterinarske inspekcije, zaposlen u ovlašćenoj veterinarskoj organizaciji;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-2/st-1/t-14",
+       "tekst": "14) pošiljka životinja jesu životinje obuhvaćene istim propisanim dokumentom koji se nalazi na istom prevoznom sredstvu, potiču iz istog mesta porekla i namenjeni su istom mestu krajnjeg odredišta;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-2/st-1/t-15",
+       "tekst": "15) praćenje kretanja životinja jeste skup postupaka u skladu sa propisom kojim se uređuje obeležavanje, registracija i praćenje kretanja životinja, u zavisnosti od vrste životinja;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-2/st-1/t-16",
+       "tekst": "16) zarazna bolest jeste bolest životinja koja podleže obavezi prijavljivanja u skladu sa zakonom kojim se uređuje veterinarstvo."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. USLOVI ZA STAVLJANJE ŽIVOTINJA U PROMET",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U promet se može staviti životinja:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-3/st-1/t-1",
+       "tekst": "1) koja potiče sa gazdinstva koje je registrovano u Centralnoj bazi, ukoliko je ta registracija u skladu sa propisom kojim se uređuje obeležavanje i registracija životinja;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-3/st-1/t-2",
+       "tekst": "2) koja potiče sa gazdinstva na kojem ne postoji ograničenje ili zabrana prometa te vrste životinja ili životinje za koje se uverenje traži;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-3/st-1/t-3",
+       "tekst": "3) koja potiče sa gazdinstva na kojem je izvršen aktivni nadzor gazdinstva, u skladu sa Programom mera;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-3/st-1/t-4",
+       "tekst": "4) koja je obeležena i registrovana u Centralnoj bazi, u skladu sa propisom kojim se uređuje obeležavanje i registracija životinja;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-3/st-1/t-5",
+       "tekst": "5) koja poseduje pasoš ili drugi identifikacioni dokument, izdat u skladu sa propisom kojim se uređuje obeležavanje i registracija životinja;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-3/st-1/t-6",
+       "tekst": "6) nad kojom su sprovedene sve mere propisane Programom mera;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-3/st-1/t-7",
+       "tekst": "7) koja poseduje uverenje o zdravstvenom stanju životinja;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-3/st-1/t-8",
+       "tekst": "8) za koju je vlasnik gazdinstva prijavio kretanje nadležnom veterinaru, radi praćenja kretanja životinja;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-3/st-1/t-9",
+       "tekst": "9) za koju je vlasnik gazdinstva popunio potvrdu za praćenje kretanja."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. NAČIN PREGLEDA POŠILJKE ŽIVOTINJA PRE UTOVARA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pošiljke životinja koje se otpremaju van teritorije epizootiološke jedinice, podležu veterinarsko-sanitarnom pregledu pre utovara, osim:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-4/st-1/t-1",
+       "tekst": "1) registrovanih kopitara u sportske ili rekreativne svrhe, ili ako su namenjeni učestvovanju na kulturnim ili sličnim događajima, ili ako se kreću isključivo zbog privremene ispaše ili rada;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-4/st-1/t-2",
+       "tekst": "2) pčelinjih zajednica radi ispaše ili prodaje;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-4/st-1/t-3",
+       "tekst": "3) jednodnevne živine iz odobrenih objekata za inkubiranje jaja i jednodnevne pernate divljači;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-4/st-1/t-4",
+       "tekst": "4) žive ribe i riblje mlađi radi daljeg uzgoja i poribljavanja;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-4/st-1/t-5",
+       "tekst": "5) živine i kunića koji se sa gazdinstva upućuju direktno na klanje u klanicu;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-4/st-1/t-6",
+       "tekst": "6) puževa;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-4/st-1/t-7",
+       "tekst": "7) pasa i mačaka, osim ako posebnim propisom nije drugačije propisano."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. NAČIN PREGLEDA POŠILJKE ŽIVOTINJA PRE UTOVARA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtev za veterinarsko-sanitarni pregled pošiljke životinja pre utovara podnosi se ovlašćenoj veterinarskoj organizaciji, u pisanoj formi dan ranije od dana stavljanja u promet životinje.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-5/st-1"
+    },
+    {
+     "tekst": "Zahtev sadrži podatke o vremenu i mestu utovara, vrsti, kategoriji i broju životinja koje se utovaruju.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-5/st-2"
+    },
+    {
+     "tekst": "Veterinarsko-sanitarni pregled pošiljke životinja vrši se na mestu utovara i obuhvata pregled životinja pre utovara i pregled prevoznog sredstva u koje se životinje utovaraju.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-5/st-3"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. NAČIN PREGLEDA POŠILJKE ŽIVOTINJA PRE UTOVARA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Veterinarsko-sanitarni pregled životinja pre utovara, obuhvata:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-6/st-1/t-1",
+       "tekst": "1) pregled dokumentacije;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-6/st-1/t-2",
+       "tekst": "2) identifikaciju životinja;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-6/st-1/t-3",
+       "tekst": "3) fizički pregled."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-6/st-1"
+    },
+    {
+     "tekst": "Pregled dokumentacije obuhvata: proveru validnosti uverenja i identifikacionih dokumenata životinja.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-6/st-2"
+    },
+    {
+     "tekst": "Identifikacija životinja obuhvata: proveru identifikacionih brojeva životinja (ušna markica, mikročip, pločica za obeležavanje pčelinjih društava) sa pregledanom dokumentacijom.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-6/st-3"
+    },
+    {
+     "tekst": "Fizički pregled životinja obuhvata: pregled životinja (krda, stada, jata) adspekcijom, u cilju otkrivanja vidljivih kliničkih znakova zaraznih bolesti životinja, i potvrđivanja uslova dobrobiti životinja prilikom transporta u skladu sa posebnim propisom.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-6/st-4"
+    },
+    {
+     "tekst": "U slučaju da se fizičkim pregledom posumnja na postojanje zarazne bolesti, vrši se klinički pregled sumnjivih životinja.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-6/st-5"
+    },
+    {
+     "tekst": "Utovar životinja kod kojih sa sigurnošću nije moguće isključiti sumnju na postojanje zaraznih bolesti, nije dozvoljen.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-6/st-6"
+    },
+    {
+     "tekst": "U slučaju da se fizičkim pregledom utvrdi da životinja nije sposobna za transport u skladu sa propisom kojim se uređuje dobrobit životinja, neće se dozvoliti utovar te životinje.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-6/st-7"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. NAČIN PREGLEDA POŠILJKE ŽIVOTINJA PRE UTOVARA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pregled prevoznog sredstva u koje se životinje utovaraju obuhvata:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-7/st-1/t-1",
+       "tekst": "1) proveru uslova prevoznog sredstva u smislu dobrobiti životinja prilikom transporta, u skladu sa propisom kojim se uređuje dobrobit životinja;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-7/st-1/t-2",
+       "tekst": "2) proveru dezinfekcije vozila, u skladu sa propisom kojim se uređuje način dezinfekcije prevoznih sredstava;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-7/st-1/t-3",
+       "tekst": "3) proveru upisa prevoznika i prevoznog sredstva u Registru prevoznika, u skladu sa propisom kojim se uređuje dobrobit životinja u prometu;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-7/st-1/t-4",
+       "tekst": "4) proveru potvrde o obučenosti za dobrobit životinja prilikom prevoza, za vozače i pratioce životinja, u skladu sa propisom kojim se uređuje dobrobit životinja u prometu."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. NAČIN PREGLEDA POŠILJKE ŽIVOTINJA PRE UTOVARA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nakon izvršenog veterinarsko-sanitarnog pregleda životinja pre utovara, ako su ispunjeni uslovi iz člana 7. ovog pravilnika, izdaje se Potvrda o zdravstvenom stanju pošiljke životinja (u daljem tekstu: Potvrda) na Obrascu 1 – Potvrda o zdravstvenom stanju pošiljke životinja, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-8/st-1"
+    },
+    {
+     "tekst": "Potvrdu potpisuje veterinarski inspektor, odnosno ovlašćeni veterinar, i overava je pečatom veterinarske inspekcije, odnosno ovlašćene veterinarske organizacije.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-8/st-2"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. NAČIN PREGLEDA POŠILJKE ŽIVOTINJA PRE UTOVARA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovlašćena veterinarska organizacija zadužuje obrasce potvrda od veterinarske inspekcije, na osnovu pisanog zahteva, o čemu vodi podatke u Informacionom sistemu.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-9/st-1"
+    },
+    {
+     "tekst": "Ovlašćene veterinarske organizacije vode podatke o zaduženim blokovima potvrda.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-9/st-2"
+    },
+    {
+     "tekst": "Obrasci potvrda su povezani u blokove od po 50 originala, sa odštampanom oznakom serije i sedmocifrenim serijskim brojevima, sa jednom kopijom koja ostaje u bloku.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-9/st-3"
+    },
+    {
+     "tekst": "Zaduženi blokovi potvrda imaju numerisane stranice overene od strane odgovornog lica ovlašćene veterinarske organizacije i sadrže datum zaduženja, broj zaduženih blokova sa serijskim brojevima (od–do) i ime i prezime ovlašćenog veterinara koji je blokove zadužio.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-9/st-4"
+    },
+    {
+     "tekst": "Blokovi potvrda, pre zaduženja ovlašćenih veterinara, čuvaju se pod ključem.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-9/st-5"
+    },
+    {
+     "tekst": "Ovlašćene veterinarske organizacije čuvaju kopije u blokovima potvrda 3 godine od datuma poslednje izdate potvrde u bloku.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-9/st-6"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. OBRAZAC UVERENJA O ZDRAVSTVENOM STANJU ŽIVOTINJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uverenje o zdravstvenom stanju životinja jeste javna isprava o činjenicama o kojima Ministarstvo vodi službenu evidenciju, izdato iz Informacionog sistema, koje se sastoji od podataka iz Centralne baze i svojeručno potpisane izjave vlasnika životinje date pod materijalnom i krivičnom odgovornošću, da:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-10/st-1/t-1",
+       "tekst": "1) životinje namenjene klanju nisu lečene, odnosno hranjene mediciniranom hranom, ili ako su lečene ili hranjene mediciniranom hranom da je istekla propisana karenca za odobrene veterinarsko medicinske proizvode ili lekove koji se koriste u humanoj medicini, a čija je upotreba dozvoljena na životinjama;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-10/st-1/t-2",
+       "tekst": "2) životinje nisu lečene zabranjenim veterinarsko medicinskim proizvodima uključujući zabranjene hormonske preparate;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-10/st-1/t-3",
+       "tekst": "3) životinje nisu hranjene hranom za životinje koja sadrži nedozvoljene supstance;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-10/st-1/t-4",
+       "tekst": "4) da je sa životinjama postupano u skladu sa posebnim propisima o zdravstvenoj zaštiti i dobrobiti životinja;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-10/st-1/t-5",
+       "tekst": "5) da sve životinje na gazdinstvu ne pokazuju vidljive promene zdravstvenog stanja."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-10/st-1"
+    },
+    {
+     "tekst": "Uverenje o zdravstvenom stanju životinja se izdaje za kopitare, papkare, pernatu živinu, kuniće, ribe iz uzgajališta, pčele, divljač, pse i mačke, na Obrascu 2 – Uverenje o zdravstvenom stanju životinja, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-10/st-2"
+    },
+    {
+     "tekst": "Uverenje o zdravstvenom stanju životinja izdaje nadležni veterinar, u skladu sa zakonom kojim se uređuje veterinarstvo, na zahtev vlasnika odnosno držaoca životinje, svakog radnog dana u redovno radno vreme.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-10/st-3"
+    },
+    {
+     "tekst": "Nadležni veterinar svojeručno potpisuje izdato uverenje o zdravstvenom stanju životinja i overava ga pečatom nadležne veterinarske organizacije.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-10/st-4"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana, izdaje se uverenje na osnovu podataka iz evidencije koju poseduje vlasnik, odnosno nadležna veterinarska organizacija, koje se ne može produžiti, za životinje koje se nalaze na gazdinstvima u geografski udaljenim područjima, i to na gazdinstvima koja su udaljena više od 20 km od nadležne veterinarske organizacije odnosno njenog organizacionog dela (ambulante), kao i u slučaju tehničkih problema u pristupu Informacionom sistemu, odnosno Centralnoj bazi.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-10/st-5"
+    },
+    {
+     "tekst": "Za tačnost podataka dobijenih od vlasnika, upisanih u uverenje iz stava 5. ovog člana, odgovara vlasnik odnosno držalac životinje.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-10/st-6"
+    },
+    {
+     "tekst": "Izdavanje uverenja iz stava 5. ovog člana nadležni veterinar evidentira u Informacionom sistemu najkasnije u roku od 24 sata od dana izdavanja, a pre izdavanja Potvrde, nakon čega se izdaje uverenje o zdravstvenom stanju životinja, kojom prilikom se uverenje iz stava 5. ovog člana poništava, zadržava i čuva zajedno sa kopijom tri godine od dana poništavanja u veterinarskoj organizaciji koja je izdala uverenje.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-10/st-7"
+    },
+    {
+     "tekst": "Uverenje o zdravstvenom stanju životinja izdato na osnovu uverenja iz stava 5. ovog člana, nosi serijski broj uverenja iz stava 5. ovog člana, kao broj prethodnog uverenja o zdravstvenom stanju životinja.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-10/st-8"
+    },
+    {
+     "tekst": "Obrasci uverenja iz stava 5. ovog člana su povezani u blokove od po 50 originala, sa odštampanom oznakom serije i sedmocifrenim serijskim brojevima, sa jednom kopijom koja ostaje u bloku, koje Veterinarska komora Srbije isporučuje nadležnim veterinarskim organizacijama na osnovu pisanog zahteva nadležne veterinarske organizacije, o čemu se vodi evidencija u Informacionom sistemu i nadležnoj veterinarskoj organizaciji.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-10/st-9"
+    },
+    {
+     "tekst": "Evidencija o primljenim i izdatim blokovima iz stava 5. ovog člana pre zaduženja, čuva se pod ključem, ima numerisane stranice overene od strane odgovornog lica nadležne veterinarske organizacije i sadrži datum zaduženja, broj zaduženih blokova sa serijskim brojevima (od–do) i ime i prezime nadležnog veterinara koji je blokove zadužio.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-10/st-10"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. OBRAZAC UVERENJA O ZDRAVSTVENOM STANJU ŽIVOTINJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uverenje o zdravstvenom stanju životinja se izdaje za svaku životinju zasebno (u daljem tekstu: pojedinačno uverenje o zdravstvenom stanju životinja) ili za više životinja ako su iste vrste i kategorije, i istog vlasnika odnosno držaoca životinje (u daljem tekstu: grupno uverenje o zdravstvenom stanju životinja).",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-11/st-1"
+    },
+    {
+     "tekst": "Pojedinačna uverenja o zdravstvenom stanju životinja izdaju se za goveda, kopitare, pse i mačke, odnosno za životinjske vrste za koje Ministarstvo izdaje pasoš ili drugi identifikacioni dokument, u skladu sa propisom kojim se uređuje obeležavanje i registracija životinja.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-11/st-2"
+    },
+    {
+     "tekst": "Grupno uverenje o zdravstvenom stanju životinja izdaje se za sve ostale vrste životinja, ukoliko se uverenje odnosi na veći broj životinja.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-11/st-3"
+    },
+    {
+     "tekst": "Grupno uverenje o zdravstvenom stanju životinja koje se odnosi na veći broj obeleženih i registrovanih životinja, odnosno pčelinjih društava, sadrži specifikaciju životinja iz Priloga – Specifikacija životinja, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo, na kojoj se nalaze svi identifikacioni brojevi životinja, odnosno pčelinjih društava, na koje se uverenje odnosi.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-11/st-4"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. OBRAZAC UVERENJA O ZDRAVSTVENOM STANJU ŽIVOTINJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izdavanjem uverenja o zdravstvenom stanju životinja potvrđuje se da:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-12/st-1/t-1",
+       "tekst": "1) su na životinjama sprovedene sve preventivne i dijagnostičke mere u skladu sa Programom mera;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-12/st-1/t-2",
+       "tekst": "2) je izvršen aktivni nadzor gazdinstva prema Programu mera;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-12/st-1/t-3",
+       "tekst": "3) u mestu porekla ili boravka životinja nije utvrđeno postojanje zaraznih bolesti koje se mogu preneti tom životinjskom vrstom;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-12/st-1/t-4",
+       "tekst": "4) ne postoje ograničenja ili zabrana prometa za to gazdinstvo, životinjsku vrstu ili životinju."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-12/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. OBRAZAC UVERENJA O ZDRAVSTVENOM STANJU ŽIVOTINJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uverenje o zdravstvenom stanju životinja važi 10 dana od dana izdavanja, a za pčelinje zajednice 3 meseca od dana izdavanja.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-13/st-1"
+    },
+    {
+     "tekst": "Važenje uverenja o zdravstvenom stanju životinja može da se produži najduže jednu godinu od dana izdavanja.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-13/st-2"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. OBRAZAC UVERENJA O ZDRAVSTVENOM STANJU ŽIVOTINJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U toku godine u kojoj je uverenje izdato, izdaje se novo uverenje o zdravstvenom stanju životinja ako se na osnovu grupnog uverenja o zdravstvenom stanju životinja izdaju grupna uverenja o zdravstvenom stanju životinja za manji broj životinja ili pojedinačna uverenja o zdravstvenom stanju životinja, i ako je došlo do promene kategorije životinje na koju se uverenje odnosi.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-14/st-1"
+    },
+    {
+     "tekst": "Grupna uverenja o zdravstvenom stanju životinja za manji broj životinja i pojedinačna uverenja o zdravstvenom stanju životinja izdata na osnovu grupnog uverenja, nose podatak o serijskom broju prethodno izdatog grupnog uverenja.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-14/st-2"
+    },
+    {
+     "tekst": "Pri izdavanju uverenja o zdravstvenom stanju životinja na osnovu prethodno izdatog grupnog uverenja o zdravstvenom stanju životinja, prethodno izdato grupno uverenje o zdravstvenom stanju životinja prestaje da važi.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-14/st-3"
+    },
+    {
+     "tekst": "Za preostale životinje sa prethodno izdatog grupnog uverenja o zdravstvenom stanju životinja izdaje se novo uverenje.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-14/st-4"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. OBRAZAC UVERENJA O ZDRAVSTVENOM STANJU ŽIVOTINJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju kada je uverenje o zdravstvenom stanju životinja izgubljeno, oštećeno, nečitko ili na bilo koji drugi način neupotrebljivo, izdaje se duplikat uverenja o zdravstvenom stanju životinja sa istim podacima i istim serijskim brojem.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-15/st-1"
+    },
+    {
+     "tekst": "Izdati duplikat uverenja o zdravstvenom stanju životinja u gornjem desnom uglu, ispod serijskog broja uverenja, nosi oznaku „DUPLIKATˮ, a na poleđini uverenja o zdravstvenom stanju životinja se nalaze svi podaci o promenama izvršenim od dana izdavanja uverenja o zdravstvenom stanju životinja, koje su evidentirane u Informacionom sistemu.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-15/st-2"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. OBRAZAC UVERENJA O ZDRAVSTVENOM STANJU ŽIVOTINJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novi vlasnik, odnosno držalac životinja, odmah vrši prenos uverenja o zdravstvenom stanju životinja na svoje ime u nadležnoj veterinarskoj organizaciji.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-16/st-1"
+    },
+    {
+     "tekst": "Prenos uverenja o zdravstvenom stanju životinja nadležni veterinar odmah unosi u Informacioni sistem.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-16/st-2"
+    },
+    {
+     "tekst": "Prenos uverenja iz člana 10. stav 5. ovog pravilnika na novog vlasnika, odnosno držaoca životinje, vrši se upisivanjem identifikacionog broja gazdinstva, imena i prezimena i broja lične karte novog vlasnika, odnosno držaoca životinje, na poleđini uverenja iz člana 10. stav 5. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-16/st-3"
+    },
+    {
+     "tekst": "Prenos uverenja o zdravstvenom stanju životinja potpisuje i overava nadležni veterinar.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-16/st-4"
+    },
+    {
+     "tekst": "O prenosu uverenja iz člana 10. stav 5. ovog pravilnika na novog vlasnika, odnosno držaoca životinje, nadležna veterinarska stanica vodi pisanu evidenciju koja sadrži serijske brojeve uverenja iz člana 10. stav 5. ovog pravilnika i podatke o gazdinstvu, imenu i prezimenu i broju lične karte novog vlasnika, odnosno držaoca životinje.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-16/st-5"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. OBRAZAC UVERENJA O ZDRAVSTVENOM STANJU ŽIVOTINJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nakon izvršenog klanja u odobrenim objektima za klanje životinja, veterinarski inspektor, odnosno ovlašćeni veterinar koji obavlja službenu kontrolu životinja pre i posle klanja, poništava uverenje o zdravstvenom stanju životinja za zaklane životinje dijagonalnom kosom crtom i tekstom „PONIŠTENOˮ sa visinom slova od najmanje 3 cm, ili odgovarajućim štambiljem.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-17/st-1"
+    },
+    {
+     "tekst": "Na poništenom uverenju o zdravstvenom stanju životinja se u gornjem desnom uglu upisuje datum i redni broj pod kojim je životinja uvedena u evidenciju o pregledu životinja za klanje nakon prispeća u depo klanice.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-17/st-2"
+    },
+    {
+     "tekst": "Poništavanje uverenja o zdravstvenom stanju životinja za zaklane životinje se unosi u Informacioni sistem bez odlaganja.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-17/st-3"
+    },
+    {
+     "tekst": "Poništeno uverenje o zdravstvenom stanju životinja se u odobrenim objektima za klanje životinja čuva pod nadzorom veterinarske inspekcije tri godine od datuma poništavanja.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-17/st-4"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. VOĐENJE EVIDENCIJE O IZDATIM UVERENJIMA I POTVRDAMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Evidencija o izdatim uverenjima o zdravstvenom stanju životinja i uverenjima iz člana 10. stav 5. ovog pravilnika, i naplaćenim naknadama za izdavanje uverenja, uverenja iz člana 10. stav 5. ovog pravilnika, duplikata uverenja i produženje važenja uverenja, vodi se u Informacionom sistemu i sadrži sve podatke koji se nalaze na izdatim uverenjima o zdravstvenom stanju životinja odnosno uverenjima iz člana 10. stav 5. ovog pravilnika, odnosno podatke o izdavanju duplikata uverenja o zdravstvenom stanju životinja i produženju važenja uverenja o zdravstvenom stanju životinja.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-18/st-1"
+    },
+    {
+     "tekst": "Nadležna veterinarska organizacija sačinjava izveštaj iz Informacionog sistema koji sadrži ukupan broj izdatih uverenja o zdravstvenom stanju životinja i uverenja iz člana 10. stav 5. ovog pravilnika, po vrstama i kategorijama životinja, broj izdatih duplikata uverenja o zdravstvenom stanju životinja i broj uverenja o zdravstvenom stanju životinja kojima je produženo važenje, sa ukupnim iznosom naplaćenih naknada za izdavanje uverenja o zdravstvenom stanju životinja i uverenja iz člana 10. stav 5. ovog pravilnika, duplikata uverenja o zdravstvenom stanju životinja i produženje važenja uverenja o zdravstvenom stanju životinja.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-18/st-2"
+    },
+    {
+     "tekst": "Izveštaj potpisuje i overava ovlašćeno lice nadležne veterinarske organizacije.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-18/st-3"
+    },
+    {
+     "tekst": "Izveštaj o izdatim uverenjima o zdravstvenom stanju životinja i uverenjima o zdravstvenom stanju životinja iz člana 10. stav 5. ovog pravilnika, nadležna veterinarska organizacija dostavlja Ministarstvu do petog u mesecu za prethodni mesec.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-18/st-4"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. VOĐENJE EVIDENCIJE O IZDATIM UVERENJIMA I POTVRDAMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Evidencija o izdatim potvrdama vodi se u Informacionom sistemu, i sadrži sve podatke koji se nalaze na izdatim potvrdama.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-19/st-1"
+    },
+    {
+     "tekst": "Ovlašćena veterinarska organizacija sačinjava izveštaj iz informacionog sistema koji sadrži ukupan broj izdatih potvrda, ukupan iznos naplaćene naknade za podnete zahteve i ukupan iznos naplaćenih naknada za izvršene veterinarsko sanitarne preglede pošiljki životinja.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-19/st-2"
+    },
+    {
+     "tekst": "Izveštaj potpisuje i overava ovlašćeno lice ovlašćene veterinarske organizacije.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-19/st-3"
+    },
+    {
+     "tekst": "Izveštaj o izdatim potvrdama ovlašćena veterinarska organizacija dostavlja Ministarstvu do petog u mesecu za prethodni mesec.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-19/st-4"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaju da važe:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-20/st-1/t-1",
+       "tekst": "1) Pravilnik o postupku i načinu naplate naknade za izdavanje i produženje važenja uverenja o zdravstvenom stanju životinja („Službeni glasnik SRSˮ, broj 26/84);"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-20/st-1/t-2",
+       "tekst": "2) Pravilnik o obrascu uverenja o zdravstvenom stanju životinja („Službeni list SFRJˮ, broj 39/88);"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-20/st-1/t-3",
+       "tekst": "3) Pravilnik o načinu vođenja evidencije o izdatim i produženim uverenjima o zdravstvenom stanju životinja, o njihovom prenosu, kao i obrascu za vođenje ove evidencije („Službeni glasnik RSˮ, broj 44/94);"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-20/st-1/t-4",
+       "tekst": "4) odredbe člana 51. i čl. 55. do 59. Pravilnika o načinu utovara, pretovara i istovara pošiljaka životinja, proizvoda, sirovina i otpadaka životinjskog porekla, uslovima koje mora ispunjavati prevozno sredstvo, higijensko-tehničkim uslovima koje mora ispunjavati pošiljka i obrascu uverenja o zdravstvenom stanju pošiljke („Službeni list SFRJˮ, broj 69/90 i „Službeni glasnik RSˮ, br. 31/11, 73/10 i 48/11), u delu koji se odnose na pošiljke životinja."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-20/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. maja 2024. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-21/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-stavljanje-zivotinja-u-promet-nacinu-pregleda-posiljke-zivotinja-p/cl-21"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "21",
+   "tekst": [
+    "Broj 000506531 2023 14840 007 001 000 001",
+    "U Beogradu, 6. marta 2024. godine",
+    "Ministar,",
+    "Jelena Tanasković, s.r.",
+    "Prilozi",
+    "Obrazac 1 - Potvrda o zdravstvenom stanju pošiljke životinje",
+    "Obrazac 2 - Uverenje o zdravstvenom stalju životinje",
+    "Prilog - Specifikacija životinja"
+   ]
+  }
+ ]
+}

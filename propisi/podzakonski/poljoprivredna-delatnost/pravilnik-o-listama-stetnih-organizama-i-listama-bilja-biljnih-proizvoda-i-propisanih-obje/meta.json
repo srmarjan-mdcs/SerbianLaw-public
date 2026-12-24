@@ -1,0 +1,81 @@
+{
+  "id": "pravilnik-o-listama-stetnih-organizama-i-listama-bilja-biljnih-proizvoda-i-propisanih-obje",
+  "naziv": "Pravilnik o listama štetnih organizama i listama bilja, biljnih proizvoda i propisanih objekata",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravlju-bilja",
+      "clanovi": [
+        "34",
+        "35"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-02-19"
+    },
+    {
+      "broj": "22/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-03-23"
+    },
+    {
+      "broj": "57/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-06-29"
+    },
+    {
+      "broj": "119/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-11-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "119/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1258724d-5cb8-4c46-9e81-077c68bf33f2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1258724d-5cb8-4c46-9e81-077c68bf33f2?lawActId=440893",
+    "pis_guid": "1258724d-5cb8-4c46-9e81-077c68bf33f2",
+    "pis_id": 440893,
+    "verzija_guid": "a99b8c7f-1b35-42c7-9ef1-b81b31f88211",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/7/1",
+    "glasnici_u_pis": [
+      "7/2010",
+      "22/2012",
+      "57/2015",
+      "119/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b56e6f22bf7e45baecf284e9c1d7217dc9b5fa1b77e9c84f34f6c82369b4fd5f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

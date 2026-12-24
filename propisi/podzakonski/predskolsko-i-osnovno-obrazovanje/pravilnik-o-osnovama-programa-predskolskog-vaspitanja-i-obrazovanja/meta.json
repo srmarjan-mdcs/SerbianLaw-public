@@ -1,0 +1,72 @@
+{
+  "id": "pravilnik-o-osnovama-programa-predskolskog-vaspitanja-i-obrazovanja",
+  "naziv": "Pravilnik o osnovama programa predškolskog vaspitanja i obrazovanja",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja",
+      "clanovi": [
+        "67"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "PROPISI IZ OBLASTI PROSVETE",
+    "II PREDŠKOLSKO I OSNOVNO OBRAZOVANjE I VASPITANjE",
+    "1. Predškolsko vaspitanje i obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "16/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f258cbf3-0529-43a0-82f7-16188e633f5a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f258cbf3-0529-43a0-82f7-16188e633f5a?lawActId=426663",
+    "pis_guid": "f258cbf3-0529-43a0-82f7-16188e633f5a",
+    "pis_id": 426663,
+    "verzija_guid": "AA8E55DF-4BA8-4A02-8B33-3AE28445D848",
+    "eli": "/eli/rep/pg/ministarstva/pravilnik/2018/16/1",
+    "glasnici_u_pis": [
+      "16/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a3c6d2f120371e8dd2aece484f514f4850aea96f3808d2642795cb1a1688a730",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[16/2018].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

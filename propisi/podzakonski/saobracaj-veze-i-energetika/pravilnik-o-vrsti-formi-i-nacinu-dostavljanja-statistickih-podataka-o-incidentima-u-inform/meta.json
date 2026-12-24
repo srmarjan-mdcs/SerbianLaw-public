@@ -1,0 +1,100 @@
+{
+  "id": "pravilnik-o-vrsti-formi-i-nacinu-dostavljanja-statistickih-podataka-o-incidentima-u-inform",
+  "naziv": "Pravilnik o vrsti, formi i načinu dostavljanja statističkih podataka o incidentima u informaciono-komunikacionim sistemima od posebnog značaja",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Regulatorne agencije za elektronske komunikacije i poštanske usluge, kao nadležne za poslove Nacionalnog centra za prevenciju bezbednosnih rizika u informaciono-komunikacionim sistemima",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-elektronskim-komunikacijama-2010",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-elektronskim-komunikacijama",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-informacionoj-bezbednosti",
+      "clanovi": [
+        "11b",
+        "14"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Statut Regulatorne agencije za elektronske komunikacije i poštanske usluge",
+      "pis_id": 419455,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o informacionoj bezbednosti",
+      "pis_id": 439116,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "76/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-05-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "76/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1b9f86c9-ddd3-4c27-b9ca-90f19f335c4c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1b9f86c9-ddd3-4c27-b9ca-90f19f335c4c?lawActId=430442",
+    "pis_guid": "1b9f86c9-ddd3-4c27-b9ca-90f19f335c4c",
+    "pis_id": 430442,
+    "verzija_guid": "BC4D6288-9A8F-498F-ACE7-F3609BD9EEAC",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2020/76/1",
+    "glasnici_u_pis": [
+      "76/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dda05c78f4c1e46823b0e3be8c402aabd66bf800fc9ad40f6a6daae96f496f11",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-prostoru-prostorijama-tehnickoj-opremi-i-nacinu-vrsenja-kontradiverzionog-preg",
+  "naziv": "Pravilnik o prostoru, prostorijama, tehničkoj opremi i načinu vršenja kontradiverzionog pregleda na aerodromu",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "91"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2000",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2000-03-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2000",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3b7fc4d4-4fe5-4077-84ce-4e3a8185f8ea",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3b7fc4d4-4fe5-4077-84ce-4e3a8185f8ea?lawActId=413711",
+    "pis_guid": "3b7fc4d4-4fe5-4077-84ce-4e3a8185f8ea",
+    "pis_id": 413711,
+    "verzija_guid": "C8FFE760-48DE-4350-9A7F-7732024A2987",
+    "eli": "/eli/rep/slsrj/ministarstva/pravilnik/2000/13/2",
+    "glasnici_u_pis": [
+      "13/2000"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8cacfaa7edef2b697d49b9e69e4930e58c5ca8b00828f6bb6c58dbf40cc674b3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-ciljevima-i-smernicama-za-rad-inspektora-priznatih-organizacija-u-nadzoru-nad",
+  "naziv": "Pravilnik o ciljevima i smernicama za rad inspektora priznatih organizacija u nadzoru nad radnim i životnim uslovima pomoraca",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-pomorskoj-plovidbi",
+      "clanovi": [
+        "178a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "35/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-05-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/66ccd25f-2831-4901-90d7-46d927ba1bcf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/66ccd25f-2831-4901-90d7-46d927ba1bcf?lawActId=428391",
+    "pis_guid": "66ccd25f-2831-4901-90d7-46d927ba1bcf",
+    "pis_id": 428391,
+    "verzija_guid": "C23690A0-7797-490B-A931-C031466FCF4A",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/35/8",
+    "glasnici_u_pis": [
+      "35/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9fb3bc320df74d9abfa9222235c55eb806d5304895cc3c1c287616b947eed30f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

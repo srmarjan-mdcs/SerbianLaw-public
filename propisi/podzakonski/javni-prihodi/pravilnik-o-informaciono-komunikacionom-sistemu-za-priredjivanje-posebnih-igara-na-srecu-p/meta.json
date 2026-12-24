@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-p",
+  "naziv": "Pravilnik o informaciono-komunikacionom sistemu za priređivanje posebnih igara na sreću preko sredstava elektronske komunikacije",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-igrama-na-srecu",
+      "clanovi": [
+        "95"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "7. Igre na sreću"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "152/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-18"
+    },
+    {
+      "broj": "58/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-07-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "58/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7d454fab-7094-462d-a7fc-7a445d8df5f9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7d454fab-7094-462d-a7fc-7a445d8df5f9?lawActId=438798",
+    "pis_guid": "7d454fab-7094-462d-a7fc-7a445d8df5f9",
+    "pis_id": 438798,
+    "verzija_guid": "b61e5df1-b8a1-4a44-86c3-4eddd29e497c",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2020/152/15",
+    "glasnici_u_pis": [
+      "152/2020",
+      "58/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "77b823ea965fff1ae3fa6b9ccb07428da45bb39c885488d9e443e04879f17183",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

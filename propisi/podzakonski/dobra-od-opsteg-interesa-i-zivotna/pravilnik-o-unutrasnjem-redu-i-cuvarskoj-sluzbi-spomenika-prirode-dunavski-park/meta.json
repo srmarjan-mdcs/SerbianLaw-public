@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-unutrasnjem-redu-i-cuvarskoj-sluzbi-spomenika-prirode-dunavski-park",
+  "naziv": "Pravilnik o unutrašnjem redu i čuvarskoj službi Spomenika prirode „Dunavski park”",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Javnog komunalnog preduzeća „Gradsko zelenilo”, Novi Sad",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "56"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "73/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-07-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "73/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/353cde74-d296-4b06-949d-60b46eab68d3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/353cde74-d296-4b06-949d-60b46eab68d3?lawActId=425181",
+    "pis_guid": "353cde74-d296-4b06-949d-60b46eab68d3",
+    "pis_id": 425181,
+    "verzija_guid": "E5CA0F54-B69D-4939-944B-0D1E3051433B",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2014/73/1",
+    "glasnici_u_pis": [
+      "73/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "23f61c08bb1e3d0a5aea9f5eb8cfd3aa42e2c6d9155ecf91620d6744bfae46f2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,460 @@
+{
+ "akt": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja",
+ "verzija": "20/2013",
+ "uvod": [
+  "Na osnovu člana 19. stav 5. Zakona o meteorološkoj i hidrološkoj delatnosti („Službeni glasnik RS”, broj 88/10),",
+  "Direktor Republičkog hidrometeorološkog zavoda donosi",
+  "PRAVILNIK",
+  "o načinu primene metoda hidroloških merenja i osmatranja",
+  "\"Službeni glasnik RS\", broj 20 od 1. marta 2013."
+ ],
+ "sluzbeni_glasnik": [
+  "20/2013"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuje se način primene metoda hidroloških merenja i osmatranja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-1/st-1"
+    },
+    {
+     "tekst": "Metode hidroloških merenja i osmatranja, u smislu ovog pravilnika, jesu: standardne metode hidroloških osmatranja i merenja vodostaja površinskih voda, protoka vode i suspendovanog nanosa površinskih voda, temperature površinskih i podzemnih voda, kao i nivoa, izdašnosti i uzorkovanja podzemnih voda prema važećim domaćim i međunarodnim metodama i standardima.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-1/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Značenje izraza",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-2/st-1/t-1",
+       "tekst": "1) akustički Dopler uređaj jeste ultrazvučni uređaj koji koristi Doplerov efekat za određivanje brzine i protoka vode;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-2/st-1/t-2",
+       "tekst": "2) brzina u tački jeste pomeranje fluidnog delića u jedinici vremena u određenom pravcu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-2/st-1/t-3",
+       "tekst": "3) brzina toka jeste količnik rastojanja koji pređe zapremina vode u određenom pravcu i vremena koje je potrebno da se to rastojanje pređe;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-2/st-1/t-4",
+       "tekst": "4) vodostaj jeste razlika nivoa vode u vodotoku, jezeru ili akumulaciji i kote referentne ravni;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-2/st-1/t-5",
+       "tekst": "5) elektromagnetno krilo jeste hidrometrijsko krilo koje stvara magnetno polje upravno na pravac toka, omogućavajući da se brzina odredi iz indukovane elekromotorne sile izazvane kretanjem provodljive tečnosti kroz magnetno polje;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-2/st-1/t-6",
+       "tekst": "6) žičara za merenja u otvorenim tokovima jeste sistem užadi i nosača opreme, a često i vitla, koji se koristi za postavljanje instrumenta za merenje ili uzorkovanje u bilo kojoj tački poprečnog preseka;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-2/st-1/t-7",
+       "tekst": "7) indirektna metoda merenja suspendovanog nanosa jeste metoda po kojoj se vremenski osrednjena koncentracija nanosa i vremenski osrednjena brzina u tački mere praktično istovremeno, korišćenjem različitih uređaja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-2/st-1/t-8",
+       "tekst": "8) izdašnost bunara, bušotine ili izvora jeste zapremina vode protekle u jedinici vremena iz bunara, bušotine ili izvora;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-2/st-1/t-9",
+       "tekst": "9) merenje protoka vode jeste postupak određivanja protoka vode u vodotoku;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-2/st-1/t-10",
+       "tekst": "10) merni objekat jeste hidraulički objekat (npr. preliv, merni kanal ili ustava) postavljen u otvorenom koritu, na kojem se u većini slučajeva protok može izvesti iz merenog uzvodnog nivoa vode;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-2/st-1/t-11",
+       "tekst": "11) metode redukovanog broja tačaka jesu metode za određivanje srednje brzine na vertikali zasnovane na teorijskoj raspodeli brzine na vertikali, a to su: metoda jedne tačke, metoda dve tačke, metoda tri tačke, metoda pet tačaka i metoda šest tačaka;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-2/st-1/t-12",
+       "tekst": "12) neposredna merenja nivoa podzemnih voda su merenja nivoa podzemnih voda koja se vrše direktno pomoću ručnih mernih instrumenata, merne trake ili elektrokontaktnog merača nivoa;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-2/st-1/t-13",
+       "tekst": "13) nivo podzemne vode jeste površina vode ispod koje su sve pore i pukotine ispunjene vodom i na kojoj je hidrostatički pritisak jednak atmosferskom pritisku;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-2/st-1/t-14",
+       "tekst": "14) oprema za vešanje jeste užad i vitla ili krute sondirke na koje se može pričvrstiti hidometrijska oprema radi spuštanja u vodotok;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-2/st-1/t-15",
+       "tekst": "15) protok jeste zapremina tečnosti koja protiče kroz poprečni presek vodotoka u jedinici vremena;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-2/st-1/t-16",
+       "tekst": "16) poprečni presek vodotoka jeste presek upravan na glavni pravac toka, čiju granicu predstavljaju vodeno ogledalo i okvašeni obim korita;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-2/st-1/t-17",
+       "tekst": "17) suspendovani nanos jeste deo ukupnog rečnog nanosa koji se pod uticajem turbulencije toka održava u suspenziji i kreće se praktično istom brzinom kao i voda;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-2/st-1/t-18",
+       "tekst": "18) uređaj za beleženje vodostaja (rekorder vodostaja ili limnigraf) jeste uređaj koji automatski beleži vodostaj detektovan senzorom, neprekidno ili u pravilnim vremenskim intervalima;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-2/st-1/t-19",
+       "tekst": "19) hvatač za zahvatanje uzorka suspendovanog nanosa u tački jeste uređaj koji tokom određenog vremenskog perioda zahvata uzorak mešavine vode i nanosa u jednoj tački;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-2/st-1/t-20",
+       "tekst": "20) hidrometrijsko krilo sa obrtnim elementom jeste uređaj sa rotorom čija brzina obrtanja odgovara lokalnoj brzini tečnosti u koju je uređaj uronjen;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-2/st-1/t-21",
+       "tekst": "21) hidrometrijsko merenje jeste skup radnji koje su neophodne za merenje protoka vode na nekom vodotoku."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. NAČIN PRIMENE METODA HIDROLOŠKIH MERENJA I OSMATRANJA",
+   "odeljak": "1. Metode za merenje i beleženje vodostaja površinskih voda",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za očitavanje, kodiranje i beleženje vodostaja površinskih voda primenjuju se metode za direktno i indirektno očitavanje, kodiranje i beleženje vodostaja na način utvrđen standardom SRPS ISO 1100-1 i standardom SRPS ISO 4373.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-3/st-1"
+    },
+    {
+     "tekst": "Oprema koja se koristi za direktno i indirektno očitavanje i beleženje vodostaja, u skladu sa stavom 1. ovog člana, mora da zadovolji funkcionalne zahteve na način utvrđen standardom SRPS ISO 4373.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-3/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. NAČIN PRIMENE METODA HIDROLOŠKIH MERENJA I OSMATRANJA",
+   "odeljak": "2. Metode za određivanje protoka vode",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izbor metode za određivanje protoka vode u otvorenim tokovima vrši se na način utvrđen standardom SRPS ISO/TR 8363.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. NAČIN PRIMENE METODA HIDROLOŠKIH MERENJA I OSMATRANJA",
+   "odeljak": "2. Metode za određivanje protoka vode",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izbor metode pogodne za merenje protoka vode u otvorenim tokovima korišćenjem mernih objekata vrši se na način utvrđen standardom SRPS ISO 8368.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. NAČIN PRIMENE METODA HIDROLOŠKIH MERENJA I OSMATRANJA",
+   "odeljak": "2. Metode za određivanje protoka vode",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Metode za određivanje protoka vode merenjem brzina i površine poprečnog preseka vodenog toka u otvorenim tokovima bez ledenog pokrivača i metode za proračun protoka na osnovu tih merenja primenjuju se na način utvrđen standardom SRPS ISO 748.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-6/st-1"
+    },
+    {
+     "tekst": "Za merenje brzine vode u otvorenim tokovima u skladu sa stavom 1. ovog člana koriste se hidrometrijska krila sa obrtnim elementom i elektromagnetna krila.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-6/st-2"
+    },
+    {
+     "tekst": "Hidrometrijska krila sa obrtnim elementom treba da budu konstruisana, kalibrisana i održavana na način utvrđen standardima ISO 2537 i ISO 3455.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-6/st-3"
+    },
+    {
+     "tekst": "Elektromagnetna krila treba da budu konstruisana, kalibrisana i održavana na način utvrđen standardom ISO/TS 15768.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-6/st-4"
+    },
+    {
+     "tekst": "Oprema koja se koristi za direktno merenje dubina i oprema za vešanje instrumenata u skladu sa stavom 1. ovog člana mora da ispuni funkcionalne zahteve na način utvrđene standardom SRPS ISO 3454.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-6/st-5"
+    },
+    {
+     "tekst": "Žičare za merenja u otvorenim tokovima i oprema, ankeri, noseći stubovi i pomoćni mehanizmi, koje se koriste u skladu sa stavom 1. ovog člana, moraju da zadovolje zahteve na način utvrđen standardom SRPS ISO 4375.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-6/st-6"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. NAČIN PRIMENE METODA HIDROLOŠKIH MERENJA I OSMATRANJA",
+   "odeljak": "2. Metode za određivanje protoka vode",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pri određivanju protoka vode primenom metode iz člana 6. ovog pravilnika period merenja brzine u svakoj odabranoj tački treba da bude: za krila sa obrtnim elementom i za elektromagnetna krila 60 s.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. NAČIN PRIMENE METODA HIDROLOŠKIH MERENJA I OSMATRANJA",
+   "odeljak": "2. Metode za određivanje protoka vode",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pri određivanju protoka vode primenom metode iz člana 6. ovog pravilnika za određivanje srednje brzine na vertikali koriste se metode redukovanog broja tačaka.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-8/st-1"
+    },
+    {
+     "tekst": "Izbor metode iz stava 1. ovog člana vrši se u skladu sa širinom i dubinom vodotoka, stanjem dna u mernom preseku i na uzvodnoj deonici, brzinom promene vodostaja, zahtevanim stepenom tačnosti merenja i opremom koja se koristi.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-8/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. NAČIN PRIMENE METODA HIDROLOŠKIH MERENJA I OSMATRANJA",
+   "odeljak": "2. Metode za određivanje protoka vode",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za određivanje protoka vode na velikim rekama i za merenje protoka velikih voda, zbog dimenzija velikih reka i zbog rizika koji su povezani sa pojavom velikih voda, primenjuju se metode, uključujući indirektne metode merenja protoka vode, na način utvrđen standardom SRPS ISO 9825.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. NAČIN PRIMENE METODA HIDROLOŠKIH MERENJA I OSMATRANJA",
+   "odeljak": "2. Metode za određivanje protoka vode",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pri određivanju protoka vode na rekama koje meandriraju i na vodotocima sa nestabilnim koritima, na razuđenim rekama i za merenje protoka vode sa mosta, primenjuju se metode za obavljanje hidrometrijskih merenja na način utvrđen standardom SRPS ISO/TR 9210.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. NAČIN PRIMENE METODA HIDROLOŠKIH MERENJA I OSMATRANJA",
+   "odeljak": "2. Metode za određivanje protoka vode",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za merenje brzine vode i određivanje protoka vode primenom akustičkog Dopler uređaja primenjuju se metode na način utvrđen standardom ISO/TR 24578.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. NAČIN PRIMENE METODA HIDROLOŠKIH MERENJA I OSMATRANJA",
+   "odeljak": "3. Metode za merenje suspendovanog nanosa",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Metode za uzorkovanje i merenje suspendovanog nanosa primenjuju se na način utvrđen standardom ISO 4363.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-12/st-1"
+    },
+    {
+     "tekst": "Funkcionalni zahtevi i karakteristike hvatača suspendovanog nanosa koji se koriste pri primeni metoda iz stava 1. ovog člana utvrđeni su standardom SRPS ISO 3716.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-12/st-2"
+    },
+    {
+     "tekst": "Pri primeni metoda iz stava 1. ovog člana za uzorkovanje suspendovanog nanosa koriste se vremenski integracioni hvatači u tački.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-12/st-3"
+    },
+    {
+     "tekst": "Pri primeni metoda iz stava 1. ovog člana za određivanje pronosa suspendovanog nanosa koristi se indirektna metoda merenja koncentracija i brzina toka.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-12/st-4"
+    },
+    {
+     "tekst": "Pri primeni metoda iz stava 1. ovog člana za uzorkovanje suspendovanog nanosa koriste se metode odabranih tačaka.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-12/st-5"
+    },
+    {
+     "tekst": "Pri primeni metoda iz stava 5. ovog člana uzorci suspendovanog nanosa koji su uzeti u pojedinačnim tačkama na vertikali mogu se kombinovati.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-12/st-6"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. NAČIN PRIMENE METODA HIDROLOŠKIH MERENJA I OSMATRANJA",
+   "odeljak": "4. Metode za merenje temperature površinskih i podzemnih voda",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Merenje temperature površinskih i podzemnih voda vrši se na način utvrđen standardom SRPS H.Z1.106.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-13/st-1"
+    },
+    {
+     "tekst": "Merenje temperature podzemne vode obavlja se po izvršenom merenju nivoa ili izdašnosti podzemnih voda.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-13/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. NAČIN PRIMENE METODA HIDROLOŠKIH MERENJA I OSMATRANJA",
+   "odeljak": "5. Metode za merenje nivoa podzemnih voda",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Merenje nivoa podzemnih voda vrši se neposrednim (direktnim) merenjem na način utvrđen standardom ISO 21413.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-14/st-1"
+    },
+    {
+     "tekst": "Merenje nivoa podzemnih voda automatskim registrovanjem vrši se na način utvrđen standardom ISO/TR 23211.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-14/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. NAČIN PRIMENE METODA HIDROLOŠKIH MERENJA I OSMATRANJA",
+   "odeljak": "6. Metode za merenje izdašnosti podzemnih voda",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Određivanje izdašnosti izvora i vrela vrši se metodama utvrđenim čl. 4, 5. i 6. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-15/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. NAČIN PRIMENE METODA HIDROLOŠKIH MERENJA I OSMATRANJA",
+   "odeljak": "7. Metode za uzorkovanje podzemnih voda",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uzorci podzemnih voda za određivanje hemijskog statusa podzemnih voda uzimaju se na način utvrđen standardom ISO 5667-11.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-16/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. ZAVRŠNA ODREDBA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-17/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-primene-metoda-hidroloskih-merenja-i-osmatranja/cl-17"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "17",
+   "tekst": [
+    "Broj 92-I-27",
+    "U Beogradu, 26. februara 2013. godine",
+    "Direktor,",
+    "Milan Dacić, s.r."
+   ]
+  }
+ ]
+}

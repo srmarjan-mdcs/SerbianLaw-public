@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-klasifikaciji-i-kategorizaciji-rezervi-nafte-kondenzata-i-prirodnih-gasova-i-o",
+  "naziv": "Pravilnik o klasifikaciji i kategorizaciji rezervi nafte, kondenzata i prirodnih gasova i o vođenju evidencije o njima",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 7. stav 2. Zakona o jedinstvenom načinu utvrđivanja, evidentiranja i prikupljanja podataka o rezervama mineralnih sirovina i podzemnih voda i o bilansu tih rezervi („Službeni list SFRJ“, 53/77 i 24/86), po pribavljenom mišljenju nadležnih republičkih i pokrainskih organa, direktor Saveznog geološkog zavoda propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "4. Rude i geološka istraživanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "80/1987",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1987-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/1987",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ef57515c-ced0-4faf-97f2-fac9f4a62a4c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ef57515c-ced0-4faf-97f2-fac9f4a62a4c?lawActId=418949",
+    "pis_guid": "ef57515c-ced0-4faf-97f2-fac9f4a62a4c",
+    "pis_id": 418949,
+    "verzija_guid": "4FC5D440-D2EF-4B60-841A-7941B5A6BE8E",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1987/80/1",
+    "glasnici_u_pis": [
+      "80/1987"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5bc41b70760f917c7a78fd8a0b87bec92cd0f667a2d48e305bab6ce066652790",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

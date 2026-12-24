@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-pocetnoj-obuci-kandidata-za-javne-izvrsitelje",
+  "naziv": "Pravilnik o početnoj obuci kandidata za javne izvršitelje",
+  "vrsta": "pravilnik",
+  "donosilac": "Izvršni odbor Komore javnih izvršitelja (u daljem tekstu: Izvršni odbor)",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-izvrsenju-i-obezbedjenju",
+      "clanovi": [
+        "499",
+        "518"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "11. Postupci u oblasti građanskog prava, upravni i ostali postupci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "29/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-04-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "29/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/37a2f550-2993-4418-9719-380feb7b551b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/37a2f550-2993-4418-9719-380feb7b551b?lawActId=425316",
+    "pis_guid": "37a2f550-2993-4418-9719-380feb7b551b",
+    "pis_id": 425316,
+    "verzija_guid": "2F169F86-D1C4-4B46-8322-1C5F42CEBC1F",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2018/29/1",
+    "glasnici_u_pis": [
+      "29/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6bcbabf81cf10dce1d457050da00546ce8df068267952c42bf88a6c478945fea",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

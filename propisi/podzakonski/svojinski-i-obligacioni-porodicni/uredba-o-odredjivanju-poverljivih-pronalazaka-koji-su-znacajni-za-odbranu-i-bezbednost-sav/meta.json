@@ -1,0 +1,61 @@
+{
+  "id": "uredba-o-odredjivanju-poverljivih-pronalazaka-koji-su-znacajni-za-odbranu-i-bezbednost-sav",
+  "naziv": "Uredba o određivanju poverljivih pronalazaka koji su značajni za odbranu i bezbednost Savezne Republike Jugoslavije",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-patentima",
+      "clanovi": [
+        "94"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "7. Industrijska svojina i tehnička unapređenja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1997-03-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4633a1c0-6d85-48fa-8eb2-d6790fdadd23",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4633a1c0-6d85-48fa-8eb2-d6790fdadd23?lawActId=424554",
+    "pis_guid": "4633a1c0-6d85-48fa-8eb2-d6790fdadd23",
+    "pis_id": 424554,
+    "verzija_guid": "2FDED4BB-A8B9-4961-B0A4-30CDA2792AC0",
+    "eli": "/eli/rep/slsrj/vlada/uredba/1997/10/2",
+    "glasnici_u_pis": [
+      "10/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "22ce21ae8149999c7a1f7fc2f6b031615420db2c7d9016acaf6146e1c441e936",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

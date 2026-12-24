@@ -1,0 +1,71 @@
+{
+  "id": "pravilnik-o-izdavanju-jedinstvene-dozvole-za-privremeni-boravak-i-rad-stranca",
+  "naziv": "Pravilnik o izdavanju jedinstvene dozvole za privremeni boravak i rad stranca",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar nadležan za unutrašnje poslove i ministar nadležan za poslove zapošljavanja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-strancima",
+      "clanovi": [
+        "46b"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "9. Boravak stranaca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-01-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/244d72b7-0e15-4261-bde1-7caa3eec8409",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/244d72b7-0e15-4261-bde1-7caa3eec8409?lawActId=436821",
+    "pis_guid": "244d72b7-0e15-4261-bde1-7caa3eec8409",
+    "pis_id": 436821,
+    "verzija_guid": "4EC5C368-8ECD-47C0-B8E4-9528484312B0",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2024/6/8",
+    "glasnici_u_pis": [
+      "6/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f70f331a5d674132f1f06b3a698f91ff40d15e7869fdef61eaf917528a506a3a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

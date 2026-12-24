@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-nacinu-rada-nacionalne-kontaktne-tacke",
+  "naziv": "Pravilnik o načinu rada Nacionalne kontaktne tačke",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar unutrašnjih poslova",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-psihoaktivnim-kontrolisanim-supstancama",
+      "clanovi": [
+        "14a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-12-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "93/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8a29841d-4bb1-453b-98c4-23dd240e5343",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8a29841d-4bb1-453b-98c4-23dd240e5343?lawActId=429554",
+    "pis_guid": "8a29841d-4bb1-453b-98c4-23dd240e5343",
+    "pis_id": 429554,
+    "verzija_guid": "772EEBA5-DBC1-4576-84E8-CA496B6484B1",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/93/12",
+    "glasnici_u_pis": [
+      "93/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0e89e7102449500790a6c8ad8e1f77053748a72b8101ee7f2079c07f8d37b847",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

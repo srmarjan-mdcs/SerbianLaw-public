@@ -1,0 +1,71 @@
+{
+  "id": "pravilnik-o-strucnom-ispitu-za-turistickog-vodica-i-turistickog-pratioca",
+  "naziv": "Pravilnik o stručnom ispitu za turističkog vodiča i turističkog pratioca",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar turizma i omladine",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-turizmu",
+      "clanovi": [
+        "94"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "2. Turizam i ugostiteljstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-11-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "99/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ca72e429-ac9d-4855-9756-f6cf988cffdb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ca72e429-ac9d-4855-9756-f6cf988cffdb?lawActId=436468",
+    "pis_guid": "ca72e429-ac9d-4855-9756-f6cf988cffdb",
+    "pis_id": 436468,
+    "verzija_guid": "337A0F6C-EB91-419C-AC37-30E124909DC6",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2023/99/6",
+    "glasnici_u_pis": [
+      "99/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "449b61b2c4024e4c784996cfd0c0a82d2e43ceb8f94beec0e89ebdac1eb840eb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

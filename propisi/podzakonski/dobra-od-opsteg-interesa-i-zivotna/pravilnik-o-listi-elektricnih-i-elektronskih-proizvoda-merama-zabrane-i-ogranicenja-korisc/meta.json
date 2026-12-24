@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-listi-elektricnih-i-elektronskih-proizvoda-merama-zabrane-i-ogranicenja-korisc",
+  "naziv": "Pravilnik o listi električnih i elektronskih proizvoda, merama zabrane i ograničenja korišćenja električne i elektronske opreme koja sadrži opasne materije, načinu i postupku upravljanja otpadom od električnih i elektronskih proizvoda",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar životne sredine i prostornog planiranja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-upravljanju-otpadom",
+      "clanovi": [
+        "50"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "15. Upravljanje otpadom"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-12-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "99/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/70841a50-b6fc-47ea-88a3-ee07546b622e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/70841a50-b6fc-47ea-88a3-ee07546b622e?lawActId=421916",
+    "pis_guid": "70841a50-b6fc-47ea-88a3-ee07546b622e",
+    "pis_id": 421916,
+    "verzija_guid": "5B8ABB7A-9AEB-4176-AE55-5526F6AF0080",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/99/10",
+    "glasnici_u_pis": [
+      "99/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cdc24471602184156659e33a8977cedfe36b35cb86b975d71c0a66b1f5c2146e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

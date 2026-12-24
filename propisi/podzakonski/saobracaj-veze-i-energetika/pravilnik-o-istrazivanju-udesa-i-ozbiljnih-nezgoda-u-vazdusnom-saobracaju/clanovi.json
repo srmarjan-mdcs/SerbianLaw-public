@@ -1,0 +1,815 @@
+{
+ "akt": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju",
+ "verzija": "50/2019",
+ "uvod": [
+  "Na osnovu člana 15. stav 5, člana 19. stav 3, člana 27. stav 16. i člana 28. stav 6. Zakona o istraživanju nesreća u vazdušnom, železničkom i vodnom saobraćaju („Službeni glasnik RS”, broj 66/15),",
+  "Ministar građevinarstva, saobraćaja i infrastrukture donosi",
+  "PRAVILNIK",
+  "o istraživanju udesa i ozbiljnih nezgoda u vazdušnom saobraćaju",
+  "\"Službeni glasnik RS\", br. 113 od 30. decembra 2015, 50 od 12. jula 2019."
+ ],
+ "sluzbeni_glasnik": [
+  "113/2015",
+  "50/2019"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuje se način sprovođenja postupka istraživanja udesa i ozbiljnih nezgoda u vazdušnom saobraćaju, postupak i način prijavljivanja udesa ili ozbiljnih nezgoda, davanje informacija o licima i opasnim materijama koja su se nalazila u vazduhoplovu koji je učestvovao u udesu ili ozbiljnoj nezgodi, sadržina izveštaja o istrazi udesa i ozbiljnih nezgoda u vazdušnom saobraćaju, sadržina i način vođenja baze podataka o udesima i ozbiljnim nezgodama, kao i način sprovođenja postupka za praćenje bezbednosnih preporuka.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Značenje pojmova",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "1) Agencija označava Evropsku agenciju za bezbednost vazdušnog saobraćaja (European Aviation Safety Agency);",
+     "tacke": [
+      {
+       "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-2/st-1/t-1",
+       "tekst": "2) ISAO označava Međunarodnu organizaciju civilnog vazduhoplovstva osnovanu Konvencijom o međunarodnom civilnom vazduhoplovstvu, Čikago 1944. (International Civil Aviation Organization);"
+      },
+      {
+       "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-2/st-1/t-2",
+       "tekst": "3) ukupna masa na poletanju je maksimalna sertifikovana masa vazduhoplova na poletanju;"
+      },
+      {
+       "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-2/st-1/t-3",
+       "tekst": "4) uređaj za snimanje leta vazduhoplova (Flight Recorder) je svaki uređaj za snimanje koji je ugrađen u vazduhoplov u cilju lakšeg istraživanja udesa, odnosno nezgode."
+      }
+     ],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Obaveza pokretanja postupka istraživanja",
+   "deo": null,
+   "glava": "II. NAČIN SPROVOĐENJA POSTUPKA ISTRAŽIVANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Postupak istraživanja udesa i ozbiljnih nezgoda pokreće se u skladu sa članom 16. zakona kojim se uređuje istraživanje nesreća u vazdušnom, železničkom i vodnom saobraćaju (u daljem tekstu: Zakon).",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Obaveštenje o početku istrage",
+   "deo": null,
+   "glava": "II. NAČIN SPROVOĐENJA POSTUPKA ISTRAŽIVANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Centar obaveštava o početku istrage u skladu sa članom 10. Zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-4/st-1"
+    },
+    {
+     "tekst": "Obaveštenje o početku istrage sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-4/st-2/t-1",
+       "tekst": "1) kvalifikaciju događaja kao udesa ili ozbiljne nezgode;"
+      },
+      {
+       "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-4/st-2/t-2",
+       "tekst": "2) mesto, datum i vreme udesa ili ozbiljne nezgode vazduhoplova;"
+      },
+      {
+       "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-4/st-2/t-3",
+       "tekst": "3) tip, model i serijski broj vazduhoplova, oznaku registracije vazduhoplova,"
+      }
+     ],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-4/st-2"
+    },
+    {
+     "tekst": "kao i podatke o vlasniku i korisniku vazduhoplova;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-4/st-3/t-1",
+       "tekst": "4) podatke o fazi leta, posadi i putnicima vazduhoplova kao i o broju poginulih lica i lica koja su pretrpela povrede;"
+      },
+      {
+       "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-4/st-3/t-2",
+       "tekst": "5) kratak opis udesa ili ozbiljne nezgode sa opisom oštećenja vazduhoplova;"
+      },
+      {
+       "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-4/st-3/t-3",
+       "tekst": "6) podatke o aerodromu poletanja i nameravanom aerodromu sletanja;"
+      },
+      {
+       "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-4/st-3/t-4",
+       "tekst": "7) verovatan uzrok udesa ili ozbiljne nezgode;"
+      },
+      {
+       "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-4/st-3/t-5",
+       "tekst": "8) podatke o opasnim materijama u vazduhoplovu, kao i posebne napomene o mestu udesa;"
+      },
+      {
+       "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-4/st-3/t-6",
+       "tekst": "9) bezbednosne preporuke, ako je potrebno."
+      }
+     ],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-4/st-3"
+    }
+   ],
+   "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Prijem obaveštenja o udesu ili ozbiljnoj nezgodi vazduhoplova od drugih država",
+   "deo": null,
+   "glava": "II. NAČIN SPROVOĐENJA POSTUPKA ISTRAŽIVANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako se udes ili ozbiljna nezgoda vazduhoplova dogodi na teritoriji strane države, a Republika Srbija je država registracije, država projekta, država proizvodnje ili država korisnika vazduhoplova, Centar odmah po prijemu obaveštenja o udesu ili ozbiljnoj nezgodi, potvrđuje prijem obaveštenja i na njen zahtev dostavlja nadležnom organu strane države na čijoj se teritoriji dogodio udes ili ozbiljna nezgoda raspoložive informacije o vazduhoplovu i posadi koji su uključeni u udes ili ozbiljnu nezgodu, kao i podatke o imenovanom ovlašćenom predstavniku Centra.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-5/st-1"
+    },
+    {
+     "tekst": "Centar putem ovlašćenog predstavnika koordinira razmenu podataka između nadležnog organa strane države na čijoj se teritoriji dogodio udes ili ozbiljna nezgoda, i lica, organa i organizacija koji su registrovani ili prijavljeni na teritoriji Republike Srbije.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-5/st-2"
+    }
+   ],
+   "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Uređaji za snimanje leta vazduhoplova",
+   "deo": null,
+   "glava": "II. NAČIN SPROVOĐENJA POSTUPKA ISTRAŽIVANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Centar preduzima sve potrebne mere kako bi u najkraćem roku bili očitani uređaji za snimanje leta vazduhoplova koji je učestvovao u udesu ili ozbiljnoj nezgodi.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-6/st-1"
+    },
+    {
+     "tekst": "Ako u Republici Srbiji ne postoji odgovarajuća oprema za očitavanje uređaja za snimanje leta vazduhoplova, Centar će očitavanje uređaja za snimanje leta obaviti na opremi koju joj strana država stavi na raspolaganje, uzimajući pri tome u obzir sposobnost opreme za očitavanje, vreme potrebno za očitavanje i mesto gde se oprema za očitavanje nalazi.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-6/st-2"
+    },
+    {
+     "tekst": "Ako vazduhoplov koji je učestvovao u udesu ili ozbiljnoj nezgodi na teritoriji strane države sleti na teritoriju Republike Srbije ili ako je Republika Srbija država registracije ili država korisnika takvog vazduhoplova, nadležnom organu strane države koji vrši istraživanje dostavljaju se, na njegov zahtev, zapisi iz uređaja za snimanje leta vazduhoplova ili, ako je potrebno, uređaji za snimanje leta vazduhoplova, sa obavezom da se isti vrate zajedno sa očitanim zapisima.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-6/st-3"
+    }
+   ],
+   "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Dostavljanje izveštaja",
+   "deo": null,
+   "glava": "II. NAČIN SPROVOĐENJA POSTUPKA ISTRAŽIVANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ukoliko je u udesu ili ozbiljnoj nezgodi učestvovao strani vazduhoplov sa ukupnom masom na poletanju većom od 2.250 kg, Centar dostavlja privremeni izveštaj državi registra ili drugoj državi u kojoj se dogodio udes ili ozbiljna nezgoda, državi korisnika, državi projekta, državi proizvodnje i ICAO.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-7/st-1"
+    },
+    {
+     "tekst": "Ukoliko je u udesu ili ozbiljnoj nezgodi učestvovao strani vazduhoplov sa ukupnom masom na poletanju manjom od 2.250 kg, Centar dostavlja privremeni izveštaj državi registra ili drugoj državi u kojoj se dogodio udes ili ozbiljna nezgoda, državi korisnika, državi projekta i državi proizvodnje.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-7/st-2"
+    },
+    {
+     "tekst": "Organi i organizacije iz člana 27. stav 12. Zakona, daju svoje mišljenje i stavove o istrazi, kao i primedbe na nacrt izveštaja u roku od 30 dana od dana dostavljanja izveštaja.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-7/st-3"
+    },
+    {
+     "tekst": "Centar u roku od 60 dana dostavlja odgovor na primedbe iz stava 3. ovog člana, sa adekvatnim obrazloženjem.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-7/st-4"
+    },
+    {
+     "tekst": "Centar dostavlja izveštaj (u daljem tekstu: završni izveštaj) zajedno sa bezbednosnim preporukama, međunarodnim organizacijama u skladu sa međunarodnim standardima i preporučenom praksom državi koja je prenela istraživanje udesa ili ozbiljne nezgode na Republiku Srbiju, nadležnom organu države registracije, države projekta, države proizvodnje, države korisnika, države čiji su građani poginuli ili pretrpeli teške telesne povrede, države koja je pružila informacije, objekte ili stručnjake u toku istraživanja, kao i ISAO, samo ako je u udesu ili ozbiljnoj nezgodi učestvovao vazduhoplov maksimalne mase preko 5.700 kg.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-7/st-5"
+    },
+    {
+     "tekst": "Centar dostavlja završni izveštaj državi članici Evropske unije, Evropskoj komisiji i Agenciji, ukoliko se država registracije, država projekta, država proizvodnje, država korisnika, država čiji su građani poginuli ili pretrpeli teške telesne povrede i država koja je pružala informacije, objekte ili stručnjake u toku istraživanja nalaze u okviru Evropske unije. Ako je završni izveštaj objavljen na internet prezentaciji Centra na engleskom jeziku, Centar dostavlja samo obaveštenje o tome.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-7/st-6"
+    },
+    {
+     "tekst": "Izveštaj iz st. 5. i 6. ovog člana može da bude dostavljen u skraćenoj formi, a u njemu se navode podaci koji se tiču opisa udesa ili ozbiljne nezgode, učesnika, analize, zaključaka i bezbednosnih preporuka.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-7/st-7"
+    },
+    {
+     "tekst": "Ako je u udesu ili ozbiljnoj nezgodi učestvovao vazduhoplov maksimalne mase od 2.250 do 5.700 kg, završni izveštaj se dostavlja ISAO u skraćenoj formi.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-7/st-8"
+    }
+   ],
+   "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Komentari Centra na nacrt izveštaja strane države",
+   "deo": null,
+   "glava": "II. NAČIN SPROVOĐENJA POSTUPKA ISTRAŽIVANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako Centar primi nacrt izveštaja o istraživanju udesa ili ozbiljne nezgode vazduhoplova kome je Republika Srbija država registracije, država projekta, država proizvodnje ili država korisnika vazduhoplova, koji je izradilo nadležno telo strane države koja vrši istraživanje, Centar potvrđuje prijem nacrta izveštaja i razmatra taj nacrt.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-8/st-1"
+    },
+    {
+     "tekst": "Centar u roku od 30 dana, a najkasnije u roku od 90 dana od dana prijema nacrta izveštaja dostavlja komentare na nacrt izveštaja i predložene bezbednosne preporuke nadležnom telu države koja vrši istraživanje. Centar, u slučaju potrebe, pribavlja mišljenje organa i organizacija na koje se predložene bezbednosne preporuke odnose, a koje se odnose na opisane postupke i rokove za preduzimanje mera za sprovođenje bezbednosnih preporuka, odnosno obrazloženo pojašnjenje neslaganja sa predloženim bezbednosnim preporukama.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-8/st-2"
+    }
+   ],
+   "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Pokretanje ponovnog istraživanja",
+   "deo": null,
+   "glava": "II. NAČIN SPROVOĐENJA POSTUPKA ISTRAŽIVANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ukoliko posle okončanja istraživanja udesa ili ozbiljne nezgode dođe do novih i bitnih činjenica i dokaza u vezi pojedinog udesa ili ozbiljne nezgode, glavni istražitelj može doneti odluku o ponovnom pokretanju postupka istraživanja datog udesa ili ozbiljne nezgode.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-9/st-1"
+    },
+    {
+     "tekst": "Ako je Centru, istraživanje udesa ili ozbiljne nezgode poverila strana država, za ponovno istraživanje potrebna je i saglasnost nadležnog organa te države.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-9/st-2"
+    }
+   ],
+   "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Obaveza prijavljanja o udesima i ozbiljnim nezgodama",
+   "deo": null,
+   "glava": "III. NAČIN PRIJAVLJIVANJA UDESA ILI OZBILJNIH NEZGODA I INFORMACIJE O LICIMA I OPASNIM MATERIJAMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vlasnik, kao i korisnik vazduhoplova koji je učestvovao u udesu ili ozbiljnoj nezgodi, član posade, svako lice koje učestvuje u održavanju, projektovanju, proizvodnji tog vazduhoplova ili u obuci njegove posade, svako lice koje je učestvovalo u pružanju tom vazduhoplovu usluga kontrole letenja, informisanja vazduhoplova u letu ili aerodromskih usluga, zaposleni u civilnoj vazduhoplovnoj vlasti Republike Srbije, kao i svako lice, ukoliko imaju saznanja da se dogodio udes ili ozbiljna nezgoda, u obavezi su da o tome, bez odlaganja, obaveste Centar, u skladu sa Zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-10/st-1"
+    },
+    {
+     "tekst": "Ozbiljne nezgode za koje se naročito vrši prijavljivanje date su u Prilogu koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-10/st-2"
+    },
+    {
+     "tekst": "Lica iz stava 1. ovog člana, o udesu ili ozbiljnoj nezgodi obaveštavaju Centar putem telefona bez odlaganja, odmah nakon udesa ili ozbiljne nezgode, dok dato obaveštenje mogu da dopune elektronskim putem, lično i preporučeno poštom u roku od 24 časa nakon udesa ili ozbiljne nezgode, na odgovarajuće adrese i brojeve telefona Centra koje su objavljene u Zborniku vazduhoplovnih informacija.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-10/st-3"
+    }
+   ],
+   "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Prijavljivanje udesa ili ozbiljnih nezgoda međunarodnim organizacijama i nadležnim organima stranih država",
+   "deo": null,
+   "glava": "III. NAČIN PRIJAVLJIVANJA UDESA ILI OZBILJNIH NEZGODA I INFORMACIJE O LICIMA I OPASNIM MATERIJAMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako strana država na čijoj se teritoriji dogodio udes ili ozbiljna nezgoda vazduhoplova kome je Republika Srbija država registracije ili država korisnika, nije upoznata sa time da se dogodio udes ili ozbiljna nezgoda, Centar u najkraćem roku prijavljuje udes ili ozbiljnu nezgodu nadležnom organu države projekta, države proizvodnje i države na čijoj se teritoriji dogodio udes ili ozbiljna nezgoda.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Obaveštenje o udesu ili ozbiljnoj nezgodi vazduhoplova",
+   "deo": null,
+   "glava": "III. NAČIN PRIJAVLJIVANJA UDESA ILI OZBILJNIH NEZGODA I INFORMACIJE O LICIMA I OPASNIM MATERIJAMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju udesa ili ozbiljne nezgode vazduhoplova iz člana 11. ovog pravilnika, kao i u slučaju udesa i ozbiljnih nezgoda vazduhoplova iz člana 21. Zakona, Centar nadležnim organima strane države prijavljuje udes ili ozbiljnu nezgodu sa sledećim podacima:",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-12/st-1"
+    },
+    {
+     "tekst": "– oznaku za udes ili za ozbiljnu nezgodu;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-12/st-2"
+    },
+    {
+     "tekst": "– naziv proizvođača vazduhoplova, tip i model vazduhoplova, državu registracije vazduhoplova, oznaku registracije vazduhoplova i serijski broj vazduhoplova;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-12/st-3"
+    },
+    {
+     "tekst": "– naziv (ime) vlasnika vazduhoplova i naziv (ime) korisnika ili zakupca vazduhoplova;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-12/st-4"
+    },
+    {
+     "tekst": "– kvalifikacije vođe vazduhoplova, državljanstvo posade i putnika vazduhoplova;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-12/st-5"
+    },
+    {
+     "tekst": "– mesto, datum i vreme udesa ili ozbiljne nezgode;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-12/st-6"
+    },
+    {
+     "tekst": "– mesto poslednjeg poletanja i planirano mesto sletanja vazduhoplova;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-12/st-7"
+    },
+    {
+     "tekst": "– geografski položaj i fizičke karakteristike mesta udesa ili ozbiljne nezgode i informaciju o teškoćama pristupa mestu ili o posebnim zahtevima da se stigne do mesta udesa ili ozbiljne nezgode;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-12/st-8"
+    },
+    {
+     "tekst": "– poziciju vazduhoplova u odnosu na neke lako odredive geografske tačke, geografsku dužinu i širinu mesta udesa ili ozbiljne nezgode;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-12/st-9"
+    },
+    {
+     "tekst": "– broj članova posade i broj putnika vazduhoplova;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-12/st-10"
+    },
+    {
+     "tekst": "– broj poginulih i teško telesno povređenih članova posade, putnika ili trećih lica;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-12/st-11"
+    },
+    {
+     "tekst": "– opis i obim udesa ili ozbiljne nezgode i stepen oštećenja vazduhoplova, u meri u kojoj je to poznato u trenutku slanja obaveštenja;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-12/st-12"
+    },
+    {
+     "tekst": "– podatke o opasnim teretima u vazduhoplovu;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-12/st-13"
+    },
+    {
+     "tekst": "– informaciju u kom obimu će biti sprovedeno istraživanje, da li će ono biti povereno nadležnom organu strane države i, ako hoće – u kom obimu;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-12/st-14"
+    },
+    {
+     "tekst": "– podatke o pošiljaocu obaveštenja i o načinu kontakta sa Centrom.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-12/st-15"
+    },
+    {
+     "tekst": "Podaci iz stava 1. ovog člana, koji nisu bili raspoloživi u momentu dostavljanja obaveštenja, dostavljaju se naknadno, u najkraćem roku po njihovom saznanju, kao i i sve druge poznate informacije koje se odnose na udes ili ozbiljnu nezgodu.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-12/st-16"
+    }
+   ],
+   "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Informacije o licima i opasnim materijama koja su se nalazila u vazduhoplovu",
+   "deo": null,
+   "glava": "III. NAČIN PRIJAVLJIVANJA UDESA ILI OZBILJNIH NEZGODA I INFORMACIJE O LICIMA I OPASNIM MATERIJAMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vazduhoplov koji je učestvovao u udesu ili ozbiljnoj nezgodi na teritoriji Republike Srbije, a koji je registrovan u Republici Srbiji, ili je proizveden u Republici Srbiji, ili se koristi od strane korisnika registrovanog u Republici Srbiji, a koji obavlja letove koji dolaze na ili odlaze sa teritorije Republike Srbije i strani vazduhoplovi koji obavljaju letove koji odlaze sa aerodroma koji se nalaze na teritoriji Republike Srbije, dostavljaju Centru informacije o licima i opasnim materijama na letu, po zahtevu Centra.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-13/st-1"
+    },
+    {
+     "tekst": "Korisnik vazduhoplova iz stava 1. ovog člana:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-13/st-2/t-1",
+       "tekst": "1) najkasnije u roku od dva sata od prijema obaveštenja ili zahteva Centra, na osnovu raspoloživih informacija, sastavlja konačan spisak lica ukrcanih u vazduhoplov i"
+      },
+      {
+       "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-13/st-2/t-2",
+       "tekst": "2) odmah po prijemu obaveštenja da se udes dogodio ili zahteva Centra, sastavlja spisak ukrcanog opasnog tereta."
+      }
+     ],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-13/st-2"
+    },
+    {
+     "tekst": "Podatke iz stava 2. ovog člana, korisnik vazduhoplova koji je učestvovao u udesu ili ozbiljnoj nezgodi dostavlja Centru.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-13/st-3"
+    },
+    {
+     "tekst": "Putnik može korisniku vazduhoplova da dostavi podatke lica koja će biti kontaktirana u slučaju udesa ili ozbiljne nezgode.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-13/st-4"
+    },
+    {
+     "tekst": "Imena lica koja su bila ukrcana u vazduhoplov koji je učestvovao u udesu ne smeju da budu dostupna javnosti pre nego što nadležni organi obaveste o udesu srodnike tih lica.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-13/st-5"
+    },
+    {
+     "tekst": "Spisak iz stava 2. podtačka 1) ovog člana je poverljivog karaktera, a imena lica sa spiska mogu da budu dostupna javnosti samo ako se srodnici tih lica ne protive.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-13/st-6"
+    }
+   ],
+   "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Sadržina završnog izveštaja",
+   "deo": null,
+   "glava": "IV. IZVEŠTAJI O ISTRAZI UDESA I OZBILJNIH NEZGODA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Završni izveštaj o istrazi sadrži: naslov završnog izveštaja, uvod završnog izveštaja, glavni deo završnog izveštaja i priloge završnog izveštaja.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-1"
+    },
+    {
+     "tekst": "Naslov završnog izveštaja sadrži: naziv korisnika vazduhoplova, naziv proizvođača vazduhoplova, tip i model vazduhoplova, oznaku registracije vazduhoplova, serijski broj vazduhoplova i mesto, datum i vreme udesa ili ozbiljne nezgode.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-2"
+    },
+    {
+     "tekst": "Uvod završnog izveštaja sadrži: osnovne podatke koji se odnose na udes ili ozbiljnu nezgodu koja se istražuje, podatke o obrazovanju radne grupe Centra i propise na osnovu kojih se vrši istraga.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-3"
+    },
+    {
+     "tekst": "Glavni deo završnog izveštaja sadrži sledeće podatke:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-4/t-1",
+       "tekst": "1) činjenice o udesu ili ozbiljnoj nezgodi:"
+      }
+     ],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-4"
+    },
+    {
+     "tekst": "– istorijat leta (s podacima o broju leta, vrsti operacije, aerodromu poletanja, vremenu poletanja, aerodromu planiranog sletanja, pripremi za let, odvijanju leta, događajima za vreme leta i mestu i vremenu udesa ili ozbiljne nezgode);",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-5"
+    },
+    {
+     "tekst": "– podatke o broju poginulih lica i lica koja su pretrpela tešku telesnu povredu ili lakšu povredu (posebno za članove posade, putnike i ostala lica);",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-6"
+    },
+    {
+     "tekst": "– podatke o vrsti i stepenu oštećenja vazduhoplova;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-7"
+    },
+    {
+     "tekst": "– podatke o šteti koja je prouzrokovana trećim licima;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-8"
+    },
+    {
+     "tekst": "– informacije koje se odnose na posadu vazduhoplova (pol, starosna dob, vrsta i rok važenja dozvola, vrsta i rok važenja ovlašćenja upisanih u dozvole, obavezne provere, ukupni broj časova letenja i vreme odmora pre kritičnog leta, ukupni nalet na tipu vazduhoplova koji je učestvovao u udesu ili ozbiljnoj nezgodi i sl.) i informacije koje se odnose na ostala lica koja su uključena u udes ili ozbiljnu nezgodu (kontrolori letenja, lica za održavanje vazduhoplova i sl.);",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-9"
+    },
+    {
+     "tekst": "– podatke o vazduhoplovu (godina proizvodnje, ukupan broj časova naleta, poslednji veći obavljeni pregledi, veće modifikacije i izmene, veće neispravnosti, popravke, performanse, stanje i vrsta korišćenog goriva, važenje potvrde o plovidbenosti i potvrde o proveri plovidbenosti i sl.);",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-10"
+    },
+    {
+     "tekst": "– podatke o vremenskim uslovima planiranog mesta sletanja, na ruti i na mestu udesa ili ozbiljne nezgode, o vremenskoj prognozi, o informacijama u vezi sa vremenskim prilikama koji su dostavljene posadi vazduhoplova i sl.;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-11"
+    },
+    {
+     "tekst": "– podatke o navigacionim sredstvima i opremi;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-12"
+    },
+    {
+     "tekst": "– podatke o komunikaciji između posade vazduhoplova i nadležne kontrole letenja;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-13"
+    },
+    {
+     "tekst": "– podatke o uređajima za snimanje leta vazduhoplova i o snimljenim podacima;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-14"
+    },
+    {
+     "tekst": "– podatke o stanju na mestu udesa ili ozbiljne nezgode, položaju olupine i delova vazduhoplova, stanju i izgledu materijala, položaju tela poginulih i sl.;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-15"
+    },
+    {
+     "tekst": "– medicinske i patološke podatke;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-16"
+    },
+    {
+     "tekst": "– podatke o požaru i delovanju protivpožarnih ekipa za spasavanje i evakuacije nastradalih lica;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-17"
+    },
+    {
+     "tekst": "– podatke o traganju za vazduhoplovom i spasavanju;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-18"
+    },
+    {
+     "tekst": "– podatke o obavljenim ispitivanjima i istraživanjima;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-19"
+    },
+    {
+     "tekst": "– informacije o organizacijama koje su imale uticaj na letačke operacije vazduhoplova;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-20"
+    },
+    {
+     "tekst": "– dodatne važne informacije;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-21/t-1",
+       "tekst": "2) analizu svih okolnosti pod kojima se dogodio udes ili ozbiljna nezgoda;"
+      },
+      {
+       "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-21/t-2",
+       "tekst": "3) zaključke o udesu ili ozbiljnoj nezgodi (popis nalaza i uzroka koji su utvrđeni tokom istraživanja);"
+      },
+      {
+       "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-21/t-3",
+       "tekst": "4) bezbednosne preporuke."
+      }
+     ],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-21"
+    },
+    {
+     "tekst": "Prilozi završnog izveštaja sadrže podatke koji služe za bolje razumevanje završnog izveštaja i ne sadrže podatke o ličnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14/st-22"
+    }
+   ],
+   "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Baza podataka o udesima i ozbiljnim nezgodama vazduhoplova",
+   "deo": null,
+   "glava": "V. SADRŽINA I NAČIN VOĐENJA BAZE PODATAKA O UDESIMA I OZBILJNIM NEZGODAMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Baza podataka sadrži:",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-15/st-1"
+    },
+    {
+     "tekst": "– istorijat leta (s podacima o broju leta, vrsti operacije, aerodromu poletanja, vremenu poletanja, aerodromu planiranog sletanja, pripremi za let, odvijanju leta, događajima za vreme leta i mestu i vremenu udesa ili ozbiljne nezgode);",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-15/st-2"
+    },
+    {
+     "tekst": "– podatke o broju poginulih lica i lica koja su su pretrpela tešku telesnu povredu ili lakšu povredu (posebno za članove posade, putnike i ostala lica);",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-15/st-3"
+    },
+    {
+     "tekst": "– podatke o vrsti i stepenu oštećenja vazduhoplova;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-15/st-4"
+    },
+    {
+     "tekst": "– podatke o šteti koja je prouzrokovana trećim licima;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-15/st-5"
+    },
+    {
+     "tekst": "– informacije koje se odnose na posadu vazduhoplova (pol, starosna dob, vrsta i rok važenja dozvola, vrsta i rok važenja ovlašćenja upisanih u dozvole, obavezne provere, ukupni broj časova letenja i vreme odmora pre kritičnog leta, ukupni nalet na tipu vazduhoplova koji je učestvovao u udesu ili ozbiljnoj nezgodi i sl) i informacije koje se odnose na ostala lica koja su uključena u udes ili ozbiljnu nezgodu (kontrolori letenja, lica za održavanje vazduhoplova i sl);",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-15/st-6"
+    },
+    {
+     "tekst": "– podatke o vazduhoplovu (godina proizvodnje, ukupan broj časova naleta, poslednji veći obavljeni pregledi, veće modifikacije i izmene, veće neispravnosti, popravke, performanse, stanje i vrsta korišćenog goriva, važenje potvrde o plovidbenosti i potvrde o proveri plovidbenosti i sl);",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-15/st-7"
+    },
+    {
+     "tekst": "– podatke o vremenskim uslovima planiranog mesta sletanja, na ruti i na mestu udesa ili ozbiljne nezgode, o vremenskoj prognozi, o informacijama u vezi sa vremenskim prilikama koji su dostavljene posadi vazduhoplova i sl;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-15/st-8"
+    },
+    {
+     "tekst": "– podatke o navigacionim sredstvima i opremi;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-15/st-9"
+    },
+    {
+     "tekst": "– podatke o komunikaciji između posade vazduhoplova i nadležne kontrole letenja;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-15/st-10"
+    },
+    {
+     "tekst": "– podatke o uređajima za snimanje leta vazduhoplova i o snimljenim podacima;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-15/st-11"
+    },
+    {
+     "tekst": "– podatke o stanju na mestu udesa ili ozbiljne nezgode, položaju olupine i delova vazduhoplova, stanju i izgledu materijala, položaju tela poginulih i sl;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-15/st-12"
+    },
+    {
+     "tekst": "– medicinske i patološke podatke;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-15/st-13"
+    },
+    {
+     "tekst": "– podatke o požaru i delovanju protivpožarnih ekipa za spasavanje i evakuaciju nastradalih lica;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-15/st-14"
+    },
+    {
+     "tekst": "– podatke o traganju za vazduhoplovom i spasavanju;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-15/st-15"
+    },
+    {
+     "tekst": "– podatke o obavljenim ispitivanjima i istraživanjima;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-15/st-16"
+    },
+    {
+     "tekst": "– informacije o organizacijama koje su imale uticaj na letačke operacije vazduhoplova;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-15/st-17"
+    },
+    {
+     "tekst": "– dodatne važne informacije;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-15/st-18"
+    },
+    {
+     "tekst": "– analizu svih okolnosti pod kojima se dogodio udes ili ozbiljna nezgoda;",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-15/st-19"
+    },
+    {
+     "tekst": "– bezbednosne preporuke, odgovore i sprovedene mere po izdatim bezbednosnim preporukama.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-15/st-20"
+    },
+    {
+     "tekst": "Baza podataka iz stava 1. ovog člana vodi se u elektronskoj formi.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-15/st-21"
+    },
+    {
+     "tekst": "Ispravka pogrešno upisanih podataka vrši se na taj način što se unose novi podaci, o čemu postoji posebna evidencija u kojoj se unose datum i vrsta ispravke.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-15/st-22"
+    },
+    {
+     "tekst": "Ispravka pogrešno upisanih podataka vrši se uz saglasnost glavnog istražitelja za vazdušni saobraćaj.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-15/st-23"
+    }
+   ],
+   "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. NAČIN SPROVOĐENJA POSTUPKA ZA PRAĆENJE BEZBEDNOSNIH PREPORUKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Lice ili organizacija kome je upućena preporuka u skladu sa članom 28. Zakona, potvrđuje prijem preporuke i obaveštava Centar u roku od 90 dana od dana prijema preporuke o merama koje su preduzete ili čije se preduzimanje razmatra i, po potrebi, o vremenu potrebnom za njihovo preduzimanje, a ako nije potrebno preduzeti odgovarajuće mere, o razlozima za nepreduzimanje.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-16/st-1"
+    },
+    {
+     "tekst": "U roku od 60 dana od prijema odgovora, Centar obaveštava organ ili organizaciju kome je preporuka upućena da li smatra da je odgovor adekvatan i daje obrazloženje ako se ne slaže sa odlukom da se ne preduzimaju mere za izvršenje bezbednosnih preporuka.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-16/st-2"
+    }
+   ],
+   "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Prestanak važenja Pravilnika o istraživanju udesa i ozbiljnih nezgoda civilnih vazduhoplova",
+   "deo": null,
+   "glava": "VII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o istraživanju udesa i ozbiljnih nezgoda civilnih vazduhoplova („Službeni glasnik RS”, br. 71/09 i 1/10).",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-17/st-1"
+    }
+   ],
+   "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": "VII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku RS”.",
+     "tacke": [],
+     "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-18/st-1"
+    }
+   ],
+   "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju/cl-18"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "18",
+   "tekst": [
+    "Broj 110-00-00275/2015-05",
+    "U Beogradu, 28. decembra 2015. godine",
+    "Ministar,",
+    "prof. dr Zorana Mihajlović, s.r.",
+    "PRILOG",
+    "Lista primera ozbiljnih nezgoda",
+    "Navedeni događaji predstavljaju tipične primere nezgoda za koje postoji velika verovatnoća da će prerasti u ozbiljne nezgode. Ovaj spisak nije konačan i služi samo kao putokaz za definisanje ozbiljne nezgode:",
+    "– događaj pri kome je umalo došlo do sudara i koji zahteva da se preduzme manevar za izbegavanje sudara, odnosno nebezbedna okolnost, ili događaj pri kome bi bilo dobro da se preduzme manevar za izbegavanje sudara;",
+    "– kontrolisani let ka terenu koji je marginalno izbegnut;",
+    "– prekinuto poletanje na zatvorenoj poletno-sletnoj stazi ili poletno-sletnoj stazi koja je u upotrebi, sa rulne staze, ne uključujući odobrene operacije helikopterom, odnosno prekinuto poletanje sa nedodeljene poletno-sletne staze;",
+    "– poletanje sa zatvorene poletno-sletne staze ili sa poletno-sletne staze koja je u upotrebi, sa rulne staze, ne uključujući odobrene operacije helikopterom, odnosno poletanje sa nedodeljene poletno-sletne staze;",
+    "– sletanje ili pokušaj sletanja na zatvorenu ili poletno-sletnu stazu koja je u upotrebi, na rulnu stazu, ne uključujući odobrene operacije helikopterom, odnosno sletanje ili pokušaj sletanja na nedodeljenu poletno-sletnu stazu;",
+    "– nemogućnost da se postignu predviđene performanse u toku poletanja ili početnog penjanja;",
+    "– požar i dim u putničkoj kabini, u prostoru za tovar ili požar na motoru, čak i kada su ti požari ugašeni upotrebom sredstava za gašenje požara;",
+    "– događaji pri kojima letačka posada mora hitno da upotrebi kiseonik;",
+    "– greške u konstrukciji vazduhoplova ili kvarovi motora, uključujući kvarove turbinskog motora, koji nisu klasifikovani kao udes;",
+    "– višestruki otkazi jednog ili više sistema vazduhoplova koji ozbiljno utiču na korišćenje vazduhoplova;",
+    "– onesposobljenost članova posade u toku leta;",
+    "– količina goriva koje pilot proglašava alarmantnim;",
+    "– povreda zone poletno-sletne staze sa nivoom ozbiljnosti A, u skladu sa Priručnikom za sprečavanje povreda zone poletno-sletnih staza (ICAO Doc 9870) koji sadrži informacije o klasifikaciji ozbiljnosti ovih povreda;",
+    "– nezgode prilikom poletanja i sletanja (nezgode kao što su sletanje ispred praga poletno-sletne staze, sletanje pri kome se vazduhoplov ne može zaustaviti pre kraja poletno-sletne staze ili kada vazduhoplov bočno sklizne sa poletno-sletne staze);",
+    "– otkazi sistema, meteorološke pojave, letenje van odobrene envelope leta, odsnosno drugi događaji koji mogu da izazovu teškoće u kontroli vazduhoplova;",
+    "– kvarovi više od jednog sistema u redudantnom sistemu koji je neophodan za upravljanje, vođenje i navigaciju letom;",
+    "– i dr."
+   ]
+  }
+ ]
+}

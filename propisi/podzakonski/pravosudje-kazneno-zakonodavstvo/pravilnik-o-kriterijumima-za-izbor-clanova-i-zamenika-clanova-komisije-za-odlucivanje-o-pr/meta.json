@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-kriterijumima-za-izbor-clanova-i-zamenika-clanova-komisije-za-odlucivanje-o-pr",
+  "naziv": "Pravilnik o kriterijumima za izbor članova i zamenika članova Komisije za odlučivanje o prigovoru protiv obaveznog uputstva za rad i postupanje u pojedinom predmetu, prigovoru protiv rešenja o supstituciji i prigovoru protiv rešenja o devoluciji",
+  "vrsta": "pravilnik",
+  "donosilac": "Visoki savet tužilaštva",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnom-tuzilastvu",
+      "clanovi": [
+        "22"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "2. Tužilaštvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "71/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-07-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "71/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/697df77a-6bf3-4c60-9550-b0b1813f9ff0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/697df77a-6bf3-4c60-9550-b0b1813f9ff0?lawActId=440441",
+    "pis_guid": "697df77a-6bf3-4c60-9550-b0b1813f9ff0",
+    "pis_id": 440441,
+    "verzija_guid": "f876ab74-8c50-4298-9bda-75a7ee78aa19",
+    "eli": "/eli/rep/sgrs/pravosudje/pravilnik/2026/71/1",
+    "glasnici_u_pis": [
+      "71/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d1b6b06323d1fc2aa13e28af13f41fbc6282fd74e55b237311d5d32f497bf705",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

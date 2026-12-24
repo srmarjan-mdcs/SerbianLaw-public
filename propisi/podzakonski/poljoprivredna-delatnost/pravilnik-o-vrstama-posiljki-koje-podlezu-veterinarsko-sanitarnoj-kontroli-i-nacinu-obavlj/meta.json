@@ -1,0 +1,90 @@
+{
+  "id": "pravilnik-o-vrstama-posiljki-koje-podlezu-veterinarsko-sanitarnoj-kontroli-i-nacinu-obavlj",
+  "naziv": "Pravilnik o vrstama pošiljki koje podležu veterinarsko-sanitarnoj kontroli i načinu obavljanja veterinarsko-sanitarnog pregleda pošiljki na graničnim prelazima",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-veterinarstvu",
+      "clanovi": [
+        "120"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-bezbednosti-hrane",
+      "clanovi": [
+        "12"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "2. Zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "56/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-08-10"
+    },
+    {
+      "broj": "110/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-11-24"
+    },
+    {
+      "broj": "66/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-06-10"
+    },
+    {
+      "broj": "35/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-04-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e3c6240d-c70c-414e-adcf-49fdfacbf88c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e3c6240d-c70c-414e-adcf-49fdfacbf88c?lawActId=439977",
+    "pis_guid": "e3c6240d-c70c-414e-adcf-49fdfacbf88c",
+    "pis_id": 439977,
+    "verzija_guid": "a6aab1c1-4d0e-4e25-abfd-c35334eed8ed",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/56/8",
+    "glasnici_u_pis": [
+      "56/2010",
+      "110/2021",
+      "66/2022",
+      "35/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "19dc28898eeb9aba27513a0a4e9731109d93b82c56a7f11d59d506b4796320c4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

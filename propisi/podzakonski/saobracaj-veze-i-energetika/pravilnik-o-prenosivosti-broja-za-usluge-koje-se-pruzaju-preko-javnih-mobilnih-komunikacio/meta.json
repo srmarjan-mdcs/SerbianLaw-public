@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio",
+  "naziv": "Pravilnik o prenosivosti broja za usluge koje se pružaju preko javnih mobilnih komunikacionih mreža",
+  "vrsta": "pravilnik",
+  "donosilac": "Savet Regulatornog tela za elektronske komunikacije i poštanske usluge",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-elektronskim-komunikacijama",
+      "clanovi": [
+        "93"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "82/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-10-11"
+    },
+    {
+      "broj": "45/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-05-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "45/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b3463684-8631-4ca7-8401-39cc41378436",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b3463684-8631-4ca7-8401-39cc41378436?lawActId=438656",
+    "pis_guid": "b3463684-8631-4ca7-8401-39cc41378436",
+    "pis_id": 438656,
+    "verzija_guid": "316b06c3-03b9-4f2f-ae54-24e2b6445014",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2024/82/1",
+    "glasnici_u_pis": [
+      "82/2024",
+      "45/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3538a89e3b4d128720a628f5033cfb83e346be3e7047f5caf65c70738bb66796",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

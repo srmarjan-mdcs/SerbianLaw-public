@@ -1,0 +1,88 @@
+{
+  "id": "pravilnik-o-javnobeleznickom-ispitu",
+  "naziv": "Pravilnik o javnobeležničkom ispitu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar pravde",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnom-beleznistvu",
+      "clanovi": [
+        "145",
+        "148"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "4. Advokatura, javno beležništvo i besplatna pravna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "71/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-09-26"
+    },
+    {
+      "broj": "81/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-11-01"
+    },
+    {
+      "broj": "3/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-01-18"
+    },
+    {
+      "broj": "78/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-08-10"
+    },
+    {
+      "broj": "31/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-04-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3d9ddeb3-7721-4d80-ad33-b4918b3fc426",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3d9ddeb3-7721-4d80-ad33-b4918b3fc426?lawActId=393400",
+    "pis_guid": "3d9ddeb3-7721-4d80-ad33-b4918b3fc426",
+    "pis_id": 393400,
+    "verzija_guid": "766891A5-6180-47A7-ADB3-1638B307F52D",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2011/71/1",
+    "glasnici_u_pis": [
+      "71/2011",
+      "81/2011",
+      "3/2012",
+      "78/2012",
+      "31/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "574e8cf17da797cc30a5f2db2043d71dbb89734f6298fd19633de8e034321c21",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

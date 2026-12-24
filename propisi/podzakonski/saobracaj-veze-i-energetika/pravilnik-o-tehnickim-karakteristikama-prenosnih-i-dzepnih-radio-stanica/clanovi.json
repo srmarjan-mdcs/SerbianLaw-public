@@ -1,0 +1,1774 @@
+{
+ "akt": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica",
+ "verzija": "44/1983",
+ "uvod": [
+  "Na osnovu člana 136. tačka 1a. Zakona o osnovama sistema veza (“Službeni list SFRJ”, br. 24/74 i 29/77), u sporazumu sa predsednikom Saveznog komiteta za energetiku i industriju, presednik Saveznog komiteta za saobraćaj i veze propisuje",
+  "PRAVILNIK",
+  "o tehničkim karakteristikama prenosnih i džepnih radio-stanica",
+  "\"Službeni list SFRJ\", broj 44 od 19. avgusta 1983."
+ ],
+ "sluzbeni_glasnik": [
+  "44/1983"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se tehničke karakteristike prenosnih i džepnih radio-stanica (u daljem tekstu: radio-stanica) koje se koriste:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-1/st-1/t-1",
+       "tekst": "1) u kopnenim pokretnim radio-službama;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-1/st-1/t-2",
+       "tekst": "2) za predaju, odnosno prijem radio-telefonskih emisija sa:"
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-1/st-1"
+    },
+    {
+     "tekst": "– frekvencijskom ili faznom modulacijom (vrsta emisije F3E ili G3E);",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-1/st-2"
+    },
+    {
+     "tekst": "– širinom potrebnog opsega od 16 kHz;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-1/st-3"
+    },
+    {
+     "tekst": "– maksimalnom devijacijom frekvencije od ± 5 kHz;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-1/st-4"
+    },
+    {
+     "tekst": "– maksimalnom modulišućom frekvencijom od 3 kHz;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-1/st-5"
+    },
+    {
+     "tekst": "– vertikalnom polarizacijom na izvoru;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-1/st-6/t-1",
+       "tekst": "3) u VHF i UHF opsezima između 68 i 470 MHz;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-1/st-6/t-2",
+       "tekst": "4) u jednom ili više kanala sa razmakom (između centralnih frekvencija susednih kanala) od 25 kHz;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-1/st-6/t-3",
+       "tekst": "5) za simpleksan rad (sa jednom ili dve frekvencije) ili semidupleksan rad."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-1/st-6"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Niže navedeni izrazi, u smislu ovog pravilnika, imaju sledeća značenja:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-1/t-1",
+       "tekst": "1) AM nivo šuma i brujanja radio-predajnika je vršni napon naizmeničke komponente na izlazu linearnog detektora obvojnice koja je prouzrokovana neželjenom asinhronom amplitudskom modulacijom u odsustvu ma kog spoljnog referentnog nivoa (referentni nivo je jednak naponu jednosmerne komponente na izlazu detektora koja odgovara kontinualnoj emisiji u odsustvu ma kog spoljnjeg modulišućeg signala);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-1/t-2",
+       "tekst": "2) amplitudno-frekvencijska karakteristika radio-predajnika je:"
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-1"
+    },
+    {
+     "tekst": "– promena devijacije frekvencije u funkciji frekvencije audiofrekvencijskog ulaznog signala konstantnog nivoa; ili",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-2"
+    },
+    {
+     "tekst": "– promena nivoa audiofrekvencijskog ulaznog signala u funkciji frekvencije za konstantnu devijaciju frekvencije;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-1",
+       "tekst": "3) amplitudno-frekvencijska karakteristika radio-prijemnika je promena nivoa audiofrekvencijske izlazne snage u funkciji modulišuće frekvencije izvora ulaznog signala za konstantnu devijaciju frekvencije ulaznog signala;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-2",
+       "tekst": "4) antena je naprava koja se koristi za emisiju ili prijem radio-talasa;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-3",
+       "tekst": "5) audiofrekvencijsko opterećenje je izlazni elektroakustički pretvarač za radio-prijemnik sa integralnim elektroakustičkim pretvaračem na audiofrekvencijama;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-4",
+       "tekst": "6) audiofrekvencijsko ispitno opterećenje je impedancijska mreža koja zamenjuje opterećenje na koje je radio-prijemnik priključen pri normalnim radnim uslovima. Ta mreža simulira impedansu normalnog opterećenja i ma kog voda sa kojim se ono obično upotrebljava;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-5",
+       "tekst": "7) automatska blokada (skvelč) radio-prijemnika je postupak automatskog potiskivanja ma kog audiofrekvencijskog izlaznog signala kad je nivo ulaznog signala ili odnos signala i šuma na izlazu iz radio-prijemnika manji od neke prethodno određene vrednosti;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-6",
+       "tekst": "8) blokiranje radio-prijemnika je smanjenje S + Š+ I i Š+ I za određenu vrednost usled prisustva neželjenog ulaznog signala na određenoj bliskoj frekvenciji;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-7",
+       "tekst": "9) deakcentuacija je postupak obnavljanja relativne amplitude sinusoidalnih komponenata demodulisanog signala na vrednost koju su imale pre nego što je bila primenjena preakcentuacija;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-8",
+       "tekst": "10) devijacija frekvencije je razlika između maksimalne (ili minimalne) – vrednosti trenutne frekvencije i centralne frekvencije u prisustvu modulacije;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-9",
+       "tekst": "11) dimenzije radio-stanice su mere prostora koji zauzima kućište osnovnog radio-uređaja bez prateće opreme koja se može odvojiti;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-10",
+       "tekst": "12) džepna radio-stanica je prenosna radio-stanica koja je podesna da se nosi u odelu, prvenstveno u džepu;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-11",
+       "tekst": "13) efektivna zračena snaga radio-predajnika (sa integralnom antenom) je proizvod snage koja se dovodi anteni i njenog dobitka u posmatranom smeru u odnosu na polutalasni dipol;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-12",
+       "tekst": "14) faktor audiofrekvencijskog harmoničnog izobličenja radio-predajnika je odnos, izražen u procentima, efektivne vrednosti napona drugog harmonika i viših harmonika na izlazu mernog demodulatora i efektivne vrednosti napona svih harmonika, za sinusoidalan audiofrekvencijski ulazni signal određene frekvencije i amplitude;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-13",
+       "tekst": "15) faktor harmoničnog izobličenja radio-prijemnika je odnos, izražen u procentima, efektivne vrednosti napona drugog harmonika i viših harmonika na izlazu iz radio-prijemnika i efektivne vrednosti napona svih harmonika, za određenu audiofrekvencijsku izlaznu snagu i određenu modulišuću frekvenciju i devijaciju frekvencije ulaznog signala;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-14",
+       "tekst": "16) FM nivo šuma i brujanja radio-predajnika je efektivni napon naizmenične komponente na izlazu mernog demodulatora koji je prouzrokovan neželjenom asinhronom frekvencijskom modulacijom u odsustvu ma kog spoljnjeg modulišućeg signala, izražen u dB u odnosu na određeni referentni nivo (referentni nivo je jednak efektivnom naponu naizmenične komponente koja se javlja na izlazu demodulatora pri standardnoj modulaciji radio-predajnika);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-15",
+       "tekst": "17) frekvencijski opseg radio-stanice je opseg frekvencija u okviru kojih radio-stanica može biti podešena za rad;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-16",
+       "tekst": "18) greška frekvencije radio-predajnika je razlika između frekvencije nemodulisanog nosioca i dodeljene frekvencije, izražena u milionitim delovima. Za svrhu merenja, dodeljena frekvencija je ma koja od nazivnih frekvencija;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-17",
+       "tekst": "19) integralna antena je antena koja se smatra integralnim delom radio-uređaja, tj. koja je stalno priključena na radio-uređaj bez upotrebe spoljnjeg voda;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-18",
+       "tekst": "20) maksimalna devijacija frekvencije radio-predajnika je vrednost na koju devijacija frekvencije mora biti ograničena prema propisu;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-19",
+       "tekst": "21) masa radio-stanice je masa osnovnog radio-uređaja i prateće opreme koja je potrebna za njegovu namensku upotrebu;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-20",
+       "tekst": "22) nazivna audiofrekvencijska izlazna snaga radio-prijemnika je snaga koju je odredio proizvođač i koja, pod određenim uslovima rada, treba da bude raspoloživa na izlaznom priključku radio-prijemnika kad je on spojen na određeno opterećenje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-21",
+       "tekst": "23) napon na kraju trajanja baterije je napon opterećene baterije pri kom karakteristike radio-uređaja opadnu na određenu vrednost;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-22",
+       "tekst": "24) nazivna izlazna snaga radio-predajnika je snaga koju je odredio proizvođač i koja, pod određenim uslovima rada, treba da bude raspoloživa na izlaznom priključku radio-predajnika kad je on spojen na određeno opterećenje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-23",
+       "tekst": "25) nivo šuma i brujanja radio-prijemnika je odnos, izražen u dB, neželjene audiofrekvencijske izlazne snage u odsustvu modulacije izvora ulaznog signala i nazivne audiofrekvencijske izlazne snage u prisustvu određene modulacije, za određeni nivo ulaznog signala;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-24",
+       "tekst": "26) odnos S+Š+I i Š+I je skraćena oznaka za odnos, izražen u dB, audiofrekvencijske izlazne snage „Signal + Šum + Izobličenje” i audio-frekvencijske izlazne snage „Šum + Izobličenje”;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-25",
+       "tekst": "27) ograničavanje modulacije radio-predajnika je postupak koji se, po pravilu, vrši u audiofrekvencijskim stepenima, a kojim se sprečava da radio-predajnik, usled modulacije, proizvodi devijaciju frekvencije čija vrednost prelazi maksimalnu devijaciju frekvencije;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-26",
+       "tekst": "28) preakcentacija je postupak povećanja relativne amplitude sinusoidalnih komponenata na višim frekvencijama modulišućeg signala u saglasnosti sa prethodno određenom karakteristikom;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-27",
+       "tekst": "29) prenosna radio-stanica je pokretna radio-stanica koja se može nositi u ruci, na opasaču, ramenu (preko ramena), leđima ili na sličan način, a čiji radio-uređaj, radi sa sopstvenim izvorom napajanja i sopstvenom antenom;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-28",
+       "tekst": "30) radio-predajnik je naprava koja se koristi za pretvaranje audiofrekvencijskih signala namenjenih za prenos govora u zahtevane frekvencijski ili fazno-modulisane radio-frekvencijske signale;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-29",
+       "tekst": "31) radio-prijemnik je naprava koja se koristi za pretvaranje frekvencijskih ili fazno-modulisanih radio-frekvencijskih signala u zahtevane govorne ili audiofrekvencijske signale;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-30",
+       "tekst": "32) radio-stanica je radio-uređaj sa antenom i drugom pomoćnom opremom koja je potrebna za vršenje službe radio-veza;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-31",
+       "tekst": "33) radio-uređaj je radio-predajnik ili radio-prijemnik, ili kombinacija radio-predajnika i radio-prijemnika;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-32",
+       "tekst": "34) referentna osetljivost radio-prijemnika je nivo ulaznog signala sa određenom modulacijom koji prouzrokuje standardni (referentni) odnos S + Š + I i Š + I na izlazu radio-prijemnika i izražava se u vidu elektromotorne sile (ems) izvora ulaznog signala – za radio-prijemnik sa pogodnim priključkom za antenu ili u vidu jačine polja – za radio-prijemnik sa integralnom antenom;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-33",
+       "tekst": "35) selektivnost za susedni kanal radio-prijemnika je odnos, izražen u dB, nivoa neželjenog ulaznog signala na centralnoj frekvenciji (gornjeg ili donjeg) susednog kanala i određenog nivoa željenog ulaznog signala, kad neželjeni ulazni signal sa određenom modulacijom dejstvuje istovremenom sa željenim ulaznim signalom i prouzrokuje određeno smanjenje odnosa S + Š + I i Š + I;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-34",
+       "tekst": "36) slabljenje sporednog intermodulacionog odziva radio-prijemnika je odnos, izražen u dB, nivoa dva neželjena ulazna signala na određenim frekvencijama i određenog nivoa željenog ulaznog signala, kad neželjeni ulazni signali sa određenim modulacijama dejstvuju istovremeno sa željenim ulaznim signalom i prouzrokuju određeno smanjenje odnosa S + Š + I i Š + I;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-35",
+       "tekst": "37) slabljenje sporednog odziva radio-prijemnika je odnos, izražen u dB, nivoa neželjenog ulaznog signala na određenoj sporednoj frekvenciji i određenog nivoa željenog ulaznog signala, kad neželjeni ulazni signal sa određenom modulacijom dejstvuje istovremeno sa željenim ulaznim signalom i prouzrokuje određeno smanjenje odnosa S + Š + I i Š + I;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-36",
+       "tekst": "38) snaga u susednom kanalu radio-predajnika je deo ukupne izlazne snage koji se, pod određenim uslovima modulacije, pojavljuje unutar određene širine opsega smeštenog simetrično u odnosu na centralnu frekvenciju susednog kanala (gornjeg ili donjeg);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-37",
+       "tekst": "39) sporedna emisija radio-predajnika sa integralnom antenom je emisija nastala usled sporedne komponente;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-38",
+       "tekst": "40) sporedna komponenta radio-predajnika (sa pogodnim priključkom za antenu) je komponenta signala na izlazu radio-predajnika na frekvenciji ili u uzanom opsegu frekvencija van potrebnog opsega, čiji nivo može biti smanjen bez uticaja na prenos odgovarajuće informacije. Sporedne komponente obuhvataju harmonične, neharmonične i parazitne komponente, osim komponenata van opsega;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-39",
+       "tekst": "41) sporedna komponenta radio-prijemnika sa pogodnim priključkom za antenu je komponenta signala na ulazu radio-prijemnika, na diskretnoj frekvenciji ili u uzanom opsegu frekvencija;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-40",
+       "tekst": "42) stepen potiskivanja u kanalu radio-prijemnika je odnos, izražen u dB, nivoa neželjenog ulaznog signala na nominalnoj prijemnoj frekvenciji i određenog nivoa željenog ulaznog signala, kad neželjeni ulazni signal sa određenom modulacijom dejstvuje istovremeno sa željenim ulaznim signalom i prouzrokuje određeno smanjenje odnosa S + Š + I i Š + I;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-41",
+       "tekst": "43) standardna ispitna modulacija radio-predajnika je modulacija nastala usled sinusoidalnog ulaznog signala sa standardnom referentnom frekvencijom od 1000 Hz i sa nivoom koji daje devijaciju frekvencije od ± 3 kHz;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-42",
+       "tekst": "44) širina komutacionog opsega višekanalne radio-stanice je frekvencijski opseg unutar kog je moguća komutacija kanala, a da karakteristike radio-stanice ostanu u određenim granicama;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-43",
+       "tekst": "45) širina opsega prihvatljive modulacije radio-prijemnika je dvostruka devijacija frekvencije ulaznog signala koji, doveden na ulaz sa nivoom za 6 dB većim od referentne osetljivosti, proizvodi na izlazu odnos S + Š + I i Š + I jednak odnosu koji je određen za referentnu osetljivost;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-44",
+       "tekst": "46) širina opsega emisije radio-predajnika je širina frekvencijskog opsega van kog je bilo koja diskretna spektralna komponenta ili kontinualna spektralna gustina snage za određenu vrednost niža od prethodno određenog nultog referentnog nivoa;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-45",
+       "tekst": "47) ukupna snaga potrošnje radio-predajnika je snaga kojom se napaja radio-predajnik pri određenim uslovima rada i modulacije, uključujući snagu utrošenu za napajanje pomoćnih naprava potrebnih za normalan rad;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-46",
+       "tekst": "48) ukupan stepen iskorišćenja radio-predajnika je odnos izlazne snage i ukupne snage potrošnje radio-predajnika, izražen obično u procentima;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-47",
+       "tekst": "49) ulazna impedansa radio-prijemnika je odnos kompleksnog napona i struje sinusoidalnog signala dovedenog na ulazne priključke radio-prijemnika;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-48",
+       "tekst": "50) upotrebljiva trajnost baterije (ili izvora napajanja) radio-stanice je vreme izraženo u danima ili časovima za koje radio-stanica može da radi pod određenim uslovima za rad sa prekidima, sa svežom baterijom ili potpuno napunjenim akumulatorom pre nego što se dostigne napon na kraju trajanja baterije;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-49",
+       "tekst": "51) vreme aktiviranja radio-predajnika je vreme koje protekne od trenutka promene stanja radio-predajnika „spreman za rad” na predaju do trenutka u kom snaga nemodulisanog nosioca dostigne vrednost koja je za 3 dB manja od vrednosti u ustaljenom stanju;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-50",
+       "tekst": "52) vreme aktiviranja radio-predajnika je vreme koje protekne od trenutka dovođenja ulaznog signala do trenutka u kom se proizvede određena audiofrekvencijska izlazna snaga;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-51",
+       "tekst": "53) vreme aktiviranja automatske blokade radio-prijemnika je vreme koje protekne od trenutka ukidanja nemodulisanog ulaznog signala određenog nivoa do trenutka u kom audiofrekvencijski šum na izlazu radio-prijemnika padne na određenu vrednost;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3/t-52",
+       "tekst": "54) zračenje kućišta je bilo koje zračenje od radio-stanice, na ma kojoj frekvenciji, a potiče od izvora drukčijih od antene ili antenskog sistema."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OPŠTE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Frekvencijski opseg radio-stanice mora biti unutar 68 MHz do 87,5 MHz, 146 MHz do 174 MHz ili 440 MHz do 470 MHz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OPŠTE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Širina komutacionog opsega višekanalne radio-stanice ne sme biti manja od 0,5% radne frekvencije.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OPŠTE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-stanica iz člana 4. ovog pravilnika mora omogućavati rad najmanje tri kanala.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OPŠTE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Razmak između predajne i prijemne frekvencije, kao i položaj predajne i prijemne frekvencije radio-stanice koja se koristi za simpleksan rad sa dve frekvencije (preko repetitorske radio-stanice) ili za semidupleksan rad, moraju odgovarati, prvenstveno, vrednostima, odnosno zahtevima određenim u sledećoj tabeli:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-1"
+    },
+    {
+     "tekst": "Frekvencijski opseg",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-2"
+    },
+    {
+     "tekst": "Razmak između predajne i prijemne frekvencije",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-3"
+    },
+    {
+     "tekst": "Predajna frekvencija u odnosu na prijemnu frekvenciju",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-4"
+    },
+    {
+     "tekst": "69 MHz do 78 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-5"
+    },
+    {
+     "tekst": "4,5 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-6"
+    },
+    {
+     "tekst": "Viša",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-7"
+    },
+    {
+     "tekst": "78 MHz do 87 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-8"
+    },
+    {
+     "tekst": "4,5 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-9"
+    },
+    {
+     "tekst": "Niža",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-10"
+    },
+    {
+     "tekst": "147 MHz do 156 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-11"
+    },
+    {
+     "tekst": "4,5 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-12"
+    },
+    {
+     "tekst": "Viša",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-13"
+    },
+    {
+     "tekst": "156 MHz do 165 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-14"
+    },
+    {
+     "tekst": "4,5 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-15"
+    },
+    {
+     "tekst": "Niža",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-16"
+    },
+    {
+     "tekst": "165 MHz do 174 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-17"
+    },
+    {
+     "tekst": "4,5 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-18"
+    },
+    {
+     "tekst": "Viša",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-19"
+    },
+    {
+     "tekst": "440 MHz do 460 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-20"
+    },
+    {
+     "tekst": "10,0 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-21"
+    },
+    {
+     "tekst": "Viša",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-22"
+    },
+    {
+     "tekst": "460 MHz do 470 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-23"
+    },
+    {
+     "tekst": "5,0 MHz",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-24"
+    },
+    {
+     "tekst": "Niža",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-25"
+    },
+    {
+     "tekst": "Izuzetno od odredbe stava 1. ovog člana, razmak između predajne i prijemne frekvencije radio-stanice za simpleksan rad sa dve frekvencije ili semidupleksan rad u frekvencijskom opsegu od 69 MHz do 78 MHz može biti do 1 MHz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6/st-26"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OPŠTE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-stanica mora da radi sa tehničkim karakteristikama propisanim u odredbama čl. 18. do 33. i čl. 40 do 55. ovog pravilnika, pri standardnim uslovima ispitivanja, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-7/st-1/t-1",
+       "tekst": "1) standardnom ispitnom naponu napajanja koji je unutar ± 2% napona opterećene baterije merenog posle 10% upotrebljive trajnosti baterije (ili izvora napajanja);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-7/st-1/t-2",
+       "tekst": "2) standardnim atmosferskim uslovima ispitivanja u pogledu temperature, vlažnosti i atmosferskog pritiska, ako su oni u sledećim granicama:"
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-7/st-1"
+    },
+    {
+     "tekst": "– temperatura: +150S do +350S;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-7/st-2"
+    },
+    {
+     "tekst": "– relativna vlažnost: 45% do 75%;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-7/st-3"
+    },
+    {
+     "tekst": "– atmosferski pritisak: 0,86 h 105 Ra do 1,06 h 105 Ra (880 mbar do 1060 mbar).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-7/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OPŠTE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-stanica (radio-uređaj) mora biti proizvedena tako da omogući rad sa prekidima. Tom radu odgovaraju uslovi ispitivanja sa standardnim faktorom upotrebe od:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-8/st-1/t-1",
+       "tekst": "1) 6s prijema sa nazivnom audiofrekvencijskom izlaznom snagom, 6s predaje sa nazivnom radio-frekvencijskom izlaznom snagom i 48s čekanja, pri čemu se taj ciklus ponavlja u toku 8 h – za radio-stanicu koja sadrži radio-predajnik i radio-prijemnik i koja ima snagu potrošnje 1W ili veću od 1W;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-8/st-1/t-2",
+       "tekst": "2) 3s prijema sa nazivnom audiofrekvencijskom izlaznom snagom, 3s predaje se nazivnom radio-frekvencijskom izlaznom snagom i 54s čekanja, pri čemu se taj ciklus ponavlja u toku 8 h – za radio-stanicu koja sadrži radio-predajnik i radio-prijemnik i koja ima snagu potrošnje manju od 1W;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-8/st-1/t-3",
+       "tekst": "3) 3s predaje (ili prijema) sa nazivnom izlaznom snagom i 54s čekanja, pri čemu se taj ciklus ponavlja u toku 8h – za radio-stanicu koja sadrži samo radio-prijemnik."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-8/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OPŠTE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-stanica mora da radi sa tehničkim karakteristikama propisanim u odredbama čl. 34. do 36. i čl. 56. do 58. ovog pravilnika, pri uslovima koji odstupaju od standardnih uslova ispitivanja, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-9/st-1/t-1",
+       "tekst": "1) u opsegu napona izvora napajanja od maksimalnog napona na kraju trajanja baterije (ili izvora napajanja);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-9/st-1/t-2",
+       "tekst": "2) u temperaturnom opsegu od:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-9/st-1/t-2/pt-1",
+         "tekst": "a) –250S do +550S – za prenosnu radio-stanicu;"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-9/st-1/t-2/pt-2",
+         "tekst": "b) –100S do +400S – za džepnu radio-stanicu;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-9/st-1/t-3",
+       "tekst": "3) pri relativnoj vlažnosti do 93 + 2% (–3%) na temperaturi od +400S."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-9/st-1"
+    },
+    {
+     "tekst": "Ispitivanje radio-stanice radi proveravanja njene otpornosti na klimatske uticaje propisane odredbama tač. 2. i 3. stava 1. ovog člana, vrši se prema jugoslovenskim standardima JUS N.A5.705 i JUS. N.A5.710.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-9/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OPŠTE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-stanica pri radu mora da udovoljava tehničkim karakteristikama propisanim ovim pravilnikom. Nijedan pričvršćen deo ne sme biti olabavljen i nijedan pokretan deo ne sme biti pomeren posle dejstva sinusoidalnih vibracija, u svakom od tri smera, sa amplitudom od:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-10/st-1/t-1",
+       "tekst": "1) 0,350 mm – pri uniformnoj promeni frekvencije između 10 Hz i 30 Hz, u toku tri ciklusa od po 5 minuta;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-10/st-1/t-2",
+       "tekst": "2) 0,175 mm – pri uniformnoj promeni frekvencije između 30 Hz i 60 Hz, u toku tri ciklusa od po 5 minuta."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-10/st-1"
+    },
+    {
+     "tekst": "Ispitivanje radio-stanice radi proveravanja njene otpornosti na mehaničke uticaje (vibracije) propisane odredbom stava 1. ovog člana, vrši se prema jugoslovenskom standardu JUS N.A5.730.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-10/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OPŠTE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-stanica mora da radi sa tehničkim karakteristikama propisanim ovim pravilnikom i može da pretrpi samo površinska mehanička oštećenja posle pada na ravan betonski pod sa visine od:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-11/st-1/t-1",
+       "tekst": "1) 50 cm – na svaku od pet bočnih strana ako je u pitanju prenosna radio-stanica;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-11/st-1/t-2",
+       "tekst": "2) 100 cm – na svaku od šest bočnih strana ako je u pitanju džepna radio-stanica."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OPŠTE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upotrebljiva trajnost baterije (ili izvora napajanja) radio-stanice, merena pod standardnim atmosferskim uslovima ispitivanja i pri standardnom faktoru upotrebe dok se ne dostigne napon na kraju trajanja određen u stavu 2. ovog člana, ne sme biti manja od vrednosti date u proizvođačkoj specifikaciji.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-12/st-1"
+    },
+    {
+     "tekst": "Napon na kraju trajanja baterije je dostignut kad je ispunjen bilo koji od niže navedenih uslova:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-12/st-2/t-1",
+       "tekst": "1) ako je izlazna snaga radio-predajnika sa pogodnim priključkom za antenu ili efektivna zračena snaga radio-predajnika sa integralnom antenom manja od svoje nazivne vrednosti za 6 dB;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-12/st-2/t-2",
+       "tekst": "2) ako je greška frekvencije radio-predajnika van propisane tolerancije;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-12/st-2/t-3",
+       "tekst": "3) ako je referentna osetljivost radio-prijemnika veća od svoje nazivne vrednosti za 6 dB."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-12/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OPŠTE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Dimenzije i masa radio-stanice ne smeju biti veće od vrednosti datih u proizvođačkoj specifikaciji.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "1. Tehničke karakteristike radio-predajnika",
+   "pododeljak": "a) Opšte tehničke karakteristike radio-predajnika",
+   "stavovi": [
+    {
+     "tekst": "Nazivna izlazna impedansa radio-predajnika sa pogodnim priključkom za antenu mora biti jednaka 50 oma (nesimetrično).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-14/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "1. Tehničke karakteristike radio-predajnika",
+   "pododeljak": "a) Opšte tehničke karakteristike radio-predajnika",
+   "stavovi": [
+    {
+     "tekst": "Nazivna izlazna snaga radio-predajnika sa pogodnim priključkom za antenu ne sme biti veća od 5W.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-15/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "1. Tehničke karakteristike radio-predajnika",
+   "pododeljak": "a) Opšte tehničke karakteristike radio-predajnika",
+   "stavovi": [
+    {
+     "tekst": "Nazivna efektivna zračena snaga radio-predajnika sa integralnom antenom ne sme biti veća od 2,5W.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-16/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "1. Tehničke karakteristike radio-predajnika",
+   "pododeljak": "a) Opšte tehničke karakteristike radio-predajnika",
+   "stavovi": [
+    {
+     "tekst": "Idealna karakteristika preakcentuacije radio-predajnika, unutar audiofrekvencijskog opsega od 300 Hz do 3000 Hz, mora imati porast sa strminom od 6 dB po oktavi (crtež br. 1).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-17/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "1. Tehničke karakteristike radio-predajnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Greška frekvencije, merena posle „zagrevanja” od 1 minuta i posle rada u uslovima predaje od 5s, mora biti unutar sledećih tolerancija:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-18/st-1/t-1",
+       "tekst": "1) ±20 h 10–6 – za radio-predajnik koji se koristi u frekvencijskom opsegu od 68 MHz do 87,5 MHz;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-18/st-1/t-2",
+       "tekst": "2) ±10 h 10–6 – za radio-predajnik koji se koristi u frekvencijskom opsegu od 146 MHz do 174 MHz;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-18/st-1/t-3",
+       "tekst": "3) ±7,5 h 10–6 – za radio-predajnik koji se koristi u frekvencijskom opsegu od 440 MHz do 470 MHz."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-18/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "1. Tehničke karakteristike radio-predajnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Izlazna snaga radio-predajnika sa pogodnim priključkom za antenu ili efektivna zračena snaga (u smeru maksimalne jačine polja) radio-predajnika sa integralnom antenom može da odstupa od svoje nazivne vrednosti najviše za ±1,5 dB.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-19/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "1. Tehničke karakteristike radio-predajnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Širina opsega emisije radio-predajnika, merena pri modulaciji nastaloj usled sinusoidalnog ulaznog signala sa frekvencijom od 2500 Hz i sa nivoom za 16 dB većim od nivoa koji, na frekvenciji od 1000 Hz, daje devijaciju frekvencije od ±2,5 kHz, ne sme biti veća od 16 kHz – na nivou od 25 dB u odnosu na nivo nemodulisanog nosioca.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-20/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "1. Tehničke karakteristike radio-predajnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Snaga u susednom kanalu, merena u okviru širine opsega od 16 kHz i pri modulaciji nastaloj usled sinusoidalog ulaznog signala sa frekvencijom od 1250 Hz i sa nivoom za 20 dB većim od nivoa koji daje devijaciju frekvencije od ±3 kHz, mora biti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-21/st-1/t-1",
+       "tekst": "1) 2,5 µW ili manja od 2,5 µW – za radio-predajnik sa izlaznom snagom do 2,5 W;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-21/st-1/t-2",
+       "tekst": "2) najmanje za 60 dB ispod snage nosioca – za radio-predajnik sa izlaznom snagom većom od 2,5 W."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-21/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "1. Tehničke karakteristike radio-predajnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Snaga bilo koje sporedne komponente radio-predajnika sa pogodnim priključkom za antenu, merena u odsustvu modulacije na ma kojoj diskretnoj frekvenciji u području od najniže radio-frekvencije proizvedene u radio-uređaju do desetog harmonika frekvencije nosioca, ne sme biti veća od 25 µW.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-22/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "1. Tehničke karakteristike radio-predajnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Efektivna zračena snaga bilo koje sporedne emisije radio-predajnika sa integralnom antenom, merena u odsustvu modulacije na ma kojoj diskretnoj frekvenciji u području od 30 MHz do desetog harmonika frekvencije nosioca, ne sme biti veća od 25 µW.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-23/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "1. Tehničke karakteristike radio-predajnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Ekvivalentna efektivna snaga zračenja kućišta radio-predajnika sa pogodnim priključkom za antenu, merena u odsustvu modulacije na bilo kojoj sporednoj frekvenciji u području određenom u članu 23. ovog pravilnika i pod uslovom da je radio uređaj priključen na veštačko opterećenje koje ne zrači, ne sme biti veća od 25 µW.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-24/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "1. Tehničke karakteristike radio-predajnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Ograničavanje modulacije radio-predajnika mora obezbeđivati da, pri sinusoidalnom ulaznom signalu sa bilo kojom frekvencijom u opsegu od 300 Hz do 3000 Hz i sa nivoom za 10 dB većim od nivoa za standardnu ispitnu modulaciju, devijacija frekvencije ne prelazi ±5 kHz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-25/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "1. Tehničke karakteristike radio-predajnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Akustički pritisak ispred membrane mikrofona radio-predajnika, koji daje standardnu ispitnu modulaciju, ne sme biti veći od 93 dB (20 µRa).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-26/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "1. Tehničke karakteristike radio-predajnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "FM nivo šuma i brujanja radio-predajnika, meren u odnosu na referentni nivo koji se javlja na izlazu demodulatora sa odgovarajućom mrežom za deakcentuaciju i pri standardnoj ispitnoj modulaciji, ne sme biti veći od –40 dB.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-27/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "1. Tehničke karakteristike radio-predajnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "AM nivo šuma i brujanja radio-predajnika ne sme biti veći od 2%.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-28/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "1. Tehničke karakteristike radio-predajnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Amplitudno-frekvencijska karakteristika radio-predajnika, merena pri konstantnom nivou ulaznog signala koji na referentnoj frekvenciji od 1000 Hz daje devijaciju frekvencije od ±1 kHz, mora:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-29/st-1/t-1",
+       "tekst": "1) biti unutar granica prikazanih na crtežu br. 1, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo – za modulišuće frekvencije od 300 Hz do 3000 Hz;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-29/st-1/t-2",
+       "tekst": "2) imati pad sa strminom od najmanje 12 dB po oktavi – za modulišuće frekvencije od 3 kHz do 15 kHz."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-29/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "1. Tehničke karakteristike radio-predajnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Faktor audiofrekvencijskog harmoničnog izobličenja radio-predajnika, meren pri standardnoj ispitnoj modulaciji i pri uključenoj mreži za deakcentuaciju u demodulatoru, ne sme biti veći od 7%.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-30/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "1. Tehničke karakteristike radio-predajnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Vreme aktiviranja radio-predajnika ne sme biti veće od 100 ms.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-31/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "1. Tehničke karakteristike radio-predajnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Ukupna snaga potrošnje radio-predajnika ne sme biti veća od vrednosti date u proizvođačkoj specifikaciji.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-32/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "1. Tehničke karakteristike radio-predajnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Ukupna snaga potrošnje radio-predajnika ne sme biti veća od vrednosti date u proizvođačkoj specifikaciji.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-33/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "1. Tehničke karakteristike radio-predajnika",
+   "pododeljak": "v) Tehničke karakteristike radio-predajnika pod uslovima koji odstupaju od standardnih uslova ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Pri promeni napona izvora napajanja u propisanom opsegu (član 9. stav 1. tačka 1), radio-predajnik u pogledu tehničkih karakteristika, mora ispunjavati sledeće zahteve:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-34/st-1/t-1",
+       "tekst": "1) greška frekvencije (član 18) mora biti unutar propisane tolerancije;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-34/st-1/t-2",
+       "tekst": "2) izlazna snaga ili efektivna zračena snaga (član 19) može biti manja od svoje nazivne vrednosti najviše za 6 dB."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-34/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "1. Tehničke karakteristike radio-predajnika",
+   "pododeljak": "v) Tehničke karakteristike radio-predajnika pod uslovima koji odstupaju od standardnih uslova ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Pri promeni temperature okoline u propisanom opsegu (član 9. stav 1. tačka 2) radio-predajnik, u pogledu tehničkih karakteristika, mora ispunjavati sledeće zahteve:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-35/st-1/t-1",
+       "tekst": "1) greška frekvencije (član 18) mora biti unutar popisane tolerancije;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-35/st-1/t-2",
+       "tekst": "2) izlazna snaga (član 19) može biti manja od svoje nazivne vrednosti najviše za 3 dB;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-35/st-1/t-3",
+       "tekst": "3) FM nivo šuma i brujanja (član 27) može biti veći od svoje nazivne vrednosti najviše za 10 dB."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-35/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "1. Tehničke karakteristike radio-predajnika",
+   "pododeljak": "v) Tehničke karakteristike radio-predajnika pod uslovima koji odstupaju od standardnih uslova ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Pri promeni relativne vlažnosti okoline do propisane granične vrednosti (član 9. stav 1. tačka 3) radio-predajnik, u pogledu tehničkih karakteristika, mora ispunjavati sledeće zahteve:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-36/st-1/t-1",
+       "tekst": "1) greška frekvencije (član 18) mora biti unutar propisane tolerancije;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-36/st-1/t-2",
+       "tekst": "2) izlazna snaga (član 19) može biti manja od svoje nazivne vrednosti najviše za 3 dB;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-36/st-1/t-3",
+       "tekst": "3) FM nivo šuma i brujanja (član 27) može biti veći od svoje nazivne vrednosti najviše za 6 dB."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-36/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-36"
+  },
+  {
+   "broj": "37",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "2. Tehničke karakteristike radio-prijemnika",
+   "pododeljak": "a) Opšte tehničke karakteristike radio-prijemnika",
+   "stavovi": [
+    {
+     "tekst": "Nazivna ulazna impedansa radio-prijemnika sa pogodnim priključkom za antenu mora biti jednaka 50 oma (nesimetrično).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-37/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-37"
+  },
+  {
+   "broj": "38",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "2. Tehničke karakteristike radio-prijemnika",
+   "pododeljak": "a) Opšte tehničke karakteristike radio-prijemnika",
+   "stavovi": [
+    {
+     "tekst": "Nazivna audiofrekvencijska izlazna snaga ne sme biti manja od:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-38/st-1/t-1",
+       "tekst": "1) 200 mW – za radio-prijemnik sa zvučnikom;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-38/st-1/t-2",
+       "tekst": "2) 1 mW – za radio-prijemnik sa slušalicom."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-38/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-38"
+  },
+  {
+   "broj": "39",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "2. Tehničke karakteristike radio-prijemnika",
+   "pododeljak": "a) Opšte tehničke karakteristike radio-prijemnika",
+   "stavovi": [
+    {
+     "tekst": "Idealna karakteristika deakcentuacije radio-prijemnika, unutar audiofrekvencijskog opsega od 300 Hz do 3000 Hz, mora imati pad sa strminom od 6 dB po oktavi.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-39/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-39"
+  },
+  {
+   "broj": "40",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "2. Tehničke karakteristike radio-prijemnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Referentna osetljivost, merena pri standardnoj modulaciji ulaznog signala (modulaciji nastaloj usled sinusoidalnog signala sa frekvencijom od 1000 Hz i sa nivoom koji daje devijaciju frekvencije od ±3 kHz) i pri standardnom (referentnom) odnosu S + Š + I/Š + I od 12 dB, ne sme biti veća od:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-40/st-1/t-1",
+       "tekst": "1) 2µV (ems) – za radio-prijemnika pogodnim priključkom za antenu koji se koristi u prenosnoj ili džepnoj radio-stanici;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-40/st-1/t-2",
+       "tekst": "2) 26 dB (µV/m) – za radio-prijemnik sa integralnom antenom koji se koristi u prenosnoj radio-stanici;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-40/st-1/t-3",
+       "tekst": "3) 32 dB (µV/m) – za radio-prijemnik sa integralnom antenom koji se koristi u džepnoj radio-stanici."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-40/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-40"
+  },
+  {
+   "broj": "41",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "2. Tehničke karakteristike radio-prijemnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Širina opsega prihvatljive modulacije radio-prijemnika, merena pri modulišućoj frekvenciji od 1000 Hz, ne sme biti manja od 100 kHz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-41/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-41"
+  },
+  {
+   "broj": "42",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "2. Tehničke karakteristike radio-prijemnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Stepen potiskivanja u kanalu radio-prijemnika, meren pri nivou željenog signala jednakom referentnoj osetljivosti, pri standardnoj modulaciji željenog ulaznog signala, pri modulaciji neželjenog ulaznog signala jednakoj modulaciji nastaloj usled sinusoidalnog signala sa frekvencijom od 400 Hz i sa nivoom koji daje devijaciju frekvencije od ±3 kHz, pri razlici frekvencija neželjenog i željenog ulaznog signala manjoj od 300 Hz i pri smanjenju odnosa S + Š + I/Š + I za 6 dB, ne sme biti manji od – 8 dB.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-42/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-42"
+  },
+  {
+   "broj": "43",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "2. Tehničke karakteristike radio-prijemnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Selektivnost za susedni kanal radio-prijemnika, merena pri nivou željenog ulaznog signala jednakom referentnoj osetljivosti, pri standardnoj modulaciji željenog ulaznog signala, pri modulaciji neželjenog ulaznog signala jednakoj modulaciji nastaloj usled sinusoidalnog signala sa frekvencijom od 400 Hz i sa nivoom koji daje devijaciju frekvencije od ±3 kHz i pri smanjenju odnosa S + Š + I/Š + I za 6 dB, ne sme biti manja od 60 dB.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-43/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-43"
+  },
+  {
+   "broj": "44",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "2. Tehničke karakteristike radio-prijemnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Slabljenje sporednog intermodulacionog odziva, mereno pri nivou željenog ulaznog signala jednakom referentnoj osetljivosti, pri standardnoj modulaciji željenog ulaznog signala, pri frekvenciji prvog neželjenog nemodulisanog ulaznog signala jednakoj f0 + Df (ili f0 – Df) (gde je: f0 – frekvencija željenog ulaznog signala i Df = 25 kHz) pri frekvenciji drugog neželjenog ulaznog signala jednakoj f0 + 2Df (ili f0 – 2Df), pri modulaciji drugog neželjenog ulaznog signala jednakoj modulaciji nastaloj usled sinusoidalnog signala sa frekvencijom od 400 Hz i sa nivoom koji daje devijaciju frekvencije od ±3 kHz i pri smanjenju odnosa odnosa S + Š + I/Š + I za 6 dB, ne sme biti manje od:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-44/st-1/t-1",
+       "tekst": "1) 60 dB – za radio-prijemnik koji se koristi u prenosnoj radio-stanici;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-44/st-1/t-2",
+       "tekst": "2) 55 dB – za radio-prijemnik koji se koristi u džepnoj radio-stanici."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-44/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-44"
+  },
+  {
+   "broj": "45",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "2. Tehničke karakteristike radio-prijemnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Slabljenje sporednog odziva, mereno pri nivou željenog ulaznog signala jednakom referentnoj osetljivosti, pri standardnoj modulaciji željenog ulaznog signala, pri modulaciji neželjenog ulaznog signala jednakoj modulaciji nastaloj usled sinusoidalnog signala sa frekvencijom od 400 Hz i sa nivoom koji daje devijaciju frekvencije od ±3 kHz, pri frekvenciji neželjenog ulaznog signala jednakoj međufrekvenciji, simetričnoj frekvenciji i bilo kojoj drugoj sporednoj frekvenciji u frekvencijskom području od najniže radio-frekvencije pojačavane u radio-uređaju do dvostruke frekvencije željenog ulaznog signala i pri smanjenju odnosa S + Š + I/Š+I za 6 dB, ne sme biti manje od:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-45/st-1/t-1",
+       "tekst": "1) 60 dB – za radio-prijemnik koji se koristi u prenosnoj radio-stanici;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-45/st-1/t-2",
+       "tekst": "2) 55 dB – za radio-prijemnik koji se koristi u džepnoj radio-stanici."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-45/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-45"
+  },
+  {
+   "broj": "46",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "2. Tehničke karakteristike radio-prijemnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Nivo neželjenog nemodulisanog ulaznog signala koji prouzrokuje blokiranje radio-prijemnika, meren pri nivou željenog ulaznog signala jednakom referentnoj osetljivosti, pri standardnoj modulaciji željenog ulaznog signala, pri frekvenciji neželjenog ulaznog signala jednakoj f0 + Df (ili f0 – Df) (gde je: f0 – frekvencija željenog ulaznog signala, a Df ³ 0,01 f0) i pri smanjenju odnosa S + Š + I/Š + I za 6 dB, mora biti najmanje 80 dB iznad referentne osetljivosti.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-46/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-46"
+  },
+  {
+   "broj": "47",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "2. Tehničke karakteristike radio-prijemnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Snaga bilo koje sporedne komponente radio-prijemnika sa pogodnim priključkom za antenu ili efektivna zračena snaga bilo kog sporednog zračenja radio-prijemnika sa integralnom antenom, merena na osnovnoj frekvenciji, harmoničnim i potharmoničnim frekvencijama lokalnog oscilatora, kao i ma kojoj drugoj diskretnoj frekvenciji u području od najniže radio-frekvencije proizvedene u radio-uređaju do 1000 MNz, ne sme biti veća od 20 nW.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-47/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-47"
+  },
+  {
+   "broj": "48",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "2. Tehničke karakteristike radio-prijemnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Audiofrekvencijska izlazna snaga radio-prijemnika, merena pri standardnoj modulaciji ulaznog signala, pri nivou ulaznog signala većem od referentne osetljivosti za 60 dB i pri faktoru harmoničnog izobličenja jednakom ili manjem od granične vrednosti određene u članu 49. ovog pravilnika, ne sme biti manja od svoje nazvine vrednosti.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-48/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-48"
+  },
+  {
+   "broj": "49",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "2. Tehničke karakteristike radio-prijemnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Faktor harmoničnog izobličenja radio-prijemnika, meren pri standardnoj modulaciji ulaznog signala, pri nivou ulaznog signala većem od referentne osetljivosti za 60 dB i pri nazivnoj audiofrekvencijskoj izlaznoj snazi, ne sme biti veći od 7%.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-49/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-49"
+  },
+  {
+   "broj": "50",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "2. Tehničke karakteristike radio-prijemnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Akustički pritisak, meren na 50 cm od zvučnika pri standardnoj modulaciji ulaznog signala i pri nazivnoj audiofrekvencijskoj izlaznoj snazi, ne sme biti manji od:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-50/st-1/t-1",
+       "tekst": "1) 80 dB (20 µRa) + 10 log (audiofrekvencijska izlazna snaga, u W) – za radio-prijemnik koji se koristi u prenosnoj radio-stanici;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-50/st-1/t-2",
+       "tekst": "2) 70 dB (20 µRa) + 10 log (audiofrekvencijska izlazna snaga, u W) – za radio-prijemnik koji se koristi u džepnoj radio-stanici."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-50/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-50"
+  },
+  {
+   "broj": "51",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "2. Tehničke karakteristike radio-prijemnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Nivo šuma i brujanja radio-prijemnika, meren pri nivou ulaznog signala većem od referentne osetljivosti za 60 dB i pri audiofrekvencijskoj izlaznoj snazi, u prisustvu standardne modulacije, jednakoj svojoj nazivnoj vrednosti, ne sme biti veći od – 40 dB.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-51/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-51"
+  },
+  {
+   "broj": "52",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "2. Tehničke karakteristike radio-prijemnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Amplitudno-frekvencijska karakteristika radio-prijemnika, merena pri promeni modulišuće frekvencije od 300 Hz do 3000 Hz, pri nivou ulaznog signala većem od referentne osetljivosti za 60 dB, pri konstantnoj devijaciji frekvencije ulaznog signala od +1 kHz i pri audiofrekvencijskoj izlaznoj snazi, na referentnoj frekvenciji od 1000 Hz, manjoj od njene nazivne vrednosti za oko 12 dB, može da odstupa od idealne karakteristike deakcentuacije (član 39) najviše za:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-52/st-1/t-1",
+       "tekst": "1) +1 dB i – 3 dB – za audiofrekvencijsko ispitno opterećenje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-52/st-1/t-2",
+       "tekst": "2) +2 dB i – 10 dB – za audiofrekvencijsko opterećenje koje se koristi u normalnom radu."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-52/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-52"
+  },
+  {
+   "broj": "53",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "2. Tehničke karakteristike radio-prijemnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Osetljivost automatske blokade, merena pri standardnoj modulaciji ulaznog signala i pod uslovom da je regulator te osetljivosti postavljen na donju granicu opsega podešavanja (na „prag”), ne sme biti veća od nivoa ulaznog signala kom odgovara odnos S + Š + I/Š + I od:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-53/st-1/t-1",
+       "tekst": "1) 8 dB – za radio-prijemnik koji se koristi u prenosnoj radio-stanici;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-53/st-1/t-2",
+       "tekst": "2) 10 dB – za radio-prijemnik koji se koristi u džepnoj radio-stanici."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-53/st-1"
+    },
+    {
+     "tekst": "Osetljivost automatske blokade radio-prijemnika, merena pri standardnoj modulaciji ulaznog signala i pod uslovom da je regulator te osetljivosti postavljen na gornju granicu opsega podešavanja, može biti veća od referentne osetljivosti najviše za 20 dB.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-53/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-53"
+  },
+  {
+   "broj": "54",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "2. Tehničke karakteristike radio-prijemnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Vreme aktiviranja radio-prijemnika, mereno pri nivou ulaznog signala većem od referentne osetljivosti za 12 dB, pri standardnoj modulaciji ulaznog signala i pod uslovom da je regulator automatske blokade postavljen na „prag\" osetljivosti, ne sme biti veće od 150 ms.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-54/st-1"
+    },
+    {
+     "tekst": "Ispitivanje radio-prijemnika sa pogodnim priključkom za antenu, radi proveravanja njegove saobraznosti sa propisanom tehničkom karakteristikom iz stava 1. ovog člana, vrši se prema blok-šemi prikazanoj na crtežu br. 2, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-54/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-54"
+  },
+  {
+   "broj": "55",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "2. Tehničke karakteristike radio-prijemnika",
+   "pododeljak": "b) Tehničke karakteristike radio-predajnika pod standardnim uslovima ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Vreme aktiviranja automatske blokade radio-prijemnika, mereno pri nivou ulaznog signala većem od referentne osetljivosti za 12 dB, pod uslovom da je ulazni signal nemodulisan i pod uslovom da je regulator automatske blokade postavljen na „prag” osetljivosti, ne sme biti veće od 250 ms.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-55/st-1"
+    },
+    {
+     "tekst": "Ispitivanje radio-prijemnika sa pogodnim priključkom za antenu, radi proveravanja njegove saobraznosti sa propisanom tehničkom karakteristikom iz stava 1. ovog člana, vrši se prema blok-šemi prikazanoj na crtežu br. 3, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-55/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-55"
+  },
+  {
+   "broj": "56",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "2. Tehničke karakteristike radio-prijemnika",
+   "pododeljak": "v) Tehničke karakteristike radio-prijemnika pod uslovima koji odstupaju od standardnih uslova ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Pri primeni napona izvora napajanja u propisanom opsegu (član 9. stav 1. tačka 1) radio-prijemnik, u pogledu tehničkih karakteristika, mora ispunjavati sledeće zahteve:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-56/st-1/t-1",
+       "tekst": "1) referentna osetljivost (član 40) može biti veća od svoje nazivne vrednosti najviše za 6 dB;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-56/st-1/t-2",
+       "tekst": "2) audiofrekvencijska izlazna snaga (član 48) može se promeniti najviše za 3 dB u odnosu na vrednost pod standardnim uslovima ispitivanja (regulator audiofrekvencijskog pojačanja može se podesiti);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-56/st-1/t-3",
+       "tekst": "3) osetljivost automatske blokade (član 53) može biti veća od svoje nazivne vrednosti najviše za 6 dB."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-56/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-56"
+  },
+  {
+   "broj": "57",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "2. Tehničke karakteristike radio-prijemnika",
+   "pododeljak": "v) Tehničke karakteristike radio-prijemnika pod uslovima koji odstupaju od standardnih uslova ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Pri promeni temperature okoline u propisanom opsegu (član 9. stav 1. tačka 2) radio-prijemnik, u pogledu tehničkih karakteristika, mora ispunjavati sledeće zahteve:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-57/st-1/t-1",
+       "tekst": "1) referentna osetljivost (član 40) može biti veća od svoje nazivne vrednosti najviše za 6 dB;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-57/st-1/t-2",
+       "tekst": "2) širina opsega prihvatljive modulacije (član 41) može biti manja od svoje nazivne vrednosti najviše za 20%;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-57/st-1/t-3",
+       "tekst": "3) selektivnost, za susedni kanal (član 43) može biti manja od svoje nazivne vrednosti najviše za 12 dB;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-57/st-1/t-4",
+       "tekst": "4) audiofrekvencijska izlazna snaga (član 48) može biti manja od svoje nazivne vrednosti najviše za 3 dB;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-57/st-1/t-5",
+       "tekst": "5) nivo šuma i brujanja (član 51) može biti veći od svoje nazivne vrednosti najviše za 10 dB;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-57/st-1/t-6",
+       "tekst": "6) osetljivost automatske blokade (član 53) može biti veća od svoje nazivne vrednosti najviše za 6 dB."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-57/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-57"
+  },
+  {
+   "broj": "58",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNE ODREDBE O TEHNIČKIM KARAKTERISTIKAMA RADIO-STANICA",
+   "odeljak": "2. Tehničke karakteristike radio-prijemnika",
+   "pododeljak": "v) Tehničke karakteristike radio-prijemnika pod uslovima koji odstupaju od standardnih uslova ispitivanja",
+   "stavovi": [
+    {
+     "tekst": "Pri promeni relativne vlažnosti okoline do propisane granične vrednosti (član 9. stav 1. tačka 3) radio-prijemnik, u pogledu tehničkih karakteristika, mora ispunjavati sledeće zahteve:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-58/st-1/t-1",
+       "tekst": "1) referentna osetljivost (član 40) može biti veća od svoje nazivne vrednosti najviše za 10 dB;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-58/st-1/t-2",
+       "tekst": "2) širina opsega prihvatljive modulacije (član 41) može biti manja od svoje nazivne vrednosti najviše za 20%;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-58/st-1/t-3",
+       "tekst": "3) selektivnost za susedni kanal (član 43) može biti manja od svoje nazivne vrednosti najviše za 12 dB;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-58/st-1/t-4",
+       "tekst": "4) audiofrekvencijska izlazna snaga (član 48) može biti manja od svoje nazivne vrednosti najviše za 3 dB;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-58/st-1/t-5",
+       "tekst": "5) nivo šuma i brujanja (član 51) može biti veći od svoje nazivne vrednosti najviše za 10 dB;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-58/st-1/t-6",
+       "tekst": "6) osetljivost automatske blokade (član 53) može biti veća od svoje nazivne vrednosti najviše za 10 dB."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-58/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-58"
+  },
+  {
+   "broj": "59",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radio-stanice proizvedene i uvezene za domaće tržište, odnosno puštene u rad pre dana stupanja na snagu ovog pravilnika, koje u pogledu tehničkih karakteristika ne ispunjavaju zahteve propisane ovim pravilnikom, mogu da se prodaju, odnosno da rade do svoje amortizacije ako ne prouzrokuju štetne radio-smetnje drugim radio-stanicama.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-59/st-1"
+    },
+    {
+     "tekst": "Izuzetno od odredbe stava 1. ovog člana, ako radio-stanice koje su puštene u rad pre dana stupanja na snagu ovog pravilnika prouzrokuju štetne radio-smetnje drugim radio-stanicama, njihove tehničke karakteristike u pogledu radio-smetnji moraju se uskladiti sa odredbama ovog pravilnika u roku od šest meseci od dana kad se utvrdi da stvaraju štetne radio-smetnje ili moraju prestati da rade.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-59/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-59"
+  },
+  {
+   "broj": "60",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Domaći proizvođači radio-stanica mogu do 1. januara 1985. godine proizvoditi radio-stanice koje će raditi do svoje amortizacije a koje u pogledu tehničkih karakteristika moraju da ispunjavaju sledeće zahteve:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-60/st-1/t-1",
+       "tekst": "1) donja granica temperaturnog opsega za prenosnu radio-stanicu mora biti jednaka – 100S (član 9. stav 1. tačka 2. alineja 1);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-60/st-1/t-2",
+       "tekst": "2) slabljenje sporednog intermodulacionog odziva (član 44. tačka 1) ne sme biti manje od 40 dB."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-60/st-1"
+    },
+    {
+     "tekst": "Ako radio-stanice iz stava 1. ovog člana posle puštanja u rad prouzrokuju štetne radio-smetnje drugim radio-stanicama, proizvođač takvih radio-stanica je dužan da, u roku od šest meseci od dana kad se utvrdi da radio-stanice iz tog stava prouzrokuju štetne radio-smetnje, uskladi njihove tehničke karakteristike u pogledu radio-smetnji sa odredbama ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-60/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-60"
+  },
+  {
+   "broj": "61",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom listu SFRJ\".",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-61/st-1"
+    },
+    {
+     "tekst": "Br. 3355/1",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-61/st-2/t-1",
+       "tekst": "7. juna 1983. godine"
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-61/st-2"
+    },
+    {
+     "tekst": "Beograd",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-61/st-3"
+    },
+    {
+     "tekst": "Predsednik",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-61/st-4"
+    },
+    {
+     "tekst": "Saveznog komiteta za",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-61/st-5"
+    },
+    {
+     "tekst": "saobraćaj i veze,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-61/st-6"
+    },
+    {
+     "tekst": "mr Nazimi Mustafa, s.r.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-61/st-7"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-karakteristikama-prenosnih-i-dzepnih-radio-stanica/cl-61"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "61",
+   "tekst": [
+    "Prilozi",
+    "Crtež br. 1",
+    "Crtež br. 2",
+    "Crtež br. 3"
+   ]
+  }
+ ]
+}

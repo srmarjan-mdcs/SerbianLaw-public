@@ -1,0 +1,86 @@
+{
+  "id": "pravilnik-o-programu-i-rokovima-za-odrzavanje-seminara-nacinu-polaganja-ispita-provere-zna",
+  "naziv": "Pravilnik o programu i rokovima za održavanje seminara, načinu polaganja ispita provere znanja i izgledu i sadržaju obrasca dozvole (licence) za instruktora vožnje",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za infrastrukturu i energetiku",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-saobracaja-na-putevima",
+      "clanovi": [
+        "225"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-03-21"
+    },
+    {
+      "broj": "94/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "106/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-08-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "106/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/41c8c2cc-08b9-4191-ae18-4f7936d955b5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/41c8c2cc-08b9-4191-ae18-4f7936d955b5?lawActId=430835",
+    "pis_guid": "41c8c2cc-08b9-4191-ae18-4f7936d955b5",
+    "pis_id": 430835,
+    "verzija_guid": "67499676-8486-428D-A3E2-4ED4017B1BBB",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2012/21/4",
+    "glasnici_u_pis": [
+      "21/2012",
+      "94/2018",
+      "106/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "984009f55b5ae85db25133f08ce1b811d1af62621b902a9fbd4237f38a46853e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[94/2018].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 10 brojeva članova: 6, 7, 8, 9, 10, 11, 12, 13, 14, 15"
+    },
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 21/2012, 4/2018, 106/2020; registar: 21/2012, 94/2018, 106/2020"
+    }
+  ]
+}

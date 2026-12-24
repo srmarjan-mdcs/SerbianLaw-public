@@ -1,0 +1,764 @@
+{
+ "akt": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda",
+ "verzija": "96/2026",
+ "uvod": [
+  "Na osnovu člana 15g stav 17. i člana 15d stav 5. Zakona o Registru administrativnih postupaka („Službeni glasnik RS”, br. 44/21 i 109/25), člana 17. stav 1. i člana 42. stav 1. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 ‒ ispravka, 101/07, 65/08, 16/11, 68/12 ‒ US, 72/12, 7/14 ‒ US, 44/14 i 30/18 ‒ dr. zakon),",
+  "Vlada donosi",
+  "UREDBU",
+  "o vođenju i funkcionisanju Jedinstvene evidencije neporeskih prihoda",
+  "\"Službeni glasnik RS\", broj 96 od 9. oktobra 2026."
+ ],
+ "sluzbeni_glasnik": [
+  "96/2026"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet uređivanja",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovom uredbom bliže se uređuje način vođenja i funkcionisanja Jedinstvene evidencije neporeskih prihoda (u daljem tekstu: Evidencija), kao posebnog elektronskog modula u okviru Registra administrativnih postupaka (u daljem tekstu: Registar), način povezivanja podataka o neporeskim prihodima sa administrativnim postupcima i Pravno-informacionim sistemom, bliža sadržina podataka, postupak upisa, izmene, brisanja i potvrđivanja ispravnosti podataka u Evidenciji, statusi neporeskih prihoda kao i način razmene i prenosa podataka iz Evidencije u druge informacione sisteme, uključujući sistem za elektronsko plaćanje, informacioni sistem Uprave za trezor i Nacionalni spoljnotrgovinski jednošalterski sistem.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-1/st-1"
+    }
+   ],
+   "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Sadržina Evidencije",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Evidencija, u skladu sa Zakonom, sadrži:",
+     "tacke": [
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-2/st-1/t-1",
+       "tekst": "1) pojedinačne evidencije neporeskih prihoda uspostavljene na osnovu pojedinačnih propisa koji čine pravni osnov za naplatu neporeskih prihoda;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-2/st-1/t-2",
+       "tekst": "2) podatke o taksama u smislu zakona koji uređuje republičke administrativne takse i taksama koje utvrđuje i naplaćuje organ autonomne pokrajine ili jedinice lokalne samouprave (u daljem tekstu: takse);"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-2/st-1/t-3",
+       "tekst": "3) podatke o svim naknadama za korišćenje javnih dobara propisanih zakonom ili aktom čiji je pravni osnov uređen zakonom kojim se uređuju naknade za korišćenje javnih dobara (u daljem tekstu: naknade);"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-2/st-1/t-4",
+       "tekst": "4) podatke o drugim neporeskim prihodima koje propisuju ili utvrđuju organi državne uprave, teritorijalne autonomije, lokalne samouprave, posebne organizacije ili lica kojima je povereno javno ovlašćenje, a koje se naplaćuju za obavljanje njihovih poslova u administrativnim postupcima u skladu sa zakonom kojim se uređuju administrativni postupci (u daljem tekstu: drugi neporeski prihodi);"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-2/st-1/t-5",
+       "tekst": "5) podatke o obveznicima upisa u Evidenciju;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-2/st-1/t-6",
+       "tekst": "6) analitičke alate koji omogućavaju izveštavanje o taksama, naknadama i drugim neporeskih prihodima, statusima pojedinačnih evidencija, po nazivu propisa ili neporeskog prihoda koji predstavlja pravni osnov i drugim zadatim kriterijumima;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-2/st-1/t-7",
+       "tekst": "7) veb-servise i druge tehničke mehanizme povezivanja i razmene podataka sa Registrom i Portalom Registra koji omogućavaju povezivanje podataka o administrativnim postupcima i zahtevima sa odgovarajućim neporeskim prihodima i pretragu i uvid u podatke o njima;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-2/st-1/t-8",
+       "tekst": "8) veb-servise i druge tehničke mehanizme povezivanja i razmene podataka sa IKT sistemima koji omogućavaju obradu podataka o neporeskim prihodima kao što su servisi za elektronska plaćanja, jedinstveni šalteri pojedinih organa i slično."
+      }
+     ],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-2/st-1"
+    },
+    {
+     "tekst": "Podaci o taksama, naknadama i drugim neporeskim prihodima iz stava 1. tač. 2–4) ovog člana vode se u okviru Evidencije u pojedinačnim evidencijama.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-2/st-2"
+    }
+   ],
+   "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Upis u Evidenciju",
+   "deo": null,
+   "glava": "II. FUNKCIONISANJE EVIDENCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upis, izmena i brisanje podataka o taksama, naknadama i drugim neporeskim prihodima vrši se korišćenjem posebnog modula Registra, popunjavanjem odgovarajućih polja, u skladu sa Uputstvom za korišćenje Evidencije, koje se objavljuje na Portalu Registra.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-3/st-1"
+    }
+   ],
+   "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Korisničke uloge",
+   "deo": null,
+   "glava": "II. FUNKCIONISANJE EVIDENCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U Registru postoje sledeće korisničke uloge:",
+     "tacke": [
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-4/st-1/t-1",
+       "tekst": "1) superadministrator Evidencije, lice ovlašćeno od strane nadležnog organa za vođenje Registra, koje upravlja korisničkim nalozima u Evidenciji, otvara korisničke naloge administratorima pojedinačnih evidencija, otvara pojedinačnu evidenciju i unosi osnovni set podataka o njoj (naziv, pravni osnov, nadležan organ za upravljanje pojedinačnom evidencijom);"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-4/st-1/t-2",
+       "tekst": "2) administrator pojedinačne evidencije, lice koje upravlja pojedinačnom evidencijom, inicira otvaranje pojedinačne evidencije, unosi ili ažurira podatke o pojedinačnoj evidenciji, odnosno upravlja unosom i ažuriranjem podataka u pojedinačnoj evidenciji, odobrava upis, izmene i brisanje podataka o neporeskim prihodima u pojedinačnoj evidenciji i otvara korisničke naloge ovlašćenim licima za upis;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-4/st-1/t-3",
+       "tekst": "3) ovlašćeno lice za upis, izmenu i brisanje podataka o taksama, naknadama i drugim neporeskim prihodima je lice zaposleno u obvezniku upisa u Evidenciju, odnosno organu, odnosno organizaciji koja sprovodi administrativni postupak za koji se unose podaci u pojedinačnu evidenciju za koju je ovlašćeno od strane administratora pojedinačne evidencije."
+      }
+     ],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-4/st-1"
+    },
+    {
+     "tekst": "Isto lice može biti ovlašćeno da u Evidenciji obavlja ulogu administratora pojedinačne evidencije za više pojedinačnih evidencija.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-4/st-2"
+    }
+   ],
+   "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Ovlašćenje za pristup Evidenciji",
+   "deo": null,
+   "glava": "II. FUNKCIONISANJE EVIDENCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Obveznik upisa u Evidenciju rešenjem imenuje najmanje jednog administratora pojedinačne evidencije.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-5/st-1"
+    },
+    {
+     "tekst": "Rešenje iz stava 1. ovog člana sadrži ime i prezime lica koje se imenuje za administratora, naziv pojedinačne evidencije za koju je administrator zadužen, pravni osnov evidencije i obaveze administratora propisane zakonom kojim se uređuje uspostavljanje, upravljanje i vođenje Registra.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-5/st-2"
+    },
+    {
+     "tekst": "Rešenje iz stava 1. ovog člana dostavlja se nadležnom organu za upravljanje Registrom.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-5/st-3"
+    },
+    {
+     "tekst": "Po prijemu rešenja nadležni organ omogućava pristup administratoru pojedinačne evidencije najkasnije u roku od tri radna dana od dana prijema rešenja, dodeljivanjem korisničkog naloga.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-5/st-4"
+    },
+    {
+     "tekst": "Obveznik upisa u Evidenciju dužan je da obavesti nadležni organ za vođenje Registra o promenama podataka o licima koja upravljaju pojedinačnom evidencijom, odnosno o promeni lica koje upravlja pojedinačnom evidencijom.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-5/st-5"
+    },
+    {
+     "tekst": "Promenu lica koje upravlja evidencijom obveznik upisa vrši rešenjem i o tome bez odlaganja obaveštava nadležni organ za upravljanje Registrom koji je u obavezi da promenu administratora izvrši bez odlaganja.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-5/st-6"
+    }
+   ],
+   "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Postupak otvaranja i upravljanja procesima u pojedinačnoj evidenciji",
+   "deo": null,
+   "glava": "III. UPRAVLJANJE PROCESIMA U POJEDINAČNOJ EVIDENCIJI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Po prijemu obaveštenja sa kredencijalima za pristupanje pojedinačnoj evidenciji, administrator pojedinačne evidencije pristupa pojedinačnoj evidenciji elektronski i unosi podatke o pojedinačnoj evidenciji i ovlašćenim licima za unos podataka u tu evidenciju, na osnovu čega omogućava pristup ovlašćenim licima za upis, izmenu i brisanje podataka o neporeskim prihodima u pojedinačnu evidenciju.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-6/st-1"
+    },
+    {
+     "tekst": "Na osnovu pristupnih kredencijala ovlašćeno lice pristupa pojedinačnoj evidenciji i vrši unos, izmenu i brisanje podataka o taksama, naknadama i drugim neporeskim prihodima u pojedinačnoj evidenciji za koju je ovlašćeno od strane administratora pojedinačne evidencije.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-6/st-2"
+    },
+    {
+     "tekst": "Po završetku unosa podataka iz stava 2. ovog člana, uneti podaci se upućuju administratoru na odobrenje.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-6/st-3"
+    },
+    {
+     "tekst": "Po odobrenju unetih podataka iz stava 2. ovog člana, administrator odobrava, odnosno objavljuje pojedinačnu evidenciju čime se potvrđuje njena tačnost i ažurnost.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-6/st-4"
+    }
+   ],
+   "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Ažurnost pojedinačne evidencije",
+   "deo": null,
+   "glava": "III. UPRAVLJANJE PROCESIMA U POJEDINAČNOJ EVIDENCIJI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Administrator pojedinačne evidencije je u obavezi da vodi računa o ažurnosti pojedinačne evidencije i da obezbedi da se svaka promena unese najkasnije do stupanja na snagu propisa kojim je promena usvojena, odnosno početka primene tog propisa.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-7/st-1"
+    },
+    {
+     "tekst": "Postupak ažuriranja podrazumeva ažuriranje samo onog podatka koji je izmenjen propisom.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-7/st-2"
+    },
+    {
+     "tekst": "Ažuriranje vrši administrator direktno ili upućivanjem zahteva ovlašćenim licima kroz sistem.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-7/st-3"
+    }
+   ],
+   "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Indirektni unos podataka u pojedinačnu evidenciju",
+   "deo": null,
+   "glava": "III. UPRAVLJANJE PROCESIMA U POJEDINAČNOJ EVIDENCIJI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedinačna evidencija može biti otvorena i na osnovu podataka koji se unose u Registar, ukoliko ne postoji pojedinačna evidencija za neporeski prihod koji se naplaćuje u konkretnom administrativnom postupku koji se upisuje u Registar.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-8/st-1"
+    },
+    {
+     "tekst": "U slučaju iz stava 1. ovog člana, superadministrator na osnovu indirektnog unosa podataka, otvara novu pojedinačnu evidenciju i pokreće postupak imenovanja administratora kod nadležnog organa za pojedinačnu evidenciju u skladu sa zakonom.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-8/st-2"
+    },
+    {
+     "tekst": "Takođe, inicijativa za unos podataka može stići iz Registra ukoliko je pojedinačna evidencija objavljena kao potpuna, a uspostavi se da neki neporeski prihod nije unet.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-8/st-3"
+    },
+    {
+     "tekst": "Na osnovu inicijative iz stava 3. ovog člana administrator pojedinačne evidencije je u obavezi da proveri tačnost i ažurnost pojedinačne evidencije i da otkloni nedostatke u roku od tri radna dana od momenta kada je inicijativu iz Registra primio.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-8/st-4"
+    },
+    {
+     "tekst": "Specifičnosti u vezi sa pojedinačnim evidencijama za republičke administrativne takse propisane zakonom kojim se uređuju republičke administrativne takse i naknade za korišćenje javnih dobara koje su propisane u celosti zakonom kojim se uređuju naknade za korišćenje javnih dobara",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-8/st-5"
+    }
+   ],
+   "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. UPRAVLJANJE PROCESIMA U POJEDINAČNOJ EVIDENCIJI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedinačnu evidenciju republičkih administrativnih taksi propisanih zakonom kojim se uređuju republičke administrativne takse i Pojedinačnu evidenciju naknada koje se u celosti uređuju zakonom kojim se uređuju naknade za korišćenje javnih dobara vodi superadministrator Evidencije na osnovu primljenih podataka, u mašinski čitljivom formatu, koje dostavlja kroz sistem Ministarstvo finansija.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-9/st-1"
+    },
+    {
+     "tekst": "Ukoliko organ ili organizacija javne vlasti, posebnim, odnosno svojim aktom (odlukom) propisuje visinu naknade, te naknade unosi organ, odnosno organizacija javne vlasti koji je propisao visinu svojim aktom, a u skladu za zakonom, kao obveznik upisa, otvarajući posebnu pojedinačnu evidenciju.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-9/st-2"
+    },
+    {
+     "tekst": "Po usvajanju izmena i dopuna zakona kojim se uređuju republičke administrativne takse, kao i usklađenih dinarskih iznosa taksi, kao i izmena i dopuna zakona kojim se uređuju naknade za korišćenje javnih dobara, odnosno usklađenih dinarskih iznosa naknada, a pre njihovog stupanja na snagu, Ministarstvo finansija dostavlja u sistem dokument u mašinski čitljivom formatu, kako bi superadministrator uneo ili ažurirao podatke u pojedinačnim evidencijama iz stava 1. ovog člana pre njihovog stupanja na snagu, odnosno početka primene propisa.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-9/st-3"
+    }
+   ],
+   "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Podaci u pojedinačnim evidencijama neporeskih prihoda",
+   "deo": null,
+   "glava": "IV. PODACI KOJI SE UPISUJU U EVIDENCIJU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U Evidenciji se vode podaci o pojedinačnim evidencijama neporeskih prihoda, koje predstavljaju skup podataka o neporeskim prihodima koji su pretežno uređeni na osnovu jednog propisa koji predstavlja osnov za naplatu neporeskih prihoda iz pojedinačne evidencije.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-10/st-1"
+    },
+    {
+     "tekst": "O pojedinačnoj evidenciji unose se sledeći podaci:",
+     "tacke": [
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-10/st-2/t-1",
+       "tekst": "1) identifikacioni broj pojedinačne evidencije (redni broj pojedinačne evidencije), koji se automatski dodeljuje na nivou sistema i sadrži redni broj evidencije u organu;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-10/st-2/t-2",
+       "tekst": "2) naziv pojedinačne evidencije, koji odgovara nazivu propisa koji predstavlja pravni osnov za naplatu neporeskih prihoda koji se unose u konkretnu pojedinačnu evidenciju;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-10/st-2/t-3",
+       "tekst": "3) pravni osnov za naplatu neporeskog prihoda, odnosno propis kojim je propisan neporeski prihod koji se preuzima putem servisa Pravno-informacionog sistema, odnosno ukoliko propis nije objavljen u službenom glasniku ručno se unosi naziv propisa i prilaže se propis kao dokument;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-10/st-2/t-4",
+       "tekst": "4) vrstu neporeskog prihoda, odnosno podatak da li se kroz pojedinačnu evidenciju vode takse, naknade ili drugi neporeski prihod;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-10/st-2/t-5",
+       "tekst": "5) naziv organa odgovornog za administraciju pojedinačnom evidencijom;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-10/st-2/t-6",
+       "tekst": "6) naziv organa odgovornog za unos neporeskog prihoda;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-10/st-2/t-7",
+       "tekst": "7) ime i prezime, kontakt telefon i elektronska adresa administratora i ovlašćenih lica za pojedinačnu evidenciju;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-10/st-2/t-8",
+       "tekst": "8) datum primene (vidljivosti) pojedinačne evidencije u Registru koji odgovara početku primene propisa; datume poslednje izmene podataka u pojedinačnoj evidenciji;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-10/st-2/t-9",
+       "tekst": "9) status pojedinačne evidencije koji se unosi izborom jedne od vrednosti iz šifarnika: (1) u izradi; (2) odobrena; (3) aktivna."
+      }
+     ],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-10/st-2"
+    },
+    {
+     "tekst": "Pojedinačna evidencija neporeskih prihoda može biti aktivirana, odnosno učinjena vidljivom u Registru u smislu stava 2. tačka 8) ovog člana, samo ako je za tu evidenciju uneta oznaka potpunosti „aktivna”.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-10/st-3"
+    },
+    {
+     "tekst": "Status pojedinačne evidencije iz stava 2. tačka 9) određuje da li su neporeski prihodi iz te pojedinačne evidencije vidljivi za povezivanje sa administrativnim postupcima, servisima za elektronska plaćanja i za objavljivanje na javno dostupnom Portalu Registra.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-10/st-4"
+    },
+    {
+     "tekst": "Status iz stava 2. tačka 9) ovog člana predstavljaju:",
+     "tacke": [
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-10/st-5/t-1",
+       "tekst": "1) „U izradi” je pojedinačna evidencija koja je otvorena u okviru Evidencije u koju nisu uneti svi podaci o neporeskim prihodima koji treba da se nađu u toj pojedinačnoj evidenciji;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-10/st-5/t-2",
+       "tekst": "2) „Odobrena” je ona pojedinačna evidencija u koju su ažurno i tačno uneti svi podaci o neporeskim prihodima iz propisa kojim su neporeski prihodi propisani i koja je odobrena od strane administratora;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-10/st-5/t-3",
+       "tekst": "3) „Aktivna” je ona pojedinačna evidencija za koju je nastupio datum njene primene koji je administrator uneo i koji odgovara stupanju na snagu propisa, odnosno početka primene propisa u kome su uređeni neporeski prihodi iz pojedinačne evidencije."
+      }
+     ],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-10/st-5"
+    },
+    {
+     "tekst": "Administrator pojedinačne evidencije je u obavezi da brine o ažurnosti pojedinačne evidencije koju administrira i obezbedi njenu ažurnost na dnevnom nivou. To podrazumeva da svaku promenu, unos i brisanje u evidenciji, kao i same evidencije obezbedi do stupanja na snagu propisa koji utiče na promenu pojedinačne evidencije ili promene u toj evidenciji, a najkasnije do početka primene tog propisa.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-10/st-6"
+    }
+   ],
+   "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Podaci o neporeskim prihodima",
+   "deo": null,
+   "glava": "IV. PODACI KOJI SE UPISUJU U EVIDENCIJU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedinačna evidencija sadrži opšte podatke o neporeskim prihodima, podatke za obračun iznosa neporeskog prihoda i podatke za uplatu.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-1"
+    },
+    {
+     "tekst": "Opšti podaci o neporeskom prihodu su:",
+     "tacke": [
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-2/t-1",
+       "tekst": "1) identifikacioni broj neporeskog prihoda, koji predstavlja automatski generisan identifikacioni broj prihoda koji sadrži oznaku organa i broj evidencije tog organa, kao i broj neporeskog prihoda u pojedinačnoj evidenciji;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-2/t-2",
+       "tekst": "2) naziv neporeskog prihoda kako je naveden u propisu kojim je utvrđen;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-2/t-3",
+       "tekst": "3) član kojim je neporeski prihod uređen, ako je primenljivo;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-2/t-4",
+       "tekst": "4) stav kojim je neporeski prihod uređen, ako je primenljivo;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-2/t-5",
+       "tekst": "5) tarifni broj kojim je taksa uređena, ako je primenljivo;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-2/t-6",
+       "tekst": "6) tarifni stav kojim je taksa uređena, ako je primenljivo;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-2/t-7",
+       "tekst": "7) tačku u tarifnom stavu kojom je taksa uređena, ako je primenljivo;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-2/t-8",
+       "tekst": "8) alineju, ako je primenljivo;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-2/t-9",
+       "tekst": "9) odgovarajući broj priloga za naknade, broj tabele, redni broj iz tabele, ako je primenljivo;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-2/t-10",
+       "tekst": "10) datum primene, koji predstavlja datum kada je neporeski prihod vidljiv u Registru;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-2/t-11",
+       "tekst": "11) datum početka primene, koji predstavlja datum početka korišćenja podataka o neporeskom prihodu za prikaz obračuna visine neporeskog prihoda na korisničkom interfejsu Portala Registra i povezanom sistemu za elektronsko plaćanje;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-2/t-12",
+       "tekst": "12) način utvrđivanja visine takse, naknade, odnosno drugog neporeskog prihoda;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-2/t-13",
+       "tekst": "13) vezu ka eksternom informacionom sistemu, koja se unosi ako se ukupan iznos za plaćanje drugog neporeskog prihoda utvrđuje u drugom informacionom sistemu;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-2/t-14",
+       "tekst": "14) status potpunosti unetih podataka za konkretan neporeski prihod koji se unosi izborom jedne od vrednosti iz šifarnika: (1) u izradi; (2) na odobrenju; (3) odobreno; (4) aktivna."
+      }
+     ],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-2"
+    },
+    {
+     "tekst": "Status iz stava 2. tačka 14) ovog člana označava:",
+     "tacke": [
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-3/t-1",
+       "tekst": "1) „U izradi” je neporeski prihod koji je administrator dodelio ovlašćenom licu da unese podatke u pojedinačnu evidenciju;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-3/t-2",
+       "tekst": "2) „Na odobrenju” je neporeski prihod za koji je ovlašćeno lice unelo sve podatke i uputilo ga administratoru pojedinačne evidencije na odobrenje;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-3/t-3",
+       "tekst": "3) „Odobren” je onaj neporeski prihod u koju su ažurno i tačno uneti svi podaci iz propisa kojim je taj neporeski prihod propisan i koja je odobrena od strane administratora;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-3/t-4",
+       "tekst": "4) „Aktivan” je onaj neporeski prihod za koju je nastupio datum aktivacije koji je ovlašćeno lice unelo, a administrator odobrio a koji odgovara stupanju na snagu propisa, odnosno početka primene propisa u kome je utvrđen neporeski prihod iz pojedinačne evidencije."
+      }
+     ],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-3"
+    },
+    {
+     "tekst": "Podaci za obračun iznosa neporeskog prihoda su:",
+     "tacke": [
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-4/t-1",
+       "tekst": "1) podaci o umanjenju, odnosno oslobađanju od plaćanja neporeskog prihoda, ako zavisi od različitih parametara;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-4/t-2",
+       "tekst": "2) napomena o neporeskom prihodu koje se prikazuju krajnjem korisniku, odnosno obvezniku plaćanja;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-4/t-3",
+       "tekst": "3) iznos neporeskog prihoda, ukoliko iznos, umanjenje ili oslobađanje od plaćanja neporeskog prihoda ne zavisi od različitih parametara;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-4/t-4",
+       "tekst": "4) naziv i tip parametara i logička pravila za automatski obračun visine neporeskog prihoda i naziv forme za krajnjeg korisnika, odnosno obveznika plaćanja."
+      }
+     ],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-4"
+    },
+    {
+     "tekst": "Podaci za kreiranje analitičke uplatnice za plaćanje jednog ili više neporeskih prihoda:",
+     "tacke": [
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-5/t-1",
+       "tekst": "1) primalac;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-5/t-2",
+       "tekst": "2) adresa primaoca;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-5/t-3",
+       "tekst": "3) svrha plaćanja;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-5/t-4",
+       "tekst": "4) broj računa za plaćanje;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-5/t-5",
+       "tekst": "5) iznos neporeskog prihoda za plaćanje."
+      }
+     ],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11/st-5"
+    }
+   ],
+   "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Razmena podataka sa sistemom Plati",
+   "deo": null,
+   "glava": "V. RAZMENA PODATAKA IZ REGISTRA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U cilju razmene i preuzimanja tačnih i ažurnih podataka o administrativnim postupcima i neporeskim prihodima koji se sprovode, odnosno naplaćuju od strane organa javne vlasti u elektronskoj upravi, Sistem elektronskog plaćanja „Plati”, putem veb servisa, preuzima podatke o administrativnim postupcima i neporeskim prihodima radi omogućavanja elektronskog plaćanja neporeskih prihoda iz Registra, i to:",
+     "tacke": [
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-12/st-1/t-1",
+       "tekst": "1) naziv i jedinstveni identifikacioni broj administrativnog postupka;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-12/st-1/t-2",
+       "tekst": "2) vrsta administrativnog postupka;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-12/st-1/t-3",
+       "tekst": "3) naziv organa javne uprave nadležnog za administrativni postupak;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-12/st-1/t-4",
+       "tekst": "4) jedinstveni identifikacioni broj organa javne uprave nadležnog za administrativni postupak preuzet iz evidencije korisnika javnih sredstava kojom upravlja Ministarstvo finansija – Uprava za trezor;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-12/st-1/t-5",
+       "tekst": "5) identifikacioni broj neporeskog prihoda;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-12/st-1/t-6",
+       "tekst": "6) naziv, iznos i vrstu neporeskog prihoda;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-12/st-1/t-7",
+       "tekst": "7) naziv i adresu primaoca uplate neporeskog prihoda;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-12/st-1/t-8",
+       "tekst": "8) broj računa sa pratećim podacima na koji se vrši uplata neporeskog prihoda;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-12/st-1/t-9",
+       "tekst": "9) svrhu uplate neporeskog prihoda."
+      }
+     ],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-12/st-1"
+    }
+   ],
+   "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Razmena podataka sa Sistemom Uprave za trezor",
+   "deo": null,
+   "glava": "V. RAZMENA PODATAKA IZ REGISTRA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U cilju obezbeđenja tačnih i ažurnih podataka o broju računa, nepromenjivog dela poziva na broj i šifre plaćanja u elektronskom plaćanju neporeskih prihoda u administrativnim postupcima i prilikom korišćenja javnih dobara uspostavlja se kontrolni mehanizam putem veb servisa između Sistema Uprave za trezor i Registra radi kontrole unetih podataka u Registar.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-13/st-1"
+    },
+    {
+     "tekst": "U cilju obezbeđenja tačnosti podataka u Registru i razmene podataka iz njega, Registar preuzima podatke iz Sistema Uprave za trezor, odnosno Evidencije korisnika javnih sredstava i drugih subjekata, i to jedinstveni broj korisnika javnih sredstava (JBKJS).",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-13/st-2"
+    },
+    {
+     "tekst": "U cilju obezbeđenja tačnih i ažurnih podataka o administrativnim postupcima i neporeskim prihodima koji se sprovode, odnosno naplaćuju od strane organa javne vlasti u elektronskoj upravi, Sistem Uprave za trezor, putem veb servisa, preuzima podatke o postupcima i neporeskim prihodima radi vođenja ažurne evidencije i kontrole iz svoje nadležnosti iz Registra, i to:",
+     "tacke": [
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-13/st-3/t-1",
+       "tekst": "1) naziv i jedinstveni identifikacioni broj administrativnog postupka;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-13/st-3/t-2",
+       "tekst": "2) naziv organa javne uprave nadležnog za administrativni postupak;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-13/st-3/t-3",
+       "tekst": "3) identifikacioni broj neporeskog prihoda;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-13/st-3/t-4",
+       "tekst": "4) naziv, iznos i vrstu neporeskog prihoda;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-13/st-3/t-5",
+       "tekst": "5) naziv i adresu primaoca uplate neporeskog prihoda;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-13/st-3/t-6",
+       "tekst": "6) broj računa sa pratećim podacima na koji se vrši uplata neporeskog prihoda;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-13/st-3/t-7",
+       "tekst": "7) svrhu uplate neporeskog prihoda."
+      }
+     ],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-13/st-3"
+    }
+   ],
+   "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Razmena podataka sa Nacionalnim spoljnotrgovinskim jednošalterskim sistemom",
+   "deo": null,
+   "glava": "V. RAZMENA PODATAKA IZ REGISTRA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U cilju razmene i preuzimanja tačnih i ažurnih podataka o administrativnim postupcima i neporeskim prihodima koji se sprovode, odnosno naplaćuju od strane organa javne vlasti, Nacionalni spoljnotrgovinski jednošalterski sistem, putem veb servisa, preuzima podatke o administrativnim postupcima i neporeskim prihodima radi omogućavanja informisanja sprovođenja i elektronskog plaćanja neporeskih prihoda preko svog portala iz Registra, i to:",
+     "tacke": [
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-14/st-1/t-1",
+       "tekst": "1) naziv i jedinstveni identifikacioni broj administrativnog postupka;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-14/st-1/t-2",
+       "tekst": "2) naziv i jedinstveni identifikacioni broj organa javne uprave nadležnog za administrativni postupak;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-14/st-1/t-3",
+       "tekst": "3) identifikacioni broj neporeskog prihoda;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-14/st-1/t-4",
+       "tekst": "4) naziv, iznos i vrstu neporeskog prihoda;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-14/st-1/t-5",
+       "tekst": "5) naziv i adresu primaoca uplate neporeskog prihoda;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-14/st-1/t-6",
+       "tekst": "6) broj računa sa pratećim podacima na koji se vrši uplata neporeskog prihoda;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-14/st-1/t-7",
+       "tekst": "7) svrhu uplate neporeskog prihoda."
+      }
+     ],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-14/st-1"
+    },
+    {
+     "tekst": "Nacionalni spoljnotrgovinski jednošalterski sistem iz Registra preuzima i opis administrativnih postupka, i to:",
+     "tacke": [
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-14/st-2/t-1",
+       "tekst": "1) kome je namenjen postupak;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-14/st-2/t-2",
+       "tekst": "2) kako ostvariti pravo ili ispuniti obavezu;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-14/st-2/t-3",
+       "tekst": "3) koji su finansijski izdaci;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-14/st-2/t-4",
+       "tekst": "4) koji su rokovi za postupanje organa;"
+      },
+      {
+       "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-14/st-2/t-5",
+       "tekst": "5) napomene vezane za postupak."
+      }
+     ],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-14/st-2"
+    }
+   ],
+   "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Razmena podataka sa drugim sistemima radi elektronskog plaćanja",
+   "deo": null,
+   "glava": "V. RAZMENA PODATAKA IZ REGISTRA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ukoliko Registar primi zahtev za povlačenje podataka u svrhu plaćanja neporeskog prihoda iz drugog sistema kojim upravlja organ ili organizacija javne vlasti koji nije Sistem elektronskog plaćanja „Plati”, omogućava se izvršenje redirekcije podataka iz člana 12. ove uredbe, ukoliko upravljač tog sistema ispuni sve uslove za elektronsko plaćanje neporeskih prihoda i utvrdi osnov za saradnju sa organom nadležnim za vođenje Registra.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-15/st-1"
+    },
+    {
+     "tekst": "Razmena podataka iz Registra sa drugim registrima, evidencijama i informacionim sistemima organa, kao i povezivanje informacionih sistema iz ove uredbe, vrši se na bezbedan način, u skladu sa zakonom kojim se uređuje elektronska uprava i propisima donetim na osnovu tog zakona.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-15/st-2"
+    }
+   ],
+   "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Stupanje na snagu propisa",
+   "deo": null,
+   "glava": "VI. ZAVRŠNA ODREDBA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ova uredba stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-16/st-1"
+    }
+   ],
+   "id": "uredba-o-vodjenju-i-funkcionisanju-jedinstvene-evidencije-neporeskih-prihoda/cl-16"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "16",
+   "tekst": [
+    "05 broj 110-9983/2026-1",
+    "U Beogradu, 8. oktobra 2026. godine",
+    "Vlada",
+    "Predsednik,",
+    "prof. dr Đuro Macut, s.r."
+   ]
+  }
+ ]
+}

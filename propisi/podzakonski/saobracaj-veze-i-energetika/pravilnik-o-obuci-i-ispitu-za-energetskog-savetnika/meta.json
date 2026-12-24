@@ -1,0 +1,70 @@
+{
+  "id": "pravilnik-o-obuci-i-ispitu-za-energetskog-savetnika",
+  "naziv": "Pravilnik o obuci i ispitu za energetskog savetnika",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rudarstva i energetike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "27",
+        "30",
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-energetskoj-efikasnosti-i-racionalnoj-upotrebi-energije",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-04-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/17159f50-d626-41b6-bad5-4bdd048ecc6b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/17159f50-d626-41b6-bad5-4bdd048ecc6b?lawActId=433938",
+    "pis_guid": "17159f50-d626-41b6-bad5-4bdd048ecc6b",
+    "pis_id": 433938,
+    "verzija_guid": "FD295D6D-F4B5-418A-9DB9-F2E67BFF9B6C",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2022/51/5",
+    "glasnici_u_pis": [
+      "51/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5cd2c8138851c10411f28c70c3e8f62a157a8d992d4bc5ec176f56d0bfb48080",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "pravilnik-o-obrascu-i-nacinu-vodjenja-evidencije-lica-za-zastitu-podataka-o-licnosti",
+  "naziv": "Pravilnik o obrascu i načinu vođenja evidencije lica za zaštitu podataka o ličnosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Poverenik za informacije od javnog značaja i zaštitu podataka o ličnosti",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-podataka-o-licnosti",
+      "clanovi": [
+        "56"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-slobodnom-pristupu-informacijama-od-javnog-znacaja",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "40/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-06-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "40/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5349caf3-0a76-486c-a0b9-6e1f5e99c769",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5349caf3-0a76-486c-a0b9-6e1f5e99c769?lawActId=428542",
+    "pis_guid": "5349caf3-0a76-486c-a0b9-6e1f5e99c769",
+    "pis_id": 428542,
+    "verzija_guid": "04B9B4D8-0680-4843-BC7E-3CF91AAAF65E",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2019/40/2",
+    "glasnici_u_pis": [
+      "40/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "166a22cefba3045837010dec5b5b6169c183b2aaafe261e2ca5511ed5749a32d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-koriscenju-podsticaja-za-promotivne-aktivnosti-u-poljoprivredi-i-ruralnom-razv",
+  "naziv": "Pravilnik o korišćenju podsticaja za promotivne aktivnosti u poljoprivredi i ruralnom razvoju",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-podsticajima-u-poljoprivredi-i-ruralnom-razvoju",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "7. Poljoprivreda i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-07-26"
+    },
+    {
+      "broj": "139/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-12-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "139/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2b0201be-eb31-4953-a426-e57d52bf7131",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2b0201be-eb31-4953-a426-e57d52bf7131?lawActId=434793",
+    "pis_guid": "2b0201be-eb31-4953-a426-e57d52bf7131",
+    "pis_id": 434793,
+    "verzija_guid": "0136C7CE-37A0-4D23-B7C0-3378E1786DE5",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2017/72/2",
+    "glasnici_u_pis": [
+      "72/2017",
+      "139/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b8576e031ed3340370d5db91623b1a61eee503fbc304032900f3744907dacc3d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

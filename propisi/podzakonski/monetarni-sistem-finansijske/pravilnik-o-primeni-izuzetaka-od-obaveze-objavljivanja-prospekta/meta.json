@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-primeni-izuzetaka-od-obaveze-objavljivanja-prospekta",
+  "naziv": "Pravilnik o primeni izuzetaka od obaveze objavljivanja prospekta",
+  "vrsta": "pravilnik",
+  "donosilac": "Komisija za hartije od vrednosti",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-trzistu-kapitala",
+      "clanovi": [
+        "65"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "77/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-07-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "77/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/53bb5727-a464-422a-8875-589f9aaf0d2d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/53bb5727-a464-422a-8875-589f9aaf0d2d?lawActId=434206",
+    "pis_guid": "53bb5727-a464-422a-8875-589f9aaf0d2d",
+    "pis_id": 434206,
+    "verzija_guid": "212485F5-00C8-4C5C-9BFF-2956F99929A8",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2022/77/10",
+    "glasnici_u_pis": [
+      "77/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a77f23ef9def5a46264f4d77c7f6efcd3074c0063fd32ef5fcb13761a49d3f53",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

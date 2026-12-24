@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-merama-za-suzbijanje-i-iskorenjivanje-infektivne-anemije-konja",
+  "naziv": "Pravilnik o merama za suzbijanje i iskorenjivanje infektivne anemije konja",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 16. stav 5. Zakona o zaštiti životinja od zaraznih bolesti koje ugrožavaju celu zemlju (“Službeni list SFRJ ”, br. 43/86), Savezni komitet za poljoprivredu propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "2. Zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "39/1988",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1988-06-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "39/1988",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b8c74298-80d4-4550-9ce4-0e43b0daac0a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b8c74298-80d4-4550-9ce4-0e43b0daac0a?lawActId=419127",
+    "pis_guid": "b8c74298-80d4-4550-9ce4-0e43b0daac0a",
+    "pis_id": 419127,
+    "verzija_guid": "C098301E-C5B4-41EA-9106-5755B73B2AB9",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1988/39/4",
+    "glasnici_u_pis": [
+      "39/1988"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dca02f076f58fd1113f22b2fc36c3b340443c253c78a28f61cb9d1ea3642f9cf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

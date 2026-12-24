@@ -1,0 +1,696 @@
+{
+ "akt": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi",
+ "verzija": "53/2011",
+ "uvod": [
+  "Na osnovu člana 33. stav 1. Zakona o tajnosti podataka („Službeni glasnik RS”, broj 104/09) i člana 42. stav 1. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08 i 16/11),",
+  "Vlada donosi",
+  "UREDBU",
+  "o posebnim merama zaštite tajnih podataka u informaciono-telekomunikacionim sistemima",
+  "\"Službeni glasnik RS\", broj 53 od 20. jula 2011."
+ ],
+ "sluzbeni_glasnik": [
+  "53/2011"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNA ODREDBA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovom uredbom utvrđuju se posebne mere zaštite tajnih podataka u informaciono-telekomunikacionim sistemima.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-1/st-1"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSEBNE MERA ZAŠTITE TAJNIH PODATAKA U INFORMACIONO-TELEKOMUNIKACIONIM SISTEMIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Posebne mere zaštite tajnih podataka u informaciono–telekomunikacionim sistemima (u dalje tekstu: sistem) mogu biti tehničke i organizacione, a preduzimaju se u cilju sprečavanja slučajnih grešaka, nepravilnog i nedozvoljenog prikupljanja, čuvanja, obrade, korišćenja, oštećenja, uništenja, kao i falsifikovanja i zloupotrebe tajnih podatka.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-2/st-1"
+    },
+    {
+     "tekst": "Posebne mere zaštite tajnih podataka u sistemu odnose se na: objekat u kome je smešten sistem (oprema, dokumenti, programska podrška i mreža); prostor, prostorije, odnosno bezbednosne zone u kojima se obrađuju tajni podaci u sistemu; ovlašćena lica za upravljanje bezbednošću sistema; sve učesnike u radu sistema; korišćenje sistema za potrebe rada sa tajnim podacima; režim rada sistema; zaštitu tajnih podataka prilikom obrade i čuvanja u sistemu; zaštitu od rizika kompromitujućeg elektromagnetnog zračenja, kao i instaliranje uređaja za čuvanje tajnih podataka.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-2/st-2"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSEBNE MERA ZAŠTITE TAJNIH PODATAKA U INFORMACIONO-TELEKOMUNIKACIONIM SISTEMIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tehničke mere iz člana 2. stav 1. ove uredbe naročito se odnose na:",
+     "tacke": [
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-3/st-1/t-1",
+       "tekst": "1) fizičku zaštitu objekata, prostora, prostorije, odnosno bezbednosne zone u kojima se obrađuju tajni podaci u sistemu, kao i sredstava i dokumenata iz sistema;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-3/st-1/t-2",
+       "tekst": "2) protivpožarnu zaštitu;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-3/st-1/t-3",
+       "tekst": "3) obezbeđivanje i zaštitu opreme (izbor odgovarajuće i pouzdane opreme, obezbeđivanje opreme tokom njenog rada, redovno servisiranje i snabdevanje rezervnim delovima) i dokumenata pri njihovom korišćenju i čuvanju;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-3/st-1/t-4",
+       "tekst": "4) zaštitu programske podrške (u fazi projektovanja, razvoja i korišćenja programskog sistema);"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-3/st-1/t-5",
+       "tekst": "5) zaštitu mreže (prilikom projektovanja i rada)."
+      }
+     ],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-3/st-1"
+    },
+    {
+     "tekst": "Organizacione mere iz člana 2. stav 1. ove uredbe naročito se odnose na:",
+     "tacke": [
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-3/st-2/t-1",
+       "tekst": "1) organizaciju tehnologije rada u sistemu pri projektovanju (izrada preliminarne studije o razvoju kojom se utvrđuje stepen tajnosti podataka koji se obrađuju u sistemu i stepen tajnosti samog sistema, idejnog projekta, glavnog projekta, izvođačkog projekta i uvođenja projektovanih rešenja) i pri operativnim radu sistema (planiranje rada i vođenje evidencija o izvršavanju svih postupaka u radu sistema i kretanju dokumentacije);"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-3/st-2/t-2",
+       "tekst": "2) utvrđivanje postupaka u slučaju vanrednih okolnosti;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-3/st-2/t-3",
+       "tekst": "3) ostale uslove za uspešno funkcionisanje sistema (kontrola prilikom zasnivanja radnog odnosa, utvrđivanje poslova i zadataka učesnika u radu sistema, stručna obuka zaposlenih i dr.)."
+      }
+     ],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-3/st-2"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSEBNE MERA ZAŠTITE TAJNIH PODATAKA U INFORMACIONO-TELEKOMUNIKACIONIM SISTEMIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prostor, prostorije, odnosno bezbednosne zone u kojima se obrađuju tajni podaci u sistemu određuju se u skladu sa propisom kojim se utvrđuju posebne mere fizičko-tehničke zaštite tajnih podataka.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-4/st-1"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSEBNE MERA ZAŠTITE TAJNIH PODATAKA U INFORMACIONO-TELEKOMUNIKACIONIM SISTEMIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organ javne vlasti, odnosno pravno lica koje po osnovu ugovornog odnosa pruža usluge organu javne vlasti (u daljem tekstu: pravno lice), određuju ovlašćeno lice za upravljanje bezbednošću sistema.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-5/st-1"
+    },
+    {
+     "tekst": "Ovlašćeno lice za upravljanje bezbednošću sistema u organu javne vlasti, odnosno pravnom licu, prati i ocenjuje bezbednosne karakteristike sistema.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-5/st-2"
+    },
+    {
+     "tekst": "Prilikom određivanja ovlašćenih lica za upravljanje bezbednošću sistema, organ javne vlasti, odnosno pravno lice, dužni su da obezbede da jedno lice ne kontroliše sve važne elemente bezbednosti sistema, kao i da ta lica poseduju odgovarajući sertifikat za pristup tajnim podacima.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-5/st-3"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSEBNE MERA ZAŠTITE TAJNIH PODATAKA U INFORMACIONO-TELEKOMUNIKACIONIM SISTEMIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sistem mora da ispunjava uslove za:",
+     "tacke": [
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-6/st-1/t-1",
+       "tekst": "1) zaštitu od neautorizovanog pristupa, koja podrazumeva identifikovanje i pouzdano garantovanje identiteta (autentikacija) lica koja imaju pristup sistemu;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-6/st-1/t-2",
+       "tekst": "2) kontrolu i vođenje evidencije o pristupu sistemu;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-6/st-1/t-3",
+       "tekst": "3) kontinuirano beleženje (automatizovano, ručno ili kombinovano) o bezbednosnom stanju sistema (bezbednosni zapis), aktivnostima sistema, kao i izmenama postojećeg stanja sistema;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-6/st-1/t-4",
+       "tekst": "4) proučavanje bezbednosnih zapisa od strane ovlašćenih lica;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-6/st-1/t-5",
+       "tekst": "5) određivanje ovlašćenja korisnicima u vezi sa bezbednošću sistema;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-6/st-1/t-6",
+       "tekst": "6) određivanje ovlašćenja korisnicima u vezi sa korišćenjem sistema;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-6/st-1/t-7",
+       "tekst": "7) obezbeđivanje bezbednog načina označavanja stepena tajnosti;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-6/st-1/t-8",
+       "tekst": "8) identifikaciju korisnika koji vrši izmene, štampanje, presnimavanje ili brisanje tajnog dokumenta;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-6/st-1/t-9",
+       "tekst": "9) beleženje izmene, štampanje, presnimavanje ili brisanje tajnog podatka od strane korisnika;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-6/st-1/t-10",
+       "tekst": "10) zaštitu važnih tehničkih i programskih elemenata, sistemskih mogućnosti i funkcionalnosti sistema;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-6/st-1/t-11",
+       "tekst": "11) obezbeđenje rezervnih arhiva tajnih podataka, za slučaj gubitka postojećih arhiva, kao i vođenje evidencija o pristupu arhivama."
+      }
+     ],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-6/st-1"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSEBNE MERA ZAŠTITE TAJNIH PODATAKA U INFORMACIONO-TELEKOMUNIKACIONIM SISTEMIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sistem radi u jednom od sledećih bezbednosnih režima:",
+     "tacke": [
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-7/st-1/t-1",
+       "tekst": "1) „NESELEKTIVNI”;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-7/st-1/t-2",
+       "tekst": "2) „SELEKTIVNI”;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-7/st-1/t-3",
+       "tekst": "3) „SA VIŠE NIVOA”."
+      }
+     ],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-7/st-1"
+    },
+    {
+     "tekst": "Rukovodilac organa javne vlasti, odnosno odgovorno lice u pravnom licu posebnim aktom određuje bezbednosni režim rada sistema.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-7/st-2"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSEBNE MERA ZAŠTITE TAJNIH PODATAKA U INFORMACIONO-TELEKOMUNIKACIONIM SISTEMIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U sistemu koji radi u bezbednosnom režimu „NESELEKTIVNI”, sva lica koja imaju pristup tom sistemu moraju da imaju sertifikat za pristup tajnim podacima najvišeg stepena tajnosti podataka koji se obrađuju u sistemu i imaju pristup svim tajnim podacima koji se obrađuju u sistemu.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-8/st-1"
+    },
+    {
+     "tekst": "U sistemu koji radi u bezbednosnom režimu „SELEKTIVNI”, sva lica koja imaju pristup tom sistemu moraju da imaju sertifikat za pristup tajnim podacima najvišeg stepena tajnosti podataka koji se obrađuju u sistemu i mogu pristupati samo određenim tajnim podacima.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-8/st-2"
+    },
+    {
+     "tekst": "U sistemu koji radi u bezbednosnom režimu „SA VIŠE NIVOA”, lica koja imaju pristup tom sistemu ne moraju da imaju sertifikat za pristup tajnim podacima najvišeg stepena tajnosti podataka koji se obrađuju u sistemu i imaju pristup samo određenim tajnim podacima koji se obrađuju u sistemu.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-8/st-3"
+    },
+    {
+     "tekst": "Selektivan pristup sistemu i selektivan pristup tajnim podacima u sistemu sprovodi se pomoću odgovarajućeg hardvera i softvera.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-8/st-4"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSEBNE MERA ZAŠTITE TAJNIH PODATAKA U INFORMACIONO-TELEKOMUNIKACIONIM SISTEMIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tajni podatak ne sme se prenositi kroz sistem izvan bezbednosnih zona bez primene metoda i sredstava kriptozaštite, koji su odobreni od strane organa nadležnog za sprovođenje poslova u oblasti kriptozaštite .",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-9/st-1"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSEBNE MERA ZAŠTITE TAJNIH PODATAKA U INFORMACIONO-TELEKOMUNIKACIONIM SISTEMIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radi održavanja bezbednosti sistema u toku njegovog korišćenja, organ javne vlasti, odnosno pravno lice sprovodi:",
+     "tacke": [
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-10/st-1/t-1",
+       "tekst": "1) periodičnu proveru sistema, svih njegovih delova i medija za čuvanje i prenos tajnih podataka, kao i sagledavanje dostignutih uslova za obezbeđenje poverljivosti, raspoloživosti, integriteta i autentičnosti tajnih podataka u sistemu;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-10/st-1/t-2",
+       "tekst": "2) čuvanje podataka koji se odnose na sistem, kao i tajnih podataka koji se obrađuju u sistemu na posebnim dokumentima, uz obavezno vođenje rezervnih evidencija i primenu mera zaštite koje su predviđene za podatke sa najvišim stepenom tajnosti podataka koji se nalaze u sistemu;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-10/st-1/t-3",
+       "tekst": "3) instaliranje hardvera, softvera i konfigurisanje sistema od strane ovlašćenih lica;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-10/st-1/t-4",
+       "tekst": "4) primenjivanje novih tehničkih i programskih sredstava u sistemu u skladu sa odgovarajućim tehničkim standardima SRPS ISO/IEC 27001 i SRPS ISO/IEC 17799;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-10/st-1/t-5",
+       "tekst": "5) servisiranje i popravku sredstava iz sistema na način koji ne narušava bezbednost sistema;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-10/st-1/t-6",
+       "tekst": "6) kontrolni pregled na sredstvima iz sistema koja su bila na servisiranju i popravci izvan organa javne vlasti, odnosno pravnog lica od uticaja kompromitujućeg elektromagnetnog zračenja od strane stručnih lica;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-10/st-1/t-7",
+       "tekst": "7) odgovarajući postupak prilikom neovlašćenog otkrivanja tajnosti dokumenta ili gubitka dokumenta koji sadrži tajni podatak;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-10/st-1/t-8",
+       "tekst": "8) odgovarajući postupak prilikom otkrivanja neovlašćenog upada u sistem;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-10/st-1/t-9",
+       "tekst": "9) planiranje mera bezbednosti u slučaju vanrednih situacija."
+      }
+     ],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-10/st-1"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSEBNE MERA ZAŠTITE TAJNIH PODATAKA U INFORMACIONO-TELEKOMUNIKACIONIM SISTEMIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prenosiva informaciono-telekomunikaciona sredstva i dokumenta koja se koriste u sistemu, smatraju se tajnim podatkom i mogu se uključiti u sistem samo ako je prethodno izvršena provera mogućeg ugrožavanja sistema od strane stručnih lica organa javne vlasti, odnosno pravnog lica.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-11/st-1"
+    },
+    {
+     "tekst": "Ako organ javne vlasti, odnosno pravno lice nema stručna lica za proveru iz stava 1. ovog člana, provera se vrši u organu javne vlasti koji ima stručna lica, na osnovu međusobnog sporazuma.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-11/st-2"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSEBNE MERA ZAŠTITE TAJNIH PODATAKA U INFORMACIONO-TELEKOMUNIKACIONIM SISTEMIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Dokumenta koja se koriste u sistemu, označena različitim stepenima tajnosti, označavaju se višim stepenom tajnosti, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-12/st-1"
+    },
+    {
+     "tekst": "Dokumenti koji obezbeđuju pristup sistemu (šifre, lozinke, elementi identifikacije i dr.) štite se merama predviđenim za zaštitu podataka koji se nalaze u sistemu, označenim sa najvišim stepenom tajnosti.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-12/st-2"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSEBNE MERA ZAŠTITE TAJNIH PODATAKA U INFORMACIONO-TELEKOMUNIKACIONIM SISTEMIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Privatna informaciono-telekomunikaciona sredstva i prenosivi dokumenti (lični računari, prenosivi računari, diskete, memorijski moduli i dr) ne mogu se koristiti za obradu tajnih podataka.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-13/st-1"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSEBNE MERA ZAŠTITE TAJNIH PODATAKA U INFORMACIONO-TELEKOMUNIKACIONIM SISTEMIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako se tajnom podatku stepena tajnosti „DRŽAVNA TAJNA” ili „STROGO POVERLJIVO” promeni ili ukine stepen tajnosti, dokumentu na kojem je taj podatak bio zapisan u elektronskom obliku, ne može se promeniti ili ukinuti stepen tajnosti.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-14/st-1"
+    },
+    {
+     "tekst": "Ako se tajnom podatku stepena tajnosti „POVERLJIVO” ili „INTERNO” promeni ili ukine stepen tajnosti, dokumentu na kojem je taj podatak bio zapisan u elektronskom obliku, može se promeniti ili ukinuti stepen tajnosti, samo kad je taj podatak izbrisan na način da ga je nemoguće obnoviti softverskim alatom.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-14/st-2"
+    },
+    {
+     "tekst": "Dokumenta iz st. 1. i 2. ovog člana moraju se uništiti nakon isteka roka njihove upotrebe ili nakon isteka roka upotrebe sistema u kojem su se koristili, u skladu sa propisom kojim se utvrđuju posebne mere fizičko-tehničke zaštite tajnih podataka.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-14/st-3"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSEBNE MERA ZAŠTITE TAJNIH PODATAKA U INFORMACIONO-TELEKOMUNIKACIONIM SISTEMIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tehnički zastarela ili oštećena dokumenta na kojima su čuvani tajni podaci uništavaju se, u skladu sa propisom kojim se utvrđuju posebne mere fizičko-tehničke zaštite tajnih podataka.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-15/st-1"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSEBNE MERA ZAŠTITE TAJNIH PODATAKA U INFORMACIONO-TELEKOMUNIKACIONIM SISTEMIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Korišćenje automatizovanih informaciono-telekomunikacionih sredstava koja rade bez prisustva operatera zasniva se na proceni rizika bezbednosti sistema, koju vrši rukovodilac organa javne vlasti, odnosno odgovorno lice u pravnom licu.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-16/st-1"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSEBNE MERA ZAŠTITE TAJNIH PODATAKA U INFORMACIONO-TELEKOMUNIKACIONIM SISTEMIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svi delovi sistema koji se koriste za obradu tajnih podataka stepena tajnosti „DRŽAVNA TAJNA”, „STROGO POVERLJIVO” ili „POVERLJIVO” moraju biti zaštićeni od kompromitujućeg elektromagnetnog zračenja, primenom tehničkih, odnosno operativnih mera za zaštitu od uticaja tog zračenja, u skladu s procenom rizika od kompromitujućeg elektromagnetnog zračenja.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-17/st-1"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSEBNE MERA ZAŠTITE TAJNIH PODATAKA U INFORMACIONO-TELEKOMUNIKACIONIM SISTEMIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Instaliranje uređaja i softvera u sistemu vrši ovlašćeno lice za upravljanje bezbednošću sistema u organu javne vlasti, odnosno pravnom licu.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-18/st-1"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSEBNE MERA ZAŠTITE TAJNIH PODATAKA U INFORMACIONO-TELEKOMUNIKACIONIM SISTEMIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako se tajni podaci razmenjuju sa stranom državom ili međunarodnom organizacijom, pored posebnih mera predviđenih ovom uredbom, primenjuju se i standardi za bezbednost mreža, uređaja za prenos, međusobnu povezanost sistema i kriptozaštitu tajnih podataka, predviđeni međunarodnim sporazumom.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-19/st-1"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. KORIŠĆENJE SISTEMA ZA POTREBE RADA SA TAJNIM PODACIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organ javne vlasti, kao i pravno lice koje namerava da koristi sistem za obradu i čuvanje tajnih podataka, prethodno izvršava procenu mogućeg ugrožavanja bezbednosti tajnih podataka od upada u sistem, kao i procenu ugrožavanja upotrebe i uništavanja tajnih podataka koji su obrađeni i sačuvani u sistemu (u daljem tekstu: procena rizika bezbednosti sistema).",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-20/st-1"
+    },
+    {
+     "tekst": "Procena rizika bezbednosti sistema odnosi se na utvrđivanje rizika, procenu rizika koji se ne mogu izbeći, procenu ugroženosti sistema, kao i pretnje i moguće posledice realizacije pretnji za sistem, uključujući i rizike u vezi sa okruženjem u kojem se sistem koristi.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-20/st-2"
+    },
+    {
+     "tekst": "Procena rizika bezbednosti sistema vrši se periodično, u skladu sa planom za procenu rizika sistema koji donosi rukovodilac organa javne vlasti, odnosno odgovorno lice u pravnom licu.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-20/st-3"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. KORIŠĆENJE SISTEMA ZA POTREBE RADA SA TAJNIM PODACIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako organ javne vlasti, odnosno pravno lice imaju potrebu da povežu svoje sisteme, zaključuju sporazum o povezivanju tih sistema.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-21/st-1"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. KORIŠĆENJE SISTEMA ZA POTREBE RADA SA TAJNIM PODACIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uz procenu rizika bezbednosti sistema rukovodilac organa javne vlasti, odnosno odgovorno lice u pravnom licu donosi akt kojim propisuje bezbednosni postupak za prijem, obradu, prenos, čuvanje i arhiviranje tajnih podataka u elektronskom obliku, kao i čuvanje projektne dokumentacije (preliminarne studije o razvoju sistema, idejni projekat, glavni projekat i izvođački projekat).",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-22/st-1"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. KORIŠĆENJE SISTEMA ZA POTREBE RADA SA TAJNIM PODACIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Procena rizika bezbednosti sistema vrši se za sistem u kome se obrađuju, prenose i čuvaju tajni podaci stepena tajnosti „DRŽAVNA TAJNA”, „STROGO POVERLJIVO” i „POVERLJIVO”.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-23/st-1"
+    },
+    {
+     "tekst": "Za sistem u kome se obrađuju tajni podaci koji su označeni stepenom tajnosti „INTERNO”, organ javne vlasti, odnosno pravno lice obezbeđuje održavanje odgovarajućeg nivoa bezbednosti tajnih podataka (poverljivosti, celovitosti, autentičnosti ili dostupnosti), u skladu sa propisima kojima se uređuje informaciona bezbednost.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-23/st-2"
+    },
+    {
+     "tekst": "Proveru sprovođenja nivoa bezbednosti iz stava 2. ovog člana, vrši organ javne vlasti ili pravno lice, odnosno ovlašćeno lice za upravljanje bezbednošću sistema.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-23/st-3"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. UPRAVLJANJE RIZIKOM BEZBEDNOSTI SISTEMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upravljanje rizikom bezbednosti sistema sastoji se od trajnog procenjivanja i obrade rizika, radi sprečavanja uništenja, otuđenja, gubitka i neovlašćenog pristupa tajnim podacima.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-24/st-1"
+    },
+    {
+     "tekst": "Organ javne vlasti, odnosno pravo lice donosi odluku o upravljanju rizikom bezbednosti sistema.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-24/st-2"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. UPRAVLJANJE RIZIKOM BEZBEDNOSTI SISTEMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Obrada rizika bezbednosti sistema predstavlja aktivnost u kojoj se za svaki procenjeni rizik utvrđuje stepen prihvatljivosti rizika, u cilju njegovog prihvatanja, smanjenja ili izbegavanja.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-25/st-1"
+    },
+    {
+     "tekst": "Rizik se smatra prihvatljivim ako bi nastala šteta bila manja od štete koja bi nastala usled nesprovođenja bezbednosnih mera.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-25/st-2"
+    },
+    {
+     "tekst": "Smanjivanje rizika sprovodi se primenom bezbednosnih mera, u cilju sprečavanja uništenja, otuđenja, gubitka i neovlašćenog pristupa tajnim podacima.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-25/st-3"
+    },
+    {
+     "tekst": "Izbegavanje rizika podrazumeva preduzimanje bezbednosnih mera, u cilju izbegavanja radnji koje bi mogle izazvati rizik.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-25/st-4"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. UPRAVLJANJE RIZIKOM BEZBEDNOSTI SISTEMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Posle donošenja odluke o obradi rizika, organ javne vlasti, odnosno pravno lice, donosi akt o obradi rizika kojim se utvrđuje sprovođenje potrebnih bezbednosnih mera.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-26/st-1"
+    },
+    {
+     "tekst": "Rezultati procenjivanja i obrade rizika redovno se revidiraju, u skladu sa potrebama organa javne vlasti, odnosno pravnih lica, na osnovu nastalih unutrašnjih ili spoljašnjih promena sistema.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-26/st-2"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. ZAVRŠNA ODREDBA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ova uredba stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-27/st-1"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-zastite-tajnih-podataka-u-informaciono-telekomunikacionim-sistemi/cl-27"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "27",
+   "tekst": [
+    "05 broj 110-5619/2011",
+    "U Beogradu, 14. jula 2011. godine",
+    "Vlada",
+    "Prvi potpredsednik Vlade –",
+    "zamenik predsednika Vlade,",
+    "Ivica Dačić, s.r."
+   ]
+  }
+ ]
+}

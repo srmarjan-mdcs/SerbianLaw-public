@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-metodama-uzimanja-uzoraka-i-metodama-hemijskih-i-fizickih-analiza-radi-kontrol",
+  "naziv": "Pravilnik o metodama uzimanja uzoraka i metodama hemijskih i fizičkih analiza radi kontrole kvaliteta sirćeta i razblažene sirćetne kiseline",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-standardizaciji",
+      "clanovi": [
+        "81"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/1989",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1989-04-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "26/1989",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f3f8a5e9-5a29-46c1-9309-65deb26fa3e9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f3f8a5e9-5a29-46c1-9309-65deb26fa3e9?lawActId=421404",
+    "pis_guid": "f3f8a5e9-5a29-46c1-9309-65deb26fa3e9",
+    "pis_id": 421404,
+    "verzija_guid": "853A4CF1-0699-402D-A0C2-2BD71EE4EA8E",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1989/26/1",
+    "glasnici_u_pis": [
+      "26/1989"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8291a5437f4e00b1867d336e6f1e0d7f113198b63da130ddb1e7d6fdc1f59008",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

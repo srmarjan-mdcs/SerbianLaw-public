@@ -1,0 +1,60 @@
+{
+  "id": "uredba-o-nacinu-i-postupku-dostavljanja-podataka-kao-i-o-drugim-pitanjima-u-vezi-sa-dostav",
+  "naziv": "Uredba o načinu i postupku dostavljanja podataka, kao i o drugim pitanjima u vezi sa dostavljanjem podataka i vođenjem Registra zaposlenih, izabranih, imenovanih, postavljenih i angažovanih lica kod korisnika javnih sredstava",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-centralnom-registru-obaveznog-socijalnog-osiguranja",
+      "clanovi": [
+        "27"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "9. Doprinosi za obavezno socijalno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-01-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b42c4267-be23-4cf4-9041-f4e296486e9e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b42c4267-be23-4cf4-9041-f4e296486e9e?lawActId=431594",
+    "pis_guid": "b42c4267-be23-4cf4-9041-f4e296486e9e",
+    "pis_id": 431594,
+    "verzija_guid": "D29A3184-8987-4056-8F11-46FAAAC06DA6",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2021/6/4",
+    "glasnici_u_pis": [
+      "6/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "350f8669ea95a9a3263b64951d2221e5bd59c6bd3c64df75f3248c974cc97454",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,339 @@
+{
+ "akt": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su",
+ "verzija": "49/2021",
+ "uvod": [
+  "Na osnovu člana 68. stav 4. Zakona o šumama („Službeni glasnik RS”, br. 30/10, 93/12, 89/15 i 95/18 – dr. zakon),",
+  "Ministar poljoprivrede, šumarstva i vodoprivrede donosi",
+  "PRAVILNIK",
+  "o sadržini, načinu upravljanja, održavanja i korišćenja informacionog sistema u šumarstvu",
+  "\"Službeni glasnik RS\", broj 49 od 14. maja 2021."
+ ],
+ "sluzbeni_glasnik": [
+  "49/2021"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se propisuje sadržina, način upravljanja, održavanja i korišćenja informacionog sistema u šumarstvu (u daljem tekstu: Informacioni sistem).",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Informacioni sistem je mrežno orijentisan, modularni sistem koji omogućava sakupljanje, čuvanje, povezivanje, praćenje, obradu, održavanje, prezentaciju i distribuciju podataka iz oblasti šumarstva.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-2/st-1"
+    },
+    {
+     "tekst": "Informacioni sistem uspostavlja i vodi ministarstvo nadležno za poslove šumarstva (u daljem tekstu: Ministarstvo), u skladu sa odredbama zakona, ovog pravilnika, tehničkim normama i standardima za razvoj i upravljanje informacionim sistemima.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-2/st-2"
+    },
+    {
+     "tekst": "Podaci u Informacionom sistemu predstavljaju zvanične podatke.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-2/st-3"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo omogućava i odobrava pristup, preuzimanje i korišćenje podataka Informacionog sistema u oblasti šumarstva i drugim subjektima koji unose, raspolažu ili koriste podatke koji su predmet Informacionog sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-3/st-1"
+    },
+    {
+     "tekst": "Ministarstvo dostavlja izveštaje o podacima iz Informacionog sistema, za koje propisima ili službenim aktom zasnovanim na zakonu nije određeno da se čuvaju kao državna, službena, poslovna ili druga tajna.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-3/st-2"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Informacioni sistem sadrži podatke o stanju i promenama šumskog fonda, kao dobra od opšteg interesa, za potrebe planiranja, praćenja stanja i izveštavanja; monitoringu šuma; planskoj dokumentaciji; zakonodavnim, organizacionim, strateškim i planskim merama u oblasti gazdovanja šumama; naučno – tehničke i druge podatke značajne za sektor šumarstva.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Informacioni sistem obezbeđuje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-5/st-1/t-1",
+       "tekst": "1) automatizaciju procesa prikupljanja, obrade, analize i prezentovanja podataka;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-5/st-1/t-2",
+       "tekst": "2) sigurnost, funkcionalnost, pouzdanost i integritet podataka;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-5/st-1/t-3",
+       "tekst": "3) brži i lakši pristup podacima;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-5/st-1/t-4",
+       "tekst": "4) racionalno i celovito upravljanje podacima;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-5/st-1/t-5",
+       "tekst": "5) bezbednost podataka."
+      }
+     ],
+     "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sadržaj baza podataka u okviru Informacionog sistema definisan je u okviru svakog podsistema (baze) zasebno, u skladu sa zakonom ili podzakonskim aktom kojim se uređuje oblast podsistema, odnosno u skladu sa primenjenim radnim procesima ukoliko ne postoji propis za konkretan podsistem.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-6/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Informacioni sistem sadrži sledeće:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-7/st-1/t-1",
+       "tekst": "1) nacionalnu inventuru šuma;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-7/st-1/t-2",
+       "tekst": "2) planove razvoja šumske oblasti;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-7/st-1/t-3",
+       "tekst": "3) osnove gazdovanja šumama;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-7/st-1/t-4",
+       "tekst": "4) programe gazdovanja šumama;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-7/st-1/t-5",
+       "tekst": "5) sanacione planove;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-7/st-1/t-6",
+       "tekst": "6) godišnje i izvođačke planove gazdovanja šumama;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-7/st-1/t-7",
+       "tekst": "7) evidencije o zdravstvenom stanju i štetama izazvanim biotičkim i abiotičkim faktorima, kao i izveštaje Izveštajno-dijagnozno prognozne službe (IDP);"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-7/st-1/t-8",
+       "tekst": "8) podatke o praćenju uticaja prekograničnog zagađenja na zdravstveno stanje šuma (ICP podaci);"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-7/st-1/t-9",
+       "tekst": "9) korišćenje budžetskih sredstava;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-7/st-1/t-10",
+       "tekst": "10) podatke o šumskim rasadnicima, matičnjacima i semenskim objektima;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-7/st-1/t-11",
+       "tekst": "11) demonstracione i istraživačke površine;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-7/st-1/t-12",
+       "tekst": "12) registar šumskih žigova;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-7/st-1/t-13",
+       "tekst": "13) registar licenciranih inženjera šumarstva;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-7/st-1/t-14",
+       "tekst": "14) registar udruženja sopstvenika šuma;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-7/st-1/t-15",
+       "tekst": "15) podatke o naknadama za korišćenje šuma i šumskog zemljišta;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-7/st-1/t-16",
+       "tekst": "16) aplikacije i evidencije o administrativnim postupcima koje sprovodi Ministarstvo;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-7/st-1/t-17",
+       "tekst": "17) ostale podatke od značaja za šume i gazdovanja šumama."
+      }
+     ],
+     "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-7/st-1"
+    },
+    {
+     "tekst": "U okviru kategorija iz stava 1. ovog člana podaci se prikazuju prostorno i alfanumerički.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sastavni deo Informacionog sistema je katalog šifara.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-8/st-1"
+    },
+    {
+     "tekst": "Katalog šifara je jedinstven za sve aplikacije Informacionog sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-8/st-2"
+    },
+    {
+     "tekst": "Katalog šifara se vodi kao posebna baza podataka i njegova primena je obavezna.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-8/st-3"
+    },
+    {
+     "tekst": "Katalog šifara održava i ažurira Ministarstvo i objavljuje na svojoj internet stranici.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-8/st-4"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Informacionim sistemom upravlja Ministarstvo.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-9/st-1"
+    },
+    {
+     "tekst": "Ministarstvo obezbeđuje razmenu podataka sa subjektima iz člana 3. stav 1. ovog pravilnika putem Informacionog sistema i obaveštava javnost o tim podacima, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-9/st-2"
+    },
+    {
+     "tekst": "Subjekti iz člana 3. stav 1. ovog pravilnika vrše proveru i obezbeđuju kvalitet, tačnost i verodostojnost podataka koje dostavljaju u Informacioni sistem.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-9/st-3"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Unos podataka u evidencije koje su sastavni deo Informacionog sistema vrši se u rokovima utvrđenim propisom kojim je utvrđena obaveza vođenja evidencija, odnosno u skladu sa primenjenim radnim procesima ukoliko takav propis nije donet.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-nacinu-upravljanja-odrzavanja-i-koriscenja-informacionog-sistema-u-su/cl-11"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "11",
+   "tekst": [
+    "Broj 110-00-00040/2021-09",
+    "U Beogradu, 14. aprila 2021. godine",
+    "Ministar,",
+    "Branislav Nedimović, s.r."
+   ]
+  }
+ ]
+}

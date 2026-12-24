@@ -1,0 +1,1691 @@
+{
+ "akt": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti",
+ "verzija": "103/2023",
+ "uvod": [
+  "Na osnovu člana 26. stav 4. Uredbe o kapitalnim projektima („Službeni glasnik RSˮ, broj 79/23) i člana 17. stav 4. i člana 24. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 7/14 – US, 44/14 i 30/18 – dr. zakon),",
+  "Ministar finansija donosi",
+  "PRAVILNIK",
+  "o prethodnoj studiji izvodljivosti i studiji izvodljivosti",
+  "\"Službeni glasnik RS\", broj 103 od 21. novembra 2023."
+ ],
+ "sluzbeni_glasnik": [
+  "103/2023"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet uređivanja",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se propisuje sadržina prethodne studije izvodljivosti i studije izvodljivosti i način i metodologija izrade parametara finansijske i ekonomske analize u okviru prethodne studije izvodljivosti i studije izvodljivosti.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Definicije pojmova",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini pojmovi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-1",
+       "tekst": "1) Prethodna studija izvodljivosti je studija u kojoj se sagledavaju i analiziraju različite opcije za koje se smatra da na tehničko-tehnološki, društveno-ekonomski, finansijski i vremenski prihvatljiv način ostvaruju ciljeve koji su postavljeni u predlogu ideje kapitalnog projekta, uzimajući u obzir prostorna, ekološka, tržišna, društveno-ekonomska, finansijska, zakonska i ostala ograničenja, uključujući procenu uticaja na činioce životne sredine (floru i faunu, zemljište, vodu, vazduh, klimu i pejzaž, materijalna i kulturna dobra i dr.) i njihovu međusobnu interakciju, kojima se utvrđuje osnova za donošenje odluke o daljoj razradi kapitalnog projekta;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-2",
+       "tekst": "2) Studija izvodljivosti je studija koja se izrađuje za odabranu opciju iz prethodne studije izvodljivosti, odnosno za više opcija ukoliko u prethodnoj studiji izvodljivosti nije bilo moguće doneti odgovarajući zaključak o tome koja je opcija najpovoljnija ili u slučaju da nije izrađena prethodna studija izvodljivosti i sadrži detaljnu analizu i sagledavanje tehničkih, tehnoloških, tržišnih, društveno-ekonomskih, finansijskih i drugih elemenata kapitalnog projekta, uz proveru ispunjenosti prostornih, ekoloških, zakonskih i ostalih ograničenja i rizika predloženog rešenja, uključujući procenu uticaja na činioce životne sredine (floru i faunu, zemljište, vodu, vazduh, klimu i pejzaž, materijalna i kulturna dobra i dr.) i njihovu međusobnu interakciju, kao i analizu troškova i koristi;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-3",
+       "tekst": "3) Inkrementalni pristup u finansijskoj, odnosno ekonomskoj analizi podrazumeva da se prihodi, odnosno rashodi za projektne opcije koje se razlikuju od opcije „bez projekta” procenjuju do iznosa koji je posledica promena prouzrokovanih realizacijom tog tehničkog rešenja u odnosu na opciju „bez projekta”;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-4",
+       "tekst": "4) Projektne eksternalije su indirektni efekti projekta, koji se u vidu troškova ili koristi prelivaju na lica ili institucije koje nisu direktni korisnici projekta, bez odgovarajuće novčane ili neke druge nadoknade;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-5",
+       "tekst": "5) Tekuća cena ili nominalna cena je cena dobra ili usluge koja uključuje efekte inflacije u datom vremenskom periodu;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-6",
+       "tekst": "6) Nominalna vrednost je vrednost dobra ili usluge iskazana u tekućim cenama;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-7",
+       "tekst": "7) Referentni period je period, izražen u godinama, koji odgovara predviđenom životnom veku kapitalnog projekta. Svi parametri finansijske i ekonomske analize u okviru prethodne studije izvodljivosti i studije izvodljivosti procenjuju se na period koji odgovara referentnom periodu. Referentni period uključuje period realizacije kapitalnog projekta;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-8",
+       "tekst": "8) Diskontovanje je proces svođenja novčano izraženih očekivanih troškova i koristi investicionog ulaganja, koje je predmet projekta, na sadašnju vrednost. Svrha diskontovanja je redukcija vrednosti budućih novčanih tokova u skladu sa principom vremenske vrednosti novca, koji odražava sklonost društva da više vrednuje troškove i koristi u sadašnjosti u odnosu na budućnost;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-9",
+       "tekst": "9) Diskontovani neto novčani tok predstavlja diskontovanu razliku između novčano izraženih očekivanih koristi i očekivanih troškova projekta;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-10",
+       "tekst": "10) Neto sadašnja vrednost (u daljem tekstu: NSV) predstavlja zbir diskontovanih neto novčanih tokova investicionog ulaganja;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-11",
+       "tekst": "11) Rezidualna vrednost (u daljem tekstu: RV) je diskontovana neto vrednost očekivanih koristi investicionog ulaganja nastalih nakon završetka referentnog perioda. Rezidualna vrednost nastaje kada je životni vek investicionog dobra duži od referentnog perioda;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-12",
+       "tekst": "12) Oportunitetni trošak je izgubljena korist koja nastaje u onim situacijama kada izbor jedne alternative ili opcije u isto vreme znači napuštanje druge alternative ili opcije;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-13",
+       "tekst": "13) Finansijska analiza je analiza finansijske isplativosti investicionog ulaganja, kojom se utvrđuje da li ukupna novčana primanja prevazilaze ukupna novčana plaćanja projekta tokom referentnog perioda;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-14",
+       "tekst": "14) Finansijska diskontna stopa (u daljem tekstu: FDS) je kamatna stopa koja se koristi za obračun sadašnje vrednosti budućih novčanih tokova prilikom finansijske analize;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-15",
+       "tekst": "15) Finansijska neto sadašnja vrednost (u daljem tekstu: FNSV) predstavlja zbir neto novčanih tokova projekta, diskontovanih FDS. FNSV je merilo finansijske isplativosti (profitabilnosti) projekta, koja pokazuje da li je sadašnja vrednost novčanih primanja veća od sadašnje vrednosti novčanih plaćanja projekta;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-16",
+       "tekst": "16) Finansijska stopa prinosa (u daljem tekstu: FSP) je (interna) stopa prinosa koja diskontovanjem svodi finansijsku neto sadašnju vrednost investicionog ulaganja na nulu, najčešće izjednačavanjem troškova kapitalnih investicija u inicijalnoj fazi projekta sa diskontovanim neto novčanim prilivima nastalim tokom referentnog perioda. FSP je merilo finansijske isplativosti projekta koje pokazuje da li je stopa prinosa kapitalne investicije veća ili manja od referentne diskontne stope;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-17",
+       "tekst": "17) Stopa nedostajućeg finansiranja (u daljem tekstu: SNF) predstavlja stopu koja se primenjuje na maksimalnu stopu kofinansiranja od strane Evropske unije da bi se odredio konačan deo ukupnih troškova investicije koji će se finansirati iz pretpristupnih fondova Evropske unije;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-18",
+       "tekst": "18) Ekonomska analiza je analiza društveno-ekonomske isplativosti i održivosti investicionog ulaganja, kojom se utvrđuje da li ukupne koristi prevazilaze ukupne troškove investicije tokom referentnog perioda;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-19",
+       "tekst": "19) Analiza efektivnosti troškova (u daljem tekstu: AET) je metod ekonomske analize koji se koristi kada se ekonomski troškovi i koristi ne mogu smisleno izraziti u novčanoj vrednosti. AET metodom se utvrđuje da li je izabrano projektno rešenje najefektivniji način da se zadovolji tražnja za nekom uslugom od opšteg društvenog značaja. AET se najčešće upotrebljava za ocenjivanje podobnosti investicija, kod kojih se usled nemogućnosti novčanog vrednovanja koristi, kvantifikuje društveno-ekonomska dobit investicije kroz broj pojedinaca koji će ostvariti očekivane koristi ukoliko se realizuje projekat;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-20",
+       "tekst": "20) Tržišna cena je preovlađujuća cena po kojoj se u datom vremenskom periodu vrši promet nekog dobra ili usluge na tržištu. Tržišna cena je relevantan parametar u segmentu finansijske analize projekta;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-21",
+       "tekst": "21) Računovodstvena cena (obračunska cena) je cena koja odražava stvarnu vrednost dobra ili usluge sa stanovišta društva, odnosno tržišna cena iz koje su isključeni efekti preraspodele dohotka (kao što su porezi ili subvencije) i efekti tržišnih poremećaja (kao što su monopoli ili državno regulisane cene). Računovodstvena (obračunska) cena je relevantan parametar u segmentu društveno-ekonomske analize projekta;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-22",
+       "tekst": "22) Društvena diskontna stopa (u daljem tekstu: DDS) je stopa koja se koristi za diskontovanje ekonomskih neto novčanih tokova;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-23",
+       "tekst": "23) Ekonomska neto sadašnja vrednost (u daljem tekstu: ENSV) predstavlja razliku između ekonomskih koristi i troškova, diskontovanih društvenom diskontnom stopom. ENSV je merilo društveno-ekonomske isplativosti projekta, odnosno pokazuje da li sadašnja vrednost ekonomskih koristi prevazilazi sadašnju vrednost ekonomskih troškova projekta;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-24",
+       "tekst": "24) Ekonomska stopa prinosa (u daljem tekstu: ESP) je interna stopa prinosa, koja svodi vrednost ekonomske neto sadašnje vrednosti na nulu. ESP je pokazatelj društveno-ekonomske isplativosti projekta kojom se utvrđuje da li je stopa prinosa projekta veća ili manja od referentne DDS;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-25",
+       "tekst": "25) Odnos koristi/troškovi (u daljem tekstu: K/TR) je pokazatelj profitabilnosti i održivosti projekta izračunat kao racio zbira svih diskontovanih ekonomskih prihoda (koristi) u odnosu na zbir svih diskontovanih ekonomskih rashoda (troškova) projekta tokom referentnog perioda. Ovaj odnos pokazuje da li je sadašnje vrednost ekonomskih prihoda (koristi) veća od sadašnje vrednosti ekonomskih rashoda (troškova);"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-26",
+       "tekst": "26) Razmenljiva dobra i usluge su ona dobra i usluge koje se mogu razmenjivati na globalnom tržištu putem kupoprodajnih transakcija po tržišnim cenama;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-27",
+       "tekst": "27) Nerazmenljiva dobra i usluge su ona dobra i usluge koje se ne mogu globalno razmenjivati putem kupoprodajnih transakcija, najčešće domaća radna snaga, prevoz i troškovi održavanja;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-28",
+       "tekst": "28) Dugoročni marginalni trošak ulaganja projekta predstavlja cenu koštanja utrošenih sredstava neophodnih za proizvodnju posmatranog prinosa za jednu jedinicu, zadržavajući pri tome ostale izlazne jedinice nepromenjene;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-29",
+       "tekst": "29) Platežna spremnost je maksimalni novčani iznos koji je pojedinac spreman da plati da bi se realizovao neki ishod koji je za njega poželjan, odnosno maksimalni novčani iznos koji je pojedinac spreman da plati da bi izbegao neki ishod koji smatra nepoželjnim;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-30",
+       "tekst": "30) Rizik projekta predstavlja ishod neizvesnog događaja čija realizacija ima negativne efekte na ključne parametre projekta;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1/t-31",
+       "tekst": "31) Analiza rizika je procedura identifikacije rizika projekta, procene uticaja rizika na izvodljivost i održivost projekta, kao i formulisanje plana za upravljanje rizicima."
+      }
+     ],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Primena",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prethodna sudija izvodljivosti i studija izvodljivosti izrađuju se za republičke kapitalne projekte za koje nije izrađena prethodna studija opravdanosti i studija opravdanosti u skladu sa zakonom kojim se uređuje planiranje i izgradnja.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-3/st-1"
+    },
+    {
+     "tekst": "Prethodna studija izvodljivosti izrađuje se za kapitalne projekte iz stava 1. ovog člana čiji procenjeni troškovi iznose preko 25.000.000 evra u dinarskoj protivvrednosti na dan podnošenja obrasca za preliminarnu ocenu projektne ideje propisanog pravilnikom koji propisuje projektnu dokumentaciju, dok se studija izvodljivosti izrađuje za sve kapitalne projekte iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-3/st-2"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Osnov za izradu",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Osnov za izradu prethodne studije izvodljivosti i studije izvodljivosti predstavljaju podaci iz obrasca za ocenu predloga projekta propisanog pravilnikom koji propisuje projektnu dokumentaciju.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-4/st-1"
+    },
+    {
+     "tekst": "Predlagač, odnosno ovlašćeni predlagač obezbeđuje projektni zadatak za izradu prethodne studije izvodljivosti i studije izvodljivosti, koji naročito sadrži: cilj izrade studije, pravni osnov i potrebnu dokumentaciju za izradu studije, način prezentacije studije, postupak provere rezultata, rokove i druge uslove izrade.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-4/st-2"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Podnošenje studije",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prethodna sudija izvodljivosti, odnosno studija izvodljivosti podnosi se ministarstvu nadležnom za poslove finansija (u daljem tekstu: Ministarstvo finansija) u svrhu revizije finansijskog i ekonomskog aspekta realizacije kapitalnog projekta, kao i ministarstvu nadležnom za poslove zaštite životne sredine, radi informisanja.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-5/st-1"
+    },
+    {
+     "tekst": "U prilogu prethodne studije izvodljivosti i studije izvodljivosti ovlašćeni predlagač ili predlagač projektne ideje dostavlja stručno mišljenje o izabranom tehničkom rešenju, koje predstavlja osnov za ulazne podatke finansijske i ekonomske analize.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-5/st-2"
+    },
+    {
+     "tekst": "Prethodna studija izvodljivosti i studija izvodljivosti izrađena po propisima drugih zemalja, odnosno po metodologiji stranih finansijskih organizacija (kreditora, banaka i sl.) ili koja je odobrena od stranih finansijskih institucija može se dostaviti Ministarstvu finansija na stručnu kontrolu i u originalnom obliku, s tim da Ministarstvo finansija može, u slučaju da oceni da njen sadržaj nije usklađen sa odredbama ovog pravilnika, tražiti dodatne podatke neophodne za davanje mišljenja i ocenu spremnosti projekta.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-5/st-3"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Analitičke celine",
+   "deo": null,
+   "glava": "II. SADRŽINA PRETHODNE STUDIJE IZVODLJIVOSTI I STUDIJE IZVODLJIVOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prethodna studija izvodljivosti sadrži sledeće analitičke celine:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-6/st-1/t-1",
+       "tekst": "1) uvod (opšte informacije, kontekst i ciljevi projekta, potencijal investitora);"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-6/st-1/t-2",
+       "tekst": "2) tržišnu analizu;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-6/st-1/t-3",
+       "tekst": "3) opis projektnih opcija;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-6/st-1/t-4",
+       "tekst": "4) tehničku analizu projektnih opcija;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-6/st-1/t-5",
+       "tekst": "5) analizu uticaja na životnu sredinu;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-6/st-1/t-6",
+       "tekst": "6) finansijsku analizu projektnnih opcija;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-6/st-1/t-7",
+       "tekst": "7) ekonomsku analizu projektnih opcija;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-6/st-1/t-8",
+       "tekst": "8) zaključak o izvodljivosti projekta."
+      }
+     ],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-6/st-1"
+    },
+    {
+     "tekst": "Studija izvodljivosti sadrži sledeće analitičke celine:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-6/st-2/t-1",
+       "tekst": "1) uvod (opšte informacije, kontekst i ciljevi projekta, potencijal investitora);"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-6/st-2/t-2",
+       "tekst": "2) tržišnu analizu;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-6/st-2/t-3",
+       "tekst": "3) opis odabrane projektne opcije;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-6/st-2/t-4",
+       "tekst": "4) tehničku analizu projektnih opcija;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-6/st-2/t-5",
+       "tekst": "5) analizu uticaja na životnu sredinu;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-6/st-2/t-6",
+       "tekst": "6) finansijsku analizu projektne opcije;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-6/st-2/t-7",
+       "tekst": "7) ekonomsku analizu projektne opcije;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-6/st-2/t-8",
+       "tekst": "8) analizu rizika;"
+      },
+      {
+       "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-6/st-2/t-9",
+       "tekst": "9) zaključak o izvodljivosti projekta."
+      }
+     ],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-6/st-2"
+    },
+    {
+     "tekst": "Svi parametri finansijske i ekonomske analize u okviru prethodne studije izvodljivosti i studije izvodljivosti procenjuju se na period koji odgovara referentnom periodu.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-6/st-3"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Opšte informacije",
+   "deo": null,
+   "glava": "II. SADRŽINA PRETHODNE STUDIJE IZVODLJIVOSTI I STUDIJE IZVODLJIVOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uvod studije sadrži opšte informacije relevantne za sagledavanje ekonomskog i finansijskog aspekta investicije, a naročito: osnovne podatke o investitoru, podatke o autorima studije i najvažnije elemente projektnog zadatka (cilj izrade studije, pravni osnov za izradu studije i potrebnu dokumentaciju za izradu studije).",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Kontekst projekta",
+   "deo": null,
+   "glava": "II. SADRŽINA PRETHODNE STUDIJE IZVODLJIVOSTI I STUDIJE IZVODLJIVOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kontekst projekta sadrži opis društvenih, ekonomskih, političkih, institucionalnih i infrastrukturnih aspekata relevantnih za projekat, kao što su:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-8/st-1"
+    },
+    {
+     "tekst": "– društveno-ekonomske karakteristike zemlje ili regiona koje su relevantne za realizaciju projekta, na bazi kredibilnih podataka ili izveštaja;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-8/st-2"
+    },
+    {
+     "tekst": "– institucionalne karakteristike relevantne za realizaciju projekta, uključujući postojeće nacionalne/regionalne/sektorske strategije, politike i razvojne planove, kao i komplementarne aktivnosti centralne/lokalne uprave, javnih preduzeća i privatnog sektora;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-8/st-3"
+    },
+    {
+     "tekst": "– postojeći nivo infrastrukture i postojeći nivo servisiranja javnih dobara čije je unapređenje predmet projektnih ciljeva;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-8/st-4"
+    },
+    {
+     "tekst": "– rezime zaključaka ranije sprovedenih studija izvodljivosti, odnosno prethodnih pokušaja, ukoliko postoje, da se projekat realizuje sa posebnim osvrtom na razloge zbog kojih je realizacija projekta produžena ili se od projekta odustalo;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-8/st-5"
+    },
+    {
+     "tekst": "– rezime drugih relevantnih informacija važnih za realizaciju projekta, ukoliko postoje, kao što su anketno istraživanje stavova stanovništva ili mišljenja organizacija civilnog društva.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-8/st-6"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Ciljevi projekta",
+   "deo": null,
+   "glava": "II. SADRŽINA PRETHODNE STUDIJE IZVODLJIVOSTI I STUDIJE IZVODLJIVOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ciljevi projekta se definišu tako da ilustruju način na koji realizacija projekta ispunjava potrebe društva i stvara korist za društvenu zajednicu.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-9/st-1"
+    },
+    {
+     "tekst": "Ciljeve projekta je neophodno formulisati i predstaviti u odnosu na očekivani period ostvarenja.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-9/st-2"
+    },
+    {
+     "tekst": "Ciljevi projekta se definišu jasno i precizno, koristeći kvantitativne pokazatelje kada god je to moguće.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-9/st-3"
+    },
+    {
+     "tekst": "Ukoliko se ciljevi projekta ne mogu kvantifikovati, neophodno je obezbediti obrazloženje koje potvrđuje neophodnost kvalitativne formulacije.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-9/st-4"
+    },
+    {
+     "tekst": "Potrebno je jasno obrazložiti usaglašenost projektnih ciljeva sa analiziranim društvenim, ekonomskim, političkim, institucionalnim i infrastrukturnim kontekstom projekta.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-9/st-5"
+    },
+    {
+     "tekst": "U formulisanju ciljeva projekta neophodno je dati analitički osvrt na očekivani uticaj realizacije ciljeva projekta.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-9/st-6"
+    },
+    {
+     "tekst": "Prilikom pripreme analitičkog osvrta iz stava 6. ovog člana, potrebno je dati sledeća objašnjenja:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-9/st-7"
+    },
+    {
+     "tekst": "– koji tip proizvoda i/ili usluga nastaju realizacijom projekta;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-9/st-8"
+    },
+    {
+     "tekst": "– koji je teritorijalni obuhvat efekata projekta;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-9/st-9"
+    },
+    {
+     "tekst": "– ko su glavni korisnici projekta, odnosno segment stanovništva i institucije koje će biti izloženi efektima projekta, direktno ili indirektno.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-9/st-10"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Potencijal investitora",
+   "deo": null,
+   "glava": "II. SADRŽINA PRETHODNE STUDIJE IZVODLJIVOSTI I STUDIJE IZVODLJIVOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uvod sadrži i pregled finansijskog i kadrovskog potencijala investitora, odnosno predlagača ideje kapitalnog projekta, na osnovu kog se vrši analiza održivosti investicije, kako u periodu realizacije, tako i u operativnom periodu projekta.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-10/st-1"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana sadrži trenutno i očekivano stanje u pogledu:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-10/st-2"
+    },
+    {
+     "tekst": "– institucionalnog i pravnog okvira u okviru kojeg investitor obavlja svoju delatnost;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-10/st-3"
+    },
+    {
+     "tekst": "– organizacione strukture;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-10/st-4"
+    },
+    {
+     "tekst": "– broja zaposlenih na poslovima relevantnim za realizaciju investicije i operativni period investicionih dobara;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-10/st-5"
+    },
+    {
+     "tekst": "– finansijskog poslovanja uključujući način finansiranja investitora.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-10/st-6"
+    },
+    {
+     "tekst": "Podatke o finansijskom i kadrovskom potencijalu investitora je neophodno analizirati u kontekstu realizacije i eksploatacije investicije i dati ocenu o tome na koji način realizacija predmetne investicije utiče na delatnost investitora, da li su trenutne i očekivane kadrovske i finansijske mogućnost investitora dovoljne za nesmetanu realizaciju i eksploataciju investicije i predložiti mere za prevazilaženje potencijalnih nedostataka, ukoliko postoje.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-10/st-7"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Tržišna analiza",
+   "deo": null,
+   "glava": "II. SADRŽINA PRETHODNE STUDIJE IZVODLJIVOSTI I STUDIJE IZVODLJIVOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tržišna analiza sadrži procenu determinanti tražnje za javnim dobrima, čiju će proizvodnju i snabdevanje obezbediti ili unaprediti realizacija kapitalnog projekta.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-11/st-1"
+    },
+    {
+     "tekst": "Tržišna analiza ocenjuje i kvantifikuje determinante trenutne tražnje i predviđa buduću tražnju, uzimajući u obzir celovitost faktora koji utiču na tražnju i uslove tržišnog poslovanja.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-11/st-2"
+    },
+    {
+     "tekst": "Analiza trenutne tražnje opisuje nivo i kvalitet postojećih javnih dobara dostupnih krajnjim korisnicima, a čija je proizvodnja i snabdevanje predmet kapitalnog projekta.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-11/st-3"
+    },
+    {
+     "tekst": "Predviđanje buduće tražnje se zasniva na sledećim procenama:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-11/st-4"
+    },
+    {
+     "tekst": "– nezadovoljene tražnje, uzrokovane demografskim faktorima, nedovoljnom teritorijalnom pokrivenošću ili nedovoljnim kvalitetom postojeće ponude;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-11/st-5"
+    },
+    {
+     "tekst": "– platežne spremnosti i platežnih mogućnosti potencijalnih korisnika;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-11/st-6"
+    },
+    {
+     "tekst": "– cenovne i dohodovne elastičnosti tražnje;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-11/st-7"
+    },
+    {
+     "tekst": "– primerima najbolje prakse, drugih analiza i praktičnih rešenja.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-11/st-8"
+    },
+    {
+     "tekst": "Tržišna analiza predočava svrsishodnost i pouzdanost metodologije i metoda korišćenih za predviđanje.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-11/st-9"
+    },
+    {
+     "tekst": "Tržišna analiza je potkrepljena pouzdanim podacima, izveštajima ili istraživanjima, preuzetih od strane državnih institucija ili kredibilnih istraživačkih institucija.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-11/st-10"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Opis projektnih opcija i opis odabrane projektne opcije",
+   "deo": null,
+   "glava": "II. SADRŽINA PRETHODNE STUDIJE IZVODLJIVOSTI I STUDIJE IZVODLJIVOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Formulacija i odabir projektne opcije se zasniva na kvalitativnoj i kvantitativnoj multikriterijumskoj analizi, uzimajući u obzir prostorna, ekološka, tržišna, društveno-ekonomska, finansijska, zakonska i ostala rešenja.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-12/st-1"
+    },
+    {
+     "tekst": "Formulacija projektnih opcija se sprovodi u dva koraka, i to:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-12/st-2"
+    },
+    {
+     "tekst": "– formulacija i analiza osnovnih opcija;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-12/st-3"
+    },
+    {
+     "tekst": "– formulacija i analiza specifičnih tehničkih rešenja u okviru izabrane opcije.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-12/st-4"
+    },
+    {
+     "tekst": "U formulaciji specifičnih rešenja razmatraju se tri moguće opcije:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-12/st-5"
+    },
+    {
+     "tekst": "– opcija „bez projekta” – predstavlja osnovnu opciju koja razmatra varijantno rešenje bez kapitalnog ulaganja, kojom bi se očuvao postojeći nivo i kvalitet servisiranja javnih dobara;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-12/st-6"
+    },
+    {
+     "tekst": "– opcija „učiniti minimalno” – predstavlja opciju koja razmatra varijantno rešenje kojim se unapređuje servisiranje javnih dobara u odnosu na opciju „bez projekta”, ali ispod nivoa kvaliteta predviđenih ciljevima projekta;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-12/st-7"
+    },
+    {
+     "tekst": "– opcija „projekat punog kapaciteta” – podrazumeva najmanje dva varijantna rešenja kojim se servisiranje javnih dobara unapređuje do nivoa i kvaliteta predviđenih ciljevima projekta.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-12/st-8"
+    },
+    {
+     "tekst": "Za kapitalne projekte za koje se izrađuje i prethodna studija izvodljivosti i studija izvodljivosti, kod studije izvodljivosti, u okviru ove analitičke celine je potrebno dati analitički osvrt na proces formulacije projektnih opcija iz prethodne studije izvodljivosti.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-12/st-9"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Tehnička analiza projektnih opcija",
+   "deo": null,
+   "glava": "II. SADRŽINA PRETHODNE STUDIJE IZVODLJIVOSTI I STUDIJE IZVODLJIVOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tehnička analiza projektnih opcija ocenjuje tehničku izvodljivost projekta u odnosu na detaljno opisana prostorna rešenja, ekološka rešenja, preliminarno tehničko rešenje i procenu troškova projekta.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-13/st-1"
+    },
+    {
+     "tekst": "Pregled prostornih ograničenja sadrži ocenu uticaja prostora na realizaciju projekta, kao što su projektna usaglašenost sa tehničkim i funkcionalnim karakteristikama objekta ili lokacije i važećim normama i pravilima definisanim zakonskim okvirom.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-13/st-2"
+    },
+    {
+     "tekst": "Pregled ekoloških rešenja sadrži relevantne smernice koje proističu iz analize uticaja realizacije investicije na životnu sredinu, uzimajući u obzir procese usaglašavanja sa regulativom Evropske unije u domenu životne sredine.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-13/st-3"
+    },
+    {
+     "tekst": "Preliminarno tehničko rešenje definiše tehničke karakteristike projektne instalacije kao što su opis tehnologije koja će biti primenjena, opis glavnih komponenti tehničkog rešenja, dizajnerske standarde i specifikacije i drugo.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-13/st-4"
+    },
+    {
+     "tekst": "Ocena troškova projekta uključuje investicione troškove, operativne troškove i troškove kapitalnog održavanja.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-13/st-5"
+    },
+    {
+     "tekst": "Procena troškova iz stava 5. ovog člana formira se na osnovu preliminarnog tehničkog rešenja i fer tržišnih cena.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-13/st-6"
+    },
+    {
+     "tekst": "Ukoliko je tržište predmetnih dobara nedovoljno razvijeno i nije moguće odrediti fer tržišne cene, kriterijumi korišćeni za formiranje ocene troškova moraju biti jasno obrazloženi.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-13/st-7"
+    },
+    {
+     "tekst": "Investicioni troškovi uključuju trošak nabavke dobara i puštanje u rad projektne instalacije.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-13/st-8"
+    },
+    {
+     "tekst": "Operativni troškovi uključuju neophodne troškove funkcionisanja projektne instalacije kojim se obezbeđuje pružanje javne usluge u skladu sa projektnim ciljevima.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-13/st-9"
+    },
+    {
+     "tekst": "Ocena visine kapitalnog održavanja uključuju troškove periodične zamene dela projektne instalacije.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-13/st-10"
+    },
+    {
+     "tekst": "Tehnička analiza izrađuje se za sve projektne opcije.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-13/st-11"
+    },
+    {
+     "tekst": "Za kapitalne projekte za koje se izrađuje i prethodna studija izvodljivosti i studija izvodljivosti, kod studije izvodljivosti gde se tehnička analiza radi samo za izabranu projektnu opciju, u okviru ove analitičke celine je potrebno dati kratak tehnički opis svih opcija razmatranih u prethodnoj studiji izvodljivosti.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-13/st-12"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Analiza uticaja na životnu sredinu",
+   "deo": null,
+   "glava": "II. SADRŽINA PRETHODNE STUDIJE IZVODLJIVOSTI I STUDIJE IZVODLJIVOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Analiza uticaja na životnu sredinu sadrži prikaz ocene uticaja realizacije projekta na neposrednu životnu celinu lokacije ili objekta u okviru kog se projekat realizuje.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-14/st-1"
+    },
+    {
+     "tekst": "Analiza uticaja na životnu celinu posebno obuhvata kvalitativni i kvantitativni prikaz mogućih značajnih uticaja realizacije investicije na životnu sredinu, a naročito u pogledu:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-14/st-2"
+    },
+    {
+     "tekst": "– kvaliteta vazduha, vode, zemljišta, nivoa buke, intenziteta vibracija, toplote i zračenja;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-14/st-3"
+    },
+    {
+     "tekst": "– zdravlja stanovništva;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-14/st-4"
+    },
+    {
+     "tekst": "– meteoroloških parametara i klimatskih karakteristika;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-14/st-5"
+    },
+    {
+     "tekst": "– ekosistema;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-14/st-6"
+    },
+    {
+     "tekst": "– naseljenosti, koncentracije i migracije stanovništva;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-14/st-7"
+    },
+    {
+     "tekst": "– namene i korišćenja površine, upotrebe poljoprivrednog, šumskog i vodnog zemljišta i slično;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-14/st-8"
+    },
+    {
+     "tekst": "– komunalne infrastrukture;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-14/st-9"
+    },
+    {
+     "tekst": "– prirodnih dobara posebnih vrednosti i nepokretnih kulturnih dobara i njihove okoline i slično;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-14/st-10"
+    },
+    {
+     "tekst": "– pejzažnih karakteristika područja.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-14/st-11"
+    },
+    {
+     "tekst": "Studija o proceni uticaja na životnu sredinu u smislu zakona kojim se uređuje procena uticaja na životnu celinu se izrađuje za zakonom propisane objekte i postrojenja.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-14/st-12"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Finansijska analiza – opšte",
+   "deo": null,
+   "glava": "II. SADRŽINA PRETHODNE STUDIJE IZVODLJIVOSTI I STUDIJE IZVODLJIVOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Finansijskom analizom projektnih opcija se utvrđuje finansijska profitabilnost i održivost investicije tokom referentnog perioda, na osnovu pokazatelja finansijske profitabilnosti i analize finansijske održivosti.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-15/st-1"
+    },
+    {
+     "tekst": "Finansijskom analizom projektnih opcija utvrđuju se:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-15/st-2"
+    },
+    {
+     "tekst": "– godišnje vrednosti svih finansijskih rashoda, odnosno godišnje sume svih novčanih odliva uzrokovanih investicionim i operativnim troškovima i troškovima kapitalnog održavanja, za svaku godinu pojedinačno tokom referentnog perioda;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-15/st-3"
+    },
+    {
+     "tekst": "– godišnje vrednosti svih finansijskih prihoda, odnosno godišnje sume svih novčanih priliva koje generiše projekat, za svaku godinu pojedinačno tokom referentnog perioda;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-15/st-4"
+    },
+    {
+     "tekst": "– godišnje vrednosti finansijskih neto novčanih tokova, odnosno razlike između finansijskih prihoda (novčanih priliva) i finansijskih rashoda (novčanih odliva) po godinama tokom referentnog perioda.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-15/st-5"
+    },
+    {
+     "tekst": "Preporučena dužina referentnog perioda investicije, u godinama za različite sektore za narednu fiskalnu godinu, određuje Ministarstvo finansija i objavljuje na svojoj internet stranici najkasnije do 30. septembra tekuće godine.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-15/st-6"
+    },
+    {
+     "tekst": "Za kapitalne projekte za koje se izrađuje i prethodna studija izvodljivosti i studija izvodljivosti, kod studije izvodljivosti gde se finansijska analiza radi samo za izabranu projektnu opciju, u okviru ove analitičke celine je potrebno dati kratak opis finansijskog aspekta svih opcija razmatranih u prethodnoj studiji izvodljivosti.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-15/st-7"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Finansijska analiza projektnih opcija – sadržaj",
+   "deo": null,
+   "glava": "II. SADRŽINA PRETHODNE STUDIJE IZVODLJIVOSTI I STUDIJE IZVODLJIVOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Finansijska analiza projektnih opcija sadrži obrazloženje polaznih pretpostavki, uključujući:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-16/st-1"
+    },
+    {
+     "tekst": "– makroekonomske pretpostavke koje su korišćene za ocenu makroekonomskih varijabli, kao što su inflacija, devizni kurs, rast bruto društvenog proizvoda i drugo;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-16/st-2"
+    },
+    {
+     "tekst": "– pretpostavke tržišne analize koje su korišćene za predviđanje budućih novčanih priliva;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-16/st-3"
+    },
+    {
+     "tekst": "– pretpostavke tehničke analize koje su korišćene za predviđanje budućih novčanih odliva.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-16/st-4"
+    },
+    {
+     "tekst": "Finansijska analiza projektnih opcija sadrži i obrazloženje o planiranoj strukturi i izvorima finansiranja investicionih troškova.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-16/st-5"
+    },
+    {
+     "tekst": "Polazne makroekonomske pretpostavke (inflacija, devizni kurs, rast bruto društvenog proizvoda, nezaposlenost, nivo plata, poreske stope i slično) u finansijskoj analizi su zasnovane na kredibilnim izvorima, prevashodno zvaničnim dokumentima Vlade, Narodne banke Srbije ili međunarodnih organizacija.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-16/st-6"
+    },
+    {
+     "tekst": "Svi prihodi (novčani prilivi) i rashodi (novčani odlivi) u finansijskoj analizi projektnih opcija izražavaju se u dinarima.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-16/st-7"
+    },
+    {
+     "tekst": "Konverzija prihoda (novčanih priliva) i rashoda (novčanih odliva) izvorno izraženih u stranoj valuti se vrši po deviznim kursevima u skladu sa polaznim makroekonomskim pretpostavkama.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-16/st-8"
+    },
+    {
+     "tekst": "Svi prihodi i rashodi u finansijskoj analizi projektnih opcija se izražavaju u stalnim cenama.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-16/st-9"
+    },
+    {
+     "tekst": "Ukoliko je novčani tok izvorno izražen u nominalnoj vrednosti po tekućim cenama, usklađuje se indeksom potrošačkih cena u skladu sa polaznim makroekonomskim pretpostavkama.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-16/st-10"
+    },
+    {
+     "tekst": "U finansijskoj analizi projektnih opcija, prihodi se procenjuju na osnovu analize tražnje, uključujući prihode od servisiranja javnih dobara i administrativne naknade (ukoliko postoje), dok se rashodi procenjuju na osnovu podataka o investicionim i operativnim troškovima i troškovima kapitalnog održavanja projekta koji su utvrđeni tehničkom analizom projektnih opcija.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-16/st-11"
+    },
+    {
+     "tekst": "Obrazloženje planirane strukture finansiranja posebno sadrži informacije u vezi sa pravnim osnovom kojim su sredstva obezbeđena.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-16/st-12"
+    },
+    {
+     "tekst": "Ukoliko se investicija finansira iz kreditnih sredstava, neophodno je predstaviti najvažnije elemente kreditnog aranžmana, kao što su:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-16/st-13"
+    },
+    {
+     "tekst": "– valuta kredita;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-16/st-14"
+    },
+    {
+     "tekst": "– rok otplate;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-16/st-15"
+    },
+    {
+     "tekst": "– iznos kamatne stope;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-16/st-16"
+    },
+    {
+     "tekst": "– vrsta kamatne stope;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-16/st-17"
+    },
+    {
+     "tekst": "– ostali elementi kreditnog aranžmana koji su relevantni sa aspekta finansijske analize projektnih opcija (grejs period, sredstva obezbeđenja, uslovi prevremene otplate i drugo).",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-16/st-18"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Finansijska analiza projektnih opcija – metoda",
+   "deo": null,
+   "glava": "II. SADRŽINA PRETHODNE STUDIJE IZVODLJIVOSTI I STUDIJE IZVODLJIVOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Analiza finansijske profitabilnosti izvodi se metodom diskontovanih novčanih tokova (DNT), korišćenjem preporučene FDS.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-17/st-1"
+    },
+    {
+     "tekst": "Preporučenu FDS za narednu fiskalnu godinu određuje Ministarstvo finansija i objavljuje na svojoj internet stranici najkasnije do 30. septembra tekuće godine.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-17/st-2"
+    },
+    {
+     "tekst": "Ukoliko preporučena FDS ne odražava na pravi način oportunitetni trošak kapitala angažovanog na realizaciji projekta, FDS je moguće obračunati i koristeći model prosečne ponderisane cene kapitala.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-17/st-3"
+    },
+    {
+     "tekst": "Ukoliko obračunata FDS iz stava 3. ovog člana odstupa od preporučene, finansijska analiza projektnih opcija obavezno sadrži detaljan uvid u obračun preporučene FDS i obrazloženje zašto preporučena FDS ne odražava na pravi način oportunitetni trošak kapitala angažovanog na realizaciji projekta.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-17/st-4"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Finansijska analiza projektnih opcija – profitabilnost",
+   "deo": null,
+   "glava": "II. SADRŽINA PRETHODNE STUDIJE IZVODLJIVOSTI I STUDIJE IZVODLJIVOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Neto novčani tokovi se računaju oduzimanjem godišnjih rashoda (novčanih odliva) projekta od godišnjih prihoda (novčanih priliva) projekta, u skladu sa projektovanom dinamikom tokom referentnog perioda.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-18/st-1"
+    },
+    {
+     "tekst": "Neto novčani tokovi se koriste za izračunavanje FNSV koja predstavlja osnovni pokazatelj finansijske profitabilnosti kapitalnog projekta.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-18/st-2"
+    },
+    {
+     "tekst": "FNSV mora biti pozitivna da bi projekat bio finansijski profitabilan (FNSV > 0).",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-18/st-3"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Finansijska analiza projektnih opcija – rezidualna vrednost",
+   "deo": null,
+   "glava": "II. SADRŽINA PRETHODNE STUDIJE IZVODLJIVOSTI I STUDIJE IZVODLJIVOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "RV nastaje kada je životni vek investicionih dobara duži od referentnog perioda projekta.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-19/st-1"
+    },
+    {
+     "tekst": "RV se kapitalizuje i uključuje u analizu FNSV kao novčani tok na kraju poslednje godine referentnog perioda.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-19/st-2"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": "Finansijska analiza projektnih opcija – finansijska održivost",
+   "deo": null,
+   "glava": "II. SADRŽINA PRETHODNE STUDIJE IZVODLJIVOSTI I STUDIJE IZVODLJIVOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Analiza finansijske održivosti projekta sagledava stepen u kojem su očekivani prihodi (neto novčani prilivi), odnosno uštede koje će projekat generisati dovoljne da obezbede pokriće očekivanih rashoda (novčanih odliva, a koji nastaju kao posledica realizacije projekta.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-20/st-1"
+    },
+    {
+     "tekst": "Da bi se projekat smatrao finansijski održivim neophodno je da postoji višak očekivanih prihoda (novčanih priliva), odnosno ušteda u odnosu na očekivane rashode (novčane odlive) na kraju referentnog perioda.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-20/st-2"
+    },
+    {
+     "tekst": "Procena novčanih tokova priliva prilikom analize finansijske održivosti ne uključuje rezidualnu vrednost, osim u slučaju da se planira prodaja investicionih dobara na kraju referentnog perioda.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-20/st-3"
+    },
+    {
+     "tekst": "Ukoliko postoje značajna odstupanja od zahteva da projekat generiše pozitivne novčane tokove u svakoj godini, neophodno je identifikovati izvor dodatnog finansiranja u godinama u kojima se očekuje manjak prihoda nad rashodima.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-20/st-4"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": "Finansijska analiza projektnih opcija – profitabilnost",
+   "deo": null,
+   "glava": "II. SADRŽINA PRETHODNE STUDIJE IZVODLJIVOSTI I STUDIJE IZVODLJIVOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Profitabilnost projekta se procenjuje izračunavanjem pokazatelja finansijske stope prinosa (FSP).",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-21/st-1"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": "Ekonomska analiza projektnih opcija – opšte",
+   "deo": null,
+   "glava": "II. SADRŽINA PRETHODNE STUDIJE IZVODLJIVOSTI I STUDIJE IZVODLJIVOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ekonomskom analizom projektnih opcija se utvrđuje društveno-ekonomska profitabilnost i održivost investicije tokom referentnog perioda, na osnovu pokazatelja društveno-ekonomske profitabilnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-22/st-1"
+    },
+    {
+     "tekst": "Ekonomska analiza projektnih opcija utvrđuje:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-22/st-2"
+    },
+    {
+     "tekst": "– godišnje vrednosti novčano izraženih ekonomskih koristi, odnosno prihoda, projekta za društvo u celini;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-22/st-3"
+    },
+    {
+     "tekst": "– godišnje vrednosti novčano izraženih ekonomskih troškova, odnosno rashoda, projekta za društvo u celini;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-22/st-4"
+    },
+    {
+     "tekst": "– godišnje vrednosti ekonomskih neto novčanih tokova odnosno razlike između ekonomskih koristi i ekonomskih troškova po godinama tokom referentnog perioda.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-22/st-5"
+    },
+    {
+     "tekst": "Ekonomska analiza se izrađuje za sve projektne opcije.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-22/st-6"
+    },
+    {
+     "tekst": "Za razliku od finansijske analize, ekonomska analiza projektnih opcija uzima u obzir ekonomske troškove i koristi projekta, vrednovane po cenama koje odražavaju stvarnu vrednost dobra ili usluge sa stanovišta celokupnog društva.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-22/st-7"
+    },
+    {
+     "tekst": "Za kapitalne projekte za koje se izrađuje i prethodna studija izvodljivosti i studija izvodljivosti, kod studije izvodljivosti gde se ekonomska analiza radi samo za izabranu projektnu opciju, u okviru ove analitičke celine je potrebno dati kratak opis ekonomskog aspekta svih opcija razmatranih u prethodnoj studiji izvodljivosti i ukazati na kriterijume koji su primenjeni u odabiru projektne opcije za dalju razradu.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-22/st-8"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": "Ekonomska analiza projektnih opcija – metode",
+   "deo": null,
+   "glava": "II. SADRŽINA PRETHODNE STUDIJE IZVODLJIVOSTI I STUDIJE IZVODLJIVOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Društveno-ekonomska analiza troškova i koristi (u daljem tekstu: DATK) je obavezan metod ekonomske analize za sve kapitalne projekte, dok je metod analize efektivnosti troškova (AET) ekonomske analize dozvoljeno koristiti u slučaju kapitalnih projekata kod kojih je novčano vrednovanje koristi otežano.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-23/st-1"
+    },
+    {
+     "tekst": "Ekonomske koristi i troškovi projekta se razvrstavaju u direktne i indirektne.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-23/st-2"
+    },
+    {
+     "tekst": "Direktne ekonomske koristi i troškovi iz stava 2. ovog člana predstavljaju finansijski troškovi ulaganja i koristi, kao i troškovi koji nastaju usled realizacije projekta, dok indirektne ekonomske koristi i troškovi iz stava 2. ovog člana predstavljaju eksternalije projekta.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-23/st-3"
+    },
+    {
+     "tekst": "Projektne eksternalije iz stava 3. ovog člana predstavljaju indirektne koristi i troškovi projekta, koji se prelivaju na treća lica ili društvo u celini, a ne podrazumevaju direktne novčane tokove.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-23/st-4"
+    },
+    {
+     "tekst": "AET treba da sadrži kvalitativni opis i objašnjenje osnovnih ekonomskih koristi, a gde je moguće i njihovu kvantifikaciju.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-23/st-5"
+    },
+    {
+     "tekst": "Kvantifikovane koristi kod AET metode se odnose na nenovčane parametre, kao što su broj korisnika, ušteda vremena, broj automobila i slično.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-23/st-6"
+    },
+    {
+     "tekst": "Procena troškova projekta u okviru AET metode se sprovodi na isti način kao procena troškova metodom DATK, u skladu sa odredbama ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-23/st-7"
+    },
+    {
+     "tekst": "U okviru AET metode, projektno rešenje kod kojeg je odnos troškova po jedinici koristi najniži mora biti izabrano kao najefektnije rešenje.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-23/st-8"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": "Ekonomska analiza projektnih opcija – metoda diskontovanja novčanih tokova",
+   "deo": null,
+   "glava": "II. SADRŽINA PRETHODNE STUDIJE IZVODLJIVOSTI I STUDIJE IZVODLJIVOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ekonomska analiza projektnih opcija se sprovodi metodom diskontovanih novčanih tokova (DNT), korišćenjem preporučene DDS.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-24/st-1"
+    },
+    {
+     "tekst": "Preporučenu DDS za narednu fiskalnu godinu određuje Ministarstvo finansija, uz uvažavanje preporuka Evropske komisije o visini DDS za članice Evropske unije koje imaju kohezioni status, i objavljuje na svojoj internet stranici najkasnije do 30. septembra tekuće godine.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-24/st-2"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": "Ekonomska analiza projektnih opcija – profitabilnost",
+   "deo": null,
+   "glava": "II. SADRŽINA PRETHODNE STUDIJE IZVODLJIVOSTI I STUDIJE IZVODLJIVOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pokazatelj ENSV se koristi kao osnovni indikator u analizi društveno-ekonomske profitabilnosti projekta.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-25/st-1"
+    },
+    {
+     "tekst": "ENSV mora biti pozitivna da bi projekat bio društveno-ekonomski profitabilan (ENSV > 0), odnosno sadašnja vrednost ekonomskih koristi mora da premašuje sadašnju vrednost ekonomskih troškova.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-25/st-2"
+    },
+    {
+     "tekst": "Pored ENSV, društveno-ekonomska profitabilnost se može procenjivati i indikatorom ekonomske stope prinosa (ESP), kao i racijom koristi/troškovi (K/TR).",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-25/st-3"
+    },
+    {
+     "tekst": "Odluka o izabranoj projektnoj opciji, koja će služiti kao osnova za realizaciju projekta, donosi se na osnovu vrednosti pokazatelja društveno-ekonomske profitabilnosti projekta iz ekonomske analize projektnih opcija.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-25/st-4"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": "Analiza rizika – opšte",
+   "deo": null,
+   "glava": "II. SADRŽINA PRETHODNE STUDIJE IZVODLJIVOSTI I STUDIJE IZVODLJIVOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Analiza rizika identifikuje ključne rizike čija se materijalizacija može negativno odraziti na ostvarivanje postavljenih ciljeva projekta, a time i na procenjenu finansijsku i društveno-ekonomsku profitabilnost projekta.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-26/st-1"
+    },
+    {
+     "tekst": "Analiza rizika izrađuje se samo za odabranu projektnu opciju, odnosno samo u studiji izvodljivosti.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-26/st-2"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": "Analiza rizika – lista rizika",
+   "deo": null,
+   "glava": "II. SADRŽINA PRETHODNE STUDIJE IZVODLJIVOSTI I STUDIJE IZVODLJIVOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Lista rizika koji se analiziraju uključuje naročito:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-27/st-1"
+    },
+    {
+     "tekst": "– rizik tražnje: odnosi se na stvarni nivo tražnje za proizvodom, odnosno uslugom koji je manji od predviđenog nivoa;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-27/st-2"
+    },
+    {
+     "tekst": "– makroekonomski rizik: odnosi se na to da su očekivane vrednosti troškova i koristi projekta pod uticajem kretanja makroekonomskih varijabli, kao npr. promene deviznog kursa, stope inflacije i slično;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-27/st-3"
+    },
+    {
+     "tekst": "– rizik po životnu sredinu: odnosi se na to da negativan uticaj projekta na životnu sredinu uzrokuje nezadovoljstvo i negodovanje javnosti;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-27/st-4"
+    },
+    {
+     "tekst": "– rizik finansiranja: odnosi se na to da nedostatak sredstava za finansiranje projekta uzrokuje odlaganje ili zahteva reviziju budžeta;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-27/st-5"
+    },
+    {
+     "tekst": "– pravni rizik; odnosi se na moguće promene zakona i drugih propisa koje mogu da prouzrokuju uvećanje troškova projekta;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-27/st-6"
+    },
+    {
+     "tekst": "– poslovni rizik i rizik održavanja: odnosi se na mogućnost da troškovi poslovanja i održavanja projektnog rezultata budu veći od planiranog budžeta;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-27/st-7"
+    },
+    {
+     "tekst": "– rizik nabavke: odnosi se na to da je kapacitet dobavljača nedovoljan da bi se obezbedilo snabdevanje ugovorene količine resursa;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-27/st-8"
+    },
+    {
+     "tekst": "– tehnološki rizik: odnosi se na to da tehnološko rešenje projekta zastareva tokom referentnog perioda zbog tehnoloških promena i inovacija;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-27/st-9"
+    },
+    {
+     "tekst": "– ostali rizici u vezi sa projektom: odnosi se na npr. platežnu sposobnost budućih korisnika dobra i/ili usluge koju je projekat omogućio, kadrovske i organizacioni potencijal neophodan za operativnu fazu projekta i drugo.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-27/st-10"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": "Analiza rizika – ocena uticaja rizika",
+   "deo": null,
+   "glava": "II. SADRŽINA PRETHODNE STUDIJE IZVODLJIVOSTI I STUDIJE IZVODLJIVOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ocena uticaja rizika sadrži kvalitativnu analizu rizika i analizu osetljivosti pokazatelja finansijske i ekonomske profitabilnosti na realizaciju rizika.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-28/st-1"
+    },
+    {
+     "tekst": "Kvalitativna analiza rizika iz stava 1. ovog člana predstavlja identifikaciju ključnih rizika, kao i obrazloženu i argumentovanu procenu verovatnoće realizacije ključnih rizika i njihovog uticaja na realizaciju i efekte projekta.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-28/st-2"
+    },
+    {
+     "tekst": "Kvalitativna analiza rizika iz stava 1. ovog člana uključuje izradu matrice rizika koja sadrži listu identifikovanih rizika, verovatnoću materijalizacije, mogući uticaj na realizaciju projektnih ciljeva i mere za upravljanje rizicima.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-28/st-3"
+    },
+    {
+     "tekst": "Verovatnoća materijalizacije iz stava 3. ovog člana se izražava kao: visoka, srednja ili niska.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-28/st-4"
+    },
+    {
+     "tekst": "Mogući uticaj na realizaciju projektnih ciljeva iz stava 3. ovog člana se izražava kao: visok, srednji ili nizak.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-28/st-5"
+    },
+    {
+     "tekst": "Kvalitativna analiza rizika iz stava 1. ovog člana sadrži i plan za upravljanje ključnim rizicima koji razmatra i formuliše dva tipa mera za upravljanje rizicima:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-28/st-6"
+    },
+    {
+     "tekst": "– mere za ublažavanje rizika, odnosno aktivnosti modifikacija projektnih planova kako bi se u startu ublažili ili eliminisali efekti ključnih rizika;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-28/st-7"
+    },
+    {
+     "tekst": "– uslovne mere, odnosno aktivnosti koje treba implementirati samo u slučaju da se rizici realizuju.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-28/st-8"
+    },
+    {
+     "tekst": "Analizom osetljivosti iz stava 1. ovog člana se kvantifikuje nivo osetljivosti finansijskih ili ekonomskih pokazatelja profitabilnosti u odnosu na promene parametara analize koji su izloženi ključnim rizicima, sa ciljem da se utvrdi da li projekat može postati finansijski ili društveno-ekonomski neprofitabilan u slučaju da se materijalizuje neki od ključnih rizika.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-28/st-9"
+    },
+    {
+     "tekst": "Analiza osetljivosti iz stava 1. ovog člana se vrši tako što se u svakom pokušaju jedan ili više parametara analize koji su izloženi riziku smanjuju ili povećavaju dok su vrednosti ostalih parametara nepromenjene.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-28/st-10"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": "Zaključak o izvodljivosti projekta",
+   "deo": null,
+   "glava": "II. SADRŽINA PRETHODNE STUDIJE IZVODLJIVOSTI I STUDIJE IZVODLJIVOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zaključak o izvodljivosti projekta pruža sažetak preostalih analitičkih celina.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-29/st-1"
+    },
+    {
+     "tekst": "Zaključak iz stava 1. ovog člana naročito sadrži:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-29/st-2"
+    },
+    {
+     "tekst": "– podatke o autoru i naručiocima studije (investitoru);",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-29/st-3"
+    },
+    {
+     "tekst": "– pregled projektnog konteksta i ciljeva projekta;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-29/st-4"
+    },
+    {
+     "tekst": "– pregled razmatranih projektnih opcija;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-29/st-5"
+    },
+    {
+     "tekst": "– pokazatelje finansijske i društveno-ekonomske profitabilnosti za svaku projektnu opciju;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-29/st-6"
+    },
+    {
+     "tekst": "– opis procesa odabira najpovoljnije projektne opcije.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-29/st-7"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": "Parametri finansijske analize",
+   "deo": null,
+   "glava": "III. NAČIN I METODOLOGIJA IZRADE PARAMETARA FINANSIJSKE I EKONOMSKE ANALIZE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Finansijska analiza izrađuje se koristeći inkrementalni pristup u proceni relevantnih prihoda i rashoda i izrađuje se za sve projektne opcije.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-1"
+    },
+    {
+     "tekst": "Finansijska analiza ne uključuje obračunske (nenovčane) kategorije kao što su: amortizacija, depresijacija, rezervisanja i drugo.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-2"
+    },
+    {
+     "tekst": "Finansijska neto sadašnja vrednost (FNSV) se izračunava korišćenjem sledeće formule:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-3"
+    },
+    {
+     "tekst": "gde je NNTt godišnji neto novčani tok u godini t, RVT rezidualna vrednost, T je dužina trajanja projekta u godinama, a fdt finansijski diskontni faktor u godini t.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-4"
+    },
+    {
+     "tekst": "Finansijski diskontni faktor (fdt) se računa po sledećoj formuli:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-5"
+    },
+    {
+     "tekst": "gde je FDS finansijska diskontna stopa.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-6"
+    },
+    {
+     "tekst": "Rezidualna vrednost (RV) se izračunava kapitalizovanjem očekivanog rezidualanog godišnjeg neto novčanog toka (RNNT), koji investicija nastavlja da generiše nakon isteka referentnog perioda, po formuli:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-7"
+    },
+    {
+     "tekst": "gde je FDS finansijska diskontna stopa.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-8"
+    },
+    {
+     "tekst": "Profitabilnost projekta se može procenjivati izračunavanjem pokazatelja finansijske stope prinosa (FSP) po sledećoj formuli:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-9"
+    },
+    {
+     "tekst": "gde je NNTt godišnji neto novčani tok u godini t.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-10"
+    },
+    {
+     "tekst": "FSP mora biti veća od preporučene FDS da bi projekat bio finansijski profitabilan (FSP > FDS).",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-11"
+    },
+    {
+     "tekst": "Kada su kao izvor finansiranja identifikovani predpristupni fondovi Evropske unije, tada je neophodno izračunati i iskazati SNF da bi se odredilo neophodno učešće ostalih izvora finansiranja.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-12"
+    },
+    {
+     "tekst": "SNF se izračunava korišćenjem sledeće formule:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-13"
+    },
+    {
+     "tekst": "gde je KT iznos kvalifikovanih troškova, dok DIT predstavlja diskontovane investicione troškove.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-14"
+    },
+    {
+     "tekst": "DIT se računa korišćenjem sledeće formule:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-15"
+    },
+    {
+     "tekst": "gde je ITt predviđeni iznos investicionih troškova u godini t, T je dužina trajanja projekta u godinama, a fdt finansijski diskontni faktor u godini t.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-16"
+    },
+    {
+     "tekst": "Za potrebe izračunavanja DIT, ukoliko priroda predmetnog projekta zahteva takve troškove, investicioni troškovi uključuju pripremu tehničke dokumentacije i troškove stručnog nadzora, a isključuju procenjeni iznos nepredviđenih troškova.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-17"
+    },
+    {
+     "tekst": "Kvalifikovani troškovi (KT) predstavljaju manji od sledeća dva iznosa: DIT i razlike između DIT i diskontovanih neto prihoda (DNP).",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-18"
+    },
+    {
+     "tekst": "DNP predstavlja razliku između diskontovanih prihoda projekta (DPP) i diskontovanih operativnih troškova projekta (DOT) uvećanih za diskontovanu rezidualnu vrednost (DRV).",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-19"
+    },
+    {
+     "tekst": "DNP se računa korišćenjem sledeće formule:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-20"
+    },
+    {
+     "tekst": "DPP se računa korišćenjem sledeće formule:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-21"
+    },
+    {
+     "tekst": "gde je PPt predviđeni iznos prihoda projekta u godini t, T je dužina trajanja projekta u godinama, a fdt finansijski diskontni faktor u godini t.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-22"
+    },
+    {
+     "tekst": "DOT se računa korišćenjem sledeće formule:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-23"
+    },
+    {
+     "tekst": "gde je OTt predviđeni iznos operativnih troškova projekta u godini t, T je dužina trajanja projekta u godinama, a fdt finansijski diskontni faktor u godini t.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-24"
+    },
+    {
+     "tekst": "DRV se računa korišćenjem sledeće formule:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-25"
+    },
+    {
+     "tekst": "gde je RVt rezidualna vrednost investicije, T je dužina trajanja projekta u godinama, a FDS finansijska diskontna stopa.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30/st-26"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": "Parametri ekonomske analize",
+   "deo": null,
+   "glava": "III. NAČIN I METODOLOGIJA IZRADE PARAMETARA FINANSIJSKE I EKONOMSKE ANALIZE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ekonomska analiza u obzir uzima društvene koristi, oportunitetne troškove (društveni troškovi) i neto koristi projekta za celo društvo.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31/st-1"
+    },
+    {
+     "tekst": "Ako su društvene koristi veće od oportunitetnih troškova razmatranog projekta, neto koristi su pozitivne.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31/st-2"
+    },
+    {
+     "tekst": "Ekonomska analiza treba da budu zasnovana na novčanim tokovima utvrđenim finansijskom analizom, koje treba prilagoditi primenom sledećih postupaka:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31/st-3"
+    },
+    {
+     "tekst": "– fiskalnim prilagođavanjem;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31/st-4"
+    },
+    {
+     "tekst": "– prevođenjem tržišnih cena na obračunske cene;",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31/st-5"
+    },
+    {
+     "tekst": "– procenom netržišnih uticaja i prilagođavanja za eksternalije.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31/st-6"
+    },
+    {
+     "tekst": "Procena ekonomske profitabilnosti projekta se vrši nakon prilagođavanja novčanih tokova i korišćenja društvene diskontne stope.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31/st-7"
+    },
+    {
+     "tekst": "Troškovi i koristi će biti ostvarivani tokom dugog veka trajanja projekta, pa u skladu sa konceptom vremenske vrednosti novca, treba da budu preračunati postupkom diskontovanja (procene neto sadašnje vrednosti).",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31/st-8"
+    },
+    {
+     "tekst": "Koncept vremenske vrednosti novca ukazuje na to da su troškovi i koristi koji se ostvaruju u kasnijim periodima izraženi u novčanim jedinicama manje vrednosti (zbog propuštenih prinosa i većeg rizika), nego troškovi i koristi koji se ostvaruju u ranijim periodima.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31/st-9"
+    },
+    {
+     "tekst": "Troškovi i koristi koji se ostvaruju u različitim periodima su izraženi u novčanim jedinicama različite vrednosti, što ih čini neuporedivim.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31/st-10"
+    },
+    {
+     "tekst": "Diskontovanjem se troškovi i koristi od projekta preračunavaju tako da budu izraženi u novčanim jedinicama iste vrednosti.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31/st-11"
+    },
+    {
+     "tekst": "Pokazatelj ENSV se koristi kao osnovni indikator u analizi društveno-ekonomske profitabilnosti projekta.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31/st-12"
+    },
+    {
+     "tekst": "ENSV mora biti pozitivna da bi projekat bio društveno-ekonomski profitabilan (ENSV > 0), odnosno sadašnja vrednost ekonomskih koristi mora da premašuje sadašnju vrednost ekonomskih troškova.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31/st-13"
+    },
+    {
+     "tekst": "ENSV se izračunava korišćenjem sledeće formule:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31/st-14"
+    },
+    {
+     "tekst": "gde su Kt i TRt ekonomske koristi i troškovi u periodu t, T je dužina trajanja projekta u godinama, a ddt finansijski diskontni faktor u godini t.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31/st-15"
+    },
+    {
+     "tekst": "Društveni diskontni faktor ddt se računa po sledećoj formuli:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31/st-16"
+    },
+    {
+     "tekst": "gde je DDS društvena diskontna stopa.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31/st-17"
+    },
+    {
+     "tekst": "Rezidualna vrednost se izračunava kapitalizovanjem očekivane rezidualne godišnje neto ekonomske koristi (RNB) koji investicija generiše nakon završetka referentnog perioda, po formuli:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31/st-18"
+    },
+    {
+     "tekst": "Društveno-ekonomska profitabilnost projekta se može procenjivati i izračunavanjem pokazatelja ekonomske stope prinosa.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31/st-19"
+    },
+    {
+     "tekst": "ESP se računa po sledećoj formuli:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31/st-20"
+    },
+    {
+     "tekst": "gde su Kt i TRt ekonomske koristi i troškovi u periodu t.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31/st-21"
+    },
+    {
+     "tekst": "ESP mora biti veća od preporučene društvene diskontne stope (DDS) da bi projekat bio društveno-ekonomski profitabilan.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31/st-22"
+    },
+    {
+     "tekst": "Društveno-ekonomska profitabilnost projekta se može procenjivati izračunavanjem racija koristi/troškovi (K/TR) koji se računa po sledećoj formuli:",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31/st-23"
+    },
+    {
+     "tekst": "gde je Kt diskontovana vrednost ekonomskih prihoda (koristi) od realizacije projekta u periodu t, a TRt diskontovana vrednost ekonomskih rashoda (troškova) u periodu t.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31/st-24"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": "Prestanak važenja",
+   "deo": null,
+   "glava": "IV. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaju da važe Pravilnik o studiji izvodljivosti i prethodnoj studiji izvodljivosti („Službeni glasnik RS”, broj 87/19) i Pravilnik o načinu izrade parametara finansijske i ekonomske analize u okviru studije izvodljivosti i prethodne studije izvodljivosti („Službeni glasnik RS”, broj 87/19).",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-32/st-1"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": "IV. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-33/st-1"
+    }
+   ],
+   "id": "pravilnik-o-prethodnoj-studiji-izvodljivosti-i-studiji-izvodljivosti/cl-33"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "33",
+   "tekst": [
+    "Broj 202222/2023",
+    "U Beogradu, 20. novembra 2023. godine",
+    "Ministar,",
+    "Siniša Mali, s.r."
+   ]
+  }
+ ]
+}

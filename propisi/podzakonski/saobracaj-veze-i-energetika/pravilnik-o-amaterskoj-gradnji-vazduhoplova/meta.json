@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-amaterskoj-gradnji-vazduhoplova",
+  "naziv": "Pravilnik o amaterskoj gradnji vazduhoplova",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 329. u vezi sa članom 98. Zakona o vazdušnoj plovidbi (“Službeni list SFRJ”, br. 23/78 i 20/79), Savezni komitet za saobraćaj i veze propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/1982",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/1982",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/46f7185f-fab6-4c7b-b184-c8bb4441df11",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/46f7185f-fab6-4c7b-b184-c8bb4441df11?lawActId=413730",
+    "pis_guid": "46f7185f-fab6-4c7b-b184-c8bb4441df11",
+    "pis_id": 413730,
+    "verzija_guid": "E6088CED-7506-40C7-90E9-7C5141F0FA7D",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1982/19/1",
+    "glasnici_u_pis": [
+      "19/1982"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4989a74d084a0a89c77031ece3e19a71a8ef6894a88bb7dddb7fcb92af260a6b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[19/1982].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

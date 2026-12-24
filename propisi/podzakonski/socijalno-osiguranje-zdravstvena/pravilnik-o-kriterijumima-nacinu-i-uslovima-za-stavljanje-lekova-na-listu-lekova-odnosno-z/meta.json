@@ -1,0 +1,78 @@
+{
+  "id": "pravilnik-o-kriterijumima-nacinu-i-uslovima-za-stavljanje-lekova-na-listu-lekova-odnosno-z",
+  "naziv": "Pravilnik o kriterijumima, načinu i uslovima za stavljanje lekova na Listu lekova, odnosno za skidanje lekova sa Liste lekova",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zdravstvenom-osiguranju",
+      "clanovi": [
+        "66"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "4. Zdravstveno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "45/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-04-07"
+    },
+    {
+      "broj": "63/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-07-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ba3de3f9-f539-4a44-bb14-8298654ca0ab",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ba3de3f9-f539-4a44-bb14-8298654ca0ab?lawActId=435810",
+    "pis_guid": "ba3de3f9-f539-4a44-bb14-8298654ca0ab",
+    "pis_id": 435810,
+    "verzija_guid": "A90FF74A-D3A3-4C65-8D51-87528B6AED32",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2022/45/4",
+    "glasnici_u_pis": [
+      "45/2022",
+      "63/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3d6341d82f91fb632960fcafb493ef5985ee61b885ca5f92a44e72afcb02409f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

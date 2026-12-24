@@ -1,0 +1,60 @@
+{
+  "id": "uredba-o-standardima-i-normativima-za-planiranje-projektovanje-gradjenje-i-uslovima-za-kor",
+  "naziv": "Uredba o standardima i normativima za planiranje, projektovanje, građenje i uslovima za korišćenje i održavanje stanova za socijalno stanovanje",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "13",
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "3. Stanovanje i održavanje stambenih zgrada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-03-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "26/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/696314b1-3841-4049-8540-d729fff07f9b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/696314b1-3841-4049-8540-d729fff07f9b?lawActId=419563",
+    "pis_guid": "696314b1-3841-4049-8540-d729fff07f9b",
+    "pis_id": 419563,
+    "verzija_guid": "15CC93BB-1486-47B1-B99D-0C8A9B2E568C",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2013/26/1",
+    "glasnici_u_pis": [
+      "26/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "738d3cacf167e9601b160f195e6790f9392fae4a4efd639c149e6bd30c285438",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

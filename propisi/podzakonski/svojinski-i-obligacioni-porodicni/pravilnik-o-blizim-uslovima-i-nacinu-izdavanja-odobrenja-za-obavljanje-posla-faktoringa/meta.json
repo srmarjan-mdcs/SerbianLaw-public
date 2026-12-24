@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-blizim-uslovima-i-nacinu-izdavanja-odobrenja-za-obavljanje-posla-faktoringa",
+  "naziv": "Pravilnik o bližim uslovima i načinu izdavanja odobrenja za obavljanje posla faktoringa",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-faktoringu",
+      "clanovi": [
+        "7"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "11. Opšti obligacioni odnosi, finansijski lizing i faktoring"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-10-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "93/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cedae82f-1534-40cd-9925-db4c18770a79",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cedae82f-1534-40cd-9925-db4c18770a79?lawActId=234906",
+    "pis_guid": "cedae82f-1534-40cd-9925-db4c18770a79",
+    "pis_id": 234906,
+    "verzija_guid": "C83454B3-562B-4CD2-B1A6-E25104B3C595",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2013/93/10",
+    "glasnici_u_pis": [
+      "93/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "381dea9644d148a73d26ca46c80a21b06d8a26a943e57c7aa1187bd1916c7ce7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

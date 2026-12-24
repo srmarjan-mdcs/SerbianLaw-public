@@ -1,0 +1,817 @@
+{
+ "akt": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona",
+ "verzija": "21/2020",
+ "uvod": [
+  "Na osnovu člana 6. stav 1. Zakona o tehničkim zahtevima za proizvode i ocenjivanju usaglašenosti („Službeni glasnik RS”, broj 36/09),",
+  "Ministar privrede donosi",
+  "PRAVILNIK",
+  "o električnoj opremi namenjenoj za upotrebu u okviru određenih granica napona",
+  "\"Službeni glasnik RS\", br. 25 od 9. marta 2016, 21 od 6. marta 2020."
+ ],
+ "sluzbeni_glasnik": [
+  "25/2016",
+  "21/2020"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se: bitni elementi bezbednosnih ciljeva za električnu opremu i drugi zahtevi koje mora da ispuni električna oprema koja se isporučuje na tržištu; pretpostavka usaglašenosti; postupci ocenjivanja usaglašenosti električne opreme; sadržina tehničke dokumentacije; znak usaglašenosti i označavanje usaglašenosti; deklaracija o usaglašenosti i model deklaracije o usaglašenosti i zaštitna klauzula.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Značenje pojedinih izraza",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi koji se upotrebljavaju u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-2/st-1/t-1",
+       "tekst": "1) isporuka na tržištu je svako činjenje dostupnim električne opreme na tržištu Republike Srbije radi distribucije, potrošnje ili upotrebe, u okviru trgovačke delatnosti, sa ili bez naknade;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-2/st-1/t-2",
+       "tekst": "2) stavljanje na tržište je prva isporuka električne opreme na tržištu Republike Srbije;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-2/st-1/t-3",
+       "tekst": "3) proizvođač je preduzetnik ili pravno lice koje izrađuje električnu opremu ili daje da se električna oprema projektuje i izradi sa ciljem da je stavi na tržište pod svojim poslovnim imenom ili trgovačkim znakom;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-2/st-1/t-4",
+       "tekst": "4) zastupnik je preduzetnik ili pravno lice registrovano u Republici Srbiji koje je proizvođač pismeno ovlastio da u njegovo ime izvršava određene aktivnosti propisane ovim pravilnikom;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-2/st-1/t-5",
+       "tekst": "5) uvoznik je preduzetnik ili pravno lice registrovano u Republici Srbiji koje stavlja na tržište Republike Srbije električnu opremu iz drugih zemalja;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-2/st-1/t-6",
+       "tekst": "6) distributer je preduzetnik ili pravno lice registrovano u Republici Srbiji koje je uključeno u lanac isporuke i koje isporučuje na tržištu električnu opremu, a nije proizvođač ili uvoznik;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-2/st-1/t-7",
+       "tekst": "7) isporučilac je proizvođač, zastupnik, uvoznik ili distributer;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-2/st-1/t-8",
+       "tekst": "8) tehnička specifikacija je dokument u kome se utvrđuju tehnički zahtevi koje treba da ispuni električna oprema;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-2/st-1/t-9",
+       "tekst": "9) harmonizovani standard je evropski standard koji je donet na osnovu zahteva Evropske komisije za primenu u harmonizovanom zakonodavstvu Evropske unije;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-2/st-1/t-10",
+       "tekst": "10) ocenjivanje usaglašenosti je postupak kojim se utvrđuje da li su za električnu opremu ispunjeni bezbednosni ciljevi iz člana 5. ovog pravilnika i Priloga 1 – Bitni elementi bezbednosnih ciljeva za električnu opremu namenjenu za upotrebu u okviru određenih granica napona, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-2/st-1/t-11",
+       "tekst": "11) opoziv je svaka aktivnost ili mera kojom se vrši povraćaj električne opreme koja je već isporučena krajnjem korisniku;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-2/st-1/t-12",
+       "tekst": "12) povlačenje je svaka aktivnost ili mera kojom se sprečava da se električna oprema u lancu isporuke isporuči na tržištu;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-2/st-1/t-13",
+       "tekst": "13) harmonizovano zakonodavstvo Evropske unije je zakonodavstvo Evropske unije kojim se usaglašavaju uslovi za stavljanje proizvoda na tržište;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-2/st-1/t-14",
+       "tekst": "14) znak usaglašenosti je oznaka koju proizvođač stavlja na električnu opremu i kojom potvrđuje da je ta električna oprema usaglašena sa zahtevima svih propisa kojima je utvrđena obaveza stavljanja tog znaka."
+      }
+     ],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-2/st-1"
+    },
+    {
+     "tekst": "Drugi izrazi koji se upotrebljavaju u ovom pravilniku, a nisu definisani u stavu 1. ovog člana, imaju značenje definisano zakonima kojima se uređuju tehnički zahtevi za proizvode i ocenjivanje usaglašenosti, opšta bezbednost proizvoda, tržišni nadzor, akreditacija i standardizacija.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-2/st-2"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Primena",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik primenjuje se na električnu opremu namenjenu za upotrebu u granicama napona između 50 V i 1000 V za naizmeničnu struju i između 75 V i 1500 V za jednosmernu struju, osim električne opreme i pojava iz člana 4. ovog pravilnika (u daljem tekstu: električna oprema).",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Električna oprema i pojave na koje se ne primenjuje pravilnik",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik se ne primenjuje na sledeću električnu opremu i pojave:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-4/st-1/t-1",
+       "tekst": "1) električnu opremu namenjenu za upotrebu u eksplozivnoj atmosferi;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-4/st-1/t-2",
+       "tekst": "2) električnu opremu koja se koristi u radiološke i medicinske svrhe;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-4/st-1/t-3",
+       "tekst": "3) električnu opremu liftova za prevoz lica i tereta;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-4/st-1/t-4",
+       "tekst": "4) brojila električne energije;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-4/st-1/t-5",
+       "tekst": "5) priključnice i utikače za upotrebu u domaćinstvu;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-4/st-1/t-6",
+       "tekst": "6) uređaje za kontrolu električnih ograda;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-4/st-1/t-7",
+       "tekst": "7) radio-električne smetnje;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-4/st-1/t-8",
+       "tekst": "8) specijalizovanu električnu opremu za upotrebu na brodovima, avionima ili železnici koja ispunjava zahteve za bezbednost propisane od strane odgovarajućih međunarodnih organizacija;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-4/st-1/t-9",
+       "tekst": "9) opremu izrađenu po meri, namenjenu stručnjacima isključivo za upotrebu na mestima na kojima se obavljaju istraživačke i razvojne delatnosti i u te svrhe."
+      }
+     ],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Isporuka na tržištu",
+   "deo": null,
+   "glava": "II. ISPORUKA ELEKTRIČNE OPREME NA TRŽIŠTU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Električna oprema može biti isporučena na tržištu Republike Srbije samo ako, kada je izrađena u skladu s dobrom inženjerskom praksom u oblasti bezbednosti koja je na snazi u Republici Srbiji, ne ugrožava zdravlje i bezbednost ljudi ili domaćih životinja ili imovinu, pod uslovom da je ispravno ugrađena, održavana i da se koristi za predviđenu namenu.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-5/st-1"
+    },
+    {
+     "tekst": "Bitni elementi bezbednosnih ciljeva iz stava 1. ovog člana sadržani su u Prilogu 1 ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-5/st-2"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Slobodan promet",
+   "deo": null,
+   "glava": "II. ISPORUKA ELEKTRIČNE OPREME NA TRŽIŠTU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Električna oprema koja koja je usaglašena sa zahtevima iz ovog pravilnika isporučuje se na tržištu slobodno, bez ikakvih ograničenja.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-6/st-1"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Zahtevi za priključivanje električne opreme na mrežu ili za isporuku električne energije",
+   "deo": null,
+   "glava": "II. ISPORUKA ELEKTRIČNE OPREME NA TRŽIŠTU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Energetski subjekti, koji u smislu zakona kojim se uređuje oblast energetike, obavljaju distribuciju i isporuku električne energije, ne mogu korisnicima električne opreme postavljati strože zahteve za bezbednost električne opreme za priključivanje na mrežu ili za isporuku električne energije, od onih koji su propisani članom 5. i Prilogom 1 ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Zahtevi za električnu opremu",
+   "deo": null,
+   "glava": "II. ISPORUKA ELEKTRIČNE OPREME NA TRŽIŠTU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Električna oprema može da se isporuči na tržištu samo ako ispunjava sledeće zahteve:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-8/st-1/t-1",
+       "tekst": "1) da je projektovana i izrađena u skladu sa bezbednosnim ciljevima iz člana 5. i Priloga 1 ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-8/st-1/t-2",
+       "tekst": "2) da je za električnu opremu proizvođač sačinio tehničku dokumentaciju iz Priloga 2 – Interna kontrola proizvodnje, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo (u daljem tekstu: tehnička dokumentacija);"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-8/st-1/t-3",
+       "tekst": "3) da je sproveden postupak ocenjivanja usaglašenosti električne opreme u skladu sa Prilogom 2 ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-8/st-1/t-4",
+       "tekst": "4) da je za električnu opremu proizvođač sačinio deklaraciju o usaglašenosti iz člana 12. ovog pravilnika (u daljem tekstu: deklaracija o usaglašenosti) i da je na električnu opremu stavio znak usaglašenosti, ako električna oprema ispunjava bezbednosne ciljeve iz člana 5. i Priloga 1 ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-8/st-1/t-5",
+       "tekst": "5) da je proizvođač obezbedio odgovarajuće postupke kojima se ostvaruje kontinuiranost ispunjenosti zahteva ovog pravilnika u slučaju serijske proizvodnje električne opreme pri čemu se, na odgovarajući način, uzimaju u obzir izmene nastale u projektu ili karakteristikama električne opreme, kao i izmene u primenjenim standardima ili drugim tehničkim specifikacijama na osnovu kojih je deklarisana usaglašenost električne opreme;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-8/st-1/t-6",
+       "tekst": "6) da isporučilac koji stavlja električnu opremu na tržište, kada je to odgovarajuće s obzirom na rizike koje električna oprema predstavlja, a u cilju zaštite zdravlja i bezbednosti, vrši ispitivanje uzoraka električne opreme na tržištu, proverava opravdanost reklamacija i, ako je potrebno, vodi registar reklamacija i registar neusaglašene i opozvane električne opreme i o tome obaveštava distributere;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-8/st-1/t-7",
+       "tekst": "7) da je proizvođač električnu opremu koja se stavlja na tržište označio brojem tipa, šarže ili serije ili nekim drugim podatkom koji omogućava njenu identifikaciju ili, u slučajevima kada to ne dopuštaju dimenzije ili karakteristike električne opreme, da su identifikacioni podaci navedeni na njenoj ambalaži ili u dokumentaciji koja je prati;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-8/st-1/t-8",
+       "tekst": "8) da je proizvođač na električnoj opremi ili, kada to nije moguće, na njenoj ambalaži ili u dokumentaciji koja je prati, naveo svoje poslovno ime ili trgovački znak, kao i svoju poštansku adresu za kontakt;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-8/st-1/t-9",
+       "tekst": "9) da je uvoznik na električnoj opremi ili, kada to nije moguće, na njenoj ambalaži ili u dokumentaciji koja je prati, naveo svoje poslovno ime ili trgovački znak, kao i svoju poštansku adresu za kontakt, na srpskom jeziku;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-8/st-1/t-10",
+       "tekst": "10) da električnu opremu prate jasna i razumljiva uputstva i bezbednosne informacije na srpskom jeziku;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-8/st-1/t-11",
+       "tekst": "11) da uslovi skladištenja ili transporta ne ugrožavaju usaglašenost električne opreme sa bezbednosnim ciljevima iz člana 5. i Priloga 1 ovog pravilnika."
+      }
+     ],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-8/st-1"
+    },
+    {
+     "tekst": "Deklaracija o usaglašenosti i tehnička dokumentacija čuva se u periodu od najmanje deset godina nakon stavljanja električne opreme na tržište i stavlja se na raspolaganje nadležnom inspektoru, u skladu sa zakonom kojim se uređuju tehnički zahtevi za proizvode i ocenjivanje usaglašenosti i propisom kojim se uređuje način sprovođenja ocenjivanja usaglašenosti.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-8/st-2"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Pretpostavka usaglašenosti na osnovu srpskih standarda kojima se preuzimaju harmonizovani standardi",
+   "deo": null,
+   "glava": "III. USAGLAŠENOST ELEKTRIČNE OPREME",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Smatra se da električna oprema ispunjava bezbednosne ciljeve iz člana 5. i Priloga 1 ovog pravilnika ako ispunjava zahteve srpskih standarda ili njihovih delova, kojima su preuzeti odgovarajući harmonizovani standardi, odnosno njihovi delovi, i to u meri u kojoj su ti ciljevi obuhvaćeni takvim standardima, odnosno njihovim delovima.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-9/st-1"
+    },
+    {
+     "tekst": "Spisak srpskih standarda iz stava 1. ovog člana (u daljem tekstu: spisak standarda) se sastavlja i objavljuje u skladu sa zakonom kojim se uređuju tehnički zahtevi za proizvode i ocenjivanje usaglašenosti.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-9/st-2"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Pretpostavka usaglašenosti na osnovu međunarodnih standarda",
+   "deo": null,
+   "glava": "III. USAGLAŠENOST ELEKTRIČNE OPREME",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju da nisu doneti i objavljeni srpski standardi iz člana 9. ovog pravilnika, smatra se da električna oprema ispunjava bezbednosne ciljeve iz člana 5. i Priloga 1 ovog pravilnika ako je izrađena u skladu sa zahtevima za bezbednost međunarodnih standarda Međunarodne elektrotehničke komisije (IEC) koji su objavljeni u službenom glasilu Evropske unije.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Pretpostavka usaglašenosti na osnovu nacionalnih standarda",
+   "deo": null,
+   "glava": "III. USAGLAŠENOST ELEKTRIČNE OPREME",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju da nisu doneti i objavljeni srpski standardi iz člana 9. ovog pravilnika, kao i da nisu objavljeni zahtevi za bezbednost međunarodnih standarda iz člana 10. ovog pravilnika, smatra se da električna oprema ispunjava bezbednosne ciljeve iz člana 5. i Priloga 1 ovog pravilnika ako je izrađena u skladu sa zahtevima za bezbednost iz nacionalnih standarda Republike Srbije ili države u kojoj je proizvedena kojima se obezbeđuje ispunjavanje tih bezbednosnih ciljeva.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Deklaracija o usaglašenosti",
+   "deo": null,
+   "glava": "III. USAGLAŠENOST ELEKTRIČNE OPREME",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Deklaracijom o usaglašenosti potvrđuje se da električna oprema ispunjava bezbednosne ciljeve iz člana 5. i Priloga 1 ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-12/st-1"
+    },
+    {
+     "tekst": "Deklaracija o usaglašenosti sačinjava se na srpskom jeziku po modelu iz Priloga 4 – Model deklaracije o usaglašenosti, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo, tako da sadrži elemente iz postupka ocenjivanja usaglašenosti iz Priloga 2 ovog pravilnika i redovno se ažurira.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-12/st-2"
+    },
+    {
+     "tekst": "Izuzetno, za električnu opremu koja se uvozi u Republiku Srbiju, ukoliko deklaracija o usaglašenosti nije sačinjena na srpskom jeziku, lice koje stavlja tu električnu opremu na tržište obezbeđuje njen prevod na srpski jezik.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-12/st-3"
+    },
+    {
+     "tekst": "Ukoliko se na električnu opremu primenjuje više propisa kojima je utvrđena obaveza sačinjavanja deklaracije o usaglašenosti, sačinjava se jedinstvena deklaracija o usaglašenosti u skladu sa svim primenjenim propisima, u kojoj su navedeni svi ti propisi, pri čemu se pod jedinstvenom deklaracijom o usaglašenosti smatra i skup svih deklaracija o usaglašenosti u skladu sa pojedinačnim primenjenim propisima.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-12/st-4"
+    },
+    {
+     "tekst": "Sačinjavanjem deklaracije o usaglašenosti proizvođač preuzima odgovornost za usaglašenost električne opreme sa zahtevima ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-12/st-5"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Potvrda o usaglašenosti",
+   "deo": null,
+   "glava": "III. USAGLAŠENOST ELEKTRIČNE OPREME",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Označavanje usaglašenosti",
+   "deo": null,
+   "glava": "III. USAGLAŠENOST ELEKTRIČNE OPREME",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Električna oprema koja je usaglašena sa zahtevima ovog pravilnika, pre stavljanja na tržište, označava se znakom usaglašenosti iz Priloga 5 – Znak usaglašenosti, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-14/st-1"
+    },
+    {
+     "tekst": "Znak usaglašenosti stavlja se na električnu opremu ili njenu natpisnu pločicu tako da bude vidljiv, čitljiv i neizbrisiv, a ukoliko to nije moguće ili nije opravdano zbog karakteristika električne opreme, na njenu ambalažu ili dokumentaciju koja je prati.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-14/st-2"
+    },
+    {
+     "tekst": "Na električnu opremu se mogu stavljati i drugi znakovi, simboli, natpisi ili druge oznake, pod uslovom da se time ne smanjuje vidljivost, čitljivost i/ili značenje znaka usaglašenosti.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-14/st-3"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Zahtevi za obavljanje poslova ocenjivanja usaglašenosti električne opreme",
+   "deo": null,
+   "glava": "IV. ZAHTEVI ZA IMENOVANO TELO ZA OCENJIVANJE USAGLAŠENOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Pretpostavka o ispunjenosti zahteva za imenovano telo",
+   "deo": null,
+   "glava": "IV. ZAHTEVI ZA IMENOVANO TELO ZA OCENJIVANJE USAGLAŠENOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Zahtevi za imenovano telo u vezi sa njegovim podizvođačima",
+   "deo": null,
+   "glava": "IV. ZAHTEVI ZA IMENOVANO TELO ZA OCENJIVANJE USAGLAŠENOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Zahtevi za bezbednost električne opreme posle isporuke na tržištu i/ili stavljanja u upotrebu, odnosno zahtevi za bezbednost električne opreme tokom veka upotrebe",
+   "deo": null,
+   "glava": "V. PROVERE ELEKTRIČNE OPREME POSLE ISPORUKE NA TRŽIŠTU I ZAŠTITNA KLAUZULA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Isporučilac obezbeđuje da, bez odlaganja, budu preduzete sve neophodne korektivne radnje kako bi električna oprema koja je isporučena na tržištu i/ili stavljena u upotrebu, a koja nije usaglašena ili postoje razlozi da isporučilac smatra da nije usaglašena sa ovim pravilnikom, bila usaglašena sa ovim pravilnikom, povučena ili, ako je potrebno, opozvana.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-18/st-1"
+    },
+    {
+     "tekst": "Isporučilac, ako električna oprema predstavlja rizik za zdravlje i bezbednost ljudi, domaćih životinja ili za imovinu, odnosno nije usaglašena sa zahtevima ovog pravilnika, o tome nadležnom organu tržišnog nadzora, bez odlaganja, dostavlja obaveštenje koje sadrži i podatke o neusaglašenosti i preduzetim korektivnim radnjama, u skladu sa zakonom kojim se uređuju tehnički zahtevi za proizvode i ocenjivanje usaglašenosti.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-18/st-2"
+    },
+    {
+     "tekst": "Korektivne radnje iz stava 1. ovog člana se preduzimaju za svu neusaglašenu električnu opremu isporučenu na tržištu i to srazmerno riziku koji takva električna oprema predstavlja.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-18/st-3"
+    },
+    {
+     "tekst": "Ako je za električnu opremu iz stava 1. ovog člana izdata isprava o usaglašenosti u skladu sa ovim pravilnikom, imenovano telo koje je izdalo tu ispravu se obaveštava o utvrđenoj neusaglašenosti.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-18/st-4"
+    },
+    {
+     "tekst": "Ako nisu preduzete korektivne radnje u skladu sa stavom 1. ovog člana, preduzimaju se odgovarajuće mere, u skladu sa zakonom kojim se uređuju tehnički zahtevi za proizvode i ocenjivanje usaglašenosti.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-18/st-5"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Formalna neusaglašenost električne opreme",
+   "deo": null,
+   "glava": "V. PROVERE ELEKTRIČNE OPREME POSLE ISPORUKE NA TRŽIŠTU I ZAŠTITNA KLAUZULA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Smatra se da je električna oprema formalno neusaglašena i, u slučaju neotklanjanja ili ponavljanja formalne neusaglašenosti, preduzimaju se mere u skladu sa zakonom kojim se uređuju tehnički zahtevi za proizvode i ocenjivanje usaglašenosti, ako se posle isporuke električne opreme na tržištu utvrdi bilo koja od sledećih neusaglašenosti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-19/st-1/t-1",
+       "tekst": "1) odsustvo znaka usaglašenosti;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-19/st-1/t-2",
+       "tekst": "2) stavljanje znaka usaglašenosti suprotno odredbama člana 14. ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-19/st-1/t-3",
+       "tekst": "3) nesačinjavanje deklaracije o usaglašenosti;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-19/st-1/t-4",
+       "tekst": "4) sačinjavanje deklaracije o usaglašenosti suprotno odredbama člana 12. i Priloga 4 ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-19/st-1/t-5",
+       "tekst": "5) nedostupnost ili nekompletnost tehničke dokumentacije;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-19/st-1/t-6",
+       "tekst": "6) odsustvo, nekompletnost ili netačnost informacija iz člana 8. stav 1. tač. 8) i 9) ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-19/st-1/t-7",
+       "tekst": "7) neispunjavanje drugih zahteva iz člana 8. ovog pravilnika, osim zahteva iz stava 1. tačka 1) tog člana."
+      }
+     ],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-19/st-1"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": "Zaštitna klauzula",
+   "deo": null,
+   "glava": "V. PROVERE ELEKTRIČNE OPREME POSLE ISPORUKE NA TRŽIŠTU I ZAŠTITNA KLAUZULA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Isporuka ili upotreba električne opreme koja je isporučena na tržištu, čija je usaglašenost ocenjena u skladu sa ovim pravilnikom, na koju je stavljen znak usaglašenosti i za koju je sačinjena deklaracija o usaglašenosti, koju prati propisana dokumentacija i koja se koristi u skladu sa predviđenom namenom ili u uslovima koji se mogu razumno predvideti, a za koju se utvrdi da predstavlja rizik za zdravlje i bezbednost ljudi ili domaćih životinja ili za imovinu, može se ograničiti ili zabraniti ili ta električna oprema može biti povučena ili opozvana, u skladu sa zakonima kojima se uređuju tehnički zahtevi za proizvode i ocenjivanje usaglašenosti i tržišni nadzor i ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-20/st-1"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. USKLAĐENOST SA PROPISIMA EVROPSKE UNIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik je usklađen sa Direktivom 2014/35/EU Evropskog parlamenta i Saveta od 26. februara 2014. godine o usaglašavanju propisa država članica o isporučivanju na tržištu električne opreme namenjene za upotrebu u okviru određenih granica napona.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-21/st-1"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Od dana stupanja na snagu potvrđenog međunarodnog ugovora o ocenjivanju usaglašenosti i prihvatanju industrijskih proizvoda sa Evropskom unijom (u daljem tekstu: ASAA sporazum) za električnu opremu na koju se primenjuje ovaj pravilnik ili, ako taj ugovor ne bude zaključen, od dana pristupanja Republike Srbije Evropskoj uniji, u svim odredbama i naslovima iz ovog pravilnika u kojima se navode, reči: „znak usaglašenosti” imaće značenje: „SE znak”, a reči: „deklaracija o usaglašenosti” imaće značenje: „EU deklaracija o usaglašenosti”.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-22/st-1"
+    },
+    {
+     "tekst": "Od dana pristupanja Republike Srbije Evropskoj uniji, u čl. 2. i 5. ovog pravilnika reči: „Republika Srbija” imaće značenje: „Evropska unija”, u članu 11. ovog pravilnika reč: „države” imaće značenje: „države članice Evropske unije”, a u članu 8. stav 1. tač. 9) i 10), reči: „na srpskom jeziku” imaće značenje: „na srpskom jeziku ili na jeziku lako razumljivom krajnjim korisnicima i nadležnom inspektoru”.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-22/st-2"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Od dana početka primene ovog pravilnika do dana stupanja na snagu ASAA sporazuma za električnu opremu na koju se primenjuje ovaj pravilnik ili, ako taj ugovor ne bude zaključen, do dana pristupanja Republike Srbije Evropskoj uniji, označavanje usaglašenosti električne opreme obavlja se stavljanjem Srpskog znaka usaglašenosti u skladu sa ovim pravilnikom i posebnim propisima.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-23/st-1"
+    },
+    {
+     "tekst": "Od dana stupanja na snagu ASAA sporazuma za električnu opremu na koju se primenjuje ovaj pravilnik ili, ako taj ugovor ne bude zaključen, od dana pristupanja Republike Srbije Evropskoj uniji, označavanje usaglašenosti električne opreme obavlja se stavljanjem SE znaka u skladu sa ovim pravilnikom i posebnim propisima.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-23/st-2"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu potvrđenog međunarodnog ugovora o ocenjivanju usaglašenosti i prihvatanju industrijskih proizvoda sa Evropskom unijom (ACAA sporazum) za električnu opremu na koju se primenjuje ovaj pravilnik ili, ako taj ugovor ne bude zaključen, danom pristupanja Republike Srbije Evropskoj uniji, prestaju da se primenjuju odredbe tačke 2. Priloga 5 ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-24/st-1"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom početka primene ovog pravilnika prestaju da važe sledeći propisi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-25/st-1/t-1",
+       "tekst": "1) Pravilnik o električnoj opremi namenjenoj za upotrebu u okviru određenih granica napona („Službeni glasnik RS”, broj 13/10);"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-25/st-1/t-2",
+       "tekst": "2) Pravilnik o tehničkim normativima za laserske uređaje i sisteme („Službeni list SFRJ”, broj 72/87);"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-25/st-1/t-3",
+       "tekst": "3) Pravilnik o tehničkim merama za uređaje sa svetlećim cevima („Službeni list SFRJ”, broj 14/67);"
+      },
+      {
+       "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-25/st-1/t-4",
+       "tekst": "4) Pravilnik o tehničkim i drugim zahtevima za obeležavanje laserskih proizvoda, zatvorenih prostorija i terena („Službeni glasnik RS”, broj 56/09)."
+      }
+     ],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-25/st-1"
+    },
+    {
+     "tekst": "Tela za ocenjivanje usaglašenosti koja su imenovana u skladu sa propisom iz stava 1. tačka 1) ovog člana, obavljaju te poslove, u skladu sa članom 13. ovog pravilnika, od dana početka primene ovog pravilnika do okončanja postupka imenovanja u skladu sa ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-25/st-2"
+    },
+    {
+     "tekst": "Tela za ocenjivanje usaglašenosti iz stava 2. ovog člana mogu da organu nadležnom za imenovanje podnesu zahtev za imenovanje u skladu sa ovim pravilnikom najkasnije šest meseci od dana početka njegove primene.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-25/st-3"
+    },
+    {
+     "tekst": "Tela za ocenjivanje usaglašenosti iz stava 2. ovog člana, koja ne podnesu zahtev za imenovanje u roku iz stava 3. ovog člana, odnosno tela za ocenjivanje usaglašenosti za koja organ nadležan za imenovanje, po podnetom zahtevu, utvrdi da ne ispunjavaju zahteve iz ovog pravilnika, neće moći da obavljaju poslove ocenjivanja usaglašenosti kao imenovana tela u skladu sa ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-25/st-4"
+    },
+    {
+     "tekst": "Isprave o usaglašenosti koje su, do dana početka primene ovog pravilnika, tela iz stava 2. ovog člana izdala sa rokom važenja, važe do isteka roka na koji su izdate, a isprave o usaglašenosti koje su ta tela, na osnovu propisa iz stava 1. tačka 1) ovog člana, izdala bez roka važenja, važe godinu dana od dana početka primene ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-25/st-5"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. jula 2017. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-26/st-1"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/cl-26"
+  },
+  {
+   "broj": "5",
+   "samostalni_clan": {
+    "naslov": "Pravilnik o izmenama Pravilnika o električnoj opremi namenjenoj za upotrebu u okviru određenih granica napona",
+    "sluzbeni_glasnik": [
+     "21/2020"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Tela za ocenjivanje usaglašenosti koja su imenovana u skladu sa propisom iz člana 25. stav 1. tačka 1) Pravilnika o električnoj opremi namenjenoj za upotrebu u okviru određenih granica napona („Službeni glasnik RS”, broj 25/16), obavljaju te poslove, u skladu sa članom 13. tog pravilnika, najkasnije do 1. januara 2022. godine u skladu sa ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/izm-21-2020/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/izm-21-2020/cl-5"
+  },
+  {
+   "broj": "6",
+   "samostalni_clan": {
+    "naslov": "Pravilnik o izmenama Pravilnika o električnoj opremi namenjenoj za upotrebu u okviru određenih granica napona",
+    "sluzbeni_glasnik": [
+     "21/2020"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Odredbe čl. 13. i 15–17, Prilog 3 Potvrda o usaglašenosti, tačka 7. Priloga 4 i Prilog 6 Zahtevi koje mora da ispuni telo za ocenjivanje usaglašenosti da bi bilo imenovano za ocenjivanje usaglašenosti, Pravilnika o električnoj opremi namenjenoj za upotrebu u okviru određenih granica napona („Službeni glasnik RS”, broj 25/16), prestaju da važe 1. januara 2022. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/izm-21-2020/cl-6/st-1"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/izm-21-2020/cl-6"
+  },
+  {
+   "broj": "7",
+   "samostalni_clan": {
+    "naslov": "Pravilnik o izmenama Pravilnika o električnoj opremi namenjenoj za upotrebu u okviru određenih granica napona",
+    "sluzbeni_glasnik": [
+     "21/2020"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, osim člana 2. ovog pravilnika koji se primenjuje od 1. januara 2022. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/izm-21-2020/cl-7/st-1"
+    },
+    {
+     "tekst": "Prilozi",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/izm-21-2020/cl-7/st-2"
+    },
+    {
+     "tekst": "Prilog 1 - Bitni elementi bezbednosnih ciljeva za električnu opremu namenjenu za upotrebu u okviru određenih granica napona",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/izm-21-2020/cl-7/st-3"
+    },
+    {
+     "tekst": "Prilog 2 - Interna kontrola proizvodnje",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/izm-21-2020/cl-7/st-4"
+    },
+    {
+     "tekst": "Prilog 3 - Potvrda o usaglašenosti prestao je važi 1. januara 2022. godine (vidi član 6. Pravilnika - 21/2020-151)",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/izm-21-2020/cl-7/st-5"
+    },
+    {
+     "tekst": "Prilog 4 - Model deklaracije o usaglašenosti",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/izm-21-2020/cl-7/st-6"
+    },
+    {
+     "tekst": "Prilog 5 - Znak usaglašenosti",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/izm-21-2020/cl-7/st-7"
+    },
+    {
+     "tekst": "Prilog 6 -Zahtevi koje mora da ispuni telo za ocenjivanje usaglašenosti da bi bilo imenovano za ocenjivanje usaglašenosti prestao je važi 1. januara 2022. godine (vidi član 6. Pravilnika - 21/2020-151)",
+     "tacke": [],
+     "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/izm-21-2020/cl-7/st-8"
+    }
+   ],
+   "id": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona/izm-21-2020/cl-7"
+  }
+ ],
+ "napomene_redakcije": [
+  {
+   "posle_clana": "13",
+   "tekst": "Prestao je da važi (vidi član 6. Pravilnika - 21/2020-151)"
+  },
+  {
+   "posle_clana": "15",
+   "tekst": "Prestao je da važi (vidi član 6. Pravilnika - 21/2020-151)"
+  },
+  {
+   "posle_clana": "16",
+   "tekst": "Prestao je da važi (vidi član 6. Pravilnika - 21/2020-151)"
+  },
+  {
+   "posle_clana": "17",
+   "tekst": "Prestao je da važi (vidi član 6. Pravilnika - 21/2020-151)"
+  },
+  {
+   "posle_clana": "19",
+   "tekst": "NAPOMENA IZDAVAČA: Odredba člana 2. Pravilnika o izmenama Pravilnika o električnoj opremi namenjenoj za upotrebu u okviru određenih granica napona (\"Službeni glasnik RS\", broj 21/2020) kojom je izmenjen član 19. Pravilnika primenjuje se od 1. januara 2022. godine (vidi član 7. Pravilnika - 21/2020-151) (tekst člana 19. Pravilnika koji se primenjuje do 1. januara 2022. godine možete sa desne strane, u delu Verzije prečišćenog teksta)."
+  },
+  {
+   "posle_clana": "23",
+   "tekst": "Brisan je raniji stav 3. (vidi član 3. Pravilnika - 21/2020-151)"
+  }
+ ],
+ "prilozi": [
+  {
+   "posle_clana": "26",
+   "tekst": [
+    "Broj 119-01-123/2015-07",
+    "U Beogradu, 1. marta 2016. godine",
+    "Ministar,",
+    "Željko Sertić, s.r."
+   ]
+  }
+ ]
+}

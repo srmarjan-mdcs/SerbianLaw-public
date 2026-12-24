@@ -1,0 +1,84 @@
+{
+  "id": "pravilnik-o-nacinu-izbacivanja-hemijskih-sredstava-iz-vazduhoplova",
+  "naziv": "Pravilnik o načinu izbacivanja hemijskih sredstava iz vazduhoplova",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 331. u vezi sa čl. 21, 87, 99. i 146. Zakona o vazdušnoj plovidbi (“Službeni list SFRJ”, br. 23/78 i 20/79), predsednik Saveznog komiteta za saobraćaj i veze propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/1980",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "52/1983",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "40/1995",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "40/1995",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f99379b5-513d-4505-acb8-b26f56dbca3f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f99379b5-513d-4505-acb8-b26f56dbca3f?lawActId=413732",
+    "pis_guid": "f99379b5-513d-4505-acb8-b26f56dbca3f",
+    "pis_id": 413732,
+    "verzija_guid": "E310BF83-A313-4848-9AB2-17301FE874AF",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1980/62/1",
+    "glasnici_u_pis": [
+      "62/1980",
+      "52/1983",
+      "40/1995"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0ba98bcc08ad08c767483839eae4371f3c56503f290034b417a8af34841a71cb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[62/1980].datum_objave",
+      "sluzbeni_glasnik[52/1983].datum_objave",
+      "sluzbeni_glasnik[40/1995].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

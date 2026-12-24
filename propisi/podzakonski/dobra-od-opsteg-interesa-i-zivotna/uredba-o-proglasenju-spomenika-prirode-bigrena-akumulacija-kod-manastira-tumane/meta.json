@@ -1,0 +1,70 @@
+{
+  "id": "uredba-o-proglasenju-spomenika-prirode-bigrena-akumulacija-kod-manastira-tumane",
+  "naziv": "Uredba o proglašenju Spomenika prirode „Bigrena akumulacija kod manastira Tumane”",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "41a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "16/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-02-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9fcae398-ec6f-4041-8617-2a0ba388caa8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9fcae398-ec6f-4041-8617-2a0ba388caa8?lawActId=439759",
+    "pis_guid": "9fcae398-ec6f-4041-8617-2a0ba388caa8",
+    "pis_id": 439759,
+    "verzija_guid": "6a4ee1e3-7149-49e5-8229-4f9949d4fe0c",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2026/16/3",
+    "glasnici_u_pis": [
+      "16/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2aa107f17801a65310846250163cf487d98c4e317910cab023b23d7f519ae594",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

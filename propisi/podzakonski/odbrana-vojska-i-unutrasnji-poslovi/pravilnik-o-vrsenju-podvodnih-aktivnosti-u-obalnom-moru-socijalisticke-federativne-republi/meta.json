@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-vrsenju-podvodnih-aktivnosti-u-obalnom-moru-socijalisticke-federativne-republi",
+  "naziv": "Pravilnik o vršenju podvodnih aktivnosti u obalnom moru Socijalističke Federativne Republike Jugoslavije",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 67. stav 2. Zakona o prelaženju državne granice i kretanju u graničnom pojasu („Službeni list SFRJ“, br. 34/79), u sporazumu sa saveznim sekretarom za narodnu odbranu i predsednikom Saveznog komiteta za saobraćaj i veze, savezni sekretar za unutrašnje poslove propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "7. Državna granica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/1980",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1980-03-07"
+    },
+    {
+      "broj": "53/1987",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1987-08-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "53/1987",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7372a51e-9618-4a85-87f2-dabe840b85f5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7372a51e-9618-4a85-87f2-dabe840b85f5?lawActId=425105",
+    "pis_guid": "7372a51e-9618-4a85-87f2-dabe840b85f5",
+    "pis_id": 425105,
+    "verzija_guid": "F7B5703D-D910-4FD2-8961-1C27798E4F3C",
+    "eli": "/eli/rep/slsfrj/ministarstva/pravilnik/1980/12/2",
+    "glasnici_u_pis": [
+      "12/1980",
+      "53/1987"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fef847b67eb95e333b6d80934bf88cc46ccf2ea30b5e6e6e3fe386a53fd870d1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

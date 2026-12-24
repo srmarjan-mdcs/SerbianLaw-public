@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-kriterijumima-za-oslobodjenje-od-placanja-naknade-za-koriscenje-zasticenog-pod",
+  "naziv": "Pravilnik o kriterijumima za oslobođenje od plaćanja naknade za korišćenje zaštićenog područja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zaštite životne sredine",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-naknadama-za-koriscenje-javnih-dobara",
+      "clanovi": [
+        "109"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "3. Takse i druge dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "34/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-05-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "34/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bef11ad0-26ae-4a1e-b69a-a17a55376f38",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bef11ad0-26ae-4a1e-b69a-a17a55376f38?lawActId=428375",
+    "pis_guid": "bef11ad0-26ae-4a1e-b69a-a17a55376f38",
+    "pis_id": 428375,
+    "verzija_guid": "C521938E-95B6-46E5-869B-4CBA8987320E",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/34/2",
+    "glasnici_u_pis": [
+      "34/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "496983e86ef188eeb01bfac48ab042a432158e21141c310af9b9de1fea013094",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

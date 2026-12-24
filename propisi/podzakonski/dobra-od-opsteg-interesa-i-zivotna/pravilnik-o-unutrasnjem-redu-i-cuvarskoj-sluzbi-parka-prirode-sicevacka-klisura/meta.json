@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-unutrasnjem-redu-i-cuvarskoj-sluzbi-parka-prirode-sicevacka-klisura",
+  "naziv": "Pravilnik o unutrašnjem redu i čuvarskoj službi Parka prirode „Sićevačka klisura”",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Javnog preduzeća za gazdovanje šumama „Srbijašume”",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-sumama",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "56"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-01-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6f5c2324-3b8d-4ccc-91ee-8d6a40915d14",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6f5c2324-3b8d-4ccc-91ee-8d6a40915d14?lawActId=425177",
+    "pis_guid": "6f5c2324-3b8d-4ccc-91ee-8d6a40915d14",
+    "pis_id": 425177,
+    "verzija_guid": "57BFC5EA-F827-40F4-A634-D3B6CE98BCFB",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2014/1/10",
+    "glasnici_u_pis": [
+      "1/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "81a182c06fc4417d9659c78dbb4bcdbc986ac7ced98fb44a0a0fd5d2450a7514",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

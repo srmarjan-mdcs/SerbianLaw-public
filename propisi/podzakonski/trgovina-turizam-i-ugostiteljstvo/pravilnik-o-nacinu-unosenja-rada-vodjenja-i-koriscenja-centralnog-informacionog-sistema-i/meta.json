@@ -1,0 +1,81 @@
+{
+  "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i",
+  "naziv": "Pravilnik o načinu unošenja, rada, vođenja i korišćenja centralnog informacionog sistema i njegovoj sadržini i vrsti podataka",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar trgovine, turizma i telekomunikacija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-ugostiteljstvu",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "2. Turizam i ugostiteljstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "87/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-06-19"
+    },
+    {
+      "broj": "67/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-07-02"
+    },
+    {
+      "broj": "58/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-07-14"
+    },
+    {
+      "broj": "26/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "26/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6dfedf11-71cd-4635-986a-77a06ed31717",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6dfedf11-71cd-4635-986a-77a06ed31717?lawActId=438432",
+    "pis_guid": "6dfedf11-71cd-4635-986a-77a06ed31717",
+    "pis_id": 438432,
+    "verzija_guid": "95496192-d65c-459e-b6e9-5fe00d040223",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2020/87/5",
+    "glasnici_u_pis": [
+      "87/2020",
+      "67/2021",
+      "58/2023",
+      "26/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "35f17742c89fefd6c5e940d83e9da10b424a39ee5eb3168cd56212636491ce18",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

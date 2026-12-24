@@ -1,0 +1,61 @@
+{
+  "id": "pravilnik-o-sistemu-sledivosti-i-nacinu-obavestenja-o-ozbiljnoj-nezeljenoj-reakciji-odnosn",
+  "naziv": "Pravilnik o sistemu sledivosti i načinu obaveštenja o ozbiljnoj neželjenoj reakciji, odnosno ozbiljnom neželjenom događaju",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-transfuzijskoj-medicini",
+      "clanovi": [
+        "20",
+        "21"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "6. Transplantacije i transfuziološka delatnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c48d27a5-4d88-4254-be71-1be2b4333334",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c48d27a5-4d88-4254-be71-1be2b4333334?lawActId=427746",
+    "pis_guid": "c48d27a5-4d88-4254-be71-1be2b4333334",
+    "pis_id": 427746,
+    "verzija_guid": "D06B26D7-9D71-45CF-B797-CD2D0E694D89",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/6/10",
+    "glasnici_u_pis": [
+      "6/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ac9cf3d411436f61d6aa0ca3dbcaf9bb02f5d17ff31667080026b0f5b6152de0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

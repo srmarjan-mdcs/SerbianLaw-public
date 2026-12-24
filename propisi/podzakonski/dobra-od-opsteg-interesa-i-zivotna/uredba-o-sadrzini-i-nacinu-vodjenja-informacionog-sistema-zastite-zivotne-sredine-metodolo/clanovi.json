@@ -1,0 +1,455 @@
+{
+ "akt": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo",
+ "verzija": "112/2009",
+ "uvod": [
+  "Na osnovu člana 74. stav 5. Zakona o zaštiti životne sredine („Službeni glasnik RS”, br. 135/04, 36/09 i 72/09 – dr. zakon) i člana 42. stav 1. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07 i 65/08),",
+  "Vlada donosi",
+  "UREDBU",
+  "o sadržini i načinu vođenja informacionog sistema zaštite životne sredine, metodologiji, strukturi, zajedničkim osnovama, kategorijama i nivoima sakupljanja podataka, kao i o sadržini informacija o kojima se redovno i obavezno obaveštava javnost",
+  "„Službeni glasnik RS“, broj 112 od 30. decembra 2009."
+ ],
+ "sluzbeni_glasnik": [
+  "112/2009"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovom uredbom bliže se uređuje sadržina i način vođenja informacionog sistema, metodologija, struktura, zajedničke osnove, kategorije i nivoi sakupljanja podataka, kao i sadržina informacija o kojima se redovno i obavezno obaveštava javnost.",
+     "tacke": [],
+     "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-1/st-1"
+    }
+   ],
+   "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi, koji se upotrebljavaju u ovoj uredbi, imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-2/st-1/t-1",
+       "tekst": "1) internet portal Informacionog sistema zaštite životne sredine jeste internet prezentacija, odnosno skup internet stranica, kroz koje se subjektima izveštavanja, referentnim centrima i korisnicima osigurava pristup i/ili unos podataka i informacija;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-2/st-1/t-2",
+       "tekst": "2) interoperabilnost jeste svojstvo dva ili više sistema ili njihovih delova da razmenjuju podatke i koriste podatke koje su razmenili;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-2/st-1/t-3",
+       "tekst": "3) Geografski informacioni sistem (u daljem tekstu: GIS) jeste sistem za upravljanje prostornim podacima i njima pridruženim osobinama, odnosno računarski sistem sposoban za integrisanje, skladištenje, uređivanje, analizu i prikaz geografskih informacija;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-2/st-1/t-4",
+       "tekst": "4) indikatori jesu kvantitativne i kvalitativne činjenice koje se koriste za procenu napredovanja ostvarivanja nekog cilja;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-2/st-1/t-5",
+       "tekst": "5) subjekti izveštavanja jesu državni organi, odnosno organizacije, organi autonomne pokrajine i jedinice lokalne samouprave, ovlašćene organizacije, korisnici prirodnih bogatstava i privredni subjekti čije aktivnosti imaju uticaj na životnu sredinu i koji su dužni da dostavljaju podatke i informacije za potrebe informacionog sistema zaštite životne sredine, u skladu sa zakonom;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-2/st-1/t-6",
+       "tekst": "6) referentni centar jeste pravno lice koje za potrebe informacionog sistema zaštite životne sredine vrši prikupljanje, obradu i analizu podataka o stanju životne sredine uključujući izračunavanje odgovarajućih indikatora i izveštavanje."
+      }
+     ],
+     "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-2/st-1"
+    }
+   ],
+   "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Informacioni sistem zaštite životne sredine (u daljem tekstu: Informacioni sistem) sadrži međusobno informaciono povezane elektronske baze podataka i izvore podataka o stanju, pritiscima na životnu sredinu i prostornim obeležjima, kao i druge podatke i informacije koje su od značaja za praćenje stanja životne sredine na nacionalnom nivou.",
+     "tacke": [],
+     "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-3/st-1"
+    },
+    {
+     "tekst": "Informacioni sistem je decentralizovan i integrisan sistem na osnovu kojeg se informacije i podaci zajednički koriste i koji je organizovan kroz koncept GIS-a, dostupan kroz jedinstveni internet-portal i zasnovan na mreži subjekata izveštavanja i referentnih centara.",
+     "tacke": [],
+     "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-3/st-2"
+    }
+   ],
+   "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Informacioni sistem vodi se povezivanjem podataka i informacija internetom, daljinskom detekcijom i satelitskim tehnologijama na način kojim se obezbeđuje pravovremeno i transparentno izveštavanje javnosti, u skladu sa Programom vođenja Informacionog sistema (u daljem tekstu: Program), koji donosi ministar nadležan za poslove zaštite životne sredine (u daljem tekstu: ministar).",
+     "tacke": [],
+     "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-4/st-1"
+    },
+    {
+     "tekst": "Program sadrži:",
+     "tacke": [
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-4/st-2/t-1",
+       "tekst": "1) organizaciju, način vođenja i održavanja Informacionog sistema;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-4/st-2/t-2",
+       "tekst": "2) popis subjekata izveštavanja uključujući referentne centre, način i rokove dostavljanja podataka po tematskim područjima;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-4/st-2/t-3",
+       "tekst": "3) način upravljanja podacima i informacijama;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-4/st-2/t-4",
+       "tekst": "4) računarsku, programsku i komunikacionu opremu, kao i finansijska sredstva;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-4/st-2/t-5",
+       "tekst": "5) potrebne mere i aktivnosti za tematsko područje."
+      }
+     ],
+     "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-4/st-2"
+    }
+   ],
+   "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Struktura podataka koji se sakupljaju i unose u Informacioni sistem podeljena je prema kategorijama u tematske celine, i to:",
+     "tacke": [
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-5/st-1/t-1",
+       "tekst": "1) vazduh i klimatske promene;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-5/st-1/t-2",
+       "tekst": "2) vode;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-5/st-1/t-3",
+       "tekst": "3) priroda i biološka raznovrsnost;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-5/st-1/t-4",
+       "tekst": "4) zemljište;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-5/st-1/t-5",
+       "tekst": "5) otpad;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-5/st-1/t-6",
+       "tekst": "6) buka;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-5/st-1/t-7",
+       "tekst": "7) nejonizujuće zračenje;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-5/st-1/t-8",
+       "tekst": "8) šumarstvo, lov i ribolov;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-5/st-1/t-9",
+       "tekst": "9) održivo korišćenje prirodnih resursa;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-5/st-1/t-10",
+       "tekst": "10) privredni i društveni potencijali i aktivnosti od značaja za životnu sredinu;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-5/st-1/t-11",
+       "tekst": "11) međunarodna i nacionalna zakonska regulativa, kao i mere (strategije, planovi, programi, sporazumi), izveštaji i ostala dokumenta i aktivnosti iz oblasti zaštite životne sredine;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-5/st-1/t-12",
+       "tekst": "12) subjekti sistema zaštite životne sredine."
+      }
+     ],
+     "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-5/st-1"
+    },
+    {
+     "tekst": "Indikatori tematskih celina iz stava 1. ovoga člana razvrstavaju se na tematska područja, i to:",
+     "tacke": [
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-5/st-2/t-1",
+       "tekst": "1) pokretački faktori;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-5/st-2/t-2",
+       "tekst": "2) pritisci;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-5/st-2/t-3",
+       "tekst": "3) stanje životne sredine;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-5/st-2/t-4",
+       "tekst": "4) uticaji promena stanja životne sredine;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-5/st-2/t-5",
+       "tekst": "5) reakcije društva sa ciljem poboljšanja stanja životne sredine."
+      }
+     ],
+     "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-5/st-2"
+    }
+   ],
+   "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Informacionim sistemom omogućava se sakupljanje i pružanje informacija i podataka koji su obrađeni i analizirani u skladu sa međunarodnom i evropskom metodologijom, odnosno omogućava se razmena podataka o životnoj sredini sa postojećim sličnim sistemima na nivou Evropske unije i država članica, povezanim u Evropsku informacionu i osmatračku mrežu (EIONET).",
+     "tacke": [],
+     "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-6/st-1"
+    },
+    {
+     "tekst": "Uspostavljanje, vođenje, razvijanje, koordinisanje i održavanje jedinstvenog Informacionog sistema uređuje se Nacionalnom listom indikatora koju donosi ministar.",
+     "tacke": [],
+     "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-6/st-2"
+    },
+    {
+     "tekst": "Nacionalnom listom indikatora određuju se tematska područja, na osnovu strukture tematskih celina, za koje se sakupljaju podaci i informacije za Informacioni sistem.",
+     "tacke": [],
+     "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-6/st-3"
+    },
+    {
+     "tekst": "Nacionalna lista indikatora sadrži:",
+     "tacke": [
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-6/st-4/t-1",
+       "tekst": "1) opis indikatora i metodologiju izračunavanja;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-6/st-4/t-2",
+       "tekst": "2) pravnu pokrivenost nacionalnim i međunarodnim propisima;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-6/st-4/t-3",
+       "tekst": "3) izvor podataka, periodičnost sakupljanja podataka, obaveze obaveštavanja i dostupnost podataka;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-6/st-4/t-4",
+       "tekst": "4) metodologiju sakupljanja podataka, način i rokove dostavljanja podataka, informacija, indikatora i izveštaja u Informacioni sistem."
+      }
+     ],
+     "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-6/st-4"
+    }
+   ],
+   "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Informacionim sistemom obezbeđuje se sprovođenje odgovarajućih metodoloških postupaka za:",
+     "tacke": [
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-7/st-1/t-1",
+       "tekst": "1) obradu informacija u skladu sa primarnim izvorom podataka;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-7/st-1/t-2",
+       "tekst": "2) sakupljanje podataka i/ili informacija, uz dostupnost tih podataka i/ili informacija ostalim subjektima izveštavanja i korisnicima za njihove namene, kao i unapređenje i uključivanje postojećih sistema sakupljanja podataka i informacija;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-7/st-1/t-3",
+       "tekst": "3) mogućnost pristupa podacima i informacijama radi preduzimanja mera zaštite životne sredine, procene rezultata takvih mera i obezbeđivanja odgovarajućeg informisanja javnosti o stanju životne sredine;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-7/st-1/t-4",
+       "tekst": "4) tehničku i naučnu podršku;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-7/st-1/t-5",
+       "tekst": "5) primenu jedinstvenih informatičkih alata, standarda zapisivanja i postupka prenošenja podataka i informacija;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-7/st-1/t-6",
+       "tekst": "6) interoperabilnost na tehničkom (norme i standardi za povezivanje računarskih sistema i servisa), semantičkom (značenje podataka) i procesnom nivou (definisanje ciljeva, modeliranje procesa i ostvarivanje saradnje između subjekata izveštavanja, referentnih centara i korisnika), primenom nacionalnih i međunarodnih tehničkih normi."
+      }
+     ],
+     "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-7/st-1"
+    },
+    {
+     "tekst": "Podaci i informacije o životnoj sredini oblikuju se u relaciono povezane elektronske baze podataka tematskog područja i dostavljaju se i prenose u elektronskom obliku ili na drugi odgovarajući način, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-7/st-2"
+    }
+   ],
+   "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci koji se unose u Informacioni sistem sakupljaju se na nivou:",
+     "tacke": [
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-8/st-1/t-1",
+       "tekst": "1) privrednih subjekata čije aktivnosti imaju uticaj na životnu sredinu;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-8/st-1/t-2",
+       "tekst": "2) korisnika prirodnih bogatstava;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-8/st-1/t-3",
+       "tekst": "3) ovlašćenih organizacija;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-8/st-1/t-4",
+       "tekst": "4) jedinica lokalne samouprave;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-8/st-1/t-5",
+       "tekst": "5) organa autonomne pokrajine;"
+      },
+      {
+       "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-8/st-1/t-6",
+       "tekst": "6) državnih organa i organizacija."
+      }
+     ],
+     "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-8/st-1"
+    }
+   ],
+   "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Subjekti izveštavanja i referentni centri dužni su da obezbede nesmetani tok podataka kroz Informacioni sistem, pristup podacima i informacijama u Informacionom sistemu i korišćenje tih podataka.",
+     "tacke": [],
+     "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-9/st-1"
+    },
+    {
+     "tekst": "Subjekti izveštavanja i referentni centri obezbeđuju sakupljanje podataka i informacija, proveru i obezbeđivanje njihovog kvaliteta, kao i uspostavljanje, održavanje i interoperabilnost Informacionog sistema.",
+     "tacke": [],
+     "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-9/st-2"
+    },
+    {
+     "tekst": "Subjekti izveštavanja i referentni centri odgovorni su za tačnost i verodostojnost podataka i informacija za koje su nadležni.",
+     "tacke": [],
+     "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-9/st-3"
+    },
+    {
+     "tekst": "Ministarstvo nadležno za poslove zaštite životne sredine preko Agencije za zaštitu životne sredine (u daljem tekstu: Agencija), obezbeđuje razmenu podataka i informacija sa subjektima izveštavanja i referentnim centrima, omogućavanjem pristupa tim podacima i informacijama putem Informacionog sistema, kao i redovnim obaveštavanjem javnosti o tim informacijama i podacima, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-9/st-4"
+    }
+   ],
+   "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Program i Nacionalna lista indikatora objavljuju se na internet portalu Agencije.",
+     "tacke": [],
+     "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-10/st-1"
+    }
+   ],
+   "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Program i Nacionalna lista indikatora biće doneti u roku od godinu dana od dana stupanja na snagu ove uredbe.",
+     "tacke": [],
+     "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-11/st-1"
+    }
+   ],
+   "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ova uredba stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-12/st-1"
+    }
+   ],
+   "id": "uredba-o-sadrzini-i-nacinu-vodjenja-informacionog-sistema-zastite-zivotne-sredine-metodolo/cl-12"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "12",
+   "tekst": [
+    "05 broj 110-8778/2009",
+    "U Beogradu, 29. decembra 2009. godine",
+    "Vlada",
+    "Prvi potpredsednik Vlade –",
+    "zamenik predsednika Vlade,",
+    "Ivica Dačić, s.r."
+   ]
+  }
+ ]
+}

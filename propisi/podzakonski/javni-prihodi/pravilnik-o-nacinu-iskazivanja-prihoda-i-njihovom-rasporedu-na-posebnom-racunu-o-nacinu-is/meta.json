@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-nacinu-iskazivanja-prihoda-i-njihovom-rasporedu-na-posebnom-racunu-o-nacinu-is",
+  "naziv": "Pravilnik o načinu iskazivanja prihoda i njihovom rasporedu na posebnom računu, o načinu iskazivanja sredstava koja se koriste sa posebnog računa i o stanju sredstava na posebnom računu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 89. Tačka 4. Zakona o javnim prihodima i javnim rashodima („Službeni glasnik RS“, broj 76/91)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "79/1991",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1991-12-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "79/1991",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/73c62030-f3b6-4ea8-ad1b-ae4d8883e4f0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/73c62030-f3b6-4ea8-ad1b-ae4d8883e4f0?lawActId=418472",
+    "pis_guid": "73c62030-f3b6-4ea8-ad1b-ae4d8883e4f0",
+    "pis_id": 418472,
+    "verzija_guid": "1434020C-C253-47C9-9AA8-EA9ADB641D24",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/1991/79/1",
+    "glasnici_u_pis": [
+      "79/1991"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fd00dc4603dff7131985d75e40b19d911a4d2d251421ba7f36106cea6ec2a8da",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

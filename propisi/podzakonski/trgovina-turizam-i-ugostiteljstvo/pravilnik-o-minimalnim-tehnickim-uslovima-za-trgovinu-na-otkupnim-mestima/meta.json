@@ -1,0 +1,71 @@
+{
+  "id": "pravilnik-o-minimalnim-tehnickim-uslovima-za-trgovinu-na-otkupnim-mestima",
+  "naziv": "Pravilnik o minimalnim tehničkim uslovima za trgovinu na otkupnim mestima ",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar unutrašnje i spoljne trgovine i ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-trgovini",
+      "clanovi": [
+        "26"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina, javne nabavke i zaštita potrošača"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-02-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a66271fd-ad41-4c66-93ac-699c26dd4499",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a66271fd-ad41-4c66-93ac-699c26dd4499?lawActId=436860",
+    "pis_guid": "a66271fd-ad41-4c66-93ac-699c26dd4499",
+    "pis_id": 436860,
+    "verzija_guid": "F2FDBBCE-CF6C-4C93-A0D4-2C78FBD9461A",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2024/9/2",
+    "glasnici_u_pis": [
+      "9/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ca87dc153dc6f011b1c40aefc611b83156b3e84fdb9cd99b9343b8771b3a01df",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-sudu-casti-pri-privrednoj-komori-srbije",
+  "naziv": "Pravilnik o Sudu časti pri Privrednoj komori Srbije",
+  "vrsta": "pravilnik",
+  "donosilac": "Skupština Privredne komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-komorama",
+      "clanovi": [
+        "30"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "5. Privredne komore"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "114/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-12-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "114/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5c81118e-9081-4346-b22e-6e12245ba8b6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5c81118e-9081-4346-b22e-6e12245ba8b6?lawActId=424582",
+    "pis_guid": "5c81118e-9081-4346-b22e-6e12245ba8b6",
+    "pis_id": 424582,
+    "verzija_guid": "D2524898-718A-4196-9401-8381224EFA59",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2017/114/1",
+    "glasnici_u_pis": [
+      "114/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c37e1364660b1b348fc45ff4d4a41a220a360f0825930d764896068c26029066",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-nacinu-postupanja-granicne-policije-prilikom-utvrdjivanja-i-resavanja-granicno",
+  "naziv": "Pravilnik o načinu postupanja granične policije prilikom utvrđivanja i rešavanja graničnog incidenta i povrede državne granice",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar unutrašnjih poslova",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-granicnoj-kontroli",
+      "clanovi": [
+        "72"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "7. Državna granica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "42/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-06-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "42/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b2b96c5c-113c-400d-8645-7e7dc1b8df21",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b2b96c5c-113c-400d-8645-7e7dc1b8df21?lawActId=426013",
+    "pis_guid": "b2b96c5c-113c-400d-8645-7e7dc1b8df21",
+    "pis_id": 426013,
+    "verzija_guid": "F93451D2-2803-4F15-A170-611D07F88733",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2018/42/1",
+    "glasnici_u_pis": [
+      "42/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6a14385b6c333555d33e7ed45e89f34bfcadb9160892a68ef104502738fc65dc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

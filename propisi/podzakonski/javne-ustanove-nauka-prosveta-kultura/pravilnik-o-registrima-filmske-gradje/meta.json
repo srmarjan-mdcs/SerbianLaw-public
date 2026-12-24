@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-registrima-filmske-gradje",
+  "naziv": "Pravilnik o registrima filmske građe",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar kulture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "62"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "10. Kultura"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "47/1996",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1996-10-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "47/1996",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1778bd5d-a772-43f3-8733-5f3ae85d5f9b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1778bd5d-a772-43f3-8733-5f3ae85d5f9b?lawActId=425371",
+    "pis_guid": "1778bd5d-a772-43f3-8733-5f3ae85d5f9b",
+    "pis_id": 425371,
+    "verzija_guid": "ED30CD0A-49EA-4D6C-9F3E-FA6215D2BDC0",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/1996/47/3",
+    "glasnici_u_pis": [
+      "47/1996"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "75c4ff72b051b80bee4378a1d57c43620cfce7becbef2ed1cc2d38d6e43bce91",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

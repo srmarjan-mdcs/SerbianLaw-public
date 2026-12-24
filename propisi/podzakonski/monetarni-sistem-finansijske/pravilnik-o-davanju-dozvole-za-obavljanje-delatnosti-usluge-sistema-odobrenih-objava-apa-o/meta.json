@@ -1,0 +1,63 @@
+{
+  "id": "pravilnik-o-davanju-dozvole-za-obavljanje-delatnosti-usluge-sistema-odobrenih-objava-apa-o",
+  "naziv": "Pravilnik o davanju dozvole za obavljanje delatnosti usluge sistema odobrenih objava (APA), organizacionim zahtevima i objavama podataka",
+  "vrsta": "pravilnik",
+  "donosilac": "Komisija za hartije od vrednosti",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-trzistu-kapitala",
+      "clanovi": [
+        "142",
+        "144",
+        "145",
+        "352"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "77/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-07-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "77/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a62f9ce6-1148-451c-ad31-e9fcf98cec02",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a62f9ce6-1148-451c-ad31-e9fcf98cec02?lawActId=434215",
+    "pis_guid": "a62f9ce6-1148-451c-ad31-e9fcf98cec02",
+    "pis_id": 434215,
+    "verzija_guid": "66B09395-4ED4-41BC-BC65-406A34FF1AD9",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2022/77/19",
+    "glasnici_u_pis": [
+      "77/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3f9075afc32af6f01191ba57ceeedfaf8ccbd85ae2a38245594df1347534c966",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

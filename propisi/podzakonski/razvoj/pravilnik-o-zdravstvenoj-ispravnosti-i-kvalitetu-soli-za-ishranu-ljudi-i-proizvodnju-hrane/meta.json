@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-zdravstvenoj-ispravnosti-i-kvalitetu-soli-za-ishranu-ljudi-i-proizvodnju-hrane",
+  "naziv": "Pravilnik o zdravstvenoj ispravnosti i kvalitetu soli za ishranu ljudi i proizvodnju hrane",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-hrane",
+      "clanovi": [
+        "26"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "4. Kvalitet predmeta opšte upotrebe i životnih namirnica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "111/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-11-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "111/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/20dce0a1-0c21-456e-9181-1c7ad05dfc98",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/20dce0a1-0c21-456e-9181-1c7ad05dfc98?lawActId=433062",
+    "pis_guid": "20dce0a1-0c21-456e-9181-1c7ad05dfc98",
+    "pis_id": 433062,
+    "verzija_guid": "33D7612F-6043-43FE-A8B0-794EDCB05FF8",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2021/111/2",
+    "glasnici_u_pis": [
+      "111/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9a832da96292e54503002e1490e47533511ade079a86687acf65f79eac7909b9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 11"
+    }
+  ]
+}

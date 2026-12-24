@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-merama-za-suzbijanje-i-iskorenjivanje-salmoneloze-pernate-zivine",
+  "naziv": "Pravilnik o merama za suzbijanje i iskorenjivanje salmoneloze pernate živine",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 16. stav 5. Zakona o zaštiti životinja od zaraznih bolesti koje ugrožavaju celu zemlju (“Službeni list SFRJ ”, br. 43/86), Savezni komitet za poljoprivredu propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "2. Zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/1988",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1988-01-22"
+    },
+    {
+      "broj": "7/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-02-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b6f60488-8670-47a4-b0ad-4154d7a76c42",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b6f60488-8670-47a4-b0ad-4154d7a76c42?lawActId=419131",
+    "pis_guid": "b6f60488-8670-47a4-b0ad-4154d7a76c42",
+    "pis_id": 419131,
+    "verzija_guid": "28F1BC99-E1D2-4A36-AC4B-4B1F0FE49AE9",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1988/6/7",
+    "glasnici_u_pis": [
+      "6/1988",
+      "7/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e5cc864b5c30d263d0963e8c69957206155e1aba91e3497c81313392ffb5c4d8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

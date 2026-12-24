@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-uslovima-programu-i-nacinu-polaganja-strucnog-ispita-za-obavljanje-poslova-u-o",
+  "naziv": "Pravilnik o uslovima, programu i načinu polaganja stručnog ispita za obavljanje poslova u objektima za transport, distribuciju i skladištenje prirodnog gasa",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rudarstva i energetike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "24"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-02-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5971afb9-850e-43a9-be59-90db49c3543d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5971afb9-850e-43a9-be59-90db49c3543d?lawActId=419802",
+    "pis_guid": "5971afb9-850e-43a9-be59-90db49c3543d",
+    "pis_id": 419802,
+    "verzija_guid": "BBF1E193-88D9-4F76-B08E-D08525D055E4",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2016/10/1",
+    "glasnici_u_pis": [
+      "10/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0a072235418768a4f03b64b06f73f432c8120dddf5763edf61f8baccdef43ee7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

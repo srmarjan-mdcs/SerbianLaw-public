@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-postupku-za-resavanje-sporova-povodom-registracije-naziva-nacionalnih-internet",
+  "naziv": "Pravilnik o postupku za rešavanje sporova povodom registracije naziva nacionalnih internet domena",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Privredne komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Statut Privredne komore Srbije",
+      "pis_id": 438791,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "5. Privredne komore"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-03-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/121c2985-0173-4717-b113-0627e5389179",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/121c2985-0173-4717-b113-0627e5389179?lawActId=439923",
+    "pis_guid": "121c2985-0173-4717-b113-0627e5389179",
+    "pis_id": 439923,
+    "verzija_guid": "cf787af5-7135-4bee-a192-21496161fb31",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2026/30/1",
+    "glasnici_u_pis": [
+      "30/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fdfce70fb9e7f3c1161728890018dde472ef9f7b162547b215a3c95be8a09b00",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

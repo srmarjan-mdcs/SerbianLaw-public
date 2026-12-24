@@ -1,0 +1,100 @@
+{
+  "id": "pravilnik-o-tehnickim-i-drugim-zahtevima-za-tecna-goriva-naftnog-porekla",
+  "naziv": "Pravilnik o tehničkim i drugim zahtevima za tečna goriva naftnog porekla",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rudarstva i energetike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-tehnickim-zahtevima-za-proizvode-i-ocenjivanju-usaglasenosti",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "2. Tehnički zahtevi za proizvode i ocenjivanje usaglašenosti"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-11-24"
+    },
+    {
+      "broj": "21/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-03-15"
+    },
+    {
+      "broj": "94/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-11-28"
+    },
+    {
+      "broj": "106/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-12-27"
+    },
+    {
+      "broj": "101/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-11-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f10c03dd-07a4-4f04-9b5d-0c9a144438c3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f10c03dd-07a4-4f04-9b5d-0c9a144438c3?lawActId=439243",
+    "pis_guid": "f10c03dd-07a4-4f04-9b5d-0c9a144438c3",
+    "pis_id": 439243,
+    "verzija_guid": "622188b2-e3fe-44bb-b959-91e346f595e6",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2023/104/3",
+    "glasnici_u_pis": [
+      "104/2023",
+      "21/2024",
+      "94/2024",
+      "106/2024",
+      "101/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4a83a543d30aa2a180621e6c3c01ad1d8757eb5172c545dc4d9abd009a44525e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

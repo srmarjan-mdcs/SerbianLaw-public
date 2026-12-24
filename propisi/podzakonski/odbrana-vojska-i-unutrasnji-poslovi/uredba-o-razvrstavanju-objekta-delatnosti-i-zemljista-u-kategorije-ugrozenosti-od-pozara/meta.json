@@ -1,0 +1,59 @@
+{
+  "id": "uredba-o-razvrstavanju-objekta-delatnosti-i-zemljista-u-kategorije-ugrozenosti-od-pozara",
+  "naziv": "Uredba o razvrstavanju objekta, delatnosti i zemljišta u kategorije ugroženosti od požara",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-od-pozara",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "13. Zaštita od požara"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "76/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-10-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "76/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/46d6d9d1-32b5-44e7-8588-a189516282cc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/46d6d9d1-32b5-44e7-8588-a189516282cc?lawActId=253278",
+    "pis_guid": "46d6d9d1-32b5-44e7-8588-a189516282cc",
+    "pis_id": 253278,
+    "verzija_guid": "1FD4D04D-DEAF-4B64-92ED-B0AA2818B53B",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2010/76/3",
+    "glasnici_u_pis": [
+      "76/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c6667a7195da513899a9fb173c924e72fb661a5e28cb7e2c727eab81870cbe6a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

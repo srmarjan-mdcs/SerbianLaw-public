@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-metodologiji-za-utvrdjivanje-iznosa-po-garanciji-banke-koju-javno-skladiste-za",
+  "naziv": "Pravilnik o metodologiji za utvrđivanje iznosa po garanciji banke koju javno skladište za poljoprivredne proizvode predaje Kompenzacionom fondu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-skladistima-za-poljoprivredne-proizvode",
+      "clanovi": [
+        "40"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "7. Poljoprivreda i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-03-19"
+    },
+    {
+      "broj": "44/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-06-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/00da0442-e234-4220-b2e5-96611ffad947",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/00da0442-e234-4220-b2e5-96611ffad947?lawActId=425642",
+    "pis_guid": "00da0442-e234-4220-b2e5-96611ffad947",
+    "pis_id": 425642,
+    "verzija_guid": "FA2F866C-27F5-4FE8-B35F-F1E6F0197B32",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/15/5",
+    "glasnici_u_pis": [
+      "15/2010",
+      "44/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e7b97a44849e7cf1bf6a3dca547df1aaa91edfba913e802ec44a7435086dc635",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

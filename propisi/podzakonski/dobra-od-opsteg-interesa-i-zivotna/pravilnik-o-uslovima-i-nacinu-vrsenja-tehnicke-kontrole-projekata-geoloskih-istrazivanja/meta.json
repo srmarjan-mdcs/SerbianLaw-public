@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-uslovima-i-nacinu-vrsenja-tehnicke-kontrole-projekata-geoloskih-istrazivanja",
+  "naziv": "Pravilnik o uslovima i načinu vršenja tehničke kontrole projekata geoloških istraživanja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rudarstva i energetike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-rudarstvu-i-geoloskim-istrazivanjima",
+      "clanovi": [
+        "25"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "4. Rude i geološka istraživanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-06-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "41/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ca82714d-a9de-42bd-9bc6-a973d65e201e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ca82714d-a9de-42bd-9bc6-a973d65e201e?lawActId=428558",
+    "pis_guid": "ca82714d-a9de-42bd-9bc6-a973d65e201e",
+    "pis_id": 428558,
+    "verzija_guid": "E3EE1BC4-8E72-444C-86F8-FF91074DE508",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/41/2",
+    "glasnici_u_pis": [
+      "41/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d6105e42e61e02a51748c8a19d9f839857022dd4ecb48017ba61cc43a272a515",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

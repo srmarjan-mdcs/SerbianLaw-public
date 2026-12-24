@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-nacinu-pakovanja-sredstava-za-ishranu-bilja",
+  "naziv": "Pravilnik o načinu pakovanja sredstava za ishranu bilja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-sredstvima-za-ishranu-bilja-i-oplemenjivacima-zemljista",
+      "clanovi": [
+        "25"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-03-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/33fbee79-432b-4201-a66f-edd9815048c7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/33fbee79-432b-4201-a66f-edd9815048c7?lawActId=422244",
+    "pis_guid": "33fbee79-432b-4201-a66f-edd9815048c7",
+    "pis_id": 422244,
+    "verzija_guid": "BB7DD664-E6D6-46A2-93E4-F136955F75C0",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/13/6",
+    "glasnici_u_pis": [
+      "13/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ff77d214d6cdf5d07db458c94f680bad3915f98cca1d7dfa350b76810fbdd73f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

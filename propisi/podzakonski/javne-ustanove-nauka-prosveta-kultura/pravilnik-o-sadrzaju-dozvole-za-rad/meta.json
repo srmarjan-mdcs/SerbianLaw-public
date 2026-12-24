@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-sadrzaju-dozvole-za-rad",
+  "naziv": "Pravilnik o sadržaju dozvole za rad",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar prosvete i sporta",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-visokom-obrazovanju",
+      "clanovi": [
+        "41"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-03-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d48761cf-c11d-44fa-b5a3-b1aabd44d7c1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d48761cf-c11d-44fa-b5a3-b1aabd44d7c1?lawActId=417761",
+    "pis_guid": "d48761cf-c11d-44fa-b5a3-b1aabd44d7c1",
+    "pis_id": 417761,
+    "verzija_guid": "513E9D35-9C28-4C3B-8435-0B00BF2ADA5A",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2006/21/2",
+    "glasnici_u_pis": [
+      "21/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b7be1fa228aa07cb61066ed36c1b72632251aee15e30de6b2afa4072f4004b5f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

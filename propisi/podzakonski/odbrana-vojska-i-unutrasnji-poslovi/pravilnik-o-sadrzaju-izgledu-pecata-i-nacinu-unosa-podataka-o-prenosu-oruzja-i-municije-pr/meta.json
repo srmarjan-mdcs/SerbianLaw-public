@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-sadrzaju-izgledu-pecata-i-nacinu-unosa-podataka-o-prenosu-oruzja-i-municije-pr",
+  "naziv": "Pravilnik o sadržaju, izgledu pečata i načinu unosa podataka o prenosu oružja i municije preko državne granice u putnu ispravu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar unutrašnjih poslova",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-granicnoj-kontroli",
+      "clanovi": [
+        "72"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "7. Državna granica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-06-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5e824b4d-8ef7-4955-9bcb-2e59f7991caa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5e824b4d-8ef7-4955-9bcb-2e59f7991caa?lawActId=426176",
+    "pis_guid": "5e824b4d-8ef7-4955-9bcb-2e59f7991caa",
+    "pis_id": 426176,
+    "verzija_guid": "9BABD739-C523-408E-9F20-F3DD92E55B1B",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2018/48/1",
+    "glasnici_u_pis": [
+      "48/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ed14fb99d04d638c93a9c14f37b27f478d091ce596907d368ac648f81f29ddb8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

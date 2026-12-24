@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-biocidnim-proizvodima",
+  "naziv": "Pravilnik o načinu vođenja evidencije o biocidnim proizvodima",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Agencije za hemikalije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-biocidnim-proizvodima",
+      "clanovi": [
+        "26",
+        "41"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "28/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-04-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "28/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/afb31d89-3162-4a9b-8fbe-0b8db776e570",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/afb31d89-3162-4a9b-8fbe-0b8db776e570?lawActId=418767",
+    "pis_guid": "afb31d89-3162-4a9b-8fbe-0b8db776e570",
+    "pis_id": 418767,
+    "verzija_guid": "B7DA4D60-44B9-41C7-B3B9-763C98ED9B97",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2011/28/3",
+    "glasnici_u_pis": [
+      "28/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "062d0f182193ac23a8747fe4c9bc3afa299d720e2dda600ece46e4b62fa5f9cf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

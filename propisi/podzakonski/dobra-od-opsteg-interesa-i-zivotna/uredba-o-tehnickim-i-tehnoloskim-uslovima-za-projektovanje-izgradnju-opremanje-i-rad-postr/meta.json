@@ -1,0 +1,79 @@
+{
+  "id": "uredba-o-tehnickim-i-tehnoloskim-uslovima-za-projektovanje-izgradnju-opremanje-i-rad-postr",
+  "naziv": "Uredba o tehničkim i tehnološkim uslovima za projektovanje, izgradnju, opremanje i rad postrojenja i vrstama otpada za termički tretman otpada, granične vrednosti emisija i njihovo praćenje",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-upravljanju-otpadom",
+      "clanovi": [
+        "41"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o upravljanju otpadom",
+      "pis_id": 435439,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "15. Upravljanje otpadom"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "103/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-11-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "103/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8d8b4c7f-9568-4a37-b376-46b79cd8bbbc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8d8b4c7f-9568-4a37-b376-46b79cd8bbbc?lawActId=436485",
+    "pis_guid": "8d8b4c7f-9568-4a37-b376-46b79cd8bbbc",
+    "pis_id": 436485,
+    "verzija_guid": "5D4DC33F-6E83-4666-99E7-55065786526A",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2023/103/4",
+    "glasnici_u_pis": [
+      "103/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "829bdbbfdd1507dd766c17270660e4e070c864e96565123a01f442109ba586d2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

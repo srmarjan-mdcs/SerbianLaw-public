@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-obliku-i-sadrzini-godisnjeg-izvestaja-o-dodeljenoj-drzavnoj-pomoci",
+  "naziv": "Pravilnik o obliku i sadržini godišnjeg izveštaja o dodeljenoj državnoj pomoći",
+  "vrsta": "pravilnik",
+  "donosilac": "Savet Komisije za kontrolu državne pomoći",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kontroli-drzavne-pomoci",
+      "clanovi": [
+        "10",
+        "50"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "3. Zaštita konkurencije i kontrola državne pomoći"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "95/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-10-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/85f42952-b8b0-466c-a6be-cd76dca806f4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/85f42952-b8b0-466c-a6be-cd76dca806f4?lawActId=440687",
+    "pis_guid": "85f42952-b8b0-466c-a6be-cd76dca806f4",
+    "pis_id": 440687,
+    "verzija_guid": "4c1a9414-e380-4c6f-bf5a-ac1b9a13b2b3",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2026/95/1",
+    "glasnici_u_pis": [
+      "95/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "80e5e631f0f90047046c24ffde7435fdec7a9cbbed004aac512e5186603c03f1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

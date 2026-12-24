@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-tehnickim-uslovima-za-unosenje-stetnih-organizama-i-uvoz-bilja-biljnih-proizvo",
+  "naziv": "Pravilnik o tehničkim uslovima za unošenje štetnih organizama i uvoz bilja, biljnih proizvoda i propisanih objekata za potrebe ogleda, naučne svrhe ili za rad na klonskoj selekciji",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, trgovine, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravlju-bilja",
+      "clanovi": [
+        "49"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "100/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "100/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/40fbadc7-0edc-4468-9632-75678ba383b6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/40fbadc7-0edc-4468-9632-75678ba383b6?lawActId=422853",
+    "pis_guid": "40fbadc7-0edc-4468-9632-75678ba383b6",
+    "pis_id": 422853,
+    "verzija_guid": "7104059D-2D2B-4AD7-B1DD-14A28BB7AC02",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2011/100/5",
+    "glasnici_u_pis": [
+      "100/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "86b615bfb15c7df723539a347a67548cb947b7d12af268c0af6be78410703799",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

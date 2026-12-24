@@ -1,0 +1,72 @@
+{
+  "id": "pravilnik-o-alkoholometrima",
+  "naziv": "Pravilnik o alkoholometrima",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-metrologiji",
+      "clanovi": [
+        "15",
+        "18",
+        "21"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "3. Metrologija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "39/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-04-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "39/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ed8812a6-f221-48f3-9434-843a193d6132",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ed8812a6-f221-48f3-9434-843a193d6132?lawActId=419639",
+    "pis_guid": "ed8812a6-f221-48f3-9434-843a193d6132",
+    "pis_id": 419639,
+    "verzija_guid": "4D46AF46-7A2C-4B0C-85B4-0EC7103C9066",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2014/39/2",
+    "glasnici_u_pis": [
+      "39/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a2318687fd1b15b3c4b88c3edfc69066652ecb24b92428d65c7d4ac6b4c89b44",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "pravilnik-o-klinickom-ispitivanju-lekova-u-humanoj-medicini",
+  "naziv": "Pravilnik o kliničkom ispitivanju lekova u humanoj medicini",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-lekovima-i-medicinskim-sredstvima",
+      "clanovi": [
+        "78"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-04-29"
+    },
+    {
+      "broj": "65/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-08-04"
+    },
+    {
+      "broj": "86/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-11"
+    },
+    {
+      "broj": "97/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-12-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "97/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e935b735-4a22-4ac7-9642-4b543fa01924",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e935b735-4a22-4ac7-9642-4b543fa01924?lawActId=437922",
+    "pis_guid": "e935b735-4a22-4ac7-9642-4b543fa01924",
+    "pis_id": 437922,
+    "verzija_guid": "e945a133-dc79-413d-a944-3338d1c04fd9",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2022/51/7",
+    "glasnici_u_pis": [
+      "51/2022",
+      "65/2023",
+      "86/2023",
+      "97/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cbcf9016b4c2718e2e6ad03106b33effe7943f6ac2668d8dccc649b39014fb1c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

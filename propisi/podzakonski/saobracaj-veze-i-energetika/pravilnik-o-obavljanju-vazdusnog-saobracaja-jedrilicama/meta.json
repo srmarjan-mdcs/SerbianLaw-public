@@ -1,0 +1,89 @@
+{
+  "id": "pravilnik-o-obavljanju-vazdusnog-saobracaja-jedrilicama",
+  "naziv": "Pravilnik o obavljanju vazdušnog saobraćaja jedrilicama",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "86",
+        "87",
+        "96",
+        "97",
+        "147",
+        "194",
+        "199",
+        "239",
+        "249",
+        "265"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "54/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-05-31"
+    },
+    {
+      "broj": "65/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-08-04"
+    },
+    {
+      "broj": "70/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-08-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "70/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6690857c-1acc-4ae6-8410-797a0855c304",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6690857c-1acc-4ae6-8410-797a0855c304?lawActId=438929",
+    "pis_guid": "6690857c-1acc-4ae6-8410-797a0855c304",
+    "pis_id": 438929,
+    "verzija_guid": "0fc7a3e6-d866-491d-a74a-4615a35494e3",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2021/54/2",
+    "glasnici_u_pis": [
+      "54/2021",
+      "65/2023",
+      "70/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f205b71aa6ca9032cc3b85d22c14c5f5b282bfb4fa0c303e1235dac5a69b2f7f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

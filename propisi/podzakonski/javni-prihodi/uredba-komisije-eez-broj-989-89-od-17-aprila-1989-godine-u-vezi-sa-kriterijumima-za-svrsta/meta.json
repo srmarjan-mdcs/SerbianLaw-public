@@ -1,0 +1,68 @@
+{
+  "id": "uredba-komisije-eez-broj-989-89-od-17-aprila-1989-godine-u-vezi-sa-kriterijumima-za-svrsta",
+  "naziv": "Uredba Komisije (EEZ) broj 989/89 od 17. aprila 1989. godine u vezi sa kriterijumima za svrstavanje koji se primenjuju na vetrovke sa kapuljačom tipa anorak (uključujući skijaške jakne), vetrovke sa ili bez postave ili uloška i slične proizvode iz CN oznaka 6101, 6102, 6201 i 6202",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "8. Propisi Evropske unije",
+    "8.13 Propisi objavljeni u 2014. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "32/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-03-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "32/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a659fa71-e34f-427f-ba22-f03e5f177e42",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a659fa71-e34f-427f-ba22-f03e5f177e42?lawActId=417241",
+    "pis_guid": "a659fa71-e34f-427f-ba22-f03e5f177e42",
+    "pis_id": 417241,
+    "verzija_guid": "287C76A8-4257-48F2-9510-CF88B23C3968",
+    "eli": "/eli/rep/sgrs/ministarstva/uredba/2014/32/10",
+    "glasnici_u_pis": [
+      "32/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "072ab3819da91ed8fe6a311a06ca9d4d70ce9326e9602c7de6031b9d6a46b2cd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

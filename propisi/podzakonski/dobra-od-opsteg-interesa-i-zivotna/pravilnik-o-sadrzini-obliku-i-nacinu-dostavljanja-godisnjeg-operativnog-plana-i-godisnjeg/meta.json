@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-sadrzini-obliku-i-nacinu-dostavljanja-godisnjeg-operativnog-plana-i-godisnjeg",
+  "naziv": "Pravilnik o sadržini, obliku i načinu dostavljanja godišnjeg operativnog plana i godišnjeg izveštaja o poslovanju",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rudarstva i energetike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-rudarstvu-i-geoloskim-istrazivanjima",
+      "clanovi": [
+        "95"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "4. Rude i geološka istraživanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ed2ce6ca-aba3-41e0-8783-6ccbad16c38d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ed2ce6ca-aba3-41e0-8783-6ccbad16c38d?lawActId=427769",
+    "pis_guid": "ed2ce6ca-aba3-41e0-8783-6ccbad16c38d",
+    "pis_id": 427769,
+    "verzija_guid": "2A2CB2DE-5CFC-49B0-BB2C-D048376AF107",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/7/2",
+    "glasnici_u_pis": [
+      "7/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "90b1d77965caa40dd0de001df11b48d14db786e9d728584c6f85ddb1b431d7fc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

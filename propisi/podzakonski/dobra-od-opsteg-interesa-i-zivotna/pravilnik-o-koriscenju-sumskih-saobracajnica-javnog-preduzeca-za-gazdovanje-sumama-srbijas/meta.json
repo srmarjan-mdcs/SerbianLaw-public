@@ -1,0 +1,88 @@
+{
+  "id": "pravilnik-o-koriscenju-sumskih-saobracajnica-javnog-preduzeca-za-gazdovanje-sumama-srbijas",
+  "naziv": "Pravilnik o korišćenju šumskih saobraćajnica Javnog preduzeća za gazdovanje šumama „Srbijašume”",
+  "vrsta": "pravilnik",
+  "donosilac": "Nadzorni odbor Javnog preduzeća za gazdovanje šumama „Srbijašume”",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-preduzecima",
+      "clanovi": [
+        "22"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-sumama",
+      "clanovi": [
+        "63",
+        "64",
+        "65",
+        "66"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "5. Šume i šumsko zemljište"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-11-26"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c40844a3-8ab6-45de-b8e9-f95344751e2a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c40844a3-8ab6-45de-b8e9-f95344751e2a?lawActId=427506",
+    "pis_guid": "c40844a3-8ab6-45de-b8e9-f95344751e2a",
+    "pis_id": 427506,
+    "verzija_guid": "495FE11A-3F02-4775-B090-C9F3C47AF913",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2016/93/1",
+    "glasnici_u_pis": [
+      "93/2016",
+      "95/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8697d63fa346c4f5e73d4c2af2e19b84ab8b6ef96221490c4b2ee73f4c734fb5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 27"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

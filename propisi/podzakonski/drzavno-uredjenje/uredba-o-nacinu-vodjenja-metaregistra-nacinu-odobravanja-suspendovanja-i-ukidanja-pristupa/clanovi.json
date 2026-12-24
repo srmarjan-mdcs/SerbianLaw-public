@@ -1,0 +1,822 @@
+{
+ "akt": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa",
+ "verzija": "104/2018",
+ "uvod": [
+  "Na osnovu člana 9. stav 5, člana 13. stav 3, člana 17. stav 8. i člana 41. stav 8. Zakona o elektronskoj upravi („Službeni glasnik RSˮ, broj 27/18) i člana 42. stav 1. Zakona o Vladi („Službeni glasnik RSˮ, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 7/14 – US, 44/14 i 30/18 – dr. zakon),",
+  "Vlada donosi",
+  "UREDBU",
+  "o načinu vođenja Metaregistra, načinu odobravanja, suspendovanja i ukidanja pristupa servisnoj magistrali organa i načinu rada na Portalu eUprava",
+  "\"Službeni glasnik RS\", broj 104 od 28. decembra 2018."
+ ],
+ "sluzbeni_glasnik": [
+  "104/2018"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovom uredbom bliže se uređuje način na koji državni organi i organizacije, organi i organizacije pokrajinske autonomije, organi i organizacije jedinica lokalne samouprave, ustanove, javna preduzeća, posebni organi preko kojih se ostvaruje regulatorna funkcija i pravna i fizička lica kojima su poverena javna ovlašćenja (u daljem tekstu: organ) vrše upis registara i evidencija u elektronskom obliku (u daljem tekstu: registar) u Metaregistar, određuju strukturu i izvore podataka, kao i promene, kako bi se obezbedila interoperabilnost prilikom pribavljanja, obrađivanja i ustupanja, odnosno dostavljanja podataka.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-1/st-1"
+    },
+    {
+     "tekst": "Ovom uredbom bliže se uređuje i način odobravanja, suspendovanja i ukidanja pristupa podacima iz registara koji su, preko Servisne magistrale organa, povezani na Jedinstvenu informaciono-komunikacionu mrežu elektronske uprave i koji se nalaze se u Državnom centru za upravljanje i čuvanje podataka.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-1/st-2"
+    },
+    {
+     "tekst": "Ovom uredbom bliže se uređuje i način na koji organi obavljaju usluge elektronske uprave (u daljem tekstu: usluga) putem Portala eUprava kao jedinstvene pristupne tačke elektronske uprave organa kojim upravlja služba Vlade nadležna za projektovanje, usklađivanje, razvoj i funkcionisanje sistema elektronske uprave (u daljem tekstu: nadležni organ), uslovi korišćenja, registracija i rad korisnika usluge na Portalu eUprava, praćenje statusa u vezi sa ostvarivanjem prava i obaveza i druga pitanja od značaja za elektronsku komunikaciju sa organom putem Portala eUprava, kao i tehnički uslovi elektronske dostave i sadržaj potvrda.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-1/st-3"
+    }
+   ],
+   "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Uspostavljanje i vođenje Metaregistra i obaveza unosa podataka",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Metaregistar uspostavlja i vodi nadležni organ.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-2/st-1"
+    },
+    {
+     "tekst": "Nakon uspostavljanja registra iz njegove nadležnosti, organ je dužan da upiše registar u Metaregistar i da imenuje administratora organa koji će izvršiti upis.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-2/st-2"
+    },
+    {
+     "tekst": "Nadležni organ dužan je da autorizuje pristup Metaregistru administratoru organa iz stava 2. ovog člana radi upisa registra.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-2/st-3"
+    }
+   ],
+   "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Unos podataka u Metaregistar",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prilikom upisa registra iz člana 2. ove uredbe organ je dužan da poštuje utvrđene klasifikacije i koristi zvanične šifarnike i semantiku za svaki podatak pojedinačno.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-3/st-1"
+    },
+    {
+     "tekst": "Organ određuje koji podatak iz registra je izvorni, a koji preuzet iz drugog registra i na koji način se vrši preuzimanje podataka.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-3/st-2"
+    },
+    {
+     "tekst": "Organ unosi jedinstveni matični broj građana i lično ime administratora organa, nadležnog za pojedini registar.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-3/st-3"
+    },
+    {
+     "tekst": "Administrator organa dužan je, odmah po saznanju za promene vezane za registar i podatke u registru, kao i za promenu načina povezivanja sa drugim registrima, odgovarajuću promenu unese u Metaregistar.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-3/st-4"
+    },
+    {
+     "tekst": "Administrator organa koji koristi podatke iz drugih registara dužan je da, po dobijanju obaveštenja, izvrši neophodne promene u registru za koji je nadležan i prilagodi uslugu elektronske uprave promenama iz stava 4. ovog člana.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-3/st-5"
+    }
+   ],
+   "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Odobravanje, suspendovanje i ukidanje pristupa Servisnoj magistrali organa",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radi korišćenja Servisne magistrale organa, organ podnosi zahtev za dobijanje saglasnosti za pristup nadležnom organu.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-4/st-1"
+    },
+    {
+     "tekst": "Zahtev iz stava 1. ovog člana obavezno sadrži način na koji će organ koristiti Servisnu magistralu organa.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-4/st-2"
+    },
+    {
+     "tekst": "Podnošenjem zahteva organ se saglašava sa Uslovima korišćenja Servisne magistrale organa, koje propisuje ministarstvo nadležno za razvoj elektronske uprave.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-4/st-3"
+    },
+    {
+     "tekst": "Nadležni organ dužan je da u roku od osam dana od dana prijema zahteva odgovori na zahtev i, nakon davanja saglasnosti, omogući pristup podacima preko veb servisa upisanih u Katalog veb servisa, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-4/st-4"
+    },
+    {
+     "tekst": "U slučaju nepoštovanja Uslova korišćenja Servisne magistrale organa iz stava 3. ovog člana od strane organa, nadležni organ ga upozorava i ukazuje na mere koje je potrebno da preduzme bez odlaganja.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-4/st-5"
+    },
+    {
+     "tekst": "Ako organ ne primeni mere iz stava 5. ovog člana, nadležni organ suspenduje mu pristup Servisnoj magistrali organa.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-4/st-6"
+    },
+    {
+     "tekst": "U slučaju kontinuiranog nepoštovanja Uslova korišćenja nadleži organ obaveštava organ ili telo nadležno za izbor, imenovanje ili postavljenje rukovodioca organa.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-4/st-7"
+    }
+   ],
+   "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Portal eUprava",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Portal eUprava čini skup usluga koje predstavljaju tehničko-tehnološke procese koji obezbeđuju prijem, prenos i obradu elektronskih podnesaka i drugih podataka i dokumenata značajnih za odlučivanje, odnosno elektronsku pisarnicu, informacije o statusu predmeta i predviđenim rokovima za odlučivanje, kao i dostavljanje obaveštenja i odluka organa u Jedinstveni elektronski sandučić, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-5/st-1"
+    },
+    {
+     "tekst": "Portal eUprava sadrži i Katalog postupaka i Katalog veb servisa koji se koriste za kreiranje usluga iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-5/st-2"
+    },
+    {
+     "tekst": "Portal eUprava čini i softversko rešenje za elektronsko plaćanje preko Portala eUprava (u daljem tekstu: ePlaćanje+) koje obuhvata i informacije o plaćanju taksi i naknada.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-5/st-3"
+    },
+    {
+     "tekst": "Preko Portala eUprava vrši se i registracija korisnika usluga i upravljanje njihovim identitetima kroz federaciju identiteta, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-5/st-4"
+    },
+    {
+     "tekst": "Portal eUprava sadrži i informacije o načinu njegovog korišćenja i evidenciju o pristupu sistemu i korišćenju servisa, u skladu sa zakonom kojim se uređuje elektronska uprava.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-5/st-5"
+    }
+   ],
+   "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Dodela korisničkih prava organu na Portalu eUprava",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radi uspostavljanja usluga na Portalu eUprava, organ podnosi nadležnom organu zahtev za dobijanje saglasnosti za aktiviranje i/ili deaktiviranje korisničkih prava na Portalu eUprava.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-6/st-1"
+    },
+    {
+     "tekst": "Nadležni organ dužan je da odluči o zahtevu u roku od osam dana od dana prijema zahteva.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-6/st-2"
+    },
+    {
+     "tekst": "Nakon dobijene saglasnosti, organ dostavlja glavnom administratoru Portala eUprava (u daljem tekstu: glavni administrator) popunjen elektronski podnesak Saglasnosti za aktiviranje odnosno deaktiviranje korisničkih prava na Portalu eUprava sa ličnim imenom i ulogom ovlašćenih službenih lica – elektronskim putem.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-6/st-3"
+    },
+    {
+     "tekst": "Elektronski podnesak iz stava 3. ovog člana obavezno sadrži adresu elektronske pošte svakog ovlašćenog službenog lica i potpisan je naprednim elektronskim potpisom ili kvalifikovanim elektronskim potpisom odnosno overen naprednim elektronskim pečatom organa ili kvalifikovanim elektronskim pečatom organa.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-6/st-4"
+    },
+    {
+     "tekst": "Na Portalu eUprava administrator organa upravlja nalozima ovlašćenih službenih lica organa i dodeljuje nivoe pristupa korisničkih prava, odnosno određuje sledeće uloge ovlašćenih službenih lica:",
+     "tacke": [
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-6/st-5/t-1",
+       "tekst": "1) administrator organa – definiše postupke u Katalogu postupaka i način vođenja postupka, u skladu sa zakonom;"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-6/st-5/t-2",
+       "tekst": "2) administrator organa – upisuje registar u Metaregistar;"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-6/st-5/t-3",
+       "tekst": "3) administrator organa – razvija i postavlja usluge organa;"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-6/st-5/t-4",
+       "tekst": "4) administrator organa – obrađuje zahteve korisnika usluga i vodi postupak."
+      }
+     ],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-6/st-5"
+    },
+    {
+     "tekst": "Ovlašćena službena lica iz stava 5. ovog člana obavljaju poslove u okviru svojih uloga na Portalu eUprava koristeći elektronsku identifikaciju visokog nivoa pouzdanosti.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-6/st-6"
+    },
+    {
+     "tekst": "Elektronski podnesak iz stava 3. nalazi se na Portalu eUprave.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-6/st-7"
+    }
+   ],
+   "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Katalog veb servisa",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organ u Metaregistru objavljuje IP adresu na kojoj je dostupan registar.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-7/st-1"
+    },
+    {
+     "tekst": "Organ upisuje opis strukture podataka registra u Katalog veb servisa i objavljuje ga na Portalu eUprava.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-7/st-2"
+    },
+    {
+     "tekst": "Organ, prilikom određivanja postupka, odnosno usluge elektronske uprave, podatke objavljene u Katalogu veb servisa i opredeljuje i uslugu, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-7/st-3"
+    },
+    {
+     "tekst": "Prilikom uspostavljanja usluge elektronske uprave na Portalu eUprava ili drugom portalu, organ uređuje postupak u skladu sa tehničkim mogućnostima elektronske uprave, a u cilju optimizacije procesa i omogućavanja efikasnog vođenja postupka.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-7/st-4"
+    },
+    {
+     "tekst": "Pravni osnov za korišćenje podataka, opis i način vođenja postupaka iz stava 4. ovog člana, rokove i druga pitanja od značaja za postupak, organ objavljuje u Katalogu postupaka na Portalu eUprava.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-7/st-5"
+    }
+   ],
+   "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Katalog postupaka",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nadležni organ dužan je da uspostavi i vodi javni Katalog postupaka na osnovu registra u kojem su opisani postupci, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-8/st-1"
+    },
+    {
+     "tekst": "Organ postupke iz svoje nadležnosti prilagođava vođenju postupka u elektronskom obliku i objavljuje ih u Katalogu postupaka.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-8/st-2"
+    },
+    {
+     "tekst": "Organ imenuje administratora postupka koji objavljuje postupak u Katalogu postupka, a kojim se određuju:",
+     "tacke": [
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-8/st-3/t-1",
+       "tekst": "1) naziv, šifra postupka i osnov za pokretanje postupka (po zahtevu stranke ili po službenoj dužnosti);"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-8/st-3/t-2",
+       "tekst": "2) nivo odlučivanja (stepen);"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-8/st-3/t-3",
+       "tekst": "3) način rešavanja postupka (neposredno odlučivanje ili ispitni postupak);"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-8/st-3/t-4",
+       "tekst": "4) organ nadležan za postupanje;"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-8/st-3/t-5",
+       "tekst": "5) pravni osnov za vođenje i odlučivanje u postupku (nadležnost za postupanje);"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-8/st-3/t-6",
+       "tekst": "6) podaci potrebni za odlučivanje, odnosno veb servisi iz Kataloga veb servisa, kao i Politika korišćenja podataka;"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-8/st-3/t-7",
+       "tekst": "7) način vođenja postupka;"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-8/st-3/t-8",
+       "tekst": "8) rok za postupanje;"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-8/st-3/t-9",
+       "tekst": "9) taksa/naknada i broj računa na koji se vrši plaćanje;"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-8/st-3/t-10",
+       "tekst": "10) način izjavljivanja žalbe ili drugog pravnog sredstva;"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-8/st-3/t-11",
+       "tekst": "11) rok za čuvanje."
+      }
+     ],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-8/st-3"
+    },
+    {
+     "tekst": "Organ imenuje najmanje jednog administratora organa koji definiše postupak za svaki postupak iz svoje nadležnosti.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-8/st-4"
+    },
+    {
+     "tekst": "Organ bez odlaganja objavljuje sve promene u vezi postupaka iz svoje nadležnosti u Katalog postupaka.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-8/st-5"
+    }
+   ],
+   "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Usluga na Portalu eUprava",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organ vrši uslugu iz svog delokruga i preko Portala eUprava.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-9/st-1"
+    },
+    {
+     "tekst": "Ako uslugu pruža više organa iz svog delokruga, takvu uslugu organi uspostavljaju u saradnji.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-9/st-2"
+    },
+    {
+     "tekst": "Usluge se uspostavljaju na Portalu eUprava preko softverskog rešenja za generisanje usluga (u daljem tekstu: sistem za generisanje usluga).",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-9/st-3"
+    },
+    {
+     "tekst": "Organ imenuje najmanje jednog administratora organa koji razvija i postavlja usluge organa iz člana 6. stav 5. tačka 3) ove uredbe.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-9/st-4"
+    },
+    {
+     "tekst": "Administrator organa koji razvija i postavlja usluge organa, razvija usluge koristeći sistem za generisanje usluga određujući tok postupka i podatke neophodne za odlučivanje, na osnovu jednog ili više postupaka iz Kataloga postupaka.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-9/st-5"
+    },
+    {
+     "tekst": "Administrator organa koji razvija i postavlja usluge organa, prilikom razvijanja usluge, vodi računa o delotvornosti i ekonomičnosti pružanja, odnosno korišćenja usluge.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-9/st-6"
+    },
+    {
+     "tekst": "Prilikom razvijanja elektronske usluge, organ pruža informacije o usluzi, a naročito one koje se odnose na:",
+     "tacke": [
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-9/st-7/t-1",
+       "tekst": "1) naziv organa;"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-9/st-7/t-2",
+       "tekst": "2) naziv i opis usluge;"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-9/st-7/t-3",
+       "tekst": "3) datum objavljivanja i poslednjeg ažuriranja usluge;"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-9/st-7/t-4",
+       "tekst": "4) kome je usluga namenjena (fizičkim i pravnim licima ili drugim organima);"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-9/st-7/t-5",
+       "tekst": "5) mogući načini dobijanja informacija o toku izvršavanja usluge."
+      }
+     ],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-9/st-7"
+    },
+    {
+     "tekst": "Administrator organa koji razvija i postavlja usluge organa, nakon razvijanja i postavljanja usluge, o tome obaveštava glavnog administratora putem sistema za generisanje usluge, radi dobijanja saglasnosti za objavljivanje usluge na Portalu eUprava.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-9/st-8"
+    },
+    {
+     "tekst": "Glavni administrator, nakon provere načina iz stava 5. ovog člana kao i pruženih informacija iz stava 7. ovog člana, objavljuje uslugu na Portalu eUprava.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-9/st-9"
+    },
+    {
+     "tekst": "Administrator organa prilikom objavljivanja usluge odobrava pristup ovlašćenim službenim licima.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-9/st-10"
+    },
+    {
+     "tekst": "Nadležni organ prati ažurnost korišćenja objavljenih usluga i upozorava administratora organa u slučaju nepravilnog rada.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-9/st-11"
+    },
+    {
+     "tekst": "Ako organ nakon upozorenja nastavi da neažurno pruža usluge, nadležni organ o tome odmah obaveštava organ ili telo nadležno za izbor, imenovanje ili postavljenje rukovodioca organa.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-9/st-12"
+    }
+   ],
+   "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Upravljanje elektronskim podnescima na Portalu eUprava",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako korisnik usluge elektronske uprave pokreće uslugu podnošenjem elektronskog podneska na Portalu eUprava on to čini putem elektronske pisarnice.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-10/st-1"
+    },
+    {
+     "tekst": "Elektronska pisarnica automatski dodeljuje delovodni broj i podatak o propisanom roku čuvanja i pridružuje kvalifikovani elektronski vremenski žig kojim se garantuje vreme podnošenja elektronskog podneska iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-10/st-2"
+    },
+    {
+     "tekst": "Administrator organa koji obrađuje zahteve korisnika usluga i vodi postupak iz člana 6. stav 5. tačka 4) ove uredba preuzima elektronski podnesak i obaveštava korisnika usluge elektronske uprave iz stava 1. ovog člana o statusu predmeta u postupku.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-10/st-3"
+    },
+    {
+     "tekst": "Portal eUprave pruža informacije u vezi roka za rešavanje predmeta korisniku usluge elektronske uprave iz stava 1. ovog člana prilikom svakog pristupa i upozorava ga o isteku propisanog roka za rešavanje.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-10/st-4"
+    },
+    {
+     "tekst": "Portal eUprave pruža informacije u vezi roka za rešavanje predmeta obrađivaču usluge iz stava 3. ovog člana i upozorava ga o isteku propisanog roka za rešavanje.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-10/st-5"
+    },
+    {
+     "tekst": "Portal eUprava obezbeđuje povezivanje sa softverskim rešenjem za upravljanje i čuvanje elektronskih dokumenata, kao i jedinstvenim centralizovanim softverskim rešenjem arhiva za arhiviranje elektronskih dokumenata, u skladu sa zakonima kojim se uređuje usluga od poverenja dugotrajnog čuvanja i arhivska građa i delatnost.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-10/st-6"
+    }
+   ],
+   "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Elektronsko plaćanje na Portalu eUprava",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Portal eUprava omogućava sledeće načine plaćanja elektronske transakcije, po izboru korisnika preko sistema za elektronsko plaćanje administrativnih taksi:",
+     "tacke": [
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-11/st-1/t-1",
+       "tekst": "1) preko opšte uplatnice;"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-11/st-1/t-2",
+       "tekst": "2) platnom karticom;"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-11/st-1/t-3",
+       "tekst": "3) na drugi način, u skladu sa propisima kojima se uređuje platni promet."
+      }
+     ],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-11/st-1"
+    },
+    {
+     "tekst": "Organ omogućava plaćanje taksi i naknada iz člana 8. stav 3. tačka 9) ove uredbe.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-11/st-2"
+    },
+    {
+     "tekst": "Organ može povezati drugo softversko rešenje sa sistemom ePlaćanje+, za sve usluge na Portalu eUprava.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-11/st-3"
+    },
+    {
+     "tekst": "Organ se obraća nadležnom organu radi dobijanja saglasnosti za pristup okruženju i integraciju sa sistemom ePlaćanje+.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-11/st-4"
+    },
+    {
+     "tekst": "Nakon dobijene saglasnosti od nadležnog organa, organ se registruje i dobija kreiran nalog za pristupanje sistemu ePlaćanje+.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-11/st-5"
+    },
+    {
+     "tekst": "Nakon kreiranja naloga organ dobija korisničko ime i lozinku kojom kreira autorizacioni potpis za pristup sistemu ePlaćanje+.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-11/st-6"
+    },
+    {
+     "tekst": "Organ kreira nalog usluge elektronskog plaćanja, kao i izbor kanala plaćanja koji će ponuditi korisnicima prilikom izvršavanja usluge plaćanja.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-11/st-7"
+    },
+    {
+     "tekst": "Organ oslobađa od plaćanja takse, odnosno naknade korisnika usluge, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-11/st-8"
+    },
+    {
+     "tekst": "Plaćanje iz stava 1, tač. 2. i 3. ovog člana, vrši se u skladu sa sporazumom zaključenim između nadležnog organa i poslovnih banaka, kojim se utvrđuju međusobna prava i obaveze, kao i prava i obaveze između korisnika usluga i organa.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-11/st-9"
+    }
+   ],
+   "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Elektronska dostava na Portalu eUprava",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organ dostavlja uverenje, odluku, rešenje, zaključak, drugi elektronski dokument i/ili podatak iz okvira svoje nadležnosti korisniku usluge elektronske uprave elektronskim putem.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-12/st-1"
+    },
+    {
+     "tekst": "Elektronsko dostavljanje vrši se u Jedinstveni elektronski sandučić korisnika usluga elektronske uprave.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-12/st-2"
+    }
+   ],
+   "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Sadržaj potvrde o elektronskoj dostavi",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Potvrda o elektronskoj dostavi uverenja, rešenja, zaključka, drugih elektronskih dokumenata i/ili podataka iz okvira nadležnosti organa sadrži sledeće podatke:",
+     "tacke": [
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-13/st-1/t-1",
+       "tekst": "1) delovodni broj;"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-13/st-1/t-2",
+       "tekst": "2) lično ime odnosno poslovno ime i ime ovlašćenog lica korisnika usluge elektronske uprave;"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-13/st-1/t-3",
+       "tekst": "3) identifikaciona oznaka Jedinstvenog elektronskog sandučića korisnika usluge elektronske uprave;"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-13/st-1/t-4",
+       "tekst": "4) naziv organa;"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-13/st-1/t-5",
+       "tekst": "5) sedište organa;"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-13/st-1/t-6",
+       "tekst": "6) vrsta pošiljke i broj priloga;"
+      },
+      {
+       "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-13/st-1/t-7",
+       "tekst": "7) status dostave."
+      }
+     ],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-13/st-1"
+    },
+    {
+     "tekst": "Prilikom elektronske dostave u Jedinstveni elektronski sandučić korisnika usluge elektronske uprave, potvrdi iz stava 1. ovog člana pridružuje se kvalifikovani elektronski vremenski žig kojim se potvrđuje vreme dostave, odnosno ponovljene dostave.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-13/st-2"
+    },
+    {
+     "tekst": "Portal eUprava obaveštava korisnika usluge elektronske uprave o prijemu elektronskog dokumenta u Jedinstveni elektronski sandučić i automatski izrađuje elektronsku povratnicu.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-13/st-3"
+    },
+    {
+     "tekst": "Prilikom otvaranja elektronske povratnice od strane Korisnika elektronske uprave Portal eUprava pridružuje elektronskoj povratnici kvalifikovani elektronski vremenski žig kojim se potvrđuje vreme izvršene dostave.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-13/st-4"
+    }
+   ],
+   "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Uslovi korišćenja Portala eUprava",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organ je odgovoran za uneti sadržaj iz člana 13. ove uredbe i objavljenu uslugu na Portalu eUprava.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-14/st-1"
+    },
+    {
+     "tekst": "Za obavljanje poslova elektronske uprave na Portalu eUprava, organ obezbeđuje ovlašćenim službenim licima odgovarajuće sredstvo za kreiranje kvalifikovanog elektronskog potpisa.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-14/st-2"
+    },
+    {
+     "tekst": "Organ obaveštava glavnog administratora o svakoj promeni statusa administratora organa u roku od tri radna od dana promene.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-14/st-3"
+    },
+    {
+     "tekst": "Organ postavlja linkove ka uslugama koje su objavljene na Portalu eUprava, nakon postavljanja usluga na Portalu eUprava i na svojoj veb prezentaciji u sekciji – Usluge.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-14/st-4"
+    },
+    {
+     "tekst": "Organ kontroliše ažurnost svojih usluga vrši sve potrebne izmene o čemu izveštava nadležni organ.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-14/st-5"
+    },
+    {
+     "tekst": "Organ obaveštava nadležni organ i glavnog administratora o svakom problemu u radu sa Portalom eUprava, bez odlaganja.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-14/st-6"
+    },
+    {
+     "tekst": "Organ je dužan da Portal eUprava koristi u skladu sa propisima i standardima informacione bezbednosti i propisima kojima se uređuje zaštita podataka o ličnosti.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-14/st-7"
+    }
+   ],
+   "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Upravljanje radom Portalom eUprava",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nadležni organ upravlja radom Portala eUprava i omogućava kreiranje, obradu i ažuriranje sadržaja iz člana 5. ove uredbe.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-15/st-1"
+    }
+   ],
+   "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Autentikacija i autorizacija korisnika",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nadležni organ na Portalu eUprava objavljuje listu organa pred kojim je moguće podneti zahtev za korišćenje usluga.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-16/st-1"
+    },
+    {
+     "tekst": "Fizičko ili pravno lice koje želi da koristi usluge na Portalu eUprava podnosi zahtev pred organom koji se nalazi na listi organa iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-16/st-2"
+    },
+    {
+     "tekst": "Fizičko ili pravno lice iz stava 2. ovog člana može ovlastiti drugo lice da u njegovo ime podnese zahtev.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-16/st-3"
+    },
+    {
+     "tekst": "Organ je dužan da proveri identitet lica u skladu sa zakonom i pripremi obrazac zahteva, koji lice svojeručno potpisuje.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-16/st-4"
+    },
+    {
+     "tekst": "Izuzetno od stava 4. ovog člana, nadležni organ može omogućiti registraciju fizičkom i pravnom licu na Portalu eUprava koji se identifikovao javnom ispravom koja služi kao sredstvo identifikacije na daljinu u skladu sa propisima kojima se uređuje elektronska identifikacija.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-16/st-5"
+    },
+    {
+     "tekst": "Zahtev iz stava 3. ovog člana sadrži podatke o ličnosti u skladu sa zakonom kojim se uređuje elektronska uprava.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-16/st-6"
+    },
+    {
+     "tekst": "Obrazac zahteva iz stava 4. ovog člana sadrži pristanak za obradu podataka o ličnosti, u skladu sa zakonom kojim se uređuje zaštita podataka o ličnosti.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-16/st-7"
+    },
+    {
+     "tekst": "Organ bez odlaganja prosleđuje zahtev za registraciju nadležnom organu preko usluge registracije korisnika.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-16/st-8"
+    },
+    {
+     "tekst": "Nadležni organ po prijemu zahteva otvara korisnički nalog i šalje obaveštenje podnosiocu zahteva za potvrdu registracije, odnosno otvaranje naloga.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-16/st-9"
+    },
+    {
+     "tekst": "Lice koje je podnelo zahtev potvrđuje registraciju prihvatajući Uslove korišćenja usluga na Portalu eUprava.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-16/st-10"
+    },
+    {
+     "tekst": "Nadležni organ dodeljuje prava pristupa, odnosno autorizuje pristup Portalu eUprava, u skladu zakonom.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-16/st-11"
+    }
+   ],
+   "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Kontinuitet korisničkog naloga",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Korisniku usluge elektronske uprave kojem je do dana stupanja na snagu ove uredbe otvoren korisnički nalog ne podnosi novi zahtev za registraciju na Portalu eUprava.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-17/st-1"
+    }
+   ],
+   "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ova uredba stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbijeˮ.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-18/st-1"
+    }
+   ],
+   "id": "uredba-o-nacinu-vodjenja-metaregistra-nacinu-odobravanja-suspendovanja-i-ukidanja-pristupa/cl-18"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "18",
+   "tekst": [
+    "05 broj 110-11813/2018",
+    "U Beogradu, 27. decembra 2018. godine",
+    "Vlada",
+    "Predsednik,",
+    "Ana Brnabić, s.r."
+   ]
+  }
+ ]
+}

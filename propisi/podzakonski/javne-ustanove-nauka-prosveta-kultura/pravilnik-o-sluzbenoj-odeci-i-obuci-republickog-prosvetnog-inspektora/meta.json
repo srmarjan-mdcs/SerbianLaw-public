@@ -1,0 +1,71 @@
+{
+  "id": "pravilnik-o-sluzbenoj-odeci-i-obuci-republickog-prosvetnog-inspektora",
+  "naziv": "Pravilnik o službenoj odeći i obući republičkog prosvetnog inspektora",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar prosvete, nauke i tehnološkog razvoja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-prosvetnoj-inspekciji",
+      "clanovi": [
+        "20b"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "1. Osnovi obrazovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-04-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4db05fc9-aec6-498f-8d4d-4f74c9db4e68",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4db05fc9-aec6-498f-8d4d-4f74c9db4e68?lawActId=433835",
+    "pis_guid": "4db05fc9-aec6-498f-8d4d-4f74c9db4e68",
+    "pis_id": 433835,
+    "verzija_guid": "AE450FCA-32F2-4059-97C0-88730AEBA028",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2022/44/2",
+    "glasnici_u_pis": [
+      "44/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "024271a55dac8ea7fc8266ce8c9922a43cd5b8b42c4e4c58031a0b77caff1400",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

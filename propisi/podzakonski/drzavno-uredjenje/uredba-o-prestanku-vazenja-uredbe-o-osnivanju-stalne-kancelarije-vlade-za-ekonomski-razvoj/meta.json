@@ -1,0 +1,60 @@
+{
+  "id": "uredba-o-prestanku-vazenja-uredbe-o-osnivanju-stalne-kancelarije-vlade-za-ekonomski-razvoj",
+  "naziv": "Uredba o prestanku važenja Uredbe o osnivanju Stalne kancelarije Vlade za ekonomski razvoj u Boru",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "31"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "34/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-05-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "34/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/af3c04b7-68e5-4948-ac4a-7575c6f1ff8c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/af3c04b7-68e5-4948-ac4a-7575c6f1ff8c?lawActId=420311",
+    "pis_guid": "af3c04b7-68e5-4948-ac4a-7575c6f1ff8c",
+    "pis_id": 420311,
+    "verzija_guid": "4603905B-7BF0-41A1-B340-529C41AAC989",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2011/34/3",
+    "glasnici_u_pis": [
+      "34/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1938a9227a943fe8659c69e8274bf46bb9130d5984d706b2ed733205a18311ea",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

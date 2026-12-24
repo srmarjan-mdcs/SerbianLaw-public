@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-odeci-obuci-rublju-i-posteljini-osudjenih-lica",
+  "naziv": "Pravilnik o odeći, obući, rublju i posteljini osuđenih lica",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar pravde",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-izvrsenju-krivicnih-sankcija",
+      "clanovi": [
+        "84"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "9. Izvršenje krivičnih sankcija i alternativnih sankcija i mera"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "137/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-12-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "137/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e49747b4-31b4-4268-8570-69d93b4f5cc0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e49747b4-31b4-4268-8570-69d93b4f5cc0?lawActId=397125",
+    "pis_guid": "e49747b4-31b4-4268-8570-69d93b4f5cc0",
+    "pis_id": 397125,
+    "verzija_guid": "AB15D0F7-D99B-4318-81AA-276DDE6B4FA3",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2014/137/6",
+    "glasnici_u_pis": [
+      "137/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "69ac76db6d721683883cf293fabc79812b350af5d575ce60ae6627a996ac315e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

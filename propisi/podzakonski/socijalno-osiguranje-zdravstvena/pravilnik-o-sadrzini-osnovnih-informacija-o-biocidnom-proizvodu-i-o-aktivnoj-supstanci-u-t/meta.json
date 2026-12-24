@@ -1,0 +1,71 @@
+{
+  "id": "pravilnik-o-sadrzini-osnovnih-informacija-o-biocidnom-proizvodu-i-o-aktivnoj-supstanci-u-t",
+  "naziv": "Pravilnik o sadržini osnovnih informacija o biocidnom proizvodu i o aktivnoj supstanci u tom biocidnom proizvodu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zaštite životne sredine",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-biocidnim-proizvodima",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "119/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-10-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "119/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/112282d3-beb9-4120-869c-c68c5226d50b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/112282d3-beb9-4120-869c-c68c5226d50b?lawActId=434544",
+    "pis_guid": "112282d3-beb9-4120-869c-c68c5226d50b",
+    "pis_id": 434544,
+    "verzija_guid": "33D1C46B-A1A3-4CBF-8815-EBC73837B42E",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2022/119/2",
+    "glasnici_u_pis": [
+      "119/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a683907157eb97d117a63f6b90a0c86c8ffc460f10cb33f00b3806c07f75ccce",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

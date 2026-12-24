@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-sadrzini-konacnog-izvestaja-o-istragama-nesreca-i-nezgoda-u-zeleznickom-saobra",
+  "naziv": "Pravilnik o sadržini konačnog izveštaja o istragama nesreća i nezgoda u železničkom saobraćaju",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-istrazivanju-nesreca-u-vazdusnom-zeleznickom-i-vodnom-saobracaju",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "5. Istraživanje nesreća u saobraćaju, Transportna zajednica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6af959dc-69f3-44a6-a874-354f5e838fa9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6af959dc-69f3-44a6-a874-354f5e838fa9?lawActId=439928",
+    "pis_guid": "6af959dc-69f3-44a6-a874-354f5e838fa9",
+    "pis_id": 439928,
+    "verzija_guid": "10ce5a8c-7888-4d92-91d9-ca1e2812a0c3",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2026/31/1",
+    "glasnici_u_pis": [
+      "31/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "77051c324ef6cba0140ee142494f4ec66be6ec7ad06a3ed358146ad22820aacc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

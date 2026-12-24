@@ -1,0 +1,68 @@
+{
+  "id": "uredba-komisije-ez-br-652-2007-od-8-juna-2007-godine-u-vezi-sa-svrstavanjem-odredjenih-rob",
+  "naziv": "Uredba Komisije (EZ) br. 652/2007 od 8. juna 2007. godine u vezi sa svrstavanjem određenih roba u Kombinovanoj nomenklaturi",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "8. Propisi Evropske unije",
+    "8.19 Propisi objavljeni u 2008. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "59/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2008-06-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "59/2008",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ba2046ad-6a08-40f7-be5e-716e3fba4dd4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ba2046ad-6a08-40f7-be5e-716e3fba4dd4?lawActId=417695",
+    "pis_guid": "ba2046ad-6a08-40f7-be5e-716e3fba4dd4",
+    "pis_id": 417695,
+    "verzija_guid": "36AC4B5D-008C-4C9A-8743-632F01C668F9",
+    "eli": "/eli/rep/sgrs/ministarstva/uredba/2008/59/9",
+    "glasnici_u_pis": [
+      "59/2008"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c5984ced64d93a5fc71310757b2e8750211ad69484eb5e4d1ce16abab73037cf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

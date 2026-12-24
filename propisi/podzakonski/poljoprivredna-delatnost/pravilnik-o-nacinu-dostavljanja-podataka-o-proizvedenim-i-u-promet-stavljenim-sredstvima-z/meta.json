@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-nacinu-dostavljanja-podataka-o-proizvedenim-i-u-promet-stavljenim-sredstvima-z",
+  "naziv": "Pravilnik o načinu dostavljanja podataka o proizvedenim i u promet stavljenim sredstvima za ishranu bilja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-sredstvima-za-ishranu-bilja-i-oplemenjivacima-zemljista",
+      "clanovi": [
+        "11"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "56/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-08-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "56/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2c8396de-6862-4d08-9422-f126a8bb01fa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2c8396de-6862-4d08-9422-f126a8bb01fa?lawActId=422243",
+    "pis_guid": "2c8396de-6862-4d08-9422-f126a8bb01fa",
+    "pis_id": 422243,
+    "verzija_guid": "0F31E0AF-9776-42E8-A9E5-2C41B6E332E0",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/56/4",
+    "glasnici_u_pis": [
+      "56/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a32a14b191bf766bc15907b106b363416ed01fbe91048311e8fd1e77af028add",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

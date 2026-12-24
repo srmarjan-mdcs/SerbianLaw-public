@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-sticanju-istrazivackih-i-naucnih-zvanja",
+  "naziv": "Pravilnik o sticanju istraživačkih i naučnih zvanja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar nauke, tehnološkog razvoja i inovacija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-nauci-i-istrazivanjima",
+      "clanovi": [
+        "30"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "4. Naučnoistraživačka delatnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "80/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-10-04"
+    },
+    {
+      "broj": "70/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-08-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "70/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a84847b1-7e6b-4f55-897b-5b6f8143b3d7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a84847b1-7e6b-4f55-897b-5b6f8143b3d7?lawActId=438923",
+    "pis_guid": "a84847b1-7e6b-4f55-897b-5b6f8143b3d7",
+    "pis_id": 438923,
+    "verzija_guid": "f9721377-c8de-43a5-a0cf-c96f612a96f9",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2024/80/3",
+    "glasnici_u_pis": [
+      "80/2024",
+      "70/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f4683b6eab11dbbc3e1836a3f8c18f9ae21fb36eb346bf9435fb01c84a86bdcb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

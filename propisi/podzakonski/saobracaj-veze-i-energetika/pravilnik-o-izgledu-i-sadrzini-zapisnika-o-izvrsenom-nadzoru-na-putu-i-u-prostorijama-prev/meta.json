@@ -1,0 +1,61 @@
+{
+  "id": "pravilnik-o-izgledu-i-sadrzini-zapisnika-o-izvrsenom-nadzoru-na-putu-i-u-prostorijama-prev",
+  "naziv": "Pravilnik o izgledu i sadržini zapisnika o izvršenom nadzoru na putu i u prostorijama prevoznika",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-radnom-vremenu-posade-vozila-u-drumskom-prevozu-i-tahografima",
+      "clanovi": [
+        "47",
+        "50"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "71/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-07-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "71/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/be629a12-2057-4e45-9e4c-00654049a552",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/be629a12-2057-4e45-9e4c-00654049a552?lawActId=440427",
+    "pis_guid": "be629a12-2057-4e45-9e4c-00654049a552",
+    "pis_id": 440427,
+    "verzija_guid": "589e0ab4-58df-4f14-8520-2f88830e6bf8",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2026/71/3",
+    "glasnici_u_pis": [
+      "71/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "27ec6a84d04dd6896a00f8b240c14435f90db5e54498399ac9f5cd2205a1e3a8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

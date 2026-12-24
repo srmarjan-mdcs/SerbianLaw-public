@@ -1,0 +1,77 @@
+{
+  "id": "pravilnik-o-postupku-za-utvrdjivanje-disciplinske-odgovornosti-sudija-i-predsednika-sudova",
+  "naziv": "Pravilnik o postupku za utvrđivanje disciplinske odgovornosti sudija i predsednika sudova",
+  "vrsta": "pravilnik",
+  "donosilac": "Visoki savet sudstva",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-visokom-savetu-sudstva",
+      "clanovi": [
+        "17"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-sudijama",
+      "clanovi": [
+        "100",
+        "101"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "1. Sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-03-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9062b383-f782-43b4-892d-37d340741d32",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9062b383-f782-43b4-892d-37d340741d32?lawActId=437040",
+    "pis_guid": "9062b383-f782-43b4-892d-37d340741d32",
+    "pis_id": 437040,
+    "verzija_guid": "a0687a3f-143d-4b02-810f-bf72aee9a65d",
+    "eli": "/eli/rep/sgrs/pravosudje/pravilnik/2024/24/1",
+    "glasnici_u_pis": [
+      "24/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "aca2e84cb720c2ee9e6bea85312a2540ae3373a2f251538a6643b1e471b75ae6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

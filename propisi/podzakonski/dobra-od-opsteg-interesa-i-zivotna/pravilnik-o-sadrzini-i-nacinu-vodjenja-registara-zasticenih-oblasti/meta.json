@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-registara-zasticenih-oblasti",
+  "naziv": "Pravilnik o sadržini i načinu vođenja registara zaštićenih oblasti",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede i zaštite životne sredine i ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vodama",
+      "clanovi": [
+        "110"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "2. Vode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-04-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "33/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b00dd784-eda9-4c1c-b440-c0715888fc41",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b00dd784-eda9-4c1c-b440-c0715888fc41?lawActId=422328",
+    "pis_guid": "b00dd784-eda9-4c1c-b440-c0715888fc41",
+    "pis_id": 422328,
+    "verzija_guid": "4CA20942-EAC7-4DC4-8235-F75265C6EB48",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2017/33/5",
+    "glasnici_u_pis": [
+      "33/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1565a576f2042881b764bc7cb65831a4147b4ec556ef1a5d32c63ebb1aac50ca",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

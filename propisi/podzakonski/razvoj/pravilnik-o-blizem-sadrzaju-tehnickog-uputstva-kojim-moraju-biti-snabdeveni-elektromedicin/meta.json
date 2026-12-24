@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-blizem-sadrzaju-tehnickog-uputstva-kojim-moraju-biti-snabdeveni-elektromedicin",
+  "naziv": "Pravilnik o bližem sadržaju tehničkog uputstva kojim moraju biti snabdeveni elektromedicinski uređaji i oprema",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-standardizaciji",
+      "clanovi": [
+        "49"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/1985",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1985-02-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/1985",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9ef93c41-5569-495a-a01f-156a73e31795",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9ef93c41-5569-495a-a01f-156a73e31795?lawActId=421439",
+    "pis_guid": "9ef93c41-5569-495a-a01f-156a73e31795",
+    "pis_id": 421439,
+    "verzija_guid": "A93F1F5B-88A6-4033-A50F-CFB194BE94A3",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1985/9/1",
+    "glasnici_u_pis": [
+      "9/1985"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ae485e83740493348fe9d2512f0e5df9e9b3d194f4be34837e282a8b915fe9ee",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

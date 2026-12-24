@@ -1,0 +1,61 @@
+{
+  "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata",
+  "naziv": "Pravilnik o katastru infrastrukturnih i podzemnih objekata",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Republičkog geodetskog zavoda",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "181"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "1. Premer i katastar"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "100/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-10-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "100/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/84f5953f-4894-40ef-a863-6a00b3eb2baf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/84f5953f-4894-40ef-a863-6a00b3eb2baf?lawActId=440732",
+    "pis_guid": "84f5953f-4894-40ef-a863-6a00b3eb2baf",
+    "pis_id": 440732,
+    "verzija_guid": "ac58188b-6303-4dc4-bd0c-9eddf4ada2c4",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2026/100/1",
+    "glasnici_u_pis": [
+      "100/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "daefeb0d7561b7b9e975097fd7e0b045e092393886122a745924faa0b911dda4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

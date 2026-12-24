@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-nacinu-prijave-drzavljana-republike-srbije-od-16-do-29-godina-za-dobijanje-nov",
+  "naziv": "Pravilnik o načinu prijave državljana Republike Srbije od 16 do 29 godina za dobijanje novčane pomoći, načinu isplate sredstava i podnošenja reklamacija",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privremenom-registru-drzavljana-republike-srbije-od-16-do-29-godina-kojima-se-upla",
+      "clanovi": [
+        "7"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "10. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "128/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-11-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "128/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/89cc6b8d-ec89-47f6-b2b3-9b13df93e24f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/89cc6b8d-ec89-47f6-b2b3-9b13df93e24f?lawActId=434667",
+    "pis_guid": "89cc6b8d-ec89-47f6-b2b3-9b13df93e24f",
+    "pis_id": 434667,
+    "verzija_guid": "BCA29F29-A91A-4D39-B071-8F4BCB52874C",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2022/128/1",
+    "glasnici_u_pis": [
+      "128/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ee0b871064c2f98a7fd5002fa7b5b25c0b5d0ef3a450bf2deb3573ac492f653c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

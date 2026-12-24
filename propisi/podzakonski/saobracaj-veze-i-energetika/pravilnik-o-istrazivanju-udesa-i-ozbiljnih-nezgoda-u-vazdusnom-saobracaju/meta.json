@@ -1,0 +1,70 @@
+{
+  "id": "pravilnik-o-istrazivanju-udesa-i-ozbiljnih-nezgoda-u-vazdusnom-saobracaju",
+  "naziv": "Pravilnik o istraživanju udesa i ozbiljnih nezgoda u vazdušnom saobraćaju",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-istrazivanju-nesreca-u-vazdusnom-zeleznickom-i-vodnom-saobracaju",
+      "clanovi": [
+        "15",
+        "19",
+        "27",
+        "28"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "5. Istraživanje nesreća u saobraćaju, Transportna zajednica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "113/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-12-30"
+    },
+    {
+      "broj": "50/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-07-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "50/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3dd08beb-a17f-4f6c-8ca7-450cd23c71ae",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3dd08beb-a17f-4f6c-8ca7-450cd23c71ae?lawActId=428755",
+    "pis_guid": "3dd08beb-a17f-4f6c-8ca7-450cd23c71ae",
+    "pis_id": 428755,
+    "verzija_guid": "8395BDB7-A155-4D2C-8614-B1A9497F3870",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2015/113/2",
+    "glasnici_u_pis": [
+      "113/2015",
+      "50/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9b14e6c5e28ac64879f62a0a3f2bd88495314c9a69fda07d8d2ca98587c18d19",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

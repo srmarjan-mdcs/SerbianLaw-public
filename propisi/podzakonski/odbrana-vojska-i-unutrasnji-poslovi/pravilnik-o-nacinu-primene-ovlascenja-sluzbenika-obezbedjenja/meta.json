@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-nacinu-primene-ovlascenja-sluzbenika-obezbedjenja",
+  "naziv": "Pravilnik o načinu primene ovlašćenja službenika obezbeđenja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar unutrašnjih poslova",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privatnom-obezbedjenju",
+      "clanovi": [
+        "57"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "14. Detektivska delatnost i privatno obezbeđenje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "59/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-08-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "59/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/878fd75d-7adc-4ee2-895e-52aa6329f823",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/878fd75d-7adc-4ee2-895e-52aa6329f823?lawActId=428939",
+    "pis_guid": "878fd75d-7adc-4ee2-895e-52aa6329f823",
+    "pis_id": 428939,
+    "verzija_guid": "0F10CA64-893E-4EF2-982E-6C4BEE2CD837",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/59/4",
+    "glasnici_u_pis": [
+      "59/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6c50372fd5f95149bb8bc94e3ecf5d95067269124cde98f8e5ae35a5ca762378",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

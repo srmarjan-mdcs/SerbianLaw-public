@@ -1,0 +1,209 @@
+{
+ "akt": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod",
+ "verzija": "54/2019",
+ "uvod": [
+  "Na osnovu člana 7. stav 1. tačka 1) Zakona o nacionalnoj infrastrukturi geoprostornih podataka („Službeni glasnik RS”, broj 27/18) i člana 42. stav 1. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 7/14 – US, 44/14 i 30/18 – dr. zakon),",
+  "Vlada donosi",
+  "UREDBU",
+  "o sprovedbenim pravilima za metapodatke nacionalne infrastrukture geoprostornih podataka",
+  "\"Službeni glasnik RS\", broj 54 od 26. jula 2019."
+ ],
+ "sluzbeni_glasnik": [
+  "54/2019"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovom uredbom bliže se uređuju kriterijumi i pravila za razmenu skupova i servisa geopodataka između subjekata nacionalne infrastrukture geoprostornih podataka (u daljem tekstu: NIGP), odnosno sprovedbena pravila za metapodatke NIGP-a u smislu Zakona o nacionalnoj infrastrukturi geoprostornih podataka („Službeni glasnik RS”, broj 27/18 – u daljem tekstu: Zakon) i način obezbeđivanja i održavanja metapodataka za skupove geopodataka, nizove skupova i servisa geopodataka koji odgovaraju temama geopodataka iz člana 10. Zakona.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-1/st-1"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovom uredbom prenosi se u nacionalno zakonodavstvo Uredba Evropske komisije 1205/2008/EZ, kojom se sprovodi Direktiva 2007/2/EZ Evropskog Parlamenta i Saveta za metapodatke.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-2/st-1"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Metapodaci koji opisuju skup geopodatka, nizove skupova i servisa geopodataka, sadrže elemente metapodataka ili skupove elemenata metapodataka iz Priloga 1. i stvaraju se i održavaju u skladu sa pravilima navedenim u Prilogu 2. i Prilogu 3.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-3/st-1"
+    },
+    {
+     "tekst": "Prilozi iz stava 1. ovog člana odštamapani su uz ovu uredbu i čine njen sastavni deo.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-3/st-2"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U smislu ove uredbe, uz izraze definisane u članu 3. Zakona, u primeni su i izrazi koji imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-4/st-1/t-1",
+       "tekst": "1) „niz znakova” je polje vrednosti elemenata metapodataka izraženih kao skup znakova koji se smatraju jedinicom;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-4/st-1/t-2",
+       "tekst": "2) „slobodan tekst” je polje vrednosti elemenata metapodataka izraženo na jednom ili više prirodnih jezika;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-4/st-1/t-3",
+       "tekst": "3) „poreklo” je istorijat skupa geopodataka i njegov životni ciklus od prikupljanja i dobijanja preko sastavljanja i izdvajanja u njegov sadašnji oblik u skladu sa standardom EN ISO 19101;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-4/st-1/t-4",
+       "tekst": "4) „element metapodataka” je posebna jedinica metapodataka u skladu sa standardom EN ISO 19115;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-4/st-1/t-5",
+       "tekst": "5) „polje za naziv” je zbirka naziva koje prepoznaje jedinstveni identifikator izvora (unique resource identifier – URI), koji se koriste u dokumentima formata XML (extensible markup language) kao naziv elementa i naziv atributa;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-4/st-1/t-6",
+       "tekst": "6) „kvalitet” je skup karakteristika proizvoda koje se odnose na sposobnost ispunjenja potreba, u skladu sa standardom EN ISO 19101;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-4/st-1/t-7",
+       "tekst": "7) „izvor” je izvor informacija (resurs) koji ima direktnu ili indirektnu vezu sa određenim mestom ili geografskim područjem;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-4/st-1/t-8",
+       "tekst": "8) „nizovi skupova geopodataka” označava zbirku skupova geopodataka koji imaju istu specifikaciju proizvoda."
+      }
+     ],
+     "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-4/st-1"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Validnost skupova geopodataka odnosi se na:",
+     "tacke": [
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-5/st-1/t-1",
+       "tekst": "1) prostorni i vremenski obuhvat koji se odnosi na geopodatke;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-5/st-1/t-2",
+       "tekst": "2) proveru u odnosu na standarde merenja ili izvođenja;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-5/st-1/t-3",
+       "tekst": "3) stepen do kojeg podaci odgovaraju predviđenoj nameni;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-5/st-1/t-4",
+       "tekst": "4) pravnu validnost skupova geopodataka (gde je primenljivo)."
+      }
+     ],
+     "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-5/st-1"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odgovorni subjekti NIGP-a:",
+     "tacke": [
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-6/st-1/t-1",
+       "tekst": "1) obezbeđuju i redovno održavaju metapodatke za skupove i servise geopodataka iz svoje nadležnosti koji se odnose na teme geopodataka iz člana 10. Zakona za koje su oglašeni odgovornim u skladu sa članom 12. stav 2. Zakona;"
+      },
+      {
+       "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-6/st-1/t-2",
+       "tekst": "2) obezbeđuju potpunost i kvalitet metapodataka u cilju njihovog pronalaženja, popisa i korišćenja od strane subjekata NIGP-a i ostalih korisnika na način koji je propisan ovom uredbom."
+      }
+     ],
+     "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-6/st-1"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ova uredba stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-7/st-1"
+    }
+   ],
+   "id": "uredba-o-sprovedbenim-pravilima-za-metapodatke-nacionalne-infrastrukture-geoprostornih-pod/cl-7"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "7",
+   "tekst": [
+    "05 broj 110-6705/2019-1",
+    "U Beogradu, 25. jula 2019. godine",
+    "Vlada",
+    "Predsednik,",
+    "Ana Brnabić, s.r.",
+    "Prilozi",
+    "Prilog 1 - Elementi metapodataka",
+    "Prilog 2 - Uputstva o brojnosti i uslovima elemenata metapodataka",
+    "Prilog 3 - Polja vrednosti"
+   ]
+  }
+ ]
+}

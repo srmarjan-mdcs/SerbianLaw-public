@@ -1,0 +1,81 @@
+{
+  "id": "pravilnik-o-podacima-o-ekonomicnosti-potrosnje-goriva-i-emisijama-co2-iz-novih-putnickih-v",
+  "naziv": "Pravilnik o podacima o ekonomičnosti potrošnje goriva i emisijama CO2 iz novih putničkih vozila",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zaštite životne sredine",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-klimatskim-promenama",
+      "clanovi": [
+        "20",
+        "21",
+        "22",
+        "23"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "3. Vazduh"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "107/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-09-16"
+    },
+    {
+      "broj": "71/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-08-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "71/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/88978a7e-ccee-444d-920c-f8b98de2364f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/88978a7e-ccee-444d-920c-f8b98de2364f?lawActId=435936",
+    "pis_guid": "88978a7e-ccee-444d-920c-f8b98de2364f",
+    "pis_id": 435936,
+    "verzija_guid": "B95E166D-0410-442B-B9FD-6C9E04A1D94C",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2022/107/1",
+    "glasnici_u_pis": [
+      "107/2022",
+      "71/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d196b5a938ee53d6fc7bfd0d7272656e8d70070a323965bb9f03c819dd003de4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

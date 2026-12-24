@@ -1,0 +1,84 @@
+{
+  "id": "uredba-o-osnovnom-koeficijentu-plate-prema-cinu-i-duznosti-odnosno-zadacima-i-poslovima-ko",
+  "naziv": "Uredba o osnovnom koeficijentu plate prema činu i dužnosti, odnosno zadacima i poslovima koje profesionalni pripadnik Vojske Srbije obavlja za vreme službe u inostranstvu",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vojsci-srbije",
+      "clanovi": [
+        "90"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "2. Vojska Srbije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "107/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-29"
+    },
+    {
+      "broj": "19/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-03-05"
+    },
+    {
+      "broj": "62/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-06-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/28ca62a4-2d4d-46af-a538-29d798be7359",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/28ca62a4-2d4d-46af-a538-29d798be7359?lawActId=432371",
+    "pis_guid": "28ca62a4-2d4d-46af-a538-29d798be7359",
+    "pis_id": 432371,
+    "verzija_guid": "BC0B2240-40F6-4D06-9C2A-311E06905518",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2016/107/1",
+    "glasnici_u_pis": [
+      "107/2016",
+      "19/2021",
+      "62/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4788f49bf7712d0178fc94aaf0b0e73d09df00ff39a7de17638f4bb928a02a38",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

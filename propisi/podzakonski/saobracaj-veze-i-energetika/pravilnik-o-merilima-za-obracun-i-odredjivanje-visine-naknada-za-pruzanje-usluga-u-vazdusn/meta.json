@@ -1,0 +1,96 @@
+{
+  "id": "pravilnik-o-merilima-za-obracun-i-odredjivanje-visine-naknada-za-pruzanje-usluga-u-vazdusn",
+  "naziv": "Pravilnik o merilima za obračun i određivanje visine naknada za pružanje usluga u vazdušnoj plovidbi",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "265",
+        "241",
+        "237"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "98/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-12-23"
+    },
+    {
+      "broj": "71/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-08-09"
+    },
+    {
+      "broj": "16/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-02-09"
+    },
+    {
+      "broj": "114/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-20"
+    },
+    {
+      "broj": "55/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-08-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "55/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a76bbc51-75d2-4a87-bccc-baefa57ffa14",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a76bbc51-75d2-4a87-bccc-baefa57ffa14?lawActId=428858",
+    "pis_guid": "a76bbc51-75d2-4a87-bccc-baefa57ffa14",
+    "pis_id": 428858,
+    "verzija_guid": "7FB30C1A-C67B-4763-A8D9-EB586344A4D6",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2011/98/2",
+    "glasnici_u_pis": [
+      "98/2011",
+      "71/2013",
+      "16/2015",
+      "114/2017",
+      "55/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "646cfb97fbc11bf7cb0e690fa4a26a73b2421a3895b19ac933c059b46ebbf04c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

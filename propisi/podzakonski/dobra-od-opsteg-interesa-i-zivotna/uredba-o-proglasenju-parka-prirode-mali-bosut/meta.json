@@ -1,0 +1,71 @@
+{
+  "id": "uredba-o-proglasenju-parka-prirode-mali-bosut",
+  "naziv": "Uredba o proglašenju Parka prirode „Mali Bosut”",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "41a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-02-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/aee82d7e-9682-481a-8b21-db4f8d8a6fc4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/aee82d7e-9682-481a-8b21-db4f8d8a6fc4?lawActId=436851",
+    "pis_guid": "aee82d7e-9682-481a-8b21-db4f8d8a6fc4",
+    "pis_id": 436851,
+    "verzija_guid": "C6AD88A5-F570-4E42-8997-601705E937A6",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2024/8/5",
+    "glasnici_u_pis": [
+      "8/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dd591d9897298715b50e847ff8a47f6b43e4da184e3418e69831950437ebe32b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

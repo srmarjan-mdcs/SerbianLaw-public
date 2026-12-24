@@ -1,0 +1,61 @@
+{
+  "id": "pravilnik-o-nacinu-saopstavanja-podataka-davaocu-o-pravnim-posledicama-darovanja-i-sadrzaj",
+  "naziv": "Pravilnik o načinu saopštavanja podataka davaocu o pravnim posledicama darovanja i sadržaju obrasca izjave davaoca o darovanju reproduktivnih ćelija, odnosno embriona",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-biomedicinski-potpomognutoj-oplodnji",
+      "clanovi": [
+        "36",
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "7. Zaštita genetičkog i reproduktivnog zdravlja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-04-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7f574031-060c-4fa8-873d-4daecfc6ffef",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7f574031-060c-4fa8-873d-4daecfc6ffef?lawActId=428229",
+    "pis_guid": "7f574031-060c-4fa8-873d-4daecfc6ffef",
+    "pis_id": 428229,
+    "verzija_guid": "247C06DB-5A3A-495E-A878-E47029C4C680",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/27/11",
+    "glasnici_u_pis": [
+      "27/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a7f01fc1c8b8c8768df1c521ae3dee129bd2682376d6c8e355dc6a8dfaf475ef",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

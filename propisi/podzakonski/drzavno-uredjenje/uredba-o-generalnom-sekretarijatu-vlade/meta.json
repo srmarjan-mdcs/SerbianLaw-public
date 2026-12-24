@@ -1,0 +1,97 @@
+{
+  "id": "uredba-o-generalnom-sekretarijatu-vlade",
+  "naziv": "Uredba o Generalnom sekretarijatu Vlade",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "29",
+        "47"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "75/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-08-26"
+    },
+    {
+      "broj": "71/2008",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2008-07-25"
+    },
+    {
+      "broj": "109/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-12-25"
+    },
+    {
+      "broj": "85/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-08-31"
+    },
+    {
+      "broj": "102/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-11-22"
+    },
+    {
+      "broj": "21/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fec2dfd2-585e-4777-bf74-7ad897a800eb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fec2dfd2-585e-4777-bf74-7ad897a800eb?lawActId=438347",
+    "pis_guid": "fec2dfd2-585e-4777-bf74-7ad897a800eb",
+    "pis_id": 438347,
+    "verzija_guid": "6b35943f-097c-47c6-8406-843bae9f5fdc",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2005/75/1",
+    "glasnici_u_pis": [
+      "75/2005",
+      "71/2008",
+      "109/2009",
+      "85/2012",
+      "102/2013",
+      "21/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "55970a53a2c79950ae41f8acb7038b441b78f971f74aa9690ff5020909601526",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

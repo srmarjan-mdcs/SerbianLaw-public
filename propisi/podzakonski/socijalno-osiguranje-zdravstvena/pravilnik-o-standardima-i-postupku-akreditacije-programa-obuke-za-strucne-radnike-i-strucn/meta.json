@@ -1,0 +1,72 @@
+{
+  "id": "pravilnik-o-standardima-i-postupku-akreditacije-programa-obuke-za-strucne-radnike-i-strucn",
+  "naziv": "Pravilnik o standardima i postupku akreditacije programa obuke za stručne radnike i stručne saradnike u socijalnoj zaštiti",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rada, zapošljavanja i socijalne politike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-socijalnoj-zastiti",
+      "clanovi": [
+        "195",
+        "201",
+        "204",
+        "205"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "10. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-03-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e7e59a67-8b2d-495d-85be-c709f9e707df",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e7e59a67-8b2d-495d-85be-c709f9e707df?lawActId=416759",
+    "pis_guid": "e7e59a67-8b2d-495d-85be-c709f9e707df",
+    "pis_id": 416759,
+    "verzija_guid": "B82C0073-F403-4CF0-BE6F-D03ECAB7E958",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2014/31/1",
+    "glasnici_u_pis": [
+      "31/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "02d742c8b926eaf555d0f2965e3ddca3e10d3151ce820e2e753a9320e5d4b1d4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

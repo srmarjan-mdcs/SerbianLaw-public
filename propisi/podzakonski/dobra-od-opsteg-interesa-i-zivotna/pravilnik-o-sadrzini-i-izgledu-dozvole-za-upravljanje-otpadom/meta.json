@@ -1,0 +1,79 @@
+{
+  "id": "pravilnik-o-sadrzini-i-izgledu-dozvole-za-upravljanje-otpadom",
+  "naziv": "Pravilnik o sadržini i izgledu dozvole za upravljanje otpadom",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zaštite životne sredine",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-upravljanju-otpadom",
+      "clanovi": [
+        "64"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o upravljanju otpadom",
+      "pis_id": 435439,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "15. Upravljanje otpadom"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "118/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "118/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/af3a0d0d-d92f-432b-b9e8-7a30b1b3198d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/af3a0d0d-d92f-432b-b9e8-7a30b1b3198d?lawActId=436686",
+    "pis_guid": "af3a0d0d-d92f-432b-b9e8-7a30b1b3198d",
+    "pis_id": 436686,
+    "verzija_guid": "5ADEC6C9-E775-4B4E-9939-4ED10C492AA6",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2023/118/7",
+    "glasnici_u_pis": [
+      "118/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5f44d9fdf08bb5af1967918539a5fb1d9859f0b92015153a5f36138b9d96d779",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

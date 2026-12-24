@@ -1,0 +1,82 @@
+{
+  "id": "pravilnik-o-radu-etickog-odbora-drzavne-revizorske-institucije",
+  "naziv": "Pravilnik o radu Etičkog odbora Državne revizorske institucije",
+  "vrsta": "pravilnik",
+  "donosilac": "Savet Državne revizorske institucije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnoj-revizorskoj-instituciji",
+      "clanovi": [
+        "14"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Etički kodeks Državne revizorske institucije",
+      "pis_id": 433135,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "4. Računovodstvo i revizija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "57/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-06-28"
+    },
+    {
+      "broj": "81/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-09-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "81/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a596914f-be38-42d3-bf59-48b6dc76f3f8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a596914f-be38-42d3-bf59-48b6dc76f3f8?lawActId=439039",
+    "pis_guid": "a596914f-be38-42d3-bf59-48b6dc76f3f8",
+    "pis_id": 439039,
+    "verzija_guid": "0d678ac4-79b6-4958-b1c3-fa97450dd8c8",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2024/57/1",
+    "glasnici_u_pis": [
+      "57/2024",
+      "81/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b965490092fc0226612c278a1a7fc48f4bdc8327f16579f664b2d246e0c6e427",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

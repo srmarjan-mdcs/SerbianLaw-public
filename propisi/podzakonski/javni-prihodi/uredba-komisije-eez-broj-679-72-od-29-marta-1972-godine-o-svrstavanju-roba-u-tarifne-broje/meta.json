@@ -1,0 +1,68 @@
+{
+  "id": "uredba-komisije-eez-broj-679-72-od-29-marta-1972-godine-o-svrstavanju-roba-u-tarifne-broje",
+  "naziv": "Uredba Komisije (EEZ) broj 679/72 od 29. marta 1972. godine o svrstavanju roba u tarifne brojeve ili podbrojeve 69.09 A, 69.11, 69.13 B i 69.14 A Zajedničke carinske tarife",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "8. Propisi Evropske unije",
+    "8.14 Propisi objavljeni u 2013. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-05-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "41/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/99c29792-873d-4833-9534-46c1623a35ac",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/99c29792-873d-4833-9534-46c1623a35ac?lawActId=417344",
+    "pis_guid": "99c29792-873d-4833-9534-46c1623a35ac",
+    "pis_id": 417344,
+    "verzija_guid": "85AB25E0-A7CE-4542-9CE5-B23766A71A0E",
+    "eli": "/eli/rep/sgrs/ministarstva/uredba/2013/41/1",
+    "glasnici_u_pis": [
+      "41/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8612047b880f2a9b7e1ff3afbfebeb2844dab99861fd0aa751368848372967a4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

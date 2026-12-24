@@ -1,0 +1,61 @@
+{
+  "id": "pravilnik-o-upisu-u-registar-trgovaca-vocem-i-povrcem",
+  "naziv": "Pravilnik o upisu u Registar trgovaca voćem i povrćem",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-uredjenju-trzista-poljoprivrednih-proizvoda",
+      "clanovi": [
+        "11",
+        "12"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "7. Poljoprivreda i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-05-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f3361599-bcc7-41b1-9742-de003af15101",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f3361599-bcc7-41b1-9742-de003af15101?lawActId=440170",
+    "pis_guid": "f3361599-bcc7-41b1-9742-de003af15101",
+    "pis_id": 440170,
+    "verzija_guid": "2fb723cf-d451-4238-8787-a7624bf7fc0f",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2026/49/2",
+    "glasnici_u_pis": [
+      "49/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5425dc13437f207778f02fff4d910301293af60acb4c700877b806282aec0b80",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

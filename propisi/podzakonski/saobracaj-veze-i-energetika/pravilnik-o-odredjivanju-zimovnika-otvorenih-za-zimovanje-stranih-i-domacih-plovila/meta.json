@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-odredjivanju-zimovnika-otvorenih-za-zimovanje-stranih-i-domacih-plovila",
+  "naziv": "Pravilnik o određivanju zimovnika otvorenih za zimovanje stranih i domaćih plovila",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama",
+      "clanovi": [
+        "22"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "82/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-09-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "82/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8e73452d-893c-4e28-8b21-34d4c1c76710",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8e73452d-893c-4e28-8b21-34d4c1c76710?lawActId=423802",
+    "pis_guid": "8e73452d-893c-4e28-8b21-34d4c1c76710",
+    "pis_id": 423802,
+    "verzija_guid": "B2721765-5AF5-48C8-8E1B-A2101D809934",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2017/82/7",
+    "glasnici_u_pis": [
+      "82/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ac6e0f47ee48224fa7d15204a8b2fc23340e802c347965067dd6e0866685c7d0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 976 znakova"
+    }
+  ]
+}

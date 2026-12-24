@@ -1,0 +1,86 @@
+{
+  "id": "pravilnik-o-uslovima-i-vrsenju-zdravstvenih-pregleda-za-utvrdjivanje-sposobnosti-za-upravl",
+  "naziv": "Pravilnik o uslovima i vršenju zdravstvenih pregleda za utvrđivanje sposobnosti za upravljanje motornim vozilima",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-saobracaja-na-putevima",
+      "clanovi": [
+        "125"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/1976",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "26/1976",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1976-06-29"
+    },
+    {
+      "broj": "49/1979",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1979-11-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/1979",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8bd0e304-9b83-4239-b787-116384b4e79c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8bd0e304-9b83-4239-b787-116384b4e79c?lawActId=425399",
+    "pis_guid": "8bd0e304-9b83-4239-b787-116384b4e79c",
+    "pis_id": 425399,
+    "verzija_guid": "FCE5EC3A-ACFA-40DE-AD74-9F6389ABD2C9",
+    "eli": "/eli/rep/sgsrs/ministarstva/pravilnik/1976/19/1",
+    "glasnici_u_pis": [
+      "19/1976",
+      "26/1976",
+      "49/1979"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9c86ae877ab7193dadb2a561ef183cc78404b5e4f312883432589a350f1537ed",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[19/1976].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 26/1976, 49/1979; registar: 19/1976, 26/1976, 49/1979"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

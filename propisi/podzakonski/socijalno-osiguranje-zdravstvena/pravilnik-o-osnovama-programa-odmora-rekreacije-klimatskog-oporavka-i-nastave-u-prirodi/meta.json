@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-osnovama-programa-odmora-rekreacije-klimatskog-oporavka-i-nastave-u-prirodi",
+  "naziv": "Pravilnik o osnovama programa odmora, rekreacije, klimatskog oporavka i nastave u prirodi",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za rad, boračka i socijalna pitanja, ministar prosvete i ministar za zdravlje",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drustvenoj-brizi-o-deci",
+      "clanovi": [
+        "63"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "10. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "52/1995",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1995-12-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "52/1995",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3cbdb3f1-56e6-4fba-a28e-76f27e883d5c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3cbdb3f1-56e6-4fba-a28e-76f27e883d5c?lawActId=409585",
+    "pis_guid": "3cbdb3f1-56e6-4fba-a28e-76f27e883d5c",
+    "pis_id": 409585,
+    "verzija_guid": "66FB168E-C65F-47AC-9624-9533CB90ED62",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/1995/52/1",
+    "glasnici_u_pis": [
+      "52/1995"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "68db88ab922953eebffe6c3b824475cb6bd7d72475d4984679eaef912d8f8963",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "pravilnik-o-metodologiji-za-obracun-neplacenog-kucnog-rada",
+  "naziv": "Pravilnik o metodologiji za obračun neplaćenog kućnog rada",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za ljudska i manjinska prava i društveni dijalog",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-rodnoj-ravnopravnosti",
+      "clanovi": [
+        "28"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-03-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/897fbcf4-b2e0-4b18-a6f2-ecda0347262f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/897fbcf4-b2e0-4b18-a6f2-ecda0347262f?lawActId=436979",
+    "pis_guid": "897fbcf4-b2e0-4b18-a6f2-ecda0347262f",
+    "pis_id": 436979,
+    "verzija_guid": "241e900f-623e-43bb-b0e8-2004fb2183d7",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2024/18/10",
+    "glasnici_u_pis": [
+      "18/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "376925f5965d72a5891a8db307287d4efd3011dcf067b3c02f838f9cd2f09898",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

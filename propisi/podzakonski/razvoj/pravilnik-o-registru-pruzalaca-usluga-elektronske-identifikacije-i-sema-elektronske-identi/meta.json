@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-registru-pruzalaca-usluga-elektronske-identifikacije-i-sema-elektronske-identi",
+  "naziv": "Pravilnik o registru pružalaca usluga elektronske identifikacije i šema elektronske identifikacije",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar trgovine, turizma i telekomunikacija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt",
+      "clanovi": [
+        "19"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "3. Informacione tehnologije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "67/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "67/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/afdc137f-3748-43e5-bce2-94f3f9ddb8c2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/afdc137f-3748-43e5-bce2-94f3f9ddb8c2?lawActId=426625",
+    "pis_guid": "afdc137f-3748-43e5-bce2-94f3f9ddb8c2",
+    "pis_id": 426625,
+    "verzija_guid": "5C3EB5D8-81D5-49CE-827C-533FFF9B6EE7",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2018/67/1",
+    "glasnici_u_pis": [
+      "67/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "98738c4c0e97318f89c99e1c0357ad5a4502e12203187c12c399746ef6a8b0e2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

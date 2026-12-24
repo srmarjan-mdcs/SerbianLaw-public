@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-sadrzaju-obrasca-dozvole-za-proizvodnju-veterinarskog-leka-i-o-registru-izdati",
+  "naziv": "Pravilnik o sadržaju obrasca dozvole za proizvodnju veterinarskog leka i o Registru izdatih dozvola za proizvodnju veterinarskih lekova",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede i zaštite životne sredine",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-lekovima-i-medicinskim-sredstvima",
+      "clanovi": [
+        "103",
+        "104"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "71/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-07-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "71/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d2ce12b9-db26-46c5-82e8-b3d0467f5d83",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d2ce12b9-db26-46c5-82e8-b3d0467f5d83?lawActId=422802",
+    "pis_guid": "d2ce12b9-db26-46c5-82e8-b3d0467f5d83",
+    "pis_id": 422802,
+    "verzija_guid": "68DFF7F8-E57B-421E-85AE-40BCA8DAB9E1",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2014/71/1",
+    "glasnici_u_pis": [
+      "71/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e2c2f4a5128f3c463f9a354684d87cf03e56437aee8b59e56125bea906424a5a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

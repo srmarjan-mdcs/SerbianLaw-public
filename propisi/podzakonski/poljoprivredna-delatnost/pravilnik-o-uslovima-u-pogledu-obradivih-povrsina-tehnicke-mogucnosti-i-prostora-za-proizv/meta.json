@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-uslovima-u-pogledu-obradivih-povrsina-tehnicke-mogucnosti-i-prostora-za-proizv",
+  "naziv": "Pravilnik o uslovima u pogledu obradivih površina, tehničke mogućnosti i prostora za proizvodnju duvana",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-duvanu",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "6. Duvan"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f053555f-4102-4d10-8fbf-cb0396ca47ce",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f053555f-4102-4d10-8fbf-cb0396ca47ce?lawActId=425650",
+    "pis_guid": "f053555f-4102-4d10-8fbf-cb0396ca47ce",
+    "pis_id": 425650,
+    "verzija_guid": "51FF480F-F155-4ED7-A578-2FAB67AF3C45",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2006/9/1",
+    "glasnici_u_pis": [
+      "9/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "882f43f19708e76fd945d7c4bb79e7d64c9083e49619b9810379e3f623f1255f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[9/2006].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 9/2006"
+    }
+  ]
+}

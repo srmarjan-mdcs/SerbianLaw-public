@@ -1,0 +1,70 @@
+{
+  "id": "uredba-o-uslovima-i-nacinu-dodele-i-koriscenja-kreditnih-sredstava-za-podsticanje-kvalitet",
+  "naziv": "Uredba o uslovima i načinu dodele i korišćenja kreditnih sredstava za podsticanje kvaliteta turističke ponude",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-turizmu",
+      "clanovi": [
+        "28"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "2. Turizam i ugostiteljstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "42/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-05-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "42/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0095ba94-08c6-49f5-a69f-15000d6768e4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0095ba94-08c6-49f5-a69f-15000d6768e4?lawActId=438602",
+    "pis_guid": "0095ba94-08c6-49f5-a69f-15000d6768e4",
+    "pis_id": 438602,
+    "verzija_guid": "f498aea8-4bc3-4a08-9c7f-4053a1eb7613",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2025/42/2",
+    "glasnici_u_pis": [
+      "42/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1c06285f9b818fdac7dad3d568481de479d70b08f57d63996d8e908e7b6f449b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

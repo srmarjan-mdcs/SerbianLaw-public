@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-nacinu-koriscenja-radio-stanica-koje-koriste-domaci-i-strani-vazduhoplovi-loko",
+  "naziv": "Pravilnik o načinu korišćenja radio-stanica koje koriste domaći i strani vazduhoplovi, lokomotive, brodovi i druga plovila",
+  "vrsta": "pravilnik",
+  "donosilac": "Savet Regulatornog tela za elektronske komunikacije i poštanske usluge",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-elektronskim-komunikacijama",
+      "clanovi": [
+        "102"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-01-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a5b0c02d-b39d-486e-af85-480336b17595",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a5b0c02d-b39d-486e-af85-480336b17595?lawActId=438117",
+    "pis_guid": "a5b0c02d-b39d-486e-af85-480336b17595",
+    "pis_id": 438117,
+    "verzija_guid": "450b55d8-f290-4d5e-8e2a-101986651da4",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2025/3/2",
+    "glasnici_u_pis": [
+      "3/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9b358e1f5d622669ea074f96341dae9076ed45826cac084d075a37fb10d61196",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

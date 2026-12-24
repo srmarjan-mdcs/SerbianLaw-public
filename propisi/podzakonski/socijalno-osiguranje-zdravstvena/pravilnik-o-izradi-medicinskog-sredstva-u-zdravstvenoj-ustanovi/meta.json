@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-izradi-medicinskog-sredstva-u-zdravstvenoj-ustanovi",
+  "naziv": "Pravilnik o izradi medicinskog sredstva u zdravstvenoj ustanovi",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-medicinskim-sredstvima",
+      "clanovi": [
+        "22"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-01-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d69515ae-1bc6-4ad8-8e74-3bc41a6fd2e3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d69515ae-1bc6-4ad8-8e74-3bc41a6fd2e3?lawActId=427702",
+    "pis_guid": "d69515ae-1bc6-4ad8-8e74-3bc41a6fd2e3",
+    "pis_id": 427702,
+    "verzija_guid": "130B6B54-4235-45F0-BFCB-B77C244C72D7",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/4/5",
+    "glasnici_u_pis": [
+      "4/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d405c889927c9570b15806b6e291339a568ad8de9397cfe9c4eeacf4d0840c71",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

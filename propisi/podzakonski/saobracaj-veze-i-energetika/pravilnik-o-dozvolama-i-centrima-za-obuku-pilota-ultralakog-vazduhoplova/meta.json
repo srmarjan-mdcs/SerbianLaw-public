@@ -1,0 +1,72 @@
+{
+  "id": "pravilnik-o-dozvolama-i-centrima-za-obuku-pilota-ultralakog-vazduhoplova",
+  "naziv": "Pravilnik o dozvolama i centrima za obuku pilota ultralakog vazduhoplova",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "172",
+        "173",
+        "176",
+        "177",
+        "179",
+        "239",
+        "249"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "102/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "102/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9ca01ed8-cb6f-411d-882c-4c789009fc77",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9ca01ed8-cb6f-411d-882c-4c789009fc77?lawActId=427455",
+    "pis_guid": "9ca01ed8-cb6f-411d-882c-4c789009fc77",
+    "pis_id": 427455,
+    "verzija_guid": "A383C055-75D8-430B-A0C1-2A0776749134",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2018/102/3",
+    "glasnici_u_pis": [
+      "102/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9cbea97065798b42e74081d2850cdf8f9ae7a9fd49ddec9cc5192b4263304b47",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

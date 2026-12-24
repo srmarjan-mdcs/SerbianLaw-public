@@ -1,0 +1,84 @@
+{
+  "id": "uredba-o-stimulativnim-merama-u-cilju-unapredjenja-kombinovanog-transporta",
+  "naziv": "Uredba o stimulativnim merama u cilju unapređenja kombinovanog transporta",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zeleznici",
+      "clanovi": [
+        "109"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-08-30"
+    },
+    {
+      "broj": "64/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-09-06"
+    },
+    {
+      "broj": "55/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-06-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "55/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e2c6a97e-6be4-45d5-9904-38d8adf08ddc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e2c6a97e-6be4-45d5-9904-38d8adf08ddc?lawActId=437303",
+    "pis_guid": "e2c6a97e-6be4-45d5-9904-38d8adf08ddc",
+    "pis_id": 437303,
+    "verzija_guid": "3b99fb69-88e3-458e-842a-61aec07f9ab9",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2019/62/3",
+    "glasnici_u_pis": [
+      "62/2019",
+      "64/2019",
+      "55/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d2e4e209e89f5c110f1072d8d0d1b0ae82f2ad3b0b4bd42608a80caebb77816c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

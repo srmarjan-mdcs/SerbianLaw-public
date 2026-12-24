@@ -1,0 +1,70 @@
+{
+  "id": "uredba-o-posebnim-kriterijumima-i-postupku-za-prijem-na-rad-i-prestanak-rada-u-vojnobezbed",
+  "naziv": "Uredba o posebnim kriterijumima i postupku za prijem na rad i prestanak rada u Vojnobezbednosnoj agenciji i Vojnoobaveštajnoj agenciji",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vojnobezbednosnoj-agenciji-i-vojnoobavestajnoj-agenciji",
+      "clanovi": [
+        "41"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "71/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-08-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "71/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0e533950-da29-49db-9f17-a1acd255182f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0e533950-da29-49db-9f17-a1acd255182f?lawActId=435914",
+    "pis_guid": "0e533950-da29-49db-9f17-a1acd255182f",
+    "pis_id": 435914,
+    "verzija_guid": "126D13A8-C7CD-415A-A5BD-9CF823477025",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2023/71/1",
+    "glasnici_u_pis": [
+      "71/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "55c75a78627b031dd9b5c9f8f6e2fd91ad4ca923c8c554fd8b4d645941c096c2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

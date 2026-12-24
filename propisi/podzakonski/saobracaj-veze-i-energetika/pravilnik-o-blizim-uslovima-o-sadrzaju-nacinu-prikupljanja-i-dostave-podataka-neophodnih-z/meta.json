@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-blizim-uslovima-o-sadrzaju-nacinu-prikupljanja-i-dostave-podataka-neophodnih-z",
+  "naziv": "Pravilnik o bližim uslovima o sadržaju, načinu prikupljanja i dostave podataka neophodnih za izradu Centralnog informacionog sistema tehničkih pregleda vozila",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar unutrašnjih poslova",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-saobracaja-na-putevima",
+      "clanovi": [
+        "257"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-07-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "104/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9a4e5dc6-0d8f-499f-b3f1-b40426e4fedd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9a4e5dc6-0d8f-499f-b3f1-b40426e4fedd?lawActId=430778",
+    "pis_guid": "9a4e5dc6-0d8f-499f-b3f1-b40426e4fedd",
+    "pis_id": 430778,
+    "verzija_guid": "D7882CAC-3595-464F-8982-D211DD9B611C",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2020/104/1",
+    "glasnici_u_pis": [
+      "104/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d588da58ee5ea4e67de0e1e8650e1e7de66c59942182e143c00cac266559af1d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

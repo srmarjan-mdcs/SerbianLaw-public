@@ -1,0 +1,62 @@
+{
+  "id": "pravilnik-o-overavanju-areometara",
+  "naziv": "Pravilnik o overavanju areometara",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-metrologiji",
+      "clanovi": [
+        "23",
+        "25"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "3. Metrologija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/59a0e54d-f159-4bba-9521-4eb78ecade0a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/59a0e54d-f159-4bba-9521-4eb78ecade0a?lawActId=439815",
+    "pis_guid": "59a0e54d-f159-4bba-9521-4eb78ecade0a",
+    "pis_id": 439815,
+    "verzija_guid": "1a9e1d8d-2b88-4554-8266-4fb4d9835acf",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2026/21/2",
+    "glasnici_u_pis": [
+      "21/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dd1ae571cffd805c7c2e94021d4cd17dbc9a050994eedacfacaeac2e010408e1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

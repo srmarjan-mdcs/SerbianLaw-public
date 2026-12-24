@@ -1,0 +1,1154 @@
+{
+ "akt": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr",
+ "verzija": "82/2024",
+ "uvod": [
+  "Na osnovu člana 115. stav 11. Zakona o elektronskim komunikacijama („Službeni glasnik RS”, broj 35/23),",
+  "Savet Regulatornog tela za elektronske komunikacije i poštanske usluge, na 39. sednici četvrtog saziva održanoj 12. jula 2024. godine, donosi",
+  "PRAVILNIK",
+  "o načinu kontrole korišćenja radiofrekvencijskog spektra, obavljanja tehničkih pregleda i zaštite od smetnji",
+  "\"Službeni glasnik RS\", broj 82 od 11. oktobra 2024."
+ ],
+ "sluzbeni_glasnik": [
+  "82/2024"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "1. Predmet uređivanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se uređuje način kontrole korišćenja radiofrekvencijskog spektra, obavljanje tehničkih pregleda i zaštite od smetnji.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-1/st-1"
+    },
+    {
+     "tekst": "Regulatorno telo za elektronske komunikacije i poštanske usluge (u daljem tekstu: Regulator) vrši stalnu kontrolu korišćenja radiofrekvencijskog spektra kao prirodnog ograničenog javnog dobra i preduzima mere za otklanjanje smetnji i neovlašćenog korišćenja radiofrekvencijskog spektra, kao i nepravilnosti u postupku tehničkog pregleda, u skladu sa odredbama Zakona o elektronskim komunikacijama („Službeni glasnik RS”, broj 35/23, u daljem tekstu: Zakon) i propisima donetim na osnovu njega, kojima je uređen stručni nadzor u oblasti elektronskih komunikacija.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-1/st-2"
+    },
+    {
+     "tekst": "Odredbe ovog pravilnika ne odnose se na radio-stanice i radio-sisteme koji rade u radiofrekvencijskim opsezima određenim za posebne namene.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-1/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "1. Predmet uređivanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kontrola se obavlja proverom rada korisnika radiofrekvencijskog spektra, otkrivanjem i sprečavanjem neovlašćenog korišćenja radiofrekvencijskog spektra, merenjem parametara potrebnih za planiranje korišćenja radiofrekvencijskog spektra, ispitivanjem i utvrđivanjem uzroka smetnji i preduzimanjem mera za njihovo otklanjanje u skladu sa Zakonom, propisima donetim na osnovu njega, Međunarodnog Pravilnika o radio-komunikacijama (ITU Radio Regulations, u daljem tekstu: Pravilnik o radio-komunikacijama) i domaćim i međunarodnim standardima.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "1. Predmet uređivanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kontrola obuhvata proveru korišćenja radiofrekvencijskog spektra, uključujući proveru parametara radio-emisija i relevantnih karakteristika radio-stanica kao izvora tih emisija u skladu sa tehničkim mogućnostima Regulatora.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-3/st-1"
+    },
+    {
+     "tekst": "Kontrola parametara radio-emisija kao i karakteristika radio-stanica iz stava 1. ovog člana odnosi se na radio-emisije i radio-stanice na teritoriji Republike Srbije.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-3/st-2"
+    },
+    {
+     "tekst": "Kontrola obuhvata i proveru parametara emisija radio-stanica koje su na teritoriji drugih država, onda kada je potrebno izvršiti koordinaciju radio-frekvencija, utvrditi zauzetost radiofrekvencijskog spektra i preduzeti odgovarajuće mere u cilju otklanjanja smetnji ako ih prouzrokuju emisije tih radio-stanica.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-3/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "2. Saradnja sa nadležnim organima",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kontrolu radiofrekvencijskog spektra za posebne namene vrši Regulator u saradnji sa organima odbrane i bezbednosti i službama za hitne intervencije.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-4/st-1"
+    },
+    {
+     "tekst": "Kontrolu delova radiofrekvencijskog spektra namenjenih za potrebe distribucije i emitovanja medijskih sadržaja Regulator vrši u saradnji sa telom nadležnim za elektronske medije, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-4/st-2"
+    },
+    {
+     "tekst": "Regulator na poslovima kontrole sarađuje sa državnim organima i organima autonomne pokrajine.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-4/st-3"
+    },
+    {
+     "tekst": "Način saradnje između Regulatora i nadležnih organa iz st. 1. do 3. ovog člana može biti uređen odgovarajućim sporazumima o međusobnoj saradnji, u skladu sa Zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-4/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "2. Saradnja sa nadležnim organima",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Regulator ostvaruje neposrednu saradnju sa nadležnim telima susednih i drugih država, radi zajedničkog istraživanja i otklanjanja smetnji, u slučaju da je ugrožena bezbednost života i imovine i u drugim slučajevima nepravilnog korišćenja radiofrekvencijskog spektra.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-5/st-1"
+    },
+    {
+     "tekst": "Predstavnici Regulatora učestvuju u radu međunarodnih tela koja se bave kontrolom korišćenja radiofrekvencijskog spektra i ostalim poslovima iz oblasti kontrole radiofrekvencijskog spektra, kao i u izradi odgovarajućih međunarodnih propisa, izveštaja i projekata.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-5/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "3. Organizaciona jedinica za kontrolu",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kontrolu radiofrekvencijskog spektra vrši Regulator pomoću sistema za monitoring radiofrekvencijskog spektra, koji se sastoji od kontrolno-mernih centara, kao izdvojenih područnih organizacionih jedinica Regulatora, mreže daljinski upravljanih kontrolno-mernih stanica i kompaktnih daljinski upravljanih mernih stanica, sa potrebnom mernom, računarskom i komunikacionom opremom, softverskom podrškom, kao i mernim i drugim vozilima.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-6/st-1"
+    },
+    {
+     "tekst": "Kontrolno-merni centri i daljinski upravljane kontrolno-merne stanice obavljaju kontrolu radiofrekvencijskog spektra, kao ključni element upravljanja radiofrekvencijskim spektrom, u skladu sa Zakonom, propisima donetim na osnovu njega, ovim pravilnikom i Priručnikom o kontroli radiofrekvencijskog spektra Međunarodne unije za telekomunikacije (ITU Handbook on Spectrum Monitoring, u daljem tekstu: Priručnik o kontroli radiofrekvencijskog spektra).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-6/st-2"
+    },
+    {
+     "tekst": "Kontrolno-merni centar Beograd je upisan u Listu međunarodnih kontrolno-mernih stanica Međunarodne unije za telekomunikacije (ITU).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-6/st-3"
+    },
+    {
+     "tekst": "Kontrolu vrši ovlašćeno lice zaposleno kod Regulatora – kontrolor radiofrekvencijskog spektra (u daljem tekstu: kontrolor). Kontrolor poseduje odgovarajuću legitimaciju kojom se identifikuje tokom vršenja kontrole.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-6/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "4. Standardi, tehnička uputstva i propisi u okviru poslova kontrole",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Poslovi kontrole se vrše u skladu sa standardima, tehničkim uputstvima i drugim propisima Republike Srbije, koji su usaglašeni sa obavezujućim standardima i/ili tehničkim normama Evropske unije, Pravilnikom o radio-komunikacijama, Priručnikom o kontroli radiofrekvencijskog spektra i drugim međunarodnim opštim pravnim aktima i preporukama.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-7/st-1"
+    },
+    {
+     "tekst": "Ako ne postoje odgovarajući domaći standardi i/ili tehničke norme iz stava 1. ovog člana, primenjuju se standardi i tehničke specifikacije Evropskog instituta za standarde u oblasti telekomunikacija (ETSI), Evropskog komiteta za standardizaciju (CEN) i Evropskog komiteta za standarde u oblasti elektrotehnike (CENELEC), kao i standardi, odluke i preporuke Međunarodne unije za telekomunikacije (ITU), Međunarodne organizacije za standardizaciju (ISO), Međunarodne elektrotehničke komisije (IEC) i Evropske konferencije poštanskih i telekomunikacionih uprava (CEPT).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KORIŠĆENJA RADIOFREKVENCIJSKOG SPEKTRA",
+   "odeljak": "1. Poslovi kontrole korišćenja radiofrekvencijskog spektra",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Regulator vrši stalnu kontrolu korišćenja radiofrekvencijskog spektra. U okviru poslova kontrole Regulator:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-8/st-1/t-1",
+       "tekst": "1) proverava parametre radio-emisija, tehničke karakteristike radio-stanica i druge relevantne podatke za radio-stanice čiji imaoci, odnosno korisnici poseduju pojedinačnu dozvolu za korišćenje radiofrekvencijskog spektra, evidentiraju radio-stanice ili koriste radiofrekevencijski spektar po režimu opšteg ovlašćenja i utvrđuje nepravilnosti u korišćenju radiofrekvencijskog spektra;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-8/st-1/t-2",
+       "tekst": "2) otkriva neovlašćeno korišćenje radiofrekvencijskog spektra i preduzima mere za njegovo sprečavanje;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-8/st-1/t-3",
+       "tekst": "3) vrši ispitivanje uzroka smetnji i preduzima mere za njihovo otklanjanje;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-8/st-1/t-4",
+       "tekst": "4) ispituje zauzetost radiofrekvencijskog spektra;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-8/st-1/t-5",
+       "tekst": "5) proverava i utvrđuje zone pokrivanja teritorije signalom;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-8/st-1/t-6",
+       "tekst": "6) meri nivo elektromagnetskog polja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-8/st-1/t-7",
+       "tekst": "7) vrši druga merenja neophodna za obavljanje poslova kontrole."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-8/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KORIŠĆENJA RADIOFREKVENCIJSKOG SPEKTRA",
+   "odeljak": "2. Način vršenja poslova merenja i ispitivanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Poslove merenja i ispitivanja iz člana 8. ovog pravilnika vrši kontrolor, u skladu sa standardima, tehničkim uputstvima i propisima iz člana 7. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-9/st-1"
+    },
+    {
+     "tekst": "Merenja se vrše manuelno ili automatski, mernom opremom u fiksnim kontrolno-mernim stanicama (kontrolno-mernim centrima i daljinski upravljanim kontrolno-mernim stanicama) i u mobilnim kontrolno-mernim stanicama, kao i prenosnim kontrolno-mernim stanicama. Za merenja se koristi etalonirana merna oprema.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-9/st-2"
+    },
+    {
+     "tekst": "Merenja se mogu vršiti i direktnim povezivanjem na elemente radio-stanica (konduktivna merenja) odgovarajućim mernim uređajima.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-9/st-3"
+    },
+    {
+     "tekst": "Ostala ispitivanja se vrše proverom i analizom podataka do kojih se dolazi neposrednim uvidom na terenu ili uvidom u akte, dokumenta i baze podataka.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-9/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KORIŠĆENJA RADIOFREKVENCIJSKOG SPEKTRA",
+   "odeljak": "3. Podaci o parametrima radio-emisija i njihova evidencija",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci dobijeni u postupku kontrole iz člana 8. stav 1. ovog pravilnika evidentiraju se u bazi kontrolno-mernih podataka koju vodi Regulator.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-1"
+    },
+    {
+     "tekst": "Provera parametara pojedinačnih radio-emisija se evidentira u bazi kontrolno-mernih podataka.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-2"
+    },
+    {
+     "tekst": "Evidencija sadrži sledeće osnovne parametre:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-3/t-1",
+       "tekst": "1) izmerena frekvencija radio-emisije ili nominalna frekvencija radnog kanala;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-3/t-2",
+       "tekst": "2) priroda i vrsta radio-emisije;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-3/t-3",
+       "tekst": "3) izmerena vrednost nivoa elektromagnetskog polja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-3/t-4",
+       "tekst": "4) azimut pravca maksimalnog prijema;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-3/t-5",
+       "tekst": "5) procenjena pozicija/lokacija radio-stanice;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-3/t-6",
+       "tekst": "6) prijemna frekvencija ili druga frekvencija koja je u vezi sa osnovnom;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-3/t-7",
+       "tekst": "7) identifikacija radio-stanice;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-3/t-8",
+       "tekst": "8) oznaka zemlje sa čije teritorije radi radio-stanica;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-3/t-9",
+       "tekst": "9) polarizacija elektromagnetskog talasa;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-3/t-10",
+       "tekst": "10) priroda službe;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-3/t-11",
+       "tekst": "11) širina opsega zauzetog emisijom;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-3/t-12",
+       "tekst": "12) oznake upotrebljene merne opreme (vrsta, tip, proizvođač, serijski broj i dr.);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-3/t-13",
+       "tekst": "13) parametri mernog prijemnika (širina propusnog IF filtra, vrednost unesenog slabljenja, uključivanje pretpojačavača, vreme integracije i druga relevantna podešavanja);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-3/t-14",
+       "tekst": "14) službeni broj legitimacije kontrolora koji vrši proveru;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-3/t-15",
+       "tekst": "15) datum i vreme provere parametara radio-emisije;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-3/t-16",
+       "tekst": "16) naziv i geografske koordinate lokacije sa koje, odnosno na kojoj su vršena merenja."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-3"
+    },
+    {
+     "tekst": "Pored navedenih parametara mogu biti evidentirani i drugi podaci:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-4/t-1",
+       "tekst": "1) neželjene emisije (harmonijske, parazitske, intermodulacione komponente i sporedne emisije nastale kao produkti modulacionih procesa);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-4/t-2",
+       "tekst": "2) podaci o vlasniku radio-stanice;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-4/t-3",
+       "tekst": "3) podaci o vlasniku objekta u kome se nalazi radio-stanica;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-4/t-4",
+       "tekst": "4) audio zapisi sadržaja emisije;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-4/t-5",
+       "tekst": "5) video zapisi sadržaja emisije;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-4/t-6",
+       "tekst": "6) atmosferske prilike u trenutku merenja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-4/t-7",
+       "tekst": "7) različite napomene u vezi sa predmetom kontrole."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KORIŠĆENJA RADIOFREKVENCIJSKOG SPEKTRA",
+   "odeljak": "4. Nepravilnosti u korišćenju radiofrekvencijskog spektra i njihovo otklanjanje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U okviru poslova kontrole iz člana 8. stav 1. tačka 1) ovog pravilnika, Regulator po službenoj dužnosti, na zahtev inspektora za elektronske komunikacije ili po drugom službenom zahtevu, otkriva nepravilnosti u korišćenju radiofrekvencijskog spektra, i to: upoređivanjem izmerenih parametara radio-emisija, kao i podataka dobijenih drugim istraživanjima sa odgovarajućim parametrima i podacima koji su propisani pojedinačnom dozvolom, odnosno evidencijom radio-stanice u javnoj mobilnoj i/ili fiksnoj elektronskoj komunikacionoj mreži ili ovlašćenjem, kao i sa podacima koji se nalaze u tehničkim propisima iz člana 7. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KORIŠĆENJA RADIOFREKVENCIJSKOG SPEKTRA",
+   "odeljak": "4. Nepravilnosti u korišćenju radiofrekvencijskog spektra i njihovo otklanjanje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kontrolor ima ovlašćenje da traži od imaoca, odnosno korisnika radio-stanice (u daljem tekstu: nadzirani subjekt) potrebne podatke i informacije i da vrši merenja i ispitivanja rada elektronskih komunikacionih mreža i usluga, pripadajućih sredstava, elektronske komunikacione opreme, radio-opreme i terminalne opreme.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-12/st-1"
+    },
+    {
+     "tekst": "Kontrolor može zahtevati od nadziranog subjekta pristup radiokomunikacionim uređajima, radi provere ovih uređaja i ostalih ispitivanja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-12/st-2"
+    },
+    {
+     "tekst": "Kontrolor obaveštava nadziranog subjekta o obavljanju terenske kontrole, najkasnije tri dana pre početka kontrole, elektronskim putem ili putem pošte. Nakon obavljene terenske kontrole, Kontrolor sačinjava zapisnik o kontroli radiofrekvencijskog spektra.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-12/st-3"
+    },
+    {
+     "tekst": "Obrazac zapisnika o kontroli radiofrekvencijskog spektra je dat u Prilogu 2, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-12/st-4"
+    },
+    {
+     "tekst": "Ako se u postupku kontrole utvrde nepravilnosti, nedostaci ili propusti u primeni Zakona i drugih propisa, kontrolor sačinjava izveštaj o nepravilnosti korišćenja radiofrekvencijskog spektra i preduzima mere za otklanjanje nepravilnosti, nedostataka ili propusta u primeni Zakona i propisa donetih na osnovu njega.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-12/st-5"
+    },
+    {
+     "tekst": "Obrazac izveštaja o nepravilnosti korišćenja radiofrekvencijskog spektra je dat u Prilogu 1, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-12/st-6"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KORIŠĆENJA RADIOFREKVENCIJSKOG SPEKTRA",
+   "odeljak": "4. Nepravilnosti u korišćenju radiofrekvencijskog spektra i njihovo otklanjanje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako kontrolor utvrdi da postupanje nadziranog subjekta nije u skladu sa Zakonom i propisima kojim se reguliše korišćenje radiofrekvencijskog spektra, obaveštava ga o tome i određuje mu rok u kojem je dužan da otkloni utvrđene nepravilnosti, nedostatke ili propuste u primeni Zakona i propisa donetih na osnovu njega.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-13/st-1"
+    },
+    {
+     "tekst": "Nadzirani subjekt je dužan da u ostavljenom roku otkloni utvrđene nepravilnosti, nedostatke ili propuste u primeni Zakona i propisa donetih na osnovu njega i ima pravo da se izjasni o razlozima nastanka istih.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-13/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KORIŠĆENJA RADIOFREKVENCIJSKOG SPEKTRA",
+   "odeljak": "4. Nepravilnosti u korišćenju radiofrekvencijskog spektra i njihovo otklanjanje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako Regulator utvrdi da nadzirani subjekt nije, u ostavljenom roku, otklonio utvrđene nepravilnosti, nedostatke ili propuste u primeni Zakona i propisa donetih na osnovu njega, podnosi prijavu inspekciji i odlučuje o oduzimanju prava korišćenja radiofrekvencijskog spektra u skladu sa zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-14/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KORIŠĆENJA RADIOFREKVENCIJSKOG SPEKTRA",
+   "odeljak": "5. Neovlašćeno korišćenje radiofrekvencijskog spektra",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U okviru poslova kontrole iz člana 8. stav 1. tačka 2) ovog pravilnika, Regulator po službenoj dužnosti ili po drugom službenom zahtevu otkriva neovlašćeno korišćenje radiofrekvencijskog spektra, i to upoređivanjem podataka o izmerenim komponentama radiofrekvencijskog spektra sa odgovarajućim podacima u evidenciji izdatih dozvola i ovlašćenja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-15/st-1"
+    },
+    {
+     "tekst": "Određivanje lokacije radio-stanice koja neovlašćeno koristi radiofrekvencijski spektar vrši se pomoću specijalne merne opreme za lociranje izvora radio-emisija.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-15/st-2"
+    },
+    {
+     "tekst": "Ako kontrolor utvrdi da postoji neovlašćeno korišćenje radiofrekvencijskog spektra, Regulator podnosi prijavu inspekciji u skladu sa Zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-15/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KORIŠĆENJA RADIOFREKVENCIJSKOG SPEKTRA",
+   "odeljak": "6. Ispitivanje zauzetosti radiofrekvencijskog spektra",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U okviru poslova kontrole iz člana 8. stav 1. tačka 4) ovog pravilnika, Regulator po službenoj dužnosti ispituje zauzetost pojedinih delova radiofrekvencijskog spektra merenjem parametara emisija u određenom periodu vremena i na određenoj lokaciji, a u cilju dobijanja podataka potrebnih za upravljanje radiofrekvencijskim spektrom, pri čemu dobijeni podaci mogu pokazati:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-16/st-1/t-1",
+       "tekst": "1) procenat vremena u kome je određeni kanal ili radiofrekvencijski opseg korišćen, odnosno zauzet;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-16/st-1/t-2",
+       "tekst": "2) dinamiku korišćenja pojedinih kanala i radiofrekvencijskih opsega što se dobija upoređivanjem mernih podataka registrovanih u različitim vremenskim intervalima na određenoj lokaciji."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-16/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KORIŠĆENJA RADIOFREKVENCIJSKOG SPEKTRA",
+   "odeljak": "7. Merenje u cilju provere i utvrđivanja zone pokrivanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U okviru poslova kontrole iz člana 8. stav 1. tačka 5) ovog pravilnika, Regulator po službenoj dužnosti meri nivoe elektromagnetskog polja i druge relevantne parametre radio-emisija u određenim mernim tačkama ili duž određenih ruta, a u cilju verifikovanja predikcionih modela koji se koriste prilikom planiranja mreže za pružanje određene elektronske komunikacione usluge bežičnim putem.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-17/st-1"
+    },
+    {
+     "tekst": "Verifikovani predikcioni modeli se koriste za utvrđivanje zone pokrivanja, odnosno stvarne veličine oblasti u kojoj je dostupna elektronska komunikaciona usluga koja se pruža bežičnim putem i zadovoljava propisani kvalitet.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-17/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KORIŠĆENJA RADIOFREKVENCIJSKOG SPEKTRA",
+   "odeljak": "8. Merenje nivoa elektromagnetskog polja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U okviru poslova kontrole iz člana 8. stav 1. tačka 6) ovog pravilnika, Regulator u postupku kontrole korišćenja radiofrekvencijskog spektra meri nivo elektromagnetskog polja, za elektronske komunikacione mreže, pripadajuća sredstva, elektronsku komunikacionu opremu, radio-opremu i terminalnu opremu.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-18/st-1"
+    },
+    {
+     "tekst": "Ukoliko se prilikom merenja iz stava 1. ovog člana utvrdi da postoji prekoračenje graničnih nivoa utvrđenih posebnim propisima, Regulator podnosi prijavu nadležnoj inspekciji.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-18/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KORIŠĆENJA RADIOFREKVENCIJSKOG SPEKTRA",
+   "odeljak": "9. Druga merenja neophodna za obavljanje poslova kontrole",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U okviru poslova kontrole iz člana 8. stav 1. tačka 7) ovog pravilnika, Regulator vrši merenja radi redovnih i vanrednih potreba planiranja, kontrole radiofrekvencijskog spektra u određenim prilikama (za vreme održavanja značajnih kulturnih, sportskih i ostalih javnih manifestacija) i u vanrednim situacijama, kao i u slučaju posebnih potreba i/ili zahteva.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-19/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. TEHNIČKI PREGLED RADIO-STANICE",
+   "odeljak": "1. Pojam",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U okviru poslova kontrole iz člana 8. stav 1. tačka 1) ovog pravilnika, Regulator proverava tehničke karakteristike radio-stanica koje su u eksploataciji, između ostalog, obavljanjem tehničkog pregleda radio-stanice (u daljem tekstu: tehnički pregled).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-20/st-1"
+    },
+    {
+     "tekst": "Tehnički pregled je obavezan za sve radio-stanice za koje se izdaje pojedinačna dozvola za korišćenje radiofrekvencijskog spektra.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-20/st-2"
+    },
+    {
+     "tekst": "Pod tehničkim pregledom podrazumevaju se merenja i provera usaglašenosti parametara radio-emisija i tehničkih karakteristika radio-stanice sa uslovima datim u pojedinačnoj dozvoli, kao i u propisima, standardima i tehničkim uputstvima iz člana 7. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-20/st-3"
+    },
+    {
+     "tekst": "Tehničkim pregledom naročito se proverava da li radio-stanica svojim radom ometa rad drugih radio-stanica i elektronskih komunikacionih uređaja i sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-20/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. TEHNIČKI PREGLED RADIO-STANICE",
+   "odeljak": "1. Pojam",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tehnički pregled se obavlja u sledećim slučajevima:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-21/st-1/t-1",
+       "tekst": "1) kada se izdaje pojedinačna dozvola za korišćenje radiofrekvencijskog spektra za radio-stanicu, u roku koji je naveden u dozvoli;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-21/st-1/t-2",
+       "tekst": "2) kada se radio-stanici zamenjuju osnovni funkcionalni delovi, koji su bili predmet tehničkog pregleda, u roku od 30 dana od dana zamene;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-21/st-1/t-3",
+       "tekst": "3) kada se kontrolom od strane Regulatora utvrde bitna odstupanja parametara radio-emisija i tehničkih karakteristika od karakteristika utvrđenih na obavljenom tehničkom pregledu, a naročito kada odstupanje ovih parametara može da prouzrokuje smetnje."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-21/st-1"
+    },
+    {
+     "tekst": "Izuzetno, tehnički pregled radio-stanice na vazduhoplovima se ne obavlja. Korisnik vazduhoplova je u obavezi da u roku koji je naznačen u pojedinačnoj dozvoli dostavi Regulatoru kopiju potvrde o proveri plovidbenosti vazduhoplova, izdate od strane nadležnog organa.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-21/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. TEHNIČKI PREGLED RADIO-STANICE",
+   "odeljak": "2. Obavljanje tehničkog pregleda",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Merenje parametara i proveru uslova na tehničkom pregledu obavlja izvršilac tehničkog pregleda, koji može biti Regulator ili lice ovlašćeno za vršenje merenja i ispitivanja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-22/st-1"
+    },
+    {
+     "tekst": "Nadležno ministarstvo vodi ažuran registar ovlašćenja za vršenje merenja i ispitivanja sa podacima o ispunjenosti uslova za vršenje merenja i ispitivanja i čini ga dostupnim na svojoj veb prezentaciji.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-22/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. TEHNIČKI PREGLED RADIO-STANICE",
+   "odeljak": "2. Obavljanje tehničkog pregleda",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako se tehnički pregled obavlja u skladu sa članom 21. stav 1. tač. 1) i 2) ovog pravilnika, lice ovlašćeno za vršenje merenja i ispitivanja je u obavezi da Regulatoru dostavi prijavu za obavljanje tehničkog pregleda (u daljem tekstu: prijava) elektronskim putem, prijavom na veb prezentaciji Regulatora.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-23/st-1"
+    },
+    {
+     "tekst": "Prijava iz stava 1. ovog člana, podnosi se Regulatoru najmanje 15 dana pre obavljanja tehničkog pregleda.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-23/st-2"
+    },
+    {
+     "tekst": "Kada se tehnički pregled obavlja u skladu sa članom 21. stav 1. tačka 3) ovog pravilnika, Regulator će imaocu, odnosno korisniku radio-stanice dostaviti zahtev za obavljanje tehničkog pregleda, sa rokom za izvršenje tehničkog pregleda ne kraćim od 15 dana od dana prijema zahteva.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-23/st-3"
+    },
+    {
+     "tekst": "Kontrolor može da prisustvuje tehničkom pregledu koji obavlja lice ovlašćeno za vršenje merenja i ispitivanja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-23/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. TEHNIČKI PREGLED RADIO-STANICE",
+   "odeljak": "2. Obavljanje tehničkog pregleda",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Parametri koji se mere, uslovi koji se proveravaju i merne metode koje se koriste prilikom tehničkog pregleda, za svaku vrstu radio-stanice, utvrđeni su u skladu sa standardima, tehničkim uputstvima i propisima iz člana 7. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-24/st-1"
+    },
+    {
+     "tekst": "Odstupanje izmerenih parametara, odnosno uslova koji se proveravaju mora biti u skladu sa standardima, tehničkim uputstvima i propisima iz člana 7. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-24/st-2"
+    },
+    {
+     "tekst": "Merni instrumenti koji se koriste pri merenju na tehničkom pregledu moraju da budu u vlasništvu izvršioca tehničkog pregleda i etalonirani u akreditovanim laboratorijama.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-24/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. TEHNIČKI PREGLED RADIO-STANICE",
+   "odeljak": "3. Postupak tehničkog pregleda",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izvršilac tehničkog pregleda, prilikom obavljanja tehničkog pregleda popunjava obrazac izveštaja o obavljenom tehničkom pregledu (u daljem tekstu: izveštaj), u elektronskom obliku. Obrazac izveštaja objavljuje se na veb prezentaciji Regulatora.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-25/st-1"
+    },
+    {
+     "tekst": "Obrazac izveštaja potpisuje lice koje je izvršilo merenje i imalac, odnosno korisnik radio-stanice. U slučaju elektronskog potpisivanja izveštaja, izveštaj se dostavlja isključivo u elektronskom obliku, u skladu sa zakonom kojim se uređuje elektronski dokument, elektronska identifikacija i usluge od poverenja u elektronskom poslovanju. U suprotnom, izveštaj se dostavlja i u papirnom obliku. Forma i sadržina, kao i način popunjavanja obrasca izveštaja utvrđeni su u uputstvima za merenje, koje donosi Regulator, posebno za svaki tip radio-stanice.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-25/st-2"
+    },
+    {
+     "tekst": "Izvršilac tehničkog pregleda, pored izveštaja, dostavlja i podatke o statusu obavljenog tehničkog pregleda i dokumentaciju u skladu sa uputstvima iz člana 7. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-25/st-3"
+    },
+    {
+     "tekst": "Kada izvršilac tehničkog pregleda ustanovi da su izmereni parametri u propisanim granicama i da su ispunjeni svi uslovi propisani u postupku izdavanja pojedinačne dozvole, izvršilac tehničkog pregleda, u skladu sa stavom 2. ovog člana, dostavlja Regulatoru i imaocu, odnosno korisniku radio-stanice popunjene obrasce izveštaja u roku od 20 dana od dana kada je izvršen tehnički pregled. U suprotnom, smatraće se da tehnički pregled nije izvršen.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-25/st-4"
+    },
+    {
+     "tekst": "Ako Regulator utvrdi da nije izvršen tehnički pregled u roku utvrđenom rešenjem kojim se izdaje pojedinačna dozvola, Regulator može pokrenuti postupak za oduzimanje pojedinačne dozvole.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-25/st-5"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. TEHNIČKI PREGLED RADIO-STANICE",
+   "odeljak": "3. Postupak tehničkog pregleda",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kada izvršilac tehničkog pregleda ustanovi da izmereni parametri nisu u propisanim granicama ili nisu ispunjeni neki od uslova propisanih u pojedinačnoj dozvoli, konstatuje da radio-stanica ne ispunjava uslove tehničkog pregleda.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-26/st-1"
+    },
+    {
+     "tekst": "Obrazac izveštaja, u kome su posebno označeni parametri koji nisu u propisanim granicama ili uslovi koji nisu zadovoljeni, dostavlja se Regulatoru i imaocu, odnosno korisniku radio-stanice u roku od deset dana od dana obavljanja tehničkog pregleda. U tom slučaju imalac, odnosno korisnik radio-stanice je dužan da otkloni navedene nedostatke i da nakon toga ponovi postupak za obavljanje tehničkog pregleda u roku ne dužem od 30 dana od dana prijema izveštaja ili da Regulatoru podnese zahtev za usklađivanje podataka iz pojedinačne dozvole sa stanjem utvrđenim tokom tehničkog pregleda, ukoliko su za to ispunjeni propisani uslovi, u roku ne dužem od 30 dana od dana prijema izveštaja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-26/st-2"
+    },
+    {
+     "tekst": "Ako lice ovlašćeno za vršenje merenja i ispitivanja pri merenju utvrdi da radio-stanica generiše sporedne emisije iznad nivoa propisanog u standardima, tehničkim uputstvima i propisima iz člana 7. ovog pravilnika, koje mogu da izazovu smetnje u radu drugih elektronskih komunikacionih uređaja, a posebno u radiofrekvencijskim opsezima namenjenim za rad organa odbrane i bezbednosti, hitnih službi, rad vazduhoplovnih, pomorskih i radionavigacijskih službi i radio-komunikacije na unutrašnjim plovnim putevima, u obavezi je da bez odlaganja o tome obavesti Regulatora i imaoca, odnosno korisnika radio-stanice i da popunjen obrazac izveštaja, u kome su posebno označeni parametri koji nisu u propisanim granicama, dostavi Regulatoru u roku od pet dana od dana kada je merenje izvršeno.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-26/st-3"
+    },
+    {
+     "tekst": "U slučaju da imalac, odnosno korisnik radio-stanice ne završi postupak tehničkog pregleda u roku iz stava 2. ovog člana, Regulator podnosi prijavu nadležnoj inspekciji.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-26/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. TEHNIČKI PREGLED RADIO-STANICE",
+   "odeljak": "3. Postupak tehničkog pregleda",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Rezultati tehničkog pregleda se unose u bazu podataka koju vodi Regulator u skladu sa Zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-27/st-1"
+    },
+    {
+     "tekst": "Regulator vrši proveru rezultata obavljenog tehničkog pregleda kad tehnički pregled obavlja lice ovlašćeno za vršenje merenja i ispitivanja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-27/st-2"
+    },
+    {
+     "tekst": "Regulator na svojoj veb prezentaciji vodi ažuran registar izveštaja tehničkih pregleda.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-27/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. TEHNIČKI PREGLED RADIO-STANICE",
+   "odeljak": "4. Naknada za tehnički pregled",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za tehnički pregled koji obavlja Regulator plaća se naknada propisana opštim aktom kojim se uređuju takse za pružanje usluga iz nadležnosti Regulatora.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-28/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. ZAŠTITA OD SMETNJI",
+   "odeljak": "1. Pojam",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zaštita od smetnji iz člana 8. stav 1. tačka 3) ovog pravilnika obuhvata poslove merenja, ispitivanja i utvrđivanje uzroka smetnji u cilju omogućavanja nesmetanog rada radio-stanica u skladu sa dobijenim pojedinačnim dozvolama ili ovlašćenjima.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-29/st-1"
+    },
+    {
+     "tekst": "Aktivnosti koje se preduzimaju u cilju zaštite od smetnji odnose se na:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-29/st-2/t-1",
+       "tekst": "1) preduzimanje preventivnih mera;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-29/st-2/t-2",
+       "tekst": "2) otkrivanje i ispitivanje uzroka smetnji;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-29/st-2/t-3",
+       "tekst": "3) preduzimanje mera za otklanjanje smetnji."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-29/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. ZAŠTITA OD SMETNJI",
+   "odeljak": "2. Preventivne mere",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Regulator u cilju zaštite od smetnji preduzima sledeće preventivne mere u okviru upravljanja radiofrekvencijskim spektrom:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-30/st-1/t-1",
+       "tekst": "1) planira korišćenje radiofrekvencijskog spektra i u vezi sa tim priprema plan namene radiofrekvencijskih opsega i donosi planove raspodele radio-frekvencija, saglasno Zakonu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-30/st-1/t-2",
+       "tekst": "2) otkriva i prijavljuje nadležnim organima promet radio-stanica čije tehničke karakteristike nisu usklađene sa planom namene radiofrekvencijskih opsega;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-30/st-1/t-3",
+       "tekst": "3) otkriva neovlašćeno korišćenje radiofrekvencijskog spektra;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-30/st-1/t-4",
+       "tekst": "4) obavlja tehničke preglede i kontroliše obavljanje tehničkih pregleda od strane lica ovlašćenih za vršenje merenja i ispitivanja, na način koji je uređen odredbama ovog pravilnika i propisima donetim na osnovu Zakona;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-30/st-1/t-5",
+       "tekst": "5) meri nivoe elektromagnetskog polja emisija u radiofrekvencijskom spektru;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-30/st-1/t-6",
+       "tekst": "6) vrši neposrednu kontrolu opreme na emisionim lokacijama."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-30/st-1"
+    },
+    {
+     "tekst": "Kontrola iz stava 1. tačke 6) ovog člana podrazumeva evidentiranje emisione opreme i proveru emisionih parametara merenjem iz etra ili konduktivno. U slučaju potrebe, Regulator može da zahteva od imaoca pojedinačne dozvole da omogući pristup emisionoj lokaciji, odnosno emisionoj opremi, u skladu sa Zakonom i propisima donetim na osnovu njega.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-30/st-2"
+    },
+    {
+     "tekst": "Kada Regulator u svom zahtevu navede potrebu za obavljanjem konduktivnih merenja, obavezno je prisustvo tehničkog lica ovlašćenog od strane imaoca pojedinačne dozvole.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-30/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. ZAŠTITA OD SMETNJI",
+   "odeljak": "3. Otkrivanje i istraživanje uzroka smetnji",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Regulator na osnovu prijave smetnje otkriva i istražuje uzroke njenog nastanka. Pod smetnjom se podrazumevaju slučajevi u kojima nisu zadovoljeni odnosi zaštite željenog i neželjenog signala, kada nivo neželjenog signala na ulazu prijemnika premašuje prag propisane osetljivosti prijemnika, kada nivo signala drugog izvora prouzrokuje smanjenje efektivne osetljivosti prijemnika, kada nisu ispunjeni uslovi elektromagnetske kompatibilnosti i drugi slučajevi u kojima je ugrožen prenos informacija posredstvom radiokomunikacionih sistema i uređaja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-31/st-1"
+    },
+    {
+     "tekst": "Prijava smetnje dostavlja se Regulatoru na obrascu za prijavu smetnji koji je dat u Prilogu 3, koji je koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-31/st-2"
+    },
+    {
+     "tekst": "Prijava može biti dostavljena elektronskim putem ili putem pošte.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-31/st-3"
+    },
+    {
+     "tekst": "Regulator uzima u postupak obrade prijave smetnji iz drugih država pod uslovom da su poslate od strane organa tih država nadležnih za upravljanje radiofrekvencijskim spektrom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-31/st-4"
+    },
+    {
+     "tekst": "Ispitivanje uzroka smetnji se zasniva na merenjima komponenata radiofrekvencijskog spektra opremom u fiksnim, mobilnim ili prenosnim kontrolno-mernim stanicama, kao i konduktivnim merenjima, a obuhvata lociranje izvora i određivanje prirode smetnji.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-31/st-5"
+    },
+    {
+     "tekst": "Operatori javnih elektronskih komunikacionih mreža dužni su da obavljaju poslove merenja, ispitivanja i utvrđivanja uzroka smetnji i preduzimaju mere za njihovo otklanjanje unutar svoje elektronske komunikacione mreže.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-31/st-6"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. ZAŠTITA OD SMETNJI",
+   "odeljak": "4. Otklanjanje smetnje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ukoliko se utvrdi da je uzrok nastanka smetnje nepravilnost u korišćenju radiofrekvencijskog spektra, koje stvaraju radio-stanice, radio-sistemi i druga radio-oprema ili druga elektronska komunikaciona oprema van elektronskih komunikacionih mreža operatora, otklanjanje smetnje se obavlja po postupku za otklanjanje nepravilnosti utvrđenim ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-32/st-1"
+    },
+    {
+     "tekst": "Kada kontrolor u postupku kontrole korišćenja radiofrekvencijskog spektra, odnosno ispitivanja smetnje, utvrdi da su uzrok smetnje emisije radio-stanice iz strane države, sačinjava izveštaj na obrascu koji je uređen u skladu sa Pravilnikom o radio-komunikacijama. Regulator izveštaj o smetnji, bez odlaganja, dostavlja nadležnom organu države pod čijom je jurisdikcijom predmetna radio-stanica.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-32/st-2"
+    },
+    {
+     "tekst": "Obrazac izveštaja iz stava 2. ovog člana, na srpskom i engleskom jeziku, dat je u Prilogu 4, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-32/st-3"
+    },
+    {
+     "tekst": "U slučaju da se ispitivanjem utvrdi da izvor smetnje ne pripada elektronskoj komunikacionoj opremi, radio-opremi ili terminalnoj opremi, vrši se merenje nivoa elektromagnetskog polja koje stvara taj izvor na definisanim rastojanjima od izvora i upoređivanje tog nivoa sa zahtevima kojima se obezbeđuje elektromagnetska kompatibilnost. Ako se merenjem utvrdi mogućnost prekoračenja propisanih zahteva, Regulator podnosi prijavu nadležnoj tržišnoj inspekciji.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-32/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. ZAŠTITA OD SMETNJI",
+   "odeljak": "5. Mere za otklanjanje nepravilnosti i štetnih smetnji u hitnim slučajevima",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Regulator preduzima hitne mere ako je nepravilnostima u korišćenju radiofrekvencijskog spektra, uključujući pojavu štetnih smetnji, ugrožen rad organa odbrane i bezbednosti, hitnih službi, rad vazduhoplovnih, pomorskih i radionavigacijskih službi, kao i radio-komunikacije na unutrašnjim plovnim putevima.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-33/st-1"
+    },
+    {
+     "tekst": "Po otkrivanju nepravilnosti, kontrolor upućuje zahtev nadziranom subjektu da odmah otkloni uzrok nepravilnosti, što može podrazumevati i prekid rada uređaja u čijem radu su uočene nepravilnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-33/st-2"
+    },
+    {
+     "tekst": "Ako nadzirani subjekt ne postupi u skladu sa zahtevom iz stava 2. ovog člana, Regulator o tome obaveštava nadležnu inspekciju.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-33/st-3"
+    },
+    {
+     "tekst": "O preduzetim radnjama, kontrolor je u obavezi da sačini službenu belešku ili stručni nalaz, koji sadrži odgovarajući prilog (izveštaj o nepravilnosti korišćenja radiofrekvencijskog spektra, zapisnik o kontroli).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-33/st-4"
+    },
+    {
+     "tekst": "Proceduru sprovođenja hitnih mera za otklanjanje nepravilnosti, Regulator može urediti u posebnim sporazumima o međusobnoj saradnji sa odgovarajućim službama, organima i organizacijama.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-33/st-5"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. ZAŠTITA OD SMETNJI",
+   "odeljak": "6. Upotreba uređaja za ometanje radio-komunikacija",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upotreba uređaja namenjenih za ometanje radio-komunikacija nije dozvoljena, osim za potrebe organa odbrane i bezbednosti.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-34/st-1"
+    },
+    {
+     "tekst": "U drugim slučajevima upotreba uređaja namenjenih za ometanje radio-komunikacija se smatra neovlašćenim korišćenjem radiofrekvencijskog spektra.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-34/st-2"
+    },
+    {
+     "tekst": "Ukoliko se utvrdi da je uzrok smetnje upotreba uređaja namenjenih za ometanje radio-komunikacija, koje koriste organi iz stava 1. ovog člana, Regulator od nadležnog organa traži informacije o približnoj zoni i predviđenom trajanju ometanja radio-komunikacija.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-34/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. ZAŠTITA OD SMETNJI",
+   "odeljak": "7. Zaštita od smetnji u prijemu digitalnog televizijskog signala prouzrokovanih radom baznih stanica u opsezima 700 MHz i 800 MHz",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Bazne stanice u javnoj mobilnoj elektronskoj komunikacionoj mreži koje rade u radiofrekvencijskom opsegu 703–733/758–788 MHz i 791–821/832–862 MHz u određenim slučajevima mogu prouzrokovati smetnje u prijemu digitalnog televizijskog signala.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-35/st-1"
+    },
+    {
+     "tekst": "U slučaju pojave smetnje iz stava 1. ovog člana, Regulator koordinira međusobnu saradnju operatora javne mobilne komunikacione mreže sa jedne strane i operatora elektronske komunikacione mreže za distribuciju medijskih sadržaja terestričkim putem ili operatora multipleksa, u cilju pronalaženja tehnoloških rešenja za upravljanje smetnjama i njihovo otklanjanje.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-35/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o načinu kontrole korišćenja radio-frekvencijskog spektra, obavljanja tehničkih pregleda i zaštite od štetnih smetnji („Službeni glasnik RS”, br. 60/11, 35/13 i 16/15).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-36/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-36"
+  },
+  {
+   "broj": "37",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Lica sa kojima je Regulator zaključio ugovor o obavljanju merenja i ispitivanja do stupanja na snagu ovog pravilnika nastavljaju sa obavljanjem tehničkih pregleda radio-stanica do formiranja, u skladu sa Zakonom, registra lica ovlašćenih za vršenje merenja i ispitivanja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-37/st-1"
+    },
+    {
+     "tekst": "Postupci koji su započeti do stupanja na snagu ovog pravilnika okončavaju se u skladu sa propisima po kojima su započeti.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-37/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-37"
+  },
+  {
+   "broj": "38",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-38/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-koriscenja-radiofrekvencijskog-spektra-obavljanja-tehnickih-pr/cl-38"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "38",
+   "tekst": [
+    "Broj 001713129 2024 50911 001 000 012 005 04 009",
+    "U Beogradu, 12. jula 2024. godine",
+    "Predsednik Saveta,",
+    "Dragan Kovačević, s.r.",
+    "Prilozi",
+    "Prilog 1 – Obrazac izveštaja o nepravilnosti korišćenja radiofrekvencijskog spektra",
+    "Prilog 2 – Obrazac zapisnika o kontroli radiofrekvencijskog spektra",
+    "Prilog 3 – Obrazac za prijavu smetnje",
+    "Prilog 4 – Obrazac međunarodnog izveštaja o štetnoj smetnji"
+   ]
+  }
+ ]
+}

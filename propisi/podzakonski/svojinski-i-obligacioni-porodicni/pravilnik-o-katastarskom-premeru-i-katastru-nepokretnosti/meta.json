@@ -1,0 +1,80 @@
+{
+  "id": "pravilnik-o-katastarskom-premeru-i-katastru-nepokretnosti",
+  "naziv": "Pravilnik o katastarskom premeru i katastru nepokretnosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Republičkog geodetskog zavoda",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "181"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "1. Premer i katastar"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-01-29"
+    },
+    {
+      "broj": "88/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-10-28"
+    },
+    {
+      "broj": "7/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-02-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a50c6d1f-fa8b-433d-9b4b-eafd1f3e1371",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a50c6d1f-fa8b-433d-9b4b-eafd1f3e1371?lawActId=427774",
+    "pis_guid": "a50c6d1f-fa8b-433d-9b4b-eafd1f3e1371",
+    "pis_id": 427774,
+    "verzija_guid": "6075E12F-EFED-40F0-A61B-CC39082C2D37",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2016/7/2",
+    "glasnici_u_pis": [
+      "7/2016",
+      "88/2016",
+      "7/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "43a2d1ab3633bd274a297ba8c9db05395eab78c7c0f9f957e1c411863a1f91a8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 96 brojeva članova: 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 …"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-sadrzini-rudarskih-projekata",
+  "naziv": "Pravilnik o sadržini rudarskih projekata",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar nadležan za poslove rudarstva",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 29. Zakona o rudarstvu (“Službeni glasnik RS”, broj 44/95)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "4. Rude i geološka istraživanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1997-06-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7124d247-2faf-46bc-a4ea-10925249ca76",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7124d247-2faf-46bc-a4ea-10925249ca76?lawActId=418942",
+    "pis_guid": "7124d247-2faf-46bc-a4ea-10925249ca76",
+    "pis_id": 418942,
+    "verzija_guid": "C1CF291D-AD1E-4C80-B075-5001564F01DC",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/1997/27/2",
+    "glasnici_u_pis": [
+      "27/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d112b4c83c0269391508372d4c9bbc9e8b551b7cef5b76f67f5a9fdd5b0439d3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

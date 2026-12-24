@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-strucnoj-spremi-strucnoj-obuci-ispitima-dozvolama-i-ovlascenjima-osoblja-sluzb",
+  "naziv": "Pravilnik o stručnoj spremi, stručnoj obuci, ispitima, dozvolama i ovlašćenjima osoblja službe veze kontrole letenja",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 265. Zakona o vazdušnoj plovidbi (“Službeni list SFRJ”, br. 45/86), predsednik Saveznog komiteta za saobraćaj i veze propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/1988",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1988-02-12"
+    },
+    {
+      "broj": "20/1992",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1992-03-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "20/1992",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/694153f2-9ff4-4cbc-ba6f-773b8fa78be6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/694153f2-9ff4-4cbc-ba6f-773b8fa78be6?lawActId=413723",
+    "pis_guid": "694153f2-9ff4-4cbc-ba6f-773b8fa78be6",
+    "pis_id": 413723,
+    "verzija_guid": "F2340328-26A8-47B8-8AAC-11B551BD808D",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1988/12/4",
+    "glasnici_u_pis": [
+      "12/1988",
+      "20/1992"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ec64183d68b66e08ab0bb8a9925a69dcb341bb072159585a83b8c49b8ec94735",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

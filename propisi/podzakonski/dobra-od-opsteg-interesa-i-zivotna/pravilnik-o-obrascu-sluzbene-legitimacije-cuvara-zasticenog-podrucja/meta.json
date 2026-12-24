@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-obrascu-sluzbene-legitimacije-cuvara-zasticenog-podrucja",
+  "naziv": "Pravilnik o obrascu službene legitimacije čuvara zaštićenog područja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede i zaštite životne sredine",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "110"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "12. Zaštita prirode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "117/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-10-29"
+    },
+    {
+      "broj": "97/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-11-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "97/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/27d4e788-f53e-42ff-9cac-c991ac40d3eb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/27d4e788-f53e-42ff-9cac-c991ac40d3eb?lawActId=423316",
+    "pis_guid": "27d4e788-f53e-42ff-9cac-c991ac40d3eb",
+    "pis_id": 423316,
+    "verzija_guid": "59C76E0A-196B-452D-85C0-85075BF35761",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2014/117/7",
+    "glasnici_u_pis": [
+      "117/2014",
+      "97/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1c8cec89c3911c22d8fab9c9e91985bb200b773ff795d923898b57d795b6a577",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

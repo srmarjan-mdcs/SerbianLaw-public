@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-nacinu-vodjenja-evidencije-o-clanovima-porodice-lica-na-obaveznoj-vojnoj-sluzb",
+  "naziv": "Pravilnik o načinu vođenja evidencije o članovima porodice lica na obaveznoj vojnoj službi",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-ostvarivanju-zastite-clanova-porodice-lica-na-obaveznoj-vojnoj-sluzbi",
+      "clanovi": [
+        "13"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "2. Vojska Srbije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/1980",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1980-06-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/1980",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/efa0b4db-af74-4aec-b58b-104772b6a485",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/efa0b4db-af74-4aec-b58b-104772b6a485?lawActId=425837",
+    "pis_guid": "efa0b4db-af74-4aec-b58b-104772b6a485",
+    "pis_id": 425837,
+    "verzija_guid": "078AF081-71DE-4C12-8950-84BE246AB09A",
+    "eli": "/eli/rep/sgsrs/ministarstva/pravilnik/1980/27/1",
+    "glasnici_u_pis": [
+      "27/1980"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ddff374ecedebca30429b8ea745bd486b8bc6ab2872204854701cdde09631fde",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-registru-istrazivaca-i-pripravnika-za-poslove-istrazivanja",
+  "naziv": "Pravilnik o registru istraživača i pripravnika za poslove istraživanja",
+  "vrsta": "pravilnik",
+  "donosilac": "Republički sekretar za obrazovanje, nauku i fizičku kulturu",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 29. Zakona o naučnoistrživačkoj delatnosti („Službeni glasnik SRS“, broj 12/90)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "4. Naučnoistraživačka delatnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/1990",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1990-12-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/1990",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/074ef466-80b1-45fb-9c6c-b899d872413b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/074ef466-80b1-45fb-9c6c-b899d872413b?lawActId=422295",
+    "pis_guid": "074ef466-80b1-45fb-9c6c-b899d872413b",
+    "pis_id": 422295,
+    "verzija_guid": "5997F242-436B-460B-9C91-4C2554DB947D",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/1990/17/2",
+    "glasnici_u_pis": [
+      "17/1990"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "075b70f4c30a50a1a6d71d0f85e87c78874e45de767e39f44477e82a32f88e30",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

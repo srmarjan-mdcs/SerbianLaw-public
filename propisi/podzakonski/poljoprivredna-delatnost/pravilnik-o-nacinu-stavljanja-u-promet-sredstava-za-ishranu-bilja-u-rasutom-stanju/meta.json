@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-nacinu-stavljanja-u-promet-sredstava-za-ishranu-bilja-u-rasutom-stanju",
+  "naziv": "Pravilnik o načinu stavljanja u promet sredstava za ishranu bilja u rasutom stanju",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-sredstvima-za-ishranu-bilja-i-oplemenjivacima-zemljista",
+      "clanovi": [
+        "26"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "106/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-12-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "106/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d131aea2-988e-4c8b-8c67-9090c26f7cfd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d131aea2-988e-4c8b-8c67-9090c26f7cfd?lawActId=422245",
+    "pis_guid": "d131aea2-988e-4c8b-8c67-9090c26f7cfd",
+    "pis_id": 422245,
+    "verzija_guid": "7FA01F46-54A9-4F18-8765-C303A14D51A7",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2009/106/5",
+    "glasnici_u_pis": [
+      "106/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "86ddfb961a832f3df56b0663bd6256c0520bddd09511b6061f38cceebb0fea23",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

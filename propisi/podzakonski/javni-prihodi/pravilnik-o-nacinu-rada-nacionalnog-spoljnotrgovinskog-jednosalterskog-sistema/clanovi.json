@@ -1,0 +1,757 @@
+{
+ "akt": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema",
+ "verzija": "120/2026",
+ "uvod": [
+  "Na osnovu člana 15. stav 1. Zakona o Nacionalnom spoljnotrgovinskom jednošalterskom sistemu („Službeni glasnik RS”, broj 109/25, u daljem tekstu: Zakon), člana 17. stav 1. i člana 24. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 74/12 – ispravka US, 7/14 – US, 44/14, 30/18 – dr. zakon),",
+  "Ministar finansija donosi",
+  "PRAVILNIK",
+  "o načinu rada nacionalnog spoljnotrgovinskog jednošalterskog sistema",
+  "\"Službeni glasnik RS\", broj 120 od 27. novembra 2026."
+ ],
+ "sluzbeni_glasnik": [
+  "120/2026"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se uređuju:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-1/st-1/t-1",
+       "tekst": "1) bliži uslovi i način određivanja nivoa pristupa Sistemu (u daljem tekstu: Sistem) od strane operatera sistema;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-1/st-1/t-2",
+       "tekst": "2) funkcionisanje i razmena podataka u okviru Sistema;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-1/st-1/t-3",
+       "tekst": "3) predmet i sadržina sporazuma o saradnji između operatera sistema i internog korisnika;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-1/st-1/t-4",
+       "tekst": "4) spisak i dinamika uključivanja internih korisnika u Sistem;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-1/st-1/t-5",
+       "tekst": "5) spisak odluka koje se dostavljaju putem Sistema;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-1/st-1/t-6",
+       "tekst": "6) vrste izveštaja i uslove i način izveštavanja iz Sistema."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-1/st-1"
+    },
+    {
+     "tekst": "Pojmovi upotrebljeni u ovom pravilniku imaju značenje utvrđeno Zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-1/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Komunikacija, dostavljanje i elektronsko obaveštavanje između eksternih korisnika, internih korisnika i operatera sistema vrše se putem Sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-2/st-1"
+    },
+    {
+     "tekst": "Komunikacija iz stava 1. ovog člana vrši se nezavisno od toga da li interni korisnik koristi sopstveni informacioni sistem ili pristupa Sistemu putem korisničkog interfejsa Sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-2/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. REGISTRACIJA I OVLAŠĆENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Registracija korisnika vrši se upotrebom sredstava elektronske identifikacije, u skladu sa propisima kojima se uređuju elektronski dokument, elektronska identifikacija i usluge od poverenja u elektronskom poslovanju.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-3/st-1"
+    },
+    {
+     "tekst": "Operater sistema može vršiti proveru podataka iz službenih evidencija.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-3/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. REGISTRACIJA I OVLAŠĆENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Eksterni korisnik može putem Sistema ovlastiti jedno ili više lica za postupanje.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-4/st-1"
+    },
+    {
+     "tekst": "Ovlašćenje može biti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-4/st-2/t-1",
+       "tekst": "1) opšte;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-4/st-2/t-2",
+       "tekst": "2) posebno."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-4/st-2"
+    },
+    {
+     "tekst": "Lice kome se dodeljuje ovlašćenje prethodno se registruje u Sistemu upotrebom sredstva elektronske identifikacije, u skladu sa članom 3. stav 1. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-4/st-3"
+    },
+    {
+     "tekst": "Ovlašćeno lice prihvata ili odbija ovlašćenje putem Sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-4/st-4"
+    },
+    {
+     "tekst": "Posebno ovlašćenje može biti ograničeno na:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-4/st-5/t-1",
+       "tekst": "1) postupanje pred određenim internim korisnikom;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-4/st-5/t-2",
+       "tekst": "2) postupanje u određenom ili pojedinačnom zahtevu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-4/st-5/t-3",
+       "tekst": "3) određenu ispravu ili vrstu isprave;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-4/st-5/t-4",
+       "tekst": "4) određeni vremenski period."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-4/st-5"
+    },
+    {
+     "tekst": "Ovlašćeno lice pristupa Sistemu korišćenjem sopstvenog sredstva elektronske identifikacije.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-4/st-6"
+    },
+    {
+     "tekst": "Eksterni korisnik i zastupnik odgovorni su za tačnost podataka unetih u zahtev i priloge koji se unose u Sistem.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-4/st-7"
+    },
+    {
+     "tekst": "Eksterni korisnik može putem Sistema izmeniti ili opozvati ovlašćenje.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-4/st-8"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. FUNKCIONISANJE I RAZMENA PODATAKA U OKVIRU SISTEMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtevi i dokumenti podnose se putem Sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-5/st-1"
+    },
+    {
+     "tekst": "Dokumentacija, isprave i odluke koje se podnose putem Sistema potpisuju se i overavaju u skladu sa Zakonom i propisima kojima se uređuju elektronski dokument, elektronska identifikacija i usluge od poverenja u elektronskom poslovanju.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-5/st-2"
+    },
+    {
+     "tekst": "Izuzetno od stava 2. ovog člana, do ispunjenja tehničko-tehnoloških uslova, dokumentacija, isprave i odluke mogu se podnositi i dostavljati i u obliku skeniranog dokumenta snabdevenog tradicionalnim metodama identifikacije, u skladu sa Zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-5/st-3"
+    },
+    {
+     "tekst": "U slučaju iz stava 3. ovog člana, podnošenje i dostavljanje dokumentacije, isprava i odluka omogućava se i u skladu sa zakonom kojim se uređuje opšti upravni postupak.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-5/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. FUNKCIONISANJE I RAZMENA PODATAKA U OKVIRU SISTEMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U Sistemu se koriste jedinice mere utvrđene tehničkim standardima i šifarnicima, u skladu sa Tehničkim uputstvom koje sadrži tehnička objašnjenja o načinu korišćenja Sistema i koje operater sistema objavljuje i ažurira na javnoj stranici portala Sistema (u daljem tekstu: Tehničko uputstvo).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-6/st-1"
+    },
+    {
+     "tekst": "Sistem koristi tehničke standarde i šifarnike radi ujednačenog unosa, razmene i obrade podataka.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-6/st-2"
+    },
+    {
+     "tekst": "Šifarnici naročito obuhvataju:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-6/st-3/t-1",
+       "tekst": "1) šifarnik dozvola i isprava;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-6/st-3/t-2",
+       "tekst": "2) šifarnik mernih jedinica;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-6/st-3/t-3",
+       "tekst": "3) šifarnik država i teritorija;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-6/st-3/t-4",
+       "tekst": "4) šifarnik organa i institucija;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-6/st-3/t-5",
+       "tekst": "5) druge šifarnike neophodne za funkcionisanje Sistema."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-6/st-3"
+    },
+    {
+     "tekst": "Eksterni i interni korisnici koriste šifarnike dostupne u Sistemu.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-6/st-4"
+    },
+    {
+     "tekst": "Operater sistema obezbeđuje dostupnost, ažuriranje i održavanje šifarnika koji se koriste u Sistemu.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-6/st-5"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. FUNKCIONISANJE I RAZMENA PODATAKA U OKVIRU SISTEMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sistem obezbeđuje elektronsku razmenu podataka i dokumenata između eksternih korisnika, internih korisnika i operatera sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. FUNKCIONISANJE I RAZMENA PODATAKA U OKVIRU SISTEMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Plaćanje putem Sistema može se vršiti elektronski, u skladu sa propisima kojima se uređuju elektronska plaćanja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-8/st-1"
+    },
+    {
+     "tekst": "Sistem automatski povezuje potvrdu o izvršenom plaćanju sa zahtevom i dokumentacijom podnetom putem Sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-8/st-2"
+    },
+    {
+     "tekst": "Kada plaćanje nije izvršeno elektronskim putem, dokaz o izvršenom plaćanju dostavlja se putem Sistema, u skladu sa Tehničkim uputstvom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-8/st-3"
+    },
+    {
+     "tekst": "Interni korisnici ažuriraju podatke o plaćanjima, taksama i instrukcijama za plaćanje u Sistemu i odgovorni su za tačnost i ažurnost tih podataka.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-8/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. FUNKCIONISANJE I RAZMENA PODATAKA U OKVIRU SISTEMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sistem obezbeđuje kvalifikovani elektronski vremenski žig, u skladu sa propisima kojima se uređuju elektronski dokument, elektronska identifikacija i usluge od poverenja u elektronskom poslovanju.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. FUNKCIONISANJE I RAZMENA PODATAKA U OKVIRU SISTEMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Razmena podataka između Sistema i informacionih sistema internih korisnika vrši se putem aplikativnog programskog interfejsa (API), u skladu sa Tehničkim uputstvom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-10/st-1"
+    },
+    {
+     "tekst": "Interni korisnici koji nemaju sopstveni informacioni sistem pristupaju Sistemu putem korisničkog interfejsa Sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-10/st-2"
+    },
+    {
+     "tekst": "Razmena, pristup i obrada podataka u Sistemu vrše se u skladu sa tehničkim standardima, merama informacione bezbednosti i Tehničkim uputstvom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-10/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. POSTUPANJE INTERNIH KORISNIKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Interni korisnici postupaju po zahtevima i dokumentaciji podnetoj putem Sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-11/st-1"
+    },
+    {
+     "tekst": "Interni korisnici vrše razmenu podataka upotrebom šifarnika i standarda podataka koji se koriste u Sistemu, u skladu sa Tehničkim uputstvom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-11/st-2"
+    },
+    {
+     "tekst": "Interni korisnici odgovorni su za podatke koje unose u Sistem.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-11/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. POSTUPANJE INTERNIH KORISNIKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Operater sistema kategoriše korisnike, odobrava pristup internim korisnicima Sistemu i može ukinuti pristup Sistemu u slučaju nepoštovanja uslova korišćenja ili bezbednosnih zahteva.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-12/st-1"
+    },
+    {
+     "tekst": "Pristup podacima, dokumentaciji i zahtevima određenog korisnika određuje zakonski zastupnik, odnosno ovlašćeno lice – administrator korisnika, u skladu sa Tehničkim uputstvom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-12/st-2"
+    },
+    {
+     "tekst": "Pristup, razmena i obrada podataka vrše se u skladu sa propisima kojima se uređuje zaštita podataka o ličnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-12/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. PREDMET I SADRŽINA SPORAZUMA O SARADNJI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Operater sistema i interni korisnik zaključuju sporazum o saradnji kojim se uređuju tehnički detalji obezbeđivanja podataka, korišćenja Sistema, otvaranja naloga internih korisnika i povezivanja informacionih sistema internih korisnika sa Sistemom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-13/st-1"
+    },
+    {
+     "tekst": "Sporazum o saradnji naročito sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-13/st-2/t-1",
+       "tekst": "1) nivo i obim pristupa Sistemu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-13/st-2/t-2",
+       "tekst": "2) način razmene podataka i dokumenata;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-13/st-2/t-3",
+       "tekst": "3) tehničke standarde;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-13/st-2/t-4",
+       "tekst": "4) mere bezbednosti i zaštite podataka;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-13/st-2/t-5",
+       "tekst": "5) postupanje u slučaju tehničkih smetnji;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-13/st-2/t-6",
+       "tekst": "6) način postupanja u vezi sa korisničkom podrškom;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-13/st-2/t-7",
+       "tekst": "7) određivanje kontakt osoba."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-13/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. VRSTE IZVEŠTAJA, USLOVI I NAČIN IZVEŠTAVANJA IZ SISTEMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sistem omogućava generisanje izveštaja o zahtevima, dostavljenim odlukama, izdatim ispravama i toku postupaka.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-14/st-1"
+    },
+    {
+     "tekst": "Izveštaji iz Sistema generišu se i dostavljaju u skladu sa propisima kojima se uređuje zaštita podataka o ličnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-14/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. BEZBEDNOST I ČUVANJE PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Operater sistema obezbeđuje zaštitu podataka u Sistemu, u skladu sa propisima kojima se uređuje zaštita podataka o ličnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-15/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. BEZBEDNOST I ČUVANJE PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sistem obezbeđuje evidentiranje aktivnosti korisnika, podnetih zahteva, izvršenih radnji i pristupa podacima.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-16/st-1"
+    },
+    {
+     "tekst": "Podaci o aktivnostima u Sistemu čuvaju se u skladu sa propisima kojima se uređuju zaštita podataka o ličnosti i elektronsko čuvanje dokumentarnog materijala.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-16/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. BEZBEDNOST I ČUVANJE PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Dokumentacija se čuva u elektronskom obliku, u skladu sa propisima kojima se uređuje elektronsko čuvanje dokumentarnog materijala.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-17/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "VIII. KORISNIČKA PODRŠKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Operater sistema obezbeđuje korisničku podršku za korišćenje Sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-18/st-1"
+    },
+    {
+     "tekst": "Interni korisnici određuju kontakt osobe za komunikaciju sa operaterom sistema i postupanje po pitanjima u vezi sa funkcionisanjem Sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-18/st-2"
+    },
+    {
+     "tekst": "Interni korisnici obezbeđuju blagovremeno postupanje po tehničkim i operativnim pitanjima od značaja za funkcionisanje Sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-18/st-3"
+    },
+    {
+     "tekst": "Način komunikacije, postupanja i pružanja korisničke podrške bliže se uređuje sporazumom o saradnji i Tehničkim uputstvom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-18/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": "VIII. KORISNIČKA PODRŠKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju tehničke nedostupnosti Sistema, operater sistema preduzima mere radi otklanjanja smetnji i obaveštava korisnike o nedostupnosti Sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-19/st-1"
+    },
+    {
+     "tekst": "Način postupanja u slučaju nedostupnosti Sistema bliže se uređuje Tehničkim uputstvom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-19/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "IX. UKLJUČIVANJE INTERNIH KORISNIKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Interni korisnici uključuju se u Sistem fazno, u skladu sa projektnim planom operatera sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-20/st-1"
+    },
+    {
+     "tekst": "U Sistem su uključeni sledeći interni korisnici:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-20/st-2/t-1",
+       "tekst": "1) Ministarstvo poljoprivrede, šumarstva i vodoprivrede – Uprava za veterinu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-20/st-2/t-2",
+       "tekst": "2) Ministarstvo poljoprivrede, šumarstva i vodoprivrede – Uprava za zaštitu bilja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-20/st-2/t-3",
+       "tekst": "3) Agencija za bezbednost saobraćaja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-20/st-2/t-4",
+       "tekst": "4) Ministarstvo kulture;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-20/st-2/t-5",
+       "tekst": "5) Republički zavod za zaštitu spomenika kulture;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-20/st-2/t-6",
+       "tekst": "6) Narodna biblioteka Srbije;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-20/st-2/t-7",
+       "tekst": "7) Agencija za lekove i medicinska sredstva Srbije;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-20/st-2/t-8",
+       "tekst": "8) Ministarstvo zdravlja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-20/st-2/t-9",
+       "tekst": "9) Direktorat za radijacionu i nuklearnu sigurnost i bezbednost Srbije;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-20/st-2/t-10",
+       "tekst": "10) Ministarstvo finansija – Uprava za duvan;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-20/st-2/t-11",
+       "tekst": "11) Ministarstvo građevinarstva, saobraćaja i infrastrukture;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-20/st-2/t-12",
+       "tekst": "12) Ministarstvo zaštite životne sredine;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-20/st-2/t-13",
+       "tekst": "13) Ministarstvo unutrašnje i spoljne trgovine."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-20/st-2"
+    },
+    {
+     "tekst": "Drugi državni organi i institucije mogu se naknadno uključiti u Sistem, u skladu sa Zakonom, ovim pravilnikom i tehničkim uslovima.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-20/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "IX. UKLJUČIVANJE INTERNIH KORISNIKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pristupanje Sistemu vrši se na osnovu zahteva za pristupanje operateru sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-21/st-1"
+    },
+    {
+     "tekst": "Operater sistema odobrava pristupanje nakon provere organizacionih, bezbednosnih i tehničkih uslova.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-21/st-2"
+    },
+    {
+     "tekst": "Tehničko i organizaciono usaglašavanje obuhvata:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-21/st-3/t-1",
+       "tekst": "1) testiranje razmene podataka;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-21/st-3/t-2",
+       "tekst": "2) usaglašavanje šifarnika i standarda podataka;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-21/st-3/t-3",
+       "tekst": "3) dodeljivanje nivoa pristupa;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-21/st-3/t-4",
+       "tekst": "4) uspostavljanje komunikacije sa korisničkom podrškom."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-21/st-3"
+    },
+    {
+     "tekst": "Interni korisnici koji nemaju sopstveni informacioni sistem pristupaju Sistemu putem internog portala Sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-21/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": "IX. UKLJUČIVANJE INTERNIH KORISNIKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Spisak odluka koje se dostavljaju putem Sistema, razvrstanih prema pojedinačnim internim korisnicima, a koja su od značaja za sprovođenje predviđenih postupaka, objavljuje i ažurira operater sistema u Tehničkom uputstvu.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-22/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": "X. ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjivaće se od 1. januara 2027. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-23/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema/cl-23"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "23",
+   "tekst": [
+    "Broj 003376389 2026 10520 041 003 012 001",
+    "U Beogradu, 25. novembar 2026. godine",
+    "Ministar,",
+    "Siniša Mali, s.r."
+   ]
+  }
+ ]
+}

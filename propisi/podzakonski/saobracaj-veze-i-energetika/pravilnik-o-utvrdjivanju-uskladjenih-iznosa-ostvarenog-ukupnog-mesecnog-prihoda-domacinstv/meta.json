@@ -1,0 +1,71 @@
+{
+  "id": "pravilnik-o-utvrdjivanju-uskladjenih-iznosa-ostvarenog-ukupnog-mesecnog-prihoda-domacinstv",
+  "naziv": "Pravilnik o utvrđivanju usklađenih iznosa ostvarenog ukupnog mesečnog prihoda domaćinstva, kao uslova za sticanje statusa energetski ugroženog kupca",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rudarstva i energetike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "4",
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Uredba o energetski ugroženom kupcu",
+      "pis_id": 440670,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-09-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "93/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/38b5cd46-34b7-4d9a-90c3-b2608f82e811",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/38b5cd46-34b7-4d9a-90c3-b2608f82e811?lawActId=440669",
+    "pis_guid": "38b5cd46-34b7-4d9a-90c3-b2608f82e811",
+    "pis_id": 440669,
+    "verzija_guid": "303ccea5-e95e-4655-bd71-c7012434fa2e",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2026/93/1",
+    "glasnici_u_pis": [
+      "93/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6a15e7673c8c60ec32ed8ef9a52a33214566666af1ecad2e3b677d79ad1f7244",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-nacionalnim-standardima-kodeksu-etike-i-pravilima-profesionalnog-ponasanja-lic",
+  "naziv": "Pravilnik o nacionalnim standardima, kodeksu etike i pravilima profesionalnog ponašanja licenciranog procenitelja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-proceniteljima-vrednosti-nepokretnosti",
+      "clanovi": [
+        "2"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "4. Založno pravo na pokretnim stvarima i nepokretnostima"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-05-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2e60adc5-89c6-49a0-83d9-8e357539f819",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2e60adc5-89c6-49a0-83d9-8e357539f819?lawActId=435453",
+    "pis_guid": "2e60adc5-89c6-49a0-83d9-8e357539f819",
+    "pis_id": 435453,
+    "verzija_guid": "A80652A0-B4DB-4420-BCA2-FF102BC658FD",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2023/37/1",
+    "glasnici_u_pis": [
+      "37/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "157fc32bbe79836cf3ff8c89a233550f1afb2f1035c1db0b32bf83ef77ebb4a1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

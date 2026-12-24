@@ -1,0 +1,862 @@
+{
+ "akt": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat",
+ "verzija": "33/2015",
+ "uvod": [
+  "Na osnovu člana 201. stav 5. tačka 8) Zakona o planiranju i izgradnji („Službeni glasnik RS”, br. 72/09, 81/09 – ispravka, 64/10 – US, 24/11, 121/12, 42/13 – US, 50/13 – US, 98/13 – US, 132/14 i 145/14),",
+  "Ministar građevinarstva, saobraćaja i infrastrukture donosi",
+  "PRAVILNIK",
+  "o sadržini i načinu vođenja i održavanja Centralnog registra planskih dokumenata, informacionog sistema o stanju u prostoru i lokalnog informacionog sistema i digitalnom formatu dostavljanja planskih dokumenata",
+  "\"Službeni glasnik RS\", broj 33 od 9. aprila 2015."
+ ],
+ "sluzbeni_glasnik": [
+  "33/2015"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "1. Predmet uređivanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se propisuje sadržina i način vođenja i održavanja Centralnog registra planskih dokumenata, Informacionog sistema o stanju u prostoru i lokalnog informacionog sistema planskih dokumenata kao i digitalnih formata dostavljanja planskih dokumenata.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Pojmovi",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-2/st-1/t-1",
+       "tekst": "1) Nacionalna infrastruktura geoprostornih podataka – NIGP (eng. National Spatial Data Infrastructure – NSDI), predstavlja integrisani sistem geoprostornih podataka, koji omogućava korisnicima da na sveobuhvatan način, identifikuju i pristupe prostornim informacijama dobijenim iz različitih izvora, od lokalnog, preko nacionalnog do globalnog nivoa;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-2/st-1/t-2",
+       "tekst": "2) Informacioni sistem o stanju u prostoru Republike Srbije (u daljem tekstu: Informacioni sistem o prostornom razvoju) je informacioni sistem na nacionlanom nivou u kome se prati stanje prostornog razvoja i stepen realizacije planskih rešenja;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-2/st-1/t-3",
+       "tekst": "3) izveštaj o stanju prostornog razvoja je godišnji dokument koji priprema ministarstvo nadležno za poslove prostornog planiranja, u kome se objavljuje: stepen realizacije planskih rešenja, vrednosti pokazatelja prostornog razvoja, promene u planskoj dokumentaciji izvršene u datoj godini i prikaz napredovanja u realizaciji Informacionog sistema o prostornom razvoju. Izveštaji se pripremaju na nacionalnom i pokrajinskom ili regionalnom nivou;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-2/st-1/t-4",
+       "tekst": "4) lokalni informacioni sistem planskih dokumenata i stanja u prostoru je informacini sistem na nivou jedinica lokalne samouprave u kome se prikupljaju podaci za potrebe Informacionog sistema o prostornom razvoju i druge sektorske informacione sisteme, sa ciljem objavljivanja godišnjih Izveštaja o stanju prostornog razvoja ili korišćenja u drugim strateško razvojnim dokumentima;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-2/st-1/t-5",
+       "tekst": "5) GIS – geografski informacioni sistemi su informacioni sistemi za upravljanje geoprostornim podacima, u kojima se skladište, integrišu, uređuju, analiziraju i prikazuju informacije o prostoru. GIS se sastoji od uređenih relacionih alfanumeričkih baza podataka i digitalnih interaktivnih karata na kojima su prikazani objekti, pojave i procesi odgovarajućim kartografskim znacima i drugim simbolima;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-2/st-1/t-6",
+       "tekst": "6) veb servisi označavaju aplikativne softverske sisteme zasnovane na GIS-u za potrebe Informacionog sistema o prostornom razvoju, a u cilju interoperabilnog povezivanja, komunikacije i razmene podataka pojedinačnih informacionih sistema koje vode nadležni organi, i to o: prirodnim resursima – zemljište, vode, šume, mineralne sirovine; infrastrukturi – transportna, energetska, vodoprivredna, telekomunikaciona; zaštićenim prirodnim i kulturnim dobrima; stanju životne sredine i drugim podacima;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-2/st-1/t-7",
+       "tekst": "7) interoperabilnost označava da je omogućena komunikacija i razmena podataka između pojedinačnih informacionih sistema koje vode nadležni organi, nezavisno od tehnologije, softvera i formata podataka koji su korišćeni prilikom izrade tih informacionih sistema, a za potrebe informacionog sistema prostornom razvoju;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-2/st-1/t-8",
+       "tekst": "8) PDF je portabl dokument format, digitalni format i oblik zapisa tekstualnog dokumenta i grafičkih prikaza, koji je nezavisan od softvera i hardvera uređaja na kome se nalazi tako da sadrži kompletan opis dokumenta (tekst, vektorska grafika, rasterske slike, kao i fontove za prikaz teksta)."
+      }
+     ],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Centralni registar planskih dokumenata",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Centralni registar planskih dokumenata (u daljem tekstu: Registar) vodi organ nadležan za poslove državnog premera i katastra, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-3/st-1"
+    },
+    {
+     "tekst": "U cilju efikasnijeg vođenja i održavanja, Registar se hijerarhijski organizuje po tematskim celinama:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-3/st-2/t-1",
+       "tekst": "1) prostorni planovi;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-3/st-2/t-2",
+       "tekst": "2) prostorni planovi iz nadležnosti autonomne pokrajine;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-3/st-2/t-3",
+       "tekst": "3) planski dokumenti za teritoriju lokalne samouprave;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-3/st-2/t-4",
+       "tekst": "4) dokumenti za sprovođenje prostornih planova;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-3/st-2/t-5",
+       "tekst": "5) urbanističko-tehnički dokumenti."
+      }
+     ],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-3/st-2"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Informacioni sistem o stanju u prostoru",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo nadležno za poslove prostornog planiranja i urbanizma za potrebe praćenja stanja u prostoru Republike Srbije, vodi Informacioni sistem o stanju u prostoru.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-4/st-1"
+    },
+    {
+     "tekst": "Informacioni sistem o prostornom razvoju se zasniva na sistemu ESPON pokazatelja i služi za praćenje promena u prostoru Republike Srbije, odnosno za praćenje sprovođenja Prostornog plana Republike Srbije i regionalnih prostornih planova.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-4/st-2"
+    },
+    {
+     "tekst": "Informacioni sistem o prostornom razvoju služi i za praćenje sprovođenja Programa implementacije Prostornog plana Republike Srbije i programa implementacije regionalnih prostornih planova.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-4/st-3"
+    },
+    {
+     "tekst": "Na osnovu podataka iz Informacionog sistema o prostornom razvoju priprema se godišnji izveštaj o realizaciji Prostornog plana Republike Srbije, odnosno regionalnog prostornog plana.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-4/st-4"
+    },
+    {
+     "tekst": "Izveštaje iz stava 4. ovog člana priprema ministarstvo nadležno za poslove prostornog planiranja u saradnji sa organom nadležnim za regionalni razvoj i drugim institucijama.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-4/st-5"
+    },
+    {
+     "tekst": "Za potrebe Informacionog sistema o prostornom razvoju, ministarstvo nadležno za poslove prostornog planiranja uspostavlja evidenciju prostornih planova u skladu sa odredbama ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-4/st-6"
+    },
+    {
+     "tekst": "Informacioni sistem o prostornom razvoju je zasnovan na GIS platformi i GIS tehnologijama.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-4/st-7"
+    },
+    {
+     "tekst": "Informacioni sistem o prostornom razvoju povezuje se sa NIGP.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-4/st-8"
+    },
+    {
+     "tekst": "Informacioni sistem o prostornom razvoju povezuje se sa informacionim sistemima o prirodnim resursima, infrastrukturi, zaštićenim prirodnim i kulturnim dobrima i drugim informacionim sistemima koje vode nadležni organi, posebne organizacije i druge institucije imaoci javnih ovlašćenja.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-4/st-9"
+    },
+    {
+     "tekst": "Informacioni sistem o prostornom razvoju povezuje se sa lokalnim informacionim sistemima planskih dokumenata i stanja u prostoru.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-4/st-10"
+    },
+    {
+     "tekst": "Povezivanje i razmena podataka obavlja se internetom, korišćenjem odgovarajućih veb servisa, na principima interoperabilnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-4/st-11"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "5. Lokalni informacioni sistem planskih dokumenata i stanja u prostoru",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nadležni organ jedinice lokalne samouprave za potrebe praćenja o stanju u prostoru obrazuje lokalni informacioni sistem planskih dokumenata i stanja u prostoru (u daljem tekstu: lokalni informacioni sistem).",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-5/st-1"
+    },
+    {
+     "tekst": "Sastavni deo lokalnog informacionog sistema su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-5/st-2/t-1",
+       "tekst": "1) planski dokumenti za teritoriju lokalne samouprave;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-5/st-2/t-2",
+       "tekst": "2) urbanističko-tehnički dokumenti;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-5/st-2/t-3",
+       "tekst": "3) podaci o stanju u prostoru."
+      }
+     ],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-5/st-2"
+    },
+    {
+     "tekst": "Lokalni informacioni sistem omogućava naročito sledeće funkcionalnosti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-5/st-3/t-1",
+       "tekst": "1) pretraživanje raspoloživih podataka;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-5/st-3/t-2",
+       "tekst": "2) uvid u raspoložive podatke stanja o prostoru;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-5/st-3/t-3",
+       "tekst": "3) analize postojećeg i planiranog stanja u prostoru;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-5/st-3/t-4",
+       "tekst": "4) upravljanje komunalnim i drugim sistemima."
+      }
+     ],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-5/st-3"
+    },
+    {
+     "tekst": "Lokalni informacioni sistem se zasniva na sistemu ESPON pokazatelja o stanju u prostoru i zahtevima INSPIRE direktive.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-5/st-4"
+    },
+    {
+     "tekst": "Republički organ nadležan za poslove državnog premera i katastra i ministarstvo nadležno za prostorno i urbanističko planiranje na zahtev jedinice lokalne samouprave obezbeđuje i pruža stručnu i tehničku pomoć za vođenje i održavanje lokalnog informacionog sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-5/st-5"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "6. Digitalni format dostavljanja planskih dokumenata",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prostorne planove za potrebe Registra dostavlja ministarstvo nadležno za prostorno planiranje, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-6/st-1/t-1",
+       "tekst": "1) Prostorni plan Republike Srbije;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-6/st-1/t-2",
+       "tekst": "2) regionalni prostorni planovi;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-6/st-1/t-3",
+       "tekst": "3) prostorni planovi područja posebne namene."
+      }
+     ],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-6/st-1"
+    },
+    {
+     "tekst": "Za potrebe Registra ministarstvo nadležno za prostorno planiranje dostavlja dokumenta za sprovođenje prostornih planova, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-6/st-2/t-1",
+       "tekst": "1) Program implementacije Prostornog plana Republike Srbije;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-6/st-2/t-2",
+       "tekst": "2) programi implementacije regionalnih prostornih planova."
+      }
+     ],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-6/st-2"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "6. Digitalni format dostavljanja planskih dokumenata",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prostorni planovi koji su u celosti na teritoriji autonomne pokrajine za potrebe Registra dostavlja nadležni organ autonomne pokrajine za poslove prostornog planiranja i urbanizma.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-7/st-1"
+    },
+    {
+     "tekst": "Za potrebe Registra nadležni organ autonomne pokrajine za poslove prostornog planiranja i urbanizma dostavlja i dokumente za sprovođenje prostornih planova iz nadležnosti autonomne pokrajine.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "6. Digitalni format dostavljanja planskih dokumenata",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Planski dokumenti iz nadležnosti lokalne samouprave za potrebe Registra dostavlja nadležni organ jedinice lokalne samouprave za poslove prostornog planiranja i urbanizma.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-8/st-1"
+    },
+    {
+     "tekst": "Republički organ nadležan za poslove državnog premera i katastra i ministarstvo nadležno za prostorno i urbanističko planiranje na zahtev jedinice lokalne samouprave obezbeđuje i pruža stručnu i tehničku pomoć u cilju ispunjavanja obaveza iz stava 1. ovog člana, odnosno za potrebe vođenja i održavanja lokalnog informacionog sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-8/st-2"
+    },
+    {
+     "tekst": "Urbanističko-tehničke dokumente za potrebe Registra dostavlja nadležni organ jedinice lokalne samouprave za poslove prostornog planiranja i urbanizma.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-8/st-3"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "7. Sadržina Registra",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sadržinu Registra čine sledeći dokumenti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-9/st-1/t-1",
+       "tekst": "1) akt o izradi, akt o donošenju, akt o izmeni i dopuni, akt o stavljanju van snage, akt o usklađivanju/preispitivanju/usaglašavanju;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-9/st-1/t-2",
+       "tekst": "2) tekstualni deo (zvanični – objavljeni tekstualni deo);"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-9/st-1/t-3",
+       "tekst": "3) grafički deo (zvanični – overeni grafički prikazi)."
+      }
+     ],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-9/st-1"
+    },
+    {
+     "tekst": "Sadržinu Registra čine sledeći podaci o planskim dokumentima:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-9/st-2/t-1",
+       "tekst": "1) zvaničan naziv planskog dokumenta;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-9/st-2/t-2",
+       "tekst": "2) skraćeni naziv planskog dokumenta (akronim, ukoliko postoji);"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-9/st-2/t-3",
+       "tekst": "3) nadležnost za donošenje;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-9/st-2/t-4",
+       "tekst": "4) izvor podataka (naziv i broj službenog glasila);"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-9/st-2/t-5",
+       "tekst": "5) veze i hiperveze (linkovi i hiperlinkovi), veze sa drugim planskim dokumentima, druge veze i podaci o delovima teritorija planskog dokumenta."
+      }
+     ],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-9/st-2"
+    },
+    {
+     "tekst": "Analitičko-dokumentaciona osnova planskih dokumenata sastavni je deo Registra.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-9/st-3"
+    },
+    {
+     "tekst": "U jedinicama lokalnih samouprava, gde je pored srpskog jezika u upotrebi jezik nacionalne manjine, nazivi u evidenciji ispisuju se i na jeziku nacionalne manjine.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-9/st-4"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "7. Sadržina Registra",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sadržinu Registra čine sledeći podaci o dokumentima za sprovođenje prostornih planova:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-10/st-1/t-1",
+       "tekst": "1) akt o usvajanju programa implementacije;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-10/st-1/t-2",
+       "tekst": "2) tekstualni deo programa implementacije;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-10/st-1/t-3",
+       "tekst": "3) tabelarni i grafički deo programa implementacije;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-10/st-1/t-4",
+       "tekst": "4) godišnji izveštaji o sprovođenju programa implementacije koje podnosi organ nadležan za prostorno planiranje, organu koji donosi program implementacije i"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-10/st-1/t-5",
+       "tekst": "5) drugi podaci u skladu sa zakonom i drugim propisima."
+      }
+     ],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "7. Sadržina Registra",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sadržinu Registra čine sledeći podaci o urbanističko-tehničkim dokumentima:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-11/st-1/t-1",
+       "tekst": "1) akt o potvrđivanju urbanističkog projekta;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-11/st-1/t-2",
+       "tekst": "2) naziv urbanističkog projekta;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-11/st-1/t-3",
+       "tekst": "3) tekstualni deo urbanističkog projekta;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-11/st-1/t-4",
+       "tekst": "4) grafički deo urbanističkog projekta;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-11/st-1/t-5",
+       "tekst": "5) akt o potvrđivanju projekta preparcelacije i parcelacije;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-11/st-1/t-6",
+       "tekst": "6) naziv projekta preparcelacije i parcelacije;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-11/st-1/t-7",
+       "tekst": "7) tekstualni i grafički deo projekta preparcelacije i parcelacije sa projektom geodetskog obeležavanja;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-11/st-1/t-8",
+       "tekst": "8) rešenje o formiranju katastarske parcele i rešenje o utvrđenju javnog interesa u slučaju da se preparcelacija radi za potrebe eksproprijacije;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-11/st-1/t-9",
+       "tekst": "9) projekat ispravke granica susednih parcela;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-11/st-1/t-10",
+       "tekst": "10) uslovi organa nadležnog za poslove urbanizma jedinice lokalne samouprave za projekat ispravke granica susednih parcela;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-11/st-1/t-11",
+       "tekst": "11) rešenje o formiranju katastarske parcele i"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-11/st-1/t-12",
+       "tekst": "12) drugi podaci u skladu sa zakonom i drugim propisima."
+      }
+     ],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "8. Sadržina lokalnog informacionog sistema",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Lokalni informacioni sistem sastoji se iz javno dostupnih komponenti, i to od:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-12/st-1/t-1",
+       "tekst": "1) dokumenata prostornog i urbanističkog planiranja teritorije lokalne samouprave:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-12/st-1/t-1/pt-1",
+         "tekst": "(1) planski dokumenti za teritoriju lokalne samouprave sa sadržinom propisanim ovim pravilnikom;"
+        },
+        {
+         "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-12/st-1/t-1/pt-2",
+         "tekst": "(2) dokumenti za sprovođenje prostornih planova koji se odnose na teritoriju lokalne samouprave sa sadržinom propisanim ovim pravilnikom;"
+        },
+        {
+         "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-12/st-1/t-1/pt-3",
+         "tekst": "(3) urbanističko-tehnički dokumenti sa sadržinom propisanom ovim pravilnikom."
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-12/st-1/t-2",
+       "tekst": "2) podataka o stanju u prostoru:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-12/st-1/t-2/pt-1",
+         "tekst": "(1) granice administrativnih i statističkih jedinica prema registru prostornih jedinica (u daljem tekstu: RPJ);"
+        },
+        {
+         "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-12/st-1/t-2/pt-2",
+         "tekst": "(2) digitalni katastarski planovi (u daljem tekstu: DKP) ili skenirani katastarski planovi u slučaju kada vektorski planovi nisu u službenoj upotrebi;"
+        },
+        {
+         "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-12/st-1/t-2/pt-3",
+         "tekst": "(3) topografske geografske karte, kao i druge tematske podloge po potrebi;"
+        },
+        {
+         "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-12/st-1/t-2/pt-4",
+         "tekst": "(4) ortofoto i satelitski snimci;"
+        },
+        {
+         "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-12/st-1/t-2/pt-5",
+         "tekst": "(5) obuhvati dokumenata prostornog i urbanističkog planiranja;"
+        },
+        {
+         "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-12/st-1/t-2/pt-6",
+         "tekst": "(6) namena površina;"
+        },
+        {
+         "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-12/st-1/t-2/pt-7",
+         "tekst": "(7) infrastruktura, javne službe, zaštita, turizam;"
+        },
+        {
+         "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-12/st-1/t-2/pt-8",
+         "tekst": "(8) godišnje vrednosti pokazatelja prostornog razvoja (prema pokazateljima iz programa implementacije)."
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-12/st-1/t-3",
+       "tekst": "3) funkcionalnosti sistema:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-12/st-1/t-3/pt-1",
+         "tekst": "(1) opšti pretraživač – za identifikaciju lokacije na bazi adrese ili"
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-12/st-1"
+    },
+    {
+     "tekst": "katastarske parcele, radi pregleda stanja u prostoru kao i važećih planova za konkretnu lokaciju;",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-12/st-2"
+    },
+    {
+     "tekst": "(2) pretraživnje prostornih i urbanističkih planova;",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-12/st-3"
+    },
+    {
+     "tekst": "(3) pretraživanje sprovođenja planova;",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-12/st-4"
+    },
+    {
+     "tekst": "(4) pregled raspoloživih prostornih podataka;",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-12/st-5"
+    },
+    {
+     "tekst": "(5) osnovni alati za merenje, obeležavanje lokacije i štampanjem u određenim razmerama;",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-12/st-6"
+    },
+    {
+     "tekst": "(6) servisi za unos primedbi građana za intervencije u prostoru.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-12/st-7"
+    },
+    {
+     "tekst": "Prostorni podaci mogu biti u rasterskom ili vektorskom formatu u zavisnosti od raspoloživosti.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-12/st-8"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "9. Održavanje i digitalni format",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Planski dokument koji se evidentira je važeći usvojen planski dokument.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-13/st-1"
+    },
+    {
+     "tekst": "Planski dokument se evidentira u izvornom formatu ili u preglednom formatu. Pod izvornim formatom u smislu ovog pravilnika podrazumeva se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-13/st-2/t-1",
+       "tekst": "1) za tekstualni deo otvoreni format (Open Document File) i"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-13/st-2/t-2",
+       "tekst": "2) za grafiku vektorski format propisan u skladu sa ovim pravilnikom. Pod preglednim formatom u smislu ovog pravilnika podrazumeva se portabl dokument format (pdf – Portable Document Format)."
+      }
+     ],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-13/st-2"
+    },
+    {
+     "tekst": "Planski dokumenti koji se vode u Registru uvode se i u toku pripreme sa odgovarajućim statusom, u skladu sa Zakonom i drugim propisima. Kada se planski dokument uvodi u toku pripreme, uvode se informacije o pripremi, odnosno promenama planskog dokumenta.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-13/st-3"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "9. Održavanje i digitalni format",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nadležni organ za pripremu akta, kojim se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-14/st-1/t-1",
+       "tekst": "1) započinje izrada planskog dokumenta;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-14/st-1/t-2",
+       "tekst": "2) usvaja planski dokument;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-14/st-1/t-3",
+       "tekst": "3) menja ili dopunjuje planski dokument;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-14/st-1/t-4",
+       "tekst": "4) stavlja van snage planski dokument;"
+      },
+      {
+       "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-14/st-1/t-5",
+       "tekst": "5) usklađuje, preispituje ili usaglašava planski dokument u roku od deset dana od stupanja na snagu donetog akta dostavlja planski dokument, odnosno menja status planskog dokumenta."
+      }
+     ],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-14/st-1"
+    },
+    {
+     "tekst": "U slučaju da se radi o aktu kojim se započinje izrada planskog dokumenta, za potrebe evidentiranja u Registru dostavlja se tekst i grafički prikaz (minimalno granica obuhvata plana) donetog akta.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-14/st-2"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "9. Održavanje i digitalni format",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sastavni deo Registra predstavlja pregledna digitalna karta planskih dokumenata sa osnovnim sadržajem (prostorne jedinice, hidrografija, infrastruktura, naselja, zaštićena prirodna dobra veća od 500 ha, kulturna dobra od izuzetnog i velikog značaja i sl.).",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-15/st-1"
+    },
+    {
+     "tekst": "Karta iz stava 1. ovog člana prikazuje se po slojevima: Prostorni plan Republike Srbije, regionalni prostorni plan, dokumenti za sprovođenje prostornih planova, prostorni plan područja posebne namene, prostorni plan jedinice lokalne samouprave, generalni urbanistički plan, plan generalne regulacije i plan detaljne regulacije, kao i urbanističko-tehnički dokumenti.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-15/st-2"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "9. Održavanje i digitalni format",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za dostavljanje tekstualnog dela planskih dokumenata u digitalnom, odnosno elektronskom formatu, garantuje se integritet, nepromenljivost i neporecivost dostavljenog planskog dokumenta, koja se obezbeđuje korišćenjem jednog od formata elektronskog potpisa, u skladu sa zakonom i drugim propisima kojim se uređuje materija elektronskog potpisivanja i overe elektronskih dokumenata.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-16/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "9. Održavanje i digitalni format",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Grafički deo planskog dokumenta priprema se u skladu sa podzakonskim aktom kojim je uređena sadržina, način i postupak izrade planskih dokumenata, a za potrebe Registra dostavljaju se u *.shp ili *.gml digitalnom formatu.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-17/st-1"
+    },
+    {
+     "tekst": "Izuzetno od digitalnih formata propisanih u stavu 1. ovog člana, grafički deo se može dostavljati u PDF formatu, uključujući obavezno dostavljanje granica obuhvata plana u *.shp digitalnom formatu.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-17/st-2"
+    },
+    {
+     "tekst": "Drugi digitalni formati ne smatraju se validnim za dostavljanje za potrebe vođenja i održavanja Registra i informacionih sistema određenih ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-17/st-3"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "9. Održavanje i digitalni format",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U Registru čuvaju se i elektronske kopije planskih dokumenata koji su važeći, a urađeni su u skladu sa prethodno važećom regulativom i za koje je izvršena digitalizacija u skladu sa propisima, pri čemu se čuvaju tekstualni i grafički deo planskog dokumenta.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-18/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "9. Održavanje i digitalni format",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Povezivanje, komunikacija i razmena podataka između Registra i informacionih sistema obavlja se na načelima integracije i interoperabilnosti, korišćenjem veb servisa, razmenom informacija u skladu sa GIS standardima.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-19/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "10. Dostupnost podataka",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svi dokumenti prostornog i urbanističkog planiranja evidentirani u Registru, Informacionom sistemu o prostornom razvoju i u lokalnom informacionom sistemu, dostupni su zainteresovanim licima na internetu.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-20/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "11. Prelazna i završna odredba",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Registar se uspostavlja najkasnije do 17. decembra 2015. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-21/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "11. Prelazna i završna odredba",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-22/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-i-odrzavanja-centralnog-registra-planskih-dokumenat/cl-22"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "22",
+   "tekst": [
+    "Broj 110-00-00075/2015-07",
+    "U Beogradu, 2. aprila 2015. godine",
+    "Ministar,",
+    "prof. dr Zorana Mihajlović, s.r."
+   ]
+  }
+ ]
+}

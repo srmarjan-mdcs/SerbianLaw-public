@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-elementima-za-procenu-aktivne-supstance-odnosno-osnovne-supstance-i-sredstava",
+  "naziv": "Pravilnik o elementima za procenu aktivne supstance, odnosno osnovne supstance i sredstava za zaštitu bilja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-sredstvima-za-zastitu-bilja",
+      "clanovi": [
+        "14"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "94/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-10-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "94/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/980c0289-648d-4f17-ac62-1c0068709a8b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/980c0289-648d-4f17-ac62-1c0068709a8b?lawActId=421630",
+    "pis_guid": "980c0289-648d-4f17-ac62-1c0068709a8b",
+    "pis_id": 421630,
+    "verzija_guid": "7466F427-9D8A-49FA-B5CE-0D5650992C9A",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2013/94/1",
+    "glasnici_u_pis": [
+      "94/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "661d5b48d9c66245f8016a4830c49bc5bfd866b94951227df91527a8b0635dc6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

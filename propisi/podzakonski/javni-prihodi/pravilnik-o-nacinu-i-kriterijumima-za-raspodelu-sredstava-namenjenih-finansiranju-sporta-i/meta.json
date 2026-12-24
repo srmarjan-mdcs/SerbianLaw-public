@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-nacinu-i-kriterijumima-za-raspodelu-sredstava-namenjenih-finansiranju-sporta-i",
+  "naziv": "Pravilnik o načinu i kriterijumima za raspodelu sredstava namenjenih finansiranju sporta i omladine",
+  "vrsta": "pravilnik",
+  "donosilac": "Potpredsednik Vlade",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-igrama-na-srecu",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "7. Igre na sreću"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "34/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-04-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "34/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1e39984e-0361-4688-9dd6-bf7fedd82677",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1e39984e-0361-4688-9dd6-bf7fedd82677?lawActId=424840",
+    "pis_guid": "1e39984e-0361-4688-9dd6-bf7fedd82677",
+    "pis_id": 424840,
+    "verzija_guid": "E806CD20-DC08-4018-BDD0-D12DFE80F65C",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2012/34/3",
+    "glasnici_u_pis": [
+      "34/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "926da3c233e764cfc391e690c66c128b9a8cce99b53f410d882b56255d267fe8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

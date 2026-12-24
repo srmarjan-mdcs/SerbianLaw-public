@@ -1,0 +1,1051 @@
+{
+ "akt": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju",
+ "verzija": "18/2024",
+ "uvod": [
+  "Na osnovu člana 22. stav 6, člana 31. stav 7, člana 34. stav 4. i člana 35. stav 3. Zakona o šumama („Službeni glasnik RSˮ, br. 30/10, 93/12, 89/15 i 95/18 – dr. zakon) i člana 17. stav 4. i člana 24. stav 2. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 7/14 – US, 44/14 i 30/18 – dr. zakon),",
+  "Ministar poljoprivrede, šumarstva i vodoprivrede donosi",
+  "PRAVILNIK",
+  "o osnovi gazdovanja šumama, izvođačkom projektu gazdovanja šumama, evidentiranju izvršenih radova i šumskoj hronici",
+  "\"Službeni glasnik RS\", broj 18 od 8. marta 2024."
+ ],
+ "sluzbeni_glasnik": [
+  "18/2024"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet uređenja",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se propisuje sadržina osnove gazdovanja šumama, način i postupak njenog donošenja i izrade, bitni nedostaci ili izmenjene okolnosti zbog kojih se vrši izmena i dopuna, sadržina izvođačkog projekta gazdovanja šumama, način i postupak njegovog donošenja i izrade, kao i perioda važenja, način vođenja evidencije izvršenih radova i sadržina i način vođenja šumske hronike.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Definicije",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-2/st-1/t-1",
+       "tekst": "1) odeljenje je najniža trajna jedinica podele prostora u okviru gazdinske jedinice;"
+      },
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-2/st-1/t-2",
+       "tekst": "2) odsek je najniža operativna jedinica podele prostora za koju se planiraju i evidentiraju mere i radovi na gazdovanju šumama, osim radova na šumskim tehničkim infrastrukturnim objektima."
+      }
+     ],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Sadržina osnove",
+   "deo": null,
+   "glava": "II. SADRŽINA OSNOVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Osnova gazdovanja šumama (u daljem tekstu: osnova) sadrži dva dela: bazu georeferenciranih podataka (u daljem tekstu: baza osnove) i tekstualni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Baza osnove",
+   "deo": null,
+   "glava": "II. SADRŽINA OSNOVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Baza osnove sadrži podatke o: stanju šuma, planovima gazdovanja šumama i evidenciji izvršenih radova.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-4/st-1"
+    },
+    {
+     "tekst": "Podaci u bazi osnove su georefencirani na nivo odseka.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-4/st-2"
+    },
+    {
+     "tekst": "Šumski tehnički infrastrukturni objekti su posebno georeferencirani.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-4/st-3"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Stanje šuma",
+   "deo": null,
+   "glava": "II. SADRŽINA OSNOVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Stanje šuma sadrži: opis staništa, opis sastojina i podatke inventure.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-5/st-1"
+    },
+    {
+     "tekst": "Opis staništa sadrži podatke o: vlasništvu, načinu korišćenja zemljišta, reljefu ili obliku terena, nadmorskoj visini, ekspoziciji, geološkoj podlozi, zemljištu, plavljenju, eroziji, mrtvom pokrivaču i humifikaciji, prizemnoj vegetaciji, zakorovljenosti, cenološkoj pripadnosti, tipu šume i druge podatke značajne za opis staništa.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-5/st-2"
+    },
+    {
+     "tekst": "Opis sastojina sadrži podatke o: gazdinskom tipu, vrsti drveća, starosti u jednodobnim šumama, sastojinskoj pripadnosti, poreklu, strukturnom obliku, razvojnoj fazi sastojine, spratovnosti, prirodnosti, očuvanosti, mešovitosti, smesi, sklopu, razmaku sadnje, kvalitetu stabala, zdravstvenom stanju sastojine, biodiverzitetu, ugroženosti od štetnih uticaja, stepenu ugroženosti, negovanosti sastojina, podmlatku (vrsta, starost, brojnost, kvalitet, visina, sastojinski uslovi, oštećenost, uzrok oštećenja), opštoj nameni, osnovnoj nameni, pripadnosti gazdinskoj grupi, sistemu gazdovanja, vrsti seče, uzgojnoj potrebi, otvorenosti odseka.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-5/st-3"
+    },
+    {
+     "tekst": "Podaci inventure sadrže: vrstu drveća, prsni prečnik ili temeljnicu; visinu stabla, dužinu debla, stepen sušenja, socijalni status, tehničku klasu, probnu doznaku, rastojanje u odnosu na centar primernog kruga sa pripadajućim azimutom i elemente biodiverziteta prikupljene sa primerne površine.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-5/st-4"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Plan gazdovanja šumama",
+   "deo": null,
+   "glava": "II. SADRŽINA OSNOVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Plan gazdovanja šumama sadrži: plan gajenja šuma, plan seče šuma, plan zaštite šuma, plan šumske infrastrukture i plan proizvodnje šumskog semena.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-6/st-1"
+    },
+    {
+     "tekst": "Plan gajenja šuma sadrži podatke o vrsti i obimu radova na gajenju šuma.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-6/st-2"
+    },
+    {
+     "tekst": "Plan seče šuma sadrži podatke o vrsti, obimu i načinu seče šuma.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-6/st-3"
+    },
+    {
+     "tekst": "Plan zaštite šuma sadrži podatke kojima se utvrđuje obim mera i radova na preventivnoj i represivnoj zaštiti šuma od biotičkih i abiotičkih faktora.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-6/st-4"
+    },
+    {
+     "tekst": "Plan šumske infrastrukture sadrži planove izgradnje, rekonstrukcije, sanacije i održavanja šumskih puteva i ostale infrastrukture po vrsti, nazivu i obimu.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-6/st-5"
+    },
+    {
+     "tekst": "Plan proizvodnje šumskog semena sadrži podatke o vrsti, količini i načinu sakupljanja šumskog semena.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-6/st-6"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Evidencija izvršenih radova",
+   "deo": null,
+   "glava": "II. SADRŽINA OSNOVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Evidencija izvršenih radova vodi se za sve izvršene radove.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Tekstualni deo osnove",
+   "deo": null,
+   "glava": "II. SADRŽINA OSNOVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tekstualni deo osnove sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-8/st-1/t-1",
+       "tekst": "1) uvod;"
+      },
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-8/st-1/t-2",
+       "tekst": "2) stanje šuma, analizu stanja šuma i sprovedenih mera gazdovanja;"
+      },
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-8/st-1/t-3",
+       "tekst": "3) funkcije šuma, ciljeve i mere gazdovanja šumama;"
+      },
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-8/st-1/t-4",
+       "tekst": "4) plan gazdovanja šumama i procenu očekivanih efekata;"
+      },
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-8/st-1/t-5",
+       "tekst": "5) druge značajne podatke i priloge iz člana 13. ovog pravilnika."
+      }
+     ],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-8/st-1"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Uvod",
+   "deo": null,
+   "glava": "II. SADRŽINA OSNOVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uvod sadrži: osnovne informacije o gazdinskoj jedinici, opšti opis prostornog i posedovnog stanja, ekološke osnove gazdovanja šumama i razradu opštih smernica iz plana razvoja šumske oblasti.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Stanje šuma, analiza stanja šuma i sprovedenih mera gazdovanja",
+   "deo": null,
+   "glava": "II. SADRŽINA OSNOVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Stanje šuma sadrži podatke iz baze osnove, i to: podatke po gazdinskom tipu i uzgojnoj grupi, namenskim celinama, poreklu, vrsti drveća, smesi, stepenu očuvanosti, debljinskoj strukturi u raznodobnim i prebirnim šumama, debljinskoj i dobnoj strukturi u jednodobnim šumama, stepenu ugroženosti od biljnih bolesti, štetočina i požara i drugim kategorijama iz baze osnove od značaja za gazdovanje šumama.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-10/st-1"
+    },
+    {
+     "tekst": "Pored podataka iz stava 1. ovog člana stanje šuma sadrži i stanje šumskih saobraćajnica, popis zaštićenih prirodnih dobara, lovišta, nedrvnih šumskih proizvoda, stanje semenskih objekata i drugih potencijala, prikaz neobraslog zemljišta i druge podatke od značaja za gazdovanje šumama.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-10/st-2"
+    },
+    {
+     "tekst": "Analiza stanja šuma i sprovedenih mera gazdovanja sadrži: analizu promena stanja šuma i obrazloženje nastalih razlika u odnosu na prethodni uređajni period, analizu izvršenja planova gazdovanja šumama i vrednost šume.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-10/st-3"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Funkcije šuma, ciljevi i mere gazdovanja šumama",
+   "deo": null,
+   "glava": "II. SADRŽINA OSNOVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Funkcije šuma, ciljevi i mere gazdovanja šumama sadrže: utvrđene funkcije i namene šuma, definisane dugoročne i kratkoročne ciljeve, planirane uzgojne, uređajne i specifične mere gazdovanja šumama.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Plan gazdovanja šumama i procena očekivanih efekata",
+   "deo": null,
+   "glava": "II. SADRŽINA OSNOVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Plan gazdovanja šumama sadrži: prikaz planiranih radova po kategorijama, merama i vrsti planiranih radova, projekciju uticaja na šumski fond, očekivane ekološke, socijalne i ekonomske efekte i finansijsku analizu.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-12/st-1"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Drugi značajni podaci",
+   "deo": null,
+   "glava": "II. SADRŽINA OSNOVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Drugi značajni podaci i prilozi sadrže: spisak katastarskih parcela, uslove i usaglašenost sa uslovima drugih sektora, usaglašavanje potreba zainteresovanih strana i druge podatke od značaja za gazdovanje šumama.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Izrada osnove",
+   "deo": null,
+   "glava": "III. IZRADA OSNOVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Osnova se donosi radi planiranja gazdovanja šumama gazdinske jedinice, a na osnovu utvrđenog stanja šuma, utvrđenih potreba i ciljeva, analize i ocene dosadašnjeg gazdovanja šumama, izdvojenih namenskih celina i definisanih gazdinskih tipova.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-14/st-1"
+    },
+    {
+     "tekst": "Pri izradi osnove primenjuje se katalog šifara, u skladu sa posebnim propisom kojim se uređuje sadržina, način upravljanja, održavanja i korišćenja informacionog sistema u šumarstvu i stručna uputstva, i to: Uputstvo za gazdovanje šumama Srbije i Uputstvo za planiranje gazdovanja šumama – radni koraci, koji se objavljuju na zvaničnoj internet stranici ministarstva nadležnog za poslove šumarstva (u daljem tekstu: Ministarstvo).",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-14/st-2"
+    },
+    {
+     "tekst": "Pri izradi baze osnove primenjuje se odgovarajući softver, u skladu sa posebnim propisom kojim se uređuje sadržina, način upravljanja, održavanja i korišćenja informacionog sistema u šumarstvu.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-14/st-3"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Procedura izrade osnove",
+   "deo": null,
+   "glava": "III. IZRADA OSNOVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izrada osnove obuhvata:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-15/st-1/t-1",
+       "tekst": "1) pripremu;"
+      },
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-15/st-1/t-2",
+       "tekst": "2) izdvajanje odseka;"
+      },
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-15/st-1/t-3",
+       "tekst": "3) inventuru;"
+      },
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-15/st-1/t-4",
+       "tekst": "4) formiranje baze podataka;"
+      },
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-15/st-1/t-5",
+       "tekst": "5) izradu planova i tekstualnog dela osnove."
+      }
+     ],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-15/st-1"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Priprema",
+   "deo": null,
+   "glava": "III. IZRADA OSNOVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Priprema obuhvata:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-16/st-1/t-1",
+       "tekst": "1) pribavljanje uslova sektora od značaja za gazdovanje šumama i konsultativne sastanke sa zainteresovanim stranama;"
+      },
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-16/st-1/t-2",
+       "tekst": "2) pribavljanje, analizu i pripremu podataka daljinske detekcije i podataka katastra nepokretnosti;"
+      },
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-16/st-1/t-3",
+       "tekst": "3) obeležavanje granica gazdinske jedinice i odeljenja."
+      }
+     ],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-16/st-1"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Izdvajanje odseka",
+   "deo": null,
+   "glava": "III. IZRADA OSNOVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izdvajanje odseka vrši se na osnovu: pripadnosti gazdinskom tipu, namene, boniteta staništa, vrste drveća, prisustva podmlatka, smese, porekla, oblika gajenja, strukturnog oblika, starosti, obrasta, sklopa i zdravstvenog stanja šume.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-17/st-1"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Inventura",
+   "deo": null,
+   "glava": "III. IZRADA OSNOVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Inventura obuhvata prikupljanje podataka i merenje na terenu sa mreže primernih površina ili totalnim premerom, primenom priznatih statističkih metoda.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-18/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana inventura obuhvata metod procene koji se primenjuje u odsecima u kojima zapremina i zapreminski prirast nisu značajni činioci za određivanje prinosa, odnosno za planiranje u osnovi, i to: u visokim i izdaničkim sastojinama sa izrazito lošim kvalitetom stabala, sastojinama male ekonomske vrednosti i sastojinama na nepristupačnim terenima.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-18/st-2"
+    },
+    {
+     "tekst": "Inventura se vrši najranije dve godine pre isteka roka važenja osnove.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-18/st-3"
+    },
+    {
+     "tekst": "Inventura se ne vrši u šikarama i šibljacima.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-18/st-4"
+    },
+    {
+     "tekst": "Inventura se vrši na primernim površinama ili totalnim premerom, u skladu sa uputstvima iz člana 14. stav 2. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-18/st-5"
+    },
+    {
+     "tekst": "Primerne površine su: detaljne površine i obične površine.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-18/st-6"
+    },
+    {
+     "tekst": "Detaljne površine se uspostavljaju i kod primene totalnog premera.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-18/st-7"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Detaljne površine",
+   "deo": null,
+   "glava": "III. IZRADA OSNOVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Detaljne površine služe za monitoring šumskih ekosistema.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-19/st-1"
+    },
+    {
+     "tekst": "Detaljne površine su stalne površine i trajno se obeležavaju i utvrđuju.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-19/st-2"
+    },
+    {
+     "tekst": "Na detaljnim površinama prikupljaju se podaci o: vrsti drveta, prsnom prečniku, pripadnosti gazdinskom tipu i uzgojnoj grupi, stepenu sušenja, socijalnom statusu, tehničkoj klasi, biodiverzitetu, visini stabla, dužini debla, azimutu i distanci svakog stabla od centra primerne površine, kao i podaci probne doznake.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-19/st-3"
+    },
+    {
+     "tekst": "Probna doznaka ne vrši se u šumama koje se obnavljaju čistom sečom.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-19/st-4"
+    },
+    {
+     "tekst": "Minimalni uzorak mreže detaljnih površina je 1,25% od ukupne površine šuma koje se mere u gazdinskoj jedinici.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-19/st-5"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": "Obične površine",
+   "deo": null,
+   "glava": "III. IZRADA OSNOVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Obične površine su kružnog oblika sa konstatnim ili koncentričnim poluprečnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-20/st-1"
+    },
+    {
+     "tekst": "Na običnim površinama prikupljaju se podaci o: vrsti drveta, prsnom prečniku, visini dominantnih stabala, pripadnosti gazdinskom tipu i uzgojnoj grupi, stepenu sušenja, socijalnom statusu, tehničkoj klasi, biodiverzitetu i probnoj doznaci.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-20/st-2"
+    },
+    {
+     "tekst": "Obične površine po pravilu postavljaju se u gazdinskim tipovima koji imaju malu zastupljenost i odsecima koji nisu obuhvaćeni mrežom detaljnih površina.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-20/st-3"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": "Zahtev za davanje saglasnosti na osnovu",
+   "deo": null,
+   "glava": "IV. NAČIN I POSTUPAK DONOŠENJA OSNOVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Korisnik, odnosno sopstvenik šuma podnosi Ministarstvu, odnosno nadležnom organu autonomne pokrajine, zahtev za davanje saglasnosti na osnovu.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-21/st-1"
+    },
+    {
+     "tekst": "Uz zahtev za davanje saglasnosti na osnovu korisnik, odnosno sopstvenik šuma dostavlja nacrt osnove u elektronskoj formi, a korisnik dostavlja i odluku o donošenju nacrta osnove od strane organa upravljanja korisnika.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-21/st-2"
+    },
+    {
+     "tekst": "Nadležni organ autonomne pokrajine, po prijemu zahteva za davanje saglasnosti na osnovu korisnika, odnosno sopstvenika šuma, dostavlja Ministarstvu bazu osnove i tekstualni deo osnove radi javnog oglašavanja.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-21/st-3"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": "Način donošenja osnove",
+   "deo": null,
+   "glava": "IV. NAČIN I POSTUPAK DONOŠENJA OSNOVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo javno oglašava osnovu za koju je podnet zahtev za davanje saglasnosti na svojoj zvaničnoj internet stranici, i to u trajanju od najmanje 30 dana od dana javnog oglašavanja.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-22/st-1"
+    },
+    {
+     "tekst": "Po isteku roka javnog oglašavanja Ministarstvo, odnosno nadležni organ autonomne pokrajine, razmatra dostavljene primedbe i sa korisnikom, odnosno sopstvenikom šume, usaglašava konačnu verziju osnove.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-22/st-2"
+    },
+    {
+     "tekst": "Nakon razmatranja i usaglašavanja sa prihvaćenim predlozima, korisnik, odnosno sopstvenik šuma dostavlja Ministarstvu, odnosno nadležnom organu autonomne pokrajine, usaglašenu verziju osnove u elektronskoj formi, radi dobijanja saglasnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-22/st-3"
+    },
+    {
+     "tekst": "Osnova na koju je data saglasnost u skladu sa zakonom kojim se uređuju šume i ovim pravilnikom sastavni je deo informacionog sistema u šumarstvu u skladu sa posebnim propisom kojim se uređuje sadržina, način upravljanja, održavanja i korišćenja informacionog sistema u šumarstvu.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-22/st-4"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. IZMENE I DOPUNE OSNOVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako se u toku sprovođenja osnove izmene okolnosti ili utvrde bitni nedostaci na kojima je zasnovana, izvršiće se izmene i dopune osnove na način i po postupku utvrđenom za njeno donošenje, u skladu sa zakonom kojim se uređuju šume i članom 22. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-23/st-1"
+    },
+    {
+     "tekst": "Pod izmenjenim okolnostima smatra se značajna promena u gazdinskoj jedinici ili okolnosti nastale delovanjem više sile.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-23/st-2"
+    },
+    {
+     "tekst": "Pod bitnim nedostacima smatraju se utvrđeni bitni nedostaci u planovima gazdovanja šumama, kao i drugi nedostaci od značaja za gazdovanje šumama.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-23/st-3"
+    },
+    {
+     "tekst": "Izmene i dopune osnove vrše se u svim delovima osnove na koje se odnose bitni nedostaci ili izmenjene okolnosti na kojima su zasnovani elementi planiranja.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-23/st-4"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": "Sadržina izvođačkog projekta",
+   "deo": null,
+   "glava": "VI. SADRŽINA IZVOĐAČKOG PROJEKTA GAZDOVANJA ŠUMAMA, NAČIN I POSTUPAK NJEGOVOG DONOŠENJA I IZRADE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izvođački projekat gazdovanja šumama (u daljem tekstu: izvođački projekat) sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-24/st-1/t-1",
+       "tekst": "1) podatke o odseku;"
+      },
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-24/st-1/t-2",
+       "tekst": "2) podatke o doznaci;"
+      },
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-24/st-1/t-3",
+       "tekst": "3) detaljnu razradu plana gazdovanja šuma;"
+      },
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-24/st-1/t-4",
+       "tekst": "4) plan prihoda i troškova;"
+      },
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-24/st-1/t-5",
+       "tekst": "5) grafički prikaz;"
+      },
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-24/st-1/t-6",
+       "tekst": "6) druge podatke od značaja za gazdovanje šumama."
+      }
+     ],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-24/st-1"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": "Podaci o odseku",
+   "deo": null,
+   "glava": "VI. SADRŽINA IZVOĐAČKOG PROJEKTA GAZDOVANJA ŠUMAMA, NAČIN I POSTUPAK NJEGOVOG DONOŠENJA I IZRADE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci o odseku sadrže: opis staništa i opis sastojina, ciljeve i mere za uzgojnu grupu, plan gazdovanja.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-25/st-1"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": "Podaci o doznaci",
+   "deo": null,
+   "glava": "VI. SADRŽINA IZVOĐAČKOG PROJEKTA GAZDOVANJA ŠUMAMA, NAČIN I POSTUPAK NJEGOVOG DONOŠENJA I IZRADE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci o doznaci sadrže: broj, debljinsku strukturu, zapreminu i procenjenu sortimentnu strukturu doznačenih stabala po vrsti drveta.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-26/st-1"
+    },
+    {
+     "tekst": "Za odseke u kojima se vrši izbor stabala budućnosti prikazuje se i socijalni status doznačenih stabala i broj stabala budućnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-26/st-2"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": "Detaljna razrada plana gazdovanja šuma",
+   "deo": null,
+   "glava": "VI. SADRŽINA IZVOĐAČKOG PROJEKTA GAZDOVANJA ŠUMAMA, NAČIN I POSTUPAK NJEGOVOG DONOŠENJA I IZRADE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Detaljna razrada plana gazdovanja šuma naročito sadrži: tehnološki postupak, uslove, dinamiku i rok izvršenja, potrebnu radnu snagu, materijal i sredstva po vrsti planiranih radova i ukupno.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-27/st-1"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": "Plan prihoda i troškova",
+   "deo": null,
+   "glava": "VI. SADRŽINA IZVOĐAČKOG PROJEKTA GAZDOVANJA ŠUMAMA, NAČIN I POSTUPAK NJEGOVOG DONOŠENJA I IZRADE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Plan prihoda i troškova sadrži podatke o: troškovima po vrsti rada i ukupno i prihodima koji se očekuju od realizacije plana.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-28/st-1"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": "Grafički prikaz",
+   "deo": null,
+   "glava": "VI. SADRŽINA IZVOĐAČKOG PROJEKTA GAZDOVANJA ŠUMAMA, NAČIN I POSTUPAK NJEGOVOG DONOŠENJA I IZRADE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Grafički prikaz sadrži: planirane radove, postojeće i projektovane saobraćajnice (pristupne i unutrašnje), transportne granice, gravitaciona radna polja, pravce privlačenja šumskih sortimenata, povezanost sa postojećim saobraćajnicama i stovarišta.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-29/st-1"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": "Drugi podaci od značaja za gazdovanje šumama",
+   "deo": null,
+   "glava": "VI. SADRŽINA IZVOĐAČKOG PROJEKTA GAZDOVANJA ŠUMAMA, NAČIN I POSTUPAK NJEGOVOG DONOŠENJA I IZRADE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Drugi podaci od značaja za gazdovanje šumama sadrže: ograničenja i zabrane u gazdovanju šumama, podatke o sertifikaciji šuma i druge podatke od značaja za gazdovanje šumama.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-30/st-1"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": "Izrada izvođačkog projekta",
+   "deo": null,
+   "glava": "VI. SADRŽINA IZVOĐAČKOG PROJEKTA GAZDOVANJA ŠUMAMA, NAČIN I POSTUPAK NJEGOVOG DONOŠENJA I IZRADE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izrada izvođačkog projekta obuhvata radove na: pripremi, obeležavanju stabala budućnosti, doznaci stabala, razradi planova, kalkulacijama i evidentiranju izvršenih radova.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-31/st-1"
+    },
+    {
+     "tekst": "Kada se izvođački projekat izrađuje za više odseka podaci se prikazuju za svaki odsek i zbirno.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-31/st-2"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": "Priprema izrade izvođačkog projekta",
+   "deo": null,
+   "glava": "VI. SADRŽINA IZVOĐAČKOG PROJEKTA GAZDOVANJA ŠUMAMA, NAČIN I POSTUPAK NJEGOVOG DONOŠENJA I IZRADE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Priprema izrade izvođačkog projekta obuhvata preuzimanje podataka iz osnove.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-32/st-1"
+    },
+    {
+     "tekst": "Za pripremu izrade izvođačkog projekta koji se izrađuje na osnovu sanacionog plana i za realizaciju slučajnog prinosa, pored podataka iz stava 1. ovog člana, koriste se i terenski podaci.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-32/st-2"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": "Obeležavanje stabala budućnosti",
+   "deo": null,
+   "glava": "VI. SADRŽINA IZVOĐAČKOG PROJEKTA GAZDOVANJA ŠUMAMA, NAČIN I POSTUPAK NJEGOVOG DONOŠENJA I IZRADE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Obeležavanje stabala budućnosti vrši se trajno na terenu u skladu sa upustvima iz člana 14. stav 2. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-33/st-1"
+    },
+    {
+     "tekst": "Odabiranje i obeležavanje stabala budućnosti se vrši u uzgojnim grupama gazdinskog tipa u kojima se sprovode selektivne prorede i prebirne seče.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-33/st-2"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": "Doznaka stabala",
+   "deo": null,
+   "glava": "VI. SADRŽINA IZVOĐAČKOG PROJEKTA GAZDOVANJA ŠUMAMA, NAČIN I POSTUPAK NJEGOVOG DONOŠENJA I IZRADE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Doznaka se vrši na osnovu plana gazdovanja šumama i stanja na terenu.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-34/st-1"
+    },
+    {
+     "tekst": "Doznaka za realizaciju planirane seče po uzgojnim grupama vrši se na celoj površini uzgojne grupe u odseku.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-34/st-2"
+    },
+    {
+     "tekst": "Ukoliko je odstupanje izvršene doznake po zapremini veće od procenjene relativne standardne greške na nivou odseka, neohodno je obrazložiti razloge odstupanja.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-34/st-3"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": "Evidentiranje izvršenih radova iz izvođačkog projekta",
+   "deo": null,
+   "glava": "VI. SADRŽINA IZVOĐAČKOG PROJEKTA GAZDOVANJA ŠUMAMA, NAČIN I POSTUPAK NJEGOVOG DONOŠENJA I IZRADE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Evidentiranje izvršenih radova iz izvođačkog projekta vrši se po završetku radova, u skladu sa članom 39. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-35/st-1"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": "Način izrade izvođačkog projekta",
+   "deo": null,
+   "glava": "VI. SADRŽINA IZVOĐAČKOG PROJEKTA GAZDOVANJA ŠUMAMA, NAČIN I POSTUPAK NJEGOVOG DONOŠENJA I IZRADE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pri izradi izvođačkog projekta primenjuje se katalog šifara, u skladu sa posebnim propisom kojim se uređuje sadržina, način upravljanja, održavanja i korišćenja informacionog sistema u šumarstvu i stručna uputstva iz člana 14. stav 2. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-36/st-1"
+    },
+    {
+     "tekst": "Izvođački projekat se izrađuje u odgovarajućem softveru u skladu sa posebnim propisom kojim se uređuje sadržina, način upravljanja, održavanja i korišćenja informacionog sistema u šumarstvu.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-36/st-2"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-36"
+  },
+  {
+   "broj": "37",
+   "naslov": "Način donošenja izvođačkog projekta",
+   "deo": null,
+   "glava": "VI. SADRŽINA IZVOĐAČKOG PROJEKTA GAZDOVANJA ŠUMAMA, NAČIN I POSTUPAK NJEGOVOG DONOŠENJA I IZRADE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izvođački projekat donosi korisnik, odnosno sopstvenik šuma u propisanom roku u skladu sa zakonom kojim se uređuju šume.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-37/st-1"
+    },
+    {
+     "tekst": "Ovlašćeno lice korisnika, odnosno sopstvenika šuma izvođački projekat unosi u informacioni sistem u šumarstvu u skladu sa posebnim propisom kojim se uređuje sadržina, način upravljanja, održavanja i korišćenja informacionog sistema u šumarstvu.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-37/st-2"
+    },
+    {
+     "tekst": "Unosom u informacioni sistem iz stava 2. ovog člana izvođački projekat se smatra donetim.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-37/st-3"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-37"
+  },
+  {
+   "broj": "38",
+   "naslov": "Izmene i dopune izvođačkog projekta",
+   "deo": null,
+   "glava": "VI. SADRŽINA IZVOĐAČKOG PROJEKTA GAZDOVANJA ŠUMAMA, NAČIN I POSTUPAK NJEGOVOG DONOŠENJA I IZRADE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Postupak donošenja izmene i dopune izvođačkog projekta vrši se na isti način kao i postupak donošenja izvođačkog projekta u skladu sa zakonom kojim se uređuju šume i ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-38/st-1"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-38"
+  },
+  {
+   "broj": "39",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. NAČIN VOĐENJA EVIDENCIJE IZVRŠENIH RADOVA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Evidencija izvršenih radova vodi se jedinstveno za sve izvršene radove.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-39/st-1"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-39"
+  },
+  {
+   "broj": "40",
+   "naslov": null,
+   "deo": null,
+   "glava": "VIII. ŠUMSKA HRONIKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Šumska hronika sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-40/st-1/t-1",
+       "tekst": "1) opise promena u javnim knjigama;"
+      },
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-40/st-1/t-2",
+       "tekst": "2) podatke o biotičkim pojavama u šumi, i to: podatke o kvalitetu uroda semena, pojavi biljnih bolesti i štetočina;"
+      },
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-40/st-1/t-3",
+       "tekst": "3) podatke o abiotičkim pojavama u šumi, i to: većim šumskim štetama od prirodnih nepogoda, pojavi ranih i kasnih mrazeva, podatke o plavnim vodama;"
+      },
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-40/st-1/t-4",
+       "tekst": "4) podatke o fenološkim pojavama u šumi, i to: početka i kraja pojedinih fenoloških faza i podatke o obimu uroda semena;"
+      },
+      {
+       "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-40/st-1/t-5",
+       "tekst": "5) druge značajne informacije."
+      }
+     ],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-40/st-1"
+    },
+    {
+     "tekst": "Šumska hronika vodi se posebno u okviru evidencije izvršenih radova.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-40/st-2"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-40"
+  },
+  {
+   "broj": "41",
+   "naslov": null,
+   "deo": null,
+   "glava": "IX. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Postupak davanja saglasnosti na osnovu gazdovanja šumama koja je izrađena u skladu Pravilnikom o sadržini osnova i programa gazdovanja šumama, godišnjeg izvođačkog plana i privremenog godišnjeg plana gazdovanja privatnim šumama („Službeni glasnik RSˮ, br. 122/03 i 145/14 – dr. pravilnik), a koji je započet do dana stupanja na snagu ovog pravilnika biće okončan u skladu sa odredbama tog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-41/st-1"
+    },
+    {
+     "tekst": "U slučaju da nije podnet zahtev za davanje saglasnosti na osnovu gazdovanja šumama, ali je premer šuma u potpunosti okončan u skladu sa Pravilnikom o sadržini osnova i programa gazdovanja šumama, godišnjeg izvođačkog plana i privremenog godišnjeg plana gazdovanja privatnim šumama („Službeni glasnik RSˮ, br. 122/03 i 145/14 – dr. pravilnik) u postupku davanja saglasnosti na osnovu gazdovanja šumama ne primenjuju se odredbe čl. 18–20. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-41/st-2"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-41"
+  },
+  {
+   "broj": "42",
+   "naslov": null,
+   "deo": null,
+   "glava": "IX. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaju da važe odredbe čl. 28–50, čl. 55–67. i čl. 72–76. Pravilnika o sadržini osnova i programa gazdovanja šumama, godišnjeg izvođačkog plana i privremenog godišnjeg plana gazdovanja privatnim šumama („Službeni glasnik RSˮ, br. 122/03 i 145/14 – dr. pravilnik).",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-42/st-1"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-42"
+  },
+  {
+   "broj": "43",
+   "naslov": null,
+   "deo": null,
+   "glava": "IX. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbijeˮ.",
+     "tacke": [],
+     "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-43/st-1"
+    }
+   ],
+   "id": "pravilnik-o-osnovi-gazdovanja-sumama-izvodjackom-projektu-gazdovanja-sumama-evidentiranju/cl-43"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "43",
+   "tekst": [
+    "Broj 369030 2024 14840 007 001 012 001",
+    "U Beogradu, 6. marta 2024. godine",
+    "Ministar,",
+    "Jelena Tanasković, s.r."
+   ]
+  }
+ ]
+}

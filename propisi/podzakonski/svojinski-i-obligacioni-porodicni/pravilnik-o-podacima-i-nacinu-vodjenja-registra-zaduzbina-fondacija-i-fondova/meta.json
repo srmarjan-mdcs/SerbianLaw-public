@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-podacima-i-nacinu-vodjenja-registra-zaduzbina-fondacija-i-fondova",
+  "naziv": "Pravilnik o podacima i načinu vođenja registra zadužbina, fondacija i fondova",
+  "vrsta": "pravilnik",
+  "donosilac": "Republički savet za zadužbine, fondacije i fondove",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 27. Zakona o zadužbinama, fondacijam i fondovima („Službeni glasnik RS“, br. 48/72);",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "8. Zadužbine, fondacije i fondovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/1973",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1973-05-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/1973",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9bf90f6d-3ca2-4b05-a931-1ebed416e301",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9bf90f6d-3ca2-4b05-a931-1ebed416e301?lawActId=276962",
+    "pis_guid": "9bf90f6d-3ca2-4b05-a931-1ebed416e301",
+    "pis_id": 276962,
+    "verzija_guid": "C12A443F-448E-4146-8656-3C530E4124A2",
+    "eli": "/eli/rep/sgsrs/drugidrzavniorganiorganizacije/pravilnik/1973/19/2",
+    "glasnici_u_pis": [
+      "19/1973"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e2bf0184b31707b766e6abe55d403dc1423559b1f3a181615c604acbc81d85cc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

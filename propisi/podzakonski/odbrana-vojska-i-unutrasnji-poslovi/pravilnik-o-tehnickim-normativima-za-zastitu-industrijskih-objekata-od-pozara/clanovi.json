@@ -1,0 +1,3106 @@
+{
+ "akt": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara",
+ "verzija": "81/2023",
+ "uvod": [
+  "Na osnovu člana 44a Zakona o zaštiti od požara („Službeni glasnik RS”, br. 111/09 i 20/15),",
+  "Ministar unutrašnjih poslova donosi",
+  "PRAVILNIK",
+  "o tehničkim normativima za zaštitu industrijskih objekata od požara",
+  "\"Službeni glasnik RS\", broj 1 od 3. januara 2018, 81 od 22. septembra 2023."
+ ],
+ "sluzbeni_glasnik": [
+  "1/2018",
+  "81/2023"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se uređuju posebni tehnički normativi bezbednosti od požara za izgradnju, dogradnju i rekonstrukciju industrijskih objekata.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-1/st-1"
+    },
+    {
+     "tekst": "Pored odredbi ovog pravilnika, na objekte iz stava 1. ovog člana, primenjuju se i drugi propisi i standardi kojima su propisani zahtevi zaštite od požara za objekte, delove objekta, opremu, instalacije i uređaje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-1/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pod industrijskim objektom, u smislu ovog pravilnika, podrazumeva se objekat ili delovi objekta koji se koriste za proizvodnju (izradu, obradu, oplemenjivanje, pripremu tehnologije proizvodnje, kontrolu, pakovanje, distribuciju, preradu i sl.), a koji u svom sastavu može imati prostorije za skladištenje sirovina, poluproizvoda, proizvoda, alata i pomoćnih materijala (priručno skladište, skladište), sporedne prostorije i slične delove objekta koji su u funkciji proizvodnje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-2/st-1"
+    },
+    {
+     "tekst": "Industrijskim objektom iz stava 1. ovog člana smatra se i objekat u kojem se obavljaju remontni radovi.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-2/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako se vrši rekonstrukcija ili dogradnja dela objekta iz člana 2. ovog pravilnika, i/ili instalacija, opreme i uređaja na tim objektima, odredbe ovog pravilnika primenjuju se samo na deo objekta i/ili na instalacije, opremu i uređaje koji su predmet rekonstrukcije ili dogradnje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-3/st-1"
+    },
+    {
+     "tekst": "Rekonstrukcijom ili dogradnjom iz stava 1. ovog člana ne sme se umanjiti požarna bezbednost postojećeg objekta.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-3/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odredbe ovog pravilnika ne odnose se na industrijske objekte koji su otvoreni (kao npr. natkrivena spoljna postrojenja i sl.), delove industrijskih objekata koji služe uglavnom za administraciju i sl. i odvojeni su u poseban požarni segment (npr. čeoni objekti), kao i na industrijske objekte i postrojenja uređene posebnim propisima.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. DEFINICIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi i pojmovi koji se koriste u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-5/st-1/t-1",
+       "tekst": "1) sporedne prostorije (kancelarije, laboratorije za ispitivanja, prostorija za razvoj, kuhinje, restorani, garderobe, sanitarne prostorije i dr.) su pripadajuće poslovne prostorije koje su povezane sa proizvodnim i skladišnim prostorom, ili su odvojene graničnim građevinskim konstrukcijama otpornim prema požaru;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-5/st-1/t-2",
+       "tekst": "2) priručno skladište je prostorija u kojoj se, za potrebe tehnološkog procesa proizvodnje, čuvaju sirovine, poluproizvodi i proizvodi, ali ne duže od jednog dana;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-5/st-1/t-3",
+       "tekst": "3) vatrogasna jedinica subjekta zaštite od požara je vatrogasna jedinica koju je subjekt formirao u skladu sa odredbama propisa kojima je uređena oblast organizovanja zaštite od požara prema kategoriji ugroženosti od požara, a koja u svako doba za manje od 5 min od trenutka alarmiranja mora stići do mesta intervencija. Broj vatrogasaca mora biti ravnomerno raspoređen po smenama;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-5/st-1/t-4",
+       "tekst": "4) požarni sektor (PS) je deo objekta, odvojen od drugih delova objekta horizontalnim i vertikalnim pregradama otpornim prema požaru, sa jednom ili više etaža, koji se može samostalno tretirati u pogledu nekih tehnoloških i organizacionih mera bezbednosti od požara."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. PRISTUP ZA VATROGASNA VOZILA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svakom industrijskom objektu mora se obezbediti pristupni put izgrađen u skladu sa propisom kojim je uređena ova oblast.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-6/st-1"
+    },
+    {
+     "tekst": "Pristupni put iz stava 1. ovog člana mora biti uvek slobodan i na njemu nije dozvoljeno parkiranje i zaustavljanje drugih vozila, niti postavljanje bilo kojih drugih prepreka koje ometaju vatrogasnu intervenciju.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-6/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. PRISTUP ZA VATROGASNA VOZILA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Slobodnostojećim industrijskim objektima površine veće od 5.000 m2 i industrijskim objektima u nizu čija je ukupna površina osnove poda veća od 5.000 m2, mora se obezbediti pristupni put sa svih strana objekta (kružni put).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. GRAĐEVINSKE MERE ZA SPREČAVANJE PRENOSA POŽARA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Industrijski objekti moraju biti izvedeni tako da se spreči prenos požara na susedne objekte na način da su u odnosu na susedne objekte i granicu parcele udaljeni najmanje 5 m.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-8/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana udaljenost se može smanjiti ukoliko je spoljni zid bez otvora i izrađen od negorivih građevinskih proizvoda otpornosti prema požaru dobijene proračunom, ali ne manje od 60 min.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-8/st-2"
+    },
+    {
+     "tekst": "Ukoliko se u prostoriji objekata iz stava 1. ovog člana skladište zapaljive i gorive tečnosti i zapaljivi gasovi udaljenost u odnosu na susedne objekte i granicu parcele određuje se u skladu sa posebnim propisima kojima je uređena ova oblast.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-8/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. GRAĐEVINSKE MERE ZA SPREČAVANJE PRENOSA POŽARA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Gorivi materijal (palete, ambalaža, otpad i sl.) ne sme se smeštati na udaljenosti manjoj od 6 m od zida objekta.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-9/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana gorivi materijal se može smeštati i uz sam zid objekta bez otvora izrađenog od negorivih materijala.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-9/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. GRAĐEVINSKE MERE ZA SPREČAVANJE PRENOSA POŽARA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Industrijski objekti se mogu izvoditi kao prizemni i višeetažni objekti, sa ili bez podzemnih etaža.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-10/st-1"
+    },
+    {
+     "tekst": "Dvoetažni industrijski objekti koji imaju raspoređene prilaze za vatrogasce za obe nadzemne etaže i čiji elementi konstrukcije ispunjavaju zahteve otpornosti prema požaru 90 min i izrađeni su od negorivih građevinskih materijala, mogu se posmatrati kao prizemni industrijski objekti.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-10/st-2"
+    },
+    {
+     "tekst": "Požarni sektor u prostorijama koje se potpuno ili delimično nalaze ispod nivoa terena (kota poda 1 m ispod nivoa terena) ne sme iznositi više od 1.000 m2 na nivou suterena, a na svakoj nižoj etaži 500 m2 i mora biti izdvojen zidom i drugim konstrukcijama koje su otporne prema požaru 90 min izvedene od negorivih građevinskih materijala.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-10/st-3"
+    },
+    {
+     "tekst": "Izuzetno od stava 3. ovog člana površine se mogu uvećati u slučaju kada je ovim prostorijama omogućen prilaz vatrogascima sa spoljne strane.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-10/st-4"
+    },
+    {
+     "tekst": "Izuzetno od stava 3. ovog člana površine požarnih sektora mogu se uvećati maksimalno tri puta ukoliko su na ovim etažama predviđeni stabilni sistemi za gašenje požara.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-10/st-5"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. GRAĐEVINSKE MERE ZA SPREČAVANJE PRENOSA POŽARA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Otpornost prema požaru konstruktivnih elemenata industrijskog objekta određuje se računskim putem.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-11/st-1"
+    },
+    {
+     "tekst": "Zidovi otporni prema požaru koji razdvajaju požarne sektore izdižu se najmanje 0,5 m iznad krovnog pokrivača.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-11/st-2"
+    },
+    {
+     "tekst": "Izuzetno od stava 2. ovog člana mogu se primeniti i druga tehnička rešenja koja će pouzdano sprečiti širenje požara preko krova.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-11/st-3"
+    },
+    {
+     "tekst": "Sprečavanje prenosa požara na granici požarnih sektora u zoni spoljnog zida ostvaruje se horizontalnim prekidnim rastojanjem ne manjim od 1 m ili izvođenjem rebra dužine 0,5 m (mereno od fasade), čija je otpornost prema požaru najmanje jednaka otpornosti prema požaru zida iz stava 2. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-11/st-4"
+    },
+    {
+     "tekst": "Sprečavanje prenosa požara na granici požarnih sektora u zoni spoljnog zida ostvaruje se vertikalnim prekidnim rastojanjem ne manjim od 1 m, čija je otpornost prema požaru najmanje jednaka otpornosti prema požaru zida iz stava 2. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-11/st-5"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. EVAKUACIONI PUTEVI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Industrijski objekti čija je površina osnove veća od 1.600 m² koji u svom sastavu imaju više od dve etaže moraju imati najmanje dva stepeništa za evakuaciju, od kojih jedno stepenište može biti spoljno evakuaciono.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-12/st-1"
+    },
+    {
+     "tekst": "Evakuacija lica iz podrumskih i suterenskih nivoa mora biti omogućena, na način da se ista može bezbedno izvršiti preko stepeništa na dve različite strane, koja imaju izlaze direktno u otvoren prostor ili u drugi požarni sektor.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-12/st-2"
+    },
+    {
+     "tekst": "Stepeništa na putevima evakuacije moraju biti od negorivih materijala.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-12/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. EVAKUACIONI PUTEVI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U evakuacione puteve u industrijskim objektima spadaju pre svega glavni prolazi u proizvodnim prostorima i skladištima, izlazi iz ovih prostorija, koridori evakuacije, evakuaciona stepeništa i izlazi koji vode u spoljni prostor.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-13/st-1"
+    },
+    {
+     "tekst": "Ukoliko postoji više evakuacionih puteva, jedan od ovih puteva može voditi u drugi požarni sektor koji mora da ima izlaze direktno napolje ili ka evakuacionom stepeništu sa bezbednim izlazom napolje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-13/st-2"
+    },
+    {
+     "tekst": "Sa svakog mesta nekog proizvodnog ili skladišnog prostora treba da bude dostupan jedan glavni prolaz širine najmanje 0,8 m.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-13/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. EVAKUACIONI PUTEVI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Licima koja se evakuišu, sa svakog mesta u proizvodnom prostoru, mora biti dostupan najmanje jedan izlaz tako da rastojanje između polazne tačke i izlaza iznosi najviše:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-14/st-1/t-1",
+       "tekst": "1) 35 m ako je prosečna unutrašnja visina prostorije do 5 m;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-14/st-1/t-2",
+       "tekst": "2) 50 m ako je prosečna unutrašnja visina prostorije veća od 10 m."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-14/st-1"
+    },
+    {
+     "tekst": "Ukoliko je požarni sektor iz koga se vrši evakuacija opremljen stabilnim sistemom za dojavu požara ili stabilnim sistemom za gašenje požara, tada rastojanje između polazne tačke i izlaza iznosi najviše:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-14/st-2/t-1",
+       "tekst": "1) 50 m ako je prosečna unutrašnja visina prostorije do 5 m;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-14/st-2/t-2",
+       "tekst": "2) 70 m ako je prosečna unutrašnja visina prostorije veća od 10 m."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-14/st-2"
+    },
+    {
+     "tekst": "Ako je prosečna unutrašnja visina između 5 m i 10 m vrednosti se mogu dobiti interpolacijom.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-14/st-3"
+    },
+    {
+     "tekst": "Izuzetno od st. 1. i 2. ovog člana, ukoliko se prostor iz koga se vrši evakuacija nalazi u prizemlju industrijskog objekta, a opremljen je stabilnim sistemom za dojavu požara, tada rastojanje između polazne tačke i izlaza iznosi najviše 120 m, ako je prosečna unutrašnja visina prostorije veća od 7 m.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-14/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. EVAKUACIONI PUTEVI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vrata na putu za evakuaciju moraju biti zaokretna, tako da se otvaraju u smeru evakuacije, ne smeju imati prag i moraju biti odgovarajuće širine kojom se obezbeđuje sigurna evakuacija lica.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-15/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana može se dozvoliti i drugo tehničko rešenje vrata u zavisnosti od potreba tehnologije, pod uslovom da isto obezbeđuje sigurnu evakuaciju lica, ili se pored njih mora predvideti ugradnja zaokretnih vrata iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-15/st-2"
+    },
+    {
+     "tekst": "Ako se na krajnjem izlazu iz proizvodnog ili skladišnog prostora predviđaju vrata iz stava 2. ovog člana, ista se moraju otvoriti na signal sistema za dojavu požara i posedovati mehanizam za elektro i mehaničku deblokadu vrata, ili se pored njih mora predvideti ugradnja zaokretnih vrata iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-15/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. TEHNOLOŠKE MERE BEZBEDNOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tehnološke mere bezbednosti koje proističu iz zahteva tehnološkog procesa, a značajne su u postupku utvrđivanja zahteva zaštite od požara za konstrukciju, materijale, instalacije i opremanje zaštitnim sistemima i uređajima i sl., čine obaveznu sadržinu tehničke dokumentacije za izgradnju i eksploataciju objekta. Obavezno se definišu: fizičko-hemijske karakteristike i količina materija koje se koriste u tehnološkom procesu, oznake opasnosti, način postupanja sa ovim materijama, način skladištenja, korišćenja i transporta ovih materija, vrsta tehnološkog procesa, procena opasnosti od požara koja potiče od tehnološkog procesa i materija koje se u njima koriste ili skladište, analiza bitnih parametara procesa, zahtevi za ugradnjom opreme, instalacija i uređaja radi praćenja parametara procesa i utvrđivanje njihove zaštitne funkcije i sl.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-16/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. TEHNOLOŠKE MERE BEZBEDNOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U industrijskim objektima u kojima se odvijaju tehnološki procesi u kojima se koriste, skladište, drže ili proizvode zapaljive i gorive tečnosti i zapaljivi gasovi u količini i na način da formiraju zapaljivu ili eksplozivnu atmosferu moraju se predvideti posebni uslovi utvrđeni zakonom i posebnim propisima kojima je uređena ova oblast, na način primeren tehnološkom procesu.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-17/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. TEHNOLOŠKE MERE BEZBEDNOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sirovine, poluproizvodi, proizvodi i pomoćni materijali odlažu se u posebnim prostorijama (priručnim skladištima) prema tehnološkom projektu kojim se definiše kapacitet, visina slaganja, način i vreme skladištenja, kao i u skladištima koja moraju ispunjavati uslove utvrđene posebnim propisom kojim je uređena ova oblast.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-18/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana, sirovine, polugotovi i gotovi proizvodi na kojima je završena predviđena faza tehnološkog procesa se mogu odložiti na posebno određenoj površini u prostoru namenjenom za proizvodnju, u trajanju i na način utvrđen tehnološkim projektom, dok se ne prenesu na mesto za sledeću fazu proizvodnje ili na mesto predviđeno za odlaganje gotovih proizvoda.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-18/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. TEHNOLOŠKE MERE BEZBEDNOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na podovima se moraju označiti saobraćajnice i tehnološka područja ( površine za odlaganje proizvoda, područja oko mašina i radnih mesta, linija montaže i sl.).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-19/st-1"
+    },
+    {
+     "tekst": "U prostorijama ili delovima velikih prostorija u kojima je očekivano prisustvo materija koje mogu da stvaraju eksplozivnu smešu podovi se izvode kao elektroprovodljivi i izrađeni od materijala koji ne varniče pri udaru.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-19/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. TEHNOLOŠKE MERE BEZBEDNOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Punjenje sekundarnih baterija i baterijskih postrojenja (stacionarne baterije) mora se vršiti u posebnoj prostoriji industrijskog objekta, pri čemu se moraju ispuniti zahtevi utvrđeni standardom SRPS EN 50272-2.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-20/st-1"
+    },
+    {
+     "tekst": "Punjenje sekundarnih baterija i baterijskih postrojenja (baterije za vuču) koja se koriste za električna industrijska vozila može se vršiti i u prostoru industrijskog objekta, pri čemu se moraju ispuniti zahtevi utvrđeni standardom SRPS EN 62485-3.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-20/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. SISTEMI VENTILACIJE I GREJANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prostorija za smeštaj kotlova i generatora toplote u objektu (kotlovi na čvrsto i tečno gorivo, gasni kotlovi i sl.) mora ispunjavati sledeće uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-1/t-1",
+       "tekst": "1) zidovi i međuspratna konstrukcija prostorije otporni prema požaru 60 min moraju biti izvedeni od negorivih građevinskih materijala;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-1/t-2",
+       "tekst": "2) vrata na ulazu u prostoriju postavljaju se sa spoljne strane objekta, a u slučaju kada se u prostoriju ulazi iz objekta vrata moraju biti otporna prema požaru 60 min;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-1/t-3",
+       "tekst": "3) skladišni prostor za gorivo (čvrsto, tečno ili gasovito) mora se nalaziti van objekta ili u bezbednom prostoru objekta."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-1"
+    },
+    {
+     "tekst": "Skladišni prostor za gorivo (čvrsto, tečno ili gasovito) mora se nalaziti van objekta ili u prostoriji čiji su zidovi, međuspratna konstrukcija i vrata otporni prema požaru 90 min i izvedeni od negorivih građevinskih materijala.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-2"
+    },
+    {
+     "tekst": "Izuzetno od stava 2. ovog člana u slučaju kada se čvrsto gorivo doprema transporterom iz skladišnog prostora do kotla, ove prostorije se mogu posmatrati kao jedinstven prostor čiji su zidovi, međuspratna konstrukcija i vrata otporni prema požaru 90 min i izvedeni od negorivih građevinskih materijala.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-3"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana kotlovi i generatori toplote snage do 50 kW mogu se nalaziti i u proizvodnim i skladišnim prostorima.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-4"
+    },
+    {
+     "tekst": "Kada se u objektu predviđa izgradnja prostorije za smeštaj kotlova i generatora toplote, kao i prostorije za skladištenje goriva za koje su tehnički zahtevi utvrđeni posebnim propisima, tada se primenjuju odredbe posebnih propisa kojima je uređena ova oblast.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-5"
+    },
+    {
+     "tekst": "Kada se za potrebe kotlova, generatora toplote i tehnološkog procesa kao gorivo koristi komprimovani prirodni gas (KPG), elementi postrojenja koje ga čine moraju ispunjavati sledeća bezbednosna rastojanja:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-6"
+    },
+    {
+     "tekst": "IZVORI OPASNOSTI",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-7"
+    },
+    {
+     "tekst": "Boce za skladištenje uključujući i vozilo za isporuku gasa",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-8"
+    },
+    {
+     "tekst": "Odušci u normalnom radu i odušni ventili",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-9"
+    },
+    {
+     "tekst": "BEZBEDNOSNA RASTOJANJA",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-10"
+    },
+    {
+     "tekst": "[m]",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-11"
+    },
+    {
+     "tekst": "Objekti",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-12"
+    },
+    {
+     "tekst": "> 5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-13"
+    },
+    {
+     "tekst": "> 5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-14"
+    },
+    {
+     "tekst": "Javni putevi",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-15"
+    },
+    {
+     "tekst": "> 5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-16"
+    },
+    {
+     "tekst": "> 5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-17"
+    },
+    {
+     "tekst": "Granica (ograda) postrojenja",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-18"
+    },
+    {
+     "tekst": "> 2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-19"
+    },
+    {
+     "tekst": "> 5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-20"
+    },
+    {
+     "tekst": "Regulaciona stanica",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-21"
+    },
+    {
+     "tekst": "> 2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-22"
+    },
+    {
+     "tekst": "> 5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-23"
+    },
+    {
+     "tekst": "Interni putevi i pešačke staze",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-24"
+    },
+    {
+     "tekst": "> 3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-25"
+    },
+    {
+     "tekst": "> 5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-26"
+    },
+    {
+     "tekst": "Skladišta ostalih tipova goriva",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-27"
+    },
+    {
+     "tekst": "> 5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-28"
+    },
+    {
+     "tekst": "> 5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-29"
+    },
+    {
+     "tekst": "Prilaz za servis",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-30"
+    },
+    {
+     "tekst": "> 2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-31"
+    },
+    {
+     "tekst": "-",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-32"
+    },
+    {
+     "tekst": "Zapaljive materije",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-33"
+    },
+    {
+     "tekst": "> 4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-34"
+    },
+    {
+     "tekst": "> 4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-35"
+    },
+    {
+     "tekst": "Elementi postrojenja za komprimovani prirodni gas (KPG) se smeštaju na betonskom platou, u ogradi visine 2 m i moraju ispunjavati odredbe posebnih propisa kojima je uređena ova oblast.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-36"
+    },
+    {
+     "tekst": "Regulaciona stanica se postavlja u granicama postrojenja za komprimovani prirodni gas (KPG), na rastojanju većem od 5 m od objekata.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-37"
+    },
+    {
+     "tekst": "Na pojam zona opasnosti od eksplozije i izvora opasnosti, u smislu ovog pravilnika, primenjuju se odredbe srpskog standarda SRPS EN 60079-10-1.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-38"
+    },
+    {
+     "tekst": "Zone opasnosti od eksplozije koje se mogu stvoriti prilikom normalnog rada postrojenja za komprimovani prirodni gas (KPG) za pojedine elemente iznose:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-39"
+    },
+    {
+     "tekst": "IZVORI OPASNOSTI",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-40"
+    },
+    {
+     "tekst": "ZONE OPASNOSTI OD EKSPLOZIJA",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-41"
+    },
+    {
+     "tekst": "Zona 2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-42"
+    },
+    {
+     "tekst": "Zona 1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-43"
+    },
+    {
+     "tekst": "RASTOJANJA",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-44"
+    },
+    {
+     "tekst": "Spoj cevovoda sa bocama",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-45"
+    },
+    {
+     "tekst": "5 m u radijusu od priključka",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-46"
+    },
+    {
+     "tekst": "NEMA",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-47"
+    },
+    {
+     "tekst": "Krajevi odušnih cevovoda",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21/st-48"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": "3 m u radijusu od krajeva odušnih cevovoda",
+   "deo": null,
+   "glava": "VII. SISTEMI VENTILACIJE I GREJANJA",
+   "odeljak": "15 m vertikalno, oblik kupe sa uglom od 60°",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U proizvodnim prostorima u kojima se odvijaju tehnološki procesi za koje postoji poseban zahtev za odvođenje dima i toplote, moraju se predvideti sistemi za odvođenje dima i toplote u skladu sa posebnim propisom.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-22/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": "VIII. ELEKTRIČNE INSTALACIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako se elektroenergetsko postrojenje visokog napona postavlja u industrijski objekat, delovi postrojenja podložni požaru moraju se smestiti u prostoriju koja je od ostalih prostorija odvojena pregradama otpornim prema požaru 90 min, kao i vratima otpornim prema požaru 30 min.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-23/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana, elektroenergetsko postrojenje sa uljnim transformatorima pojedinačnih nazivnih snaga do 1.600 kVA i elektroenergetsko postrojenje sa suvim transformatorima može da se postavi u posebnu prostoriju ili proizvodni prostor ali na način koji ne ugrožava bezbednost lica i pod uslovom da su primenjene efikasne mere za zaštitu od pojave i širenja požara.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-23/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "deo": null,
+   "glava": "VIII. ELEKTRIČNE INSTALACIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Osim redovnog napajanja električnom energijom iz distributivne mreže, u objektima se mora obezbediti i rezervni izvor snabdevanja električnom energijom sledećih uređaja i sistema:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-24/st-1/t-1",
+       "tekst": "1) sigurnosne rasveta evakuacionih puteva (stepeništa, hodnici, natpisi za bržu evakuaciju i sl.);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-24/st-1/t-2",
+       "tekst": "2) uređaja za podizanje pritiska u hidrantskoj mreži, ukoliko posebnim propisom nije drugačije uređeno;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-24/st-1/t-3",
+       "tekst": "3) instalacija za odvođenje dima i toplote nastalih u požaru;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-24/st-1/t-4",
+       "tekst": "4) instalacija i uređaja za automatsko otkrivanje i dojavu požara;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-24/st-1/t-5",
+       "tekst": "5) instalacija i uređaja za gašenje požara."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-24/st-1"
+    },
+    {
+     "tekst": "Napajanje električnom energijom uređaja i sistema iz stava 1. ovog člana mora se predvideti u trajanju predviđenom za rad navedenih sistema, a u skladu sa tehničkim propisima kojima je bliže uređena ta vrsta sistema, ali ne manje od 30 min.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-24/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": "VIII. ELEKTRIČNE INSTALACIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Rezervni izvor za snabdevanje električnom energijom uređaja i sistema iz člana 24. ovog pravilnika mora se postaviti u prostoriju čiji su zidovi, međuspratna konstrukcija i vrata izvedeni od negorivih građevinskih materijala i otporni prema požaru u trajanju predviđenom za rad navedenih sistema, a u skladu sa tehničkim propisima kojima je bliže uređena ta vrsta sistema, ali ne manje od 30 min.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-25/st-1"
+    },
+    {
+     "tekst": "Rezervni izvor iz stava 1. ovog člana mora se automatski uključivati.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-25/st-2"
+    },
+    {
+     "tekst": "Prostorija iz stava 1. ovog člana, mora se dobro provetravati i ne sme biti ugrožena eksplozivnim atmosferama.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-25/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": null,
+   "deo": null,
+   "glava": "VIII. ELEKTRIČNE INSTALACIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Osvetljenje znakova za usmeravanje kretanja lica i osvetljenje podova evakuacionih puteva u hitnim slučajevima mora biti u skladu sa odredbama standarda SRPS EN 1838, SRPS EN 60598-2-22 i SRPS EN 50172, koji bliže uređaju ovu oblast.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-26/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": null,
+   "deo": null,
+   "glava": "VIII. ELEKTRIČNE INSTALACIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Električni razvod sistema, uređaja i instalacija, koji funkcionišu u režimu požara, mora obezbediti napajanje električnom energijom u periodu koji je definisan tehničkim propisima kojima je bliže uređena ta vrsta sistema, ali ne manje od 30 min.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-27/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": null,
+   "deo": null,
+   "glava": "IX. LIFTOVI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pogon hidrauličnog lifta i/ili teretnih platformi mora biti smešten u posebnu prostoriju koja se mora izvesti na način kojim se sprečava isticanje ulja iz prostorije izvođenjem praga na vratima, ugradnjom tehnološkog suda ili drugim tehničkim rešenjem, kako bi celokupna količina ulja u slučaju izlivanja ostala unutar prostorije.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-28/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana može se primeniti i drugo tehničko rešenje kojim se obezbeđuje zaštita od isticanja ulja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-28/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": null,
+   "deo": null,
+   "glava": "X. POSEBNI SISTEMI I MERE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Industrijski objekti moraju biti obezbeđeni spoljnom i unutrašnjom hidrantskom mrežom u skladu sa posebnim propisom.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-29/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana industrijski objekti ne moraju biti obezbeđeni unutrašnjom hidrantskom mrežom ukoliko je ukupna površina objekta manja od 150 m2 i proračunsko požarno opterećenje manje od 100 kWh/m2, kao i ukoliko se u industrijskom objektu radi sa negorivim materijalima (npr. opeka, kamen i sl. elementi za zidanje, keramički proizvodi, proizvodi od stakla, gipsa, zaleđeni proizvodi, metalni proizvodi, pića koja ne sadrže više od 16% alkohola, livnice, pogoni za dobijanje i hladnu obradu minerala, azbesta i soli, pogoni za proizvodnju negorivih gasova i sl.) i hladnim mokrim materijalima (npr. mokra odeljenja industrije tekstila i hartije, objekti za preradu ribe, mesa i mlečnih proizvoda, vodne stanice i sl.).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-29/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": null,
+   "deo": null,
+   "glava": "X. POSEBNI SISTEMI I MERE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U industrijskim objektima, u zavisnosti od vrste tehnološkog procesa, mora se predvideti potreban broj mobilnih uređaja za gašenje požara, u skladu sa tehničkim propisima i uputstvima proizvođača uređaja i opreme.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-30/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": null,
+   "deo": null,
+   "glava": "XI. PRORAČUNSKO ODREĐIVANJE POTREBNE OTPORNOSTI NA POŽAR ELEMENATA KONSTRUKCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radi utvrđivanja zahteva za otpornost prema požaru elemenata konstrukcije prema klasama bezbednosti od požara, računski se određuje ekvivalentno trajanje požara ta i proračunski potrebna otpornost prema požaru erftF, a u zavisnosti od različitih scenarija požara i načina dokazivanja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-31/st-1"
+    },
+    {
+     "tekst": "Građevinske konstrukcije za razdvajanje požarnih sektora i njihove noseće konstrukcije moraju u pogledu svoje nosivosti da odgovaraju najmanje ekvivalentnom trajanju požara odnosno proračunski potrebnoj otpornosti prema požaru.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-31/st-2"
+    },
+    {
+     "tekst": "Proračunski potrebna otpornost prema požaru utvrđuje se za svaki požarni sektor, pri čemu se, radi utvrđivanja ekvivalentnog trajanja požara, polazi od prosečnog požarnog opterećenja i prosečnih uslova ventilacije u požarnom sektoru.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-31/st-3"
+    },
+    {
+     "tekst": "Kod požarnih sektora sa više etaža potrebno je da se, pored utvrđivanja ekvivalentnog trajanja požara u požarnom sektoru, odredi i ekvivalentno trajanje požara ta,Ei za svaku etažu.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-31/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": "Klase bezbednosti od požara",
+   "deo": null,
+   "glava": "XI. PRORAČUNSKO ODREĐIVANJE POTREBNE OTPORNOSTI NA POŽAR ELEMENATA KONSTRUKCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedinačni građevinski elementi svrstavaju se u jednu od sledećih klasa bezbednosti od požara (SKb3 do SKb1):",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-32/st-1"
+    },
+    {
+     "tekst": "Klasa bezbednosti od požara SKb3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-32/st-2"
+    },
+    {
+     "tekst": "Građevinski elementi za koje se postavljaju visoki zahtevi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-32/st-3/t-1",
+       "tekst": "1) zidovi i međuspratne konstrukcije, koji odvajaju požarne sektore;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-32/st-3/t-2",
+       "tekst": "2) noseći elementi i elementi za ukrućenje, čije otkazivanje može da dovede do urušavanja noseće konstrukcije (noseći deo konstrukcije, celokupne konstrukcije) ili konstrukcije požarnog sektora."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-32/st-3"
+    },
+    {
+     "tekst": "Klasa bezbednosti od požara SKb2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-32/st-4"
+    },
+    {
+     "tekst": "Građevinski elementi za koje se postavljaju srednji zahtevi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-32/st-5/t-1",
+       "tekst": "1) građevinski elementi, čije otkazivanje ne može da dovede do urušavanja noseće konstrukcije (noseći deo konstrukcije, celokupne konstrukcije) ili konstrukcije požarnog sektora, kao što su neukrućene tavanice;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-32/st-5/t-2",
+       "tekst": "2) građevinski elementi noseće konstrukcije krova, čije otkazivanje može da dovede do urušavanja ostalog dela krovne konstrukcije požarnog sektora;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-32/st-5/t-3",
+       "tekst": "3) vrata otporna prema požaru i drugi slični elementi za zatvaranje otvora u pregradnim građevinskim konstrukcijama za koje su definisani određeni zahtevi u pogledu otpornosti;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-32/st-5/t-4",
+       "tekst": "4) nenoseći spoljni zid kod koga postoji mogućnost dejstva požara spolja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-32/st-5/t-5",
+       "tekst": "5) krovni pokrivač kod koga postoji mogućnost dejstva požara spolja."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-32/st-5"
+    },
+    {
+     "tekst": "Klasa bezbednosti od požara SKb1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-32/st-6"
+    },
+    {
+     "tekst": "Građevinski elementi za koje se postavljaju niski zahtevi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-32/st-7/t-1",
+       "tekst": "1) građevinski elementi noseće konstrukcije krova, ukoliko otkazivanje pojedinih elemenata ne dovodi do urušavanja ostalog dela krovne konstrukcije požarnog sektora."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-32/st-7"
+    },
+    {
+     "tekst": "Razvrstavanje noseće konstrukcije krova nije potrebno u slučaju kada je krov požarno odvojen od preostalog dela požarnog sektora i ako u tako izdvojenom prostoru krova ne postoje dodatna požarna opterećenja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-32/st-8"
+    },
+    {
+     "tekst": "Razvrstavanje određenih građevinskih elemenata u klase bezbednosti od požara (npr. unutrašnji nenoseći pregradni zidovi unutar požarnog sektora, krovni pokrivač objekta koji ne predstavlja granicu požarnog sektora (npr. krovni paneli) i kod koga ne postoji mogućnost dejstva požara spolja, nenoseći spoljni zidovi objekta koji ne predstavljaju granicu požarnog sektora i kod kojih ne postoji mogućnost dejstva požara spolja i sl.) nije neophodno u okviru ovog postupka dokazivanja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-32/st-9"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": "Podaci potrebni za proračun",
+   "deo": null,
+   "glava": "XI. PRORAČUNSKO ODREĐIVANJE POTREBNE OTPORNOSTI NA POŽAR ELEMENATA KONSTRUKCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za određivanje potrebne otpornosti prema požaru nosećih konstrukcija i konstrukcija za razdvajanje požarnih sektora potrebni su sledeći podaci:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-33/st-1/t-1",
+       "tekst": "1) namena pojedinih delova objekta odnosno požarnih sektora (npr. površine proizvodnog prostora, površine za skladištenje, saobraćajne ili slobodne površine, sporedne prostorije i sl.);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-33/st-1/t-2",
+       "tekst": "2) struktura objekta (npr. granične konstrukcije – vrsta, raspored i konstrukcija, broj etaža požarnog sektora, dimenzije i položaj požarnog sektora i sl.);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-33/st-1/t-3",
+       "tekst": "3) požarno opterećenje u požarnim sektorima (visina skladištenja robe, masa i energetska vrednost gorivih materijala, svojstvo gorenja, požarno opterećenje koje potiče od nezaštićenih materijala, požarno opterećenje u zatvorenim sistemima i sl.);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-33/st-1/t-4",
+       "tekst": "4) veličine koje utiču na izračunavanje ekvivalentnog trajanja požara (toplotno prigušenje graničnih konstrukcija – svojstvo prodiranja toplote, otvori za odvođenje toplote – vrsta, položaj i veličina i sl.);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-33/st-1/t-5",
+       "tekst": "5) druge veličine koje su od uticaja na izračunavanje proračunski potrebne otpornosti prema požaru (vatrogasna jedinica, stabilni sistemi za dojavu i gašenje požara i sl.)."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-33/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": null,
+   "deo": null,
+   "glava": "XI. PRORAČUNSKO ODREĐIVANJE POTREBNE OTPORNOSTI NA POŽAR ELEMENATA KONSTRUKCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Proračunska potrebna otpornost prema požaru erftF izražena u minutima izračunava se jednačinom:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-34/st-1"
+    },
+    {
+     "tekst": "pri tome je:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-34/st-2"
+    },
+    {
+     "tekst": "ta – ekvivalentno trajanje požara izraženo u [min];",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-34/st-3"
+    },
+    {
+     "tekst": "γ – sigurnosna dopunska vrednost za građevinske konstrukcije određene klase bezbednosti od požara SKb3, SKb2 i SKb1;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-34/st-4"
+    },
+    {
+     "tekst": "αL – dodatna vrednost koja uzima u obzir ograničavanje širenja požara na osnovu tehničke zaštite od požara.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-34/st-5"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": null,
+   "deo": null,
+   "glava": "XI. PRORAČUNSKO ODREĐIVANJE POTREBNE OTPORNOSTI NA POŽAR ELEMENATA KONSTRUKCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ekvivalentno trajanje požara ta izraženo u minutima izračunava se jednačinom:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-35/st-1"
+    },
+    {
+     "tekst": "pri tome je:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-35/st-2"
+    },
+    {
+     "tekst": "qR – proračunsko požarno opterećenje izraženo u [kWh/m2] ;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-35/st-3"
+    },
+    {
+     "tekst": "c – faktor preračunavanja izražen u [min m2/kWh] dobija se iz Tabele 2. Preko ovog faktora uzima se u obzir uticaj svojstava provođenja toplote graničnih građevinskih konstrukcija (zidovi, međuspratne konstrukcije, tavanice, stakla);",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-35/st-4"
+    },
+    {
+     "tekst": "w – faktor odvođenja toplote kao bezdimenzionalna korektivna vrednost kojom se uzima u obzir uticaj površina za odvođenje toplote nastale u slučaju požara i ocenjuje njihov uticaj na rasterećenje temperature građevinskih konstrukcija",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-35/st-5"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": null,
+   "deo": null,
+   "glava": "XI. PRORAČUNSKO ODREĐIVANJE POTREBNE OTPORNOSTI NA POŽAR ELEMENATA KONSTRUKCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kod požarnih sektora sa više etaža potrebno je da se, pored utvrđivanja ekvivalentnog trajanja požara u požarnom sektoru ta odredi i ekvivalentno trajanje požara ta,Ei za svaku etažu.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-36/st-1"
+    },
+    {
+     "tekst": "Za utvrđivanje ekvivalentnog trajanja požara ta,Ei posmatrane etaže je, pored proračunskog požarnog opterećenja qR,i, potrebno uzeti u obzir dodatni udeo proračunskog požarnog opterećenja qR,i-1 u nizu pretpostavljenog širenja požara iz etaže i-1 koja se nalazi ispod etaže i:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-36/st-2"
+    },
+    {
+     "tekst": "pri tome je:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-36/st-3"
+    },
+    {
+     "tekst": "ta,Ei – ekvivalentno trajanje požara na etaži i izraženo u [min];",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-36/st-4"
+    },
+    {
+     "tekst": "ci – faktor preračunavanja izražen u [min m2/kWh] koji uzima u obzir uticaj svojstava provođenja toplote graničnih građevinskih konstrukcija na etaži i;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-36/st-5"
+    },
+    {
+     "tekst": "wi – faktor odvođenja toplote za etažu i;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-36/st-6"
+    },
+    {
+     "tekst": "qR,i – proračunsko požarno opterećenje na etaži i izraženo u [kWh/m2];",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-36/st-7"
+    },
+    {
+     "tekst": "qR,i-1 – proračunsko požarno opterećenje na etaži i-1 izraženo u [kWh/m2];",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-36/st-8"
+    },
+    {
+     "tekst": "βV – bezdimenzioni faktor za srazmerno razmatranje proračunskog požarnog opterećenja qR,i-1 na etaži i.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-36/st-9"
+    },
+    {
+     "tekst": "Bez daljeg dokazivanja može se uzeti da je βV = 0,3.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-36/st-10"
+    },
+    {
+     "tekst": "U slučaju kada se dobije da je ta,Ei < ta,Ei-1, tada je pod uslovima iz člana 37. ovog pravilnika potrebno uzeti ta,Ei = ta,Ei-1.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-36/st-11"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-36"
+  },
+  {
+   "broj": "37",
+   "naslov": null,
+   "deo": null,
+   "glava": "XI. PRORAČUNSKO ODREĐIVANJE POTREBNE OTPORNOSTI NA POŽAR ELEMENATA KONSTRUKCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako se za neku etažu izračuna manje ekvivalentno trajanje požara ta,Ei nego što je ekvivalentno trajanje požara ta za požarni sektor, tada ovo manje ekvivalentno trajanje požara sme da se primeni samo ako se radi o najvišoj etaži nekog dela objekta.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-37/st-1"
+    },
+    {
+     "tekst": "Ako se za neku etažu izračuna veće ekvivalentno trajanje požara ta,Ei nego što je ekvivalentno trajanje požara ta za požarni sektor, tada za etažu iznad važi sledeće pravilo:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-37/st-2/t-1",
+       "tekst": "1) ako je zbir otvora u tavanici ≤ 2% od ukupne površine tavanice, tada je veće ekvivalentno trajanje požara ta,Ei merodavno samo za dotičnu etažu;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-37/st-2/t-2",
+       "tekst": "2) ako je zbir otvora u tavanici po etaži ≥ 20% od ukupne površine tavanice, tada je veće ekvivalentno trajanje požara ta,Ei merodavno i za etažu iznad;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-37/st-2/t-3",
+       "tekst": "3) kod otvora u tavanici između graničnih vrednosti navedenih u tač. 1) i 2) ovog člana, ekvivalentno trajanje požara ta,Ei se za etažu iznad izračunava linearnom interpolacijom;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-37/st-2/t-4",
+       "tekst": "4) kod površina otvora > 20 m2 je za etažu iznad merodavno veće ekvivalentno trajanje požara ta,Ei."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-37/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-37"
+  },
+  {
+   "broj": "38",
+   "naslov": null,
+   "deo": null,
+   "glava": "XI. PRORAČUNSKO ODREĐIVANJE POTREBNE OTPORNOSTI NA POŽAR ELEMENATA KONSTRUKCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Proračunsko požarno opterećenje qR izraženo u [kWh/m2] određuje se iz proračunskog požarnog opterećenja nezaštićenih materijala (qR,u) i proračunskog požarnog opterećenja zaštićenih materijala u zatvorenim sistemima (qR,g):",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-1"
+    },
+    {
+     "tekst": "Usvaja se da je minimalno proračunsko požarno opterećenje qR = 15 kWh/m2.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-2"
+    },
+    {
+     "tekst": "Proračunsko požarno opterećenje qR,u [kWh/m2] nezaštićenih materijala izračunava se na sledeći način:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-3"
+    },
+    {
+     "tekst": "pri tome je:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-4"
+    },
+    {
+     "tekst": "Mi – masa pojedinačnog nezaštićenog materijala u [kg];",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-5"
+    },
+    {
+     "tekst": "Hui – energetska vrednost pojedinačnog materijala u [kWh/kg];",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-6"
+    },
+    {
+     "tekst": "mi – faktor sagorevanja pojedinačnog gorivog materijala;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-7"
+    },
+    {
+     "tekst": "AB – površina požarnog sektora [m2]",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-8"
+    },
+    {
+     "tekst": "Pod nezaštićenim materijalima podrazumevaju se svi gorivi sistemi, pogonski materijali i materijali za skladištenje, pakovanja, kao i gorivi građevinski materijali građevinskih konstrukcija uključujući pokrivke, ukoliko nije drugačije određeno.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-9"
+    },
+    {
+     "tekst": "Proračunsko požarno opterećenje qR,g [kWh/m2] zaštićenih materijala izračunava se na sledeći način:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-10"
+    },
+    {
+     "tekst": "pri tome je:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-11"
+    },
+    {
+     "tekst": "Mi – masa pojedinačnog zaštićenog materijala u [kg];",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-12"
+    },
+    {
+     "tekst": "Hui – energetska vrednost pojedinačnog materijala u [kWh/kg];",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-13"
+    },
+    {
+     "tekst": "mi – faktor sagorevanja pojedinačnog gorivog materijala;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-14"
+    },
+    {
+     "tekst": "AB – površina požarnog sektora [m2];",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-15"
+    },
+    {
+     "tekst": "ψi – kombinovana dopunska vrednost.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-16"
+    },
+    {
+     "tekst": "Pod zaštićenim materijalima podrazumevaju se svi gorivi materijali u zatvorenim sistemima (npr. u cevovodima ili rezervoarima od čeličnog lima ili od drugih materijala sličnih karakteristika).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-17"
+    },
+    {
+     "tekst": "Prilikom proračuna sledeći gorivi materijali se ne uzimaju u obzir:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-18/t-1",
+       "tekst": "1) materijali koji se obrađuju ili skladište u takvom stanju da je pri očekivanom dejstvu požara isključeno njihovo gorenje (npr. gorivi materijali koji su stalno u mokrom stanju);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-18/t-2",
+       "tekst": "2) gorivi sastavni delovi građevinskih konstrukcija, pri čemu se pomoću jednog međusloja ili omotača od negorivih građevinskih materijala osigurava da gorivi delovi za vreme koje odgovara proračunskoj potrebnoj otpornosti prema požaru ne doprinose požaru;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-18/t-3",
+       "tekst": "3) građevinski elementi krovne noseće konstrukcije načinjeni od gorivih građevinskih materijala, koji su unutar požarnog sektora efikasno razdvojeni od preostalog dela požarnog sektora međuspratnom konstrukcijom (tavanicom), koji je sačinjen od negorivih građevinskih materijala dimenzionisanih najmanje za klasu bezbednosti od požara SKb3;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-18/t-4",
+       "tekst": "4) gasna pogonska sredstva u cevovodima (npr. od čelika ili drugih materijala sličnih požarnih svojstava), ukoliko u ostalom delu nije prekoračeno minimalno proračunsko požarno opterećenje iz stava 2. ovog člana;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-18/t-5",
+       "tekst": "5) električni kablovi i provodnici uključujući kablovske uvodnice u rasklopnim blokovima električnih instalacija koji su izrađeni od negorivih materijala."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-18"
+    },
+    {
+     "tekst": "Prilikom utvrđivanja površine požarnog sektora AB ne uračunavaju se površine slobodnih otvora i površine otvora sa rešetkastim i limenim platformama za koje se ne dimenzioniše potrebna otpornost prema požaru. Požarno opterećenje na ovim površinama, dodaje se površini etaže koja se nalazi ispod, a koja može da se uračunava.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-19"
+    },
+    {
+     "tekst": "U slučaju kada se proračun vrši za pojedine etaže požarnog sektora sa više etaža tada se umesto površine požarnog sektora AB uzima površina određene etaže AEi.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38/st-20"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-38"
+  },
+  {
+   "broj": "39",
+   "naslov": null,
+   "deo": null,
+   "glava": "XI. PRORAČUNSKO ODREĐIVANJE POTREBNE OTPORNOSTI NA POŽAR ELEMENATA KONSTRUKCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Faktor sagorevanja m je dodatna vrednost kojom se množi požarno opterećenje uz uvažavanje požarnih svojstava gorivih materijala u odgovarajućoj vrsti, obliku i raspodeli.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-39/st-1"
+    },
+    {
+     "tekst": "Faktor sagorevanja m i energetska vrednost pojedinačnog materijala Hui određuju se za svaki gorivi materijal zavisno od načina smeštaja, gustine, visine skladištenja i vlažnosti prema Tabeli 1. koja je odštampana uz ovaj Pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-39/st-2"
+    },
+    {
+     "tekst": "Usvajanje faktora sagorevanja m < 0,2 nije dozvoljeno.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-39/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-39"
+  },
+  {
+   "broj": "40",
+   "naslov": null,
+   "deo": null,
+   "glava": "XI. PRORAČUNSKO ODREĐIVANJE POTREBNE OTPORNOSTI NA POŽAR ELEMENATA KONSTRUKCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Preko kombinovane dopunske vrednosti ψi uzima se u obzir uzajamno dejstvo nezaštićenih i zaštićenih požarnih opterećenja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-40/st-1"
+    },
+    {
+     "tekst": "Najnepovoljnije zaštićeno požarno opterećenje se ocenjuje sa kombinovanom dopunskom vrednosti ψi.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-40/st-2"
+    },
+    {
+     "tekst": "Kombinovana dopunska vrednosti ψi se pojednostavljeno može usvojiti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-40/st-3/t-1",
+       "tekst": "1) za rezervoar/sistem sa najvećim požarnim opterećenjem ψi = 0,8"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-40/st-3/t-2",
+       "tekst": "2) za sve druge rezervoare/sisteme ψi = 0,55"
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-40/st-3"
+    },
+    {
+     "tekst": "Za tečnosti sa tačkom paljenja >100°C (npr. hidraulična ulja, ulja za rezanje ili podmazivanje) koje se koriste u mašinama (npr. alatnim mašinama, presama, motorima, kompresorima) i koje se pri upotrebi ne zagrevaju iznad tačke paljenja, pri čemu je dodatno nezaštićeno proračunsko požarno opterećenje qR,u ≤ 45 kWh/m2, može se usvojiti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-40/st-4/t-1",
+       "tekst": "1) za rezervoar/sistem sa najvećim požarnim opterećenjem ψi = 0,8;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-40/st-4/t-2",
+       "tekst": "2) za sve druge rezervoare/sisteme ψi = 0."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-40/st-4"
+    },
+    {
+     "tekst": "Ako je dodatno nezaštićeno proračunsko požarno opterećenje qR,u > 45 kWh/m2, tada se usvaja ψi = 1.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-40/st-5"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-40"
+  },
+  {
+   "broj": "41",
+   "naslov": null,
+   "deo": null,
+   "glava": "XI. PRORAČUNSKO ODREĐIVANJE POTREBNE OTPORNOSTI NA POŽAR ELEMENATA KONSTRUKCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Faktor preračunavanja (c) izražen u [min m2/kWh] dat je u Tabeli 2. u zavisnosti od grupe uticaja graničnih građevinskih konstrukcija.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-41/st-1"
+    },
+    {
+     "tekst": "Tabela 2.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-41/st-2"
+    },
+    {
+     "tekst": "FAKTOR PRERAČUNAVANJA (c)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-41/st-3"
+    },
+    {
+     "tekst": "c",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-41/st-4"
+    },
+    {
+     "tekst": "[min m2/kWh]",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-41/st-5"
+    },
+    {
+     "tekst": "Grupa uticaja graničnih građevinskih konstrukcijaa",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-41/st-6"
+    },
+    {
+     "tekst": "0,15",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-41/st-7"
+    },
+    {
+     "tekst": "I",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-41/st-8"
+    },
+    {
+     "tekst": "0,20",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-41/st-9"
+    },
+    {
+     "tekst": "II",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-41/st-10"
+    },
+    {
+     "tekst": "0,25",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-41/st-11"
+    },
+    {
+     "tekst": "III",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-41/st-12"
+    },
+    {
+     "tekst": "a Granične građevinske konstrukcije se prema provođenju toplote u slučaju požara klasifikuju na sledeći način:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-41/st-13"
+    },
+    {
+     "tekst": "Grupa uticaja I:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-41/st-14"
+    },
+    {
+     "tekst": "Građevinske konstrukcije tj. građevinski materijali sa velikim stepenom provođenja toplote kao što su: staklo, aluminijum, čelik i sl.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-41/st-15"
+    },
+    {
+     "tekst": "Grupa uticaja II:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-41/st-16"
+    },
+    {
+     "tekst": "Građevinske konstrukcije tj. građevinski materijali sa srednjim stepenom provođenja toplote kao što su: beton, laki beton sa zapreminskom masom > 1000 kg/m3, kao npr. silikatna opeka, građevinske konstrukcije sa malterom, građevinska opeka.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-41/st-17"
+    },
+    {
+     "tekst": "Grupa uticaja III:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-41/st-18"
+    },
+    {
+     "tekst": "Građevinske konstrukcije tj. građevinski materijali sa malim stepenom provođenja toplote kao što su: građevinski materijali sa zapreminskom masom 1.000 kg/m3, kao npr. građevinski materijali za izolaciju, porozni beton, drvo, lake građevinske ploče, laki beton, izolacioni malter, višeslojne građevinske konstrukcije.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-41/st-19"
+    },
+    {
+     "tekst": "Ukoliko se apsorpciono dejstvo graničnih konstrukcija pri razvoju požara (potpuno razvijenom požaru) izgubi usled razaranja, može se usvojiti c = 0,15.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-41/st-20"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-41"
+  },
+  {
+   "broj": "42",
+   "naslov": null,
+   "deo": null,
+   "glava": "XI. PRORAČUNSKO ODREĐIVANJE POTREBNE OTPORNOSTI NA POŽAR ELEMENATA KONSTRUKCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Preko faktora odvođenja toplote w uzima se u obzir uticaj površina (otvori, vrata ili prozori) za odvođenje toplote nastale u slučaju požara, pri čemu bitne faktore uticaja predstavljaju površine u gornjoj trećini spoljnih zidova i krovu, kao i merodavna visina požarnog sektora.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-42/st-1"
+    },
+    {
+     "tekst": "Pored uslova iz stava 1. potrebno je obezbediti i otvore za dovod svežeg vazduha ukupne površine najmanje jednake površini otvora za odvođenje toplote, ali ne manje od 6 m2, koji se postavljaju u donjoj polovini etaže ili makar u donjoj etaži posmatranog požarnog sektora i moraju da budu otvoreni ili izvedeni tako da se prilikom vatrogasne intervencije mogu lako otvoriti ili razbiti.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-42/st-2"
+    },
+    {
+     "tekst": "Faktor odvođenja toplote w može da se izračuna ili odredi grafički.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-42/st-3"
+    },
+    {
+     "tekst": "Kod izračunatih vrednosti kada je w < 0,5 uzima se da je w = 0,5.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-42/st-4"
+    },
+    {
+     "tekst": "Faktor odvođenja toplote w posebno zavisi od odnosa površina vertikalnih otvora Av ili površina horizontalnih otvora Ah prema površini požarnog sektora AB, ili kod požarnih sektora sa više etaža prema površini etaže AEi.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-42/st-5"
+    },
+    {
+     "tekst": "Kod požarnih sektora sa više etaža potrebno je odrediti faktor odvođenja toplote wEi za svaku etažu, pri čemu se površine otvora koji se odnose na površinu osnove etaže obračunavaju prema članu 44. Za obračunski sektor uzima se površina etaže AEi. Odvođenje toplote preko horizontalnih otvora između etaža utvrđuje se prema čl. 45. i 46. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-42/st-6"
+    },
+    {
+     "tekst": "Prilikom proračuna uzimaju se u obzir samo merodavne površine horizontalnih otvora u tavanici iznad pojedine etaže unutar požarnog sektora. Kod površina otvora na plafonima i krovu, koje odozdo prema gore postaju manje, za određivanje Ah merodavna je najmanja površina. Međutim, ako se površine na plafonima i na krovu odozdo prema gore povećavaju, za određivanje Ah merodavna je površina otvora iznad posmatrane etaže.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-42/st-7"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-42"
+  },
+  {
+   "broj": "43",
+   "naslov": null,
+   "deo": null,
+   "glava": "XI. PRORAČUNSKO ODREĐIVANJE POTREBNE OTPORNOSTI NA POŽAR ELEMENATA KONSTRUKCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Površine za odvođenje toplote koje se uzimaju u obzir:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-43/st-1/t-1",
+       "tekst": "1) površine otvora u krovu ili zidovima koje stalno postoje i vode u slobodan prostor, kao i otvori u tavanicama etaža u okviru dokaza za etaže sa minimalnom veličinom pojedinačnog slobodnog otvora od 1 m2;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-43/st-1/t-2",
+       "tekst": "2) površine otvora opremljene uređajima za odvođenje dima i toplote koji se automatski otvaraju u slučaju dejstva dima ili toplote prema SRPS EN 12101-2;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-43/st-1/t-3",
+       "tekst": "3) površine vrata i ventilacionih otvora koji vode u slobodan prostor i sa spoljne strane mogu da se otvore bez primene sile, ukoliko je obezbeđeno otvaranje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-43/st-1/t-4",
+       "tekst": "4) površine otvora sa staklom, koje se u potpunosti ili delimično razara u požaru;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-43/st-1/t-5",
+       "tekst": "5) površine otvora, koji su pokriveni materijalima ili zatvoreni i koji se u slučaju požara razaraju u periodu od najviše 15 min."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-43/st-1"
+    },
+    {
+     "tekst": "Stakla, čije uništavanje se ne očekuje u slučaju požara ili ne mogu da se otvore u slučaju požara (npr staklo otporno prema požaru, blindirano staklo, armirano staklo, sigurnosno staklo i sl.), ne smeju se uračunavati kao površine za odvođenje toplote.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-43/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-43"
+  },
+  {
+   "broj": "44",
+   "naslov": null,
+   "deo": null,
+   "glava": "XI. PRORAČUNSKO ODREĐIVANJE POTREBNE OTPORNOSTI NA POŽAR ELEMENATA KONSTRUKCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Faktor odvođenja toplote w određuje se iz odnosa vrednosti av i ah:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-44/st-1"
+    },
+    {
+     "tekst": "pri tome je:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-44/st-2"
+    },
+    {
+     "tekst": "Av – površina vertikalnih otvora u spoljnim zidovima u [m2];",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-44/st-3"
+    },
+    {
+     "tekst": "Ah – površina horizontalnih otvora u krovu tj. tavanici jedne etaže u [m2];",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-44/st-4"
+    },
+    {
+     "tekst": "A – površina odgovarajućeg požarnog sektora (AB, AEi) u [m2].",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-44/st-5"
+    },
+    {
+     "tekst": "Ukoliko nema horizontalnih površina za odvođenje toplote ili su male (ah ≤ 0,005) a vertikalne površine za odvođenje toplote pretežno se nalaze u donjoj površini prostorije, za Av se uzima samo:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-44/st-6"
+    },
+    {
+     "tekst": "pri tome je:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-44/st-7"
+    },
+    {
+     "tekst": "Av,ob – površina vertikalnih otvora u gornjoj polovini spoljnih zidova u [m2].",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-44/st-8"
+    },
+    {
+     "tekst": "Faktor w se izračunava iz:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-44/st-9"
+    },
+    {
+     "tekst": "pri tome je:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-44/st-10"
+    },
+    {
+     "tekst": "wo – faktor kojima se uzimaju u obzir horizontalne i vertikalne površine za odvođenje toplote i određuje se iz grafika Slika 1.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-44/st-11"
+    },
+    {
+     "tekst": "αw – faktor kojim se uzima u obzir srednja visina h određenog požarnog sektora;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-44/st-12"
+    },
+    {
+     "tekst": "h – prosečna unutrašnja visina određenog požarnog sektora, odnosno unutrašnja visina etaže u [m];",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-44/st-13"
+    },
+    {
+     "tekst": "Faktor αw određuje se računski preko formule ili iz grafika Slika 2:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-44/st-14"
+    },
+    {
+     "tekst": "Kod utvrđivanja vrednosti wo i αw iz grafika sa Slike 1. i Slike 2. dozvoljena je interpolacija.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-44/st-15"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-44"
+  },
+  {
+   "broj": "45",
+   "naslov": "Višeetažni požarni sektori sa otvorima < 20% na tavanicama i na krovu",
+   "deo": null,
+   "glava": "XI. PRORAČUNSKO ODREĐIVANJE POTREBNE OTPORNOSTI NA POŽAR ELEMENATA KONSTRUKCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Površine za odvođenje toplote kod višeetažnih požarnih sektora su površine predviđene za otvaranje. Ovaj uslov je ispunjen bez posebnog dokaza za površine za odvođenje toplote date u članu 43. stav 1. tač. 1) i 2) ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-45/st-1"
+    },
+    {
+     "tekst": "S obzirom na to da se odvođenje toplote u takvim prostorijama vrši konvekcijom, potrebno je, pored površina za odvođenje toplote, obezbediti i otvore za dovod svežeg vazduha u donjem delu prostora, nezavisno od odvoda toplote.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-45/st-2"
+    },
+    {
+     "tekst": "Kod požarnih sektora sa više etaža otvori u tavanicama mogu da se uračunaju kao horizontalni otvori za odvođenje toplote za pojedine etaže ako su u svim tavanicama jednake veličine i postavljeni u ležećem položaju jedan iznad drugog i ako na krovu postoje najmanje dva velika otvora jednake veličine.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-45/st-3"
+    },
+    {
+     "tekst": "Izuzetno od stava 3. ovog člana, mogu da se uračunaju i otvori koji nisu postavljeni jedan iznad drugog, odnosno koji su postavljeni pomereno, ukoliko su isti ravnomerno raspoređeni iznad tavanica i u zoni krova. Ravnomerno raspoređenim otvorima smatraju se otvori postavljeni na način kojim se obezbeđuje da postoji najmanje jedan otvor na 400 m2 u površinama koje leže jedna iznad druge.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-45/st-4"
+    },
+    {
+     "tekst": "Ako na svim etažama postoje jednake visine etaža ili ako više etaže imaju veću visinu, tada faktor odvođenja toplote treba odrediti prema jednačini iz člana 44. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-45/st-5"
+    },
+    {
+     "tekst": "Ako je visina hi+1 ravni iznad i + 1 jednaka polovini visine hi posmatrane ravni (hi+1 = 0,5 hi), tada faktor odvođenja toplote wi posmatrane ravni treba povećati za 25%. Kod vrednosti 0,5 < hi+1/hi < 1,0 može da se interpoliše.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-45/st-6"
+    },
+    {
+     "tekst": "Ako ne postoje ravnomerno raspoređeni otvori tada se, prilikom određivanja faktora odvođenja toplote, merodavna površina horizontalnih otvora umanjuje sa 0,8, odnosno u proračun uzimaju kao merodavne površine otvora Avi i 0,8 .Ahi koje moraju biti u relaciji sa površinom etaže AEi.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-45/st-7"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-45"
+  },
+  {
+   "broj": "46",
+   "naslov": "Višeetažni požarni sektori sa otvorima ≥ 20% u tavanicama i na krovu koji se nalaze neposredno jedan iznad drugog",
+   "deo": null,
+   "glava": "XI. PRORAČUNSKO ODREĐIVANJE POTREBNE OTPORNOSTI NA POŽAR ELEMENATA KONSTRUKCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kao merodavna visina za određivanje faktora αw prema članu 44. ovog pravilnika može se uzeti rastojanje između poda pojedine etaže i donje ivice krova.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-46/st-1"
+    },
+    {
+     "tekst": "Kod požarnih sektora kod kojih međuspratne konstrukcije nemaju klasifikovanu otpornost prema požaru, ne vrši se proračun za pojedinu etažu već se vrši proračun kao za jednoetažni požarni sektor, pri čemu se požarno opterećenje i površina otvora na krovu posmatraju u odnosu na površinu osnove požarnog sektora. Visina požarnog sektora u tom slučaju odgovara rastojanju između površine osnove i krova.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-46/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-46"
+  },
+  {
+   "broj": "47",
+   "naslov": null,
+   "deo": null,
+   "glava": "XI. PRORAČUNSKO ODREĐIVANJE POTREBNE OTPORNOSTI NA POŽAR ELEMENATA KONSTRUKCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sigurnosna dopunska vrednost γ određuje se iz Tabele 3. u zavisnosti od klase bezbednosti od požara SKb3, SKb2 i SKb1 građevinske konstrukcije i odgovarajućih površina.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-1"
+    },
+    {
+     "tekst": "Dopunska vrednost za druge površine, osim onih navedenih u Tabeli 3., može se dobiti linearnom interpolacijom.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-2"
+    },
+    {
+     "tekst": "Tabela 3.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-3"
+    },
+    {
+     "tekst": "SIGURNOSNA DOPUNSKA VREDNOST (γ)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-4"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-5"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-6"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-7"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-8"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-9"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-10"
+    },
+    {
+     "tekst": "7",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-11"
+    },
+    {
+     "tekst": "Površina požarnog sektora",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-12"
+    },
+    {
+     "tekst": "[m2]",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-13"
+    },
+    {
+     "tekst": "Objekat sa jednom etažom",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-14"
+    },
+    {
+     "tekst": "Požarni sektori sa više etaža",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-15"
+    },
+    {
+     "tekst": "SKb3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-16"
+    },
+    {
+     "tekst": "SKb2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-17"
+    },
+    {
+     "tekst": "SKb1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-18"
+    },
+    {
+     "tekst": "SKb3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-19"
+    },
+    {
+     "tekst": "SKb2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-20"
+    },
+    {
+     "tekst": "SKb1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-21"
+    },
+    {
+     "tekst": "≤ 2.500",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-22"
+    },
+    {
+     "tekst": "1,00",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-23"
+    },
+    {
+     "tekst": "0,60",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-24"
+    },
+    {
+     "tekst": "0,50",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-25"
+    },
+    {
+     "tekst": "1.25",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-26"
+    },
+    {
+     "tekst": "0.90",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-27"
+    },
+    {
+     "tekst": "0,50",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-28"
+    },
+    {
+     "tekst": "5.000",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-29"
+    },
+    {
+     "tekst": "1,05",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-30"
+    },
+    {
+     "tekst": "0,60",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-31"
+    },
+    {
+     "tekst": "0,50",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-32"
+    },
+    {
+     "tekst": "1,35",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-33"
+    },
+    {
+     "tekst": "1,00",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-34"
+    },
+    {
+     "tekst": "0,60",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-35"
+    },
+    {
+     "tekst": "10.000",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-36"
+    },
+    {
+     "tekst": "1,10",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-37"
+    },
+    {
+     "tekst": "0,70",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-38"
+    },
+    {
+     "tekst": "0,50",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-39"
+    },
+    {
+     "tekst": "1,45",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-40"
+    },
+    {
+     "tekst": "1,10",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-41"
+    },
+    {
+     "tekst": "0,70",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-42"
+    },
+    {
+     "tekst": "20.000",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-43"
+    },
+    {
+     "tekst": "1,20",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-44"
+    },
+    {
+     "tekst": "0,80",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-45"
+    },
+    {
+     "tekst": "0,50",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-46"
+    },
+    {
+     "tekst": "1,55",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-47"
+    },
+    {
+     "tekst": "1,20",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-48"
+    },
+    {
+     "tekst": "0,80",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-49"
+    },
+    {
+     "tekst": "30.000",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-50"
+    },
+    {
+     "tekst": "1,25",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-51"
+    },
+    {
+     "tekst": "0,90",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-52"
+    },
+    {
+     "tekst": "0,50",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-53"
+    },
+    {
+     "tekst": "1,60",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-54"
+    },
+    {
+     "tekst": "1,25",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-55"
+    },
+    {
+     "tekst": "0,90",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-56"
+    },
+    {
+     "tekst": "60.000",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-57"
+    },
+    {
+     "tekst": "1,35",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-58"
+    },
+    {
+     "tekst": "1,00",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-59"
+    },
+    {
+     "tekst": "0,55",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-60"
+    },
+    {
+     "tekst": "-",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-61"
+    },
+    {
+     "tekst": "-",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-62"
+    },
+    {
+     "tekst": "-",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-63"
+    },
+    {
+     "tekst": "120.000",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-64"
+    },
+    {
+     "tekst": "1,50",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-65"
+    },
+    {
+     "tekst": "1,10",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-66"
+    },
+    {
+     "tekst": "0,60",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-67"
+    },
+    {
+     "tekst": "-",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-68"
+    },
+    {
+     "tekst": "-",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-69"
+    },
+    {
+     "tekst": "-",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47/st-70"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-47"
+  },
+  {
+   "broj": "48",
+   "naslov": null,
+   "deo": null,
+   "glava": "XI. PRORAČUNSKO ODREĐIVANJE POTREBNE OTPORNOSTI NA POŽAR ELEMENATA KONSTRUKCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Dodatna vrednost αL uzima u obzir ograničavanje širenja požara u požarnom sektoru na osnovu infrastrukture u pogledu tehničke zaštite od požara, kao npr. vatrogasne jedinice, automatskih stabilnih sistema za dojavu i gašenje požara.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-1"
+    },
+    {
+     "tekst": "Dodatna vrednost dobija se prema Tabeli 4. kao proizvod brojeva iz kolona 1, 2 i 3. Ukoliko za kolone 1 do 3 ne postoje mere koje mogu da se uračunavaju, uzima se vrednost 1,0.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-2"
+    },
+    {
+     "tekst": "Tabela 4.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-3"
+    },
+    {
+     "tekst": "DODATNA VREDNOST (αL)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-4"
+    },
+    {
+     "tekst": "Vatrogasna jedinica",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-5"
+    },
+    {
+     "tekst": "Sistemi zaštite od požara",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-6"
+    },
+    {
+     "tekst": "Broj vatrogasaca a",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-7"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-8"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-9"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-10"
+    },
+    {
+     "tekst": "Uticaj vatrogasne jedinice",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-11"
+    },
+    {
+     "tekst": "Uticaj stabilnih sistema za dojavu požara",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-12"
+    },
+    {
+     "tekst": "Uticaj stabilnih sistem za gašenje požara",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-13"
+    },
+    {
+     "tekst": "Numeričke vrednosti faktora uticaja",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-14"
+    },
+    {
+     "tekst": "13",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-15"
+    },
+    {
+     "tekst": "0,90",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-16"
+    },
+    {
+     "tekst": "0,90",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-17"
+    },
+    {
+     "tekst": "0,60",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-18"
+    },
+    {
+     "tekst": "17",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-19"
+    },
+    {
+     "tekst": "0,85",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-20"
+    },
+    {
+     "tekst": "21",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-21"
+    },
+    {
+     "tekst": "0,80",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-22"
+    },
+    {
+     "tekst": "25",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-23"
+    },
+    {
+     "tekst": "0,70",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-24"
+    },
+    {
+     "tekst": "33",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-25"
+    },
+    {
+     "tekst": "0,60",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-26"
+    },
+    {
+     "tekst": "a Broj vatrogasaca mora biti ravnomerno raspoređen po smenama",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-27"
+    },
+    {
+     "tekst": "Ako je ukupna ocena mera iz Tabele 4. αL ≤ 0,85, tada korektivna vrednost αL može da se smanji na:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-28/t-1",
+       "tekst": "1) 80% pri qR ≤ 45 kWh/m2;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-28/t-2",
+       "tekst": "2) 90% pri qR ≤ 100 kWh/m2."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48/st-28"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-48"
+  },
+  {
+   "broj": "49",
+   "naslov": "Klasifikacija proračunske potrebne otpornosti na požar",
+   "deo": null,
+   "glava": "XI. PRORAČUNSKO ODREĐIVANJE POTREBNE OTPORNOSTI NA POŽAR ELEMENATA KONSTRUKCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Proračunska potrebna otpornost prema požaru erftF klasifikuje se prema nazivnoj potrebnoj otpornosti na požar na sledeći način:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-49/st-1/t-1",
+       "tekst": "1) 0 < erftF ≤ 15 min bez zahteva za otpornost prema požaru;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-49/st-1/t-2",
+       "tekst": "2) 15 < erftF ≤ 30 min mala otpornost prema požaru – klasa otpornosti 30 min;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-49/st-1/t-3",
+       "tekst": "3) 30 < erftF ≤ 60 min veća otpornost prema požaru – klasa otpornosti 60 min;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-49/st-1/t-4",
+       "tekst": "4) 60 < erftF ≤ 90 min velika otpornost na požar – klasa otpornosti 90 min."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-49/st-1"
+    },
+    {
+     "tekst": "Otpornost prema požaru elemenata konstrukcije prema klasama bezbednosti od požara mora odgovarati najmanje proračunski potrebnoj otpornosti prema požaru koja ne može biti veća od 90 min.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-49/st-2"
+    },
+    {
+     "tekst": "Noseća čelična konstrukcija objekta mora ispunjavati zahteve koji odgovaraju najmanje proračunski potrebnom vremenu otpornosti prema požaru.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-49/st-3"
+    },
+    {
+     "tekst": "Ako se aktivnim i pasivnim merama obezbedi da temperatura u čeličnoj konstrukciji objekta ne prelazi 500 ºC nije potreban proračunski dokaz nosivosti (R) čelične konstrukcije na dejstvo požara.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-49/st-4"
+    },
+    {
+     "tekst": "Ako se iz proračuna za klasu bezbednosti od požara SKb3, dobije proračunska potrebna otpornost prema požaru veća od 90 min, tada se postupak proračuna ponavlja sa korigovanim podacima potrebnim za proračun iz člana 33. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-49/st-5"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-49"
+  },
+  {
+   "broj": "50",
+   "naslov": null,
+   "deo": null,
+   "glava": "XI. PRORAČUNSKO ODREĐIVANJE POTREBNE OTPORNOSTI NA POŽAR ELEMENATA KONSTRUKCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-50/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-zastitu-industrijskih-objekata-od-pozara/cl-50"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "50",
+   "tekst": [
+    "Broj 01-11977/17-3",
+    "U Beogradu, 28. decembra 2017. godine",
+    "Ministar,",
+    "dr Nebojša Stefanović, s.r.",
+    "Tabela 1.",
+    "KARAKTERISTIKE GORIVIH MATERIJALA",
+    "Broj",
+    "Vrsta materijala i način skladištenje",
+    "Gustina skladištenja",
+    "[%]",
+    "m – faktor",
+    "Toplotna moć",
+    "Hc",
+    "[kWh/kg]",
+    "1. DRVO I MATERIJALI NA BAZI DRVETA",
+    "1.1",
+    "Četinarsko drvo",
+    "1.1.1",
+    "daske/ploče",
+    "50",
+    "1,0",
+    "4,8",
+    "70",
+    "0,8",
+    "1.1.2",
+    "greda 40 mm x 40 mm",
+    "50",
+    "1,0",
+    "4,8",
+    "1.1.3",
+    "greda 100 mm x 100 mm",
+    "50",
+    "0,7",
+    "4,8",
+    "90",
+    "0,5",
+    "1.1.4",
+    "greda 200 mm x 200 mm",
+    "(gusto složene)",
+    "50",
+    "0,3",
+    "4,8",
+    "95",
+    "0,2",
+    "1.1.5",
+    "greda 500 mm x 500 mm",
+    "(gusto složene)",
+    "50",
+    "0,2",
+    "4,8",
+    "98",
+    "0,2",
+    "1.1.6",
+    "okruglo drvo (bez kore)",
+    "prečnika 150–300 mm",
+    "50",
+    "0,7",
+    "4,8",
+    "1.1.7",
+    "drvena vuna, presovana u pojedinačne loptu",
+    "8",
+    "1,0",
+    "4,8",
+    "60",
+    "0,2",
+    "1.2",
+    "Iverice, osb ploče i sl., naslagane",
+    "jedna na drugu",
+    "99",
+    "0,2",
+    "4,8",
+    "1.3",
+    "Šperploče",
+    "1.3.1",
+    "horizontalne gusto slagane",
+    "-",
+    "0,2",
+    "4,8",
+    "1.3.2",
+    "horizontalne gusto slagane na drvenim paletama",
+    "-",
+    "0,8",
+    "4,8",
+    "1.4",
+    "Mali nameštaj od materijala na bazi drveta, neupakovan",
+    "15",
+    "1,2",
+    "4,8",
+    "1.5",
+    "Korpe",
+    "10",
+    "1,5",
+    "4,8",
+    "2. PAPIR, KARTON",
+    "2.1.",
+    "Papir za pisanje i štampu",
+    "2.1.1",
+    "papir velikog formata u „paketu” na drvenim paletama",
+    "100",
+    "0,2",
+    "-",
+    "2.1.2",
+    "papir velikog formata, vertikalno i horizontalno složene koje zasebno stoje na podu",
+    "100",
+    "0,5",
+    "-",
+    "2.1.3",
+    "u uskim rolnama, vertikalno i horizontalno složene na drvenim paletama",
+    "75",
+    "0,2",
+    "-",
+    "2.1.4",
+    "knjige (regal)",
+    "100",
+    "-",
+    "4,2",
+    "2.2",
+    "Karton (obojen ili neobojen)",
+    "2.2.1",
+    "isečen, složen na drvenim paletama",
+    "100",
+    "0,2",
+    "-",
+    "2.2.2",
+    "u uskim rolnama, vertikalno i horizontalno složene na drvenim paletama",
+    "75",
+    "0,2",
+    "4,2",
+    "2.2.3",
+    "nesabijen, horizontalno složen, uključujući valovit karton",
+    "20",
+    "0,4",
+    "4,2",
+    "2.2.4",
+    "kontejner, prazan, složen jedan na drugi",
+    "6",
+    "1,8",
+    "4,2",
+    "2.3",
+    "Stari i korišćen papir",
+    "2.3.1",
+    "uključujući karton presovan u balama",
+    "-",
+    "0,2",
+    "-",
+    "2.3.2",
+    "stari papir, slobodan, nesabijen",
+    "3",
+    "2,0",
+    "-",
+    "2.4",
+    "Sanitarni krep papir",
+    "2.4.1",
+    "u rolni, u džaku",
+    "95",
+    "1,9",
+    "-",
+    "2.4.2",
+    "u velikim rolnama",
+    "80",
+    "1,3",
+    "3,7",
+    "3. TEKSTILNI PROIZVODI",
+    "3.1",
+    "Otpadni materijal",
+    "3.1.1",
+    "presovano u bale od pamučnih, poliamidnih i poliakrilnitrilnih vlakakana",
+    "-",
+    "0,8",
+    "-",
+    "3.1.2",
+    "sunđer za čišćenje, natopljen sa uljem, u otvorenom limenom kontejneru",
+    "10",
+    "0,7",
+    "-",
+    "3.1.3",
+    "odeća od svih vrsta vlakana, viseći",
+    "10-30",
+    "0,7",
+    "-",
+    "3.2",
+    "Pamuk",
+    "3.2.1",
+    "tkanina",
+    "-",
+    "0,4",
+    "4,3",
+    "3.2.2",
+    "vlakna presovana u balama",
+    "-",
+    "0,2",
+    "4,3",
+    "3.3",
+    "Poliakrilnitrilna vlakna presovana u balama",
+    "3.3.1",
+    "vlakna, mešavina poliamidnih vlakana, vuna kao i pamuk",
+    "-",
+    "0,8",
+    "8,2",
+    "3.3.2",
+    "vlakna, modifikovana sa 35% vinilhloridom",
+    "-",
+    "0,2",
+    "6,6",
+    "3.4",
+    "Poliamidna vlakna presovana u balama",
+    "-",
+    "1,1",
+    "7,9",
+    "3.5",
+    "Ovčija vuna",
+    "3.5.1",
+    "presovana u balama",
+    "-",
+    "0,2",
+    "5,8",
+    "3.5.2",
+    "rastresita",
+    "10",
+    "0,8",
+    "5,8",
+    "3.6",
+    "Tepisi (podne obloge)",
+    "3.6.1",
+    "od filca, od svih vrsta vlakana, horizonatalno gusto složeno na drvenim paletama",
+    "-",
+    "1,1",
+    "-",
+    "3.6.2",
+    "od filca, svih vrsta vlakana, horizonatalno gusto slagani",
+    "-",
+    "0,2",
+    "6,0",
+    "3.6.3",
+    "sirovina bez postave, horizonatalno retko slagana",
+    "-",
+    "1,5",
+    "6,0",
+    "4. SINTETIČKI MATERIJALI",
+    "4.1",
+    "Epoksi smole, bez ojačanja, u tečnom stanju",
+    "80",
+    "0,6",
+    "9,1",
+    "4.2",
+    "Merni uređaji i instrumenti od etilen-propilen-dien (mineralni deo 20%), uskladišten u kartonskim kutijama",
+    "30–90",
+    "0,4",
+    "-",
+    "4.3",
+    "Fenolna smola",
+    "4.3.1",
+    "table staklene mineralne vune",
+    "100",
+    "0,7",
+    "6,0",
+    "4.4",
+    "Poliamid",
+    "4.4.1",
+    "rol folija",
+    "30",
+    "1,4",
+    "8,1",
+    "4.5",
+    "Polikarbodimid",
+    "4.5.1",
+    "tvrda pena gustine 16,8 kg/m3",
+    "100",
+    "0,2",
+    "8,6",
+    "4.6",
+    "Poliesterska smola – nezasićena",
+    "4.6.1",
+    "taknozidni proizvodi (cevi, profili, lajsne i sl.) ojačani staklenim vlaknima, koji nisu gusto složeni",
+    "5–25",
+    "1,1",
+    "5,3",
+    "4.6.2",
+    "taknozidni proizvodi (cevi, profili, lajsne i sl.) ojačani staklenim vlaknima, gusto složeni",
+    "90",
+    "0,9",
+    "5,3",
+    "4.6.3",
+    "taknozidni proizvodi (cevi, profili, lajsne i sl.) ojačani staklenim vlaknima, sa toplotnom izolacijom od penastih materijala",
+    "5–10",
+    "1,1",
+    "-",
+    "4.7",
+    "Poliolefin",
+    "4.7.1",
+    "polietilen – granulat u džakovima",
+    "-",
+    "0,8",
+    "12,2",
+    "4.7.2",
+    "polietilen – kontejner unutra je nezapaljiv sadržaj ili delovi složeni jedno na drugo ili prosuto",
+    "10",
+    "0,8",
+    "12,2",
+    "4.7.3",
+    "polietilen – rol folija",
+    "30",
+    "1,1",
+    "12,2",
+    "4.7.4",
+    "polipropilen – delovi u kartonskim kutijama",
+    "15",
+    "0,8",
+    "-",
+    "4.7.5",
+    "polipropilen – granulat u džakovima, gusto",
+    "-",
+    "1,2",
+    "12,8",
+    "4.7.6",
+    "polipropilen – granulat u džakovima, na drvenim paletama",
+    "80",
+    "1,3",
+    "-",
+    "4.7.7",
+    "polipropilen – cevi",
+    "10",
+    "0,8",
+    "12,2",
+    "4.7.8",
+    "polipropilen – kopolimer u kartonskim kutijama",
+    "30-90",
+    "1,1",
+    "-",
+    "4.8",
+    "Polistiren",
+    "4.8.1",
+    "ABS – delovi u kartonskim kutijama",
+    "10",
+    "0,9",
+    "-",
+    "4.8.2",
+    "tanke lajsne, penasti polistiren u otvorenom kontejneru",
+    "10",
+    "2,1",
+    "11,0",
+    "4.8.3",
+    "PS-tvrda pena (gustina 20 kg/m2)",
+    "100",
+    "0,4",
+    "11,0",
+    "4.8.4",
+    "PS-tvrda pena (gustina 23 kg/m2)",
+    "100",
+    "0,9",
+    "11,0",
+    "4.9.",
+    "Poliuretan",
+    "4.9.1",
+    "PUR-tvrda pena (gustina 36 kg/m2)",
+    "100",
+    "0,3",
+    "6,7",
+    "4.9.2",
+    "PUR-meka pena (gustina 36 kg/m2) u žičanim korpama",
+    "90",
+    "1,2",
+    "6,4",
+    "4.9.3",
+    "PUR-meka pena (gustina 36 kg/m2) u sklopu sa drvenom konstrukcijom (tapaciran nameštaj)",
+    "50",
+    "1,4",
+    "-",
+    "4.10.",
+    "Polivinilhlorid-PVC",
+    "4.10.1",
+    "PVC-U – delovi u žičanim korpama",
+    "30",
+    "0,4",
+    "5,0",
+    "4.10.2",
+    "PVC-U – delovi u kartonskim kutijama (tvrdi papir)",
+    "30-90",
+    "0,4",
+    "-",
+    "4.10.3",
+    "PVC-U – cevi na drvenim paletama, horizontalno složene",
+    "10",
+    "0,4",
+    "-",
+    "4.10.4",
+    "PVC-U – cevi, horizontalno složene",
+    "10",
+    "0,2",
+    "5,0",
+    "4.10.5",
+    "PVC-P – delovi u žičanim korpama",
+    "10",
+    "0,7",
+    "5,0",
+    "4.11",
+    "Polimetilmetakrilat",
+    "100",
+    "-",
+    "6,9",
+    "5. ČVRSTA GORIVA",
+    "5.1",
+    "Briketi od mrkog uglja, nasuti ili složeni",
+    "50",
+    "0,3",
+    "5,8",
+    "5.2",
+    "Koks",
+    "5.2.1",
+    "meko nasuti",
+    "60",
+    "0,2",
+    "8,1",
+    "5.2.2",
+    "u sklopu sa drvetom (delovi drveta 35%), meko nasuti",
+    "60",
+    "0,2",
+    "-",
+    "6. ZAPALJIVI FLUIDI USKLADIŠTENI U BURADIMA NA TEMPERATURI ISPOD TAČKE KLJUČANJA, m FAKTOR SAGOREVANJA DEFINISAN SA OGRANIČENIM DOVODOM VAZDUHA",
+    "6.1",
+    "Aceton",
+    "100",
+    "-",
+    "8,0",
+    "6.2",
+    "Benzin",
+    "100",
+    "0,7",
+    "11,9",
+    "6.3",
+    "Benzol",
+    "100",
+    "-",
+    "11,1",
+    "6.4",
+    "Hlorbenzol",
+    "100",
+    "0,5",
+    "11,2",
+    "6.5",
+    "Cikloheksan",
+    "100",
+    "0,6",
+    "12,1",
+    "6.6",
+    "Dizel, lako ulje za loženje",
+    "100",
+    "0,7",
+    "11,7",
+    "6.7",
+    "Dimetilformamid",
+    "100",
+    "1,8",
+    "6,1",
+    "6.8",
+    "Petrolej",
+    "100",
+    "-",
+    "11,6",
+    "6.9",
+    "Etilalkohol – etanol",
+    "100",
+    "-",
+    "7,5",
+    "6.10",
+    "Glikol",
+    "100",
+    "1,9",
+    "4,6",
+    "6.11",
+    "Izopropilalkohol – izopropanol",
+    "100",
+    "1,1",
+    "7,5",
+    "6.12",
+    "Kerozin",
+    "100",
+    "-",
+    "12,0",
+    "6.13",
+    "Motorno i mašinsko ulje",
+    "100",
+    "0,6",
+    "9,8",
+    "6.14",
+    "Metanol",
+    "100",
+    "1,0",
+    "5,4",
+    "6.15",
+    "Nitro razređivač",
+    "100",
+    "1,0",
+    "7,5",
+    "6.16",
+    "Nafta",
+    "100",
+    "-",
+    "12,1",
+    "6.17",
+    "Benzin za čišćenje",
+    "100",
+    "-",
+    "11,9",
+    "6.18",
+    "Teško ulje za loženje",
+    "100",
+    "0,7",
+    "11,4",
+    "6.19",
+    "Silikon",
+    "100",
+    "0,2",
+    "8,9",
+    "6.20",
+    "Terpentin",
+    "100",
+    "0,6",
+    "11,5",
+    "6.21",
+    "Toluol",
+    "-",
+    "-",
+    "11,3",
+    "6.22",
+    "Ksilol",
+    "-",
+    "-",
+    "-",
+    "7. GUMA I BITUMENI",
+    "7.1",
+    "Guma",
+    "7.1.1",
+    "vučne gumene trake u slojevima",
+    "100",
+    "0,2",
+    "12,2",
+    "7.1.2",
+    "samolepljiva traka za dihtovanje",
+    "20",
+    "0,8",
+    "5,8",
+    "7.1.3",
+    "gume za vozila od kaučuka, retko raspoređene",
+    "10",
+    "0,4",
+    "12,2",
+    "7.1.4",
+    "gume za vozila od kaučuka na drvenim paletama",
+    "10",
+    "0,6",
+    "-",
+    "7.2",
+    "Bitumeni",
+    "7.2.1",
+    "blokovi bitumena",
+    "100",
+    "0,6",
+    "9,8",
+    "7.2.2",
+    "krovne membrane",
+    "60",
+    "0,5",
+    "8,0",
+    "8. HRANA",
+    "8.1",
+    "Ražano brašno u malim papirnim džakovima, gusto složeno",
+    "-",
+    "1,0",
+    "-",
+    "8.2",
+    "Mast za hranu",
+    "8.2.1",
+    "margarin sa najmanje 15% vode",
+    "10",
+    "0,2",
+    "9,0",
+    "8.2.2",
+    "margarin sa najmanje 15% vode uskladišten na drvenim paletama",
+    "40–60",
+    "1,6",
+    "-",
+    "8.3",
+    "Šećer u malim papirnim džakovima, gusto složeno",
+    "-",
+    "0,2",
+    "-",
+    "9. ELEKTRO PROIZVODI",
+    "9.1",
+    "Kablovi sa PVC izolacijom – kablovski snopovi na metalnim nosačima",
+    "30–90",
+    "0,5",
+    "5,0 a",
+    "10. OSTALO",
+    "10.1",
+    "Radne cipele sa kožom i poluretanskim đonovima, u kartonskom pakovanju",
+    "100",
+    "0,9",
+    "-",
+    "10.2",
+    "Krečni amonijum nitrat u poliestarskim vrećama, gusto naslagane",
+    "90",
+    "0,2",
+    "0,6",
+    "10.3",
+    "Krečni amonijum nitrat u poliestarskim vrećama, gusto naslagane na drvenim paletama",
+    "80",
+    "1,2",
+    "-",
+    "10.4",
+    "Koža, složena",
+    "5–15",
+    "1,2",
+    "5,3",
+    "10.5",
+    "Mast u otvorenom kontejneru",
+    "100",
+    "0,5",
+    "11,5",
+    "10.6",
+    "Audiokasete i diskete",
+    "10.6.1",
+    "nefiksirane, lagano grubo složene",
+    "80",
+    "1,6",
+    "-",
+    "10.6.2",
+    "polikarbonat-kućište i poliestarske trake, nije gusto naslagano",
+    "80",
+    "0,4",
+    "-",
+    "10.6.3",
+    "polikarbonat-kućište i poliestarske trake u kartonskoj kutiji",
+    "100",
+    "0,2",
+    "-",
+    "10.7",
+    "Disperzivne boje u plastičnim kantama na drvenim paletama",
+    "80",
+    "0,05",
+    "-",
+    "a Odnosi se samo na gorive komponente",
+    "NAPOMENA: Tabela preuzeta iz DIN 18230-3"
+   ]
+  }
+ ]
+}

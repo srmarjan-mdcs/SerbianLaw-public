@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-dokumentaciji-koja-se-podnosi-uz-zahtev-za-izmenu-odnosno-dopunu-resenja-o-reg",
+  "naziv": "Pravilnik o dokumentaciji koja se podnosi uz zahtev za izmenu, odnosno dopunu rešenja o registraciji sredstva za zaštitu bilja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-sredstvima-za-zastitu-bilja",
+      "clanovi": [
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-05-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/662b0381-bfc5-4978-b136-0aafa9928be4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/662b0381-bfc5-4978-b136-0aafa9928be4?lawActId=432191",
+    "pis_guid": "662b0381-bfc5-4978-b136-0aafa9928be4",
+    "pis_id": 432191,
+    "verzija_guid": "C03C265F-BD70-47BF-ABD5-BEFB07A8011A",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2021/49/3",
+    "glasnici_u_pis": [
+      "49/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8faf4c4fa2abcd5f84bc70998735c37a28836c426a1fdecf7360008625f10926",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

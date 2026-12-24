@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-sadrzini-i-formi-dnevnika-strucnog-nadzora",
+  "naziv": "Pravilnik o sadržini i formi dnevnika stručnog nadzora",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rudarstva i energetike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-rudarstvu-i-geoloskim-istrazivanjima",
+      "clanovi": [
+        "27"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "4. Rude i geološka istraživanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "74/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-07-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "74/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/570a7b52-d871-4dfa-8326-50d979398b7e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/570a7b52-d871-4dfa-8326-50d979398b7e?lawActId=432554",
+    "pis_guid": "570a7b52-d871-4dfa-8326-50d979398b7e",
+    "pis_id": 432554,
+    "verzija_guid": "FCF14346-C231-4BA3-A13F-D50D3ADC7260",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2021/74/4",
+    "glasnici_u_pis": [
+      "74/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "59f830e348a54d822b0f9d35acc8e4c4df29ca124e1521cd95c280c718776f99",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

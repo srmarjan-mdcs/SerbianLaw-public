@@ -1,0 +1,71 @@
+{
+  "id": "uredba-o-proglasenju-predela-izuzetnih-odlika-zeljin",
+  "naziv": "Uredba o proglašenju Predela izuzetnih odlika „Željin”",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "41a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "84/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-07-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "84/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3a622216-f225-4409-b358-c75bb438bab2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3a622216-f225-4409-b358-c75bb438bab2?lawActId=434278",
+    "pis_guid": "3a622216-f225-4409-b358-c75bb438bab2",
+    "pis_id": 434278,
+    "verzija_guid": "E8B9167F-0A0C-4288-8258-8FA464B97457",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2022/84/5",
+    "glasnici_u_pis": [
+      "84/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "137b6558d0bb1d61f231cfc0f9527733eb58d028bcb6830d917b8fe1eafaf2c4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

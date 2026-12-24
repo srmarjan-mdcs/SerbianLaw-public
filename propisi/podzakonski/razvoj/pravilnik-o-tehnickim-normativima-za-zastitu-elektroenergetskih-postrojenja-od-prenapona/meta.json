@@ -1,0 +1,79 @@
+{
+  "id": "pravilnik-o-tehnickim-normativima-za-zastitu-elektroenergetskih-postrojenja-od-prenapona",
+  "naziv": "Pravilnik o tehničkim normativima za zaštitu elektroenergetskih postrojenja od prenapona",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 6. st. 1. i 4. Zakona o tehničkim merama („Službeni list SFRJ“, br. 12/65 i 55/69), u saglasnosti sa Saveznim savetom za rad, savezni sekretar za privredu propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/1971",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1971-02-04"
+    },
+    {
+      "broj": "44/1976",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1976-10-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/1976",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a7616063-9b40-40a2-afca-a3de70ff596f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a7616063-9b40-40a2-afca-a3de70ff596f?lawActId=421465",
+    "pis_guid": "a7616063-9b40-40a2-afca-a3de70ff596f",
+    "pis_id": 421465,
+    "verzija_guid": "7C3EDDFF-BE33-4463-BF14-B4DA26D2A8D6",
+    "eli": "/eli/rep/slsfrj/vlada/pravilnik/1971/7/1",
+    "glasnici_u_pis": [
+      "7/1971",
+      "44/1976"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7d35f54243c816dca3a91267ee68fce46a9e7d585eace90fcc5336dbf012f179",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 44/1976; registar: 7/1971, 44/1976"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

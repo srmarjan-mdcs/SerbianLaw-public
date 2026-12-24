@@ -1,0 +1,64 @@
+{
+  "id": "pravilnik-o-hraniteljstvu",
+  "naziv": "Pravilnik o hraniteljstvu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za brigu o porodici",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "porodicni-zakon",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "15. Brak, porodica i sprečavanje nasilja u porodici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "66/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-06-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "66/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0008909c-0fc9-42fe-9262-51ae4454827c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0008909c-0fc9-42fe-9262-51ae4454827c?lawActId=434066",
+    "pis_guid": "0008909c-0fc9-42fe-9262-51ae4454827c",
+    "pis_id": 434066,
+    "verzija_guid": "FC2F80F0-76FB-43AA-91B2-C3334E729A9B",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2022/66/5",
+    "glasnici_u_pis": [
+      "66/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "499991207f7d4affca99c6661417c8af07f55725942d3dfbc8a0a3d1c077c4d9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

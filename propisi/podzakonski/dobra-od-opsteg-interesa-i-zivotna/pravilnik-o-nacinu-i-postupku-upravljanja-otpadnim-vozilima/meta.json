@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-nacinu-i-postupku-upravljanja-otpadnim-vozilima",
+  "naziv": "Pravilnik o načinu i postupku upravljanja otpadnim vozilima",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar životne sredine i prostornog planiranja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-upravljanju-otpadom",
+      "clanovi": [
+        "55"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "15. Upravljanje otpadom"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "98/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-12-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "98/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/761bb5ff-aee4-4c08-9eab-cc3d82f5ba5d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/761bb5ff-aee4-4c08-9eab-cc3d82f5ba5d?lawActId=421917",
+    "pis_guid": "761bb5ff-aee4-4c08-9eab-cc3d82f5ba5d",
+    "pis_id": 421917,
+    "verzija_guid": "24A9177B-5FBC-4C31-9B11-DE6FA7F6EE8B",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/98/3",
+    "glasnici_u_pis": [
+      "98/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d843b936106a00c342c2a889d4ba77424b55757a78eed1bedc880a5344283e31",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

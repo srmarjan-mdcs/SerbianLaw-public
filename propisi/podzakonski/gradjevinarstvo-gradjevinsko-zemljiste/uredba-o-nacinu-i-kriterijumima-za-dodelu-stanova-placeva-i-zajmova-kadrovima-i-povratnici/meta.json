@@ -1,0 +1,59 @@
+{
+  "id": "uredba-o-nacinu-i-kriterijumima-za-dodelu-stanova-placeva-i-zajmova-kadrovima-i-povratnici",
+  "naziv": "Uredba o načinu i kriterijumima za dodelu stanova, placeva i zajmova kadrovima i povratnicima u AP Kosovo i Metohiju",
+  "vrsta": "uredba",
+  "donosilac": "Savezna vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 11. Zakona o pribavljanju stanova za potrebe kadrova i povratak iseljenih lica u AP Kosovo i Metohiju (“Službeni list SRJ”, br. 24/94)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "3. Stanovanje i održavanje stambenih zgrada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/1995",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1995-01-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/1995",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c8e4899e-36c5-4e55-981d-763896cfbf5e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c8e4899e-36c5-4e55-981d-763896cfbf5e?lawActId=419570",
+    "pis_guid": "c8e4899e-36c5-4e55-981d-763896cfbf5e",
+    "pis_id": 419570,
+    "verzija_guid": "F6C95708-9806-4244-9B7E-97E1361E8721",
+    "eli": "/eli/rep/slsrj/vlada/uredba/1995/4/1",
+    "glasnici_u_pis": [
+      "4/1995"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "239482947adf567b8bfe9e3431aec411992746394ccbe495d6f1c7b14f6b97f1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

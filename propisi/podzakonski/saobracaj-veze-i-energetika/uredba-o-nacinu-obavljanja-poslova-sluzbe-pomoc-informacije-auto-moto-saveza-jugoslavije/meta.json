@@ -1,0 +1,66 @@
+{
+  "id": "uredba-o-nacinu-obavljanja-poslova-sluzbe-pomoc-informacije-auto-moto-saveza-jugoslavije",
+  "naziv": "Uredba o načinu obavljanja poslova Službe „Pomoć-informacije\" Auto-moto saveza Jugoslavije",
+  "vrsta": "uredba",
+  "donosilac": "Savezno izvršno veće",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 5. stav 2. Zakona o položaju i ovlašćenjima Auto-moto saveza Jugoslavije („Službeni list SFRJ“, br 22/78)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "8. Auto-moto savez"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "52/1982",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1982-09-03"
+    },
+    {
+      "broj": "53/1982",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1982-09-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "53/1982",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ea5b2bfc-b10a-418c-a792-1cada5047d3c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ea5b2bfc-b10a-418c-a792-1cada5047d3c?lawActId=304261",
+    "pis_guid": "ea5b2bfc-b10a-418c-a792-1cada5047d3c",
+    "pis_id": 304261,
+    "verzija_guid": "1960032F-504B-498A-82D9-9A85F2B59C4C",
+    "eli": "/eli/rep/slsfrj/vlada/uredba/1982/52/1",
+    "glasnici_u_pis": [
+      "52/1982",
+      "53/1982"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "70148770cb6a3732de6510fcacc1f5285cb6b470c84b65311e2d6bc7a1f53010",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-medicinsko-tehnickim-pomagalima-vojnih-invalida",
+  "naziv": "Pravilnik o medicinsko-tehničkim pomagalima vojnih invalida",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za rad, zapošljavanje, boračka i socijalna pitanja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-pravima-boraca-vojnih-invalida-civilnih-invalida-rata-i-clanova-njihovih-porodica",
+      "clanovi": [
+        "63"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "11. Boračka zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "161/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-31"
+    },
+    {
+      "broj": "27/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-02-25"
+    },
+    {
+      "broj": "29/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-04-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "29/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e7f25730-e3bb-4792-909c-26ff4861d4ce",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e7f25730-e3bb-4792-909c-26ff4861d4ce?lawActId=435371",
+    "pis_guid": "e7f25730-e3bb-4792-909c-26ff4861d4ce",
+    "pis_id": 435371,
+    "verzija_guid": "D31E47E4-C527-4A6C-87F2-93D20A949CAF",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2020/161/4",
+    "glasnici_u_pis": [
+      "161/2020",
+      "27/2022",
+      "29/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cac72b12938bb8befaf23c39637c17481a3d17c789ae1e6eddf3d3f8c3c98cf7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

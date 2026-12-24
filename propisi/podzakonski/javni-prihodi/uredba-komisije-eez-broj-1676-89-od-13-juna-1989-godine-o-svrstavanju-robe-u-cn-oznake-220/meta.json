@@ -1,0 +1,68 @@
+{
+  "id": "uredba-komisije-eez-broj-1676-89-od-13-juna-1989-godine-o-svrstavanju-robe-u-cn-oznake-220",
+  "naziv": "Uredba Komisije (EEZ) broj 1676/89 od 13. juna 1989. godine o svrstavanju robe u CN oznake 2206 00 93 i 6911 10 00",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "8. Propisi Evropske unije",
+    "8.13 Propisi objavljeni u 2014. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "32/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-03-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "32/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c1a4438a-c1b9-400f-ad42-3e36cb3f1fbb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c1a4438a-c1b9-400f-ad42-3e36cb3f1fbb?lawActId=417237",
+    "pis_guid": "c1a4438a-c1b9-400f-ad42-3e36cb3f1fbb",
+    "pis_id": 417237,
+    "verzija_guid": "783E0C8E-5632-40DC-B87D-D3B6846E6CC1",
+    "eli": "/eli/rep/sgrs/ministarstva/uredba/2014/32/14",
+    "glasnici_u_pis": [
+      "32/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "31bc32829e1d19d34d9ffbbc715a9614e9721de3a3df4f415270945b1a03d7bd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

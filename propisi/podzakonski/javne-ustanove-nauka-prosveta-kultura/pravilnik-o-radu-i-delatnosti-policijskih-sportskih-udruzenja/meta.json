@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-radu-i-delatnosti-policijskih-sportskih-udruzenja",
+  "naziv": "Pravilnik o radu i delatnosti policijskih sportskih udruženja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar unutrašnjih poslova",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-sportu",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "15. Sport"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "111/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-12-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "111/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d4381730-1650-43ed-b776-b3a19245f167",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d4381730-1650-43ed-b776-b3a19245f167?lawActId=424453",
+    "pis_guid": "d4381730-1650-43ed-b776-b3a19245f167",
+    "pis_id": 424453,
+    "verzija_guid": "A929679D-0061-4CC2-AD24-F849AC1C3BEE",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2017/111/3",
+    "glasnici_u_pis": [
+      "111/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "64e555521a6f967d9017047dd312b4d5a15af3f829bad86341293f37720123e5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

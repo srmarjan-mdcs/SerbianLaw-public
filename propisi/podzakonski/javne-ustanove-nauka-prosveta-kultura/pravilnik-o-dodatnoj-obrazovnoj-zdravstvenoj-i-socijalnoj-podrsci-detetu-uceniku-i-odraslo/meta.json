@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-dodatnoj-obrazovnoj-zdravstvenoj-i-socijalnoj-podrsci-detetu-uceniku-i-odraslo",
+  "naziv": "Pravilnik o dodatnoj obrazovnoj, zdravstvenoj i socijalnoj podršci detetu, učeniku i odraslom",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar prosvete, nauke i tehnološkog razvoja, ministar zdravlja, ministar za rad, zapošljavanje, boračka i socijalna pitanja i ministar državne uprave i lokalne samouprave",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja",
+      "clanovi": [
+        "77"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "1. Osnovi obrazovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "80/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-10-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f8a27303-7b7a-4d3f-bf6c-448e2258d3d1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f8a27303-7b7a-4d3f-bf6c-448e2258d3d1?lawActId=426875",
+    "pis_guid": "f8a27303-7b7a-4d3f-bf6c-448e2258d3d1",
+    "pis_id": 426875,
+    "verzija_guid": "FDA5A68B-4B15-435A-9DCF-5974725C0099",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2018/80/4",
+    "glasnici_u_pis": [
+      "80/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "517e56bb351cb7e74a0db4af1a722decf88f5272a7bd6ecc7516192147c7c199",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

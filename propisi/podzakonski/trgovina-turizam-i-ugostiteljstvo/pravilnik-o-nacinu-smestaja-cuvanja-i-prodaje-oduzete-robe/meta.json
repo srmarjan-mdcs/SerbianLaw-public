@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-nacinu-smestaja-cuvanja-i-prodaje-oduzete-robe",
+  "naziv": "Pravilnik o načinu smeštaja, čuvanja i prodaje oduzete robe",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar trgovine i usluga",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana člana 46. stav 5. Zakona o uslovima za obavljanje prometa robe, vršenje usluga u prometu robe i inspekcijskom nadzoru („Službeni glasnik RS”, br. 39/96, 20/97, 46/98, 34/01 – dr. zakon, 80/82 – dr. zakon i 101/05 – dr. zakon)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina, javne nabavke i zaštita potrošača"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "118/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-12-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "118/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f73e48b6-bad0-4fc8-b171-2982390e1177",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f73e48b6-bad0-4fc8-b171-2982390e1177?lawActId=420469",
+    "pis_guid": "f73e48b6-bad0-4fc8-b171-2982390e1177",
+    "pis_id": 420469,
+    "verzija_guid": "EB9ACC31-DF52-44C7-8893-076E8A9446D5",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2007/118/1",
+    "glasnici_u_pis": [
+      "118/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "29e814d7831d2cba53f7f10f6a74af42cc28d95e215f60bad2ccc2a86d0328a7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

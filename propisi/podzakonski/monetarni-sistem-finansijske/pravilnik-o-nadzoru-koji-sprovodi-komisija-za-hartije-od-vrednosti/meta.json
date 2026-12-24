@@ -1,0 +1,78 @@
+{
+  "id": "pravilnik-o-nadzoru-koji-sprovodi-komisija-za-hartije-od-vrednosti",
+  "naziv": "Pravilnik o nadzoru koji sprovodi Komisija za hartije od vrednosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Komisija za hartije od vrednosti",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-digitalnoj-imovini",
+      "clanovi": [
+        "124",
+        "139"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-trzistu-kapitala",
+      "clanovi": [
+        "354"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "143/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-12-29"
+    },
+    {
+      "broj": "112/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "112/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9df88b6e-d131-4b78-9b7f-930dde89da68",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9df88b6e-d131-4b78-9b7f-930dde89da68?lawActId=439437",
+    "pis_guid": "9df88b6e-d131-4b78-9b7f-930dde89da68",
+    "pis_id": 439437,
+    "verzija_guid": "67850e61-a97b-4feb-abb4-1f9a6fe8dd43",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2022/143/2",
+    "glasnici_u_pis": [
+      "143/2022",
+      "112/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cb82daa4cbcf15f62a247493a2ae7a1b76baa7e372478c270232183ec6c895d7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "uredba-o-nacinu-prebijanja-dugovanja-i-potrazivanja-po-osnovu-realizovanog-spoljnotrgovins",
+  "naziv": "Uredba o načinu prebijanja dugovanja i potraživanja po osnovu realizovanog spoljnotrgovinskog prometa robe i usluga",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-deviznom-poslovanju",
+      "clanovi": [
+        "6"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "8. Devizno poslovanje i strana ulaganja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "59/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-07-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "59/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/28ff33bf-8edf-4e3e-a8ca-4f0835efe441",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/28ff33bf-8edf-4e3e-a8ca-4f0835efe441?lawActId=374646",
+    "pis_guid": "28ff33bf-8edf-4e3e-a8ca-4f0835efe441",
+    "pis_id": 374646,
+    "verzija_guid": "32D8BB90-36DB-4FBE-B5FF-DF8775FEEE89",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2013/59/1",
+    "glasnici_u_pis": [
+      "59/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "94c4839542d4955c7a8c5710aa0347f403b1f69dcc333adb3696d5076ac458e5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

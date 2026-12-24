@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-zdravstvenim-uslovima-koje-moraju-ispunjavati-zeleznicki-radnici",
+  "naziv": "Pravilnik o zdravstvenim uslovima koje moraju ispunjavati železnički radnici",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 99. stav 2. Zakona o bezbednosti i interoperabilnosti železnice („Službeni RS”, br. 104/13, 66/15 – dr. zakon i 92/15)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-03-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a1618b71-a6d7-48db-958e-9ca48cbe57c6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a1618b71-a6d7-48db-958e-9ca48cbe57c6?lawActId=422083",
+    "pis_guid": "a1618b71-a6d7-48db-958e-9ca48cbe57c6",
+    "pis_id": 422083,
+    "verzija_guid": "3F2F4CC4-7594-448B-98BF-3AAA73FE5A3D",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2017/24/4",
+    "glasnici_u_pis": [
+      "24/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4ee9e16d6215c3022a9d99ff9dedf0071c13a328e1077a06a1f36f9c668401cd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

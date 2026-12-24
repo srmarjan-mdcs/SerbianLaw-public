@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-uslovima-za-naknadu-troskova-i-nagradu-staratelju",
+  "naziv": "Pravilnik o uslovima za naknadu troškova i nagradu staratelju",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rada, zapošljavanja i socijalne politike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "porodicni-zakon",
+      "clanovi": [
+        "144"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "15. Brak, porodica i sprečavanje nasilja u porodici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "83/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-09-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "83/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c30054a4-ae5b-4cca-a107-73af7d89d9c8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c30054a4-ae5b-4cca-a107-73af7d89d9c8?lawActId=328475",
+    "pis_guid": "c30054a4-ae5b-4cca-a107-73af7d89d9c8",
+    "pis_id": 328475,
+    "verzija_guid": "86516223-6963-4EBF-A22C-A25C1E4A5765",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2013/83/3",
+    "glasnici_u_pis": [
+      "83/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "44ba030e27b72ecfb80c91c1a6d6fdef11463de57b5b364c7f54b789f071792c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

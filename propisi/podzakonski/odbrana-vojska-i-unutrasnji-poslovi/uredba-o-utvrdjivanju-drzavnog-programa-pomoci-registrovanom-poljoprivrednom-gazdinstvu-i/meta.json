@@ -1,0 +1,60 @@
+{
+  "id": "uredba-o-utvrdjivanju-drzavnog-programa-pomoci-registrovanom-poljoprivrednom-gazdinstvu-i",
+  "naziv": "Uredba o utvrđivanju Državnog programa pomoći registrovanom poljoprivrednom gazdinstvu i porodičnom poljoprivrednom gazdinstvu za obnovu stočnog fonda na poplavljenom području",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "2",
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "12. Vanredne situacije (civilna zaštita, elementarne i druge nepogode)"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "75/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "75/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cf304bb2-dde5-4a0b-b7fe-97150eb7f6bc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cf304bb2-dde5-4a0b-b7fe-97150eb7f6bc?lawActId=417873",
+    "pis_guid": "cf304bb2-dde5-4a0b-b7fe-97150eb7f6bc",
+    "pis_id": 417873,
+    "verzija_guid": "04796442-0FB0-4A4D-A6FE-BED73E0D1D98",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2015/75/2",
+    "glasnici_u_pis": [
+      "75/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "85245582e3396e255769d3bb19ee6455191e4a4a44a07302ce063bd1c3f7ad53",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-osnovama-i-merilima-za-odredjivanje-nagrade-za-rad-i-naknade-stvarnih-troskova",
+  "naziv": "Pravilnik o osnovama i merilima za određivanje nagrade za rad i naknade stvarnih troškova Agencije za osiguranje depozita u funkciji stečajnog, odnosno likvidacionog upravnika",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-stecaju-i-likvidaciji-banaka-i-drustava-za-osiguranje",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "2. Banke i druge finansijske organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "67/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-09-13"
+    },
+    {
+      "broj": "36/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-04-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dfb8ae59-7211-4534-9793-f29435065ef6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dfb8ae59-7211-4534-9793-f29435065ef6?lawActId=432002",
+    "pis_guid": "dfb8ae59-7211-4534-9793-f29435065ef6",
+    "pis_id": 432002,
+    "verzija_guid": "2B58790B-014B-4AC2-B18F-9F21657018B3",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2011/67/1",
+    "glasnici_u_pis": [
+      "67/2011",
+      "36/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "46f1989e0542704521f9e917be23de1c92b449cf93b603a37a8e13a5f9a26cc5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "pravilnik-o-kvalitetu-skroba-i-proizvoda-od-skroba-za-prehrambene-svrhe",
+  "naziv": "Pravilnik o kvalitetu skroba i proizvoda od skroba za prehrambene svrhe",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-standardizaciji",
+      "clanovi": [
+        "81"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/1995",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1995-07-14"
+    },
+    {
+      "broj": "56/2003",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2003-12-26"
+    },
+    {
+      "broj": "4/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-01-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2dc590ca-a6ba-4068-ac48-3dae27e7f255",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2dc590ca-a6ba-4068-ac48-3dae27e7f255?lawActId=421358",
+    "pis_guid": "2dc590ca-a6ba-4068-ac48-3dae27e7f255",
+    "pis_id": 421358,
+    "verzija_guid": "8AEB9AFF-1C36-4D14-A895-90616F0D4962",
+    "eli": "/eli/rep/slsrj/drugidrzavniorganiorganizacije/pravilnik/1995/33/11",
+    "glasnici_u_pis": [
+      "33/1995",
+      "56/2003",
+      "4/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f528ed3030a4e2601f14ba72253e11d3f6e4f5e869a7bf38dcc34a01f2780be2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

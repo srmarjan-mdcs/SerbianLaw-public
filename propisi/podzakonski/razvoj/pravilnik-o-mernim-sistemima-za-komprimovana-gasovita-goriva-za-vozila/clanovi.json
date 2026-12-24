@@ -1,0 +1,891 @@
+{
+ "akt": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila",
+ "verzija": "44/2020",
+ "uvod": [
+  "Na osnovu člana 20. stav 2, člana 22. stav 8, člana 23. stav 7. i člana 25. stav 3. Zakona o metrologiji („Službeni glasnik RS”, broj 15/16),",
+  "Ministar privrede donosi",
+  "PRAVILNIK",
+  "o mernim sistemima za komprimovana gasovita goriva za vozila",
+  "\"Službeni glasnik RS\", broj 44 od 27. marta 2020."
+ ],
+ "sluzbeni_glasnik": [
+  "44/2020"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se zahtevi za merne sisteme za komprimovana gasovita goriva za vozila (u daljem tekstu: merni sistemi), označavanje mernih sistema, tehnička dokumentacija, način utvrđivanja ispunjenosti zahteva, metode merenja, način odobrenja tipa mernih sistema, kao i način i uslovi overavanja mernih sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Primena",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik primenjuje se na merne sisteme koji su namenjeni za točenje komprimovanog prirodnog gasa, komprimovanog gasovitog vodonika, biogasa, mešavine gasa ili drugih komprimovanih gasovitih goriva u drumska vozila, železnička vozila, brodove, boce i avione.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Opis mernog sistema i pripadajućih komponenata",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Merni sistemi sadrže naročito:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-3/st-1/t-1",
+       "tekst": "1) merilo;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-3/st-1/t-2",
+       "tekst": "2) uređaj za kontrolu pritiska i/ili protoka;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-3/st-1/t-3",
+       "tekst": "3) napajanje za vanredne slučajeve;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-3/st-1/t-4",
+       "tekst": "4) uređaj koji se koristi za transfer tačku;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-3/st-1/t-5",
+       "tekst": "5) cevovod za gas;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-3/st-1/t-6",
+       "tekst": "6) uređaj za podešavanje nule."
+      }
+     ],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-3/st-1"
+    },
+    {
+     "tekst": "Merni sistemi mogu imati pomoćne i dodatne uređaje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-3/st-2/t-1",
+       "tekst": "1) računski uređaj;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-3/st-2/t-2",
+       "tekst": "2) pripadajuće merne instrumente;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-3/st-2/t-3",
+       "tekst": "3) manometar;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-3/st-2/t-4",
+       "tekst": "4) digitalni pokazni uređaj;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-3/st-2/t-5",
+       "tekst": "5) aranžman za samousluživanje;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-3/st-2/t-6",
+       "tekst": "6) uređaj za podešavanje;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-3/st-2/t-7",
+       "tekst": "7) memorijski uređaj;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-3/st-2/t-8",
+       "tekst": "8) uređaj za prikazivanje cene;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-3/st-2/t-9",
+       "tekst": "9) uređaj za štampanje;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-3/st-2/t-10",
+       "tekst": "10) uređaj za izmenu toplote;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-3/st-2/t-11",
+       "tekst": "11) druge pomoćne i dodatne uređaje."
+      }
+     ],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-3/st-2"
+    }
+   ],
+   "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Merni sistemi mogu imati samo jedno merilo. Samo merilo ne predstavlja merni sistem.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-4/st-1"
+    },
+    {
+     "tekst": "Delovi merila su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-4/st-2/t-1",
+       "tekst": "1) merni senzor;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-4/st-2/t-2",
+       "tekst": "2) merni pretvarač;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-4/st-2/t-3",
+       "tekst": "3) pokazni uređaj;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-4/st-2/t-4",
+       "tekst": "4) merni računski uređaj."
+      }
+     ],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-4/st-2"
+    },
+    {
+     "tekst": "Merilo može imati:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-4/st-3/t-1",
+       "tekst": "1) uređaj za podešavanje;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-4/st-3/t-2",
+       "tekst": "2) uređaj za korekciju."
+      }
+     ],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-4/st-3"
+    },
+    {
+     "tekst": "Ukoliko nekoliko merila namenjenih odvojenim mernim operacijama imaju zajedničke elemente (računski uređaj, filter itd.) smatra se da svako merilo, sa zajedničkim elementima, formira merni sistem.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-4/st-4"
+    }
+   ],
+   "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Značenje pojedinih izraza",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi koji se upotrebljavaju u ovom pravilniku, a u vezi su sa metrološkim karakteristikama, imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-1/t-1",
+       "tekst": "1) pokazivanje je vrednost veličine koju daje merilo ili merni sistem;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-1/t-2",
+       "tekst": "2) podeljak je vrednost razlike izražena u jedinicama merene veličine između vrednosti koje odgovaraju dvema uzastopnim oznakama skale, za analogno pokazivanje, ili dve uzastopne prikazane vrednosti, za digitalno pokazivanje;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-1/t-3",
+       "tekst": "3) osnovno pokazivanje je pokazivanje (prikazano, odštampano ili memorisano) koje je predmet zakonske metrološke kontrole;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-1/t-4",
+       "tekst": "4) greška pokazivanja je pokazivanje minus referentna vrednost veličine;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-1/t-5",
+       "tekst": "5) najveća dozvoljena greška merenja (u daljem tekstu: NDG) je ekstremna vrednost greške merenja, u odnosu na poznatu referentnu vrednost veličine, dozvoljene specifikacijama ili propisima za dato merenje, merilo ili merni sistem;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-1/t-6",
+       "tekst": "6) nazivni radni uslov je radni uslov koji mora da bude ispunjen tokom merenja da bi merilo ili merni sistem funkcionisao kako je projektovan;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-1/t-7",
+       "tekst": "7) referentni radni uslov je radni uslov propisan za vrednovanje svojstva merila ili mernog sistema ili za upoređivanje rezultata merenja;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-1/t-8",
+       "tekst": "8) greška ponovljivosti je razlika između najvećeg i najmanjeg rezultata nekoliko uzastopnih merenja iste veličine koji se vrše u ponovljivim uslovima;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-1/t-9",
+       "tekst": "9) sopstvena greška je greška pokazivanja, određena u referentnim uslovima;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-1/t-10",
+       "tekst": "10) odstupanje je razlika između greške pokazivanja i sopstvene greške merila;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-1/t-11",
+       "tekst": "11) granica odstupanja je vrednost koja definiše odstupanja koja nisu značajna;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-1/t-12",
+       "tekst": "12) značajno odstupanje je odstupanje koje premašuje važeću vrednost granice odstupanja;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-1/t-13",
+       "tekst": "13) postojanost je sposobnost merila da zadrži svoje karakteristike svojstva tokom perioda upotrebe;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-1/t-14",
+       "tekst": "14) greška postojanosti je razlika između sopstvene greške posle perioda upotrebe i početne sopstvene greške merila;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-1/t-15",
+       "tekst": "15) značajna greška postojanosti je greška postojanosti koja premašuje vrednost navedenu u pododeljku 9.2. metroloških zahteva Priloga 1 ovog pravilnika."
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-1/t-16",
+       "tekst": "16) minimalna merena količina mernog sistema je najmanja ukupna masa u jednoj isporuci gasa za koju rezultat merenja tim sistemom ispunjava metrološke zahteve iz ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-1/t-17",
+       "tekst": "17) minimalno navedeno odstupanje mase je apsolutna vrednost najveće dozvoljene greške za minimalnu merenu količinu mernog sistema."
+      }
+     ],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-1"
+    },
+    {
+     "tekst": "Pojedini izrazi koji se upotrebljavaju u ovom pravilniku, a u vezi su sa mernim sistemom i pripadajućim komponentama, imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-2/t-1",
+       "tekst": "1) uređaj je karakterističan deo merila ili mernog sistema koji vrši određeni zadatak, može biti fizički deo ili deo koji se tiče funkcije (npr. u softveru). Uređajem se može smatrati i merna instalacija;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-2/t-2",
+       "tekst": "2) merilo je instrument koji služi da u mernim uslovima neprekidno meri i prikazuje ukupnu vrednost količine gasa koja protiče kroz merni senzor. Merilo se sastoji najmanje od mernog uređaja, računskog uređaja (uključujući uređaj za podešavanje ili korekciju ako postoje) i pokaznog uređaja;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-2/t-3",
+       "tekst": "3) merni uređaj se sastoji od mernog senzora i mernog pretvarača i deo je merila koji konvertuje protok, zapreminu ili masu merene vrednosti u signale koji predstavljaju traženu izmerenu vrednost kao ulaz za računski uređaj. Merni senzor je deo mernog uređaja koji stvara ulazne signale za merni pretvarač. Merni pretvarač je uređaj, upotrebljen u merenju, koji daje izlaznu veličinu sa određenim odnosom prema ulaznoj veličini;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-2/t-4",
+       "tekst": "4) računski uređaj se sastoji od mernog računskog uređaja i operativnog računskog uređaja. Merni i operativni računski uređaj mogu biti dva odvojena elementa ili mogu da formiraju jednu jedinicu. Merni računski uređaj je deo merila koji prima izlazne signale sa mernog/mernih pretvarača i pripadajućih merila (opciono), transformiše ih i ako su odgovarajući skladišti rezultate u memoriji sve dok se koriste. Operativni računski uređaj je opcioni deo merila koji prima digitalne izlazne signale sa mernog računskog uređaja i pripadajućih merila (opciono), koji ih obrađuje u podatke koji se prikazuju na pokaznom uređaju;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-2/t-5",
+       "tekst": "5) pokazni uređaj je deo merila koji prikazuje rezultate merenja bilo neprekidno ili na zahtev. Uređaj za štampanje nije pokazni uređaj, iako se štampani rezultat merenja smatra pokazivanjem;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-2/t-6",
+       "tekst": "6) pomoćni uređaj je uređaj namenjen da izvrši određenu funkciju i direktno je uključen u obradu, prenos ili prikazivanje rezultata merenja. Pomoćni uređaji su: uređaj za podešavanje nule, uređaj za ponovno pokazivanje, uređaj za štampanje, uređaj za memorisanje, uređaj za pokazivanje cene, uređaj za pokazivanje ukupne vrednosti, uređaj za predpodešavanje, uređaj za samousluživanje;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-2/t-7",
+       "tekst": "7) dodatni uređaj je deo ili uređaj, pored pomoćnih uređaja, neophodan da obezbedi tačna merenja, da olakša postupak merenja, odnosno koji bi mogao na bilo koji način da utiče na merenja;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-2/t-8",
+       "tekst": "8) merni sistem za komprimovana gasovita goriva za vozila je merni sistem koji je namenjen za dopunu motornih vozila sa komprimovanim gasovitim gorivom;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-2/t-9",
+       "tekst": "9) uređaj za predpodešavanje je uređaj koji omogućava zadavanje količine gasa koja se meri i koji automatski zaustavlja protok gasa na kraju merenja zadate količine;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-2/t-10",
+       "tekst": "10) uređaj za podešavanje je deo merila kojim se pomera kriva grešaka, po pravilu paralelno, radi dovođenja grešaka u granice najvećih dozvoljenih grešaka;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-2/t-11",
+       "tekst": "11) pripadajuće merilo je merilo za merenje veličine, različite od merene veličine, čija vrednost se koristi za korekciju ili pretvaranje rezultata merenja. Obično, pripadajuće merilo je priključeno na uređaj (uređaj za korekciju, uređaj za konverziju, računski uređaj) koji je deo merila i koji menja (koriguje, konvertuje) rezultat merenja da se dobije vrednost merene veličine pod određenim uslovima;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-2/t-12",
+       "tekst": "12) uređaj za korekciju je uređaj povezan ili ugrađen u merilo i služi za automatsko korigovanje mase, uzimanjem u obzir podataka o protoku i/ili karakteristikama gasa koji se meri (viskoznost, temperatura, pritisak, itd.) i prethodno ustanovljenu kalibracionu krivu;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-2/t-13",
+       "tekst": "13) tačka transfera je tačka u mernom sistemu koja se nalazi posle merila na kojoj je gas određen da bude isporučen;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-2/t-14",
+       "tekst": "14) sistem za proveru je sistem koji je ugrađen u merilo ili merni sistem i koji omogućava otkrivanje i postupanje sa značajnim greškama, uključujući neispravno funkcionisanje određenih uređaja merila ili mernih sistema i/ili ometanu komunikaciju između određenih uređaja merila ili mernih sistema. Postupanje se odnosi na sve adekvatne odgovore merila (svetlosni signal, zvučni signal, sprečavanje procesa merenja, itd.);"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-2/t-15",
+       "tekst": "15) oprema za automatsku proveru je oprema za proveru bez učešća operatera. Oprema za stalnu automatsku proveru (tip P) je automatska oprema za proveru koja radi sve vreme trajanja merenja. Oprema za naizmeničnu automatsku proveru (tip I) je automatska oprema za proveru koja radi u određenom vremenskom intervalu ili u određenom broju merenja;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-2/t-16",
+       "tekst": "16) oprema za neautomatsku proveru (tip N) je oprema za proveru koja zahteva učešće operatera."
+      }
+     ],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-2"
+    },
+    {
+     "tekst": "Pojedini izrazi koji se upotrebljavaju u ovom pravilniku, a u vezi su sa mernim sistemom sa samousluživanjem, imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-3/t-1",
+       "tekst": "1) aranžman samousluživanja je aranžman koji omogućava kupcu da samostalno koristi merni sistem u svrhu kupovine;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-3/t-2",
+       "tekst": "2) uređaj za samousluživanje je poseban uređaj, koji je deo aranžmana samousluživanja koji dozvoljava korišćenje jednog ili više mernih sistema. Uređaj za samousluživanje uključuje i sve elemente koji su obavezni kada se merni sistem koristi u aranžmanu samousluživanja. Aranžman se sastoji od uređaja za samousluživanje i povezanog mernog sistema;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-3/t-3",
+       "tekst": "3) režim rada sa prisustvom je režim rada aranžmana samousluživanja u kojem je poslužitelj prisutan i kontroliše odobrenje isporuke. U režimu rada sa prisustvom, realizacija transakcije se odvija pre nego što kupac napusti mesto isporuke. Transakcija se realizuje kada zainteresovane strane u transakciji imaju sporazum (izričito ili implicitno) u pogledu iznosa transakcije. Plaćanje može biti realizovano, potpisivanjem vaučera za kreditnu karticu, potpisivanjem naloga za isporuku itd. Strane zainteresovane za transakciju mogu realizovati transakciju lično ili preko zastupnika (npr. zaposleni u benzinskoj pumpi i vozač kamiona). U režimu rada sa prisustvom, merenje se prekida u toku trajanja transakcije;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-3/t-4",
+       "tekst": "4) režim rada bez prisustva je aranžman samousluživanja u kome sam način rada kontroliše odobrenje isporuke, zasnovano na akciji kupca. U režimu rada bez prisustva, kraj merenja je kraj registracije (štampanja i/ili memorisanja) podataka koji se tiču merenja;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-3/t-5",
+       "tekst": "5) pretplaćanje je oblik plaćanja u aranžmanu sa ili bez prisustva poslužitelja koji zahteva plaćanje količine gasa pre nego što započne isporuka;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-3/t-6",
+       "tekst": "6) postplaćanje sa prisustvom (ili postplaćanje) je oblik plaćanja u aranžmanu sa prisustvom poslužitelja koji zahteva plaćanje za isporučenu količinu gasa posle isporuke, ali pre nego što kupac napusti mesto isporuke;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-3/t-7",
+       "tekst": "7) postplaćanje bez prisustva (ili odloženo postplaćanje) je oblik plaćanja u aranžmanu bez prisustva poslužitelja u kome se plaćanje za isporučenu količinu gasa zahteva posle isporuke, ali u kome transakcija nije odlučena kada kupac napusti mesto, sledeći implicitno dogovor sa dobavljačem;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-3/t-8",
+       "tekst": "8) autorizacija mernog sistema je operacija koja dovodi merni sistem u odgovarajuće stanje za početak isporuke."
+      }
+     ],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-3"
+    },
+    {
+     "tekst": "Pojedini izrazi koji se upotrebljavaju u ovom pravilniku, a u vezi su sa ispitivanjem i uslovima ispitivanja, imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-4/t-1",
+       "tekst": "1) uticajna veličina je veličina koja, u direktnom merenju, ne utiče na stvarnu merenu veličinu, ali utiče na odnos između pokazivanja i rezultata merenja;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-4/t-2",
+       "tekst": "2) uticajni faktor je uticajna veličina čija je vrednost u okviru nazivnih radnih uslova merila;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-4/t-3",
+       "tekst": "3) smetnja je uticajna veličina čija je vrednost u okviru granica navedenih u važećoj preporuci, ali izvan navedenih nazivih radnih uslova merila;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-4/t-4",
+       "tekst": "4) ispitivanje svojstva je ispitivanje za proveru da li je oprema koja se ispituje u stanju da obavlja funkcije za koje je namenjena;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-4/t-5",
+       "tekst": "5) baterija je boca ili skup boca, spojenih zajedno tako da formiraju deo višesegmentnog gasnog skladišnog sistema. Segmenti rade pri različitim nivoima pritiska u sistemima koji koriste sekvencijalni kontrolni uređaj;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-4/t-6",
+       "tekst": "6) sekvencijalni kontrolni uređaj je uređaj koji dozvoljava preusmerenje sa jednog dela baterije na drugu. Ovaj uređaj može da bude uključen u merni sistem ili može biti deo stanice za punjenje gorivom."
+      }
+     ],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-4"
+    },
+    {
+     "tekst": "Drugi izrazi koji se upotrebljavaju u ovom pravilniku, a nisu definisani u ovom članu, imaju značenje definisano zakonima kojima se uređuju metrologija i standardizacija.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5/st-5"
+    }
+   ],
+   "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Prikaz rezultata merenja",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Rezultat merenja mernim sistemom izražava se u SI mernim jedinicama za masu.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-6/st-1"
+    },
+    {
+     "tekst": "Rezultat merenja se prikazuje na displeju i/ili štampa na papiru.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-6/st-2"
+    },
+    {
+     "tekst": "Prikaz rezultata merenja je jasan i nedvosmislen.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-6/st-3"
+    }
+   ],
+   "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Zahtevi",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtevi za merne sisteme dati su u Prilogu 1 – Zahtevi, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-7/st-1"
+    },
+    {
+     "tekst": "Zahtevi za softver za merne sisteme dati su u Prilogu 2 – Zahtevi za softver, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Uputstvo za upotrebu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uz svaki merni sistem dostavlja se korisniku uputstvo za upotrebu mernog sistema na srpskom jeziku ili na zahtev korisnika na drugom jeziku, koje sadrži uslove za ispravno korišćenje, funkcionisanje i održavanje mernog sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-8/st-1"
+    },
+    {
+     "tekst": "Uputstvo za upotrebu iz stava 1. ovog člana sadrži, naročito:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-8/st-2/t-1",
+       "tekst": "1) opis rada;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-8/st-2/t-2",
+       "tekst": "2) nazivne radne uslove;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-8/st-2/t-3",
+       "tekst": "3) vreme zagrevanja nakon uključivanja u struju;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-8/st-2/t-4",
+       "tekst": "4) relevantne mehaničke i elektromagnetske uslove okruženja;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-8/st-2/t-5",
+       "tekst": "5) za merne sisteme napajane spoljašnjim konvertorom snage ili baterijom: specifikacija konvertora snage ili baterije;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-8/st-2/t-6",
+       "tekst": "6) ukoliko je primenjivo: podaci o kompatibilnosti sa pomoćnim uređajima;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-8/st-2/t-7",
+       "tekst": "7) ukoliko postoje specifični uslovi ugradnje, sadrži na primer, ograničenja dužine signala, podataka i kontrolnih linija;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-8/st-2/t-8",
+       "tekst": "8) uputstvo za ugradnju, održavanje, popravku, dozvoljena podešavanja (ovo može biti u posebnom dokumentu);"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-8/st-2/t-9",
+       "tekst": "9) uslovi kompatibilnosti sa interfejsima, komponentama (modulima) ili drugim mernim instrumentima;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-8/st-2/t-10",
+       "tekst": "10) minimalna merena količina MMQ;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-8/st-2/t-11",
+       "tekst": "11) minimalni protok, Qmin, i maksimalni protok, Qmax;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-8/st-2/t-12",
+       "tekst": "12) maksimalni pritisak gasa na stanici za snabdevanje motornih vozila gorivom, Pst;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-8/st-2/t-13",
+       "tekst": "13) maksimalni dozvoljeni pritisak za brzo punjenje vozila, Pv;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-8/st-2/t-14",
+       "tekst": "14) ukoliko je kritično, minimalni pritisak gasa, Pmin;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-8/st-2/t-15",
+       "tekst": "15) ukoliko je odgovarajuće, priroda i karakteristike gasova koji se mere;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-8/st-2/t-16",
+       "tekst": "16) maksimalna temperatura gasa, Tmax;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-8/st-2/t-17",
+       "tekst": "17) minimalna temperatura gasa, Tmin;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-8/st-2/t-18",
+       "tekst": "18) ograničenja okruženja;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-8/st-2/t-19",
+       "tekst": "19) maksimalna dužina creva."
+      }
+     ],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-8/st-2"
+    },
+    {
+     "tekst": "Maksimalna i minimalna temperatura gasa Tmax i Tmin su temperature u mernom pretvaraču.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-8/st-3"
+    },
+    {
+     "tekst": "Klasa okruženja može biti različita u zavisnosti od uređaja u mernom sistemu pri čemu se svaki uređaj koristi u skladu sa klasom okruženja koju on ima. Naročito je to primenjivo na neke delove uređaja za samousluživanje koji mogu da se koriste na temperaturama koje se razlikuju od ostalih delova mernog sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-8/st-4"
+    }
+   ],
+   "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Natpisi i oznake",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svaki merni sistem za koji je izdato uverenje o odobrenju tipa i merilo ili komponenta (modul) koji su navedeni u uverenju o odobrenju tipa mernog sistema, imaju stalnu, čvrsto pričvršćenu, čitljivu identifikacionu pločicu, koja sadrži sledeće informacije:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-9/st-1/t-1",
+       "tekst": "1) poslovno ime, odnosno naziv ili znak proizvođača;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-9/st-1/t-2",
+       "tekst": "2) godinu proizvodnje;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-9/st-1/t-3",
+       "tekst": "3) oznaku tipa/broj modela;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-9/st-1/t-4",
+       "tekst": "4) klasu tačnosti (samo za merni sistem koji meri vodonik kao komprimovano gasovito gorivo);"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-9/st-1/t-5",
+       "tekst": "5) službenu oznaku tipa iz uverenja o odobrenju tipa (samo na natpisnoj pločici mernog sistema);"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-9/st-1/t-6",
+       "tekst": "6) serijski broj mernog sistema, i ukoliko je primenjivo, serijski broj svake komponente (modula)."
+      }
+     ],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Minimalna merena količina je jasno vidljiva na prednjoj strani pokaznog uređaja.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ukoliko je primenjivo, sledeće metrološke i tehničke karakteristike se nalaze ili na identifikacionoj pločici ili mogu biti vidljive stalno ili na zahtev na pokaznom uređaju:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-11/st-1/t-1",
+       "tekst": "1) metrološke karakteristike:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-11/st-1/t-1/pt-1",
+         "tekst": "(1) opseg merenja (minimalni protok, Qmin, i maksimalni protok, Qmax);"
+        },
+        {
+         "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-11/st-1/t-1/pt-2",
+         "tekst": "(2) maksimalni pritisak gasa u skladišnoj stanici za snabdevanje vozila, Pst;"
+        },
+        {
+         "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-11/st-1/t-1/pt-3",
+         "tekst": "(3) maksimalni dozvoljeni pritisak za brzo punjenje vozila, Pv;"
+        },
+        {
+         "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-11/st-1/t-1/pt-4",
+         "tekst": "(4) ukoliko je kritično, minimalni pritisak gasa, Pmin;"
+        },
+        {
+         "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-11/st-1/t-1/pt-5",
+         "tekst": "(5) maksimalni pritisak gasa, Pmax;"
+        },
+        {
+         "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-11/st-1/t-1/pt-6",
+         "tekst": "(6) tip (ovi) gasa (mešavine) koji se meri (na primer prirodni gas, ili vodonik);"
+        },
+        {
+         "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-11/st-1/t-1/pt-7",
+         "tekst": "(7) informacija o gustini, sastavu, kvalitetu, itd. koja se odnosi na karakteristike merenja mase;"
+        },
+        {
+         "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-11/st-1/t-1/pt-8",
+         "tekst": "(8) maksimalna temperatura gasa, Tmax;"
+        },
+        {
+         "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-11/st-1/t-1/pt-9",
+         "tekst": "(9) minimalna temperatura gasa, Tmin;"
+        },
+        {
+         "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-11/st-1/t-1/pt-10",
+         "tekst": "(10) ambijentalni opseg temperature;"
+        },
+        {
+         "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-11/st-1/t-1/pt-11",
+         "tekst": "(11) klase okruženja M1 ili M2."
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-11/st-1/t-2",
+       "tekst": "2) podaci o električnom napajanju:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-11/st-1/t-2/pt-1",
+         "tekst": "(1) u slučaju napajanja strujom: nazivni napon, frekvencija i snaga;"
+        },
+        {
+         "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-11/st-1/t-2/pt-2",
+         "tekst": "(2) u slučaju napajanja baterijama i/ili korišćenjem unutrašnje zamenjive rezervne baterije: tip (sadrži informaciju o minimalnom kapacitetu) i nazivni napon baterije;"
+        },
+        {
+         "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-11/st-1/t-2/pt-3",
+         "tekst": "(3) identifikaciju softvera (Prilog 2 – Zahtevi za softver);"
+        },
+        {
+         "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-11/st-1/t-2/pt-4",
+         "tekst": "(4) prisustvo sekvencijalnog kontrolnog uređaja i operativnog moda; gde je relevantno: maksimalno dozvoljena brzina promene baterije boca sekvencijalnim kontrolnim uređajem;"
+        },
+        {
+         "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-11/st-1/t-2/pt-5",
+         "tekst": "(5) bilo koja dodatna informacija navedena u uverenju o odobrenju tipa."
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Natpisi i oznake na prednjoj strani pokaznog uređaja merila, koji čini deo mernog sistema, ne mogu biti u suprotnosti sa onima koje se nalaze na identifikacionoj pločici mernog sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-12/st-1"
+    }
+   ],
+   "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Odobrenje tipa",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Merni sistemi podležu odobrenju tipa u skladu sa zakonom kojim se uređuje metrologija i propisima donetim na osnovu tog zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-13/st-1"
+    },
+    {
+     "tekst": "Ispunjenost zahteva utvrđuje se ispitivanjem tipa mernog sistema koje obuhvata proveru, preglede i ispitivanja kojima se utvrđuje da li taj merni sistem i pripadajuće komponente ili podsistemi ispunjavaju zahteve iz člana 7. ovog pravilnika i da li su označeni u skladu sa natpisima i oznakama navedenim u ovom pravilniku.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-13/st-2"
+    },
+    {
+     "tekst": "Provere, pregledi i ispitivanja u svrhu odobrenja tipa vrše se na način i pod uslovima opisanim u Prilogu 3 – Ispitivanje tipa, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-13/st-3"
+    }
+   ],
+   "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Overavanje",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Merni sistemi podležu prvom, periodičnom i vanrednom overavanju.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-14/st-1"
+    },
+    {
+     "tekst": "Merni sistem se može overavati samo ako je za taj merni sistem izdato uverenje o odobrenju tipa, u skladu sa propisom kojim se uređuju vrste merila koja podležu zakonskoj kontroli.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-14/st-2"
+    },
+    {
+     "tekst": "Merni sistemi se overavaju pojedinačno.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-14/st-3"
+    },
+    {
+     "tekst": "Prvo, periodično i vanredno overavanje mernih sistema obuhvata:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-14/st-4/t-1",
+       "tekst": "1) vizuelni pregled i proveru funkcionalnosti;"
+      },
+      {
+       "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-14/st-4/t-2",
+       "tekst": "2) ispitivanje tačnosti."
+      }
+     ],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-14/st-4"
+    },
+    {
+     "tekst": "Način i uslovi overavanja iz stava 1. ovog člana dati su u Prilogu 4 – Overavanje mernih sistema, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-14/st-5"
+    }
+   ],
+   "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Klauzula o uzajamnom priznavanju",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtevi ovog pravilnika se ne primenjuju na merne sisteme koji su zakonito stavljeni na tržište ostalih zemalja Evropske unije ili Turske, odnosno zakonito proizvedeni u državi potpisnici EFTA Sporazuma.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-15/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana, može se ograničiti stavljanje na tržište ili povući sa tržišta merni sistem iz stava 1. ovog člana, ukoliko se posle sprovedenog postupka iz Uredbe EU broj 2019/515, utvrdi da takav merni sistem ne može da ispuni zahteve ekvivalentne zahtevima koji su propisani ovim propisom.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-15/st-2"
+    }
+   ],
+   "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Prelazne i završne odredbe",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o mernim sistemima za komprimovana gasovita goriva za vozila („Službeni glasnik RSˮ, broj 9/14).",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-16/st-1"
+    },
+    {
+     "tekst": "Merni sistemi koji su na dan stupanja na snagu ovog pravilnika stavljeni na raspolaganje i/ili u upotrebu, mogu se podnositi na periodično ili vanredno overavanje sve dok ispunjavaju zahteve iz propisa na osnovu kojih su stavljeni na raspolaganje i/ili u upotrebu.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-16/st-2"
+    }
+   ],
+   "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, osim člana 15, koji se primenjuje danom pristupanja Republike Srbije Evropskoj uniji.",
+     "tacke": [],
+     "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-17/st-1"
+    }
+   ],
+   "id": "pravilnik-o-mernim-sistemima-za-komprimovana-gasovita-goriva-za-vozila/cl-17"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "17",
+   "tekst": [
+    "Broj 110-00-8/2020-07",
+    "U Beogradu, 26. februara 2020. godine",
+    "Ministar,",
+    "Goran Knežević, s.r.",
+    "Prilozi",
+    "Prilog 1 - Zahtevi",
+    "Prilog 2 - Zahtevi za softver",
+    "Prilog 3 - Ispitivanje tipa",
+    "Prilog 4 - Overavanje mernih sistema"
+   ]
+  }
+ ]
+}

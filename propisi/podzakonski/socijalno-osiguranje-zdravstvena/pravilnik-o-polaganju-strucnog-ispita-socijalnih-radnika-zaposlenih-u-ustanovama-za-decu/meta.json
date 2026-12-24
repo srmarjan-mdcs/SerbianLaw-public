@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-polaganju-strucnog-ispita-socijalnih-radnika-zaposlenih-u-ustanovama-za-decu",
+  "naziv": "Pravilnik o polaganju stručnog ispita socijalnih radnika zaposlenih u ustanovama za decu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za brigu o porodici",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drustvenoj-brizi-o-deci",
+      "clanovi": [
+        "61"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "10. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-01-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ad9b431b-631e-48af-a269-e4c2dfa0b5a7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ad9b431b-631e-48af-a269-e4c2dfa0b5a7?lawActId=409584",
+    "pis_guid": "ad9b431b-631e-48af-a269-e4c2dfa0b5a7",
+    "pis_id": 409584,
+    "verzija_guid": "26CCA31B-6220-43D8-938F-24469D20EF61",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/1998/1/1",
+    "glasnici_u_pis": [
+      "1/1998"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cb16d393bbd3085ee7a2961b9c7c38f08040d07e9a12177cb0f6349452a870a8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

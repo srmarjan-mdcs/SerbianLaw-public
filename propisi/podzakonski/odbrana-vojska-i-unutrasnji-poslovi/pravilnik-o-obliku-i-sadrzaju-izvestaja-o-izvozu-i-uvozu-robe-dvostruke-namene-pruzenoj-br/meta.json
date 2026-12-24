@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-obliku-i-sadrzaju-izvestaja-o-izvozu-i-uvozu-robe-dvostruke-namene-pruzenoj-br",
+  "naziv": "Pravilnik o obliku i sadržaju izveštaja o izvozu i uvozu robe dvostruke namene, pruženoj brokerskoj usluzi i tehničkoj pomoći",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar trgovine, turizma i telekomunikacija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-izvozu-i-uvozu-robe-dvostruke-namene",
+      "clanovi": [
+        "24"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o izvozu i uvozu robe dvostruke namene",
+      "pis_id": 429238,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "3. Vojna oprema, naoružanje i roba dvostruke namene"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "103/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "103/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b01bae9e-c155-4ab4-ac61-8442719ad899",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b01bae9e-c155-4ab4-ac61-8442719ad899?lawActId=427484",
+    "pis_guid": "b01bae9e-c155-4ab4-ac61-8442719ad899",
+    "pis_id": 427484,
+    "verzija_guid": "6A6C042F-9287-4C71-815E-7E02082A8770",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2018/103/4",
+    "glasnici_u_pis": [
+      "103/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2ee8b76cbd4a2dc77c738e0df6ea0874023317e23d4ec0e7df8e954b5bc7806a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-metodama-ispitivanja-sorte-duvana-nicotiana-tabacum-l-radi-priznavanja-sorte",
+  "naziv": "Pravilnik o metodama ispitivanja sorte duvana (Nicotiana tabacum L.) radi priznavanja sorte",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-priznavanju-sorti-poljoprivrednog-bilja",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "3. Seme i sadni materijal"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "94/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-09-28"
+    },
+    {
+      "broj": "57/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-08-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "57/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9671f02e-f776-485d-b736-8fde15bae15c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9671f02e-f776-485d-b736-8fde15bae15c?lawActId=428878",
+    "pis_guid": "9671f02e-f776-485d-b736-8fde15bae15c",
+    "pis_id": 428878,
+    "verzija_guid": "E5006DA5-E6AD-4154-8414-EE5BD759CBD2",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2012/94/1",
+    "glasnici_u_pis": [
+      "94/2012",
+      "57/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c14c5c408b264fdb3839f10a225fc58405ef6cd5312434c1d08c41f788e284ab",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

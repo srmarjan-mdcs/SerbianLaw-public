@@ -1,0 +1,71 @@
+{
+  "id": "uredba-o-uslovima-i-kriterijumima-uskladjenosti-drzavne-pomoci-za-sirokopojasnu-mrezu",
+  "naziv": "Uredba o uslovima i kriterijumima usklađenosti državne pomoći za širokopojasnu mrežu",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kontroli-drzavne-pomoci",
+      "clanovi": [
+        "5",
+        "7"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "3. Zaštita konkurencije i kontrola državne pomoći"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "77/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-09-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "77/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c9a15860-1fec-433a-94b5-91eff4fbe110",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c9a15860-1fec-433a-94b5-91eff4fbe110?lawActId=438989",
+    "pis_guid": "c9a15860-1fec-433a-94b5-91eff4fbe110",
+    "pis_id": 438989,
+    "verzija_guid": "8412fbfc-599a-4715-89ee-fd99a8b159cd",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2025/77/1",
+    "glasnici_u_pis": [
+      "77/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a7f978e6d7b4a7f6576984183cea78684b304084204da6353a84d150a30dba7d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

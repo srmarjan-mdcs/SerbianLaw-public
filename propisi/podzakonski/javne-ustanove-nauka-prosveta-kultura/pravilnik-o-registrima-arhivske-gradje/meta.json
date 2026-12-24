@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-registrima-arhivske-gradje",
+  "naziv": "Pravilnik o registrima arhivske građe",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar kulture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "60",
+        "62"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "10. Kultura"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1997-06-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d2da645a-bd96-449d-86e6-bb29d683e0e0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d2da645a-bd96-449d-86e6-bb29d683e0e0?lawActId=425368",
+    "pis_guid": "d2da645a-bd96-449d-86e6-bb29d683e0e0",
+    "pis_id": 425368,
+    "verzija_guid": "0CA5E260-19ED-413E-A43E-3EA6B42AE57F",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/1997/24/2",
+    "glasnici_u_pis": [
+      "24/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "178b1ccbdc3fe09146b23c79f860a7952de9c46cc42b1639ecc465c601602ef0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

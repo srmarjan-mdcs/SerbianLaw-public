@@ -1,0 +1,474 @@
+{
+ "akt": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja",
+ "verzija": "76/2018",
+ "uvod": [
+  "Na osnovu člana 62. stav 4. Zakona o elektronskom dokumentu, elektronskoj identifikaciji i uslugama od poverenja u elektronskom poslovanju (,,Službeni glasnik RS”, broj 94/17),",
+  "Ministar kulture i informisanja donosi",
+  "PRAVILNIK",
+  "o bližim uslovima za digitalizaciju kulturnog nasleđa",
+  "\"Službeni glasnik RS\", broj 76 od 12. oktobra 2018."
+ ],
+ "sluzbeni_glasnik": [
+  "76/2018"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet pravilnika",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom uređuju se bliži uslovi, zadaci, poslovi, standardi i procesi digitalizacije kulturnog nasleđa, odnosno pokretnih i nepokretnih kulturnih dobara, nematerijalnog kulturnog nasleđa i dobara koja uživaju prethodnu zaštitu.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojmovi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-2/st-1/t-1",
+       "tekst": "1) digitalni zapis (tekst, fotografija, zvučni, video, vektorski ili neki drugi oblik zapisa) je skup podataka nastao u procesu digitalizacije kulturnog nasleđa i pripadajuće dokumentacije koji se čuvaju na nekom uređaju za skladištenje podataka (elektronskom, magnetnom, optičkom ili drugom mediju);"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-2/st-1/t-2",
+       "tekst": "2) metapodaci su struktuirani podaci o kulturnom dobru kojima se ono identifikuje i opisuje;"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-2/st-1/t-3",
+       "tekst": "3) digitalni objekat je digitalni zapis sa pripadajućim metapodacima;"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-2/st-1/t-4",
+       "tekst": "4) digitalizovano kulturno nasleđe je skup digitalnih objekata;"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-2/st-1/t-5",
+       "tekst": "5) informacioni sistem je jedinstveno centralizovano softversko rešenje za upravljanje digitalnim objektima određene vrste kulturnog dobra;"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-2/st-1/t-6",
+       "tekst": "6) Agregator kulturnog nasleđa – jedinstveno softversko rešenje za pretragu svih dostupnih podataka iz informacionih sistema u upotrebi u ustanovama kulutre."
+      }
+     ],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ustanova zaštite koja vrši delatnost zaštite kulturnih dobara u procesu digitalizacije koristi informacioni sistem određene vrste kulturnog dobra, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-3/st-1/t-1",
+       "tekst": "1) muzej – Jedinstveni informacioni sistem (IMUS) kojim upravlja Istorijski muzej Srbije;"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-3/st-1/t-2",
+       "tekst": "2) zavod – Informacioni sistem nepokretnih kulturnih dobara kojim upravlja Republički zavod za zaštitu spomenika kulture;"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-3/st-1/t-3",
+       "tekst": "3) arhiv – Arhivski informacioni sistem kojim upravlja Arhiv Srbije;"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-3/st-1/t-4",
+       "tekst": "4) biblioteka – Baza digitalizovane bibliotečko-informacione građe, koja se odnosi na staru i retku knjigu, kojom upravlja Narodna biblioteka Srbije;"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-3/st-1/t-5",
+       "tekst": "5) kinoteka – Informacioni sistem filmske i audio-vizuelne građe kojim upravlja Jugoslovenska kinoteka."
+      }
+     ],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-3/st-1"
+    },
+    {
+     "tekst": "Podaci o kulturnom dobru koje se nalazi van ustanova zaštite unose se u odgovarajući informacioni sistem iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-3/st-2"
+    },
+    {
+     "tekst": "Informacioni sistemi obezbeđuju prikupljanje i dostavljanje grupe podataka za vođenje registara i centralnih registara za koje su nadležne matične, odnosno centralne ustanove.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-3/st-3"
+    }
+   ],
+   "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Svrha i ciljevi digitalizacije kulturnog nasleđa",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Digitalizacija kulturnog nasleđa vrši se radi zaštite kulturnog nasleđa i dugotrajnog čuvanja digitalnih objekata, a u cilju: obezbeđivanja dostupnosti informacija o kulturnom nasleđu, omogućavanja razmene podataka između ustanova zaštite, stvaranja nove i dopune postojeće dokumentacije o kulturnom nasleđu, promocije i predstavljanja kulturnog nasleđa, povećanja broja korisnika, stvaranja novih sadržaja i uvođenja novih usluga.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Proces digitalizacije",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ustanova zaštite dužna je da proces digitalizacije realizuje kroz sledeće poslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-5/st-1/t-1",
+       "tekst": "1) određivanje prioriteta digitalizacije;"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-5/st-1/t-2",
+       "tekst": "2) izradu planova i programa digitalizacije;"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-5/st-1/t-3",
+       "tekst": "3) odabir i priprema kulturnih dobara i prateće dokumentacije za proces digitalizacije;"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-5/st-1/t-4",
+       "tekst": "4) formiranje digitalnog zapisa;"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-5/st-1/t-5",
+       "tekst": "5) unos digitalnog zapisa i pripadajućih metapodataka u informacioni sistem;"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-5/st-1/t-6",
+       "tekst": "6) upravljanje digitalizovanim kulturnim nasleđem;"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-5/st-1/t-7",
+       "tekst": "7) kontrolu kvaliteta digitalnih objekata;"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-5/st-1/t-8",
+       "tekst": "8) čuvanje digitalizovanog kulturnog nasleđa;"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-5/st-1/t-9",
+       "tekst": "9) obezbeđivanje dostupnosti digitalizovanog kulturnog nasleđa."
+      }
+     ],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Određivanje prioriteta digitalizacije",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ustanova zaštite određuje prioritete i obim digitalizacije u skladu sa raspoloživim resursima i sledećim kriterijumima:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-6/st-1/t-1",
+       "tekst": "1) značaj kulturnog dobra;"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-6/st-1/t-2",
+       "tekst": "2) stanje kulturnog dobra, odnosno nivo očuvanosti, osetljivost na manipulaciju, postojanost medija;"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-6/st-1/t-3",
+       "tekst": "3) učestalost i nivo korišćenja kulturnog dobra;"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-6/st-1/t-4",
+       "tekst": "4) celovitost i obrađenost zbirke, fonda;"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-6/st-1/t-5",
+       "tekst": "5) ograničenost pristupa kulturnom dobru;"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-6/st-1/t-6",
+       "tekst": "6) fizičke karakteristike kulturnog dobra (format, veličina, oblik, vrsta materijala) u vezi sa raspoloživim tehničkim i ljudskim resursima za proces digitalizacije;"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-6/st-1/t-7",
+       "tekst": "7) obezbeđivanje saglasnosti nosilaca autorskih prava;"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-6/st-1/t-8",
+       "tekst": "8) potrebe realizacije drugih planiranih aktivnosti ustanove zaštite."
+      }
+     ],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-6/st-1"
+    }
+   ],
+   "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Izrada plana i programa digitalizacije",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ustanova zaštite u okviru godišnjeg plana i programa rada ustanove utvrđuje plan i program digitalizacije kojim se određuju kulturna dobra i prateća dokumentacija koja će se digitalizovati i planiraju finansijska sredstva (rashodi i izdaci) neophodna za potrebe digitalizacije.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-7/st-1"
+    },
+    {
+     "tekst": "Pri planiranju i realizaciji aktivnosti iz plana i programa digitalizacije, ustanove zaštite, shodno resursima kojima raspolažu ostvaruju saradnju sa drugim ustanovama u cilju optimizacije i uštede finansijskih sredstava.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Formiranje digitalnog zapisa",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Formiranje digitalnog zapisa obuhvata sledeće aktivnosti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-8/st-1/t-1",
+       "tekst": "1) prevođenje kulturnog dobra sa pripadajućom dokumentacijom u digitalnu formu u skladu sa smernicama za digitalizaciju kulturnog nasleđa;"
+      },
+      {
+       "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-8/st-1/t-2",
+       "tekst": "2) unos digitalnog zapisa i pripadajućih metapodataka u informacioni sistem."
+      }
+     ],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-8/st-1"
+    },
+    {
+     "tekst": "Aktivnosti iz stava 1. ovog člana vrše zaposleni u ustanovama zaštite koji obavljaju poslove u okviru delatnosti zaštite, kao i lica angažovana na poslovima digitalizacije.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-8/st-2"
+    },
+    {
+     "tekst": "Broj digitalnih zapisa i pripadajućih metapodataka koji se unose u određenom periodu u informacioni sistem utvrđuje ministarstvo nadležno za poslove kulture u zavisnosti od vrste kulturnog dobra.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-8/st-3"
+    }
+   ],
+   "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Upravljanje digitalizovanim kulturnim nasleđem",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ustanova zaštite nadležna za upravljanje informacionim sistemom za određenu vrstu kulturnog dobra iz člana 3. ovog pravilnika dužna je da odredi administratora informacionog sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-9/st-1"
+    },
+    {
+     "tekst": "Ustanova zaštite nadležna za upravljanje informacionim sistemom za određenu vrstu kulturnog dobra iz člana 3. ovog pravilnika odobrava pristup imenovanim administratorima svake ustanove zaštite.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-9/st-2"
+    },
+    {
+     "tekst": "Administrator ustanove zaštite autorizuje pristup licima iz člana 8. stav 2. ovog pravilnika u skladu sa poslovima koje oni obavljaju.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-9/st-3"
+    },
+    {
+     "tekst": "Ustanova zaštite iz stava 1. ovog člana dužna je da drugim ustanovama zaštite omogući pristup i preuzimanje podataka iz informacionog sistema kojim upravlja bez nadoknade.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-9/st-4"
+    },
+    {
+     "tekst": "Ministarstvo nadležno za poslove kulture obezbeđuje uslove za implementaciju jedinstvenog softverskog rešenja za vođenje arheološke terenske dokumentacije u cilju objedinjavanja podataka i dostupnosti informacija ustanovama zaštite i drugim državnim organima.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-9/st-5"
+    }
+   ],
+   "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Kontrola kvaliteta",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ustanova zaštite dužna je da sprovodi kontrolu kvaliteta i verifikaciju podataka unetih u informacioni sistem.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Čuvanje digitalizovanog kulturnog nasleđa",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Digitalizovano kulturno nasleđe čuva se posredstvom informacionog sistema u državnom centru za upravljanje i čuvanje podataka u skladu sa propisima kojima se uređuje elektronska uprava.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-11/st-1"
+    },
+    {
+     "tekst": "Ustanova zaštite dužna je da postupak čuvanja digitalizovanog kulturnog nasleđa uredi u skladu sa propisima kojima se uređuje informaciona bezbednost.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-11/st-2"
+    }
+   ],
+   "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Dostupnost digitalizovanog kulturnog nasleđa",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Javni pristup podacima o kulturnom nasleđu koji se vode u informacionim sistemima po vrstama kulturnih dobara vrši se preko Agregatora kulturnog nasleđa.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-12/st-1"
+    },
+    {
+     "tekst": "Agregator kulturnog nasleđa omogućava pristup digitalnom objektu, preuzimanjem metapodataka iz informacionih sistema iz člana 3. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-12/st-2"
+    },
+    {
+     "tekst": "Ustanova zaštite može omogućiti pristup podacima o digitalizovanom kulturnom nasleđu putem drugog portala, odnosno mobilne aplikacije.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-12/st-3"
+    }
+   ],
+   "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Praćenje izvršenja",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo nadležno za poslove kulture u okviru poslova digitalizacije kulturnog nasleđa prati realizaciju poslova, zadataka i standarda navedenih u ovom pravilniku.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Prelazne i završne odredbe",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ustanove zaštite dužne su da uspostave informacione sisteme iz člana 3. ovog pravilnika u roku od 12 meseci od dana stupanja na snagu ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-14/st-1"
+    },
+    {
+     "tekst": "Ustanove zaštite, izuzev arhiva, dužne su da digitalizuju celokupno kulturno nasleđe u roku od pet godina.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-14/st-2"
+    }
+   ],
+   "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo nadležno za poslove kulture uspostaviće Agregator kulturnog nasleđa u roku od šest meseci od dana stupanja na snagu ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-15/st-1"
+    }
+   ],
+   "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-16/st-1"
+    }
+   ],
+   "id": "pravilnik-o-blizim-uslovima-za-digitalizaciju-kulturnog-nasledja/cl-16"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "16",
+   "tekst": [
+    "Broj 110-00-45/2018-09",
+    "U Beogradu, 3. oktobra 2018. godine",
+    "Ministar,",
+    "Vladan Vukosavljević, s.r."
+   ]
+  }
+ ]
+}

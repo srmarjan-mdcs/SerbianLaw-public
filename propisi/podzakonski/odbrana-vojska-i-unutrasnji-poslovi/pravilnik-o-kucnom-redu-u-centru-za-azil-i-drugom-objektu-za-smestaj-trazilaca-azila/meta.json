@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-kucnom-redu-u-centru-za-azil-i-drugom-objektu-za-smestaj-trazilaca-azila",
+  "naziv": "Pravilnik o kućnom redu u centru za azil i drugom objektu za smeštaj tražilaca azila",
+  "vrsta": "pravilnik",
+  "donosilac": "Komesar Komesarijata za izbeglice i migracije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-azilu-i-privremenoj-zastiti",
+      "clanovi": [
+        "50"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "9. Boravak stranaca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "96/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "96/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9a304b70-2f0f-43ff-91d1-d312db640121",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9a304b70-2f0f-43ff-91d1-d312db640121?lawActId=427366",
+    "pis_guid": "9a304b70-2f0f-43ff-91d1-d312db640121",
+    "pis_id": 427366,
+    "verzija_guid": "DFF5DB52-7A02-4124-969F-B2E241A9698A",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2018/96/1",
+    "glasnici_u_pis": [
+      "96/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bd5446bc3f5db630d40b6a774741e400acbd8b5cd4cd2fa584fdc5c69b9e5eaa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

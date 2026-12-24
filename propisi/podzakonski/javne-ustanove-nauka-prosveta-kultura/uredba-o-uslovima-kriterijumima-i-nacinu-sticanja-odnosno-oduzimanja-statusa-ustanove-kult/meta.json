@@ -1,0 +1,59 @@
+{
+  "id": "uredba-o-uslovima-kriterijumima-i-nacinu-sticanja-odnosno-oduzimanja-statusa-ustanove-kult",
+  "naziv": "Uredba o uslovima, kriterijumima i načinu sticanja, odnosno oduzimanja statusa ustanove kulture od nacionalnog značaja",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturi",
+      "clanovi": [
+        "52"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "10. Kultura"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "40/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-06-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "40/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8e8d0182-4cfc-47c2-8de1-5e53f3ca65c3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8e8d0182-4cfc-47c2-8de1-5e53f3ca65c3?lawActId=419773",
+    "pis_guid": "8e8d0182-4cfc-47c2-8de1-5e53f3ca65c3",
+    "pis_id": 419773,
+    "verzija_guid": "01B460C5-4A0E-4D41-9677-5AF88A668B0C",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2010/40/2",
+    "glasnici_u_pis": [
+      "40/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f73f85464159863d8083bba1af3abeea7bcb912ff566f8422607547934e3dc5b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

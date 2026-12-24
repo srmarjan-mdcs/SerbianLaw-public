@@ -1,0 +1,83 @@
+{
+  "id": "pravilnik-o-uslovima-u-pogledu-objekata-i-opreme-koje-moraju-ispunjavati-odgajivacke-organ",
+  "naziv": "Pravilnik o uslovima u pogledu objekata i opreme koje moraju ispunjavati odgajivačke organizacije i organizacije sa posebnim ovlašćenjima, kao i o uslovima u pogledu stručnog kadra koje moraju ispunjavati organizacije sa posebnim ovlašćenjima",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-stocarstvu",
+      "clanovi": [
+        "6",
+        "10"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "1. Stočarstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "90/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-12-20"
+    },
+    {
+      "broj": "99/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-10-22"
+    },
+    {
+      "broj": "87/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "87/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/86349b25-5abe-419f-bdae-496e63efaf99",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/86349b25-5abe-419f-bdae-496e63efaf99?lawActId=437734",
+    "pis_guid": "86349b25-5abe-419f-bdae-496e63efaf99",
+    "pis_id": 437734,
+    "verzija_guid": "285fe234-0562-4b7b-a1ba-8d06ca399807",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/90/1",
+    "glasnici_u_pis": [
+      "90/2019",
+      "99/2021",
+      "87/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e3cb3efd692a88422867d5fe544753a799effe76de59d19ebd4e1400bd1e7297",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[87/2024].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 90/2019, 99/2021; registar: 90/2019, 99/2021, 87/2024"
+    }
+  ]
+}

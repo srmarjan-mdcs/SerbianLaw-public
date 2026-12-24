@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-pravilima-ponasanja-poslodavaca-i-zaposlenih-u-vezi-sa-prevencijom-i-zastitom",
+  "naziv": "Pravilnik o pravilima ponašanja poslodavaca i zaposlenih u vezi sa prevencijom i zaštitom od zlostavljanja na radu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rada i socijalne politike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-sprecavanju-zlostavljanja-na-radu",
+      "clanovi": [
+        "28"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-09-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8489c9f2-5123-46d6-b11a-eb600b2d9cf8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8489c9f2-5123-46d6-b11a-eb600b2d9cf8?lawActId=410238",
+    "pis_guid": "8489c9f2-5123-46d6-b11a-eb600b2d9cf8",
+    "pis_id": 410238,
+    "verzija_guid": "1862D529-39DE-4022-B19E-45EA90119BCC",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/62/1",
+    "glasnici_u_pis": [
+      "62/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dfca60a69adccc8df33571be8a40336127acabe37137aadb289ee1a369d30d25",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

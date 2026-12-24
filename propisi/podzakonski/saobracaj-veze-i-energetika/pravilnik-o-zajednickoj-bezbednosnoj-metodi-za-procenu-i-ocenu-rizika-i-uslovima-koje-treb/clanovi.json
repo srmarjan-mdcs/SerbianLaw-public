@@ -1,0 +1,348 @@
+{
+ "akt": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb",
+ "verzija": "62/2022",
+ "uvod": [
+  "Na osnovu člana 7. stav 2. Zakona o bezbednosti u železničkom saobraćaju („Službeni glasnik RS”, broj 41/18),",
+  "Vršilac dužnosti direktora Direkcije za železnice donosi",
+  "PRAVILNIK",
+  "o zajedničkoj bezbednosnoj metodi za procenu i ocenu rizika i uslovima koje treba da ispuni telo za ocenu rizika",
+  "\"Službeni glasnik RS\", broj 62 od 27. maja 2022."
+ ],
+ "sluzbeni_glasnik": [
+  "62/2022"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet uređivanja",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuje se zajednička bezbednosna metoda (u daljem tekstu: ZBM) za procenu i ocenu rizika i uslovi koje treba da ispuni telo za ocenu rizika.",
+     "tacke": [],
+     "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Područje primene",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "ZBM za procenu i ocenu rizika primenjuje se u slučaju značajne promene u železničkom sistemu koja može imati uticaj na bezbednost železničkog saobraćaja i koja može biti tehničke, eksploatacione ili organizacione prirode.",
+     "tacke": [],
+     "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-2/st-1"
+    },
+    {
+     "tekst": "Odredbe ovog pravilnika o ZBM za procenu i ocenu rizika primenjuju se i na strukturne podsisteme na koje se primenjuje zakon kojim se uređuje interoperabilnost železničkog sistema:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-2/st-2/t-1",
+       "tekst": "1) ukoliko se relevantnim tehničkim specifikacijama interoperabilnosti (u daljem tekstu: TSI) ili nacionalnim železničkim tehničkim propisima zahteva ocena rizika;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-2/st-2/t-2",
+       "tekst": "2) ukoliko je promena značajna u skladu sa odredbama člana 4. stav 2. ovog pravilnika, primenjuje se postupak upravljanja rizicima propisan članom 5. ovog pravilnika u okviru puštanja u rad strukturnih podsistema kako bi se obezbedila njihova bezbedna integracija u postojeći sistem, u smislu odredbi zakona kojim se uređuje interoperabilnost železničkog sistema."
+      }
+     ],
+     "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-2/st-2"
+    },
+    {
+     "tekst": "U slučaju iz stava 2. tačka 2) ovog člana, ovaj pravilnik se primenjuje ako njegova primena nema za posledicu utvrđivanje zahteva koji su u suprotnosti sa zahtevima datim u odgovarajućim TSI ili nacionalnim železničkim tehničkim propisima.",
+     "tacke": [],
+     "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-2/st-3"
+    }
+   ],
+   "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Značenje pojedinih izraza",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-1",
+       "tekst": "1) analiza rizika je sistematsko korišćenje svih dostupnih informacija u cilju identifikacije opasnosti i procene rizika;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-2",
+       "tekst": "2) bezbednosne mere su skup radnji kojima se ili smanjuje učestalost pojavljivanja neke opasnosti ili se ublažavaju njene posledice kako bi se postigao i/ili održao prihvatljiv nivo rizika;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-3",
+       "tekst": "3) bezbednosni zahtevi su bezbednosne karakteristike (kvalitativne ili kvantitativne ili po potrebi i kvalitativne i kvantitativne) neophodne za projektovanje, eksploataciju (uključujući saobraćajne i signalne propise) i održavanje sistema u cilju zakonskih bezbednosnih ciljeva ili bezbednosnih ciljeva privrednog društva;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-4",
+       "tekst": "4) bezbednost je odsustvo neprihvatljivog rizika od štete;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-5",
+       "tekst": "5) evidencija opasnosti je dokument koji sadrži evidenciju i napomene vezane za utvrđene opasnosti, mere koje se na njih odnose, njihovo poreklo i upućivanja na organizaciju koja je zadužena da njima upravlja;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-6",
+       "tekst": "6) značajna promena je promena u železničkom sistemu koja može imati uticaja na bezbednost železničkog saobraćaja i koja može biti tehničke, eksploatacione ili organizacione prirode;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-7",
+       "tekst": "7) identifikacija opasnosti je postupak pronalaženja, popisivanja i određivanja karakteristika opasnosti;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-8",
+       "tekst": "8) izveštaj o oceni bezbednosti je dokument koji sadrži zaključke o oceni određenog sistema obavljenoj od strane tela za ocenu rizika;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-9",
+       "tekst": "9) interfejsi su sve tačke interakcije tokom životnog ciklusa sistema ili podsistema, uključujući eksploataciju i održavanje, ukoliko različiti akteri železničkog sektora sarađuju u cilju upravljanja rizicima;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-10",
+       "tekst": "10) katastrofalna nesreća je nesreća koja pogađa veliki broj osoba i čija je posledica veliki broj smrtnih slučajeva;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-11",
+       "tekst": "11) kriterijumi prihvatanja rizika su osnovni uslovi pomoću kojih se ocenjuje prihvatljivost specifičnog rizika; ovi kriterijumi se koriste da se odredi da je nivo rizika dovoljno nizak da se ne zahteva preduzimanje neposredne akcije za njegovo dalje smanjivanje;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-12",
+       "tekst": "12) kritična nesreća je nesreća koja pogađa vrlo mali broj osoba i čija je posledica najmanje jedan smrtni slučaj;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-13",
+       "tekst": "13) načelo prihvatanja rizika označava pravila koja se koriste u cilju donošenja zaključka o tome da li je rizik vezan za jednu ili više konkretnih opasnosti prihvatljiv;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-14",
+       "tekst": "14) opasnost je okolnost koja može da dovede do nesreće;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-15",
+       "tekst": "15) ocena rizika je sveobuhvatan postupak koji obuhvata analizu rizika i procenu rizika;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-16",
+       "tekst": "16) pravila prakse su skup pravila koja, ako se pravilno primene, mogu da se koriste za kontrolu jedne ili više opasnosti;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-17",
+       "tekst": "17) priznavanje je potvrda da telo za ocenu rizika ispunjava uslove za izvođenje aktivnosti nezavisne ocene pravilne primene ZBM za procenu i ocenu rizika i rezultata te primene;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-18",
+       "tekst": "18) prihvatanje bezbednosti je status koji predlagač značajne promene (u daljem tekstu: predlagač) daje promeni na osnovu izveštaja o oceni bezbednosti dostavljenog od strane tela za ocenu rizika;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-19",
+       "tekst": "19) procena rizika je postupak zasnovan na analizi rizika kako bi se odredilo da li je postignut prihvatljiv nivo rizika;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-20",
+       "tekst": "20) referentni sistem je sistem za koji je potvrđeno u praksi da ima prihvatljiv nivo bezbednosti i u odnosu na koji se poređenjem može proceniti prihvatljivost rizika sistema čija se procena vrši;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-21",
+       "tekst": "21) rizik je stopa učestalosti nesreća i nezgoda sa štetnim ishodom (nastalih usled opasnih situacija) i stepen ozbiljnosti te štete;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-22",
+       "tekst": "22) sistem je svaki deo železničkog sistema koji podleže promeni, pri čemu ta promena može biti tehničke, eksploatacione ili organizacione prirode;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-23",
+       "tekst": "23) tehnički sistem je proizvod ili skup proizvoda koji uključuje i projektnu, izvođačku i dokumentaciju za podršku; razvoj tehničkog sistema započinje specifikacijom zahteva a završava se njegovim prihvatanjem;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-24",
+       "tekst": "24) upravljanje rizicima je sistematska primena politika, postupaka i praksi upravljanja na zadatke analiziranja, procene i kontrole rizika;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-25",
+       "tekst": "25) utvrđivanje rizika je postupak koji se koristi za merenje nivoa analiziranih rizika, a sastoji se iz sledećih koraka: procena učestalosti, analiza posledica i njihova integracija;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1/t-26",
+       "tekst": "26) učesnici su sve strane koje neposredno ili putem ugovornih aranžmana učestvuju u postupku upravljanja rizicima u skladu sa članom 5. stav 2. ovog pravilnika."
+      }
+     ],
+     "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Značajne promene",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ukoliko ne postoji nacionalni propis za bezbednost koji definiše da li je promena značajna ili nije, predlagač razmatra mogući uticaj konkretne promene na bezbednost železničkog sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-4/st-1"
+    },
+    {
+     "tekst": "Ukoliko predložena promena utiče na bezbednost, predlagač odlučuje o značaju promene na osnovu sledećih kriterijuma:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-4/st-2/t-1",
+       "tekst": "1) posledice u slučaju kvara: najnepovoljniji ishod u slučaju kvara sistema koji se ocenjuje, uzimajući u obzir postojanje bezbednosnih barijera izvan sistema;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-4/st-2/t-2",
+       "tekst": "2) inovativnost u sprovođenju promene: inovativnost u železničkom sektoru, kao i novine vezane isključivo za privredni subjekat koju sprovodi promenu;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-4/st-2/t-3",
+       "tekst": "3) složenost promene;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-4/st-2/t-4",
+       "tekst": "4) praćenje: da li je moguće da se prati sprovedena promena tokom celog životnog ciklusa sistema i da se na odgovarajući način interveniše;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-4/st-2/t-5",
+       "tekst": "5) reverzibilnost: da li je moguće vraćanje na sistem koji je postojao pre promene;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-4/st-2/t-6",
+       "tekst": "6) kumulativni efekat: ocena značaja promene uzimajući u obzir sve skorašnje promene vezane za bezbednost u sistemu koji se ocenjuje, a koje nisu bile ocenjene kao značajne."
+      }
+     ],
+     "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-4/st-2"
+    },
+    {
+     "tekst": "Predlagač čuva dokumentaciju kojom obrazlaže odluku o značaju promene.",
+     "tacke": [],
+     "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-4/st-3"
+    },
+    {
+     "tekst": "Kada se na osnovu ocene značaja promene u skladu sa kriterijumima utvrđenim u stavu 2. ovog člana:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-4/st-4/t-1",
+       "tekst": "1) promena smatra značajnom, primenjuje se postupak upravljanja rizicima propisan članom 5. ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-4/st-4/t-2",
+       "tekst": "2) promena ne smatra značajnom, dovoljno je dokumentovati odluku da se promena ne smatra značajnom."
+      }
+     ],
+     "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-4/st-4"
+    }
+   ],
+   "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Postupak upravljanja rizicima",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Predlagač ocenjuje značaj promene na osnovu kriterijuma propisanih članom 4. ovog pravilnika i sprovodi postupak upravljanja rizicima dat u Prilogu 1 – Postupak upravljanja rizicima, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-5/st-1"
+    },
+    {
+     "tekst": "Predlagač vodi računa o upravljanju rizicima koje su uveli dobavljač i pružalac usluga, uključujući i podizvođače. U tu svrhu, predlagač može kroz ugovor da zahteva od dobavljača i pružalaca usluga, uključujući njihove podizvođače, da učestvuju u postupku upravljanja rizicima.",
+     "tacke": [],
+     "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-5/st-2"
+    }
+   ],
+   "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Nezavisna ocena",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Telo za ocenu rizika sprovodi nezavisnu ocenu pravilne primene ZBM za procenu i ocenu rizika i rezultata te primene.",
+     "tacke": [],
+     "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-6/st-1"
+    },
+    {
+     "tekst": "Telo za ocenu rizika ispunjava uslove date u Prilogu 2 – Uslovi za telo za ocenu rizika, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-6/st-2"
+    }
+   ],
+   "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Izveštaj o oceni bezbednosti",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Telo za ocenu rizika, po završetku ocene iz člana 6. stav 1. ovog pravilnika, izdaje predlagaču izveštaj o oceni bezbednosti koji sadrži elemente date u Prilogu 3 – Izveštaj tela za ocenu rizika o oceni bezbednosti, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-7/st-1"
+    },
+    {
+     "tekst": "Predlagač odlučuje da li i kako da uzme u obzir zaključke izveštaja o oceni bezbednosti, za prihvatanje ocenjene promene. Predlagač obrazlaže i dokumentuje deo izveštaja o bezbednosti sa kojim se eventualno ne slaže.",
+     "tacke": [],
+     "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-8/st-1"
+    }
+   ],
+   "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-procenu-i-ocenu-rizika-i-uslovima-koje-treb/cl-8"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "8",
+   "tekst": [
+    "Broj 340-591/2022",
+    "U Beogradu, 25. maja 2022. godine",
+    "Vršilac dužnosti direktora,",
+    "Lazar Mosurović, s.r.",
+    "Prilozi",
+    "Prilog 1 - Postupak upravljanja rizicima",
+    "Prilog 2 - Uslovi za telo za ocenu rizika",
+    "Prilog 3 - Izveštaj tela za ocenu rizika o oceni bezbednosti"
+   ]
+  }
+ ]
+}

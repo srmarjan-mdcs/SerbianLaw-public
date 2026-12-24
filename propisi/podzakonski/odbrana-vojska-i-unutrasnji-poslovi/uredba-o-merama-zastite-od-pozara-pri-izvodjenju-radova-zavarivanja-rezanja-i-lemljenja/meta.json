@@ -1,0 +1,61 @@
+{
+  "id": "uredba-o-merama-zastite-od-pozara-pri-izvodjenju-radova-zavarivanja-rezanja-i-lemljenja",
+  "naziv": "Uredba o merama zaštite od požara pri izvođenju radova zavarivanja, rezanja i lemljenja",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-od-pozara",
+      "clanovi": [
+        "76"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "13. Zaštita od požara"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/1979",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1979-11-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "50/1979",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/46e02834-7c48-459e-a9e1-3701e18d7962",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/46e02834-7c48-459e-a9e1-3701e18d7962?lawActId=423412",
+    "pis_guid": "46e02834-7c48-459e-a9e1-3701e18d7962",
+    "pis_id": 423412,
+    "verzija_guid": "86078ED5-0661-406C-B308-8FF9AAFE988E",
+    "eli": "/eli/rep/sgsrs/vlada/uredba/1979/50/1",
+    "glasnici_u_pis": [
+      "50/1979"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "08a8840e6e51f05c3c1f8be001c70906640d3b1949395876e14b378826e4336e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

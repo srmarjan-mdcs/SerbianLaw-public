@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-programu-pripreme-za-usvojenje",
+  "naziv": "Pravilnik o programu pripreme za usvojenje",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rada, zapošljavan.a i socijalne politike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "porodicni-zakon",
+      "clanovi": [
+        "102"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "15. Brak, porodica i sprečavanje nasilja u porodici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "60/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-07-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "60/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d9c10e58-ddaf-4f8d-9bbd-0629de071789",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d9c10e58-ddaf-4f8d-9bbd-0629de071789?lawActId=328482",
+    "pis_guid": "d9c10e58-ddaf-4f8d-9bbd-0629de071789",
+    "pis_id": 328482,
+    "verzija_guid": "A88B6E02-BE76-445B-B0A8-45E5BDF53BA5",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2005/60/1",
+    "glasnici_u_pis": [
+      "60/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5f4e31690cf4e67bbb1218c1ba582a50b8cc0969d4bc2118a21397089fa6c142",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

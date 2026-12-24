@@ -1,0 +1,2588 @@
+{
+ "akt": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore",
+ "verzija": "72/1987",
+ "uvod": [
+  "Na osnovu člana 30. st. 1, 3. i 4. i člana 49. stav 2. Zakona o standardizaciji (\"Službeni list SFRJ\", br. 38/77 i 11/80), u saglasnosti sa predsednikom Saveznog komiteta za energetiku i industriju, saveznim sekretarom za narodnu odbranu i predsednikom Saveznog komiteta za rad, zdravstvo i socijalnu zaštitu, direktor Saveznog zavoda za standardizaciju propisuje",
+  "PRAVILNIK",
+  "O TEHNIČKIM NORMATIVIMA ZA ELEKTRONSKE AKCELERATORE",
+  "\"Službeni list SFRJ\", broj 72 od 6. novembra 1987."
+ ],
+ "sluzbeni_glasnik": [
+  "72/1987"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I OPŠTE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom određuju se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-1/st-1/t-1",
+       "tekst": "1) uslovi i zahtevi koji moraju biti ispunjeni pri izradi, eksploataciji i održavanju elektronskih akceleratora koji se upotrebljavaju za radioterapiju u medicini (u daljem tekstu: akceleratori);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-1/st-1/t-2",
+       "tekst": "2) postupak i način označavanja i obeležavanja akceleratora;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-1/st-1/t-3",
+       "tekst": "3) tehničke mere zaštite akceleratora;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-1/st-1/t-4",
+       "tekst": "4) način rukovanja i održavanja akceleratora;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-1/st-1/t-5",
+       "tekst": "5) postupak i način obezbeđenja određenih svojstava, karakteristika i kvaliteta akceleratora;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-1/st-1/t-6",
+       "tekst": "6) bliži sadržaj tehničkog uputstva za akceleratore."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-1/st-1"
+    },
+    {
+     "tekst": "Odredbe ovog pravilnika primenjuju se na akceleratore koji stvaraju snop zračenja elektrona ili X zraka u opsegu od 1 MeV do 50 MeV, pri najvećoj jačini apsorbovane doze zračenja u vodi od 0,001 Gy/s do 1 Gy/s, na 1 m od izvora zračenja i na nazivnim udaljenostima ozračivanja od 0,5 m do 2 m od izvora zračenja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-1/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "I OPŠTE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Osim termina i definicija utvrđenih u propisu o jugoslovenskom standardu za termine i definicije iz oblasti elektromedicinskih uređaja, odnosno opreme, niže navedeni termini, u smislu ovog pravilnika, imaju sledeća značenja:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-1",
+       "tekst": "1) APLIKATOR ZA SNOP je naprava koja pokazuje razmere polja ozračivanja na određenoj udaljenosti od virtuelnog izvora zračenja, obezbeđuje najmanju udaljenost od tog izvora i označava osu snopa zračenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-2",
+       "tekst": "2) BLENDA je naprava stalnog ili promenljivog otvora za ograničenje snopa zračenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-3",
+       "tekst": "3) OSA SNOPA ZRAČENJA je prava linija koja određuje smer snopa zračenja i koja prolazi kroz virtuelni izvor i centar ravnog lika formiranog ivicom naprave za ograničenje snopa;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-4",
+       "tekst": "4) DETEKTOR CELOG SNOPA je detektor zračenja, takvih dimenzija da obuhvata najveći presek snopa zračenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-5",
+       "tekst": "5) DODATNI FILTAR je filtar koji se može umetnuti u snop zračenja i izvaditi iz njega;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-6",
+       "tekst": "6) DUBINA MAKSIMUMA DOZE je dubina na kojoj je apsorbovana doza najveća duž ose snopa u telu pacijenta;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-7",
+       "tekst": "7) FAKTOR KLINA je odnos apsorbovane doze na osi snopa zračenja na dubini od 10 cm sa klinastim filtrom u snopu i bez tog filtra;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-8",
+       "tekst": "8) FANTOM je zapremina materije koja se ponaša kao tkivo u odnosu na slabljenje i rasejanje jonizujućeg zračenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-9",
+       "tekst": "9) FILTAR je apsorbujući materijal umetnut u snop zračenja radi modifikacije spektralnog sadržaja, prigušenja nekih komponenata kombinovanog snopa ili modifikacije prostorne raspodele brzina protoka energije ili jačine apsorbovane doze;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-10",
+       "tekst": "10) FILTAR ZA IZJEDNAČAVANJE POLJA je filtar kojim se izjednačava jačina apsorbovane doze po površini snopa zračenja za X zrake;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-11",
+       "tekst": "11) FILTAR ZA RASEJANJE SNOPA je filtar koji rasejava (raspršuje) snop elektrona;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-12",
+       "tekst": "12) GEOMETRIJSKA VELIČINA POLJA je geometrijska projekcija na ravan, upravnu na centralnu osu snopa, dela naprave za ograničenje polja daljeg od fokusa, posmatrano iz centra spoljašnje površine izvora zračenja, definisana za izvesnu udaljenost od virtuelnog izvora i istog oblika kao otvor naprave za ograničenje polja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-13",
+       "tekst": "13) GLAVA ZA ZRAČENJE je deo opreme akceleratora iz koga izlazi snop zračenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-14",
+       "tekst": "14) IZGUBLJENO ZRAČENJE je zračenje emitovano iz glave za zračenje, koje nije obuhvaćeno željenim snopom zračenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-15",
+       "tekst": "15) IZOCENTAR je centar najmanje sfere kroz koju prolaze ose snopa zračenja pri kretanju akceleratora i njegove opreme u svim radnim uslovima;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-16",
+       "tekst": "16) IZOCENTRIČNO OZRAČIVANJE je ozračivanje čije je područje koje se u pacijentu ozračuje određeno izocentrom;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-17",
+       "tekst": "17) IZOCENTRIČNA OPREMA je radioterapijska oprema koja ima izocentar;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-18",
+       "tekst": "18) KONTROLISANA ZONA je zona u okolini akceleratora u kojoj se može pojaviti opasno zračenje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-19",
+       "tekst": "19) SNOP ZRAČENJA je ukupno jonizujuće zračenje iz izvora zračenja koje prolazi kroz otvor blende ili druge naprave za ograničenje polja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-20",
+       "tekst": "20) KLINASTI FILTAR je dodatni filtar koji kontinuirano progresivno utiče na celi snop zračenja ili deo snopa zračenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-21",
+       "tekst": "21) MEDICINSKI LINEARNI AKCELERATOR je akcelerator elektrona u kome se snop zračenja sastoji od ubrzanih elektrona ili se tim elektronima stvara;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-22",
+       "tekst": "22) MEHANIČKI DRŽAČ je deo opreme za radioterapiju koji drži glavu za zračenje i omogućuje njeno pokretanje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-23",
+       "tekst": "23) META je deo izvora zračenja koji se nalazi na putu snopa ubrzanih elektrona i na kome se stvara druga vrsta zračenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-24",
+       "tekst": "24) MONITORSKA JEDINICA ZA DOZU je jedinica koja se koristi za prikazivanje radijacione veličine iz koje se može izračunati apsorbovana doza;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-25",
+       "tekst": "25) MONITORSKI SISTEM ZA DOZU je sistem naprava u akceleratoru za detekciju i prikazivanje radijacionih veličina koji može uključivati i sredstvo za prekid zračenja kad se unapred postigne odabrana vrednost zračenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-26",
+       "tekst": "26) MONITORSKI SISTEM ZA JAČINU DOZE je sistem naprava u akceleratoru za detekciju radijacionih veličina u vremenskim intervalima radi prikazivanja brzine promene monitorskih jedinica za dozu;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-27",
+       "tekst": "27) NAPRAVA ZA OGRANIČENJE POLJA je naprava koja ograničava jonizujuće zračenje na željeni snop zračenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-28",
+       "tekst": "28) NAZIVNA ENERGIJA je energija elektrona koji pogađaju metu ili elektronski prozor;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1/t-29",
+       "tekst": "29) NAZIVNA UDALJENOST OZRAČIVANJA ZA TERAPIJU je:"
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-1"
+    },
+    {
+     "tekst": "- za elektrone - udaljenost od virtuelnog izvora do površine pacijenta duž ose snopa zračenja koju je proizvođač odredio u tehničkom uputstvu za aplikator za snop,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-2"
+    },
+    {
+     "tekst": "- za X zrake - udaljenost od virtuelnog izvora do izocentra duž ose snopa zračenja (za neizocentričnu opremu proizvođač u tehničkom uputstvu određuje tu udaljenost);",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-3/t-1",
+       "tekst": "30) NULTI FILTAR je sredstvo koje omogućava da filtarski sistem radi bez efekata filtriranja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-3/t-2",
+       "tekst": "31) OZRAČIVANJE je izlaganje fantoma ili pacijenta jonizujućem zračenju i davanje utvrđene doze zračenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-3/t-3",
+       "tekst": "32) OSNOVNA DUBINA APSORBOVANE DOZE je dubina udaljenijeg nivoa na osi snopa zračenja na kojoj je apsorbovana doza 90% od svoje nazivne vrednosti. Odnos osnovne dubine apsorbovane doze prema referentnoj dubini prikazan je na slici 1;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-3/t-4",
+       "tekst": "33) PARAZITNO ZRAČENJE je izgubljeno i zaostalo zračenje izvora zračenja i rasejano zračenje sa ozračenih objekata, a koja se ne koriste za potrebe terapije i dijagnostike;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-3/t-5",
+       "tekst": "34) POLJE OZRAČIVANJA je površina kože pacijenta koju treba ozračiti;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-3/t-6",
+       "tekst": "35) POLJE ZRAČENJA je ravni presek snopa zračenja upravan na osu snopa zračenja;"
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-3"
+    },
+    {
+     "tekst": "gde je:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-4"
+    },
+    {
+     "tekst": "1 - površina pacijenta ili fantoma,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-5"
+    },
+    {
+     "tekst": "2 - dubina na 0,5 mm",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-6"
+    },
+    {
+     "tekst": "3 - referenta dubina,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-7"
+    },
+    {
+     "tekst": "4 - osnovna dubina apsorbovane doze,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-8"
+    },
+    {
+     "tekst": "5, 6 - projekcija geometrijskog polja,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-9"
+    },
+    {
+     "tekst": "7 - ravan na osnovnoj dubini apsorbovane doze,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-10"
+    },
+    {
+     "tekst": "8 - ravan na referentnoj dubini,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-11"
+    },
+    {
+     "tekst": "9 - prodornost za elektronsko zračenje,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-12"
+    },
+    {
+     "tekst": "10 - prodornost za X zračenje;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-13/t-1",
+       "tekst": "36) POKRETNA TERAPIJA je radioterapija s relativnim pomeranjem snopa zračenja i pacijenta u toku ozračivanja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-13/t-2",
+       "tekst": "37) PREDNJA PLOČA JEDINICE ZA KONTROLU OZRAČIVANJA je komandna ploča sa koje se upravlja ozračivanjem pacijenta;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-13/t-3",
+       "tekst": "38) PREDNJI POKAZIVAČ je naprava za pokazivanje ose snopa na ulazu u pacijenta;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-13/t-4",
+       "tekst": "39) PREKID ZRAČENJA je zaustavljanje zračenja i kretanja akceleratora i opreme sa mogućnošću promene postavljenih uslova;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-13/t-5",
+       "tekst": "40) TERAPIJSKA DOZA ZRAČENJA je zahtevani terapijski nivo apsorbovane doze koju treba da primi ozračivana zapremina u pacijentu;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-13/t-6",
+       "tekst": "41) PRIMARNI MONITORSKI SISTEM ZA DOZU je monitorski sistem za dozu namenjen dovršavanju terapije na odabranom broju monitorskih jedinica;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-13/t-7",
+       "tekst": "42) PRIMARNO ZRAČENJE je zračenje koje dolazi direktno iz izvora zračenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-13/t-8",
+       "tekst": "43) PRIMARNO-SEKUNDARNA KOMBINACIJA MONITORSKIH SISTEMA ZA DOZE je kombinacija dva monitorska sistema za dozu u kojoj je jedan primarni, a drugi sekundarni sistem;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-13/t-9",
+       "tekst": "44) PRODORNOST je:"
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-13"
+    },
+    {
+     "tekst": "- za X zrake - dubina udaljenijeg nivoa 50% apsorbovane doze na osi snopa zračenja za polje ozračivanja 10 cm · 10cm na površini fantoma,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-14"
+    },
+    {
+     "tekst": "- za elektrone - dubina udaljenijeg nivoa 80% apsorbovane doze na osi snopa za polje ozračivanja 10 cm · 10 cm na površini fantoma;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-15/t-1",
+       "tekst": "45) RADIOTERAPIJA NEPOKRETNIM POLJIMA je radioterapija bez relativnog pomeranja korisnog snopa i pacijenta u toku ozračivanja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-15/t-2",
+       "tekst": "46) RASEJANO ZRAČENJE je zračenje koje je pri prolasku kroz materiju skrenulo sa prvobitnog smera;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-15/t-3",
+       "tekst": "47) RELATIVNA POVRŠINSKA DOZA je odnos apsorbovane doze na osi snopa zračenja na dubini 0,5 mm i najveće apsorbovane doze na određenoj udaljenosti od površina fantoma;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-15/t-4",
+       "tekst": "48) SEKUNDARNO ZRAČENJE je zračenje koje emituje ozračena materija;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-15/t-5",
+       "tekst": "49) SEKUNDARNI MONITORSKI SISTEM je sistem za nadzor doze, koji je namenjen da dovrši ozračivanje ako to ne čini primarni sistem za nadzor doze;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-15/t-6",
+       "tekst": "50) STRAŽNJI POKAZIVAČ je naprava za indikaciju ose snopa zračenja na izlazu iz pacijenta;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-15/t-7",
+       "tekst": "51) ŠTIT ZA ZAŠTITU ZRAČENJA je naprava namenjena smanjenju intenziteta zračenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-15/t-8",
+       "tekst": "52) TRANSMISIONI DETEKTOR je detektor zračenja kroz koji prolazi snop zračenja ili deo snopa zračenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-15/t-9",
+       "tekst": "53) UGAO KLINA je ugao određen nagibom linije koja povezuje dve tačke jednako udaljene od ose snopa zračenja u ravni normalnoj na nagnutu ravan klina;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-15/t-10",
+       "tekst": "54) VELIČINA POLJA je mera površine u ravni upravnoj na smer snopa upadnog zračenja na određenoj dubini u fantomu i na određenim izodoznim linijama;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-15/t-11",
+       "tekst": "55) VIRTUELNI IZVOR je prividna tačka koja podržava izvor snopa zračenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-15/t-12",
+       "tekst": "56) ZAPREMINA OZRAČIVANJA je područje u pacijentu kome je namenjena određena apsorbovana doza;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-15/t-13",
+       "tekst": "57) ZAVRŠETAK OZRAČIVANJA je prekid zračenja u slučajevima dostizanja odabranog broja monitorskih jedinica namernim postupkom rukovaoca ili aktiviranjem sigurnosnog sistema."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2/st-15"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nazivni uslovi rada akceleratora su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-3/st-1/t-1",
+       "tekst": "1) temperatura okoline od + 15 oC do + 35 oC;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-3/st-1/t-2",
+       "tekst": "2) atmosferski pritisak od 70 kPa do 110 kPa;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-3/st-1/t-3",
+       "tekst": "3) relativna vlažnost od 30% do 75%;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-3/st-1/t-4",
+       "tekst": "4) dozvoljeno odstupanje napona napajanja mreže ±10%, izuzev prelaznih fluktacija kraćih od 1 s;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-3/st-1/t-5",
+       "tekst": "5) dozvoljeno odstupanje napona napajanja mreže od sinusoide 5%;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-3/st-1/t-6",
+       "tekst": "6) nazivni mrežni napon napajanja do 300 V, odnosno do 500 V kad je napajanje trofazno;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-3/st-1/t-7",
+       "tekst": "7) asimetrija trofaznog mrežnog napajanja 5%;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-3/st-1/t-8",
+       "tekst": "8) unutrašnja otpornost mrežnog napona napajanja do vrednosti otpornosti na kojoj se nazivna vrednost mrežnog napona napajanja sme smanjiti do 5% pri punom opterećenju u odnosu na vrednost mrežnog napona napajanja bez opterećenja."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U akcelerator moraju biti ugrađena dva nezavisna monitorska sistema za kontrolu apsorbovane doze.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-4/st-1"
+    },
+    {
+     "tekst": "Dozimetri monitorskih sistema moraju omogućiti očitavanja radijacione veličine u monitorskim jedinicama za dozu iz kojih se izračunava apsorbovana doza u zapremini ozračavanja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-4/st-2"
+    },
+    {
+     "tekst": "Konstrukcija monitorskih sistema mora se obezbediti da kvar na jednom monitorskom sistemu ne utiče na rad drugog sistema, a usled bilo kakvog kvara na oba monitorska sistema mora se prekinuti zračenje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-4/st-3"
+    },
+    {
+     "tekst": "Ako se napon napajanja prekine na bilo kom monitorskom sistemu, mora se prekinuti i zračenje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-4/st-4"
+    },
+    {
+     "tekst": "Monitorski sistemi moraju biti izrađeni kao redundantni sistemi ili kao primarno-sekundarni sistemi.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-4/st-5"
+    },
+    {
+     "tekst": "Promena parametara monitorskih sistema, zbog promene tipa ili energije zračenja, mora se sprovesti nezavisno u oba sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-4/st-6"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U glavi za zračenje moraju biti smeštena dva detektora zračenja. Najmanje jedan od tih detektora mora biti transmisioni detektor, a postavlja se trajno, u smeru od fiksnog dodatnog filtra, koji nije klinasti filtar, prema pacijentu.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-5/st-1"
+    },
+    {
+     "tekst": "Detektori zračenja iz stava 1 ovog člana mogu biti nepomični ili pomični. Pomeranje nepomičnih detektora moguće je samo upotrebom alata. Pomični detektori moraju imati kočnice za fiksiranja u određeni položaj.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-5/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Indikatori monitorskih sistema akceleratora moraju biti izrađeni na isti način, smešteni jedan pored drugog i u blizini odabranog broja postavljenih monitorskih jedinica za dozu na komandnoj tabli.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-6/st-1"
+    },
+    {
+     "tekst": "Indikatori iz stava 1 ovog člana moraju zadržavati svoje pokazivanje sve dok se ne postave na nulu. Ako nestane električne energije, pokazivanje indikatora najmanje jednog monitorskog sistema mora se zadržati za najmanje 20 min.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-6/st-2"
+    },
+    {
+     "tekst": "Indikatori moraju imati zajedničku skalu, bez faktora umnožavanja, i apsorbovanu dozu moraju pokazivati rastućim brojevima.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-6/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ozračivanje ne sme početi dok se ne odredi broj monitorskih jedinica za dozu na komandnoj tabli akceleratora.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za oba monitorska sistema akceleratora mora postojati mogućnost prekidanja zračenja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-8/st-1"
+    },
+    {
+     "tekst": "Pri dostizanju odabranog broja monitorskih jedinica za dozu, u oba monitorska sistema zračenje se prekida u monitorskim sistemima redundantnog tipa.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-8/st-2"
+    },
+    {
+     "tekst": "U primarno-sekundarnoj kombinaciji monitorskih sistema primarni sistem se podešava tako da prekine zračenje pri dostizanju odabranog broja monitorskih jedinica za dozu, dok se u sekundarnom sistemu zračenje mora prekinuti kad se odabrani broj monitorskih jedinica za dozu prekorači za najviše 15% ili apsorbovana doza dostigne 0,4 Gy na nazivnoj udaljenosti ozračivanja za terapiju.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-8/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako se distribucija apsorbovane doze na površini preseka snopa zračenja razlikuje za više od 20% od normalne distribucije, monitorski sistemi moraju prekinuti zračenje ili sprečiti iniciranje sledećeg zračenja na komandnoj tabli.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na komandnoj tabli akceleratora mora biti ugrađen graduisani vremenski prekidač koji pokazuje početak zračenja i vreme zračenja, pri čemu vrednost vremena zračenja ostaje i po završetku zračenja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-10/st-1"
+    },
+    {
+     "tekst": "Vremenski prekidač mora se pre sledećeg zračenja vratiti u početni položaj (nulu).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-10/st-2"
+    },
+    {
+     "tekst": "Vremenski prekidač mora prekinuti zračenje po isteku zadatog vremena.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-10/st-3"
+    },
+    {
+     "tekst": "Akcelerator mora imati sigurnosne sklopove za kontrolu ispravnosti vremenskog prekidača.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-10/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U akcelerator mora biti ugrađen monitorski sistem za jačinu apsorbovane doze u referentnoj tački zapremine ozračivanja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-11/st-1"
+    },
+    {
+     "tekst": "Detektori zračenja u glavi za zračenje smeju biti deo monitorskog sistema za jačinu apsorbovane doze, pri čemu se pokazivanje detektora mora očitavati na komandnoj tabli.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-11/st-2"
+    },
+    {
+     "tekst": "Ako akcelerator izazove jačinu apsorbovane doze dva puta veću od jačine apsorbovane doze utvrđene za normalan rad na nazivnoj udaljenosti ozračivanja, u akceleratoru se mora aktivirati sigurnosni sklop koji prekida zračenje kad se to desi.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-11/st-3"
+    },
+    {
+     "tekst": "Ako akcelerator izazove jačinu apsorbovane doze deset puta veću od gornje granice nazivnog opsega jačine apsorbovane doze, u akcelerator mora biti ugrađena naprava, nezavisna od dozimetarskih monitorskih sistema, koja će ograničiti struju elektronskog mlaza na vrednost koja odgovara dvostrukoj gornjoj granici nazivnog opsega jačine apsorbovane doze.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-11/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Akcelerator koji može emitovati X zrake ili elektrone mora ispuniti sledeće uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-12/st-1/t-1",
+       "tekst": "1) ozračivanje ne sme biti moguće dok se ne odabere vrsta zračenja (X zračenje, elektronsko zračenje);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-12/st-1/t-2",
+       "tekst": "2) mora imati ugrađen sigurnosni sklop koji obezbeđuje emitovanje samo odabranog zračenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-12/st-1/t-3",
+       "tekst": "3) mora imati ugrađen sigurnosni sklop koji prekida zračenje ako se odabrana vrsta zračenja u prostoriji za ozračivanje ne slaže sa odabranom vrstom zračenja na komandnoj tabli;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-12/st-1/t-4",
+       "tekst": "4) mora imati ugrađen sigurnosni sklop koji sprečava X zračenje kad je priključen pomoćni pribor za elektronsko zračenje, odnosno sprečava elektronsko zračenje kad je priključen pomoćni pribor za X zračenje (npr. klinasti filtri)."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-12/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vrsta zračenja mora biti prikazana pre zračenja na komandnoj tabli i za vreme tog zračenja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Akcelerator koji može stvarati snopove različitih energija mora ispuniti sledeće uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-14/st-1/t-1",
+       "tekst": "1) zračenje se ne sme uključiti dok se na komandnoj tabli ne odabere nazivna energija zračenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-14/st-1/t-2",
+       "tekst": "2) mora imati ugrađen sigurnosni sklop koji obezbeđuje da je odstupanje od nazivne energije u okviru ±20% ili ±3 MeV uzimajući manji iznos, odnosno zračenje se mora prekinuti ako je ovaj iznos prekoračen;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-14/st-1/t-3",
+       "tekst": "3) mora imati ugrađen sigurnosni sklop koji sprečava zračenje ako se odabrana vrsta zračenja u prostoriji za ozračivanje ne slaže sa odabranom vrstom zračenja na komandnoj tabli."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-14/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odabrana nazivna energija zračenja mora biti prikazana na komandnoj tabli pre i u toku ozračivanja ako akcelerator može stvarati zračenje različitih nazivnih energija.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-15/st-1"
+    },
+    {
+     "tekst": "Ako se pri izboru nazivne energije i u prostoriji za ozračivanje i na komandnoj tabli zahteva intervencija rukovaoca, odabrana nazivna energija u prostoriji za ozračivanje ne sme biti prikazana na komandnoj tabli niti odabrana nazivna energija na komandnoj tabli sme biti prikazana u prostoriji za ozračivanje dok se postupak izbora nazivne energije ne završi na oba mesta.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-15/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Akcelerator namenjen za stacionarnu i pokretnu terapiju mora ispunjavati sledeće uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-16/st-1/t-1",
+       "tekst": "1) ozračivanje ne sme početi dok se na komandnoj tabli ne odabere stacionarna ili pokretna terapija;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-16/st-1/t-2",
+       "tekst": "2) mora imati ugrađen sigurnosni sklop koji prekida zračenje ako se akcelerator pokrene za vreme stacionarne terapije;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-16/st-1/t-3",
+       "tekst": "3) mora imati ugrađen sigurnosni sklop koji prekida zračenje ako se akcelerator zaustavi ili nenamerno pokrene za vreme pokretne terapije;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-16/st-1/t-4",
+       "tekst": "4) mora imati ugrađen sigurnosni sklop koji prekida zračenje ako se odabrana terapija u prostoriji za ozračivanje ne slaže sa odabranom terapijom na komandnoj tabli;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-16/st-1/t-5",
+       "tekst": "5) mora imati ugrađen sigurnosni sklop koji prekida zračenje kad se broj monitorskih jedinica za dozu, isporučenih za bilo koji luk od 10o pri pokretnoj terapiji, razlikuje za više od 20% od utvrđene vrednosti;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-16/st-1/t-6",
+       "tekst": "6) mehanički držač se ne sme okrenuti za više od 5o preko odabranih ugaonih granica pri pokretnoj terapiji."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-16/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Filtar za izjednačavanje polja ili filtar za raspršenje snopa mora se ugraditi u akcelerator tako da se može ukloniti samo pomoću alata, ako je podatak o apsorbovanoj dozi dat samo za rad sa tim filtrom.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-17/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Akcelerator koji ima izmenljive filtre za izjednačavanje polja ili izmenljive filtre za raspršenje snopa mora ispunjavati sledeće uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-18/st-1/t-1",
+       "tekst": "1) ako se za jednu vrstu zračenja koristi više od jednog filtra, zračenje ne sme početi dok se filtar ne odabere na komandnoj tabli;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-18/st-1/t-2",
+       "tekst": "2) ako filtar nije ispravno postavljen u ležištu, mora imati ugrađen sigurnosni sklop koji sprečava zračenje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-18/st-1/t-3",
+       "tekst": "3) ako se izbor filtra u prostoriji za ozračivanje razlikuje od odabranog filtra na komandnoj tabli, mora imati ugrađen sigurnosni sklop koji sprečava zračenje."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-18/st-1"
+    },
+    {
+     "tekst": "Filtri iz stava 1 ovog člana koji se koriste pri ozračivanju moraju biti prikazani na komandnoj tabli.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-18/st-2"
+    },
+    {
+     "tekst": "Filtri koji se mogu ručno odstraniti moraju biti jasno označeni.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-18/st-3"
+    },
+    {
+     "tekst": "Ako se pri izboru filtra zahteva intervencija rukovaoca i u prostoriji za ozračivanje i na komandnoj tabli, odabrani filtar u prostoriji za ozračivanje ne sme biti prikazan na komandnoj tabli niti odabrani filtar na komandnoj tabli sme biti prikazan u prostoriji za ozračivanje dok se postupak izbora filtra ne završi na oba mesta.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-18/st-4"
+    },
+    {
+     "tekst": "Ako se za izjednačavanje polja ne koriste filtri za izjednačavanje polja već se primenjuje neki drugi postupak za izjednačavanje polja, to izjednačavanje mora se nadzirati sa komandne table akceleratora i prekinuti sigurnosnim sklopom ako prekorači utvrđene granice.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-18/st-5"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Akcelerator sa sistemom klinastih filtara mora ispunjavati sledeće uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-19/st-1/t-1",
+       "tekst": "1) ozračivanje ne sme početi dok se na komandnoj tabli ne odabere klinasti filtar;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-19/st-1/t-2",
+       "tekst": "2) ako klinasti filtar nije ispravno postavljen, mora imati sigurnosni snop koji sprečava zračenje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-19/st-1/t-3",
+       "tekst": "3) ako se klinasti filtar u prostoriji za ozračivanje razlikuje od odabranog klinastog filtra na komandnoj tabli, mora imati ugrađen sigurnosni sklop koji sprečava zračenje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-19/st-1/t-4",
+       "tekst": "4) mora imati indikaciju položaja tanjeg dela klinastog filtra u odnosu na polje zračenja."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-19/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Akcelerator mora imati izgrađen sigurnosni sklop koji dozvoljava ozračivanje samo kad je kombinacija vrste i energije zračenja, vrste terapije, filtara i drugih podešavanja jednaka jednoj od kombinacija dozvoljenih prema tehničkom uputstvu za akcelerator.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-20/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Akcelerator mora biti izrađen tako da se zračenje i pokretanje akceleratora može prekinuti u bilo kom trenutku sa komandne table i ponovo nastaviti bez ponavljanja podešavanja odabranih uslova zračenja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-21/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Akcelerator mora završiti zračenje ako se za vreme prekida zračenja iz člana 21 promeni bilo koji od odabranih uslova zračenja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-22/st-1"
+    },
+    {
+     "tekst": "Završetak zračenja sa komandne table mora biti omogućen u svakom trenutku prekida zračenja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-22/st-2"
+    },
+    {
+     "tekst": "Električna kola za završetak zračenja moraju biti dostupna i izvan kontrolne table na drugim zahtevnim mestima.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-22/st-3"
+    },
+    {
+     "tekst": "Na komandnoj tabli mora biti omogućeno postavljanje dozvoljene kombinacije radnih uslova akceleratora posle završetka zračenja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-22/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za sve sigurnosne sklopove mora se obezbediti mogućnost provere. Svako premošćavanje sigurnosnih sklopova radi provere ili servisiranja mora biti omogućeno samo upotrebom alata.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-23/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Apsorbovana doza na osi snopa zračenja na dubini od 100 mm dalje od praktičnog dometa ne sme preći granice prikazane na slici 2 ovog pravilnika. Praktični domet je određen vrednošću a) na slici 3.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-24/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Apsorbovana doza na površini fantoma pri ozračivanju X zracima za najveće polje ozračivanja ne sme biti veća od vrednosti koje su prikazane na slici 4.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-25/st-1"
+    },
+    {
+     "tekst": "Uslov iz stava 1 ovog člana odnosi se na stanje kad su uklonjeni modifikatori snopa, osim filtara za izjednačavanje snopa i filtara za raspršivanje snopa.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-25/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Akcelerator mora imati podesive ili izmenljive naprave za ograničenje polja zračenja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-26/st-1"
+    },
+    {
+     "tekst": "Za terapiju X zracima naprave iz stava 1 ovog člana moraju oslabiti zračenje u polju tako da apsorbovana doza, na nazivnoj udaljenosti ozračivanja za terapiju, ne prelazi 2% od najveće apsorbovane doze na centralnoj osi snopa, na jednakom rastojanju od izvora, mereno detektorom zračenja površine manje od 1 cm2.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-26/st-2"
+    },
+    {
+     "tekst": "Pri terapiji elektronima akcelerator mora imati naprave za ograničenje polja, tako da apsorbovana doza, u ravni upravnoj na centralnu osu snopa zračenja na nazivnoj udaljenosti ozračivanja za terapiju, ne sme prelaziti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-26/st-3/t-1",
+       "tekst": "1) prosečno 2% od najveće apsorbovane doze na centralnoj osi snopa, na nazivnoj udaljenosti ozračivanja za terapiju, u području između 4 cm izvan izodozne konture od 50% i periferije najveće moguće geometrijske veličine polja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-26/st-3/t-2",
+       "tekst": "2) najviše 10% od najveće apsorbovane doze na centralnoj osi snopa, na nazivnoj udaljenosti ozračivanja za terapiju, u području između 2 cm izvan izodozne konture od 50% i periferije najveće moguće geometrijske veličine polja."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-26/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Akcelerator čija najveća geometrijska veličina polja prelazi 500 cm2, na nazivnoj udaljenosti ozračivanja za terapiju, mora ispuniti sledeće uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-27/st-1/t-1",
+       "tekst": "1) za kvadratna polja ma kojih dimenzija, proizvod srednje vrednosti apsorbovane doze nastale usled izgubljenog zračenja kroz naprave za ograničenje polja zračenja i površine zaštićene napravama za ograničenje polja ne sme biti veći od jedne desetine proizvoda najveće vrednosti apsorbovane doze, na osi snopa zračenja, i površine snopa zračenja za veličinu polja od 10 cm · 10 cm. Sve apsorbovane doze i površine odnose se na nazivnu udaljenost ozračivanja za terapiju;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-27/st-1/t-2",
+       "tekst": "2) za nekvadratna polja, uslov iz tačke 1 ovog člana sme biti prekoračen samo do vrednosti koja je navedena u tehničkom uputstvu."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-27/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zbog pojave izgubljenog zračenja, izuzimajući neutronsko zračenje, akcelerator mora izvan maksimuma snopa zračenja da zadovolji i sledeće uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-28/st-1/t-1",
+       "tekst": "1) mora biti snabdeven štitom za zaštitu zračenja tako da apsorbovana doza na bilo kojoj tački ravne kružne površine poluprečnika 2 m, upravne na centralnu osu snopa na nazivnoj udaljenosti ozračivanja za terapiju i izvan snopa zračenja, ne sme preći 0,2% od najveće apsorbovane doze u preseku ose snopa zračenja i te ravne površine;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-28/st-1/t-2",
+       "tekst": "2) izvan površine iz tačke 1 ovog člana apsorbovana doza zbog izgubljenog zračenja, na 1 m od putanje elektrona između elektronskog topa i mete ili elektronskog prozora, ne sme preći 0,5% od najveće apsorbovane doze u osi snopa zračenja na nazivnoj udaljenosti ozračivanja za terapiju."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-28/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Apsorbovana doza koja potiče od neutronskog zračenja izvan snopa zračenja akceleratora ne sme preći:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-29/st-1/t-1",
+       "tekst": "1) 0,05% od najveće apsorbovane doze u snopu zračenja u preseku ose snopa zračenja i ravne kružne površine iz tačke 1 člana 28 ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-29/st-1/t-2",
+       "tekst": "2) izvan površine iz tačke 1 člana 28, apsorbovana doza zbog neutronskog zračenja, na 1 m od putanje elektrona između elektronskog topa i mete ili elektronskog prozora, ne sme preći 0,05% od najveće apsorbovane doze u osi snopa zračenja na nazivnoj udaljenosti ozračivanja za terapiju."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-29/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zračenje se mora automatski prekinuti ako snop elektrona ne pada ispravno na mestu.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-30/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Mora se obezbediti mogućnost da se akcelerator zaključa u pripremnom stanju. Pripremno stanje akceleratora mora biti prikazano na komandnoj tabli.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-31/st-1"
+    },
+    {
+     "tekst": "Na akceleratoru moraju postojati priključci za priključenje spoljašnjih sigurnosnih sklopova (npr. sigurnosnih sklopova sa vrata prostorije u kojoj je akcelerator).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-31/st-2"
+    },
+    {
+     "tekst": "Ozračivanja ne sme biti moguće ako sigurnosni sklopovi ne ispunjavaju svoju funkciju i ako izbor parametara za terapiju nije potpuno dovršen.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-31/st-3"
+    },
+    {
+     "tekst": "Postavljanje akceleratora u stanje \"spreman\" mora biti onemogućeno i sa drugih mesta, a ne samo sa komandne table.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-31/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Jačina apsorbovane doze u pripremnom stanju akceleratora na bilo kom mestu na udaljenosti 5 cm od njegove površine ne sme biti veća od 0,2 mGy/h, odnosno na 1 m od njegove površine ne sme biti veća od 0,02 mGy/h, izuzev neposredno po završetku zračenja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-32/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ponovljivost odnosa monitorskih jedinica za dozu prema mernoj apsorbovanoj dozi mora iznositi 0,5% ili više za svaku nazivnu energiju u seriji uzastopnih ozračivanja akceleratora, postavljenu tako da se dobije jednaka apsorbovana doza na nazivnoj udaljenosti ozračivanja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-33/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Akcelerator mora imati napravu za merenje udaljenosti duž ose snopa zračenja od referentne tačke u opsegu ±25 mm sa tačnošću od ±2 mm, radi pravilnog postavljanja pacijenta u položaj za ozračivanje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-34/st-1"
+    },
+    {
+     "tekst": "Za izocentričnu opremu referentna tačka je izocentar. Za neizocentričnu opremu referentna tačka mora biti na osi snopa zračenja na nazivnoj udaljenosti ozračivanja za terapiju.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-34/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Akcelerator mora imati napravu za merenje promene udaljenosti ose rotacije 1 (slika 6) od izvora, u opsegu ±25 mm nazivne udaljenosti ozračivanja za terapiju, sa tačnošću ±5 mm, ako je ta udaljenost promenljiva.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-35/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vertikalno pomeranje stola za pacijenta mora biti paralelno osi snopa zračenja akceleratora.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-36/st-1"
+    },
+    {
+     "tekst": "Horizontalno pomeranje stola, pri promeni opterećenja sa 35 kg na 135 kg i promeni visine stola za 20 cm u odnosu na nazivnu udaljenost ozračivanja, ne sme biti veća od 2 mm.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-36/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-36"
+  },
+  {
+   "broj": "37",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Osa izocentrične rotacije (osa 5) stola za pacijenta mora prolaziti na udaljenosti ±2 mm od izocentra akceleratora.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-37/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-37"
+  },
+  {
+   "broj": "38",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Osa rotacije gornje površine stola za pacijenta mora biti paralelna osi izocentrične rotacije stola sa dozvoljenim odstupanjem ±0,5o.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-38/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-38"
+  },
+  {
+   "broj": "39",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Promena visine stola za pacijenta ne sme biti veća od 5 mm na visini izocentra kad se opterećenje promeni sa 35 kg na 135 kg.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-39/st-1"
+    },
+    {
+     "tekst": "Promena iz stava 1 ovog člana meri se kad se teret od 35 kg diže iz najniže tačke stola, odnosno teret od 135 kg spušta sa najviše tačke stola na visinu izocentra.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-39/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-39"
+  },
+  {
+   "broj": "40",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Akcelerator mora imati svetlosni vizir za indikaciju polja ozračivanja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-40/st-1"
+    },
+    {
+     "tekst": "Ivice svetlosnog polja duž glavnih osa moraju biti na udaljenosti ±2 mm od stvarne ivice polja ozračivanja ili u okviru 1% od veličine polja ozračivanja na nazivnoj udaljenosti ozračivanja za terapiju, pri čemu se uzima veća vrednost.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-40/st-2"
+    },
+    {
+     "tekst": "Rastojanje centra svetlosnog polja i centra polja ozračivanja mora biti manje od 2 mm na nazivnoj udaljenosti ozračivanja za terapiju.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-40/st-3"
+    },
+    {
+     "tekst": "Rastojanje centra svetlosnog polja i centra polja ozračivanja mora biti manje od 4 mm na rastojanju većem 1,5 puta od nazivne udaljenosti ozračivanja za terapiju.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-40/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-40"
+  },
+  {
+   "broj": "41",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Veličina polja ozračivanja ne sme se promeniti za više od ±2 mm, a ivice svetlosnog polja i polja ozračivanja ne smeju se razlikovati za više od ±2 mm pri ponovljenom numeričkom postavljanju (skala).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-41/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-41"
+  },
+  {
+   "broj": "42",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Akcelerator mora imati svetlosni vizir za indikaciju polja ozračivanja pri terapiji elektronskim snopom.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-42/st-1"
+    },
+    {
+     "tekst": "Ivice svetlosnog polja duž glavnih osa moraju biti na udaljenosti ±2 mm od stvarne ivice polja ozračivanja, pri čemu dozvoljeno odstupanje numeričkog postavljanja (skala) iznosi ±2 mm.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-42/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-42"
+  },
+  {
+   "broj": "43",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Suprotne ivice naprave za ograničenje polja X zraka akceleratora moraju biti paralelne u okviru ±0,5o a susedne ivice - u okviru 90o ± 0,5o za pravougaona polja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-43/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-43"
+  },
+  {
+   "broj": "44",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Osvetljenost svetlosnog polja za indikaciju polja ozračivanja na nazivnoj udaljenosti ozračivanja za terapiju mora iznositi najmanje 60 1x.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-44/st-1"
+    },
+    {
+     "tekst": "Ivice polja iz stava 1 ovog člana moraju imati kontrast prema osvetljenosti okoline najmanje 4, s tim što se kontrast utvrđuje odnosom osvetljenosti na 3 mm rastojanja od ivice polja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-44/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-44"
+  },
+  {
+   "broj": "45",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prodornost X zraka i elektrona ne sme se promeniti za više od ±1% ili ±1 mm za sve vrednosti ugla mehaničkog držača i sve jačine apsorbovane doze.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-45/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-45"
+  },
+  {
+   "broj": "46",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pravougaona polja zračenja moraju biti izjednačena za sve energije, uglove mehaničkog držača i naprave za ograničenje polja. Izjednačeno polje određeno je pravama koje povezuju glavne i dijagonalne ose, prema slici 5.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-46/st-1"
+    },
+    {
+     "tekst": "Odnos najveće apsorbovane doze na ma kom mestu u polju zračenja i najmanje apsorbovane doze u izjednačenom polju na 0o i 90o ugla mehaničkog držača i na 0o ugla naprave za ograničenje polja mora biti manji od vrednosti utvrđenih u tabeli.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-46/st-2"
+    },
+    {
+     "tekst": "Tabela",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-46/st-3"
+    },
+    {
+     "tekst": "Strana polja F, u cm",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-46/st-4"
+    },
+    {
+     "tekst": "Dužina po glavnoj osi izjednačenog polja, u cm",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-46/st-5"
+    },
+    {
+     "tekst": "Dužina po dijagonali,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-46/st-6"
+    },
+    {
+     "tekst": "u cm",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-46/st-7"
+    },
+    {
+     "tekst": "Odnos najveća/najmanja apsorbovana doza",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-46/st-8"
+    },
+    {
+     "tekst": "5 do 10",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-46/st-9"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-46/st-10"
+    },
+    {
+     "tekst": "2,5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-46/st-11"
+    },
+    {
+     "tekst": "1,06",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-46/st-12"
+    },
+    {
+     "tekst": "10 do 30",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-46/st-13"
+    },
+    {
+     "tekst": "0,1 F",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-46/st-14"
+    },
+    {
+     "tekst": "0,2 F + 0,5 F",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-46/st-15"
+    },
+    {
+     "tekst": "1,06",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-46/st-16"
+    },
+    {
+     "tekst": "30 do mah",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-46/st-17"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-46/st-18"
+    },
+    {
+     "tekst": "6,5",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-46/st-19"
+    },
+    {
+     "tekst": "1,10",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-46/st-20"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-46"
+  },
+  {
+   "broj": "47",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odnos prosečnih vrednosti apsorbovane doze na referentnoj dubini od 1 cm2 na ma kojim dvema tačkama simetričnim prema osi snopa zračenja u izjednačenom polju mora biti ispod 1,03.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-47/st-1"
+    },
+    {
+     "tekst": "Uslov iz stava 1 ovog člana mora biti ispunjen za uglove mehaničkog držača 0o i 90o, za ugao naprave za ograničenje polja 0o, za kvadratna polja veća od 5 cm • 5 cm i za sve nazivne energije.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-47/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-47"
+  },
+  {
+   "broj": "48",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Doza apsorbovana na referentnoj dubini, na bilo kojoj tački na izjednačenom polju, za sve uglove mehaničkog držača, za sve uglove naprave za ograničenje polja i za veličinu polja veću od 5 cm • 5 cm, ne sme, u odnosu na apsorbovanu dozu na centralnu osu snopa zračenja, odstupati više od ±1,5% za akceleratore do 30 MeV, odnosno ±2% za akceleratore iznad 30 MeV.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-48/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-48"
+  },
+  {
+   "broj": "49",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na nazivnoj udaljenosti ozračivanja za terapiju, za sve nazivne energije, za veličine polja koje se mogu odabrati i čija manja strana nije manja od 5 cm i kad je geometrijsko polje projektovano u fantom moraju biti ispunjeni sledeći uslovi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-49/st-1/t-1",
+       "tekst": "1) na osnovnoj dubini, udaljenost izodozne konture za 80% apsorbovane doze i ivice projekcije geometrijskog polja mora biti manja od 1,5 cm na obe glavne ose;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-49/st-1/t-2",
+       "tekst": "2) na osnovnoj dubini, udaljenost izodozne konture za 80% apsorbovane doze i ivice projekcije geometrijskog polja mora biti manja od 3 cm na bisektrisama (simetralama) uglova;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-49/st-1/t-3",
+       "tekst": "3) na referentnoj dubini, udaljenost izodozne konture za 90% apsorbovane doze i ivice projekcije geometrijskog polja mora biti manja od 1 cm na obema glavnim osama;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-49/st-1/t-4",
+       "tekst": "4) na referentnoj dubini, udaljenost izodozne konture za 90% apsorbovane doze i ivice projekcije geometrijskog polja mora biti manja od 2 cm na bisektrisama (simetralama) uglova."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-49/st-1"
+    },
+    {
+     "tekst": "Apsorbovana doza mora biti manja od 103% od najveće apsorbovane doze na centralnoj osi snopa na ma kojoj dubini.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-49/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-49"
+  },
+  {
+   "broj": "50",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U ravni na referentnoj dubini, upravnoj na centralnu osu snopa, na području obuhvaćenom linijom od 1 cm u izodoznoj konturi za 90% apsorbovane doze, odnos srednje vrednosti apsorbovane doze na 1 cm2, na ma kojim dvema tačkama simetričnim prema centralnoj osi snopa, mora biti manji od 1,05.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-50/st-1"
+    },
+    {
+     "tekst": "Na dubini 0,5 mm, srednja vrednost apsorbovane doze na 1 cm2, na bilo kojoj tački mora biti manja od 109 % od najveće apsorbovane doze na osi snopa zračenja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-50/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-50"
+  },
+  {
+   "broj": "51",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odnos broja monitorskih jedinica za dozu i apsorbovane doze u opsegu 0,1 Gy do 10 Gy, za svaku nazivnu energiju, na nazivnoj udaljenosti ozračivanja za terapiju i za sve jačine apsorbovane doze, mora biti linearan, sa dozvoljenim odstupanjem od linearnosti ±2% ili ±0,02 Gy, uzimajući u obzir veće odstupanje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-51/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-51"
+  },
+  {
+   "broj": "52",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Razlika najveće i najmanje vrednosti odnosa srednjeg broja monitorskih jedinica za dozu i srednje apsorbovane doze ne sme biti veća od 3 % za sva kretanja koja utiču na prostorni položaj monitorskog sistema za dozu.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-52/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-52"
+  },
+  {
+   "broj": "53",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odstupanje odnosa srednjeg broja monitorskih jedinica za dozu i srednje apsorbovane doze za akceleratore namenjene za pokretnu terapiju sme iznositi najviše ±2 % kad se delovi akceleratora i njegove opreme okreću kroz sve radne položaje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-53/st-1"
+    },
+    {
+     "tekst": "Odstupanje iz stava 1 ovog člana određuje se u odnosu na srednju vrednost koja se dobija pre i posle davanja doze od 100 Gy na nazivnoj udaljenosti ozračivanja za terapiju ili posle 30 min rada (uzima se u obzir kraći postupak).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-53/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-53"
+  },
+  {
+   "broj": "54",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odstupanje odnosa monitorskih jedinica za dozu i apsorbovane doze ne sme biti veće od 2 % za radno vreme akceleratora od 8 h u ciklusima od po 4 Gy na 10 mm i pri tipičnoj jačini apsorbovane doze (2 do 4 Gy/min).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-54/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-54"
+  },
+  {
+   "broj": "55",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odstupanje pri postavljanju nula za rotacione skale ne sme biti veće od ±0,5, a odstupanje pri postavljanju nule za nagib glave za zračenje izocentrične opreme ne sme biti veće od ±0,1o.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-55/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-55"
+  },
+  {
+   "broj": "56",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odstupanje pokazivanja skale za rotaciju mehaničkog držača ne sme biti veće od 1o.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-56/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-56"
+  },
+  {
+   "broj": "57",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Završetak ozračivanja mora izazvati zaustavljanje kretanja svih pokretnih delova akceleratora i njegove opreme. Rotaciona kretanja moraju se zaustaviti u okviru 2o, a linearna kretanja u okviru 10 mm.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-57/st-1"
+    },
+    {
+     "tekst": "Ako se mehanički držač i sto pacijenta pokreću motorom, najmanje jedna od rotacionih brzina ne sme preći 1o/s, a najveća brzina ne sme preći 7o/s. Pri isključenju pogona rotacionog kretanja, kretanje se mora zaustaviti u okviru 0,5o ako je rotaciona brzina manja od 1o/s, odnosno u okviru 1o pri najvećoj rotacionoj brzini.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-57/st-2"
+    },
+    {
+     "tekst": "Promena položaja glave za zračenje, pri kretanju najvećom brzinom od trenutka isključenja pogona kretanja do trenutka zaustavljanja ne sme biti veća od 10 mm.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-57/st-3"
+    },
+    {
+     "tekst": "Akcelerator mora imati sredstvo za oslobađanje pacijenta ako pri kvaru na pogonu za kretanje delova akceleratora pacijent bude blokiran.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-57/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-57"
+  },
+  {
+   "broj": "58",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Rotacioni pokreti moraju se zaustaviti u okviru 2o, a linearni pokreti u okviru 10 mm ako nastane opasnost za pacijenta kao posledica promene pneumatskog ili hidrauličnog pritiska koji se koristi za pokretanje akceleratora i njegove opreme.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-58/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-58"
+  },
+  {
+   "broj": "59",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Osa snopa X-zraka mora prolaziti u granicama ±2 mm od izocentra.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-59/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-59"
+  },
+  {
+   "broj": "60",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sve naprave za postavljanje i prikazivanje položaja ose snopa X-zraka ne smeju imati grešku veću od ±2 mm.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-60/st-1"
+    },
+    {
+     "tekst": "Sve naprave za postavljanje i prikazivanje položaja ose snopa elektrona ne smeju imati grešku veću od ±4 mm.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-60/st-2"
+    },
+    {
+     "tekst": "Uslovi iz st. 1 i 2 ovog člana moraju biti ispunjeni za sve uglove mehaničkog držača i naprave za ograničenje polja, u opsegu ±25 cm od nazivne udaljenosti ozračivanja za terapiju ili u radnom području, s tim da se uzima manja vrednost.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-60/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-60"
+  },
+  {
+   "broj": "61",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odvodna struja uzemljenja akceleratora mora biti u normalnom radu manja od 10 mA.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-61/st-1"
+    },
+    {
+     "tekst": "Odvodna struja s neuzemljenih poklopaca akceleratora ne sme preći 0,5 mA.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-61/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-61"
+  },
+  {
+   "broj": "62",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prekidači akceleratora povezani savitljivim vodovima, kao i vodovi za držanje u ruci ili za upravljanje nogom ne smeju biti pod naponom većim od 25 V efektivne vrednosti ili 60 V jednosmerne vrednosti.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-62/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-62"
+  },
+  {
+   "broj": "63",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Isključenje akceleratora iz električne mreže mora biti osigurano ili ugrađenim prekidačima ili prekidači moraju biti sastavni deo električne instalacije.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-63/st-1"
+    },
+    {
+     "tekst": "Uslov iz stava 1 ovog člana ne odnosi se na stalno uključena električna kola (za vakuum-pumpe, sigurnosne sklopove i sl.).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-63/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-63"
+  },
+  {
+   "broj": "64",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kod akceleratora sa trofaznim napajanjem mora se obezbediti isključenje svih faza napona napajanja ako se jedna faza prekine zbog delovanja osigurača ili prekidača.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-64/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-64"
+  },
+  {
+   "broj": "65",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svaki priključak zaštitnog uzemljenja akceleratora mora biti vezan za sistem vodova za zaštitno uzemljenje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-65/st-1"
+    },
+    {
+     "tekst": "Vodovi u sistemu za zaštitno uzemljenje moraju izdržati najveću struju greške.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-65/st-2"
+    },
+    {
+     "tekst": "Otpornost između priključaka i provodnika zaštitnog uzemljenja ne sme preći 0,1 Ω.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-65/st-3"
+    },
+    {
+     "tekst": "Vodovi u sistemu zaštitnog uzemljenja ne smeju imati osigurače niti prenositi funkcionalne struje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-65/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-65"
+  },
+  {
+   "broj": "66",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Termički osigurači i osigurani od preopterećenja koji se sami vraćaju u početno stanje moraju se, posle ugradnje zbog provere, uključiti 200 puta.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-66/st-1"
+    },
+    {
+     "tekst": "Termički osigurači i osigurači od preopterećenja koji se ne vraćaju sami u početno stanje moraju se, posle ugradnje, zbog provere, uključiti i isključiti 10 puta.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-66/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-66"
+  },
+  {
+   "broj": "67",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. IZRADA, EKSPLOATACIJA I ODRŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upravljanje motorizovanim pokretima akceleratora i njegove opreme obavlja se sa dve komande, osim ako je u pitanju pokretna terapija.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-67/st-1"
+    },
+    {
+     "tekst": "Komande iz stava 1 ovog člana moraju imati nezavisna električna kola, a kola jedne komande mogu biti zajednička za sva kretanja akceleratora i opreme.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-67/st-2"
+    },
+    {
+     "tekst": "Smeštaj komandi iz stava 1 ovog člana mora biti takav da se ozleda pacijenta, ako se desi, može videti sa upravljačkog mesta.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-67/st-3"
+    },
+    {
+     "tekst": "Pokretni delovi akceleratora, a naročito glava za zračenje, moraju u normalnoj upotrebi imati napravu za smanjenje rizika sudara sa pacijentom.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-67/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-67"
+  },
+  {
+   "broj": "68",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. OZNAČAVANJE I OBELEŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na akceleratoru moraju biti jasno i neizbrisivo označeni sledeći podaci:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-68/st-1/t-1",
+       "tekst": "1) firma, odnosno naziv i sedište proizvođača;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-68/st-1/t-2",
+       "tekst": "2) tip i serijski broj akceleratora;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-68/st-1/t-3",
+       "tekst": "3) nazivni napon i nazivna frekvencija mrežnog napona napajanja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-68/st-1/t-4",
+       "tekst": "4) funkcija komandi i indikatora;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-68/st-1/t-5",
+       "tekst": "5) funkcija priključnica i dozvoljena snaga opterećenja na njima;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-68/st-1/t-6",
+       "tekst": "6) nazivna struja osigurača;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-68/st-1/t-7",
+       "tekst": "7) način i stepen zaštite od električnog udara."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-68/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-68"
+  },
+  {
+   "broj": "69",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. OZNAČAVANJE I OBELEŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Akcelerator se klasifikuje i označava:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-69/st-1/t-1",
+       "tekst": "1) prema nameni - kao elektromedicinski uređaj ili oprema za terapiju;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-69/st-1/t-2",
+       "tekst": "2) prema načinu i stepenu zaštite od električnog udara - kao elektromedicinski uređaj ili oprema klase I, tipa B;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-69/st-1/t-3",
+       "tekst": "3) prema stepenu zaštite od vlage - kao elektromedicinski uređaj ili oprema nezaštićena od vlage;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-69/st-1/t-4",
+       "tekst": "4) prema stepenu zaštite od zapaljivih anestetika i sredstva za čišćenje - kao elektromedicinski uređaj ili oprema nezaštićena od zapaljivih anestetika i sredstva za čišćenje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-69/st-1/t-5",
+       "tekst": "5) prema načinu rada - kao elektromedicinski uređaj ili oprema namenjena za rad sa prekidima;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-69/st-1/t-6",
+       "tekst": "6) prema načinu napajanja - kao elektromedicinski uređaj ili oprema za napajanje iz gradske mreže;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-69/st-1/t-7",
+       "tekst": "7) prema načinu sterilizacije ili dezinfekcije - kao elektromedicinski uređaj koji se sme sterilizovati i dezinfikovati."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-69/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-69"
+  },
+  {
+   "broj": "70",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. OZNAČAVANJE I OBELEŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Boja signalnih svetla akceleratora, prema nameni, mora biti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-70/st-1/t-1",
+       "tekst": "1) crvena - upozorenje za trenutni prekid rada zbog nepredviđenih radnih uslova;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-70/st-1/t-2",
+       "tekst": "2) žuta - akcelerator emituje zračenje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-70/st-1/t-3",
+       "tekst": "3) zelena - akcelerator u stanju \"spreman\";"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-70/st-1/t-4",
+       "tekst": "4) bela - akcelerator u pripremnom stanju."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-70/st-1"
+    },
+    {
+     "tekst": "Akcelerator mora imati signalna svetla iz stava 1 ovog člana na komandnoj tabli i na drugim zahtevanim mestima (u prostorijama gde se akcelerator i njegova oprema nalaze).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-70/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-70"
+  },
+  {
+   "broj": "71",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. OZNAČAVANJE I OBELEŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Akcelerator mora na komandnoj tabli imati pokazivanje stanja svih sigurnosnih sklopova kojima se, u nenormalnim uslovima, isključuje akcelerator ili menja njegov režim rada.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-71/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-71"
+  },
+  {
+   "broj": "72",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. OZNAČAVANJE I OBELEŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Akcelerator mora na komandnoj tabli imati indikaciju korišćenog filtra za izjednačavanje polja ili filtra za rasejanje snopa.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-72/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-72"
+  },
+  {
+   "broj": "73",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. OZNAČAVANJE I OBELEŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Filtri koji se ručno mogu odstraniti iz akceleratora moraju biti jasno označeni.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-73/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-73"
+  },
+  {
+   "broj": "74",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. OZNAČAVANJE I OBELEŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vrsta zračenja mora biti prikazana na komandnoj tabli akceleratora pre i za vreme ozračivanja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-74/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-74"
+  },
+  {
+   "broj": "75",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. OZNAČAVANJE I OBELEŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U blizini akceleratora moraju se postaviti znaci upozorenja da je zabranjena upotreba zapaljivih anestetika i zapaljivih gasova.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-75/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-75"
+  },
+  {
+   "broj": "76",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. OZNAČAVANJE I OBELEŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na vratima prostorije u kojoj se nalazi akcelerator mora se postaviti osnovni znak za jonizujuće zračenje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-76/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-76"
+  },
+  {
+   "broj": "77",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. OZNAČAVANJE I OBELEŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Rotaciona i linearna kretanja delova akceleratora i njegove opreme označavaju se sledećim brojevima:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-77/st-1"
+    },
+    {
+     "tekst": "1 - osa rotacije mehaničkog držača;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-77/st-2"
+    },
+    {
+     "tekst": "2 - osa rotacije glave za zračenje;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-77/st-3"
+    },
+    {
+     "tekst": "3 - osa nagiba glave za zračenje;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-77/st-4"
+    },
+    {
+     "tekst": "4 - osa rotacije sistema blendi;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-77/st-5"
+    },
+    {
+     "tekst": "5 - osa izocentrične rotacije stola;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-77/st-6"
+    },
+    {
+     "tekst": "6 - osa rotacije gornje površine stola;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-77/st-7"
+    },
+    {
+     "tekst": "7 - osa uzdužnog nagiba stola;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-77/st-8"
+    },
+    {
+     "tekst": "8 - osa poprečnog nagiba stola;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-77/st-9"
+    },
+    {
+     "tekst": "9 - smer vertikalnog pomeranja stola;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-77/st-10"
+    },
+    {
+     "tekst": "10 - smer bočnog pomeranja stola;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-77/st-11"
+    },
+    {
+     "tekst": "11 - smer uzdužnog pomeranja stola;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-77/st-12"
+    },
+    {
+     "tekst": "12 - smer pomeranja ose rotacije 1 prema izvoru;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-77/st-13"
+    },
+    {
+     "tekst": "13 - smer vertikalnog pomeranja izvora.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-77/st-14"
+    },
+    {
+     "tekst": "Veličina polja zračenja akceleratora mora se označiti brojevima:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-77/st-15"
+    },
+    {
+     "tekst": "14 - mera X polja zračenja;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-77/st-16"
+    },
+    {
+     "tekst": "15 - mera Y polja zračenja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-77/st-17"
+    },
+    {
+     "tekst": "Ose 1 do 8, smerovi 9, 12 i 13 i mere 14 i 15 moraju imati skale na akceleratoru ili njegovoj opremi.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-77/st-18"
+    },
+    {
+     "tekst": "Ose i smerovi kretanja delova akceleratora i njegove opreme prikazani su na slikama 6, 7 i 8.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-77/st-19"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-77"
+  },
+  {
+   "broj": "78",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. OZNAČAVANJE I OBELEŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Skale za rotaciona kretanja mehaničkog držača glave za zračenje moraju biti graduisane u stepenima, korišćenjem pozitivnih brojeva.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-78/st-1"
+    },
+    {
+     "tekst": "Skale iz stava 1 ovog člana za rotaciono kretanje 1, 2, 5 i 6 moraju pokazivati nulu kad su sve ose rotacije, osim osa 3 i 7, u istoj ravni (koplanarne), osa snopa zračenja upravljena vertikalno nadole, uzdužna osa stola paralelna osama rotacije 1 i 2 i izocentrični držač udaljen od mehaničkog držača.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-78/st-2"
+    },
+    {
+     "tekst": "Skala za rotaciono kretanje 3 mora pokazivati nulu kad je osa snopa zračenja upravljena vertikalno nadole a skale 1 i 2 su na nuli.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-78/st-3"
+    },
+    {
+     "tekst": "Skala za rotaciono kretanje 4 mora pokazivati nulu kad su ivice sistema blendi paralelne i upravne na osu rotacije mehaničkog držača i kad je tanji kraj klinastog filtra usmeren prema mehaničkom držaču u jednom od smerova za ubacivanje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-78/st-4"
+    },
+    {
+     "tekst": "Skale za rotaciono kretanje 7 i 8 moraju pokazivati nulu kad je gornja površina stola horizontalna.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-78/st-5"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-78"
+  },
+  {
+   "broj": "79",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. OZNAČAVANJE I OBELEŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Skale za rotaciono kretanje 1, 4 i 5, osim za mehaničke držače koji su montirani na tavanicu, moraju povećavati očitavanje pri rotaciji u smeru kazaljke na satu ako se gleda iz tačke na osi snopa između sistema dijafragmi i površine stola.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-79/st-1"
+    },
+    {
+     "tekst": "Skale za rotaciona kretanja 2 i 6 moraju imati skale suprotno označene od skala rotacionih osa 1 i 5 respektivno, tako da položaj skala za rotaciona kretanja 1 i 2 postavlja vertikalni snop, dok položaj skala 5 i 6 pokazuje da je površina stola paralelna osama 1 i 2.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-79/st-2"
+    },
+    {
+     "tekst": "Ako je glava za zračenje pod uzdužnim nagibom, očitavanje skala mora se povećati pri rotaciji pri kojoj se snop zračenja udaljava od mehaničkog držača.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-79/st-3"
+    },
+    {
+     "tekst": "Ako ose 5 i 6 postanu koincidentne, smatraju se jednom osom, i to osom 5.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-79/st-4"
+    },
+    {
+     "tekst": "Ako su skale na akceleratoru postavljane prema članu 78, onda skale za rotaciono kretanje 7 i 8 moraju biti označene suprotno od označavanja skale 3 i 2 respektivno.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-79/st-5"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-79"
+  },
+  {
+   "broj": "80",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. OZNAČAVANJE I OBELEŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Skale za linearna kretanja delova akceleratora i njegove opreme moraju biti graduisane. Za označavanje skala moraju se koristiti pozitivni brojevi.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-80/st-1"
+    },
+    {
+     "tekst": "Linearno kretanje stola mora pokazivati nulu kad je njegova površina na normalnoj visini od izocentra, središna linija kolinearna sa rotacionom osom mehaničkog držača, a sto je na najvećem uzdužnom rastojanju od mehaničkog nosača pri skalama za rotaciono kretanja 5 i 6 na nuli.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-80/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-80"
+  },
+  {
+   "broj": "81",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. OZNAČAVANJE I OBELEŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Porast očitanih vrednosti skala za linearna kretanja iz člana 80 mora odgovarati smanjenju visine stola (smer 9), bočnom kretanju (smer 10) stola udesno kad se gleda prema mehaničkom držaču (rotacione skale 5 i 6 na nuli) i kretanju (smer 11) stola prema mehaničkom držaču (rotacione skale 5 i 6 na nuli).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-81/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-81"
+  },
+  {
+   "broj": "82",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. OZNAČAVANJE I OBELEŽAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za izocentričnu opremu, rastojanje osa - izvor mora pokazivati nulu za izocentar.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-82/st-1"
+    },
+    {
+     "tekst": "Za neizocentričnu opremu, skala za linearno kretanje mora pokazivati nazivnu udaljenog ozračivanja za terapiju. Nulta visina izvora (smer 13) mora biti u nivou poda.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-82/st-2"
+    },
+    {
+     "tekst": "Dopunske skale mogu se predvideti za pokazivanje rastojanja od izvora zračenja na osi snopa zračenja, kao što su rastojanje izvor - osa ili izvor - koža pacijenta.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-82/st-3"
+    },
+    {
+     "tekst": "Ako je skala za rotaciono kretanje 4 na nuli, dimenzija X (14) paralelna je osama 1 ili 2, a dimenzija Y (15) upravna je na iste ose.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-82/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-82"
+  },
+  {
+   "broj": "83",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. BLIŽI SADRŽAJ TEHNIČKOG UPUTSTVA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pored podataka utvrđenih u propisu o bližem sadržaju tehničkog uputstva za elektromedicinske uređaje i opremu, tehničko uputstvo za akceleratore mora sadržati i sledeće podatke:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-83/st-1/t-1",
+       "tekst": "1) o najvećoj geometrijskoj meri polja zračenja na nazivnoj udaljenosti ozračivanja za X zrake i elektronsko zračenje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-83/st-1/t-2",
+       "tekst": "2) o metama za X zrake ili virtuelnom izvoru X zraka;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-83/st-1/t-3",
+       "tekst": "3) o elektronskom prozoru ili virtuelnom izvoru elektrona;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-83/st-1/t-4",
+       "tekst": "4) o smeru snopa zračenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-83/st-1/t-5",
+       "tekst": "5) o sigurnosnim sklopovima i periodičnosti provere tih sklopova;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-83/st-1/t-6",
+       "tekst": "6) o vrednosti jačine apsorbovane doze pri kojoj akcelerator automatski prekida rad;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-83/st-1/t-7",
+       "tekst": "7) o konstrukciji naprave za prekid rada akceleratora u slučaju prekoračenja sigurnosne granice jačine apsorbovane doze;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-83/st-1/t-8",
+       "tekst": "8) o najvećem procentu apsorbovane doze na nazivnoj udaljenosti ozračivanja za terapiju zbog parazitnog neutronskog zračenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-83/st-1/t-9",
+       "tekst": "9) na kojim delovima opreme može apsorbovana doza zbog izgubljenog zračenja, na udaljenosti 5 akceleratora, biti veća od 0,5% najveće apsorbovane doze na centralnoj osi snopa na nazivnoj udaljenosti ozračivanja za terapiju, kao i o konkretnim jačinama apsorbovanih doza koje treba očekivati;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-83/st-1/t-10",
+       "tekst": "10) gde i pod kojim uslovima apsorbovana doza zbog neutrona izvan korisnog snopa prelazi nivo od 0,2% od najveće apsorbovane doze u korisnom snopu, mereno na preseku ose snopa zračenja i ravni u kojoj se meri;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-83/st-1/t-11",
+       "tekst": "11) o najvećem protoku toplote kroz prisilno vazdušno hlađenje, kao i o količini vazdušnog protoka i porastu temperature vazduha;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-83/st-1/t-12",
+       "tekst": "12) o najvećem protoku toplote u okolni vazduh, posebno za svaki deo opreme koji disipira više od 100 W;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-83/st-1/t-13",
+       "tekst": "13) o najvećem protoku toplote koji se prenosi na sredstvo za hlađenje drugačije od vazduha, njegovoj najvišoj dozvoljenoj ulaznoj temperaturi, najmanjem protoku i pritisku;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-83/st-1/t-14",
+       "tekst": "14) o materijalima na čija dielektrična, izolaciona ili mehanička svojstva može uticati zračenje i o periodičnoj zameni tih materijala;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-83/st-1/t-15",
+       "tekst": "15) o izodoznim krivama u ravni koja sadrži osu snopa zračenja, kao i vremenu zagrevanja posle koga su te krive zadovoljene, i o podacima o održavanju akceleratora u pogledu dobijanja izodoznih polja datog kvaliteta;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-83/st-1/t-16",
+       "tekst": "16) o relativnoj površinskoj apsorbovanoj dozi, dubini najveće doze i prodornosti za svaku nazivnu energiju, i to za polje zračenja 10 cm · 10 cm i za najveće polje zračenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-83/st-1/t-17",
+       "tekst": "17) o krivoj koja pokazuje odnos najveće apsorbovane doze u polju zračenja prema apsorbovanoj dozi na osi snopa zračenja, i to kao funkciju veličine polja zračenja za uglove i mehaničkog držača i naprave za ograničenje polja od 0o;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-83/st-1/t-18",
+       "tekst": "18) o normalnim i referentnim udaljenostima u polju zračenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-83/st-1/t-19",
+       "tekst": "19) o faktorima i uglovima klina na najvećim merama polja za koje su klinovi konstruisani i svim nazivnim energijama;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-83/st-1/t-20",
+       "tekst": "20) o izodoznim krivama za klinaste filtere;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-83/st-1/t-21",
+       "tekst": "21) o zavisnosti kalibracije monitorskog sistema za dozu, o dužini i širini pravougaonog polja ako je razlika minimuma i maksimuma odnosa srednjeg broja monitorskih jedinica za dozu prema apsorbovanoj dozi veća od 1%."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-83/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-83"
+  },
+  {
+   "broj": "84",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. BLIŽI SADRŽAJ TEHNIČKOG UPUTSTVA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu po isteku dva meseca od dana objavljivanja u \"Službenom listu SFRJ\".",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-84/st-1"
+    },
+    {
+     "tekst": "Br. 07-3762/1",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-84/st-2/t-1",
+       "tekst": "18. septembra 1986. godine"
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-84/st-2"
+    },
+    {
+     "tekst": "Beograd",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-84/st-3"
+    },
+    {
+     "tekst": "Direktor",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-84/st-4"
+    },
+    {
+     "tekst": "Saveznog zavoda za",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-84/st-5"
+    },
+    {
+     "tekst": "standardizaciju,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-84/st-6"
+    },
+    {
+     "tekst": "Vukašin Dragojević, s.r.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-84/st-7"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-normativima-za-elektronske-akceleratore/cl-84"
+  }
+ ],
+ "napomene_redakcije": []
+}

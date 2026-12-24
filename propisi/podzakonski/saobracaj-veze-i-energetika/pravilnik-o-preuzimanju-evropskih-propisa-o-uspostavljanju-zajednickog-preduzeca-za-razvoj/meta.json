@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-preuzimanju-evropskih-propisa-o-uspostavljanju-zajednickog-preduzeca-za-razvoj",
+  "naziv": "Pravilnik o preuzimanju evropskih propisa o uspostavljanju Zajedničkog preduzeća za razvoj nove generacije evropskog sistema za upravljanje vazdušnim saobraćajem (SESAR)",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "237",
+        "265"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "23/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-03-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "23/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/502d3dc4-4806-44fd-9591-52ded20f113d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/502d3dc4-4806-44fd-9591-52ded20f113d?lawActId=413661",
+    "pis_guid": "502d3dc4-4806-44fd-9591-52ded20f113d",
+    "pis_id": 413661,
+    "verzija_guid": "E93916D1-A7C5-45FD-A25D-FA31BAB63A7D",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2012/23/8",
+    "glasnici_u_pis": [
+      "23/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3c24f5c1dab8d368fbc7a7059e8113c58167aa17aa298c9c84440fec084891c2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

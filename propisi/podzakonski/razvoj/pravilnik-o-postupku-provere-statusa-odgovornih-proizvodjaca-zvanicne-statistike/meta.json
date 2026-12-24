@@ -1,0 +1,72 @@
+{
+  "id": "pravilnik-o-postupku-provere-statusa-odgovornih-proizvodjaca-zvanicne-statistike",
+  "naziv": "Pravilnik o postupku provere statusa odgovornih proizvođača zvanične statistike",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zvanicnoj-statistici",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "2. Statistika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "114/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-11-19"
+    },
+    {
+      "broj": "121/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "121/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a974f730-d116-4e4b-acc6-04b44b9eaf03",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a974f730-d116-4e4b-acc6-04b44b9eaf03?lawActId=440873",
+    "pis_guid": "a974f730-d116-4e4b-acc6-04b44b9eaf03",
+    "pis_id": 440873,
+    "verzija_guid": "145887d7-e76f-47b0-b131-0e06ce5ae481",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2026/114/1",
+    "glasnici_u_pis": [
+      "114/2026",
+      "121/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0364cce64e4b1f5b7b033db49c22ce2d49d49b0040416e949388501be8759c0d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

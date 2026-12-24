@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-metodama-uzimanja-uzoraka-i-metodama-fizickih-hemijskih-i-mikrobioloskih-anali",
+  "naziv": "Pravilnik o metodama uzimanja uzoraka i metodama fizičkih, hemijskih i mikrobioloških analiza stočne hrane",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-standardizaciji",
+      "clanovi": [
+        "32"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/1987",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1987-03-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/1987",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a1b2fa8e-7b56-4e0d-a786-097eb2e05205",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a1b2fa8e-7b56-4e0d-a786-097eb2e05205?lawActId=421423",
+    "pis_guid": "a1b2fa8e-7b56-4e0d-a786-097eb2e05205",
+    "pis_id": 421423,
+    "verzija_guid": "9AD47783-0C10-48B5-AD96-36D09086B1F3",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1987/15/1",
+    "glasnici_u_pis": [
+      "15/1987"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6fc2b862ca9236e269a97e9c9c07214e575e2f25ca63d0654257b3c142a14be7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

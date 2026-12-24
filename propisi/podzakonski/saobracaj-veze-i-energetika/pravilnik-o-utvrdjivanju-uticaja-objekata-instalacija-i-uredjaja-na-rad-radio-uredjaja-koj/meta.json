@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-utvrdjivanju-uticaja-objekata-instalacija-i-uredjaja-na-rad-radio-uredjaja-koj",
+  "naziv": "Pravilnik o utvrđivanju uticaja objekata, instalacija i uređaja na rad radio-uređaja koji se koriste u vazdušnoj plovidbi",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "119",
+        "239"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-03-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "41/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9df4824b-da91-4237-ae78-a09b00d44ec3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9df4824b-da91-4237-ae78-a09b00d44ec3?lawActId=433811",
+    "pis_guid": "9df4824b-da91-4237-ae78-a09b00d44ec3",
+    "pis_id": 433811,
+    "verzija_guid": "264817C4-5866-44C7-9591-68E2A90D4F37",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2022/41/1",
+    "glasnici_u_pis": [
+      "41/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a42dd867c81dbe66216eb985a40802b469c96f320819b9cfb1caa285182c71e1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

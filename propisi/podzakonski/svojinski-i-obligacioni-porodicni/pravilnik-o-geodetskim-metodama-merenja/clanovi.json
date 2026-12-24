@@ -1,0 +1,1147 @@
+{
+ "akt": "pravilnik-o-geodetskim-metodama-merenja",
+ "verzija": "7/2020",
+ "uvod": [
+  "Na osnovu člana 181. stav 2. tač. 6), 8) i 10) Zakona o državnom premeru i katastru (,,Službeni glasnik RS”, br. 72/09, 18/10, 65/13, 15/15 – US, 96/15, 47/17 – autentično tumačenje, 113/17 – dr. zakon, 27/18 – dr. zakon i 41/18 – dr. zakon),",
+  "Direktor Republičkog geodetskog zavoda donosi",
+  "PRAVILNIK",
+  "o geodetskim metodama merenja",
+  "\"Službeni glasnik RS\", broj 7 od 29. januara 2020."
+ ],
+ "sluzbeni_glasnik": [
+  "7/2020"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se geodetske metode merenja u stručnim poslovima državnog premera, odnosno katastarskog, komasacionog i topografskog premera, premera vodova i premera državne granice, kao i poslovima održavanja katastra nepokretnosti, vodova i državne granice.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-1/st-1"
+    },
+    {
+     "tekst": "Aerofotogrametrijska metoda, metoda laserskog skeniranja – LiDAR i metoda daljinske detekcije za potrebe realizacije topografskog premera propisane su podzakonskim aktom kojim se uređuje oblast topografskog premera.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-1/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi i skraćenice upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-2/st-1/t-1",
+       "tekst": "1) GNSS – globalni navigacioni satelitski sistem;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-2/st-1/t-2",
+       "tekst": "2) GPS – Global Positioning System – globalni pozicioni sistem;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-2/st-1/t-3",
+       "tekst": "3) INS – Inertial Navigation System – inercijalni navigacioni sistem koji koristi računar, senzore pomeraja (akcelerometre) i senzore prostorne rotacije (žiroskope) za kontinualno računanje pozicije, orijentacije i brzine (pravac i brzinu kretanja) letelice bez korišćenja eksternih referenci;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-2/st-1/t-4",
+       "tekst": "4) LiDAR – Light Detection and Ranging – metod koji se zasniva na korišćenju laserske svetlosti za određivanje rastojanja od senzora do objekata u prostoru;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-2/st-1/t-5",
+       "tekst": "5) IMU – Inertial Measurement Unit – elektronski uređaj koji detektuje promene u prostornoj rotaciji."
+      }
+     ],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Geodetske metode merenja koje se primenjuju u stručnim poslovima iz člana 1. ovog pravilnika su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-3/st-1/t-1",
+       "tekst": "1) polarna metoda;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-3/st-1/t-2",
+       "tekst": "2) aerofotogrametrijska metoda;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-3/st-1/t-3",
+       "tekst": "3) metoda globalnog navigacionog satelitskog sistema (GNSS);"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-3/st-1/t-4",
+       "tekst": "4) metoda laserskog skeniranja;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-3/st-1/t-5",
+       "tekst": "5) metoda daljinske detekcije."
+      }
+     ],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako se metoda geodetskog merenja koristi za potrebe realizacije državnog premera za koji se izrađuje glavni projekat, tehnička dokumentacija se izrađuje u skladu sa podzakonskim aktom kojim se uređuje izrada tehničke dokumentacije za izvođenje geodetskih radova.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-4/st-1"
+    },
+    {
+     "tekst": "Nakon realizacije premera izrađuje se tehnički izveštaj o izvršenim radovima iz glavnog projekta.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-4/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izbor geodetske metode merenja, kod izvođenja geodetskih radova za koje je zakonom propisana izrada tehničke dokumentacije, deo je projektnog rešenja geodetskih radova, odnosno glavnog projekta.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-5/st-1"
+    },
+    {
+     "tekst": "Izbor geodetske metode za potrebe realizacije poslova na održavanju katastra nepokretnosti i vodova zavisi od propisane tačnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-5/st-2"
+    },
+    {
+     "tekst": "Izbor geodetske metode za potrebe realizacije poslova na premeru državne granice vrši se u skladu sa podzakonskim aktom kojim se uređuje oblast premera državne granice.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-5/st-3"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako je državni premer realizovan na osnovu glavnog projekta, izbor geodetske metode merenja u postupku održavanja premera vrši se u skladu sa tačnošću definisanom projektnim rešenjem geodetskih radova.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-6/st-1"
+    },
+    {
+     "tekst": "Ako katastarski premer nije realizovan na osnovu glavnog projekta ili tehnička dokumentacija ne postoji, izbor geodetske metode merenja u postupku održavanja premera vrši se shodno kategoriji premera određenoj u skladu sa podzakonskim aktom kojim se uređuje oblast održavanja katastarskog premera.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-6/st-2"
+    },
+    {
+     "tekst": "Ako premer vodova nije realizovan na osnovu glavnog projekta ili tehnička dokumentacija ne postoji, izbor geodetske metode merenja u postupku održavanja premera vrši se u skladu sa tačnošću propisanom podzakonskim aktom kojim se uređuje oblast premera vodova.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-6/st-3"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POLARNA METODA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Polarnom metodom geodetskog merenja određuju se koordinate tačaka detalja na osnovu opažanih pravaca, merenih dužina i koordinata tačaka geodetske osnove.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POLARNA METODA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Instrument kojim se realizuje geodetsko merenje polarnom metodom mora imati potvrdu o ispravnosti merila izdatu od strane ovlašćene metrološke laboratorije.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-8/st-1"
+    },
+    {
+     "tekst": "Potvrda iz stava 1. ovog člana ne može biti starija od dve godine.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-8/st-2"
+    },
+    {
+     "tekst": "Pre početka merenja instrument se mora ispitati i rektifikovati tako da ispunjava potrebne uslove za realizaciju merenja, a rezultati ispitivanja se kao prilog dostavljaju uz zapisnik geodetskog merenja polarnom metodom.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-8/st-3"
+    },
+    {
+     "tekst": "Potvrda iz stava 1. ovog člana sastavni je deo elaborata geodetskih radova, odnosno tehničkog izveštaja o realizovanim radovima iz glavnog projekta.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-8/st-4"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POLARNA METODA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Orijentacioni pravci se uzimaju na najmanje dve tačke geodetske osnove za geodetska merenja.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-9/st-1"
+    },
+    {
+     "tekst": "Prvi pravac uzima se na udaljeniju tačku kao početna vizura.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-9/st-2"
+    },
+    {
+     "tekst": "Vertikalni ugao na početnu tačku uzima se u oba položaja durbina.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-9/st-3"
+    },
+    {
+     "tekst": "Poslednji pravac, odnosno završna vizura, uzima se na tačku početne vizure, radi kontrole.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-9/st-4"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POLARNA METODA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pravci prema tačkama detalja opažaju se u jednom položaju durbina kada se signal na tački detalja dovede u vertikalni položaj.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-10/st-1"
+    },
+    {
+     "tekst": "Visina signala meri se do na centimetar.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-10/st-2"
+    },
+    {
+     "tekst": "Vertikalni uglovi ili zenitna odstojanja mere se u jednom položaju durbina.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-10/st-3"
+    },
+    {
+     "tekst": "Na svakoj stanici meri se visina instumenta (od gornje površi belege do horizontalne obrtne osovine durbina) do na centimetar.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-10/st-4"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POLARNA METODA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci geodetskog merenja polarnom metodom upisuju se u zapisnik.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-11/st-1"
+    },
+    {
+     "tekst": "Zapisnik geodetskog merenja polarnom metodom obavezno sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-11/st-2/t-1",
+       "tekst": "1) datum realizacije merenja;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-11/st-2/t-2",
+       "tekst": "2) broj skice detalja;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-11/st-2/t-3",
+       "tekst": "3) broj stanice;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-11/st-2/t-4",
+       "tekst": "4) visinu instrumenta;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-11/st-2/t-5",
+       "tekst": "5) visinu signala;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-11/st-2/t-6",
+       "tekst": "6) brojeve tačaka za orijentaciju;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-11/st-2/t-7",
+       "tekst": "7) brojeve tačaka detalja;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-11/st-2/t-8",
+       "tekst": "8) vrednosti opažanih pravaca;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-11/st-2/t-9",
+       "tekst": "9) vrednosti vertikalnih uglova, odnosno zenitnih odstojanja;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-11/st-2/t-10",
+       "tekst": "10) merene dužine;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-11/st-2/t-11",
+       "tekst": "11) koordinate stanica i tačaka za orijentaciju;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-11/st-2/t-12",
+       "tekst": "12) koordinate tačaka detalja;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-11/st-2/t-13",
+       "tekst": "13) podatke o instrumentu;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-11/st-2/t-14",
+       "tekst": "14) ime i prezime operatora."
+      }
+     ],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-11/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POLARNA METODA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Frontovi zgrada i parcela mere se u horizontalnoj ravni i koriste se za kontrolu realizovanih merenja polarnom metodom.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-12/st-1"
+    },
+    {
+     "tekst": "Merenje frontova u postupku državnog premera propisano je podzakonskim aktom kojim se uređuje katastarski premer.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-12/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POLARNA METODA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vrednosti merenih frontova, odmeranja, brojevi tačaka detalja i drugi podaci upisuju se na skici propisanoj podzakonskim aktom kojim se uređuje državni premer.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. AEROFOTOGRAMETRIJSKA METODA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Aerofotogrametrijskom metodom geodetskog merenja obezbeđuju se koordinate tačaka detalja i informacije o pojavama na fizičkoj površi zemlje, na osnovu snimaka nastalih mernom kamerom koja je postavljena na platformu sa sposobnošću stabilnog leta na propisanoj visini, kroz primenu osnovnih tehnoloških principa fotogrametrije.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-14/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. AEROFOTOGRAMETRIJSKA METODA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Aerofotogrametrijska metoda geodetskog merenja vrši se u skladu sa tehničkim normativima propisanim podzakonskim aktom kojim se uređuje oblast topografskog premera, a koji se odnose na:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-15/st-1/t-1",
+       "tekst": "1) izradu tehničke dokumentacije;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-15/st-1/t-2",
+       "tekst": "2) kameru;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-15/st-1/t-3",
+       "tekst": "3) GPS/INS sistem;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-15/st-1/t-4",
+       "tekst": "4) tehničke uslove snimanja;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-15/st-1/t-5",
+       "tekst": "5) period i atmosferske uslove snimanja;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-15/st-1/t-6",
+       "tekst": "6) plan leta;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-15/st-1/t-7",
+       "tekst": "7) plan određivanja orijentacionih i kontrolnih tačaka;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-15/st-1/t-8",
+       "tekst": "8) plan fotosignalizacije orijentacionih i kontrolnih tačaka;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-15/st-1/t-9",
+       "tekst": "9) pripremne radove;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-15/st-1/t-10",
+       "tekst": "10) realizaciju snimanja;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-15/st-1/t-11",
+       "tekst": "11) obradu prikupljenih podataka;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-15/st-1/t-12",
+       "tekst": "12) kontrolu realizovanog snimanja;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-15/st-1/t-13",
+       "tekst": "13) određivanje orijentacionih i kontrolnih tačaka;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-15/st-1/t-14",
+       "tekst": "14) plan aerotriangulacije;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-15/st-1/t-15",
+       "tekst": "15) vezne i orijentacione tačke;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-15/st-1/t-16",
+       "tekst": "16) aerotriangulaciju bloka;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-15/st-1/t-17",
+       "tekst": "17) kontrolu izvršene aerotriangulacije bloka."
+      }
+     ],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-15/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. AEROFOTOGRAMETRIJSKA METODA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U postupku primene aerofotogrametrijske metode za potrebe državnog premera, osim za potrebe topografskog premera, fotosignališu se tačke detalja.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-16/st-1"
+    },
+    {
+     "tekst": "Fotosignal mora biti postavljen (čvrsto zakucan ili zavezan) u približno horizontalan položaj, dobro vidljiv iz vazduha i mora se nalaziti u vertikali tačke detalja.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-16/st-2"
+    },
+    {
+     "tekst": "Fotosignali moraju biti oštrih ivica i kontrastne boje u odnosu na okolinu.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-16/st-3"
+    },
+    {
+     "tekst": "Fotosignali se izrađuju od lesonita, metala, plastike i drugog postojanog materijala bele boje bez sjaja, koji je otporan na atmosferske uticaje.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-16/st-4"
+    },
+    {
+     "tekst": "U obraslim i podvodnim terenima fotosignalisanje se može izvršiti tablama iznad terena na potrebnoj visini, s tim da se centar fotosignala nalazi u vertikali tačke detalja.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-16/st-5"
+    },
+    {
+     "tekst": "Tačke detalja koje se nalaze na asfaltnim i betonskim površinama fotosignališu se tako što se belom bojom bez sjaja, otpornom na atmosferske uticaje, oboji figura oblika i dimenzija signala.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-16/st-6"
+    },
+    {
+     "tekst": "Vidljivost fotosignala obezbeđuje se uklanjanjem okolnog rastinja.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-16/st-7"
+    },
+    {
+     "tekst": "Ako je neophodno, tačka detalja može se signalisati ekscentrično (Prilog 1.).",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-16/st-8"
+    },
+    {
+     "tekst": "Dimenzije signala orijentacionih, kontrolnih i tačaka detalja za potrebe realizacije državnog premera definišu se u skladu sa rezolucijom snimka tako da se signal može jasno identifikovati na snimku a centar signala odrediti sa odgovarajućom tačnošću (Prilog 2.).",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-16/st-9"
+    },
+    {
+     "tekst": "Prilozi 1. i 2. odštampani su uz ovaj pravilnik i čine njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-16/st-10"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. AEROFOTOGRAMETRIJSKA METODA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Primenom aerofotogrametrijske metode geodetskog merenja koordinate tačaka detalja određuju se njihovim merenjem u stereomodelu.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-17/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. AEROFOTOGRAMETRIJSKA METODA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sadržaj koji se ne može prikupiti na osnovu aerofotogrametrijske metode geodetskog merenja prikuplja se u postupku terenske dešifracije i verifikacije.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-18/st-1"
+    },
+    {
+     "tekst": "Fotoskice za potrebe terenske dešifracije i verifikacije izrađuju se u analognom ili digitalnom obliku.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-18/st-2"
+    },
+    {
+     "tekst": "Tačke detalja čije se koordinate ne mogu odrediti primenom aerofotogrametrijske metode geodetskog merenja određuju se drugom odgovarajućom metodom u zavisnosti od zadate klase tačnosti tačaka detalja.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-18/st-3"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. METODA GLOBALNOG NAVIGACIONOG SATELITSKOG SISTEMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Metoda globalnog navigacionog satelitskog sistema – GNSS u oblastima državnog premera propisana je podzakonskim aktom kojim se uređuje oblast primene globalnog navigacionog satelitskog sistema – GNSS u oblastima državnog premera.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-19/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. METODA LASERSKOG SKENIRANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Geodetskom metodom laserskog skeniranja određuju se koordinate tačaka detalja na osnovu oblaka tačaka i drugih podataka obezbeđenih u postupku realizacije laserskog skeniranja.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-20/st-1"
+    },
+    {
+     "tekst": "Prikupljanje podataka primenom geodetske metode laserskog skeniranja za potrebe realizacije državnog premera vrši se uređajem sa pokretne platforme, iz vazduha ili sa zemlje.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-20/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. METODA LASERSKOG SKENIRANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Lasersko skeniranje iz vazduha – LiDAR, vrši se u skladu sa tehničkim normativima propisanim podzakonskim aktom kojim se uređuje oblast topografskog premera.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-21/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. METODA LASERSKOG SKENIRANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Primenom metode laserskog skeniranja sa zemlje u poslovima državnog premera prikupljaju se podaci o objektima i vodovima.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-22/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. METODA LASERSKOG SKENIRANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Projektni zadatak za izradu glavnog projekta premera objekata i vodova primenom geodetske metode laserskog skeniranja sa zemlje, pored sadržaja propisanog podzakonskim aktom kojim se uređuje izrada tehničke dokumentacije za izvođenje geodetskih radova, sadrži i:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-23/st-1/t-1",
+       "tekst": "1) opis područja skeniranja;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-23/st-1/t-2",
+       "tekst": "2) namenu prikupljanja podataka;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-23/st-1/t-3",
+       "tekst": "3) apsolutnu tačnost tačaka detalja;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-23/st-1/t-4",
+       "tekst": "4) prostorni referentni sistem;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-23/st-1/t-5",
+       "tekst": "5) period realizacije radova."
+      }
+     ],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-23/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. METODA LASERSKOG SKENIRANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za potrebe izrade glavnog projekta premera objekata i vodova primenom geodetske metode laserskog skeniranja sa zemlje prethodni radovi obuhvataju obezbeđivanje katastarsko-topografskih podloga, prikupljanje podataka o tačkama GNSS mreže i karakteristikama područja skeniranja.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-24/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. METODA LASERSKOG SKENIRANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Glavni projekat premera objekata i vodova primenom geodetske metode laserskog skeniranja sa zemlje, pored sadržaja propisanog podzakonskim aktom kojim se uređuje izrada tehničke dokumentacije za izvođenje geodetskih radova, sadrži i:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-25/st-1/t-1",
+       "tekst": "1) vrstu uređaja kojim se vrši lasersko skeniranje sa navedenim osnovnim karakteristikama;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-25/st-1/t-2",
+       "tekst": "2) tip GPS/INS sistema;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-25/st-1/t-3",
+       "tekst": "3) tip platforme;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-25/st-1/t-4",
+       "tekst": "4) gustinu oblaka tačaka;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-25/st-1/t-5",
+       "tekst": "5) plan skeniranja;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-25/st-1/t-6",
+       "tekst": "6) plan određivanja orijentacionih i kontrolnih tačaka i orijentacionih i kontrolnih profila;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-25/st-1/t-7",
+       "tekst": "7) prethodnu ocenu tačnosti;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-25/st-1/t-8",
+       "tekst": "8) kontrole kvaliteta, način njihovog sprovođenja i dozvoljene vrednosti odstupanja za svaku vrstu kontrole po fazama realizacije radova;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-25/st-1/t-9",
+       "tekst": "9) primenjene tehničke normative;"
+      },
+      {
+       "id": "pravilnik-o-geodetskim-metodama-merenja/cl-25/st-1/t-10",
+       "tekst": "10) strukturu, sadržaj i format podataka koji su rezultat realizacije radova."
+      }
+     ],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-25/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. METODA LASERSKOG SKENIRANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uređaj kojim se vrši lasersko skeniranje sa zemlje mora da ima validan izveštaj o kalibraciji i dokaz kojim se potvrđuje validnost kalibracije.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-26/st-1"
+    },
+    {
+     "tekst": "Izveštaj i dokaz iz stava 1. ovog člana sastavni su deo tehničkog izveštaja o realizovanim radovima iz glavnog projekta.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-26/st-2"
+    },
+    {
+     "tekst": "Kod laserskog skeniranja dužih linijskih objekata, u cilju eliminacije kumulativne greške INS sistema, vrši se inicijalizacija IMU jedinice na svakih 20 km.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-26/st-3"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. METODA LASERSKOG SKENIRANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za potrebe apsolutne orijentacije i kontrolu apsolutne orijentacije oblaka tačaka, koriste se orijentacione i kontrolne tačke i orijentacioni i kontrolni profili koji se definišu planom određivanja.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-27/st-1"
+    },
+    {
+     "tekst": "Broj orijentacionih i kontrolnih tačaka i profila zavisi od karakteristika područja obuhvaćenog skeniranjem i zahtevane tačnosti tačaka detalja.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-27/st-2"
+    },
+    {
+     "tekst": "Broj orijentacionih i kontrolnih tačaka povećava se ukoliko se smanjuje mogućnost prijema GNSS signala.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-27/st-3"
+    },
+    {
+     "tekst": "Orijentacione i kontrolne tačke i profili moraju biti ravnomerno raspoređeni na području skeniranja.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-27/st-4"
+    },
+    {
+     "tekst": "Ako se linije skeniranja ukrštaju, na mestima ukrštanja određuju se orijentacione i kontrolne tačke i profili.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-27/st-5"
+    },
+    {
+     "tekst": "Plan određivanja orijentacionih i kontrolnih tačaka obuhvata definisanje broja i rasporeda orijentacionih i kontrolnih tačaka i profila u okviru područja skeniranja i načina određivanja njihovih koordinata, kao i izradu pregledne skice.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-27/st-6"
+    },
+    {
+     "tekst": "Pregledna skica izrađuje se na katastarsko-topografskim podlogama i sadrži jedinstvene oznake i raspored orijentacionih i kontrolnih tačaka i profila, granicu područja skeniranja i linije skeniranja.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-27/st-7"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. METODA LASERSKOG SKENIRANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U cilju određivanja orijentacionih i kontrolnih tačaka, u postupku pripremnih radova za potrebe laserskog skeniranja sa zemlje, neposredno pre izvođenja laserskog skeniranja, na području skeniranja postavljaju se markice ili se vrši odabir karakterističnog detalja.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-28/st-1"
+    },
+    {
+     "tekst": "Pozicija orijentacionih i kontrolnih tačaka bira se tako da bude u ravni terena, ili na objektu, na podlozi od čvrstog materijala (asfalt, beton i sl.).",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-28/st-2"
+    },
+    {
+     "tekst": "Oblik i veličina markice za potrebe signalizacije orijentacionih i kontrolnih tačaka definišu se u skladu sa gustinom oblaka tačaka i okolnim detaljem.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-28/st-3"
+    },
+    {
+     "tekst": "Koordinate orijentacionih i kontrolnih tačaka određuju se polarnom ili GNSS metodom u zavisnosti od zadate klase tačnosti tačaka detalja.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-28/st-4"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. METODA LASERSKOG SKENIRANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pozicija orijentacionih i kontrolnih profila bira se tako da bude u ravni terena na čvrstoj podlozi (asfalt, beton i sl.).",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-29/st-1"
+    },
+    {
+     "tekst": "Krajnje tačke orijentacionih i kontrolnih profila moraju biti udaljene najmanje 0,5 m od ivica površina čije karakteristike utiču na kvalitet prikupljanja podataka laserskim skeniranjem (travnate, vodene i slične površine).",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-29/st-2"
+    },
+    {
+     "tekst": "Koordinate orijentacionih i kontrolnih profila određuju se polarnom ili GNSS metodom u zavisnosti od zadate klase tačnosti tačaka detalja.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-29/st-3"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. METODA LASERSKOG SKENIRANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kada se lasersko skeniranje sa zemlje prekida, za nastavljanje skeniranja mora se obezbediti preklop sa prethodno skeniranim područjem pri čemu se na području preklopa mora nalaziti najmanje po jedna zajednička orijentaciona i kontrolna tačka i orijentacioni i kontrolni profil.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-30/st-1"
+    },
+    {
+     "tekst": "Kada se lasersko skeniranje sa zemlje realizuje u kombinaciji sa laserskim skeniranjem iz vazduha, mora se obezbediti međusobni preklop u okviru koga se nalaze ravnomerno raspoređene zajedničke orijentacione i kontrolne tačke i orijentacioni i kontrolni profili.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-30/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. METODA LASERSKOG SKENIRANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Plan laserskog skeniranja obuhvata definisanje linija skeniranja u državnom referentnom sistemu, pratećih parametara laserskog skeniranja i izradu pregledne skice.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-31/st-1"
+    },
+    {
+     "tekst": "Pregledna skica izrađuje se na katastarsko-topografskim podlogama i sadrži jedinstvene oznake i raspored linija skeniranja i granicu područja skeniranja.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-31/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. METODA LASERSKOG SKENIRANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za lasersko skeniranje sa zemlje koriste se najmanje dve permanentne GNSS stanice.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-32/st-1"
+    },
+    {
+     "tekst": "Ako se ne koristi mreža permanentnih stanica, za procesiranje trajektorije koriste se najmanje dva GNSS prijemnika (baze) postavljena na tačkama prostorne referentne mreže Republike Srbije – SREF.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-32/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. METODA LASERSKOG SKENIRANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na osnovu podataka GPS/INS sistema i podataka permanentnih stanica, odnosno baza, računa se trajektorija laserskog skeniranja.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-33/st-1"
+    },
+    {
+     "tekst": "Na osnovu izračunate trajektorije laserskog skeniranja i drugih podataka dobijenih u postupku laserskog skeniranja formira se oblak tačaka.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-33/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. METODA LASERSKOG SKENIRANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Gustina oblaka tačaka izražava se brojem tačaka po kvadratnom metru u nadiru.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-34/st-1"
+    },
+    {
+     "tekst": "Srednja gustina oblaka tačaka računa se na osnovu tačaka prvog povratnog signala iz centralnih delova područja zahvaćenih skeniranjem i mora da bude u skladu sa vrednostima definisanim projektnim rešenjem, odnosno glavnim projektom.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-34/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. METODA LASERSKOG SKENIRANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kontrola relativne tačnosti oblaka tačaka vrši se za svako područje skeniranja i u slučajevima ponovne montaže uređaja za lasersko skeniranje na platformu.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-35/st-1"
+    },
+    {
+     "tekst": "Kontrola iz stava 1. ovog člana vrši se upoređenjem koordinata oblaka tačaka nastalih višestrukim skeniranjem reprezentativnog objekta koji se nalazi na području skeniranja.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-35/st-2"
+    },
+    {
+     "tekst": "Kontrola apsolutne tačnosti oblaka tačaka vrši se upoređenjem koordinata kontrolnih tačaka sa koordinatama identičnih tačaka određenih na osnovu apsolutno orijentisanog oblaka tačaka.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-35/st-3"
+    },
+    {
+     "tekst": "Srednja kvadratna greška odstupanja horizontalnog i vertikalnog položaja relativno i apsolutno orijentisanog oblaka tačaka ne može biti veća od zadatih vrednosti definisanih projektnim rešenjem, odnosno glavnim projektom.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-35/st-4"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. METODA LASERSKOG SKENIRANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Koordinate tačaka detalja određuju se na osnovu odgovarajućih klasa apsolutno orijentisanog oblaka tačaka.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-36/st-1"
+    },
+    {
+     "tekst": "Tačke detalja čije se koordinate ne mogu odrediti primenom metode laserskog skeniranja određuju se polarnom ili GNSS metodom u zavisnosti od zadate klase tačnosti tačaka detalja.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-36/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-36"
+  },
+  {
+   "broj": "37",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. METODA DALJINSKE DETEKCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Metoda daljinske detekcije vrši se u skladu sa tehničkim normativima propisanim podzakonskim aktom kojim se uređuje oblast topografskog premera.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-37/st-1"
+    },
+    {
+     "tekst": "Metoda daljinske detekcije može se koristiti za potrebe definisanja približnog oblika, položaja i površine nepokretnosti u postupku evidentiranja promena na nepokretnostima.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-37/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-37"
+  },
+  {
+   "broj": "38",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. KOMBINACIJE METODA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Metode geodetskog merenja propisane ovim pravilnikom mogu se kombinovati u postupku realizacije državnog premera u zavisnosti od klase tačnosti definisane glavnim projektom.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-38/st-1"
+    },
+    {
+     "tekst": "U postupku održavanja katastra nepokretnosti i katastra vodova geodetske metode merenja mogu se kombinovati u skladu sa kategorijom premera definisanom podzakonskim aktom kojim se uređuje oblast održavanja katastra nepokretnosti i vodova.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-38/st-2"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-38"
+  },
+  {
+   "broj": "39",
+   "naslov": null,
+   "deo": null,
+   "glava": "VIII. ZAVRŠNA ODREDBA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-geodetskim-metodama-merenja/cl-39/st-1"
+    }
+   ],
+   "id": "pravilnik-o-geodetskim-metodama-merenja/cl-39"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "39",
+   "tekst": [
+    "06 broj 95-244/2019",
+    "U Beogradu, 23. januara 2020. godine",
+    "Direktor,",
+    "mr Borko Drašković, s.r."
+   ]
+  }
+ ]
+}

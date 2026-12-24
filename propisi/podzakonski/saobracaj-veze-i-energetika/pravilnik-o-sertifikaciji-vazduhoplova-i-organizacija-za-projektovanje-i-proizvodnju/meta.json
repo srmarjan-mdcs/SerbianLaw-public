@@ -1,0 +1,80 @@
+{
+  "id": "pravilnik-o-sertifikaciji-vazduhoplova-i-organizacija-za-projektovanje-i-proizvodnju",
+  "naziv": "Pravilnik o sertifikaciji vazduhoplova i organizacija za projektovanje i proizvodnju",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "16",
+        "150",
+        "152",
+        "153",
+        "167",
+        "239",
+        "249",
+        "265"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-06-13"
+    },
+    {
+      "broj": "95/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-10-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0ea7c28c-ef66-473f-964b-2dbee5f12038",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0ea7c28c-ef66-473f-964b-2dbee5f12038?lawActId=439197",
+    "pis_guid": "0ea7c28c-ef66-473f-964b-2dbee5f12038",
+    "pis_id": 439197,
+    "verzija_guid": "eb03c8b8-7cc0-4788-8b5a-bc0ae6ec836f",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2025/49/1",
+    "glasnici_u_pis": [
+      "49/2025",
+      "95/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "782f3b735774e6b90b7b2755aa99f32c271d2a7336829605bd1d7391dc9ba0d1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

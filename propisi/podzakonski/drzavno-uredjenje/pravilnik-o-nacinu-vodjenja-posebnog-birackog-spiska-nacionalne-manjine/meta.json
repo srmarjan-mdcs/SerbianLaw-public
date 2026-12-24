@@ -1,0 +1,62 @@
+{
+  "id": "pravilnik-o-nacinu-vodjenja-posebnog-birackog-spiska-nacionalne-manjine",
+  "naziv": "Pravilnik o načinu vođenja posebnog biračkog spiska nacionalne manjine",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar državne uprave i lokalne samouprave",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-nacionalnim-savetima-nacionalnih-manjina",
+      "clanovi": [
+        "44",
+        "52",
+        "53",
+        "55"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "61/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-08-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "61/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/192108e0-1b65-473e-984d-ce143a5be08c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/192108e0-1b65-473e-984d-ce143a5be08c?lawActId=426471",
+    "pis_guid": "192108e0-1b65-473e-984d-ce143a5be08c",
+    "pis_id": 426471,
+    "verzija_guid": "17CE7229-9F19-48F4-ACD7-E7DFA7231ACD",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2018/61/9",
+    "glasnici_u_pis": [
+      "61/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "734b914d43fc6e686b042803fc546562c3a1ab0f5e415fd8f75b05cf50bbf215",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

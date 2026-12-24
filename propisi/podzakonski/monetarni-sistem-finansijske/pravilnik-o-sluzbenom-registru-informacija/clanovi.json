@@ -1,0 +1,648 @@
+{
+ "akt": "pravilnik-o-sluzbenom-registru-informacija",
+ "verzija": "77/2022",
+ "uvod": [
+  "Na osnovu člana 97. tačka 15, a u vezi sa članom 327, članom 352. stav 1. tačka 1) i članom 400. stav 3. Zakona o tržištu kapitala („Službeni glasnik RS”, broj 129/21),",
+  "Komisija za hartije od vrednosti donosi",
+  "PRAVILNIK",
+  "o Službenom registru informacija",
+  "\"Službeni glasnik RS\", broj 77 od 8. jula 2022."
+ ],
+ "sluzbeni_glasnik": [
+  "77/2022"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OPŠTE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-1/st-1/t-1",
+       "tekst": "1) sadržina Službenog registra informacija;"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-1/st-1/t-2",
+       "tekst": "2) način dostavljanja i objavljivanja informacija u Službenom registru informacija;"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-1/st-1/t-3",
+       "tekst": "3) dostupnost informacija iz Službenog registra informacija."
+      }
+     ],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sluzbenom-registru-informacija/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OPŠTE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izrazi koji se koriste u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-2/st-1/t-1",
+       "tekst": "1) Komisija je Komisija za hartije od vrednosti;"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-2/st-1/t-2",
+       "tekst": "2) Zakon je Zakon o tržištu kapitala („Službeni glasnik RSˮ, broj 129/21);"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-2/st-1/t-3",
+       "tekst": "3) Izdavalac je javno društvo koje ispunjava uslove propisane članom 2. stav 1. tačka 100) Zakona;"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-2/st-1/t-4",
+       "tekst": "4) Službeni registar je Službeni registar informacija, koji vodi Komisija u skladu sa čl. 98. i 400. Zakona;"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-2/st-1/t-5",
+       "tekst": "5) Tehničko uputstvo je Tehničko uputstvo o načinu dostavljanja propisanih informacija koje se odnose na izdavaoce preko portala Komisije, koje je dostupno na internet stranici Komisije;"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-2/st-1/t-6",
+       "tekst": "6) Portal je internet aplikacija dostupna preko internet stranice Komisije putem koje se dostavljaju informacije u Službeni registar."
+      }
+     ],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sluzbenom-registru-informacija/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. SADRŽINA SLUŽBENOG REGISTRA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Službeni registar je javna, jedinstvena i centralna elektronska baza podataka koju vodi Komisija o:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-3/st-1/t-1",
+       "tekst": "1) svim informacijama koje se odnose na javna društva, a koje se objavljuju prema Zakonu;"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-3/st-1/t-2",
+       "tekst": "2) svim registrima koje je Komisija dužna da vodi u skladu sa članom 400. Zakona."
+      }
+     ],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sluzbenom-registru-informacija/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. SADRŽINA SLUŽBENOG REGISTRA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izdavaoci dostavljaju u Službeni registar sledeće informacije:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4/st-1/t-1",
+       "tekst": "1) Periodične informacije:"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4/st-1/t-2",
+       "tekst": "1. Godišnji izveštaj (u skladu sa članom 71. Zakona);"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4/st-1/t-3",
+       "tekst": "2. Polugodišnji izveštaj (u skladu sa članom 74. Zakona);"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4/st-1/t-4",
+       "tekst": "3. Kvartalni izveštaj (u skladu sa članom 75. Zakona);"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4/st-1/t-5",
+       "tekst": "2) Povremene propisane informacije:"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4/st-1/t-6",
+       "tekst": "1. Univerzalni dokument o registraciji (u skladu sa članom 43. Zakona);"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4/st-1/t-7",
+       "tekst": "2. Izveštaj o plaćanjima autoritetima vlasti (u skladu sa članom 76. Zakona);"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4/st-1/t-8",
+       "tekst": "3. Obaveštenje o promenjenom broju akcija sa pravom glasa, i novom ukupnom broju akcija sa pravom glasa i vrednost osnovnog kapitala (u skladu sa članom 92. Zakona);"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4/st-1/t-9",
+       "tekst": "4. Obaveštenje o promeni u pravima iz hartija od vrednosti (u skladu sa članom 93. Zakona);"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4/st-1/t-10",
+       "tekst": "5. Obaveštenje o značajnim učešćima (u skladu sa članom 92. Zakona);"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4/st-1/t-11",
+       "tekst": "6. Obaveštenje o sticanju sopstvenih akcija (u skladu sa članom 94. Zakona);"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4/st-1/t-12",
+       "tekst": "7. Obaveštenja u vezi sa održavanjem skupštine akcionara (u skladu sa članom 95. stav 4. tačka 1) Zakona);"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4/st-1/t-13",
+       "tekst": "8. Obaveštenje o dodeli i isplati dividendi kao i emisiji novih akcija (u skladu sa članom 95. stav 4. tačka 4) Zakona);"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4/st-1/t-14",
+       "tekst": "9. Obaveštenje o novom izdavanju dužničkih hartija od vrednosti (u skladu sa članom 96. stav 2. Zakona);"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4/st-1/t-15",
+       "tekst": "10. Insajderske informacije (u skladu sa članom 282. Zakona);"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4/st-1/t-16",
+       "tekst": "11. Odlaganje objavljene insajderske informacije (u skladu sa članom 283. Zakona);"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4/st-1/t-17",
+       "tekst": "3) Povremene druge informacije:"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4/st-1/t-18",
+       "tekst": "1. Odluka Skupštine nadležnog organa o usvajanju godišnjeg izveštaja, odnosno raspodeli dobiti ili pokriću gubitka, donete nakon isteka roka za objavu godišnjeg izveštaja (u skladu sa članom 73. stav 3. Zakona);"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4/st-1/t-19",
+       "tekst": "2. Dodatne informacije koje je izdavalac iz treće države dužan da objavi u skladu sa zakonima svoje matične zemlje ili propisima finansijskog tržišta svoje matične zemlje na kome su njegove hartija od vrednosti uključene u trgovanje (u skladu sa članom 100. Zakona);"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4/st-1/t-20",
+       "tekst": "3. Informacije koje se objavljuju na zahtev Komisije (u skladu sa članom 102. stav 2. tačka 3) Zakona);"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4/st-1/t-21",
+       "tekst": "4. Ostale informacije."
+      }
+     ],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4/st-1"
+    },
+    {
+     "tekst": "Fizička i pravna lica dostavljaju u Službeni registar Obaveštenje o značajnim učešćima (u skladu sa članom 80. stav 1. Zakona) na obrascu OZU koji je dostupan na internet stranici Komisije.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4/st-2"
+    },
+    {
+     "tekst": "Lica koja obavljaju dužnosti rukovodioca kod izdavaoca i lica koja su sa njima povezana dostavljaju u Službeni registar obaveštenje o sticanjima ili otuđenjima za sopstveni račun akcija tog izdavaoca, a koje su uključene na regulisano tržište, odnosno multilateralnu trgovačku platformu (u daljem tekstu: MTP) u Republici, kao i sticanjima ili otuđenjima i drugih finansijskih instrumenata povezanih sa akcijama (u skladu sa članom 286. Zakona), na obrascu INS 22 koji je dostupan na internet stranici Komisije.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4/st-3"
+    }
+   ],
+   "id": "pravilnik-o-sluzbenom-registru-informacija/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. SADRŽINA SLUŽBENOG REGISTRA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Komisija u skladu sa članom 400. Zakona vodi sledeće registre:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-5/st-1/t-1",
+       "tekst": "1) izdavalaca kojima je Komisija odobrila objavljivanje prospekta za javnu ponudu hartija od vrednosti;"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-5/st-1/t-2",
+       "tekst": "2) izdavalaca kojima je Komisija odobrila objavljivanje prospekta za uključivanje hartija od vrednosti u trgovanje na regulisanom tržištu, odnosno MTP u Republici;"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-5/st-1/t-3",
+       "tekst": "3) izdavalaca kojima je Komisija odobrila dokumente koji se odnose na ponudu hartija od vrednosti bez obaveze objavljivanja prospekta;"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-5/st-1/t-4",
+       "tekst": "4) javnih društava kojima je Komisija izrekla mere i sankcije zbog neispunjavanja obaveze izveštavanja;"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-5/st-1/t-5",
+       "tekst": "5) izdavalaca koji su izbrisani iz Registra javnih društava;"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-5/st-1/t-6",
+       "tekst": "6) pravnih i fizičkih lica kojima je odobren status kvalifikovanog investitora;"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-5/st-1/t-7",
+       "tekst": "7) izdatih i oduzetih dozvola za rad investicionih društava, odnosno za obavljanje delatnosti, datih saglasnosti na opšta akta, članove uprave, sticanje kvalifikovanog učešća u kapitalu i izrečenih mera i sankcija prema Zakonu;"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-5/st-1/t-8",
+       "tekst": "8) registre koji se vode u skladu sa zakonom koji uređuje otvorene investicione fondove sa javnom ponudom i zakonom koji uređuje alternativne investicione fondove;"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-5/st-1/t-9",
+       "tekst": "9) lica kojima je Komisija odobrila ponude za preuzimanje akcionarskih društava;"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-5/st-1/t-10",
+       "tekst": "10) drugih informacija."
+      }
+     ],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sluzbenom-registru-informacija/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. DOSTAVLJANJE I OBJAVLJIVANJE INFORMACIJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za potrebe Službenog registra, informacije se dostavljaju na način i u formatu koji je propisan ovim pravilnikom i Tehničkim uputstvom.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-6/st-1"
+    },
+    {
+     "tekst": "Ispravke i dopune informacija se dostavljaju u Službeni registar na isti način kao prvobitne informacije na koje se odnose, s tim što moraju biti posebno označene.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-6/st-2"
+    }
+   ],
+   "id": "pravilnik-o-sluzbenom-registru-informacija/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. DOSTAVLJANJE I OBJAVLJIVANJE INFORMACIJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sve informacije navedene u članu 4. ovog pravilnika dostavljaju se Komisiji putem Portala u PDF formatu u rokovima koji su propisani Zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-7/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana, izdavalac je dužan da prilikom dostavljanja godišnjeg izveštaja, Komisiji dostavi dva odvojena dokumenta:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-7/st-2/t-1",
+       "tekst": "1) kao jedan celovit dokument – godišnji izveštaj u PDF formatu;"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-7/st-2/t-2",
+       "tekst": "2) dodatno, kao zaseban dokument, godišnje finansijske izveštaje u xls formatu, i to bilans stanja, bilans uspeha, izveštaj o ostalom rezultatu, izveštaj o tokovima gotovine i izveštaj o promenama na kapitalu."
+      }
+     ],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-7/st-2"
+    },
+    {
+     "tekst": "Za polugodišnje i kvartalne izveštaje se shodno primenjuje stav 2. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-7/st-3"
+    },
+    {
+     "tekst": "Obrasci finansijskih izveštaja koji se dostavljaju u xls formatu dostupni su na internet stranici Komisije.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-7/st-4"
+    }
+   ],
+   "id": "pravilnik-o-sluzbenom-registru-informacija/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. DOSTAVLJANJE I OBJAVLJIVANJE INFORMACIJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Službeni registar prima informacije isključivo od fizičkih lica koja su od strane obveznika obaveštavanja ovlašćena da u njegovo ime vrše dostavu izveštaja preko Portala.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-8/st-1"
+    },
+    {
+     "tekst": "Informacije se dostavljaju u Službeni registar na način koji omogućava jedinstvenu identifikaciju lica ovlašćenog za dostavu tako da to lice ne može da ospori (negira) da ih je dostavilo.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-8/st-2"
+    }
+   ],
+   "id": "pravilnik-o-sluzbenom-registru-informacija/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. DOSTAVLJANJE I OBJAVLJIVANJE INFORMACIJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svaka informacija koja se dostavlja u Službeni registar mora biti potpisana kvalifikovanim elektronskim sertifikatom od strane obveznika obaveštavanja za fizička lica, odnosno lica ovlašćenog za zastupanje obveznika obaveštavanja za pravna lica.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-9/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana, informacije koje se dostavljaju u xls formatu, ne moraju biti potpisane kvalifikovanim elektronskim sertifikatom.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-9/st-2"
+    },
+    {
+     "tekst": "Prilikom prijema informacija u Službeni registar iste će biti automatski overene vremenskim žigom, sa vremenom i datumom prijema u taj registar.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-9/st-3"
+    }
+   ],
+   "id": "pravilnik-o-sluzbenom-registru-informacija/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. DOSTAVLJANJE I OBJAVLJIVANJE INFORMACIJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sve informacije koje se dostavljaju u Službeni registar moraju biti na srpskom jeziku i na ćiriličnom pismu.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-10/st-1"
+    },
+    {
+     "tekst": "Pored dostave informacija u skladu sa stavom 1. ovog člana, izdavalac može dodatno dostaviti informacije i na nekom drugom jeziku i pismu.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-10/st-2"
+    }
+   ],
+   "id": "pravilnik-o-sluzbenom-registru-informacija/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. DOSTAVLJANJE I OBJAVLJIVANJE INFORMACIJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Informacije se, za potrebe Službenog registra, dostavljaju Komisiji radnim danima u vremenskom periodu propisanim Tehničkim uputstvom.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-11/st-1"
+    },
+    {
+     "tekst": "U slučaju slučaju tehničke nemogućnosti dostave informacija ili njihovog pregleda na internet stranici Komisije, Komisija će omogućiti dostavu ili pregled informacija na drugi način.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-11/st-2"
+    },
+    {
+     "tekst": "Ukoliko usled nastupanja okolnosti iz stava 2. ovog člana, informacije budu dostavljene Komisiji na drugi način, lice koje ih je dostavilo je dužno da, čim prestanu te okolnosti, dostavi informacije i na način propisan ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-11/st-3"
+    }
+   ],
+   "id": "pravilnik-o-sluzbenom-registru-informacija/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. DOSTAVLJANJE I OBJAVLJIVANJE INFORMACIJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prilikom dostave informacija vrši se provera njihove formalne ispravnosti i:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-12/st-1/t-1",
+       "tekst": "1) iste se objavljuju u Službenom registru, ukoliko su te informacije formalno ispravne, ili"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-12/st-1/t-2",
+       "tekst": "2) obaveštava se obveznik obaveštavanja da iste neće biti objavljene u Službenom registru, ukoliko su te informacije formalno neispravne ili ukoliko ih je potrebno dopuniti."
+      }
+     ],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-12/st-1"
+    },
+    {
+     "tekst": "Obaveštenje iz stava 1. tačka 2) ovog člana, dostavlja se obvezniku obaveštavanja na adresu elektronske pošte koju je registrovao na način propisan Tehničkim uputstvom, a licu koje je dostavilo informaciju dostavlja se preko Portala.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-12/st-2"
+    },
+    {
+     "tekst": "Obveznik obaveštavanja je dužan da, bez odlaganja, otkloni formalne neispravnosti, odnosno da dopuni informacije u skladu sa obaveštenjem dostavljenim na način iz stava 2. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-12/st-3"
+    }
+   ],
+   "id": "pravilnik-o-sluzbenom-registru-informacija/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. DOSTAVLJANJE I OBJAVLJIVANJE INFORMACIJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Informacije iz člana 5. ovog pravilnika objavljuju se u Službenom registru danom donošenja akta na koga se informacija odnosi.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sluzbenom-registru-informacija/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. DOSTUPNOST INFORMACIJA IZ SLUŽBENOG REGISTRA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Komisija omogućava pristup Službenom registru za dostavu, pregled i pretraživanje informacija.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-14/st-1"
+    },
+    {
+     "tekst": "Svi dokumenti koji se dostavljaju u Službeni registar se primaju i čuvaju u elektronskom formatu.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-14/st-2"
+    },
+    {
+     "tekst": "Pregled i pretraživanje informacija u Službenom registru je moguće putem internet stranice Komisije.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-14/st-3"
+    }
+   ],
+   "id": "pravilnik-o-sluzbenom-registru-informacija/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. DOSTUPNOST INFORMACIJA IZ SLUŽBENOG REGISTRA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Informacije u Službenom registru se čuvaju na način koji korisnicima omogućava pregled, preuzimanje i štampanje celovitog sadržaja istih.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-15/st-1"
+    },
+    {
+     "tekst": "Informacije u Službenom registru se ne mogu menjati niti uklanjati.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-15/st-2"
+    },
+    {
+     "tekst": "Izuzetno od stava 2. Ovog člana, informacije mogu biti uklonjene iz Službenog registra:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-15/st-3/t-1",
+       "tekst": "1) u slučaju brisanja izdavaoca iz Registra javnih društava;"
+      },
+      {
+       "id": "pravilnik-o-sluzbenom-registru-informacija/cl-15/st-3/t-2",
+       "tekst": "2) protekom deset godina od dostave informacije u taj registar."
+      }
+     ],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-15/st-3"
+    },
+    {
+     "tekst": "Informacija koja je uklonjena iz Službenog registra u skladu sa stavom 3. Ovog člana dostupna je na zahtev zainteresovanog lica.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-15/st-4"
+    }
+   ],
+   "id": "pravilnik-o-sluzbenom-registru-informacija/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. DOSTUPNOST INFORMACIJA IZ SLUŽBENOG REGISTRA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Komisija osigurava da su informacije u Službenom registru sve vreme dostupne korisnicima.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-16/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sluzbenom-registru-informacija/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. DOSTUPNOST INFORMACIJA IZ SLUŽBENOG REGISTRA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Informacije u Službenom registru se čuvaju i javno su dostupne u formi i sadržaju u kojem su i dostavljene u registar.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-17/st-1"
+    },
+    {
+     "tekst": "Informacije u Službenom registru se prikazuju tako da su na odgovarajući način odvojene informacije koje se odnose na obaveze izveštavanja izdavaoca od ostalih informacija koje Komisija vodi prema članu 400. Zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-17/st-2"
+    }
+   ],
+   "id": "pravilnik-o-sluzbenom-registru-informacija/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. DOSTUPNOST INFORMACIJA IZ SLUŽBENOG REGISTRA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Komisija nije odgovorna za istinitost i celovitost podataka objavljenih u Službenom registru.",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-18/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sluzbenom-registru-informacija/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": "V ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o službenom registru informacija („Službeni glasnik RS”, broj 22/17).",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-19/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sluzbenom-registru-informacija/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "V ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od dana početka primene Zakona o tržištu kapitala („Službeni glasnik RSˮ, broj 129/21).",
+     "tacke": [],
+     "id": "pravilnik-o-sluzbenom-registru-informacija/cl-20/st-1"
+    }
+   ],
+   "id": "pravilnik-o-sluzbenom-registru-informacija/cl-20"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "20",
+   "tekst": [
+    "Broj 4/1-111-1003/6-22",
+    "U Beogradu, 30. juna 2022. godine",
+    "Predsednik,",
+    "Marko Janković, s.r."
+   ]
+  }
+ ]
+}

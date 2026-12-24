@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-katastarskom-klasiranju-i-bonitiranju-zemljista",
+  "naziv": "Pravilnik o katastarskom klasiranju i bonitiranju zemljišta",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Republičkog geodetskog zavoda",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "181"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "1. Premer i katastar"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-06-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f07b6cf5-9df2-4a76-b430-3224f2408d97",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f07b6cf5-9df2-4a76-b430-3224f2408d97?lawActId=421536",
+    "pis_guid": "f07b6cf5-9df2-4a76-b430-3224f2408d97",
+    "pis_id": 421536,
+    "verzija_guid": "5BA39C17-C137-41E2-8800-BBC0BF693393",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2014/63/1",
+    "glasnici_u_pis": [
+      "63/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e0f16957944a5da405c1bb1b564d2be4c5ae70bba668d8010c82e50d78023e67",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

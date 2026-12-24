@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-podacima-koje-u-posebnoj-evidenciji-vode-zdravstvene-organizacije-i-o-nacinu-i",
+  "naziv": "Pravilnik o podacima koje u posebnoj evidenciji vode zdravstvene organizacije i o načinu i rokovima dostavljanja podataka i obaveštenja",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 19. stav 2. Zakona o uslovima za uzimanje i presađivanje delova ljudskog tela („Službeni list SFRJ“, br. 63/90 i 22/91), savezni sekretar za rad, zdravstvo, boračka pitanja i socijalnu politiku donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "6. Transplantacije i transfuziološka delatnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "64/1991",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1991-08-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "64/1991",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f5609d67-9bd0-4717-a212-ac5c211c73f5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f5609d67-9bd0-4717-a212-ac5c211c73f5?lawActId=422652",
+    "pis_guid": "f5609d67-9bd0-4717-a212-ac5c211c73f5",
+    "pis_id": 422652,
+    "verzija_guid": "8121661E-EEA2-4146-A8F8-EC04EA6622AD",
+    "eli": "/eli/rep/slsfrj/ministarstva/pravilnik/1991/64/3",
+    "glasnici_u_pis": [
+      "64/1991"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1ffc2d46b383084136fa47bae8757f524024e20847fc6ec6b63c02762048d342",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

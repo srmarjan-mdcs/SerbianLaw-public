@@ -1,0 +1,59 @@
+{
+  "id": "uredba-o-obezbedjivanju-i-zastiti-informacionih-sistema-drzavnih-organa",
+  "naziv": "Uredba o obezbeđivanju i zaštiti informacionih sistema državnih organa",
+  "vrsta": "uredba",
+  "donosilac": "Izvršno veće Skupštine SR Srbije",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 11v, a u vezi sa članom 11b, Zakona o organizaciji i radu Izvršnog veća Skupštine SR Srbije",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "3. Informacione tehnologije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/1990",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1990-07-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "41/1990",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d6d3c2a0-aabd-46a7-a707-3d9844cb911c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d6d3c2a0-aabd-46a7-a707-3d9844cb911c?lawActId=418776",
+    "pis_guid": "d6d3c2a0-aabd-46a7-a707-3d9844cb911c",
+    "pis_id": 418776,
+    "verzija_guid": "E0402F42-6540-4475-821E-03F6428953AD",
+    "eli": "/eli/rep/sgsrs/vlada/uredba/1990/41/1",
+    "glasnici_u_pis": [
+      "41/1990"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eac2b50113487860cd8ed8d455b782e5fe0b3477c3eacc0dc5b9bfd066d0b5ef",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

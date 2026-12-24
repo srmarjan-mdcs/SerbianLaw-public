@@ -1,0 +1,99 @@
+{
+  "id": "pravilnik-o-zastiti-na-radu-i-o-tehnickim-merama-za-razvijace-acetilena-i-acetilenske-stan",
+  "naziv": "Pravilnik o zaštiti na radu i o tehničkim merama za razvijače acetilena i acetilenske stanice",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 52. stav 2. Osnovnog zakona o zaštiti na radu (\"Službeni list SFRJ\", br. 15/65 i 28/66) i člana 6. stav 4. Zakona o tehničkim merama (\"Službeni list SFRJ\", br. 12/65), savezni sekretar za rad i savezni sekretar za industriju i trgovinu propisuju",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/1967",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1967-02-01"
+    },
+    {
+      "broj": "29/1967",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1967-07-05"
+    },
+    {
+      "broj": "27/1969",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1969-06-26"
+    },
+    {
+      "broj": "52/1990",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1990-09-07"
+    },
+    {
+      "broj": "6/1992",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1992-01-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/1992",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/37824061-9ac7-43d9-9f7b-fea99fef6378",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/37824061-9ac7-43d9-9f7b-fea99fef6378?lawActId=410286",
+    "pis_guid": "37824061-9ac7-43d9-9f7b-fea99fef6378",
+    "pis_id": 410286,
+    "verzija_guid": "726FA302-0C62-4907-9B00-A26CF101C85E",
+    "eli": null,
+    "glasnici_u_pis": [
+      "6/1967",
+      "29/1967",
+      "27/1969",
+      "52/1990",
+      "6/1992"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "057b9da0cb41d8ef719b597ec4d1eee7c1ae66bac2ace1f45b7e8af052f7ff06",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 26 brojeva članova: 31, 32, 33, 34, 35, 36, 37, 38, 39, 40 …"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

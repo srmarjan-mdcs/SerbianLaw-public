@@ -1,0 +1,68 @@
+{
+  "id": "uredba-komisije-eez-broj-1220-84-od-30-aprila-1984-godine-o-svrstavanju-robe-u-tarifne-pod",
+  "naziv": "Uredba Komisije (EEZ) broj 1220/84 od 30. aprila 1984. godine o svrstavanju robe u tarifne podbrojeve 70.14 A I i 70.19 A I a) ",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "8. Propisi Evropske unije",
+    "8.12 Propisi objavljeni u 2015. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-02-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/06fb8a1f-890c-4eb3-8a43-1c401b2bc989",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/06fb8a1f-890c-4eb3-8a43-1c401b2bc989?lawActId=417159",
+    "pis_guid": "06fb8a1f-890c-4eb3-8a43-1c401b2bc989",
+    "pis_id": 417159,
+    "verzija_guid": "F8A7CD64-55E1-4353-90D8-962B523D1ECA",
+    "eli": "/eli/rep/sgrs/ministarstva/uredba/2015/17/4",
+    "glasnici_u_pis": [
+      "17/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "14051f9c9e0c0d059b2d06c89f832f8df9a313e47a03d5fe1bc5b779d81baafa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

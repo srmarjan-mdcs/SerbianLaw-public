@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-nacinu-unistavanja-bilja-za-koje-su-naredjene-mere-unistavanja",
+  "naziv": "Pravilnik o načinu uništavanja bilja za koje su naređene mere uništavanja",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 33. stav 6. Zakona o zaštiti bilja (“Službeni list SRJ”, br. 24/98), savezni ministar privrede i unutrašnje trgovine donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "67/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "67/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2814fb5d-63c1-45bc-8532-00c125686b63",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2814fb5d-63c1-45bc-8532-00c125686b63?lawActId=425710",
+    "pis_guid": "2814fb5d-63c1-45bc-8532-00c125686b63",
+    "pis_id": 425710,
+    "verzija_guid": "0FB28D18-ADBE-4209-B167-A5D2EB0CD84D",
+    "eli": "/eli/rep/slsrj/ministarstva/pravilnik/2001/67/1",
+    "glasnici_u_pis": [
+      "67/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5802d2406ad4cb73809281f90ed6e44f7a6efee273605c13ee16cc19c0f94b7d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[67/2001].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

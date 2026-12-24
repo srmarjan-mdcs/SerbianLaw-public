@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-pomocnim-sredstvima-u-proizvodnji-hrane",
+  "naziv": "Pravilnik o pomoćnim sredstvima u proizvodnji hrane",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-hrane",
+      "clanovi": [
+        "26"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "4. Kvalitet predmeta opšte upotrebe i životnih namirnica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-02-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e24277d7-6118-4395-af37-b299b7f76e14",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e24277d7-6118-4395-af37-b299b7f76e14?lawActId=433593",
+    "pis_guid": "e24277d7-6118-4395-af37-b299b7f76e14",
+    "pis_id": 433593,
+    "verzija_guid": "8EA5699C-36CE-4BEE-B177-B46828112C96",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2022/18/5",
+    "glasnici_u_pis": [
+      "18/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "01c9deb3a5b38739ccc129b6d590895596b642c92e217784149822cb59787813",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

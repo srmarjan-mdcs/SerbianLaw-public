@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-listi-supstanci-koje-se-ne-mogu-upotrebljavati-u-proizvodnji-veterinarskih-lek",
+  "naziv": "Pravilnik o Listi supstanci koje se ne mogu upotrebljavati u proizvodnji veterinarskih lekova za lečenje životinja čiji se proizvodi koriste za ishranu ljudi",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-lekovima-i-medicinskim-sredstvima",
+      "clanovi": [
+        "134"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "118/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "118/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f030a8e6-7eaf-4e62-bc2f-7c22407fdbf7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f030a8e6-7eaf-4e62-bc2f-7c22407fdbf7?lawActId=439531",
+    "pis_guid": "f030a8e6-7eaf-4e62-bc2f-7c22407fdbf7",
+    "pis_id": 439531,
+    "verzija_guid": "b416c0f1-6eac-430b-a956-1635851b70fb",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2025/118/4",
+    "glasnici_u_pis": [
+      "118/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f392ad049cc5a45cc6eb198a18442141ba4e70983ef0a313685fc74008b079c9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

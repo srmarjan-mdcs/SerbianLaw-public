@@ -1,0 +1,77 @@
+{
+  "id": "pravilnik-o-uslovima-i-nacinu-obavljanja-poslova-u-ime-i-za-racun-akcionarskog-fonda-i-nac",
+  "naziv": "Pravilnik o uslovima i načinu obavljanja poslova u ime i za račun Akcionarskog fonda i načinu izjašnjenja po osnovu prenetih akcija čiji je zakoniti imalac Akcionarski fond",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-pravu-na-besplatne-akcije-i-novcanu-naknadu-koju-gradjani-ostvaruju-u-postupku-pri",
+      "clanovi": [
+        "10d",
+        "12a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "2. Privatizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-07-13"
+    },
+    {
+      "broj": "101/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-09-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6b10b8e0-2368-4bb5-b6ee-3475350f6233",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6b10b8e0-2368-4bb5-b6ee-3475350f6233?lawActId=434390",
+    "pis_guid": "6b10b8e0-2368-4bb5-b6ee-3475350f6233",
+    "pis_id": 434390,
+    "verzija_guid": "059E7243-9B56-469C-B8FD-E9AF9B1CEE28",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2016/62/1",
+    "glasnici_u_pis": [
+      "62/2016",
+      "101/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0c8e1463aff5b933d0b303b42d8c6a8d52ff76e7073565a85f5e8ad1493b63ac",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

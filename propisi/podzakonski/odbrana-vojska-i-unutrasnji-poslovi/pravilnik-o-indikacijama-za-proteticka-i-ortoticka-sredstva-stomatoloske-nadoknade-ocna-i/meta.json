@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-indikacijama-za-proteticka-i-ortoticka-sredstva-stomatoloske-nadoknade-ocna-i",
+  "naziv": "Pravilnik o indikacijama za protetička i ortotička sredstva, stomatološke nadoknade, očna i slušna pomagala i sanitarne sprave",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenom-osiguranju",
+      "clanovi": [
+        "20"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "2. Vojska Srbije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/1990",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1990-06-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/1990",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5ef3f227-0114-4fa8-860c-c6dff92b0ea4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5ef3f227-0114-4fa8-860c-c6dff92b0ea4?lawActId=425856",
+    "pis_guid": "5ef3f227-0114-4fa8-860c-c6dff92b0ea4",
+    "pis_id": 425856,
+    "verzija_guid": "27F9D734-8BFD-43D9-B533-4410E488F287",
+    "eli": "/eli/rep/slsfrj/drugeorganizacije/pravilnik/1990/30/1",
+    "glasnici_u_pis": [
+      "30/1990"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3660de35dcca196823cf2328cdf5db42b3a689e4b852d4d6882660ba001f8ac2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

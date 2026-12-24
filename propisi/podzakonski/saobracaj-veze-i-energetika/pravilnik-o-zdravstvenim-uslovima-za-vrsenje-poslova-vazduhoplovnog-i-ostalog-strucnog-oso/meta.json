@@ -1,0 +1,81 @@
+{
+  "id": "pravilnik-o-zdravstvenim-uslovima-za-vrsenje-poslova-vazduhoplovnog-i-ostalog-strucnog-oso",
+  "naziv": "Pravilnik o zdravstvenim uslovima za vršenje poslova vazduhoplovnog i ostalog stručnog osoblja i posebnim uslovima za obavljanje lekarskih pregleda vazduhoplovnog i ostalog stručnog osoblja koje treba da ispunjavaju zdravstvene organizacije udruženog rada",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 267. Zakona o vazdušnoj plovidbi (“Službeni list SFRJ”, br. 45/86 i 24/88), savezni sekretar za saobraćaj i veze, sporazumu sa saveznim sekretarom za rad, zdravstvo, boračka pitanja i socijalnu politiku, propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "81/1989",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1989-12-15"
+    },
+    {
+      "broj": "61/2006",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2006-07-18"
+    },
+    {
+      "broj": "16/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b9d4d9bf-35ad-4cad-a2db-41ae60c81dc2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b9d4d9bf-35ad-4cad-a2db-41ae60c81dc2?lawActId=413721",
+    "pis_guid": "b9d4d9bf-35ad-4cad-a2db-41ae60c81dc2",
+    "pis_id": 413721,
+    "verzija_guid": "BE114F3E-5077-4568-A10C-1F559239D28D",
+    "eli": "/eli/rep/slsfrj/ministarstva/pravilnik/1989/81/3",
+    "glasnici_u_pis": [
+      "81/1989",
+      "61/2006",
+      "16/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "182f0f9d7824c74bf08ca08af714493b8d180454d654c279e09e17f0eea7a535",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

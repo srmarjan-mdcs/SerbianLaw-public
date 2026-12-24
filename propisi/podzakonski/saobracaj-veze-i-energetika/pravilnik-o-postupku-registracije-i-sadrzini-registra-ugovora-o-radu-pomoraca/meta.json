@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-postupku-registracije-i-sadrzini-registra-ugovora-o-radu-pomoraca",
+  "naziv": "Pravilnik o postupku registracije i sadržini registra ugovora o radu pomoraca",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-pomorskoj-plovidbi",
+      "clanovi": [
+        "54"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-02-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cf957c70-80a6-4530-8b60-172378b5f46d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cf957c70-80a6-4530-8b60-172378b5f46d?lawActId=416315",
+    "pis_guid": "cf957c70-80a6-4530-8b60-172378b5f46d",
+    "pis_id": 416315,
+    "verzija_guid": "1BAB5AFC-7485-4B43-887F-9B9F9AD4441D",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2016/13/1",
+    "glasnici_u_pis": [
+      "13/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4cf4c070bb3851830e9c18bf47bb4c261b83f355c200bc4e35feefc3419d3fc1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

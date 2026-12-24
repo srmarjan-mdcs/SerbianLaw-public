@@ -1,0 +1,549 @@
+{
+ "akt": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka",
+ "verzija": "40/2012",
+ "uvod": [
+  "Na osnovu člana 53. stav 7. Zakona o divljači i lovstvu („Službeni glasnik RS”, broj 18/10),",
+  "Ministar poljoprivrede, trgovine, šumarstva i vodoprivrede, donosi",
+  "PRAVILNIK",
+  "o Katastru lovišta i Centralnoj bazi podataka",
+  "\"Službeni glasnik RS\", broj 40 od 26. aprila 2012."
+ ],
+ "sluzbeni_glasnik": [
+  "40/2012"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "1. Uvodna odredba",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se propisuje sadržina i način vođenja Katastra lovišta (u daljem tekstu: Katastar) i Centralne baze podataka (u daljem tekstu: Centralna baza), sadržina i izgled obrasca za obradu i dostavljanje podataka, kao i sadržina, način izrade i objavljivanja godišnjeg izveštaja o stanju divljači i lovstva.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Sadržina i način vođenja Katastra i Centralne baze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Katastar i Centralna baza sadrže:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-2/st-1/t-1",
+       "tekst": "1) baze podataka sa aktuelnim i arhivskim podacima od značaja za planiranje, upravljanje i nadzor nad lovnim gazdovanjem, zaštitom divljači i staništima divljači;"
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-2/st-1/t-2",
+       "tekst": "2) prostorne podatke;"
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-2/st-1/t-3",
+       "tekst": "3) računarsku i komunikacijsku opremu;"
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-2/st-1/t-4",
+       "tekst": "4) korisničke aplikacije;"
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-2/st-1/t-5",
+       "tekst": "5) prateću dokumentaciju i propisane postupke i procedure za njihov kontinuiran i ispravan rad."
+      }
+     ],
+     "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-2/st-1"
+    },
+    {
+     "tekst": "Katastar i Centralna baza se nalaze u ministarstvu nadležnom za poslove lovstva (u daljem tekstu: Ministarstvo).",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-2/st-2"
+    }
+   ],
+   "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Sadržina i način vođenja Katastra i Centralne baze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Katastar sadrži podatke o lovnom području i podatke o lovištu.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-3/st-1"
+    },
+    {
+     "tekst": "Podaci o lovnom području su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-3/st-2/t-1",
+       "tekst": "1) redni broj lovnog područja (rimski broj);"
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-3/st-2/t-2",
+       "tekst": "2) naziv lovnog područja;"
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-3/st-2/t-3",
+       "tekst": "3) opis granica lovnog područja;"
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-3/st-2/t-4",
+       "tekst": "4) ukupna površina lovnog područja;"
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-3/st-2/t-5",
+       "tekst": "5) način korišćenja površina u lovnom području;"
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-3/st-2/t-6",
+       "tekst": "6) zaštićena prirodna dobra;"
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-3/st-2/t-7",
+       "tekst": "7) karta lovnog područja u digitalnom obliku i geotopografska podloga u digitalnom rasterskom obliku u razmeri do 1:300.000."
+      }
+     ],
+     "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-3/st-2"
+    },
+    {
+     "tekst": "Podaci o lovištu su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-3/st-3/t-1",
+       "tekst": "1) redni broj lovišta (arapski broj) i oznaka lovišta (L – lovište, LPN – lovište posebne namene, LRR – lovište na površini registrovanog ribnjaka, LVZ – lovište u kome je korisnik vlasnik zemljišta);"
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-3/st-3/t-2",
+       "tekst": "2) naziv lovišta;"
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-3/st-3/t-3",
+       "tekst": "3) redni broj (rimski broj) i naziv lovnog područja u kome se lovište nalazi;"
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-3/st-3/t-4",
+       "tekst": "4) vrsta i tip lovišta;"
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-3/st-3/t-5",
+       "tekst": "5) opis granica lovišta;"
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-3/st-3/t-6",
+       "tekst": "6) ukupna površina lovišta;"
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-3/st-3/t-7",
+       "tekst": "7) lovna i nelovna površina lovišta;"
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-3/st-3/t-8",
+       "tekst": "8) način korišćenja površina u lovištu;"
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-3/st-3/t-9",
+       "tekst": "9) lovno-tehnički objekti u lovištu;"
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-3/st-3/t-10",
+       "tekst": "10) karta lovišta u digitalnom obliku i geotopografska podloga u digitalnom rasterskom obliku u razmeri do 1:50.000."
+      }
+     ],
+     "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-3/st-3"
+    },
+    {
+     "tekst": "Katastar sadrži i druge podatke od značaja koji se odnose na planiranje, upravljanje i nadzor nad lovnim gazdovanjem, zaštitom divljači i staništima divljači u lovištu.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-3/st-4"
+    },
+    {
+     "tekst": "Redni broj lovnog područja i redni broj lovišta je jedinstven i nepromenljiv.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-3/st-5"
+    },
+    {
+     "tekst": "Podaci se vode u elektronskoj, a po potrebi i u štampanoj formi.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-3/st-6"
+    }
+   ],
+   "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Sadržina i način vođenja Katastra i Centralne baze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Centralna baza sadrži naročito:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-1",
+       "tekst": "1) podatke o lovnom području:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-1/pt-1",
+         "tekst": "(1) redni broj i naziv lovnog područja,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-1/pt-2",
+         "tekst": "(2) ukupnu površinu lovnog područja,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-1/pt-3",
+         "tekst": "(3) lovostajem zaštićene i trajno zaštićene vrste divljači u lovnom području,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-1/pt-4",
+         "tekst": "(4) druge podatke od značaja za Centralnu bazu koji se odnose na planiranje, upravljanje i nadzor nad lovnim gazdovanjem, zaštitom divljači i staništima divljači u lovnom području;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-2",
+       "tekst": "2) podatke o lovištu:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-2/pt-1",
+         "tekst": "(1) redni broj lovišta i oznaku lovišta,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-2/pt-2",
+         "tekst": "(2) naziv lovišta,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-2/pt-3",
+         "tekst": "(3) redni broj i naziv lovnog područja u kome se lovište nalazi,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-2/pt-4",
+         "tekst": "(4) vrstu i tip lovišta,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-2/pt-5",
+         "tekst": "(5) naziv i broj akta o ustanovljavanju lovišta i broj službenog glasila u kome je akt o ustanovljavanju lovišta objavljen,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-2/pt-6",
+         "tekst": "(6) ukupnu površinu lovišta,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-2/pt-7",
+         "tekst": "(7) opis, odnosno površinu (lovnu i nelovnu),"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-2/pt-8",
+         "tekst": "(8) strukturu površina u lovištu,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-2/pt-9",
+         "tekst": "(9) vlasničku strukturu šuma, šumskog zemljišta i drugih površina koje se nalaze u lovištu;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-3",
+       "tekst": "3) podatke o ugovoru:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-3/pt-1",
+         "tekst": "(1) broj ugovora o davanju prava na gazdovanje lovištem,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-3/pt-2",
+         "tekst": "(2) podaci o ugovornim stranama,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-3/pt-3",
+         "tekst": "(3) datum potpisivanja ugovora,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-3/pt-4",
+         "tekst": "(4) početak važenja ugovora,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-3/pt-5",
+         "tekst": "(5) datum isteka ugovora,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-3/pt-6",
+         "tekst": "(6) opis posebnih uslova;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-4",
+       "tekst": "4) podatke o korisniku lovišta:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-4/pt-1",
+         "tekst": "(1) naziv,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-4/pt-2",
+         "tekst": "(2) šifra delatnosti,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-4/pt-3",
+         "tekst": "(3) adresa i prebivalište,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-4/pt-4",
+         "tekst": "(4) tip korisnika lovišta (pravno lice osnovano kao javno preduzeće, privredno društvo, drugi oblik preduzeća, kao i lovačka udruženja i druga udruženja osnovana u skladu sa zakonom),"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-4/pt-5",
+         "tekst": "(5) ovlašćeno lice korisnika lovišta (osnovni podaci),"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-4/pt-6",
+         "tekst": "(6) unutrašnja organizacija korisnika lovišta,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-4/pt-7",
+         "tekst": "(7) broj, stručna sprema i radna mesta lica zaposlenih na poslovima iz oblasti lovstva;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-5",
+       "tekst": "5) podatke o gazdovanju lovištem:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-5/pt-1",
+         "tekst": "(1) vrste lovostajem zaštićenih i trajno zaštićenih divljači u lovištu,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-5/pt-2",
+         "tekst": "(2) optimalne fondove lovostajem zaštićenih vrsta divljači iz planskog dokumenta,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-5/pt-3",
+         "tekst": "(3) matični fond gajenih lovostajem zaštićenih vrsta divljači,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-5/pt-4",
+         "tekst": "(4) procenjena brojna stanja pojedinih vrsta lovostajem zaštićenih divljači koje se nalaze u lovištu, a koje nisu gajene vrste divljači,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-5/pt-5",
+         "tekst": "(5) procenjena brojna stanja pojedinih trajno zaštićenih vrsta divljači,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-5/pt-6",
+         "tekst": "(6) planirani i realizovani odstrel,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-5/pt-7",
+         "tekst": "(7) podaci o lovcima (lični podaci, broj lovne karte),"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-5/pt-8",
+         "tekst": "(8) podaci o izdatim dozvolama za lov po načinu/vrsti lova,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-5/pt-9",
+         "tekst": "(9) podaci o zaduženim, iskorišćenim, oštećenim, izgubljenim i razduženim markicama,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-5/pt-10",
+         "tekst": "(10) planirano i realizovano unošenje divljači u lovište,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-5/pt-11",
+         "tekst": "(11) planirane i realizovane aktivnosti u lovištu u pogledu ishrane divljači,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-5/pt-12",
+         "tekst": "(12) planirane i realizovane aktivnosti u lovištu u pogledu zdravstvene zaštite divljači,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-5/pt-13",
+         "tekst": "(13) planirane i realizovane aktivnosti u lovištu u pogledu izgradnje, obeležavanja i održavanja lovnih i lovno-tehničkih objekata,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-5/pt-14",
+         "tekst": "(14) planirane i realizovane aktivnosti u lovištu u pogledu sprečavanja šteta na divljači i šteta od divljači,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-5/pt-15",
+         "tekst": "(15) planirana i realizovana investiciona i druga ulaganja u lovište;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-6",
+       "tekst": "6) podatke o garanciji:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-6/pt-1",
+         "tekst": "(1) vrsta garancije,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-6/pt-2",
+         "tekst": "(2) iznos garancije prema ugovoru,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-6/pt-3",
+         "tekst": "(3) iznos dostavljene garancije,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-6/pt-4",
+         "tekst": "(4) datum isteka garancije,"
+        },
+        {
+         "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-6/pt-5",
+         "tekst": "(5) drugi podaci o garanciji;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1/t-7",
+       "tekst": "7) Centralna baza sadrži i druge podatke od značaja za upravljanje i nadzor nad lovnim gazdovanjem, zaštitu divljači i staništa divljači."
+      }
+     ],
+     "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-1"
+    },
+    {
+     "tekst": "Podaci se vode u elektronskoj, a po potrebi i u štampanoj formi.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4/st-2"
+    }
+   ],
+   "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Sadržina i način vođenja Katastra i Centralne baze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo vodi Katastar i Centralnu bazu za sva lovišta u skladu sa zakonom kojim se uređuje lovstvo.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-5/st-1"
+    },
+    {
+     "tekst": "Informacionu bazu podataka prikupljenih u lovištu od značaja za Katastar i Centralnu bazu iz stava 1. ovog člana vodi korisnik lovišta.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-5/st-2"
+    },
+    {
+     "tekst": "Pristup Katastru i Centralnoj bazi imaju i državni organi nadležni za poslove zaštite životne sredine, nadležni pokrajinski organ za poslove lovstva, korisnici lovišta i javnost, u skladu sa dozvoljenim ili dogovorenim pravom pristupa.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-5/st-3"
+    }
+   ],
+   "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Sadržina i način vođenja Katastra i Centralne baze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Javna preduzeća i privredna društva obrađene podatke od od značaja za planiranje, upravljanje i nadzor nad lovnim gazdovanjem, zaštitom divljači i staništima divljači za Katastar i Centralnu bazu dostavljaju Ministarstvu, u skladu sa zakonom kojim se uređuje lovstvo.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-6/st-1"
+    }
+   ],
+   "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Sadržina i izgled obrasca za obradu i dostavljanje podataka za Katastar i Centralnu bazu",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Obrazac za obradu i dostavljanje podataka za Katastar i Centralnu bazu sadrži i podatke o javnom preduzeću/privrednom društvu, licu koje vrši unos podataka u obrazac (ime i prezime, JMBG, stepen stručne spreme, radno mesto), kao i mestu, datumu i vremenu unosa podataka.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-7/st-1"
+    },
+    {
+     "tekst": "Izgled Obrasca za obradu i dostavljanje podataka za Katastar i Centralnu bazu dat je u Prilogu, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Sadržina, način izrade i objavljivanje godišnjeg izveštaja o stanju divljači i lovstva",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Godišnji izveštaj o stanju divljači i lovstva sadrži naročito: pravni osnov za donošenje godišnjeg izveštaja, optimalne i matične fondove gajenih lovostajem zaštićenih vrsta divljači, planirane i realizovane odstrele divljači, ukupan broj lovišta, broj izdatih lovnih karata, raspolaganje sredstvima budžetskih fondova za razvoj lovstva i druge podatke značajne za lovstvo na teritoriji Republike Srbije.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-8/st-1"
+    },
+    {
+     "tekst": "Godišnji izveštaj o stanju divljači i lovstva izrađuje Ministarstvo u pisanoj i elektronskoj formi u skladu sa zakonom kojim se uređuje lovstvo.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-8/st-2"
+    },
+    {
+     "tekst": "Godišnji izveštaj o stanju divljači i lovstva objavljuje se na zvaničnom sajtu Ministarstva u roku od 30 dana od dana dobijanja obrađenih podataka od strane javnih preduzeća i privrednih društava.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-8/st-3"
+    }
+   ],
+   "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "5. Završna odredba",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-katastru-lovista-i-centralnoj-bazi-podataka/cl-9"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "9",
+   "tekst": [
+    "Broj 110-00-39/2012-09",
+    "U Beogradu, 10. aprila 2012. godine",
+    "Ministar,",
+    "Dušan Petrović, s.r.",
+    "."
+   ]
+  }
+ ]
+}

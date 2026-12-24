@@ -1,0 +1,85 @@
+{
+  "id": "pravilnik-o-ovlascenjima-o-osposobljenosti-clanova-posade-pomorskih-brodova-trgovacke-morn",
+  "naziv": "Pravilnik o ovlašćenjima o osposobljenosti članova posade pomorskih brodova trgovačke mornarice Savezne Republike Jugoslavije i uslovima za njihovo sticanje",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 135. st. 3. i 7. Zakona o pomorskoj i unutrašnjoj plovidbi („Službeni list SRJ“, br. 12/98 i 44/99), a radi izvršavanja Međunarodne konvencije o standardima za obuku, izdavanje uverenja i vršenju brodske straže („Službeni list SFRJ“, br.3/84), savezni ministar za saobraćaj propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "67/1999",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1999-11-12"
+    },
+    {
+      "broj": "71/2000",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2000-12-22"
+    },
+    {
+      "broj": "16/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-02-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6d5a5edd-5c95-4088-882a-330d0aa89620",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6d5a5edd-5c95-4088-882a-330d0aa89620?lawActId=416372",
+    "pis_guid": "6d5a5edd-5c95-4088-882a-330d0aa89620",
+    "pis_id": 416372,
+    "verzija_guid": "DD7ED711-5334-49FE-B079-8995650EE660",
+    "eli": "/eli/rep/slsrj/ministarstva/pravilnik/1999/67/1",
+    "glasnici_u_pis": [
+      "67/1999",
+      "71/2000",
+      "16/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0addd3259199019c82cb48d2d2b0204c740bd253f8886cec828f445373b4d3c6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 62 brojeva članova: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 …"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

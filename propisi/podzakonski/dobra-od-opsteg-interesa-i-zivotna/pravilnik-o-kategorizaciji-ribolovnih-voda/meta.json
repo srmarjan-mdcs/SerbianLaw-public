@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-kategorizaciji-ribolovnih-voda",
+  "naziv": "Pravilnik o kategorizaciji ribolovnih voda",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar životne sredine, rudarstva i prostornog planiranja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-i-odrzivom-koriscenju-ribljeg-fonda",
+      "clanovi": [
+        "14"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "10. Ribarstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-02-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/895de7b1-46e8-4224-b672-7959d874a024",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/895de7b1-46e8-4224-b672-7959d874a024?lawActId=418911",
+    "pis_guid": "895de7b1-46e8-4224-b672-7959d874a024",
+    "pis_id": 418911,
+    "verzija_guid": "9F9E276F-A56A-4E7A-8101-E1DEEB6E752C",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2012/10/5",
+    "glasnici_u_pis": [
+      "10/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "976dd78fc1557fc11e75ea0d5acd0aec0135231cae58936eb664acb00162fe6a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

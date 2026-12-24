@@ -1,0 +1,86 @@
+{
+  "id": "pravilnik-o-vrstama-ambalaze-za-pesticide-i-djubriva-i-o-unistavanju-pesticida-i-djubriva",
+  "naziv": "Pravilnik o vrstama ambalaže za pesticide i đubriva i o uništavanju pesticida i đubriva",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 42. stav 4. i člana 70. Zakona o zaštiti bilja (“Službeni list SRJ”, br. 24/98), Savezno ministarstvo za poljoprivredu propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "35/1999",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1999-05-13"
+    },
+    {
+      "broj": "63/2001",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2001-11-16"
+    },
+    {
+      "broj": "13/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3ad0ad22-c846-436e-a51b-df1249cad176",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3ad0ad22-c846-436e-a51b-df1249cad176?lawActId=425716",
+    "pis_guid": "3ad0ad22-c846-436e-a51b-df1249cad176",
+    "pis_id": 425716,
+    "verzija_guid": "35BE66C6-1114-4420-BF55-862379E99C92",
+    "eli": "/eli/rep/slsrj/ministarstva/pravilnik/1999/35/1",
+    "glasnici_u_pis": [
+      "35/1999",
+      "63/2001",
+      "13/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "688111852fbd086dfb6d1800bb9c7cb80a8d6bb64bb5abec0889b4e51f541b38",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[13/2010].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 35/1999, 63/2001, 13/2012; registar: 35/1999, 63/2001, 13/2010"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

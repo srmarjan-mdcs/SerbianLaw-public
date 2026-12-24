@@ -1,0 +1,61 @@
+{
+  "id": "uredba-o-osnivanju-vojne-akademije",
+  "naziv": "Uredba o osnivanju Vojne akademije",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vojnim-skolama-i-vojnim-naucnoistrazivackim-ustanovama",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "2. Vojska Srbije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "23/2000",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2000-06-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "23/2000",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/36fc6e43-7193-4558-abd6-9ef9cf0bd730",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/36fc6e43-7193-4558-abd6-9ef9cf0bd730?lawActId=425845",
+    "pis_guid": "36fc6e43-7193-4558-abd6-9ef9cf0bd730",
+    "pis_id": 425845,
+    "verzija_guid": "8E7CB952-5477-4C47-B278-1FE4D3DFC049",
+    "eli": "/eli/rep/slsrj/vlada/uredba/2000/23/1",
+    "glasnici_u_pis": [
+      "23/2000"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "464f6d25f36ffc51caacb03635ce86f79622622dced3ba461d3724a1aed002cf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

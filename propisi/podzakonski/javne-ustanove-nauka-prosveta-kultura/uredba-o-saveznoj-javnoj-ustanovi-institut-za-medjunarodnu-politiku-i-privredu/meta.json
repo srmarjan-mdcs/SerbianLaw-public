@@ -1,0 +1,59 @@
+{
+  "id": "uredba-o-saveznoj-javnoj-ustanovi-institut-za-medjunarodnu-politiku-i-privredu",
+  "naziv": "Uredba o Saveznoj javnoj ustanovi Institut za međunarodnu politiku i privredu",
+  "vrsta": "uredba",
+  "donosilac": "Savezna vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-saveznim-javnim-ustanovama",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "2. Javne službe i javne ustanove"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1997-04-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4e1ba81b-dfa6-4ec5-96c9-16914fd24925",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4e1ba81b-dfa6-4ec5-96c9-16914fd24925?lawActId=362372",
+    "pis_guid": "4e1ba81b-dfa6-4ec5-96c9-16914fd24925",
+    "pis_id": 362372,
+    "verzija_guid": "37E4331D-28DC-4308-A333-150E73FFDC38",
+    "eli": "/eli/rep/slsrj/vlada/uredba/1997/11/7",
+    "glasnici_u_pis": [
+      "11/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e41b859a867c4a4356be227a49e90ee616fd433e11966f9af2f51129fa1d5bf5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,440 @@
+{
+ "akt": "pravilnik-o-nacionalnim-etalonima",
+ "verzija": "3/2021",
+ "uvod": [
+  "Na osnovu člana 17. stav 5. i člana 18. stav 4. Zakona o metrologiji („Službeni glasnik RS”, broj 15/16),",
+  "Ministar privrede donosi",
+  "PRAVILNIK",
+  "o nacionalnim etalonima",
+  "\"Službeni glasnik RS\", br. 18 od 9. marta 2018, 3 od 15. januara 2021."
+ ],
+ "sluzbeni_glasnik": [
+  "18/2018",
+  "3/2021"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se propisuju uslovi i način utvrđivanja ispunjenosti uslova za priznavanje etalona Republike Srbije (u daljem tekstu: nacionalni etalon), način provere ispunjavanja tih uslova, uslovi i način imenovanja nosilaca nacionalnih etalona, uslovi i način korišćenja nacionalnih etalona, sadržaj odluke o proglašenju nacionalnog etalona i imenovanju nosioca nacionalnog etalona, uslovi i način ukidanja odluke o proglašenju nacionalnog etalona i imenovanju nosioca nacionalnog etalona.",
+     "tacke": [],
+     "id": "pravilnik-o-nacionalnim-etalonima/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacionalnim-etalonima/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi koji se upotrebljavaju u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-2/st-1/t-1",
+       "tekst": "1) oblast/podoblast je oblast/podoblast metrologije u kojoj se proglašava nacionalni etalon koji služi za obezbeđenje sledivosti u Republici Srbiji;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-2/st-1/t-2",
+       "tekst": "2) referentna vrednost merene veličine je najbolje procenjena vrednost veličine dobijena u mernom sistemu za njenu realizaciju, i to može biti srednja vrednost niza ponovljenih merenja etalonom, nazivna vrednost ili drugo;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-2/st-1/t-3",
+       "tekst": "3) merna nesigurnost je nenegativni parametar koji karakteriše rasipanje vrednosti veličine koje se razumno mogu pripisati merenoj veličini, na osnovu korišćenih informacija;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-2/st-1/t-4",
+       "tekst": "4) Međunarodni biro za tegove i mere (u daljem tekstu: BIPM) je međunarodna međuvladina organizacija za metrologiju u kojoj priznate nacionalne metrološke institucije zemalja članica obezbeđuju sledivost, objavljuju mogućnost etaloniranja i merenja i u kojoj se nalazi baza registrovanih ključnih i dopunskih međulaboratorijskih poređenja;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-2/st-1/t-5",
+       "tekst": "5) SIRM MRA je sporazum o međunarodnom priznavanju nacionalnih etalona, mogućnosti etaloniranja i merenja i isprava o etaloniranju izdatih od strane nacionalnih metroloških institucija, uspostavljen od strane BIPM na osnovu ovlašćenja iz Metarske konvencije;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-2/st-1/t-6",
+       "tekst": "6) Mogućnost etaloniranja i merenja (Calibration and Measurement Capability), je međunarodno priznata mogućnost etaloniranja i merenja upotrebom nacionalnog etalona u okviru SIRM MRA objavljena u KCDB bazi BIPM;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-2/st-1/t-7",
+       "tekst": "7) Međulaboratorijsko poređenje je organizovanje, izvođenje i vrednovanje mogućnosti etaloniranja i merenja u dve ili više laboratorija u skladu sa unapred utvrđenim i dogovorenim uslovima. Međunarodna međulaboratorijska poređenja najvišeg nivoa su ključna poređenja, dopunska poređenja, pilot studije, bilateralna i multilateralna poređenja u određenoj oblasti/podoblasti u okviru BIPM, regionalnih metroloških organizacija i odgovarajućih međunarodnih organizacija."
+      }
+     ],
+     "id": "pravilnik-o-nacionalnim-etalonima/cl-2/st-1"
+    },
+    {
+     "tekst": "Drugi izrazi koji se upotrebljavaju u ovom pravilniku, a nisu definisani u stavu 1. ovog člana, imaju značenje definisano zakonom kojim se uređuje metrologija u Republici Srbiji.",
+     "tacke": [],
+     "id": "pravilnik-o-nacionalnim-etalonima/cl-2/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacionalnim-etalonima/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Etalon koji se priznaje kao nacionalni etalon mora da ispunjava sledeće uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-3/st-1/t-1",
+       "tekst": "1) ima najbolje metrološke karakteristike u Republici Srbiji;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-3/st-1/t-2",
+       "tekst": "2) predstavlja realizaciju definicije date veličine sa navedenom referentnom vrednošću veličine i pridruženom mernom nesigurnošću tako da služi kao osnova za obezbeđenje sledivosti za rezultate merenja u Republici Srbiji;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-3/st-1/t-3",
+       "tekst": "3) slediv je do međunarodnog etalona ili nacionalnih etalona drugih država sa odgovarajućim metrološkim karakteristikama, odnosno poseduje uverenja o etaloniranju koje je izdao BIPM ili druga međunarodno priznata metrološka organizacija ili inostrana nacionalna metrološka institucija nadležna za nacionalne etalone u skladu sa SIRM MRA."
+      }
+     ],
+     "id": "pravilnik-o-nacionalnim-etalonima/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacionalnim-etalonima/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svako pravno lice registrovano u Republici Srbiji u skladu sa zakonom kojim se uređuje registracija privrednih subjekata može biti imenovano kao nosilac nacionalnog etalona, ako ima:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-4/st-1/t-1",
+       "tekst": "1) najmanje pet godina aktivnog rada u predmetnoj oblasti/podoblasti metrologije iz odgovarajuće oblasti merenja u kojoj se ostvaruje sledivost preko nacionalnog etalona;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-4/st-1/t-2",
+       "tekst": "2) najmanje dva zaposlena u radnom odnosu na neodređeno vreme, sa stečenim najmanje visokim obrazovanjem u okviru obrazovno naučnog polja tehničko-tehnoloških nauka ili prirodno-matematičkih nauka na studijama drugog stepena (diplomske akademske studije master, specijalističko akademske studije, specijalističko strukovne studije, odnosno završene osnovne studije u trajanju od najmanje četiri godine), koji rade na poslovima u vezi sa nacionalnim etalonom za koji se traži imenovanje;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-4/st-1/t-3",
+       "tekst": "3) odgovarajući prostor i opremu za čuvanje, održavanje i unapređivanje metroloških karakteristika nacionalnog etalona;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-4/st-1/t-4",
+       "tekst": "4) usvojen plan rada ili strategiju razvoja za najmanje tri godine, prihvaćenu od strane Direkcije za mere i dragocene metale;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-4/st-1/t-5",
+       "tekst": "5) plan obezbeđenja sledivosti nacionalnog etalona do međunarodnog etalona ili nacionalnih etalona drugih država uključujući i plan učešća u ključnim ili dopunskim poređenjima u skladu sa SIRM MRA sporazumom;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-4/st-1/t-6",
+       "tekst": "6) akreditaciju prema standardu za rad laboratorija za etaloniranje SRPS ISO/IEC 17025 dokumentovanu aktom o akreditaciji koji uključuje predmetni obim akreditacije i druge informacije."
+      }
+     ],
+     "id": "pravilnik-o-nacionalnim-etalonima/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacionalnim-etalonima/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Proglašenje nacionalnog etalona i imenovanje nosioca tog nacionalnog etalona vrši se na osnovu pisanog zahteva (u daljem tekstu: Zahtev), u skladu sa zakonom kojim se uređuje metrologija.",
+     "tacke": [],
+     "id": "pravilnik-o-nacionalnim-etalonima/cl-5/st-1"
+    },
+    {
+     "tekst": "Zahtev sadrži naročito podatke o:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-5/st-2/t-1",
+       "tekst": "1) poslovnom imenu, odnosno nazivu i adresi sedišta, organizacionoj strukturi i pretežnoj delatnosti podnosioca Zahteva;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-5/st-2/t-2",
+       "tekst": "2) nazivu i metrološkim karakteristikama etalona na koji se Zahtev odnosi;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-5/st-2/t-3",
+       "tekst": "3) akreditaciji podnosioca Zahteva prema standardu SRPS ISO/IEC 17025, uključujući obim akreditacije, datum dodeljivanja sertitifikata o akreditaciji i datum važenja obima akreditacije;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-5/st-2/t-4",
+       "tekst": "4) stručnoj osposobljenosti i radnom iskustvu zaposlenih i angažovanih lica koji obavljaju poslove koji se odnose na čuvanje, održavanje i unapređivanje metroloških karakteristika etalona na koji se Zahtev odnosi;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-5/st-2/t-5",
+       "tekst": "5) tehničkim kapacitetima, opremi, prostoru i lokaciji na kojoj će se čuvati, održavati i unapređivati metrološke karakteristike etalona."
+      }
+     ],
+     "id": "pravilnik-o-nacionalnim-etalonima/cl-5/st-2"
+    },
+    {
+     "tekst": "Uz Zahtev, podnosilac Zahteva dužan je da podnese dokaze kojima se dokazuje ispunjenost zahteva iz čl. 3. i 4. ovog pravilnika, osim dokaza iz člana 4. tačka 6) ovog pravilnika koji organ pribavlja po službenoj dužnosti, kao i dokaz o plaćenoj republičkoj administrativnoj taksi, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacionalnim-etalonima/cl-5/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacionalnim-etalonima/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Provera ispunjenosti propisanih uslova za priznavanje nacionalnog etalona i imenovanje nosioca nacionalnog etalona sprovodi se pregledom dostavljene dokumentacije prema zahtevima iz čl. 3. i 4. ovog pravilnika i realizacijom dodatne provere kod podnosioca Zahteva.",
+     "tacke": [],
+     "id": "pravilnik-o-nacionalnim-etalonima/cl-6/st-1"
+    },
+    {
+     "tekst": "Prilikom provere ispunjenosti propisanih uslova za imenovanje nosioca nacionalnog etalona mogu se uzeti u obzir i podaci u vezi sa mogućnostima etaloniranja i merenja, objavljenim stručnim radovima, međulaboratorijskim poređenjima, godišnjim planovima i izveštajima o radu, međunarodnim i nacionalnim publikacijama, aktivnostima u istraživačkom i inovativnom polju, mišljenjima Tehničkog komiteta EURAMET, kao i podaci objavljeni na zvaničnom sajtu podnosioca Zahteva i drugi relevantni podaci.",
+     "tacke": [],
+     "id": "pravilnik-o-nacionalnim-etalonima/cl-6/st-2"
+    },
+    {
+     "tekst": "O proveri uslova sačinjava se zapisnik koji sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-6/st-3/t-1",
+       "tekst": "1) podatke o podnosiocu Zahteva;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-6/st-3/t-2",
+       "tekst": "2) podatke o nacionalnom etalonu i njegovim metrološkim karakteristikama, referentnoj vrednosti i mernoj nesigurnosti realizacije, kao i adresi lokacije nacionalnog etalona;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-6/st-3/t-3",
+       "tekst": "3) podatke o načinu provere ispunjenosti uslova za priznavanje nacionalnog etalona i imenovanje nosioca nacionalnog etalona;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-6/st-3/t-4",
+       "tekst": "4) objektivne dokaze uz navođenje dokumenata i činjenica koje se mogu smatrati prihvatljivim za svaki pojedinačni zahtev iz čl. 3. i 4. ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-6/st-3/t-5",
+       "tekst": "5) preporuku za proglašenje nacionalnog etalona i imenovanje nosioca nacionalnog etalona, ako je primenjivo."
+      }
+     ],
+     "id": "pravilnik-o-nacionalnim-etalonima/cl-6/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacionalnim-etalonima/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odluka o proglašenju nacionalnog etalona i imenovanju nosioca nacionalnog etalona (u daljem tekstu: Odluka) sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-7/st-1/t-1",
+       "tekst": "1) naziv nacionalnog etalona koji se priznaje za određenu veličinu, osnovne metrološke karakteristike, referentnu vrednost i mernu nesigurnost realizacije te veličine;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-7/st-1/t-2",
+       "tekst": "2) namenu nacionalnog etalona;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-7/st-1/t-3",
+       "tekst": "3) obavezu nosioca nacionalnog etalona da razvija, čuva, održava i usavršava nacionalni etalon koji se priznaje, kao i da obezbeđuje njegovu sledivost do međunarodnog nivoa;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-7/st-1/t-4",
+       "tekst": "4) odredbu o prestanku važenja ranije donete Odluke za istu veličinu, ako je primenjivo;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-7/st-1/t-5",
+       "tekst": "5) poslovno ime, naziv i adresu sedišta pravnog lica koje se imenuje za nosioca nacionalnog etalona, adresu lokacije nacionalnog etalona i obavezu imenovanog nosioca u smislu obezbeđenja sledivosti do međunarodnog nivoa;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-7/st-1/t-6",
+       "tekst": "6) rok važenja odluke."
+      }
+     ],
+     "id": "pravilnik-o-nacionalnim-etalonima/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacionalnim-etalonima/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Imenovani nosilac nacionalnog etalona koristi nacionalni etalon za:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-8/st-1/t-1",
+       "tekst": "1) obezbeđenje sledivosti rezultata merenja do međunarodnog nivoa;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-8/st-1/t-2",
+       "tekst": "2) obezbeđenje sledivosti rezultata merenja u Republici Srbiji;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-8/st-1/t-3",
+       "tekst": "3) učešće u međulaboratorijskim poređenjima najvišeg nivoa radi potvrđivanja mogućnosti etaloniranja i merenja;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-8/st-1/t-4",
+       "tekst": "4) objavljivanje potvrđenih mogućnosti etaloniranja i merenja na međunarodnom nivou;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-8/st-1/t-5",
+       "tekst": "5) unapređenje mogućnosti etaloniranja i merenja."
+      }
+     ],
+     "id": "pravilnik-o-nacionalnim-etalonima/cl-8/st-1"
+    },
+    {
+     "tekst": "Imenovani nosilac nacionalnog etalona koristi nacionalni etalon, pod uslovom da:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-8/st-2/t-1",
+       "tekst": "1) kontinuirano ispunjava zahteve ovog pravilnika i omogućava redovnu godišnju proveru ispunjenosti uslova za imenovanje;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-8/st-2/t-2",
+       "tekst": "2) kontinuirano sprovodi merenja i istraživačke aktivnosti u oblasti/podoblasti za koju je proglašen nacionalni etalon;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-8/st-2/t-3",
+       "tekst": "3) prati metrološke potrebe i razvoj u oblasti/podoblasti za koju je proglašen nacionalni etalon;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-8/st-2/t-4",
+       "tekst": "4) preuzme obavezu učestvovanja u razvijanju i unapređenju tehničkih propisa i dokumenata vezanih za oblast/podoblast u kojoj je proglašen nacionalni etalon;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-8/st-2/t-5",
+       "tekst": "5) preuzme obavezu učestvovanja u radu odgovarajućih međunarodnih metroloških organizacija;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-8/st-2/t-6",
+       "tekst": "6) vodi i čuva zapise o svim aktivnostima koje se odnose na nacionalni etalon i čini ih dostupnim na zahtev predstavnika Direkcije za mere i dragocene metale i drugih zainteresovanih lica;"
+      },
+      {
+       "id": "pravilnik-o-nacionalnim-etalonima/cl-8/st-2/t-7",
+       "tekst": "7) dostavlja Direkciji za mere i dragocene metale godišnji izveštaj o čuvanju, održavanju i unapređivanju metroloških karakteristika nacionalnog etalona, kao i o drugim aktivnostima vezanim za nacionalni etalon i unapređenje mogućnosti etaloniranja i merenja u oblasti/podoblasti."
+      }
+     ],
+     "id": "pravilnik-o-nacionalnim-etalonima/cl-8/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacionalnim-etalonima/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nakon donošenja Odluke, može se zaključiti ugovor sa imenovanim nosiocem nacionalnog etalona o regulisanju uzajamnih odnosa i načinu korišćenja nacionalnog etalona.",
+     "tacke": [],
+     "id": "pravilnik-o-nacionalnim-etalonima/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacionalnim-etalonima/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako se utvrdi da imenovani nosilac nacionalnog etalona ne čuva, ne održava ili ne unapređuje metrološke karakteristike nacionalnog etalona u skladu sa odredbama ovog pravilnika, može se odrediti rok za otklanjanje utvrđene nepravilnosti koji ne može biti duži od 12 meseci i/ili doneti odluka o privremenom ili trajnom ukidanju Odluke.",
+     "tacke": [],
+     "id": "pravilnik-o-nacionalnim-etalonima/cl-10/st-1"
+    },
+    {
+     "tekst": "Odluka može biti ukinuta i na zahtev imenovanog nosioca nacionalnog etalona.",
+     "tacke": [],
+     "id": "pravilnik-o-nacionalnim-etalonima/cl-10/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacionalnim-etalonima/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o uslovima za priznavanje nacionalnih etalona („Službeni glasnik RS”, broj 70/11).",
+     "tacke": [],
+     "id": "pravilnik-o-nacionalnim-etalonima/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacionalnim-etalonima/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-nacionalnim-etalonima/cl-12/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacionalnim-etalonima/cl-12"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "12",
+   "tekst": [
+    "Broj 110-00-186/2017-07",
+    "U Beogradu, 2. marta 2018. godine",
+    "Ministar,",
+    "Goran Knežević, s.r."
+   ]
+  }
+ ]
+}

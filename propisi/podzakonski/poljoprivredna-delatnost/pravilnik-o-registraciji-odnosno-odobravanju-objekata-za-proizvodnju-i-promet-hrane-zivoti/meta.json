@@ -1,0 +1,61 @@
+{
+  "id": "pravilnik-o-registraciji-odnosno-odobravanju-objekata-za-proizvodnju-i-promet-hrane-zivoti",
+  "naziv": "Pravilnik o registraciji, odnosno odobravanju objekata za proizvodnju i promet hrane životinjskog porekla",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-veterinarstvu",
+      "clanovi": [
+        "73",
+        "74"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "2. Zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "59/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-08-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "59/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/89c8f064-d1b9-4f70-9d42-aed31529ee51",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/89c8f064-d1b9-4f70-9d42-aed31529ee51?lawActId=428934",
+    "pis_guid": "89c8f064-d1b9-4f70-9d42-aed31529ee51",
+    "pis_id": 428934,
+    "verzija_guid": "DA32279F-4E3B-4A26-8755-A036C336D1B1",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/59/1",
+    "glasnici_u_pis": [
+      "59/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4dfd3be4e2360e1cb572f8e09f61894a27972437c2b88f5f0439476f4a85b386",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

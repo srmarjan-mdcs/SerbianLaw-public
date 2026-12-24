@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-zastiti-na-radu-pri-izradi-eksploziva-i-baruta-i-manipulisanju-eksplozivima-i",
+  "naziv": "Pravilnik o zaštiti na radu pri izradi eksploziva i baruta i manipulisanju eksplozivima i barutima",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Zakon o bezbednosti i zdravlju na radu",
+      "pis_id": 424563,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/1969",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1969-12-25"
+    },
+    {
+      "broj": "109/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-11-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ef67b715-ca36-4a68-864f-dcfb946bae13",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ef67b715-ca36-4a68-864f-dcfb946bae13?lawActId=433093",
+    "pis_guid": "ef67b715-ca36-4a68-864f-dcfb946bae13",
+    "pis_id": 433093,
+    "verzija_guid": "8A4CB61A-E8B0-4A3C-A034-521B3C507B21",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1969/55/1",
+    "glasnici_u_pis": [
+      "55/1969",
+      "109/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ea6df9c55b72d5fb4bad2e018930b1233b66d4111bd7dac1a7d8153307c0a5ca",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

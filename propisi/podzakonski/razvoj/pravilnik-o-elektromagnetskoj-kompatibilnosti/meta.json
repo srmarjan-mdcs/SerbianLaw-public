@@ -1,0 +1,76 @@
+{
+  "id": "pravilnik-o-elektromagnetskoj-kompatibilnosti",
+  "naziv": "Pravilnik o elektromagnetskoj kompatibilnosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-tehnickim-zahtevima-za-proizvode-i-ocenjivanju-usaglasenosti",
+      "clanovi": [
+        "6"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o tehničkim zahtevima za proizvode i ocenjivanju usaglašenosti",
+      "pis_id": 420070,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "2. Tehnički zahtevi za proizvode i ocenjivanje usaglašenosti"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "25/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-03-09"
+    },
+    {
+      "broj": "21/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a3637b7a-b2d2-444a-9022-e63f2a8c80b1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a3637b7a-b2d2-444a-9022-e63f2a8c80b1?lawActId=430047",
+    "pis_guid": "a3637b7a-b2d2-444a-9022-e63f2a8c80b1",
+    "pis_id": 430047,
+    "verzija_guid": "916D84A7-3BBB-4E55-BB3A-B80692AD7588",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2016/25/1",
+    "glasnici_u_pis": [
+      "25/2016",
+      "21/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8aad2396a26af203eadc85773e7b2b7d8c6d2b67fec891269ea72409ed543f12",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

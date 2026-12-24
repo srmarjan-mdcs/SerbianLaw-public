@@ -1,0 +1,793 @@
+{
+ "akt": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji",
+ "verzija": "52/2011",
+ "uvod": [
+  "Na osnovu člana 8. stav 1. tačka 1), člana 23. i člana 79. stav 6. Zakona o elektronskim komunikacijama („Službeni glasnik RS”, broj 44/10) i člana 12. stav 1. tačka 1) i člana 16. stav 1. tačka 4. Statuta Republičke agencije za elektronske komunikacije („Službeni glasnik RS”, broj 59/10),",
+  "Upravni odbor Republičke agencije za elektronske komunikacije na sednici od 24. juna 2011. godine, doneo je",
+  "PRAVILNIK",
+  "o prenosivosti broja u javnim telefonskim mrežama na fiksnoj lokaciji",
+  "\"Službeni glasnik RS\", broj 52 od 15. jula 2011."
+ ],
+ "sluzbeni_glasnik": [
+  "52/2011"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se uslovi koje treba da ispune operatori javne telefonske mreže na fiksnoj lokaciji (u daljem tekstu: operatori), pretplatnici i Republička agencija za elektronske komunikacije (u daljem tekstu: Agencija), u pogledu prenosivosti nacionalnog broja za javno dostupne telefonske usluge na fiksnoj lokacija i nacionalnog broja za ostale negeografske usluge iz Plana numeracije.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-1/st-1"
+    },
+    {
+     "tekst": "Odredbe ovog pravilnika ne odnose se na operatore javne mobilne komunikacione mreže i nacionalne brojeve za usluge javne mobilne komunikacione mreže iz Plana numeracije.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-1/st-2"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-2/st-1"
+    },
+    {
+     "tekst": "– prenosivost broja je mogućnost da pretplatnik, na svoj zahtev, prilikom promene operatora, zadrži dodeljeni broj, iz Plana numeracije;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-2/st-2"
+    },
+    {
+     "tekst": "– prenos broja je skup tehničkih i administrativnih postupaka, koji se sprovode u toku realizacije usluge prenosivosti broja, na način propisan ovim pravilnikom;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-2/st-3"
+    },
+    {
+     "tekst": "– pretplatnik je fizičko ili pravno lice koje koristi javno dostupne telefonske usluge po osnovu zaključenog pretplatničkog ugovora ili na drugi predviđeni način, a kome je za ostvarivanje ovih usluga dodeljen nacionalni broj za usluge javne fiksne komunikacione mreže ili nacionalni broj za ostale negeografske usluge iz Plana numeracije;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-2/st-4"
+    },
+    {
+     "tekst": "– operator primalac broja je operator u čiju mrežu se broj prenosi i čije će usluge pretplatnik koristiti nakon što se izvrši prenos broja;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-2/st-5"
+    },
+    {
+     "tekst": "– operator davalac broja je operator iz čije mreže se broj prenosi i čije je usluge pretplatnik koristio do trenutka prenosa broja;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-2/st-6"
+    },
+    {
+     "tekst": "– matični operator broja je operator kome je broj iz Plana numeracije dodeljen na korišćenje na osnovu primarne dodele, odnosno dozvole za korišćenje numeracije;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-2/st-7"
+    },
+    {
+     "tekst": "– centralna baza podataka prenetih brojeva (u daljem tekstu: centralna baza) predstavlja referentnu bazu podataka koja sadrži sve podatke potrebne za usmeravanje poziva prema prenetim brojevima i omogućava pravovremeno ažuriranje lokalne baze podataka prenetih brojeva i sadrži zapise o svim obavljenim radnjama u postupku prenosa broja;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-2/st-8"
+    },
+    {
+     "tekst": "– lokalna baza podataka prenetih brojeva (u daljem tekstu: lokalna baza) se nalazi kod operatora i predstavlja operativnu bazu podataka koja sadrži podatke potrebne za usmeravanje poziva prema prenetim brojevima i redovno se ažurira podacima iz centralne baze;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-2/st-9"
+    },
+    {
+     "tekst": "– predbroj za usmeravanje (routing number) je broj koji služi za usmeravanje poziva prema prenetim brojevima, a nalazi se u centralnoj i lokalnim bazama;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-2/st-10"
+    },
+    {
+     "tekst": "– vremenski okvir je interval u trajanju između 12,00 i 15,00 sati radnim danom, u toku koga se broj koji se prenosi isključuje iz mreže operatora davaoca broja i uključuje u mrežu operatora primaoca broja;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-2/st-11"
+    },
+    {
+     "tekst": "– „All Call Query” je metod usmeravanja poziva prema prenetom broju gde operator kod koga je započet poziv, pre uspostavljanja svakog poziva, proverava u svojoj lokalnoj bazi da li je pozvani broj prenet. U slučaju da je pozvani broj prenet, na osnovu predbroja za usmeravanje, uspostavlja se poziv direktno prema mreži operatora primaoca broja;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-2/st-12"
+    },
+    {
+     "tekst": "– „Query on Release” je metod usmeravanja poziva prema prenetom broju gde operator kod koga je započet poziv, signalizacionom porukom, od strane matičnog operatora broja, biva obavešten da je broj prenet. Po prijemu ove poruke, operator kod koga je započet poziv, usmerava poziv direktno prema mreži operatora primaoca broja, na osnovu predbroja za usmeravanje, koji dobija upitom u svoju lokalnu bazu.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-2/st-13"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Operator je u obavezi da omogući svom pretplatniku, prilikom promene operatora na njegov zahtev, zadržavanje dodeljenog nacionalnog broja za usluge javne fiksne komunikacione mreže iz Plana numeracije na određenoj lokaciji, na koju se odnosi geografski pristupni kod, odnosno nacionalnog broja za ostale negeografske usluge iz Plana numeracije na bilo kojoj lokaciji, ako pristupni kod nije geografski, osim u slučajevima predviđenim u članu 10. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-3/st-1"
+    },
+    {
+     "tekst": "U cilju realizacije prenosivosti broja operatori su u obavezi da usklade svoje opšte uslove kojima regulišu pružanje usluga sa ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-3/st-2"
+    },
+    {
+     "tekst": "Operator davalac broja i operator primalac broja dužni su da ostvare međusobnu saradnju, kao i saradnju sa Agencijom, u postupku prenosa broja i da se uzdrže od postupanja usmerenog na otežavanje ili sprečavanje prenosa broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-3/st-3"
+    },
+    {
+     "tekst": "Pretplatnik koji je izvršio prenos broja ne može ponovo da traži prenos istog broja u periodu kraćem od šest meseci od dana kada je izvršen prenos tog broja između operatora.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-3/st-4"
+    },
+    {
+     "tekst": "Pretplatnik ne može od operatora primaoca broja da zahteva prenošenje dodatnih usluga koje je imao kod operatora davaoca broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-3/st-5"
+    },
+    {
+     "tekst": "Matični operator broja ima pravo da menja pretplatničku numeraciju u skladu sa Planom numeracije uz saglasnost Agencije.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-3/st-6"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. PODNOŠENJE ZAHTEVA ZA PRENOS BROJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Postupak prenosa broja počinje podnošenjem zahteva za prenos broja operatoru primaocu broja. Ovaj zahtev ujedno se smatra i zahtevom za raskid ugovora između pretplatnika i operatora davaoca broja, o korišćenju svih usluga koje se koriste preko telefonskog broja za koji se zahteva prenos. Ugovor se raskida trenutkom isključenja broja iz mreže operatora davaoca broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-4/st-1"
+    },
+    {
+     "tekst": "Ukoliko je zahtev za prenos broja pridružen zahtevu za potpuni raščlanjeni pristup lokalnoj petlji, operatori su u obavezi da istovremeno izvrše ova dva zahteva u roku ne dužem od 30 dana.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-4/st-2"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. PODNOŠENJE ZAHTEVA ZA PRENOS BROJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtev za prenos broja podnosi fizičko lice, a u pravnom licu predmetni zahtev podnosi lice ovlašćeno za zastupanje, odnosno lice koje on ovlasti.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-5/st-1"
+    },
+    {
+     "tekst": "Obrazac zahteva za prenos broja nalazi se kod operatora primaoca broja i isti mora da sadrži sledeće podatke:",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-5/st-2"
+    },
+    {
+     "tekst": "– podatke o pretplatniku (za fizička lica: ime, prezime, JMBG i adresu; za pravna lica: poslovno ime, sedište-adresu, matični broj i PIB);",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-5/st-3"
+    },
+    {
+     "tekst": "– adresu na kojoj se nalazi telefonski priključak (terminalna tačka mreže) za dati broj;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-5/st-4"
+    },
+    {
+     "tekst": "– broj ili grupu brojeva koji se prenose;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-5/st-5"
+    },
+    {
+     "tekst": "– vrsta pretplatničkog odnosa u mreži operatora davaoca broja;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-5/st-6"
+    },
+    {
+     "tekst": "– naziv operatora davaoca broja;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-5/st-7"
+    },
+    {
+     "tekst": "– naziv operatora primaoca broja;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-5/st-8"
+    },
+    {
+     "tekst": "– datum i vreme podnošenja zahteva;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-5/st-9"
+    },
+    {
+     "tekst": "– datum zahtevanog prenosa unutar propisanog vremenskog okvira realizacije usluge;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-5/st-10"
+    },
+    {
+     "tekst": "– izjavu pretplatnika da se ovaj zahtev ujedno smatra i zahtevom za raskid pretplatničkog odnosa sa operatorom davaocem broja, odnosno zahtevom za prestanak obaveza između operatora davaoca broja i pretplatnika prema opštim uslovima kojima je bio regulisan njihov međusobni odnos;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-5/st-11"
+    },
+    {
+     "tekst": "– izjavu pretplatnika da se obavezuje da će izmiriti sve obaveze prema operatoru davaocu broja, nastale do trenutka prenosa broja, kao i obaveze nastale u toku postupka prenosa broja i sva naknadno dospela potraživanja koja su nastala pre podnošenja zahteva za prenos broja;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-5/st-12"
+    },
+    {
+     "tekst": "– izjavu pretplatnika da prihvata da mu operator primalac broja suspenduje pozive na rok od 30 dana, a potom da ga na zahtev operatora davaoca broja isključi, ukoliko nije izmirio zaostala dugovanja prema operatoru davaocu broja, nastala do trenutka raskida ugovora;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-5/st-13"
+    },
+    {
+     "tekst": "– saglasnost pretplatnika da se njegovi lični podaci prikupljaju, obrađuju i razmenjuju između operatora i centralne baze samo u svrhu realizacije prenosa broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-5/st-14"
+    },
+    {
+     "tekst": "U slučaju da broj koji se prenosi pripada neprekidnom nizu sukcesivnih brojeva, a pretplatniku su potrebni dodatni brojevi koji slede u odnosu na brojeve koje pretplatnik već ima, pretplatnik može zahtevati prenos dodatnih sukcesivnih brojeva u nizu, pod uslovom da su ti brojevi slobodni u mreži operatora davaoca.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-5/st-15"
+    },
+    {
+     "tekst": "Obrazac zahteva za prenos broja potpisuju pretplatnik i službeno lice operatora primaoca broja u najmanje tri primerka. Zahtev se može potpisati kvalifikovanim elektronskim potpisom.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-5/st-16"
+    },
+    {
+     "tekst": "U slučaju pisanog zahteva jedan primerak zadržava pretplatnik, a druga dva se dostavljaju operatoru davaocu broja i operatoru primaocu broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-5/st-17"
+    },
+    {
+     "tekst": "Lice koje podnosi zahtev za prenos broja u obavezi je da se identifikuje davanjem na uvid važeće lične karte ili putne isprave.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-5/st-18"
+    },
+    {
+     "tekst": "U toku postupka prenosa broja operatori primalac i davalac broja po pravilu razmenjuju informacije elektronskim putem.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-5/st-19"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSTUPAK PRENOSA BROJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Operator primalac broja, zahtev za prenos broja, bez odlaganja, elektronskim putem prosleđuje centralnoj bazi i obavezno šalje sledeće podatke o:",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-6/st-1"
+    },
+    {
+     "tekst": "− pretplatniku iz člana 5. stav 2. alineja 1.;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-6/st-2"
+    },
+    {
+     "tekst": "− broju ili brojevima koji se prenose;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-6/st-3"
+    },
+    {
+     "tekst": "− vrsti pretplatničkog odnosa;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-6/st-4"
+    },
+    {
+     "tekst": "− adresi na kojoj se nalazi telefonski priključak;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-6/st-5"
+    },
+    {
+     "tekst": "− nazivima operatora davaoca i primaoca broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-6/st-6"
+    },
+    {
+     "tekst": "Po prijemu navedenih podataka, centralna baza odgovara operatoru primaocu broja, potvrdom o započetom postupku prenosa broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-6/st-7"
+    },
+    {
+     "tekst": "Po dobijanju potvrde o započetom postupku prenosa broja, operator primalac broja prosleđuje operatoru davaocu broja zahtev pretplatnika za prenos broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-6/st-8"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSTUPAK PRENOSA BROJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Po prijemu zahteva operator davalac broja proverava da li su ispunjeni uslovi za prenos broja i o tome obaveštava operatora primaoca broja i centralnu bazu.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-7/st-1"
+    },
+    {
+     "tekst": "Postupak provere ispunjenosti uslova i slanja obaveštenja iz prethodnog stava ne može trajati duže od tri radna dana od dana kada je operator davalac broja primio zahtev za prenos broja, pri čemu ovaj rok počinje da teče od prvog sledećeg radnog dana od dana prijema zahteva za prenos broja. Ukoliko je zahtev za prenos broja pridružen zahtevu za potpuni raščlanjeni pristup lokalnoj petlji, postupak provere ispunjenosti zahteva za prenos broja može trajati duže od tri radna dana i, u tom slučaju, određen je rokom provere ispunjenosti uslova za potpuni raščlanjeni pristup lokalnoj petlji, a ne duže od roka utvrđenog u članu 4. stav 2. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSTUPAK PRENOSA BROJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ukoliko su uslovi za prenos broja ispunjeni, operator davalac broja obaveštava operatora primaoca broja i centralnu bazu o prihvatanju zahteva za prenos broja na dan i u vremenskom okviru koji su određeni u zahtevu.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-8/st-1"
+    },
+    {
+     "tekst": "Od trenutka kada je operator davalac broja prihvatio prenos broja, do izvršenja ovog prenosa ne može proći više od tri radna dana. Ukoliko je zahtev za prenos broja pridružen zahtevu za potpuni raščlanjeni pristup lokalnoj petlji, postupak izvršenja zahteva za prenos broja, može trajati duže od tri radna dana i, u tom slučaju, određen je rokom izvršenja za potpuni raščlanjeni pristup lokalnoj petlji, a ne duže od roka utvrđenog u članu 4. stav 2. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-8/st-2"
+    },
+    {
+     "tekst": "Operator davalac broja i operator primalac broja će osigurati i obezbediti prenos broja uz istovremeno pružanje usluga tokom postupka prenosa kada je to neophodno i kada to zahtevaju nadležni državni organi, bolnice i druge ustanove. Operator davalac broja i operator primalac broja će, ako to zahteva priroda delatnosti koju obavlja pretplatnik, unapred odrediti vreme kada će se započeti sa postupkom prenosa broja, tako da se prenos broja izvrši u vreme najmanje poslovne aktivnosti pretplatnika.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-8/st-3"
+    },
+    {
+     "tekst": "Operator davalac broja nakon isključenja broja iz zahteva, iz svoje mreže, o tome odmah obaveštava centralnu bazu, nakon čega centralna baza obaveštava primaoca broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-8/st-4"
+    },
+    {
+     "tekst": "Operator primalac broja po uključenju broja iz zahteva, u svoju mrežu, o tome odmah obaveštava centralnu bazu.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-8/st-5"
+    },
+    {
+     "tekst": "Po prijemu potvrde da je broj iz zahteva uključen u mrežu primaoca broja, centralna baza se automatski ažurira i podaci su dostupni svim lokalnim bazama.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-8/st-6"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSTUPAK PRENOSA BROJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Operator davalac broja po utvrđivanju neizmirenih obaveza dostavlja zahtev za plaćanje istih korisniku sa rokom dospeća ne kraćem od osam dana i o tome istovremeno obaveštava operatora primaoca broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-9/st-1"
+    },
+    {
+     "tekst": "Ako korisnik u ostavljenom roku ne izmiri svoje obaveze, korisniku će se suspendovati korišćenje broja na 30 dana.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-9/st-2"
+    },
+    {
+     "tekst": "U slučaju da korisnik izmiri svoje obaveze pre isteka roka suspenzije, aktiviraće se korišćenje broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-9/st-3"
+    },
+    {
+     "tekst": "Ukoliko korisnik nije izmirio svoje obaveze u toku trajanja suspenzije od 30 dana, broj će se isključiti trajno. Po isključenju broja u mreži operatora primaoca broja, isti će odmah, bez odlaganja, biti vraćen matičnom operatoru. Postupak vraćanja broja se obavlja preko centralne baze.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-9/st-4"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSTUPAK PRENOSA BROJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Operator davalac broja može da odbije zahtev za prenos broja ako je:",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-10/st-1"
+    },
+    {
+     "tekst": "– podnet od neovlašćenog lica;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-10/st-2"
+    },
+    {
+     "tekst": "– netačan ili nepotpun;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-10/st-3"
+    },
+    {
+     "tekst": "– utvrđeno da postoje neispunjena dospela dugovanja pretplatnika;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-10/st-4"
+    },
+    {
+     "tekst": "– broj već u postupku prenosa;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-10/st-5"
+    },
+    {
+     "tekst": "– pretplatnik u mreži davaoca broja kraće od šest meseci;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-10/st-6"
+    },
+    {
+     "tekst": "– broj nepostojeći, privremeno ili trajno isključen iz mreže davaoca broja;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-10/st-7"
+    },
+    {
+     "tekst": "– zahtev za prenos broja istovremeno i zahtev za promenu geografskog pristupnog koda;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-10/st-8"
+    },
+    {
+     "tekst": "– tražen prenos broja koji je jedan iz vezane serije brojeva (pojedinačni brojevi u ISDN seriji ili jedan od brojeva u PBX seriji) ili pripada korisničkoj grupi brojeva u mreži operatora davaoca broja;",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-10/st-9"
+    },
+    {
+     "tekst": "– broj na sistemu koji ne omogućava prenos broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-10/st-10"
+    },
+    {
+     "tekst": "U slučaju da se zatraženi broj ne može preneti, operator davalac broja će o razlozima odbijanja prenosa broja obavestiti centralnu bazu, operatora primaoca broja i pretplatnika u roku od tri radna dana od dana prijema zahteva.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-10/st-11"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSTUPAK PRENOSA BROJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju da dođe do nepredviđenog kašnjenja u postupku prenosa broja, operator kod koga je došlo do kašnjenja će odmah pristupiti otklanjanju uzroka kašnjenja i o tome obavestiti drugog operatora i centralnu bazu.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-11/st-1"
+    },
+    {
+     "tekst": "Svi operatori su dužni da odmah po uočavanju bilo koje greške u sistemu prenosivosti broja, uključujući i greške u sinhronizaciji, o tome odmah obaveste sve operatore i centralnu bazu i da odmah pristupe otklanjanju uzroka greške.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-11/st-2"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. BAZE PODATAKA PRENETIH BROJEVA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Bazu podataka prenetih brojeva čini referentna centralna baza za koju je odgovorna Agencija.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-12/st-1"
+    },
+    {
+     "tekst": "Agencija je odgovorna za postavljanje, razvoj, održavanje i finansiranje centralne baze.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-12/st-2"
+    },
+    {
+     "tekst": "Agencija određuje sadržaj i formu podataka, kao i postupak čuvanja i ažuriranja podataka koji se nalaze u centralnoj bazi.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-12/st-3"
+    },
+    {
+     "tekst": "Agencija utvrđuje način razmene podataka (pristup, interfejse i protokole) između centralne i lokalnih baza, a operatori su dužni da obezbede ispravno i pravovremeno usklađivanje svojih lokalnih baza sa sadržajem centralne baze.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-12/st-4"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. BAZE PODATAKA PRENETIH BROJEVA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Centralna baza sadrži spisak svih prenetih brojeva. Uz svaki preneti broj pridružuje se predbroj za usmeravanje.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-13/st-1"
+    },
+    {
+     "tekst": "Predbroj za usmeravanje služi za usmeravanje poziva prema prenetim brojevima. Sastoji se od prefiksa koji označava da se radi o prenetom broju i ima heksadecimalnu vrednost D, zatim od oznake operatora i oznake čvora. Oznaka operatora, sastoji se od dve decimalne cifre i predstavlja broj koji Agencija dodeljuje operatorima. Oznaka čvora predstavlja broj, koji operator određuje sam, sastoji od dve decimalne cifre i bliže određuje lokaciju prenetog broja unutar mreže operatora primaoca broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-13/st-2"
+    },
+    {
+     "tekst": "Obaveza svakog operatora je da u slučaju lokalnog prenosa broja (preseljenja broja sa jednog komutacionog sistema na drugi, u okviru istog geografskog pristupnog koda) o tome, bez odlaganja, obavesti centralnu bazu. Podaci iz centralne baze se automatski prosleđuju ostalim operatorima.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-13/st-3"
+    },
+    {
+     "tekst": "Centralna baza sadrži zapise o svim obavljenim radnjama u postupku prenosa broja iz ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-13/st-4"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. USMERAVANJE POZIVA PREMA PRENETIM BROJEVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pri uspostavljanju telefonske veze koju inicira pretplatnik fiksne telefonije prema prenetom broju fiksne telefonije, koristi se metod „Query on Release” ili „All Call Query”, u skladu sa svojim tehničkim mogućnostima operatora, tehničkim rešenjima dogovorenim između operatora i u skladu sa odgovarajućim međunarodnim preporukama.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-14/st-1"
+    },
+    {
+     "tekst": "Pri uspostavljanju telefonske veze koju inicira pretplatnik mobilne telefonije, prema prenetom broju fiksne telefonije, koristi se metod „All Call Query”.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-14/st-2"
+    },
+    {
+     "tekst": "Prilikom prosleđivanja dolaznog međunarodnog poziva, prema prenetom broju fiksne telefonije, koristi se metod „Query on Release”, u skladu sa odgovarajućim međunarodnim preporukama, ili metod „All Call Query”.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-14/st-3"
+    },
+    {
+     "tekst": "„All Call Query” metod primenjivaće se u skladu sa preporukom ETSI 123 066 (3GPP TS 23.066).",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-14/st-4"
+    },
+    {
+     "tekst": "Ukoliko se koristi metod „Query on Release” operator fiksne telekomunikacione mreže koji primi signalizacioni zahtev za uspostavljanje poziva prema prenetom broju, odbiće zahtev za uspostavljanje takvog poziva u skladu sa ITU-T preporukom Q.769.1, signalizacionom porukom s uzročnom vrednošću #14 (Release cause value #14) određenom ITU-T preporukom Q.850.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-14/st-5"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. USMERAVANJE POZIVA PREMA PRENETIM BROJEVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Operator kod koga je započet poziv, odnosno operator koji je prihvatio dolazni međunarodni ili nacionalni poziv prema prenetom broju, odgovoran je za ispravno usmeravanje tog poziva direktno prema operatoru kod koga se preneti broj nalazi u skladu sa metodama usmeravanja iz člana 14. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-15/st-1"
+    },
+    {
+     "tekst": "Operatori su obavezni da pozive prema prenetim brojevima usmeravaju na isti način kao i pozive prema neprenetim brojevima operatora primaoca broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-15/st-2"
+    },
+    {
+     "tekst": "Agencija ne snosi odgovornost za pogrešno usmerene pozive prema prenetim brojevima.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-15/st-3"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. NAKNADE I PRAVA OPERATORA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pretplatnik je u obavezi da plati naknadu za uslugu prenosa broja u iznosu ne većem od 165,00 dinara bez PDV-a operatoru primaocu broja. Operator davalac broja ne može zahtevati od pretplatnika naknadu troškova za prenos broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-16/st-1"
+    },
+    {
+     "tekst": "Operator primalac broja dužan je da plati naknadu u iznosu od 1.000,00 dinara bez PDV-a, operatoru davaocu broja po izvršenom prenosu broja, osim u slučaju kada je zahtev za prenos broja pridružen zahtevu za potpuni raščlanjeni pristup lokalnoj petlji i kada ova naknada iznosi 500,00 dinara.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-16/st-2"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. NAKNADE I PRAVA OPERATORA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Operatori ne mogu pozive prema prenetim brojevima naplaćivati više od poziva prema neprenetim brojevima u istoj telefonskoj mreži, koji se upotrebljavaju za pružanje istih telefonskih usluga.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-17/st-1"
+    },
+    {
+     "tekst": "Ugovorom o interkonekciji operatori ne mogu određivati veće cene za pozive prema prenetim brojevima, u odnosu na pozive prema neprenetim brojevima, koji se upotrebljavaju za pružanje istih telefonskih usluga.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-17/st-2"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. NAKNADE I PRAVA OPERATORA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Matični operator broja ostaje zadužen za dodeljeni broj i kada se taj broj prenese kod operatora primaoca broja i plaća za to odgovarajuću naknadu koja je propisana opštim aktom Agencije.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-18/st-1"
+    },
+    {
+     "tekst": "Operator primalac broja dužan je da matičnom operatoru broja plaća godišnju naknadu u iznosu koji je određen opštim aktom Agencije koji uređuje visinu godišnje naknade za korišćenje numeracije, za svaki broj koji je prenet u njegovu mrežu, srazmerno broju dana u godini koliko se dugo taj preneti broj koristi u telefonskoj mreži primaoca broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-18/st-2"
+    },
+    {
+     "tekst": "U slučaju prekida korišćenja prenetog broja, operator primalac broja je dužan da u roku ne dužem od sedam radnih dana od dana deaktiviranja broja, obavesti centralnu bazu i matičnog operatora broja, čime je taj broj vraćen matičnom operatoru broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-18/st-3"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. OBAVEŠTAVANJE PRETPLATNIKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Operatori su dužni da učine javno dostupnim, objavljivanjem u sredstvima javnog informisanja, na svojim Internet stranicama i slično, adrese i radno vreme korisničkih centara (poslovnica) u kojima se primaju zahtevi za prenos brojeva i način primanja zahteva u elektronskom obliku, kada isti bude realizovan.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-19/st-1"
+    },
+    {
+     "tekst": "Operatori su dužni da informacije o prenetim brojevima i cenama poziva prema tim brojevima učine dostupnim na upit svojim pretplatnicima preko Internet stranica i davanjem informacija preko pozivnih centara, a mogu se koristiti i drugi vidovi javnog obaveštavanja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-19/st-2"
+    },
+    {
+     "tekst": "Operatori treba da, u skladu sa svojim tehničkim mogućnostima, obezbede automatsku govornu poruku sledećeg sadržaja: „Broj je prenet kod operatora X”. Ova poruka se ne tarifira.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-19/st-3"
+    },
+    {
+     "tekst": "Poruku iz prethodnog stava operator može na zahtev pretplatnika da aktivira ili deaktivira.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-19/st-4"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "VIII. PRELAZNA I ZAVRŠNA ODREDBA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Obavezuju se operatori da obezbede uslove za pružanje usluge prenosivosti broja u javnim telefonskim mrežama na fiksnoj lokaciji do početka primene ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-20/st-1"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "VIII. PRELAZNA I ZAVRŠNA ODREDBA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjivaće se od 1. decembra 2012. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-21/st-1"
+    },
+    {
+     "tekst": "Broj 1-01-3400-7/11",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-21/st-2"
+    },
+    {
+     "tekst": "U Beogradu 24. juna 2011. godine",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-21/st-3"
+    },
+    {
+     "tekst": "Predsednik",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-21/st-4"
+    },
+    {
+     "tekst": "Upravnog odbora,",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-21/st-5"
+    },
+    {
+     "tekst": "prof. dr Jovan Radunović, s.r.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-21/st-6"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-u-javnim-telefonskim-mrezama-na-fiksnoj-lokaciji/cl-21"
+  }
+ ],
+ "napomene_redakcije": []
+}

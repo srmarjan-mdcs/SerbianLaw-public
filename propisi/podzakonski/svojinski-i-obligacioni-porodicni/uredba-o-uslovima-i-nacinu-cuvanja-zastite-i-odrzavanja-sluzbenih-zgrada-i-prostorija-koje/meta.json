@@ -1,0 +1,68 @@
+{
+  "id": "uredba-o-uslovima-i-nacinu-cuvanja-zastite-i-odrzavanja-sluzbenih-zgrada-i-prostorija-koje",
+  "naziv": "Uredba o uslovima i načinu čuvanja, zaštite i održavanja službenih zgrada i prostorija koje koriste savezni organi",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 39. Zakona o pravima i dužnostima saveznih organa u pogledu sredstava u društvenoj svojini koja oni korist („Službeni list SFRJ“, br. 56/80 i 64/86), Savezno izvršno veće donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "1. Oblici svojine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "32/1987",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1987-05-08"
+    },
+    {
+      "broj": "77/1987",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1987-11-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "77/1987",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d7a4ae92-f894-4637-a46f-fb63efa043f8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d7a4ae92-f894-4637-a46f-fb63efa043f8?lawActId=421767",
+    "pis_guid": "d7a4ae92-f894-4637-a46f-fb63efa043f8",
+    "pis_id": 421767,
+    "verzija_guid": "8C33EC88-A91B-47A7-AF6F-88D698BBA021",
+    "eli": "/eli/rep/slsfrj/vlada/uredba/1987/32/2",
+    "glasnici_u_pis": [
+      "32/1987",
+      "77/1987"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "43f010d75de014a3db2faf13a609a71643940fc18ae784d54c3c03f040ac1e4c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}
