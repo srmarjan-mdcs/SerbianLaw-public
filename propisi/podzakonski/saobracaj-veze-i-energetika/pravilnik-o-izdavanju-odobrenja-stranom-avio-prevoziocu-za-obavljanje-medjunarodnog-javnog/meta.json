@@ -46,7 +46,7 @@
       "broj": "123/2026",
       "opis": null,
       "uloga": "izmene",
-      "datum_objave": null
+      "datum_objave": "2026-12-11"
     }
   ],
   "verzija": {
@@ -67,25 +67,19 @@
       "93/2026",
       "123/2026"
     ],
-    "preuzeto": "2026-12-11",
+    "preuzeto": "2026-12-24",
     "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
-    "sha256_izvorni_txt": "707a6b64edbd550a50bfb891bfbf38a8ae474a3c303a2b7e852eeb0df34d964f",
+    "sha256_izvorni_txt": "c3f81396799c8c6e02e79068cb0ce44d841fe421be2d2144ae1e7487a2c19526",
     "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
   },
   "uvoz": {
     "alat": "alati/uvoz_podzakonskih.py",
     "izvor_metapodataka": "registar/podzakonski.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
-    "nedostaje": [
-      "sluzbeni_glasnik[123/2026].datum_objave"
-    ],
+    "nedostaje": [],
     "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
   },
   "problem": [
-    {
-      "kod": "glasnik_razlika",
-      "opis": "zaglavlje teksta: 8/2019, 32/2026, 93/2026; registar: 8/2019, 32/2026, 93/2026, 123/2026"
-    },
     {
       "kod": "polozaj_nepoznat",
       "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"

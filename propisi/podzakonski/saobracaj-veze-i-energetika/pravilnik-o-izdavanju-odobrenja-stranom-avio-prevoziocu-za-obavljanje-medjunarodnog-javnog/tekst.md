@@ -6,7 +6,7 @@ PRAVILNIK
 
 o izdavanju odobrenja stranom avio-prevoziocu za obavljanje međunarodnog javnog avio-prevoza sa Republikom Srbijom
 
-"Službeni glasnik RS", br. 8 od 8. februara 2019, 32 od 3. aprila 2026, 93 od 28. septembra 2026.
+"Službeni glasnik RS", br. 8 od 8. februara 2019, 32 od 3. aprila 2026, 93 od 28. septembra 2026, 123 od 11. decembra 2026.
 
 ###### Član 1 – Predmet Pravilnika
 
@@ -33,9 +33,7 @@ o izdavanju odobrenja stranom avio-prevoziocu za obavljanje međunarodnog javnog
 - 8) saobraćajno pravo je pravo pristupa tržištu, izraženo kroz dogovorene fizičke ili geografske specifikacije ili njihovu kombinaciju, kojim se određuje ko ili šta može da se prevozi vazduhoplovom duž odobrene rute ili njenog dela. Fizička specifikacija saobraćajnog prava obuhvata pravo prevoza putnika, robe i pošte, odvojeno ili u kombinaciji, a geografska specifikacija saobraćajnog prava se izražava kao jedna od vazduhoplovnih sloboda koje se odnose na pravo obavljanja saobraćaja koje jedna država na svojoj teritoriji daje stranom avio-prevoziocu;
 - 9) serija letova označava više letova koji su ugovoreni istim ugovorom o prevozu;
 - 10) strani avio-prevozilac je avio-prevozilac kojem je strana država izdala sertifikat vazduhoplovnog operatera;
-- 10a) treća vazduhoplovna sloboda je pravo avio-prevozioca da na teritoriji svoje države ukrca putnike, poštu i robu i da ih iskrca na teritoriji druge države;
-- 11) čarter prevoz je vanredni avio-prevoz putnika, prtljaga, pošte i robe koji se obavlja pod posebno dogovorenim uslovima, kao pojedinačni let ili kao serija letova;
-- 11a) četvrta vazduhoplovna sloboda je pravo avio-prevozioca da na teritoriji strane države ukrca putnike, poštu i robu i da ih iskrca na teritoriji svoje države.
+- 11) čarter prevoz je vanredni avio-prevoz putnika, prtljaga, pošte i robe koji se obavlja pod posebno dogovorenim uslovima, kao pojedinačni let ili kao serija letova.
 
 ###### Član 3 – Odobrenje stranom avio-prevoziocu za obavljanje javnog avio-prevoza
 
@@ -44,8 +42,6 @@ o izdavanju odobrenja stranom avio-prevoziocu za obavljanje međunarodnog javnog
 <a id="cl3-st2"></a>Odobrenje iz stava 1. ovog člana se ne izdaje u slučaju preleta preko teritorije Republike Srbije ili u slučaju sletanja u nekomercijalne svrhe na teritoriju Republike Srbije, ako je vazduhoplov registrovan u državi članici Međunarodne organizacije civilnog vazduhoplovstva (ICAO) i ako avio-prevozilac koji koristi vazduhoplov poseduje sertifikat vazduhoplovnog operatera koji je izdat od strane države članice ICAO.
 
 <a id="cl3-st3"></a>Odobrenje iz stava 1. ovog člana za redovan javni avio-prevoz se izdaje u skladu sa saobraćajnim pravima koja proizlaze iz potvrđenog međunarodnog ugovora.
-
-<a id="cl3-st4"></a>U slučaju da se međunarodnim ugovorom omogućava avio-prevoziocima strana ugovornica da obavljaju redovan javni avio-prevoz uz korišćenje prava treće i četvrte vazduhoplovne slobode, odobrenje se izdaje za letove koji započinju i koji se završavaju na teritoriji države koja je ovlastila stranog avio-prevozioca, odnosno na teritoriji Evropske unije ukoliko je reč o avio-prevoziocu iz Evropske unije.
 
 ###### Član 4 – Zahtev za izdavanje odobrenja
 
@@ -185,10 +181,6 @@ o izdavanju odobrenja stranom avio-prevoziocu za obavljanje međunarodnog javnog
 ###### Član 15 – Stavljanje van snage odobrenja
 
 <a id="cl15-st1"></a>Odobrenje izdato stranom avio-prevoziocu za obavljanje međunarodnog javnog avio-prevoza sa Republikom Srbijom Direktorat stavlja van snage ako utvrdi da strani avio-prevozilac ne obavlja saobraćaj u skladu sa uslovima utvrđenim u potvrđenom međunarodnom ugovoru i/ili odobrenju, ili ako strani avio-prevozilac više ne ispunjava neki od uslova propisanih zakonom kojim se uređuje vazdušni saobraćaj ili ovim pravilnikom.
-
-###### Član 15a – Prelazna odredba
-
-<a id="cl15a-st1"></a>Na letove stranih avio-prevozilaca koji na dan stupanja na snagu ovog pravilnika započinju i završavaju na teritoriji Republike Srbije, odredba člana 3. stav 4. ovog pravilnika primenjuje se na zahteve za izdavanje odobrenja koji se odnose na saobraćajne periode koji počinju 28. marta 2027. godine ili kasnije.
 
 ###### Član 16 – Prestanak važenja drugih propisa
 

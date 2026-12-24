@@ -6,13 +6,13 @@ PRAVILNIK
 
 o elektronskom fakturisanju
 
-"Službeni glasnik RS", br. 47 od 8. juna 2023, 116 od 26. decembra 2023, 65 od 2. avgusta 2024, 73 od 30. avgusta 2024, 101 od 20. decembra 2024, 107 od 30. decembra 2024, 56 od 27. juna 2025, 85 od 3. oktobra 2025, 30 od 27. marta 2026, 71 od 31. jula 2026.
+"Službeni glasnik RS", br. 47 od 8. juna 2023, 116 od 26. decembra 2023, 65 od 2. avgusta 2024, 73 od 30. avgusta 2024, 101 od 20. decembra 2024, 107 od 30. decembra 2024, 56 od 27. juna 2025, 85 od 3. oktobra 2025, 30 od 27. marta 2026, 71 od 31. jula 2026, 129 od 18. decembra 2026.
 
 ### I. UVODNA ODREDBA
 
 ###### Član 1
 
-<a id="cl1-st1"></a>Ovim pravilnikom bliže se uređuju određena pitanja, odnosno rešenja iz Zakona o elektronskom fakturisanju („Službeni glasnik RS”, br. 44/21, 129/21, 138/22, 92/23, 94/24 i 109/25 – u daljem tekstu: Zakon), a naročito:
+<a id="cl1-st1"></a>Ovim pravilnikom bliže se uređuju određena pitanja, odnosno rešenja iz Zakona o elektronskom fakturisanju („Službeni glasnik RS”, br. 44/21, 129/21, 138/22, 92/23, 94/24, 109/25 i 80/26 – u daljem tekstu: Zakon), a naročito:
 
 - 1) način i postupak registrovanja za pristup sistemu elektronskih faktura;
 - 2) način pristupanja i korišćenja sistema elektronskih faktura;
@@ -22,6 +22,7 @@ o elektronskom fakturisanju
 - 4) minimalni sadržaj elektronske fakture neophodan za njeno procesuiranje kroz sistem, slučajevi u kojima pojedini elementi elektronske fakture mogu biti izostavljeni, slučajevi u kojima je predviđena obaveza iskazivanja dodatnih elemenata, na osnovu drugih propisa kojima se uređuje izdavanje određenih vrsta faktura i forma i način dostave prateće i druge dokumentacije kroz sistem elektronskih faktura (u daljem tekstu: elementi elektronske fakture i prilozi elektronskoj fakturi), kao i druge dokumente u vezi sa transakcijama;
 - 5) način i postupak elektronskog evidentiranja obračuna poreza na dodatu vrednost i korekcije obračuna poreza na dodatu vrednost u sistemu elektronskih faktura;
 - 5a) način i postupak elektronskog evidentiranja prethodnog poreza i korekcije prethodnog poreza u sistemu elektronskih faktura;
+- 5b) način sačinjavanja i postupanje sa preliminarnom poreskom prijavom poreza na dodatu vrednost;
 - 6) postupanje u slučaju nastupanja privremenog prekida u radu sistema elektronskih faktura;
 - 7) korišćenje podataka dostupnih u sistemu elektronskih faktura;
 - 8) način postupanja Centralnog informacionog posrednika;
@@ -39,7 +40,7 @@ o elektronskom fakturisanju
 
 <a id="cl2-st4"></a>Izuzetno od stava 2. ovog člana, ukoliko je prethodno sprovedeno brisanje sa liste korisnika sistema elektronskih faktura, ponovno registrovanje vrši se na zahtev koji subjekt registracije podnosi Centralnom informacionom posredniku, uz navođenje matičnog broja, PIB-a i jedinstvenog broja korisnika javnih sredstava (u daljem tekstu: JBKJS) ukoliko je subjektu registracije dodeljen JBKJS, osim ako ovim pravilnikom nije drukčije propisano.
 
-<a id="cl2-st5"></a>Registrovanje vrši zakonski zastupnik subjekta registracije, poreski punomoćnik stranog lica subjekta registracije određen u skladu sa Zakonom o porezu na dodatu vrednost („Službeni glasnik RS”, br. 84/04, 86/04 – ispravka, 61/05, 61/07, 93/12, 108/13, 68/14 – dr. zakon, 142/14, 83/15, 108/16, 113/17, 30/18, 72/19, 153/20, 138/22, 94/24 i 109/25 – u daljem tekstu: ZPDV), odnosno subjekt registracije lično u slučaju kada je subjekt registracije preduzetnik i drugo fizičko lice.
+<a id="cl2-st5"></a>Registrovanje vrši zakonski zastupnik subjekta registracije, poreski punomoćnik stranog lica subjekta registracije određen u skladu sa Zakonom o porezu na dodatu vrednost („Službeni glasnik RS”, br. 84/04, 86/04 – ispravka, 61/05, 61/07, 93/12, 108/13, 68/14 – dr. zakon, 142/14, 83/15, 108/16, 113/17, 30/18, 72/19, 153/20, 138/22, 94/24, 109/25 i 80/26 – u daljem tekstu: ZPDV), odnosno subjekt registracije lično u slučaju kada je subjekt registracije preduzetnik i drugo fizičko lice.
 
 ###### Član 3
 
@@ -120,16 +121,16 @@ o elektronskom fakturisanju
 - 1) obveznik PDV, ako je subjekt obveznik PDV u skladu sa ZPDV;
 - 2) nije obveznik PDV, ako subjekt nije obveznik PDV u skladu sa ZPDV.
 
-<a id="cl9a-st2"></a>Subjekt iz stava 1. tačka 1) ovog člana iskazuje podatak o datumu otpočinjanja PDV aktivnosti i opredeljuje poreski period za koji podnosi poresku prijavu PDV u skladu sa ZPDV, i to:
+<a id="cl9a-st2"></a>Subjekt iz stava 1. tačka 1) ovog člana opredeljuje poreski period za koji podnosi poresku prijavu PDV u skladu sa ZPDV, i to:
 
 - 1) kalendarski mesec;
 - 2) kalendarsko tromesečje.
 
 <a id="cl9a-st3"></a>Ako više korisnika sistema elektronskih faktura posluje pod istim PIB-om, zakonski zastupnik poreskog obveznika obaveštava Centralnog informacionog posrednika koji od tih korisnika može da opredeli status subjekta iz stava 1. ovog člana.
 
-<a id="cl9a-st4"></a>Ako dođe do promene statusa subjekta iz stava 1. ovog člana, odnosno promene poreskog perioda iz stava 2. ovog člana, korisnik sistema elektronskih faktura usklađuje status subjekta u Zakonom propisanom roku.
+<a id="cl9a-st4"></a>Korisnik koji može da opredeli status subjekta u smislu stava 3. ovog člana opredeljuje i poreski period za koji podnosi poresku prijavu PDV iz stava 2. ovog člana.
 
-<a id="cl9a-st5"></a>Podatak o datumu otpočinjanja PDV aktivnosti iz stava 2. ovog člana je podatak o datumu otpočinjanja PDV aktivnosti u skladu sa ZPDV, a ako je obveznik PDV više puta otpočinjao PDV aktivnost, podatak o datumu otpočinjanja PDV aktivnosti je podatak o poslednjem datumu otpočinjanja PDV aktivnosti.
+<a id="cl9a-st5"></a>Ako dođe do promene statusa subjekta iz stava 1. ovog člana, odnosno promene poreskog perioda iz stava 2. ovog člana, korisnik sistema elektronskih faktura usklađuje status subjekta u Zakonom propisanom roku.
 
 ###### Član 9b – glasnik RS, broj 65/2024
 
@@ -267,7 +268,7 @@ o elektronskom fakturisanju
 
 <a id="cl13-st8"></a>Ako se izdaje elektronska faktura sa odgovarajućom poreskom kategorijom, iznos koji se ne naplaćuje (u novcu, dobrima, odnosno uslugama) iskazuje se upotrebom poreske kategorije N uz unos podatka o šifri za primenu te poreske kategorije (npr. za promet za koji postoji obaveza plaćanja poreza po odbitku u skladu sa zakonom).
 
-<a id="cl13-st9"></a>Prilikom upotrebe poreske kategorije iz stava 2. tačka 9) ovog člana iskazuju se negativni brojevi, dok se prilikom upotrebe poreskih kategorija iz stava 2. tač. 1)–8) ovog člana iskazuju isključivo pozitivni brojevi.
+<a id="cl13-st9"></a>Prilikom upotrebe poreske kategorije iz stava 2. tačka 9) ovog člana iskazuju se negativni brojevi, dok se prilikom upotrebe poreskih kategorija iz stava 2. tač. 1)–8) ovog člana negativni brojevi ne iskazuju.
 
 ###### Član 14
 
@@ -413,6 +414,10 @@ o elektronskom fakturisanju
 
 <a id="cl20a-st5"></a>U slučaju transakcija iz stava 3. tač. 8) i 10) ovog člana sa fizičkim licem koje nije obveznik PDV, kao podatak o identifikatoru lica navodi se „1” (jedan).
 
+###### Član 20b
+
+<a id="cl20b-st1"></a>Ako više korisnika sistema elektronskih faktura posluje pod istim PIB-om, svaka od evidencija iz člana 18. stav 4. ovog pravilnika mora imati broj različit od brojeva dodeljenih ostalim evidencijama istog obveznika PDV.
+
 ###### Član 21
 
 <a id="cl21-st1"></a>Zbirna evidencija PDV, Pojedinačna evidencija PDV – interni račun i Pojedinačna evidencija PDV koja se odnosi na isporuke, koriguju se u slučaju pogrešno ili nepotpuno iskazanih podataka, u skladu sa ovim pravilnikom.
@@ -491,22 +496,24 @@ o elektronskom fakturisanju
 
 <a id="cl28a-st3"></a>Elektronsko evidentiranje prethodnog poreza ne vrši se za period kraći od poreskog perioda – kalendarskog meseca, odnosno kalendarskog tromesečja (poreski period u kojem je otpočeta PDV aktivnost i poreski period u kojem je prestala PDV aktivnost obveznika PDV).
 
-<a id="cl28a-st4"></a>Elektronsko evidentiranje prethodnog poreza vrši se unosom, odnosno automatskim unosom određenih podataka za odgovarajući poreski period preko korisničkog, odnosno aplikativnog interfejsa Evidencije prethodnog poreza u okviru sistema elektronskih faktura.
+<a id="cl28a-st4"></a>Poreskim periodom u kojem je otpočeta PDV aktivnost, odnosno poreskim periodom u kojem je prestala PDV aktivnost obveznika PDV, za svrhu primene pravila koja se odnose na elektronsko evidentiranje prethodnog poreza i sačinjavanje preliminarne poreske prijave, smatra se poreski period u kojem je obveznik PDV opredelio status subjekta u smislu da je obveznik PDV, odnosno da nije obveznik PDV, u skladu sa ovim pravilnikom.
 
-<a id="cl28a-st5"></a>Posle izvršenog elektronskog evidentiranja prethodnog poreza za određeni poreski period, podaci iz stava 4. ovog člana iskazuju se u Evidenciji prethodnog poreza za odgovarajući poreski period uzimajući u obzir dan kada je Evidenciji prethodnog poreza dodeljen status: evidentirano.
+<a id="cl28a-st5"></a>Elektronsko evidentiranje prethodnog poreza vrši se unosom, odnosno automatskim unosom određenih podataka za odgovarajući poreski period preko korisničkog, odnosno aplikativnog interfejsa Evidencije prethodnog poreza u okviru sistema elektronskih faktura.
 
-<a id="cl28a-st6"></a>Podaci koji se odnose na nabavku dobara i usluga od obveznika PDV – poreskog dužnika evidentiraju se zbirno po izvorima – vrstama računa, i to:
+<a id="cl28a-st6"></a>Posle izvršenog elektronskog evidentiranja prethodnog poreza za određeni poreski period, podaci iz stava 5. ovog člana iskazuju se u Evidenciji prethodnog poreza za odgovarajući poreski period uzimajući u obzir dan kada je Evidenciji prethodnog poreza dodeljen status: evidentirano.
+
+<a id="cl28a-st7"></a>Podaci koji se odnose na nabavku dobara i usluga od obveznika PDV – poreskog dužnika evidentiraju se zbirno po izvorima – vrstama računa, i to:
 
 - 1) elektronskim fakturama;
 - 2) fiskalnim računima;
 - 3) drugim računima.
 
-<a id="cl28a-st7"></a>Podaci koji se odnose na nabavku dobara i usluga od stranog lica, odnosno obveznika PDV, po osnovu koje je primalac dobara, odnosno usluga poreski dužnik, evidentiraju se zbirno iz pojedinačnih evidencija PDV – internih računa, i to:
+<a id="cl28a-st8"></a>Podaci koji se odnose na nabavku dobara i usluga od stranog lica, odnosno obveznika PDV, po osnovu koje je primalac dobara, odnosno usluga poreski dužnik, evidentiraju se zbirno iz pojedinačnih evidencija PDV – internih računa, i to:
 
 - 1) internih računa – strano lice;
 - 2) internih računa – obveznik PDV.
 
-<a id="cl28a-st8"></a>Podaci u Evidenciji prethodnog poreza iskazuju se u dinarima, sa najviše dve decimale.
+<a id="cl28a-st9"></a>Podaci u Evidenciji prethodnog poreza iskazuju se u dinarima, sa najviše dve decimale.
 
 ###### Član 28b
 
@@ -553,7 +560,7 @@ o elektronskom fakturisanju
 - 3) odluke poreskog organa;
 - 4) povećanja srazmernog poreskog odbitka u poslednjem poreskom periodu kalendarske godine ili poslednjem poreskom periodu;
 - 5) sticanja prava na odbitak prethodnog poreza kod evidentiranja za obavezu plaćanja PDV;
-- 6) druge promene koja dovodi do povećanja odbitka prethodnog poreza , osim po osnovu storniranja.
+- 6) druge promene koja dovodi do povećanja odbitka prethodnog poreza , osim po osnovu storniranja (npr. PDV iskazan u avansnom računu u slučaju iz člana 28. stav 8. ZPDV).
 
 <a id="cl28b-st9"></a>Podaci koji se odnose na ispravku odbitka prethodnog poreza – smanjenje su podaci o smanjenju prethodnog poreza po osnovu:
 
@@ -569,9 +576,13 @@ o elektronskom fakturisanju
 
 <a id="cl28v-st1"></a>Automatski unos podataka vrši se po isteku poreskog perioda za koji se vrši elektronsko evidentiranje prethodnog poreza, najkasnije 12. dana kalendarskog meseca koji sledi tom poreskom periodu, postupanjem obveznika PDV.
 
-<a id="cl28v-st2"></a>Prilikom automatskog unosa evidentiraju se podaci sa stanjem na dan koji prethodi danu automatskog unosa.
+<a id="cl28v-st2"></a>Prilikom automatskog unosa podataka za određeni poreski period evidentiraju se podaci počev od dana kada je izvršeno elektronsko evidentiranje prethodnog poreza za prethodni poreski period u skladu sa ovim pravilnikom, sa stanjem na dan koji prethodi danu automatskog unosa podataka za poreski period za koji se vrši evidentiranje prethodnog poreza.
 
-<a id="cl28v-st3"></a>Izuzetno od stava 2. ovog člana, ako se elektronsko evidentiranje prethodnog poreza vrši posle 10. dana kalendarskog meseca koji sledi poreskom periodu za koji se evidentira prethodni porez, prilikom automatskog unosa evidentiraju se podaci sa stanjem na 10. dan tog kalendarskog meseca.
+<a id="cl28v-st3"></a>Izuzetno od stava 2. ovog člana, ako:
+
+- 1) je za određeni poreski period izvršeno evidentiranje prethodnog poreza u skladu sa ovim pravilnikom, ali za taj poreski period nije podneta poreska prijava u roku određenom ZPDV, automatski unos podataka u evidenciju prethodnog poreza za naredni poreski period vrši se počev od 11. dana kalendarskog meseca koji sledi poreskom periodu za koji nije podneta poreska prijava;
+- 2) za određeni poreski period nije izvršeno evidentiranje prethodnog poreza u skladu sa ovim pravilnikom, automatski unos podataka u evidenciju prethodnog poreza za naredni poreski period vrši se počev od 11. dana kalendarskog meseca koji sledi poreskom periodu za koji nije izvršeno elektronsko evidentiranje prethodnog poreza;
+- 3) se elektronsko evidentiranje prethodnog poreza vrši posle 10. dana kalendarskog meseca koji sledi poreskom periodu za koji se evidentira prethodni porez, prilikom automatskog unosa evidentiraju se podaci sa stanjem na 10. dan tog kalendarskog meseca.
 
 <a id="cl28v-st4"></a>Podaci koji se automatski unose odnose se na:
 
@@ -593,7 +604,7 @@ o elektronskom fakturisanju
 
 <a id="cl28g-st1"></a>Elektronsko evidentiranje prethodnog poreza koriguje se u slučaju pogrešno ili nepotpuno iskazanih podataka, sa izuzetkom podataka koji se automatski unose.
 
-<a id="cl28g-st2"></a>Elektronsko evidentiranje prethodnog poreza može se korigovati i po isteku roka za elektronsko evidentiranje prethodnog poreza.
+<a id="cl28g-st2"></a>Elektronsko evidentiranje prethodnog poreza može se korigovati i po isteku roka za elektronsko evidentiranje prethodnog poreza, sa stanjem na dan koji prethodi danu kada je evidenciji prethodnog poreza dodeljen status „evidentirano”, a najkasnije sa stanjem na 10. dan kalendarskog meseca koji sledi poreskom periodu za koji se vrši elektronsko evidentiranje prethodnog poreza i njegovo korigovanje.
 
 <a id="cl28g-st3"></a>Prilikom korigovanja elektronskog evidentiranja prethodnog poreza vrši se i ažuriranje podataka koji su automatski uneti, osim ako se korigovanje vrši po isteku roka za sačinjavanje preliminarne poreske prijave u skladu sa propisima kojima se uređuje PDV (u daljem tekstu: preliminarna poreska prijava) kada se ne vrši ažuriranje.
 
@@ -603,23 +614,24 @@ o elektronskom fakturisanju
 
 ###### Član 28đ
 
-<a id="cl28đ-st1"></a>Na dan sačinjavanja preliminarne poreske prijave vrši se elektronsko evidentiranje prethodnog poreza ako pre tog dana nije izvršeno, odnosno njegovo korigovanje, odnosno ažuriranje.
+<a id="cl28đ-st1"></a>Evidencija prethodnog poreza može biti u statusu: evidentirano i korigovano.
 
-<a id="cl28đ-st2"></a>Izuzetno od stava 1. ovog člana, ako:
+<a id="cl28đ-st2"></a>Evidenciji prethodnog poreza dodeljuje se status: evidentirano po izvršenom elektronskom evidentiranju prethodnog poreza, odnosno status: korigovano ako je korisnik sistema elektronskih faktura korigovao iskazane podatke.
 
-- 1) se preliminarna poreska prijava sačinjava po isteku roka za elektronsko evidentiranje prethodnog poreza, u tom slučaju ne može se izvršiti elektronsko evidentiranje prethodnog poreza, već isključivo njegovo korigovanje, odnosno ažuriranje;
-- 2) je preliminarna poreska prijava dostavljena poreskom organu u skladu sa propisima kojima se uređuje PDV, tog dana, posle dostavljanja preliminarne poreske prijave, ne može se izvršiti korigovanje, odnosno ažuriranje elektronskog evidentiranja prethodnog poreza;
-- 3) je podneta poreska prijava u roku određenom ZPDV, ne može se izvršiti ažuriranje, već isključivo korigovanje elektronskog evidentiranja prethodnog poreza.
+<a id="cl28đ-st3"></a>Elektronsko evidentiranje prethodnog poreza u skladu sa ovim pravilnikom, odnosno sa stanjem na dan koji je propisan ovim pravilnikom, može se izvršiti svakog dana od 9.00 do 24.00 časova.
 
 ###### Član 28d
 
-<a id="cl28d-st1"></a>Evidencija prethodnog poreza može biti u statusu: evidentirano i korigovano.
+<a id="cl28d-st1"></a>Na dan sačinjavanja preliminarne poreske prijave vrši se elektronsko evidentiranje prethodnog poreza ako pre tog dana nije izvršeno, a ako je izvršeno vrši se njegovo ažuriranje, odnosno korigovanje.
 
-<a id="cl28d-st2"></a>Evidenciji prethodnog poreza dodeljuje se status: evidentirano po izvršenom elektronskom evidentiranju prethodnog poreza, odnosno status: korigovano ako je korisnik sistema elektronskih faktura korigovao iskazane podatke.
+<a id="cl28d-st2"></a>Izuzetno od stava 1. ovog člana, ako:
 
-<a id="cl28d-st3"></a>Elektronsko evidentiranje prethodnog poreza u skladu sa ovim pravilnikom, odnosno sa stanjem na dan koji je propisan ovim pravilnikom, može se izvršiti svakog dana od 09.00 do 24.00 časova.
+- 1) se preliminarna poreska prijava sačinjava po isteku roka za elektronsko evidentiranje prethodnog poreza, u tom slučaju ne može se izvršiti elektronsko evidentiranje prethodnog poreza, već isključivo njegovo korigovanje, odnosno ažuriranje;
+- 2) je preliminarna poreska prijava dostavljena poreskom organu u skladu sa propisima kojima se uređuje PDV, tog dana, posle dostavljanja preliminarne poreske prijave, ne može se izvršiti korigovanje niti ažuriranje elektronskog evidentiranja prethodnog poreza;
+- 3) je podneta poreska prijava u roku određenom ZPDV, počev od dana koji sledi danu podnošenja poreske prijave ne može se izvršiti ažuriranje, već isključivo korigovanje elektronskog evidentiranja prethodnog poreza;
+- 4) poreska prijava nije podneta u roku određenom ZPDV, počev od dana koji sledi danu kada je istekao rok za podnošenje poreske prijave ne može se izvršiti ažuriranje, već isključivo korigovanje elektronskog evidentiranja prethodnog poreza.
 
-### VII. KORIŠĆENJE PODATAKA IZ SISTEMA ELEKTRONSKIH FAKTURA
+### VII. NAČIN SAČINJAVANJA I POSTUPANJE SA PRELIMINARNOM PORESKOM PRIJAVOM U SISTEMU ELEKTRONSKIH FAKTURA
 
 ###### Član 29
 
@@ -641,15 +653,58 @@ o elektronskom fakturisanju
 
 <a id="cl29-st7"></a>U Obrascu PPP PDV, Obrascu Prilog 1 i Obrascu Prilog 2 iznosi se unose, odnosno iskazuju u dinarima, bez decimala.
 
-<a id="cl29-st8"></a>Sačinjavanje preliminarne poreske prijave može se izvršiti svakog dana od 09.00 do 24.00 časova.
+<a id="cl29-st8"></a>Iznosi u dinarima bez decimala iz stava 7. ovog člana dobijaju se primenom aritmetičkog pravila zaokruživanja.
+
+<a id="cl29-st9"></a>U Obrascu Prilog 1 i Obrascu Prilog 2 vrši se zaokruživanje iznosa u smislu stava 8. ovog člana, dok se u Obrazac PPP PDV unose zaokruženi iznosi iz Obrasca Priloga 1 i Obrasca Priloga 2.
+
+<a id="cl29-st10"></a>Sačinjavanje preliminarne poreske prijave može se izvršiti svakog dana od 09.00 do 24.00 časova.
 
 ###### Član 29a
 
-<a id="cl29a-st1"></a>Državnim organima i organizacijama, organima i organizacijama autonomne pokrajine, organima i organizacijama jedinica lokalne samouprave, javnim preduzećima, posebnim organima preko kojih se ostvaruje regulatorna funkcija i pravnim i fizičkim licima kojima su poverena javna ovlašćenja (u daljem tekstu: organ), kao i subjektima javnog sektora koji su ugovorne strane u okvirnim sporazumima u smislu člana 5. stav 3. Zakona, biće dostavljeni podaci iz sistema elektronskih faktura samo ako su im ti podaci neophodni za vršenje poslova iz svoje nadležnosti, a te podatke mogu obrađivati isključivo u svrhe nesmetanog obavljanja poslova iz svoje nadležnosti i to samo u onoj meri u kojoj je to neophodno.
+<a id="cl29a-st1"></a>Automatski unos podataka u Obrazac Prilog 1, u odgovarajuća polja, za određeni poreski period, vrši se na sledeći način:
 
-<a id="cl29a-st2"></a>Preliminarna poreska prijava dostavlja se poreskom organu na njegov zahtev u skladu sa propisima kojima se uređuje PDV.
+- 1) u odeljak 1. Promet dobara i usluga za koji postoji obaveza obračunavanja PDV i obračunati PDV, osim PDV za promet za koji je primalac poreski dužnik, automatski se unose podaci iz:
+  - (1) elektronskih faktura – faktura, dokumenata o povećanju i avansnih faktura, koje sadrže stavke sa poreskom kategorijom S10, odnosno S20, za transakcije za koje je nastala PDV obaveza u poreskom periodu za koji se sačinjava preliminarna poreska prijava, a koje su izdate zaključno sa danom koji prethodi danu sačinjavanja preliminarne poreske prijave,
+  - (2) elektronskih faktura – faktura, dokumenata o povećanju, dokumenata o smanjenju i avansnih faktura koje sadrže stavke sa poreskim kategorijama AE10 i AE20, za transakcije nastale u poreskom periodu za koji se sačinjava preliminarna poreska prijava, a koje su izdate zaključno sa danom koji prethodi danu sačinjavanja preliminarne poreske prijave,
+  - (3) Zbirne evidencije PDV, iz odgovarajućih polja, sačinjene zaključno sa danom koji prethodi danu sačinjavanja preliminarne poreske prijave, a najkasnije zaključno sa 12. danom kalendarskog meseca koji sledi poreskom periodu za koji se sačinjava preliminarna poreska prijava, pri čemu se korigovani podaci uzimaju u obzir ukoliko je korigovanje izvršeno u propisanom roku za elektronsko evidentiranje obračuna PDV,
+  - (4) pojedinačnih evidencija PDV koje se odnose na isporuke, u kojima je kao tip dokumenta naveden: „faktura” i „avansna faktura”, sačinjenih zaključno sa danom koji prethodi danu sačinjavanja preliminarne poreske prijave, a najkasnije zaključno sa 12. danom kalendarskog meseca koji sledi poreskom periodu za koji se sačinjava preliminarna poreska prijava;
+- 2) u odeljak 2. Promet dobara i usluga za koji je primalac poreski dužnik, automatski se unose podaci iz:
+  - (1) pojedinačnih evidencija PDV – internih računa sa osnovom odabira „promet” i „avans” za poreski period za koji se sačinjava preliminarna poreska prijava, koje su sačinjene zaključno sa danom koji prethodi danu sačinjavanja preliminarne poreske prijave, a najkasnije zaključno sa 12. danom kalendarskog meseca koji sledi poreskom periodu za koji se sačinjava preliminarna poreska prijava,
+  - (2) Zbirne evidencije PDV, iz odgovarajućih polja, sačinjene zaključno sa danom koji prethodi danu sačinjavanja preliminarne poreske prijave, a najkasnije zaključno sa 12. danom kalendarskog meseca koji sledi poreskom periodu za koji se sačinjava preliminarna poreska prijava, pri čemu se korigovani podaci uzimaju u obzir ukoliko je korigovanje izvršeno u roku za elektronsko evidentiranje obračuna PDV u skladu sa zakonom;
+- 3) u odeljak 3. Promet dobara i usluga za koji je propisano poresko oslobođenje sa pravom na odbitak prethodnog poreza, automatski se unose podaci iz elektronskih faktura – faktura, dokumenata o povećanju, dokumenata o smanjenju i avansnih faktura koje sadrže stavke sa poreskim kategorijama Z, SS (sa šifrom: PDV-RS-36b-4) i O (sa šifrom PDV-RS-61), za transakcije nastale u poreskom periodu za koji se sačinjava preliminarna poreska prijava, a koje su izdate zaključno sa danom koji prethodi danu sačinjavanja preliminarne poreske prijave;
+- 4) u odeljak 4. Promet dobara i usluga za koji je propisano poresko oslobođenje bez prava na odbitak prethodnog poreza, automatski se unose podaci iz elektronskih faktura – faktura, dokumenata o povećanju, dokumenata o smanjenju i avansnih faktura koje sadrže stavke sa poreskom kategorijom E, za transakcije nastale u poreskom periodu za koji se sačinjava preliminarna poreska prijava, a koje su izdate zaključno sa danom koji prethodi danu sačinjavanja preliminarne poreske prijave;
+- 5) u odeljak 5. Promet dobara i usluga koji ne podleže PDV, automatski se unose podaci iz elektronskih faktura – faktura, dokumenata o povećanju, dokumenata o smanjenju i avansnih faktura koje sadrže stavke sa odgovarajućom poreskom kategorijom O (osim šifre PDV-RS-61) ili R, za transakcije nastale u poreskom periodu za koji se sačinjava preliminarna poreska prijava, a koje su izdate zaključno sa danom koji prethodi danu sačinjavanja preliminarne poreske prijave;
+- 6) u odeljak 6. Nabavka dobara i usluga, osim uvoza, odnosno dopremanja dobara i nabavke od poljoprivrednika, u pododeljke 6a Nabavka dobara i usluga u Republici od obveznika PDV – promet za koji je poreski dužnik isporučilac dobara, odnosno pružalac usluga i 6b Nabavka dobara i usluga u Republici – promet za koji je poreski dužnik primalac dobara, odnosno usluga automatski se unose podaci iz odgovarajućih polja Evidencije prethodnog poreza sačinjene za poreski period za koji se sačinjava preliminarna poreska prijava, a u pododeljak 6v Sticanje celokupne, odnosno dela imovine u skladu sa članom 6. stav 1. tačka 1) ZPDV i nabavka dobara i usluga u skladu sa članom 6a ZPDV, uključujući i povećanje, odnosno smanjenje automatski se unose podaci iz primljenih elektronskih faktura (faktura, dokumenata o povećanju i dokumenata o smanjenju) sa poreskom kategorijom R (sa šifrom PDV-RS-6-1-1, odnosno PDV-RS-6a), za transakcije nastale u poreskom periodu za koji se sačinjava preliminarna poreska prijava, odnosno u nekom od prethodnih poreskih perioda, a koje su izdate zaključno sa danom koji prethodi danu sačinjavanja preliminarne poreske prijave, a najkasnije 10. dana kalendarskog meseca koji sledi poreskom periodu za koji se sačinjava preliminarna poreska prijava;
+- 7) u odeljak 7. PDV za uvoz, odnosno dopremanje dobara stavljenih u slobodan promet u skladu sa carinskim propisima automatski se unose podaci iz odgovarajućih polja Evidencije prethodnog poreza sačinjene za poreski period za koji se sačinjava preliminarna poreska prijava;
+- 8) u odeljak 8. PDV nadoknada plaćena poljoprivredniku, uključujući i povećanje automatski se unose podaci iz odgovarajućih polja Evidencije prethodnog poreza sačinjene za poreski period za koji se sačinjava preliminarna poreska prijava;
+- 9) u odeljak 10. PDV koji se može odbiti kao prethodni porez i ispravke odbitka prethodnog poreza automatski se unose podaci iz odgovarajućih polja Evidencije prethodnog poreza sačinjene za poreski period za koji se sačinjava preliminarna poreska prijava.
 
-<a id="cl29a-st3"></a>Pristup podacima iz sistema elektronskih faktura vrši se u skladu sa odredbama i procedurama predviđenim propisima kojima se uređuje obavljanje poslova uprave organa kojima su poverena javna ovlašćenja upotrebom informaciono-komunikacionih tehnologija.
+<a id="cl29a-st2"></a>Automatski unos podataka vrši se za odgovarajući poreski period iz:
+
+- 1) elektronskih faktura, nezavisno od njihovog statusa;
+- 2) pojedinačnih evidencija PDV u statusu „evidentirano” i „stornirano”;
+- 3) Zbirne evidencije PDV u statusu „evidentirano”;
+- 4) Evidencije prethodnog poreza u statusu „evidentirano”.
+
+<a id="cl29a-st3"></a>Automatski unos podataka za odgovarajući poreski period vrši se i po osnovu storniranja elektronskih faktura sa poreskim kategorijama AE10, AE20, Z, SS (sa šifrom: PDV-RS-36b-4), E, O i R, izvršenog zaključno sa danom koji prethodi danu sačinjavanja preliminarne poreske prijave za taj poreski period.
+
+###### Član 29b
+
+<a id="cl29b-st1"></a>Obveznik PDV odgovarajućom radnjom u sistemu elektronskih faktura dostavlja preliminarnu poresku prijavu poreskom organu.
+
+<a id="cl29b-st2"></a>Obveznik PDV koji je dostavio preliminarnu poresku prijavu poreskom organu, tog dana ne može podneti novi zahtev za sačinjavanje preliminarne poreske prijave.
+
+<a id="cl29b-st3"></a>Posle podnošenja poreske prijave PDV, odnosno po isteku roka za podnošenje poreske prijave PDV za određeni poreski period, obveznik PDV ne može podneti zahtev za sačinjavanje preliminarne poreske prijave za taj poreski period.
+
+#### VIIA KORIŠĆENJE PODATAKA IZ SISTEMA ELEKTRONSKIH FAKTURA
+
+###### Član 29v
+
+<a id="cl29v-st1"></a>Državnim organima i organizacijama, organima i organizacijama autonomne pokrajine, organima i organizacijama jedinica lokalne samouprave, javnim preduzećima, posebnim organima preko kojih se ostvaruje regulatorna funkcija i pravnim i fizičkim licima kojima su poverena javna ovlašćenja (u daljem tekstu: organ), kao i subjektima javnog sektora koji su ugovorne strane u okvirnim sporazumima u smislu člana 5. stav 4. Zakona, biće dostavljeni podaci iz sistema elektronskih faktura samo ako su im ti podaci neophodni za vršenje poslova iz svoje nadležnosti, a te podatke mogu obrađivati isključivo u svrhe nesmetanog obavljanja poslova iz svoje nadležnosti i to samo u onoj meri u kojoj je to neophodno.
+
+<a id="cl29v-st2"></a>Preliminarna poreska prijava dostavlja se poreskom organu na njegov zahtev u skladu sa propisima kojima se uređuje PDV.
+
+<a id="cl29v-st3"></a>Pristup podacima iz sistema elektronskih faktura vrši se u skladu sa odredbama i procedurama predviđenim propisima kojima se uređuje obavljanje poslova uprave organa kojima su poverena javna ovlašćenja upotrebom informaciono-komunikacionih tehnologija.
 
 ### VIII. POSTUPANJE U SLUČAJU NASTUPANJA PRIVREMENOG PREKIDA U RADU SISTEMA ELEKTRONSKIH FAKTURA
 
@@ -691,7 +746,7 @@ o elektronskom fakturisanju
 
 ###### Član 32
 
-<a id="cl32-st1"></a>Korisnik sistema elektronskih faktura kod kojeg je došlo do promene koja ima uticaj na korišćenje sistema elektronskih faktura od strane tog korisnika sistema elektronskih faktura obaveštava centralnog informacionog posrednika o nastaloj promeni.
+<a id="cl32-st1"></a>Korisnik sistema elektronskih faktura kod kojeg je došlo do promene koja ima uticaj na korišćenje sistema elektronskih faktura od strane tog korisnika sistema elektronskih faktura obaveštava Centralnog informacionog posrednika o nastaloj promeni.
 
 <a id="cl32-st2"></a>Obaveštenje iz stava 1. ovog člana dostavlja se elektronskim putem.
 
@@ -753,6 +808,10 @@ o elektronskom fakturisanju
 ###### Član 34g
 
 <a id="cl34g-st1"></a>Sistem elektronskih faktura uspostavlja vezu sa sistemom elektronskih otpremnica i odgovarajućim informacionim sistemima Poreske uprave i Uprave carina.
+
+###### Član 34d
+
+<a id="cl34d-st1"></a>Funkcionalnosti sistema elektronskih faktura koje se ne odnose na slanje, prijem, evidentiranje, obradu i čuvanje elektronskih faktura predstavljaju nadogradnje sistema elektronskih faktura u skladu sa Zakonom (elektronsko evidentiranje poreza na dodatu vrednost, prekogranični promet, centralna evidencija faktoringa određena propisima kojima se uređuje faktoring i dr.).
 
 ###### Član 35
 
@@ -843,6 +902,12 @@ o elektronskom fakturisanju
 ###### Član 10
 
 <a id="izm-71-2026-cl10-st1"></a>Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, osim odredaba koje se odnose na sačinjavanje preliminarne poreske prijave, koje će se primenjivati za poreske periode određene zakonom kojim se uređuje porez na dodatu vrednost koji počinju posle 31. decembra 2026. godine.
+
+## Odredbe koje nisu unete u prečišćen tekst: Pravilnik o izmenama i dopunama Pravilnika o elektronskom fakturisanju ("Sl. glasnik RS", br. 129/2026)
+
+###### Član 19
+
+<a id="izm-129-2026-cl19-st1"></a>Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, osim odredaba člana 1. stav 2. i čl. 6, 8, 11, 12, 13, 14. i 15. ovog pravilnika koje će se primenjivati za poreske periode određene zakonom kojim se uređuje porez na dodatu vrednost koji počinju posle 31. decembra 2026. godine.
 
 ## Potpis i prilozi (posle člana 39)
 

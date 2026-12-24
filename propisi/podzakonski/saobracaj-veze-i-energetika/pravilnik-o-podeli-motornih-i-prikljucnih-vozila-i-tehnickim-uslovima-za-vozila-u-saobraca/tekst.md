@@ -6,7 +6,7 @@ PRAVILNIK
 
 o podeli motornih i priključnih vozila i tehničkim uslovima za vozila u saobraćaju na putevima
 
-"Službeni glasnik RS", br. 40 od 26. aprila 2012, 102 od 26. oktobra 2012, 19 od 27. februara 2013, 41 od 10. maja 2013, 102 od 22. septembra 2014, 41 od 8. maja 2015, 78 od 11. septembra 2015, 111 od 29. decembra 2015, 14 od 22. februara 2016, 108 od 29. decembra 2016, 7 od 31. januara 2017 - ispravka, 63 od 28. juna 2017, 45 od 13. juna 2018, 70 od 21. septembra 2018, 95 od 8. decembra 2018, 104 od 28. decembra 2018, 93 od 26. decembra 2019, 2 od 15. januara 2020 - ispravka, 64 od 25. juna 2021, 129 od 28. decembra 2021 - dr. pravilnik, 110 od 30. septembra 2022 - dr. pravilnik, 143 od 29. decembra 2022, 48 od 9. juna 2023, 24 od 22. marta 2024, 101 od 20. decembra 2024, 53 od 20. juna 2025, 54 od 19. juna 2026.
+"Službeni glasnik RS", br. 40 od 26. aprila 2012, 102 od 26. oktobra 2012, 19 od 27. februara 2013, 41 od 10. maja 2013, 102 od 22. septembra 2014, 41 od 8. maja 2015, 78 od 11. septembra 2015, 111 od 29. decembra 2015, 14 od 22. februara 2016, 108 od 29. decembra 2016, 7 od 31. januara 2017 - ispravka, 63 od 28. juna 2017, 45 od 13. juna 2018, 70 od 21. septembra 2018, 95 od 8. decembra 2018, 104 od 28. decembra 2018, 93 od 26. decembra 2019, 2 od 15. januara 2020 - ispravka, 64 od 25. juna 2021, 129 od 28. decembra 2021 - dr. pravilnik, 110 od 30. septembra 2022 - dr. pravilnik, 143 od 29. decembra 2022, 48 od 9. juna 2023, 24 od 22. marta 2024, 101 od 20. decembra 2024, 53 od 20. juna 2025, 54 od 19. juna 2026, 129 od 18. decembra 2026.
 
 ### I. UVODNE ODREDBE
 
@@ -131,6 +131,11 @@ o podeli motornih i priključnih vozila i tehničkim uslovima za vozila u saobra
 - 50) vozilo nulte emisije je vozilo vrste M2, M3, N2, N3 bez motora sa unutrašnjim sagorevanjem ili sa motorom sa unutrašnjim sagorevanjem koji emituje manje od 1g na CO2/kWh u skladu sa Uredbom EZ 595/2009 ili manje od 1g na CO2/km u skladu sa Uredbom EZ 715/2007;
 - 51) najveća nominalna snaga motora je najveća snaga motora izražena u kW izmerena u skladu sa UN Pravilnikom broj 85;
 - 52) najveća trajna nominalna snaga elektromotora je najveća tridesetominutna snaga na izlaznom vratilu elektromotora izražena u kW izmerena u skladu sa UN Pravilnikom br. 85.
+- 53) intermodalni transport je:
+
+<a id="cl4-st20"></a>– kombinovani transport jednog ili više kontenera odnosno izmenjivih nadgradnji (transportnih sudova), najveće ukupne dužine do 45-stopa, u skladu sa propisima kojima se uređuje kombinovani transport u železničkom saobraćaju, ili
+
+<a id="cl4-st21"></a>– transport jednog ili više kontenera, odnosno izmenjivih nadgradnji (transportnih sudova), najveće ukupne dužine 45-stopa, kada se koristi vodni transport, pod uslovom da početni ili završni deo drumskog prevoza ne prelazi 150 km. Rastojanje od 150 km može se prekoračiti u slučaju prevoza do najbližeg odgovarajućeg terminala za intermodalni transport.
 
 ###### Član 5
 
@@ -616,7 +621,9 @@ o podeli motornih i priključnih vozila i tehničkim uslovima za vozila u saobra
 
 <a id="cl17-st17"></a>Smatra se da su zahtevi iz stava 1. tačke 2) i stava 3. ovog člana ispunjeni ukoliko dužina skupa vozila u kom se nalazi poluprikolica proizvedena pre 1. januara 1991. godine ne premašuje 15,5 m.
 
-<a id="cl17-st18"></a>Odredbe ovog člana ne odnose se na vojna vozila.
+<a id="cl17-st18"></a>Najveće dozvoljene dužine vozila propisane st. 1. i 2. ovog člana, uzimajući u obzir odredbe stava 12. ovog člana gde je to primenljivo, kao i najveće dozvoljeno rastojanje od ose vučnog čepa do najisturenije tačke na zadnjem kraju poluprikolice, mogu biti veće za najviše 15 cm za vozilo ili skup vozila koji obavljaju drumski prevoz praznih ili natovarenih kontenera ili izmenjivih nadgradnji (transportnih sudova), najveće ukupne dužine 45-stopa, pod uslovom da takav drumski prevoz predstavlja deo intermodalnog transporta.
+
+<a id="cl17-st19"></a>Odredbe ovog člana ne odnose se na vojna vozila.
 
 ###### Član 18
 
@@ -2694,7 +2701,7 @@ o podeli motornih i priključnih vozila i tehničkim uslovima za vozila u saobra
 
 ###### Član 118a
 
-<a id="cl118a-st1"></a>Teretnavozila i autobusi mogu biti proizvedeni u Republici Srbiji sa emisijom izduvnih gasova najmanje nivoa „EURO 4” ili mogu biti kompletirani na homologovanim autobuskim šasijama CX i homologovanim šasijama teretnog vozila BX emisije izduvnih gasova najmanje nivoa „EURO 5”, najkasnije do 31. decembra 2026. godine.
+<a id="cl118a-st1"></a>Teretna vozila i autobusi mogu biti proizvedeni u Republici Srbiji sa emisijom izduvnih gasova najmanje nivoa „EURO 4” ili mogu biti kompletirani na homologovanim autobuskim šasijama CX i homologovanim šasijama teretnog vozila BX emisije izduvnih gasova najmanje nivoa „EURO 5”, najkasnije do 31. decembra 2028. godine.
 
 ###### Član 118b
 

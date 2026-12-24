@@ -93,7 +93,7 @@
       "broj": "129/2026",
       "opis": null,
       "uloga": "izmene",
-      "datum_objave": null
+      "datum_objave": "2026-12-18"
     }
   ],
   "verzija": {
@@ -121,24 +121,16 @@
       "71/2026",
       "129/2026"
     ],
-    "preuzeto": "2026-12-11",
+    "preuzeto": "2026-12-24",
     "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
-    "sha256_izvorni_txt": "b403d8f2b39f712ddd1b0da97d95120a5e6876186ae32bd30cfe928c7dff5f10",
+    "sha256_izvorni_txt": "017d26011101d5a0ce64f1fb1a9038f5aa33e2e2803ee60a5cbd407bd00b2a4a",
     "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
   },
   "uvoz": {
     "alat": "alati/uvoz_podzakonskih.py",
     "izvor_metapodataka": "registar/podzakonski.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
-    "nedostaje": [
-      "sluzbeni_glasnik[129/2026].datum_objave"
-    ],
+    "nedostaje": [],
     "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
-  },
-  "problem": [
-    {
-      "kod": "glasnik_razlika",
-      "opis": "zaglavlje teksta: 47/2023, 116/2023, 65/2024, 73/2024, 101/2024, 107/2024, 56/2025, 85/2025, 30/2026, 71/2026; registar: 47/2023, 116/2023, 65/2024, 73/2024, 101/2024, 107/2024, 56/2025, 85/2025, 30/2026, 71/2026, 129/2026"
-    }
-  ]
+  }
 }

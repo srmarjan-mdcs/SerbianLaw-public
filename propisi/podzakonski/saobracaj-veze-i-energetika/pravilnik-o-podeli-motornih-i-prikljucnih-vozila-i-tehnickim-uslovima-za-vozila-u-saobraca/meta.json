@@ -192,7 +192,7 @@
       "broj": "129/2026",
       "opis": null,
       "uloga": "izmene",
-      "datum_objave": null
+      "datum_objave": "2026-12-18"
     }
   ],
   "verzija": {
@@ -237,28 +237,22 @@
       "54/2026",
       "129/2026"
     ],
-    "preuzeto": "2026-12-11",
+    "preuzeto": "2026-12-24",
     "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
-    "sha256_izvorni_txt": "2ddf808b01d0fa4dbdc22dd333bc94068b4d6f560a422a7cc9fa7ff17054b504",
+    "sha256_izvorni_txt": "79160774709362236f19fabf811ea92bd91744bfecc0f0d4df2683cac9fd547e",
     "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
   },
   "uvoz": {
     "alat": "alati/uvoz_podzakonskih.py",
     "izvor_metapodataka": "registar/podzakonski.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
-    "nedostaje": [
-      "sluzbeni_glasnik[129/2026].datum_objave"
-    ],
+    "nedostaje": [],
     "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
   },
   "problem": [
     {
       "kod": "rupe_u_numeraciji",
-      "opis": "nedostaje 2 brojeva članova: 41, 116"
-    },
-    {
-      "kod": "glasnik_razlika",
-      "opis": "zaglavlje teksta: 40/2012, 102/2012, 19/2013, 41/2013, 102/2014, 41/2015, 78/2015, 111/2015, 14/2016, 108/2016, 7/2017, 63/2017, 45/2018, 70/2018, 95/2018, 104/2018, 93/2019, 2/2020, 64/2021, 129/2021, 110/2022, 143/2022, 48/2023, 24/2024, 101/2024, 53/2025, 54/2026; registar: 40/2012, 102/2012, 19/2013, 41/2013, 102/2014, 41/2015, 78/2015, 111/2015, 14/2016, 108/2016, 7/2017, 63/2017, 45/2018, 70/2018, 95/2018, 104/2018, 93/2019, 2/2020, 64/2021, 129/2021, 110/2022, 143/2022, 48/2023, 24/2024, 101/2024, 53/2025, 54/2026, 129/2026"
+      "opis": "nedostaje 1 brojeva članova: 116"
     }
   ]
 }
