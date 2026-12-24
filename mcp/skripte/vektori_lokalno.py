@@ -6,7 +6,7 @@ Izlaz: mcp/build/vektori.sql          tabele vektori, vektori_blokovi, vektori_m
        mcp/build/vektori_indeks.bin   indeks iz memorije Workera u jednom fajlu, za R2 (serbianlaw-vektori);
                                       ključ je u vektori_meta.r2_kljuc i vektori_statistika.json
        mcp/build/vektori.sqlite       iste tabele lokalno (iz njih objavi.py pravi izmene, skripte/izmene.py)
-       mcp/build/vektori_f32.npy      puni float32 vektori (za ocenu i Vectorize)
+       mcp/build/vektori_f32.npy      puni float32 vektori (za ocenu i Vectorize); sa --lazni se briše na kraju
        mcp/build/vektori_kes.sqlite   keš po hešu teksta: ponovna izgradnja računa samo izmenjene stavove
        mcp/build/vektori.ndjson       (opciono, --vectorize) za `wrangler vectorize upsert`
 
@@ -40,6 +40,7 @@ BUILD = MCP / "build"
 # 4: vektori.ord je stabilan po aktu (akti_baze); mora odgovarati FORMAT u src/vektori.ts. Ulazi i u otisak
 # akata: povećati ga i kad se promeni kvantizacija, da se vektori ponovo upišu.
 FORMAT = "4"
+DEO = 16_384  # stavova po koraku: puni vektori (4,5 GB za 1,1 milion stavova) su na disku, ne u memoriji
 
 SEMA = """
 DROP TABLE IF EXISTS vektori;
@@ -59,6 +60,39 @@ CREATE TABLE vektori_projekcija (red INTEGER PRIMARY KEY, w BLOB NOT NULL);
 -- otisak vektora po aktu: sledeća objava upisuje samo izmenjene akte (skripte/izmene.py)
 CREATE TABLE otisci_vektora (akt_id TEXT PRIMARY KEY, baza INTEGER NOT NULL, otisci TEXT NOT NULL) WITHOUT ROWID;
 """.format(blok=BLOK)
+
+
+def popuni_vektore(V: np.ndarray, stavovi: list[dict], hesevi: list[str], model: Model, serija: int) -> int:
+    """Upisuje u V vektore iz keša, a ostale računa (isti tekst jednom); vraća broj izračunatih."""
+    mesta: dict[str, list[int]] = {}
+    for i, h in enumerate(hesevi):
+        mesta.setdefault(h, []).append(i)
+    # test vektori se računaju brže nego što se čitaju iz keša, pa im keš ne treba
+    kes = None if model.lazni else sqlite3.connect(BUILD / "vektori_kes.sqlite")
+    nova = list(mesta)
+    if kes:
+        kes.execute("CREATE TABLE IF NOT EXISTS kes (h TEXT PRIMARY KEY, v BLOB NOT NULL)")
+        poznato = set()
+        for i in range(0, len(nova), 500):
+            deo = nova[i:i + 500]
+            for h, v in kes.execute(f"SELECT h, v FROM kes WHERE h IN ({','.join('?' * len(deo))})", deo):
+                V[mesta[h]] = np.frombuffer(v, np.float32)
+                poznato.add(h)
+        nova = [h for h in nova if h not in poznato]
+    print(f"Stavova: {len(stavovi)}, različitih tekstova: {len(mesta)}, iz keša: {len(mesta) - len(nova)}, "
+          f"računa se: {len(nova)} ({model.ime})", file=sys.stderr)
+    for i in range(0, len(nova), 1024):
+        deo = nova[i:i + 1024]
+        v = model.ugradi([stavovi[mesta[h][0]]["tekst"] for h in deo], serija)
+        assert v.shape[1] == DIM, f"očekivano {DIM} dimenzija, a model daje {v.shape[1]}"
+        if kes:
+            kes.executemany("INSERT OR REPLACE INTO kes VALUES (?, ?)", [(h, v[k].tobytes()) for k, h in enumerate(deo)])
+            kes.commit()
+        for k, h in enumerate(deo):
+            V[mesta[h]] = v[k]
+    if kes:
+        kes.close()
+    return len(nova)
 
 
 def podeli_meta(meta: dict, kljuc: str, deo: int = 60_000) -> dict:
@@ -85,35 +119,18 @@ def main() -> int:
     ap.add_argument("--vectorize", action="store_true", help="napiši i build/vektori.ndjson za Vectorize")
     args = ap.parse_args()
 
-    stavovi = [json.loads(l) for l in (BUILD / "stavovi.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
+    with (BUILD / "stavovi.jsonl").open(encoding="utf-8") as f:
+        stavovi = [json.loads(l) for l in f if l.strip()]
     model = Model(args.model, args.uredjaj, args.lazni, args.fp16)
 
-    # --- keš po (model, tekst)
-    kes = sqlite3.connect(BUILD / "vektori_kes.sqlite")
-    kes.execute("CREATE TABLE IF NOT EXISTS kes (h TEXT PRIMARY KEY, v BLOB NOT NULL)")
+    # --- keš po (model, tekst); puni vektori idu pravo u fajl na disku
     hesevi = [hashlib.sha256((model.ime + "\0" + s["tekst"]).encode()).hexdigest() for s in stavovi]
-    poznato = {}
-    for i in range(0, len(hesevi), 500):
-        deo = hesevi[i:i + 500]
-        for h, v in kes.execute(f"SELECT h, v FROM kes WHERE h IN ({','.join('?' * len(deo))})", deo):
-            poznato[h] = np.frombuffer(v, np.float32)
-    nova = [i for i, h in enumerate(hesevi) if h not in poznato]
-    print(f"Stavova: {len(stavovi)}, iz keša: {len(stavovi) - len(nova)}, računa se: {len(nova)} ({model.ime})", file=sys.stderr)
-
+    f32 = BUILD / "vektori_f32.npy"
+    V = np.lib.format.open_memmap(f32, mode="w+", dtype=np.float32, shape=(len(stavovi), DIM))
     t0 = time.time()
-    for i in range(0, len(nova), 1024):
-        deo = nova[i:i + 1024]
-        v = model.ugradi([stavovi[j]["tekst"] for j in deo], args.serija)
-        kes.executemany("INSERT OR REPLACE INTO kes VALUES (?, ?)", [(hesevi[j], v[k].tobytes()) for k, j in enumerate(deo)])
-        kes.commit()
-        for k, j in enumerate(deo):
-            poznato[hesevi[j]] = v[k]
+    izracunato = popuni_vektore(V, stavovi, hesevi, model, args.serija)
     trajanje = time.time() - t0
-    kes.close()
-
-    V = np.stack([poznato[h] for h in hesevi]).astype(np.float32)
-    assert V.shape[1] == DIM, f"očekivano {DIM} dimenzija, a model daje {V.shape[1]}"
-    np.save(BUILD / "vektori_f32.npy", V)
+    V.flush()
 
     # --- kvantizacija i SQL
     akti = sorted({s["akt"] for s in stavovi})
@@ -133,13 +150,13 @@ def main() -> int:
             raise SystemExit(f"{a}: više od {OPSEG} stavova, opseg rednih brojeva (izmene.OPSEG) je mali")
         ordovi.append(baze[a] + n)
     akt_idx = np.array([po_aktu[s["akt"]] for s in stavovi], "<u2")  # uint16, little-endian (Uint16Array u Workeru)
-    B = binarno(V)
-    Q, S = int8(V)
+    delovi_v = [slice(i, i + DEO) for i in range(0, len(V), DEO)]
+    B = np.concatenate([binarno(V[d]) for d in delovi_v])
     if args.proj_bitova:
         if args.proj_bitova % 32:
             raise SystemExit("--proj-bitova mora biti deljivo sa 32")
         mu, W = pca_projekcija(V, args.proj_bitova)
-        Bm = binarno_proj(V, mu, W)  # u memoriji Workera
+        Bm = np.concatenate([binarno_proj(V[d], mu, W) for d in delovi_v])  # u memoriji Workera
     else:
         Bm = B
 
@@ -181,8 +198,8 @@ def main() -> int:
                   if args.proj_bitova else [])
     tabele = [
         ("vektori", ["ord", "odredba_id", "skala", "bitovi", "int8"], VEKTORI.po,
-         ((ordovi[i], s["odredba_id"], float(S[i]), B[i].tobytes() if args.proj_bitova else None, Q[i].tobytes())
-          for i, s in enumerate(stavovi))),
+         ((ordovi[i], stavovi[i]["odredba_id"], float(skala), B[i].tobytes() if args.proj_bitova else None, q.tobytes())
+          for d in delovi_v for i, (q, skala) in enumerate(zip(*int8(V[d])), d.start))),
         ("vektori_projekcija", ["red", "w"], 5, projekcija),
         ("vektori_blokovi", ["blok", "od_ord", "broj", "bitovi", "akti"], 1, blokovi),
         ("otisci_vektora", ["akt_id", "baza", "otisci"], 50, otisci.redovi(baze)),
@@ -209,13 +226,16 @@ def main() -> int:
                                     "metadata": {"akt": s["akt"], "clan": s["clan"]}}) + "\n")
 
     stat = {
-        "model": model.ime, "otisak_korpusa": otisak_stavova(stavovi), "vektora": len(stavovi), "izracunato_sada": len(nova),
-        "sekundi": round(trajanje, 1), "stavova_u_sekundi": round(len(nova) / trajanje, 1) if nova and trajanje else None,
-        "binarno_bajtova": int(B.nbytes), "u_memoriji_bajtova": int(Bm.nbytes), "int8_bajtova": int(Q.nbytes), "sql_bajtova": (BUILD / "vektori.sql").stat().st_size,
+        "model": model.ime, "otisak_korpusa": otisak_stavova(stavovi), "vektora": len(stavovi), "izracunato_sada": izracunato,
+        "sekundi": round(trajanje, 1), "stavova_u_sekundi": round(izracunato / trajanje, 1) if izracunato and trajanje else None,
+        "binarno_bajtova": int(B.nbytes), "u_memoriji_bajtova": int(Bm.nbytes), "int8_bajtova": len(stavovi) * DIM, "sql_bajtova": (BUILD / "vektori.sql").stat().st_size,
         "r2_kljuc": kljuc, "r2_bajtova": (BUILD / "vektori_indeks.bin").stat().st_size,
     }
     (BUILD / "vektori_statistika.json").write_text(json.dumps(stat, indent=1) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps(stat, indent=1))
+    if args.lazni:
+        del V
+        f32.unlink()
     return 0
 
 
