@@ -457,11 +457,11 @@ o podsticajima programima za diversifikaciju dohotka i unapređenje kvaliteta ž
 
 <a id="cl22-st3"></a>U slučaju uginuća ili prinudnog klanja kvalitetnog priplodnog grla u periodu iz stava 2. ovog člana, korisnik podsticaja ne vraća podsticajna sredstva ako u roku od 30 dana od dana uginuća ili prinudnog klanja, Upravi isto prijavi i dostavi dokaz izdat od strane nadležne veterinarske službe.
 
-<a id="cl22-st4"></a>V. ZAVRŠNE ODREDBE
+### V. ZAVRŠNE ODREDBE
 
-<a id="cl22-st5"></a>Član. 23.
+###### Član 23
 
-<a id="cl22-st6"></a>Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o podsticajima programima za diversifikaciju dohotka i unapređenje kvaliteta života u ruralnim područjima kroz podršku mladim poljoprivrednicima (,,Službeni glasnik RSˮ, br. 29/17 i 33/17).
+<a id="cl23-st1"></a>Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o podsticajima programima za diversifikaciju dohotka i unapređenje kvaliteta života u ruralnim područjima kroz podršku mladim poljoprivrednicima (,,Službeni glasnik RSˮ, br. 29/17 i 33/17).
 
 ###### Član 24
 

@@ -134,19 +134,17 @@ o listama čekanja
 
 <a id="cl8-st4"></a>Stavljanje na listu čekanja u smislu ovog člana vrši se i u slučaju kada je potreba za stavljanjem na listu čekanja, utvrđena u otpusnoj listi posle stacionarnog lečenja osiguranog lica u toj zdravstvenoj ustanovi.
 
-<a id="cl8-st5"></a>1.3. Obaveštavanje osiguranog lica o stavljanju na listu čekanja
+###### Član 9 – 1.3. Obaveštavanje osiguranog lica o stavljanju na listu čekanja
 
-<a id="cl8-st6"></a>Član 9 .
+<a id="cl9-st1"></a>Osigurano lice može biti stavljeno samo na jednu listu čekanja za istu zdravstvenu uslugu i to samo u jednoj zdravstvenoj ustanovi.
 
-<a id="cl8-st7"></a>Osigurano lice može biti stavljeno samo na jednu listu čekanja za istu zdravstvenu uslugu i to samo u jednoj zdravstvenoj ustanovi.
+<a id="cl9-st2"></a>Ako osiguranom licu treba da bude pružena ista zdravstvena usluga za parne organe ili dva dela tela, odnosno treba da mu budu pružene dve zdravstvene usluge za koje se formira lista čekanja, osigurano lice može da bude stavljeno na listu čekanja u skladu sa stavom 1. ovog člana samo na jednu listu čekanja po stepenu prioriteta za pružanje zdravstvene usluge uz oznaku na listi čekanja da je osiguranom licu potrebno pružiti istu zdravstvenu uslugu i za drugi organ, odnosno deo tela ili da je potrebno pružiti i drugu zdravstvenu uslugu.
 
-<a id="cl8-st8"></a>Ako osiguranom licu treba da bude pružena ista zdravstvena usluga za parne organe ili dva dela tela, odnosno treba da mu budu pružene dve zdravstvene usluge za koje se formira lista čekanja, osigurano lice može da bude stavljeno na listu čekanja u skladu sa stavom 1. ovog člana samo na jednu listu čekanja po stepenu prioriteta za pružanje zdravstvene usluge uz oznaku na listi čekanja da je osiguranom licu potrebno pružiti istu zdravstvenu uslugu i za drugi organ, odnosno deo tela ili da je potrebno pružiti i drugu zdravstvenu uslugu.
+<a id="cl9-st3"></a>Zdravstvena ustanova u kojoj je osigurano lice stavljeno na listu čekanja, odmah obaveštava (elektronskom poštom, pismom, telegramom, SMS porukom i slično) osigurano lice o stavljanju na listu čekanja za pružanje zdravstvene usluge.
 
-<a id="cl8-st9"></a>Zdravstvena ustanova u kojoj je osigurano lice stavljeno na listu čekanja, odmah obaveštava (elektronskom poštom, pismom, telegramom, SMS porukom i slično) osigurano lice o stavljanju na listu čekanja za pružanje zdravstvene usluge.
+<a id="cl9-st4"></a>Obaveštenje zdravstvene ustanove iz stava 3. ovog člana sadrži očekivani datum prijema za pružanje zdravstvene usluge i spisak medicinske dokumentacije koju osigurano lice treba da pribavi pre prijema u zdravstvenu ustanovu.
 
-<a id="cl8-st10"></a>Obaveštenje zdravstvene ustanove iz stava 3. ovog člana sadrži očekivani datum prijema za pružanje zdravstvene usluge i spisak medicinske dokumentacije koju osigurano lice treba da pribavi pre prijema u zdravstvenu ustanovu.
-
-<a id="cl8-st11"></a>U obaveštenju iz stava 3. ovog člana, zdravstvena ustanova informiše osigurano lice da će mu pisani poziv za prijem u zdravstvenu ustanovu radi pružanja zdravstvene usluge, biti dostavljen na 15 dana pre datuma prijema i da je obavezno da u roku od sedam dana od dana prijema obaveštenja, potvrdi dolazak u zdravstvenu ustanovu u određenom terminu, elektronskom poštom, pismom ili telegramom.
+<a id="cl9-st5"></a>U obaveštenju iz stava 3. ovog člana, zdravstvena ustanova informiše osigurano lice da će mu pisani poziv za prijem u zdravstvenu ustanovu radi pružanja zdravstvene usluge, biti dostavljen na 15 dana pre datuma prijema i da je obavezno da u roku od sedam dana od dana prijema obaveštenja, potvrdi dolazak u zdravstvenu ustanovu u određenom terminu, elektronskom poštom, pismom ili telegramom.
 
 ###### Član 10
 

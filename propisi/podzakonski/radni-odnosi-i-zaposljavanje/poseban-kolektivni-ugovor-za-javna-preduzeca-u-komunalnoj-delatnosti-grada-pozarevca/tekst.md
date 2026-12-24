@@ -74,9 +74,9 @@ Sporazumom o produženju roka važenjaPosebnog kolektivnog ugovora za javna pred
 
 <a id="cl9-st2"></a>Ugovor o radu zaključuju poslodavac i zaposleni na neodređeno ili određeno vreme u skladu sa Zakonom.
 
-<a id="cl9-st3"></a>Član 10 .
+###### Član 10
 
-<a id="cl9-st4"></a>Ugovorom o radu ne mogu se utvrditi manja prava i nepovoljniji uslovi od prava i uslova predviđenih Zakonom, ovim ugovorom i kolektivnim ugovorom kod poslodavca.
+<a id="cl10-st1"></a>Ugovorom o radu ne mogu se utvrditi manja prava i nepovoljniji uslovi od prava i uslova predviđenih Zakonom, ovim ugovorom i kolektivnim ugovorom kod poslodavca.
 
 ###### Član 11
 

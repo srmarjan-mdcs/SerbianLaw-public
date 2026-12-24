@@ -1529,17 +1529,15 @@ o IPARD podsticajima za investicije u fizičku imovinu poljoprivrednih gazdinsta
 
 <a id="cl81-st3"></a>Konačan iznos IPARD podsticaja utvrđuje se primenom odgovarajućeg procentualnog iznosa iz člana 9. ovog pravilnika na vrednost osnovice za obračun IPARD podsticaja iz st. 1. i 2. ovog člana.
 
-<a id="cl81-st4"></a>Rešenje po zahtevu za odobravanje konačne isplate IPARD podsticaja
+###### Član 82 – Rešenje po zahtevu za odobravanje konačne isplate IPARD podsticaja
 
-<a id="cl81-st5"></a>Član 82 .
+<a id="cl82-st1"></a>O ostvarivanju prava na konačnu isplatu IPARD podsticaja odlučuje direktor Uprave rešenjem.
 
-<a id="cl81-st6"></a>O ostvarivanju prava na konačnu isplatu IPARD podsticaja odlučuje direktor Uprave rešenjem.
+<a id="cl82-st2"></a>Rešenje po zahtevu za odobravanje konačne isplate IPARD podsticaja donosi se u roku od šest meseci od podnošenja zahteva za odobravanje konačne isplate IPARD podsticaja.
 
-<a id="cl81-st7"></a>Rešenje po zahtevu za odobravanje konačne isplate IPARD podsticaja donosi se u roku od šest meseci od podnošenja zahteva za odobravanje konačne isplate IPARD podsticaja.
+<a id="cl82-st3"></a>Ako je administrativnom kontrolom i kontrolom na licu mesta pre konačne isplate IPARD podsticaja, u postupku utvrđeno da zahtev za odobravanje konačne isplate IPARD podsticaja ispunjava propisane uslove, direktor Uprave rešenjem odobrava pravo na konačnu isplatu IPARD podsticaja.
 
-<a id="cl81-st8"></a>Ako je administrativnom kontrolom i kontrolom na licu mesta pre konačne isplate IPARD podsticaja, u postupku utvrđeno da zahtev za odobravanje konačne isplate IPARD podsticaja ispunjava propisane uslove, direktor Uprave rešenjem odobrava pravo na konačnu isplatu IPARD podsticaja.
-
-<a id="cl81-st9"></a>Rešenje iz stava 3. ovog člana naročito sadrži:
+<a id="cl82-st4"></a>Rešenje iz stava 3. ovog člana naročito sadrži:
 
 - 1) podatke o primaocu sredstava IPARD podsticaja;
 - 2) ukupan konačan iznos IPARD podsticaja za koji je ostvareno pravo na isplatu IPARD podsticaja;
@@ -1554,13 +1552,13 @@ o IPARD podsticajima za investicije u fizičku imovinu poljoprivrednih gazdinsta
   - (6) u periodu od pet godina od dana konačne isplate IPARD podsticaja, u zavisnosti od sektora u kome je investicija realizovana, obavlja biljnu proizvodnju na površinama poljoprivrednog zemljišta upisanim u Registru, odnosno stočarsku proizvodnju sa odgovarajućim stočnim fondom, koji odgovaraju površinama pod odgovarajućim biljnim kulturama, odnosno brojem grla stoke koji su ovim pravilnikom propisani kao minimalni uslovi u pogledu površine, odnosno broja grla stoke, za ostvarivanje prava na odobravanje konačne isplate IPARD podsticaja,
   - (7) vrati isplaćena sredstva usled nepridržavanja obaveza, administrativne greške ili utvrđene nepravilnosti, odnosno prevare.
 
-<a id="cl81-st10"></a>Rešenjem iz st. 3. i 4. ovog člana, iznos IPARD podsticaja koji se finansira sredstvima pretpristupne pomoći Evropske unije može se utvrditi u iznosu do 75% od ukupnog iznosa IPARD podsticaja.
+<a id="cl82-st5"></a>Rešenjem iz st. 3. i 4. ovog člana, iznos IPARD podsticaja koji se finansira sredstvima pretpristupne pomoći Evropske unije može se utvrditi u iznosu do 75% od ukupnog iznosa IPARD podsticaja.
 
-<a id="cl81-st11"></a>Uprava poziva primaoca sredstava IPARD podsticaja da preuzme rešenje kojim se odobrava konačna isplata IPARD podsticaja.
+<a id="cl82-st6"></a>Uprava poziva primaoca sredstava IPARD podsticaja da preuzme rešenje kojim se odobrava konačna isplata IPARD podsticaja.
 
-<a id="cl81-st12"></a>Prilikom preuzimanja rešenja iz stava 6. ovog člana, Uprava usmenim i pisanim putem upoznaje primaoca sredstava IPARD podsticaja sa pravima, obavezama i odgovornostima, kao i propisanim sankcijama u skladu sa propisima kojima se uređuju IPARD podsticaji.
+<a id="cl82-st7"></a>Prilikom preuzimanja rešenja iz stava 6. ovog člana, Uprava usmenim i pisanim putem upoznaje primaoca sredstava IPARD podsticaja sa pravima, obavezama i odgovornostima, kao i propisanim sankcijama u skladu sa propisima kojima se uređuju IPARD podsticaji.
 
-<a id="cl81-st13"></a>Primalac sredstava IPARD podsticaja svojim potpisom potvrđuje prijem rešenja o odobravanju konačne isplate IPARD podsticaja, kao i da je upoznat sa pravima, obavezama i odgovornostima, kao i propisanim sankcijama u skladu sa propisima kojima se uređuju IPARD podsticaji.
+<a id="cl82-st8"></a>Primalac sredstava IPARD podsticaja svojim potpisom potvrđuje prijem rešenja o odobravanju konačne isplate IPARD podsticaja, kao i da je upoznat sa pravima, obavezama i odgovornostima, kao i propisanim sankcijama u skladu sa propisima kojima se uređuju IPARD podsticaji.
 
 ###### Član 83 – Konačna isplata IPARD podsticaja nakon avansne isplate IPARD podsticaja
 

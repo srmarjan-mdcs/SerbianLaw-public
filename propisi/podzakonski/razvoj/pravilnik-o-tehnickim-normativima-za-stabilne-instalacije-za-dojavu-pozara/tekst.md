@@ -132,9 +132,9 @@ O TEHNIČKIM NORMATIVIMA ZA STABILNE INSTALACIJE ZA DOJAVU POŽARA
 
 <a id="cl15-st1"></a>Svi osigurači dojavne zone – indikatori i uređaji za rukovanje moraju biti vidno i trajno označeni
 
-<a id="cl15-st2"></a>Člai 16
+###### Član 16
 
-<a id="cl15-st3"></a>Na dojavnoj centrali za više dojavnih zona mora postojati mogućnost jednostavnog isključivanja svake dojavne zone bez uticaja na normalan rad ostalih dojavnih zona.
+<a id="cl16-st1"></a>Na dojavnoj centrali za više dojavnih zona mora postojati mogućnost jednostavnog isključivanja svake dojavne zone bez uticaja na normalan rad ostalih dojavnih zona.
 
 ###### Član 17
 

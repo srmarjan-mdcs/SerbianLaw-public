@@ -1615,71 +1615,69 @@ o veterinarsko-sanitarnim uslovima, odnosno opštim i posebnim uslovima za higij
 
 <a id="cl137-st3"></a>U blizini mesta muže mora da postoji odgovarajuća oprema za pranje ruku.
 
-<a id="cl137-st4"></a>Higijenski zahtevi za sirovo mleko i kolostrum1
+##### Higijenski zahtevi za sirovo mleko i kolostrum1
 
-<a id="cl137-st5"></a>1Službeni glasnik RS, broj 27/2014
+###### Član 138 – 1Službeni glasnik RS, broj 27/2014
 
-<a id="cl137-st6"></a>Član 138.1
+<a id="cl138-st1"></a>Higijenski zahtevi u poslovanju hranom, u zavisnosti od ukupnog broja bakterija i broja somatskih ćelija, a koji se odnose na sirovo kravlje mleko prve kategorije su:1
 
-<a id="cl137-st7"></a>Higijenski zahtevi u poslovanju hranom, u zavisnosti od ukupnog broja bakterija i broja somatskih ćelija, a koji se odnose na sirovo kravlje mleko prve kategorije su:1
+<a id="cl138-st2"></a>Ukupan broj bakterija na temperaturi 30ºC (po ml)1
 
-<a id="cl137-st8"></a>Ukupan broj bakterija na temperaturi 30ºC (po ml)1
+<a id="cl138-st3"></a>≤ 100 000 (*)1
 
-<a id="cl137-st9"></a>≤ 100 000 (*)1
+<a id="cl138-st4"></a>Broj somatskih ćelija (po ml)1
 
-<a id="cl137-st10"></a>Broj somatskih ćelija (po ml)1
+<a id="cl138-st5"></a>≤ 400 000 (**)1
 
-<a id="cl137-st11"></a>≤ 400 000 (**)1
+<a id="cl138-st6"></a>(*) Promenljiva geometrijska sredina tokom dvomesečnog perioda, s najmanje dva uzorka mesečno1
 
-<a id="cl137-st12"></a>(*) Promenljiva geometrijska sredina tokom dvomesečnog perioda, s najmanje dva uzorka mesečno1
+<a id="cl138-st7"></a>(**) Promenljiva geometrijska sredina tokom tromesečnog perioda, s najmanje jednim uzorkom mesečno, osim ako nadležni organ ne odredi neku drugu metodologiju da bi se uzele u obzir sezonska odstupanja u proizvedenim količinama.1
 
-<a id="cl137-st13"></a>(**) Promenljiva geometrijska sredina tokom tromesečnog perioda, s najmanje jednim uzorkom mesečno, osim ako nadležni organ ne odredi neku drugu metodologiju da bi se uzele u obzir sezonska odstupanja u proizvedenim količinama.1
+<a id="cl138-st8"></a>Higijenski zahtevi u poslovanju hranom, u zavisnosti od ukupnog broja bakterija i broja somatskih ćelija, a koji se odnose na sirovo kravlje mleko druge kategorije su:1
 
-<a id="cl137-st14"></a>Higijenski zahtevi u poslovanju hranom, u zavisnosti od ukupnog broja bakterija i broja somatskih ćelija, a koji se odnose na sirovo kravlje mleko druge kategorije su:1
+<a id="cl138-st9"></a>Ukupan broj bakterija na temperaturi 30º C (po ml)1
 
-<a id="cl137-st15"></a>Ukupan broj bakterija na temperaturi 30º C (po ml)1
+<a id="cl138-st10"></a>100 001– 400 000 (*)1
 
-<a id="cl137-st16"></a>100 001– 400 000 (*)1
+<a id="cl138-st11"></a>Broj somatskih ćelija (po ml)1
 
-<a id="cl137-st17"></a>Broj somatskih ćelija (po ml)1
+<a id="cl138-st12"></a>≤ 400 000 (**)1
 
-<a id="cl137-st18"></a>≤ 400 000 (**)1
+<a id="cl138-st13"></a>(*) Promenljiva geometrijska sredina tokom dvomesečnog perioda, s najmanje dva uzorka mesečno1
 
-<a id="cl137-st19"></a>(*) Promenljiva geometrijska sredina tokom dvomesečnog perioda, s najmanje dva uzorka mesečno1
+<a id="cl138-st14"></a>(**) Promenljiva geometrijska sredina tokom tromesečnog perioda, s najmanje jednim uzorkom mesečno, osim ako nadležni organ ne odredi neku drugu metodologiju da bi se uzele u obzir sezonska odstupanja u proizvedenim količinama.1
 
-<a id="cl137-st20"></a>(**) Promenljiva geometrijska sredina tokom tromesečnog perioda, s najmanje jednim uzorkom mesečno, osim ako nadležni organ ne odredi neku drugu metodologiju da bi se uzele u obzir sezonska odstupanja u proizvedenim količinama.1
+<a id="cl138-st15"></a>Higijenski zahtevi u poslovanju hranom, u zavisnosti od ukupnog broja bakterija i broja somatskih ćelija, a koji se odnose na sirovo kravlje mleko treće kategorije su:1
 
-<a id="cl137-st21"></a>Higijenski zahtevi u poslovanju hranom, u zavisnosti od ukupnog broja bakterija i broja somatskih ćelija, a koji se odnose na sirovo kravlje mleko treće kategorije su:1
+<a id="cl138-st16"></a>Ukupan broj bakterija na temperaturi 30º C (po ml)1
 
-<a id="cl137-st22"></a>Ukupan broj bakterija na temperaturi 30º C (po ml)1
+<a id="cl138-st17"></a>400 001 – 1 000 000 (*)1
 
-<a id="cl137-st23"></a>400 001 – 1 000 000 (*)1
+<a id="cl138-st18"></a>Broj somatskih ćelija (po ml)1
 
-<a id="cl137-st24"></a>Broj somatskih ćelija (po ml)1
+<a id="cl138-st19"></a>≤ 400 000 (**)1
 
-<a id="cl137-st25"></a>≤ 400 000 (**)1
+<a id="cl138-st20"></a>(*) Promenljiva geometrijska sredina tokom dvomesečnog perioda, s najmanje dva uzorka mesečno1
 
-<a id="cl137-st26"></a>(*) Promenljiva geometrijska sredina tokom dvomesečnog perioda, s najmanje dva uzorka mesečno1
+<a id="cl138-st21"></a>(**) Promenljiva geometrijska sredina tokom tromesečnog perioda, s najmanje jednim uzorkom mesečno, osim ako nadležni organ ne odredi neku drugu metodologiju da bi se uzele u obzir sezonska odstupanja u proizvedenim količinama.1
 
-<a id="cl137-st27"></a>(**) Promenljiva geometrijska sredina tokom tromesečnog perioda, s najmanje jednim uzorkom mesečno, osim ako nadležni organ ne odredi neku drugu metodologiju da bi se uzele u obzir sezonska odstupanja u proizvedenim količinama.1
+<a id="cl138-st22"></a>Higijenski zahtev u poslovanju hranom, u zavisnosti od ukupnog broja bakterija, koji se odnose na sirovo mleko drugih životinja, jeste:1
 
-<a id="cl137-st28"></a>Higijenski zahtev u poslovanju hranom, u zavisnosti od ukupnog broja bakterija, koji se odnose na sirovo mleko drugih životinja, jeste:1
+<a id="cl138-st23"></a>Ukupan broj bakterija na temperaturi 30º C (po ml)1
 
-<a id="cl137-st29"></a>Ukupan broj bakterija na temperaturi 30º C (po ml)1
+<a id="cl138-st24"></a>≤ 1 500 000 (*)1
 
-<a id="cl137-st30"></a>≤ 1 500 000 (*)1
+<a id="cl138-st25"></a>(*) Promenljiva geometrijska sredina tokom dvomesečnog perioda, s najmanje dva uzorka mesečno.1
 
-<a id="cl137-st31"></a>(*) Promenljiva geometrijska sredina tokom dvomesečnog perioda, s najmanje dva uzorka mesečno.1
+<a id="cl138-st26"></a>Ako je sirovo mleko druge vrste životinja, osim kravljeg, namenjenog za izradu proizvoda sirovog mleka procesom koji ne uključuje toplotnu obradu, u poslovanju hranom mora da se obezbedi sledeći higijenski zahtev:1
 
-<a id="cl137-st32"></a>Ako je sirovo mleko druge vrste životinja, osim kravljeg, namenjenog za izradu proizvoda sirovog mleka procesom koji ne uključuje toplotnu obradu, u poslovanju hranom mora da se obezbedi sledeći higijenski zahtev:1
+<a id="cl138-st27"></a>Ukupan broj bakterija na temperaturi 30º C (po ml)1
 
-<a id="cl137-st33"></a>Ukupan broj bakterija na temperaturi 30º C (po ml)1
+<a id="cl138-st28"></a>≤ 500 000 (*)1
 
-<a id="cl137-st34"></a>≤ 500 000 (*)1
+<a id="cl138-st29"></a>(*) Promenljiva geometrijska sredina tokom dvomesečnog perioda, s najmanje dva uzorka mesečno.1
 
-<a id="cl137-st35"></a>(*) Promenljiva geometrijska sredina tokom dvomesečnog perioda, s najmanje dva uzorka mesečno.1
-
-<a id="cl137-st36"></a>1Službeni glasnik RS, broj 27/2014
+<a id="cl138-st30"></a>1Službeni glasnik RS, broj 27/2014
 
 ##### Drugi uslovi za sirovo mleko i kolostrum1
 

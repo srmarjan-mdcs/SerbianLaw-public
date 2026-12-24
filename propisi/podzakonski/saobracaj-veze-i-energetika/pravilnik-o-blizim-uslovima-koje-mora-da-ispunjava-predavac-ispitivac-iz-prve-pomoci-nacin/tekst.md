@@ -71,11 +71,11 @@ o bližim uslovima koje mora da ispunjava predavač – ispitivač iz prve pomo�
 
 <a id="cl6-st8"></a>– pečat nadležnog organa i potpis ovlašćenog lica.
 
-<a id="cl6-st9"></a>član 7.
+###### Član 7
 
-<a id="cl6-st10"></a>Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
+<a id="cl7-st1"></a>Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
-## Potpis i prilozi (posle člana 6)
+## Potpis i prilozi (posle člana 7)
 
 Broj 110-00-180/2011-02
 

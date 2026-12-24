@@ -191,13 +191,13 @@ o načinu obeležavanja i registracije svinja, kao i o službenoj kontroli obele
 
 <a id="cl14-st5"></a>Potvrda o obeležavanju svinja služi kao osnov za registraciju obeleženih svinja u Centralnoj bazi.
 
-<a id="cl14-st6"></a>v) Dostavljanje podataka Centralnoj bazi o obeleženim svinjama
+##### v) Dostavljanje podataka Centralnoj bazi o obeleženim svinjama
 
-<a id="cl14-st7"></a>Član 15 .
+###### Član 15
 
-<a id="cl14-st8"></a>Na osnovu potvrde o obeležavanju svinja popunjene u skladu sa članom 14. ovog pravilnika vrši se registracija obeleženih svinja u Centralnoj bazi.
+<a id="cl15-st1"></a>Na osnovu potvrde o obeležavanju svinja popunjene u skladu sa članom 14. ovog pravilnika vrši se registracija obeleženih svinja u Centralnoj bazi.
 
-<a id="cl14-st9"></a>Podatke o obeleženim svinjama Centralnoj bazi dostavlja ovlašćeni obeleživač, u roku od sedam dana od dana obeležavanja.
+<a id="cl15-st2"></a>Podatke o obeleženim svinjama Centralnoj bazi dostavlja ovlašćeni obeleživač, u roku od sedam dana od dana obeležavanja.
 
 ##### g) Registrovani podaci o svinjama
 

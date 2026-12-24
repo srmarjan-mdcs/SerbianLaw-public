@@ -95,11 +95,9 @@ o zdravstvenoj ispravnosti i kvalitetu soli za ishranu ljudi i proizvodnju hrane
 
 <a id="cl10-st1"></a>Za određivanje količine joda u jednom uzorku soli uzima se pet pakovanja ili pet jedinica uzetih sa različitih mesta u slučaju soli u rasutom stanju. Masa pojedinačnog pakovanja, kao i masa pojedinačne jedinice u slučaju soli u rasutom stanju koja se dostavlja na analizu, ne sme biti manja od 200 g. Prosečna vrednost pet određivanja je rezultat za jedan uzorak, a izražava se kao jod, kao kalijum jodat (KIO3) ili kao kalijum-jodid (KI) u mg/kg.
 
-<a id="cl10-st2"></a>Prelazna odredba
+###### Član 11 – Prelazna odredba
 
-<a id="cl10-st3"></a>Člana 11.
-
-<a id="cl10-st4"></a>Proizvodnja soli nastavlja se prema odredbama Pravilnika o kvalitetu i drugim zahtevima za so za ljudsku ishranu i proizvodnju namirnica soli („Službeni list SCG”, broj 31/05) i stavlja se na tržište do isteka zaliha, a najviše do 12 meseci od dana stupanja na snagu ovog pravilnika.
+<a id="cl11-st1"></a>Proizvodnja soli nastavlja se prema odredbama Pravilnika o kvalitetu i drugim zahtevima za so za ljudsku ishranu i proizvodnju namirnica soli („Službeni list SCG”, broj 31/05) i stavlja se na tržište do isteka zaliha, a najviše do 12 meseci od dana stupanja na snagu ovog pravilnika.
 
 ###### Član 12
 

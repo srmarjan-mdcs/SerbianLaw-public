@@ -106,15 +106,11 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 - 3) smeše;
 - 4) dozvoljeni dodaci.*
 
-<a id="cl10-st2"></a>* „Službeni list SRJ”, broj 38/2001.
+###### Član 11 – Hraniva
 
-<a id="cl10-st3"></a>Hraniva
+<a id="cl11-st1"></a>Hraniva, u smislu ovog pravilnika, jesu proizvodi bi nog, životinjskog i mineralnog porekla, proizvedeni prirodno ili industrijski, koji služe za ishranu životinja i proizvodnju predsmeša i smeša.
 
-<a id="cl10-st4"></a>Član11.
-
-<a id="cl10-st5"></a>Hraniva, u smislu ovog pravilnika, jesu proizvodi bi nog, životinjskog i mineralnog porekla, proizvedeni prirodno ili industrijski, koji služe za ishranu životinja i proizvodnju predsmeša i smeša.
-
-<a id="cl10-st6"></a>Hraniva, u smislu ovog pravilnika, svrstana u grupe, jesu:
+<a id="cl11-st2"></a>Hraniva, u smislu ovog pravilnika, svrstana u grupe, jesu:
 
 - 1) zrnasta hraniva;
 - 2) mlinski proizvodi od žita;

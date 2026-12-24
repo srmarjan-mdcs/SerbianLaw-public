@@ -612,11 +612,9 @@ o finansiranju političkih aktivnosti
 
 <a id="cl43a-st1"></a>Novčanom kaznom od 50.000 do 150.000 dinara kazniće se za prekršaj odgovorno lice u organu Republike Srbije, autonomne pokrajine i jedinice lokalne samouprave, kao i druge organizacije čiji su oni osnivači ako postupi suprotno članu 6. st. 2–6. ovog zakona.
 
-<a id="cl43a-st2"></a>Zastarelost pokretanja prekršajnog postupka
+###### Član 44 – Zastarelost pokretanja prekršajnog postupka
 
-<a id="cl43a-st3"></a>Član 44./p>
-
-<a id="cl43a-st4"></a>Prekršajni postupak za prekršaje iz čl. 41, 42. i 43. ovog zakona ne može se pokrenuti ako protekne pet godina od dana kada je prekršaj učinjen.
+<a id="cl44-st1"></a>Prekršajni postupak za prekršaje iz čl. 41, 42. i 43. ovog zakona ne može se pokrenuti ako protekne pet godina od dana kada je prekršaj učinjen.
 
 ###### Član 45 – Gubitak prava na dobijanje sredstava iz javnih izvora
 
@@ -656,11 +654,11 @@ o finansiranju političkih aktivnosti
 
 <a id="cl48-st5"></a>Zahtev Agencije iz stava 1. ovog člana objavljuje se na veb-sajtu Agencije u roku od 15 dana od dana upućivanja nadležnom organu.
 
-<a id="cl48-st6"></a>VIII. PRELAZNE I ZAVRŠNE ODREDBE
+### VIII. PRELAZNE I ZAVRŠNE ODREDBE
 
-<a id="cl48-st7"></a>Član 49./p>
+###### Član 49
 
-<a id="cl48-st8"></a>Postupci kontrole rada političkih subjekata započeti do dana stupanja na snagu ovog zakona okončaće se po odredbama Zakona o finansiranju političkih aktivnosti („Službeni glasnik RS”, br. 43/11, 123/14 i 88/19).
+<a id="cl49-st1"></a>Postupci kontrole rada političkih subjekata započeti do dana stupanja na snagu ovog zakona okončaće se po odredbama Zakona o finansiranju političkih aktivnosti („Službeni glasnik RS”, br. 43/11, 123/14 i 88/19).
 
 ###### Član 50
 

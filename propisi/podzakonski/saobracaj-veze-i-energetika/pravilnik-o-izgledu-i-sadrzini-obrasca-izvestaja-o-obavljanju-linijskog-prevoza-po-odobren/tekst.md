@@ -34,11 +34,11 @@ o izgledu i sadržini obrasca izveštaja o obavljanju linijskog prevoza po odobr
 
 <a id="cl3-st1"></a>Izveštaj o obavljanju linijskog prevoza po odobrenom redu vožnje dostavlja se ministarstvu nadležnom za poslove saobraćaja preko portala eUprave.
 
-<a id="cl3-st2"></a>Član 4 .
+###### Član 4
 
-<a id="cl3-st3"></a>Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
+<a id="cl4-st1"></a>Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
-## Potpis i prilozi (posle člana 3)
+## Potpis i prilozi (posle člana 4)
 
 Broj 001961370/2024
 

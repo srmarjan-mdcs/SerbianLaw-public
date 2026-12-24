@@ -177,9 +177,9 @@ o načinu obeležavanja i registracije pasa i mačaka
 
 <a id="cl16-st2"></a>U slučaju uginuća vlasnik, odnosno držalac u roku od sedam dana prijavljuje uginuće psa ili mačke i Pasoš vraća ovlašćenom obeleživaču radi odjave iz Centrale baze i poništenja Pasoša, u skladu sa zakonom kojim se uređuje veterinarstvo.
 
-<a id="cl16-st3"></a>Član 17 .
+###### Član 17
 
-<a id="cl16-st4"></a>Ako su pas ili mačka uvezeni u Republiku Srbiju iz zemalja članica Evropske unije ili ako pas ili mačka poseduju Pasoš koji je izdat u skladu sa propisima Evropske unije ne izdaje se novi Pasoš.
+<a id="cl17-st1"></a>Ako su pas ili mačka uvezeni u Republiku Srbiju iz zemalja članica Evropske unije ili ako pas ili mačka poseduju Pasoš koji je izdat u skladu sa propisima Evropske unije ne izdaje se novi Pasoš.
 
 ###### Član 18
 

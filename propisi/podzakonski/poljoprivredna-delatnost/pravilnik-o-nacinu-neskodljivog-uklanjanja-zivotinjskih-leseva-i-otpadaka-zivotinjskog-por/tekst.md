@@ -294,13 +294,13 @@ O NAČINU NEŠKODLJIVOG UKLANJANJA ŽIVOTINJSKIH LEŠEVA I OTPADAKA ŽIVOTINJSKO
 
 <a id="cl35-st4"></a>Kafilerija mora da ispunjava uslove iz čl. 22. do 27. ovog pravilnika.
 
-<a id="cl35-st5"></a>član 36.
+###### Član 36
 
-<a id="cl35-st6"></a>Objekt za preradu životinjskih leševa i otpadaka životinjskog porekla mora da bude izgrađen tako da raspored zgrada i putevi u krugu objekta prema tehnološkoj nameni obezbede odvajanje „čistog” od „nečistog” dela objekta.
+<a id="cl36-st1"></a>Objekt za preradu životinjskih leševa i otpadaka životinjskog porekla mora da bude izgrađen tako da raspored zgrada i putevi u krugu objekta prema tehnološkoj nameni obezbede odvajanje „čistog” od „nečistog” dela objekta.
 
-<a id="cl35-st7"></a>„Čist” i „nečist” deo kruga objekta moraju da imaju posebne ulaze, sa dezbarijerama.
+<a id="cl36-st2"></a>„Čist” i „nečist” deo kruga objekta moraju da imaju posebne ulaze, sa dezbarijerama.
 
-<a id="cl35-st8"></a>Kafilerija zatvorenog tipa mora da se nalazi u „nečistom” delu kruga objekta u čijem se sastavu nalazi.
+<a id="cl36-st3"></a>Kafilerija zatvorenog tipa mora da se nalazi u „nečistom” delu kruga objekta u čijem se sastavu nalazi.
 
 ###### Član 37
 

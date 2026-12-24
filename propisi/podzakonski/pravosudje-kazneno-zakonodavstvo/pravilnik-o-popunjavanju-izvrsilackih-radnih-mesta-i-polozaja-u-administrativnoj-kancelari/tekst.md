@@ -66,9 +66,9 @@ o popunjavanju izvršilačkih radnih mesta i položaja u Administrativnoj kancel
 
 <a id="cl2g-st5"></a>Predsednik Saveta ima pravo uvida u izveštaj o vrednovanju radne uspešnosti državnog službenika, odnosno službenika koji se preuzima.
 
-<a id="cl2g-st6"></a>Član 2 d
+###### Član 2d
 
-<a id="cl2g-st7"></a>Na obrazovanje i rad konkursne komisije, kao i proveru kompetencija u postupku preuzimanja državnog službenika i službenika iz organa autonomne pokrajine i jedinica lokalne samouprave shodno se primenjuju odredbe pravilnika koje se odnose na obrazovanje, rad konkursne komisije i proveru kompetencija u postupku sprovođenja internog i javnog konkursa.
+<a id="cl2d-st1"></a>Na obrazovanje i rad konkursne komisije, kao i proveru kompetencija u postupku preuzimanja državnog službenika i službenika iz organa autonomne pokrajine i jedinica lokalne samouprave shodno se primenjuju odredbe pravilnika koje se odnose na obrazovanje, rad konkursne komisije i proveru kompetencija u postupku sprovođenja internog i javnog konkursa.
 
 ###### Član 3
 

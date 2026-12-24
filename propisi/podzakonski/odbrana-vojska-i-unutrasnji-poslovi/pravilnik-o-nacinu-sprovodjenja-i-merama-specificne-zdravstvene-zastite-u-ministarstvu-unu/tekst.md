@@ -73,11 +73,11 @@ o načinu sprovođenja i merama specifične zdravstvene zaštite u Ministarstvu 
 
 <a id="cl7-st1"></a>Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o načinu obezbeđivanja zdravstvene zaštite i o merilima i načinu utvrđivanja psihofizičke sposobnosti potrebne za obavljanje poslova određenih radnih mesta policijskih službenika („Službeni glasnik RS”, broj 110/06) i Pravilnik o specifičnoj zdravstvenoj zaštiti zaposlenih u Ministarstvu unutrašnjih poslova („Službeni glasnik RS”, broj 33/06).
 
-<a id="cl7-st2"></a>Član 8 .
+###### Član 8
 
-<a id="cl7-st3"></a>Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
+<a id="cl8-st1"></a>Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
-## Potpis i prilozi (posle člana 7)
+## Potpis i prilozi (posle člana 8)
 
 01 broj 6577/16-12
 

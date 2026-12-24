@@ -99,9 +99,9 @@ o tehničkim zahtevima za nadzemne elektroenergetske vodove naizmeničnog napona
 
 <a id="cl9-st1"></a>Ako se upotrebe kombinacije metala iz člana 8. ovog pravilnika, njihovih legura ili drugih materijala, žice i užad moraju biti dovoljno žilavi i postojani prema atmosferskim uticajima.
 
-<a id="cl9-st2"></a>Član 10 .
+###### Član 10
 
-<a id="cl9-st3"></a>Za vodove koji se grade i održavaju prema odredbama ovog pravilnika može se upotrebljavati samo gola užad. Izuzetno za vodove napona do 45 kV mogu se upotrebljavati i slabo izolovana užad za fazne provodnike
+<a id="cl10-st1"></a>Za vodove koji se grade i održavaju prema odredbama ovog pravilnika može se upotrebljavati samo gola užad. Izuzetno za vodove napona do 45 kV mogu se upotrebljavati i slabo izolovana užad za fazne provodnike
 
 #### 2. Najmanji dozvoljeni preseci
 

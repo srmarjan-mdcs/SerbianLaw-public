@@ -267,5 +267,19 @@ class NapomeneTest(unittest.TestCase):
         self.assertEqual([n["tekst"] for n in doc["napomene_redakcije"] if n["posle_clana"] == "1"],
                          ["**Službeni glasnik RS, broj 24/2021", "***Službeni glasnik RS, broj 5/2023"])
 
+
+class OstecenaZaglavlja(unittest.TestCase):
+    def test_sledeci_clan_se_prepoznaje(self):
+        for z in ("Члан 2 .", "Члан2.", "Члан. 2.", "Члана 2.", "Члаи 2", "Члан 2..", "Члан 2./p>", "Члан 2.1", "члан 2."):
+            doc = ing.parse(f"ЗАКОН\nЧлан 1.\nПрви.\n{z}\nДруги.\nЧлан 3.\nТрећи.\n")
+            self.assertEqual([c["broj"] for c in doc["clanovi"]], ["1", "2", "3"], z)
+        doc = ing.parse("ЗАКОН\nЧлан 1.\nПрви.\nЧлан 1а .\nПрви а.\n")
+        self.assertEqual([c["broj"] for c in doc["clanovi"]], ["1", "1a"])
+
+    def test_van_redosleda_ostaje_tekst(self):
+        doc = ing.parse("ЗАКОН\nЧлан 7.\nСедми.\nЧлан 3.1\nТекст.\n")
+        self.assertEqual([c["broj"] for c in doc["clanovi"]], ["7"])
+
+
 if __name__ == "__main__":
     unittest.main()

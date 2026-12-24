@@ -1039,37 +1039,35 @@ o kvalitetu hrane za životinje
 
 <a id="cl13-st88"></a>-
 
-<a id="cl13-st89"></a>1.4. Proizvodi industrije alkohola i vrenja
+###### Član 14 – 1.4. Proizvodi industrije alkohola i vrenja
 
-<a id="cl13-st90"></a>Član 14.1
+<a id="cl14-st1"></a>Proizvodi industrije alkohola i vrenja moraju da ispunjavaju uslove za kvalitet date u Tabeli 6 – Proizvodi dobijeni od biomase specifičnih mikroorganizama uzgajanih na određenim supstratima.1
 
-<a id="cl13-st91"></a>Proizvodi industrije alkohola i vrenja moraju da ispunjavaju uslove za kvalitet date u Tabeli 6 – Proizvodi dobijeni od biomase specifičnih mikroorganizama uzgajanih na određenim supstratima.1
+<a id="cl14-st2"></a>Tabela 61
 
-<a id="cl13-st92"></a>Tabela 61
+<a id="cl14-st3"></a>Proizvodi dobijeni od biomase specifičnih mikroorganizama uzgajanih na određenim supstratima1
 
-<a id="cl13-st93"></a>Proizvodi dobijeni od biomase specifičnih mikroorganizama uzgajanih na određenim supstratima1
+<a id="cl14-st4"></a>Vrsta proizvoda
 
-<a id="cl13-st94"></a>Vrsta proizvoda
+<a id="cl14-st5"></a>Elementi bitnih tehnoloških postupaka
 
-<a id="cl13-st95"></a>Elementi bitnih tehnoloških postupaka
+<a id="cl14-st6"></a>Podaci za obavezno deklarisanje
 
-<a id="cl13-st96"></a>Podaci za obavezno deklarisanje
+<a id="cl14-st7"></a>Kvasci i slični proizvodi (pivski kvasac, pekarski kvasac, kvaščani proizvodi)
 
-<a id="cl13-st97"></a>Kvasci i slični proizvodi (pivski kvasac, pekarski kvasac, kvaščani proizvodi)
+<a id="cl14-st8"></a>Svi kvasci i njihovi delovi dobijeni od Saccharomyces cerevisiae, Sacchoromyces celsberginis, Kyuyveromyces lactis, Kyuyveromyces fragilis, Torulaspora delbruckii, Candida utilis/Pichiadinii, Saccharomyces uvarum, Saccharomyces ludwigii Brettanomyces spp(1) na supstratima većinom biljne vrste kao što je melasa, šećerni sirup, alkohol, ostaci destilacije, ceralije i proizvodi koji sadrže skrob, voćni sok, surutku, mlečnu kiselinu, šećer, hidrolizovana biljna vlakna i hranljive sastojke fermentacije kao amonijak ili mineralne soli
 
-<a id="cl13-st98"></a>Svi kvasci i njihovi delovi dobijeni od Saccharomyces cerevisiae, Sacchoromyces celsberginis, Kyuyveromyces lactis, Kyuyveromyces fragilis, Torulaspora delbruckii, Candida utilis/Pichiadinii, Saccharomyces uvarum, Saccharomyces ludwigii Brettanomyces spp(1) na supstratima većinom biljne vrste kao što je melasa, šećerni sirup, alkohol, ostaci destilacije, ceralije i proizvodi koji sadrže skrob, voćni sok, surutku, mlečnu kiselinu, šećer, hidrolizovana biljna vlakna i hranljive sastojke fermentacije kao amonijak ili mineralne soli
+<a id="cl14-st9"></a>– vlaga ako je <75% ili >97%(2)
 
-<a id="cl13-st99"></a>– vlaga ako je <75% ili >97%(2)
+<a id="cl14-st10"></a>– ako je vlaga <75%:
 
-<a id="cl13-st100"></a>– ako je vlaga <75%:
+<a id="cl14-st11"></a>– sirovi protein(3)
 
-<a id="cl13-st101"></a>– sirovi protein(3)
+<a id="cl14-st12"></a>(1) Korišćeni nazivi sojeva kvasca mogu se razlikovati zavisno od naučne taksonomije, pa se u skladu sa tim mogu koristiti sinonimi sojeva kvasca.
 
-<a id="cl13-st102"></a>(1) Korišćeni nazivi sojeva kvasca mogu se razlikovati zavisno od naučne taksonomije, pa se u skladu sa tim mogu koristiti sinonimi sojeva kvasca.
+<a id="cl14-st13"></a>(2) U deklaraciju obavezno uneti procenat vlage kada je njen procenat ispod 75% i iznad 97%.
 
-<a id="cl13-st103"></a>(2) U deklaraciju obavezno uneti procenat vlage kada je njen procenat ispod 75% i iznad 97%.
-
-<a id="cl13-st104"></a>(3) U deklaraciju obavezno uneti procenat sirovog proteina kada je vlaga ispod 75%.
+<a id="cl14-st14"></a>(3) U deklaraciju obavezno uneti procenat sirovog proteina kada je vlaga ispod 75%.
 
 ##### 1Službeni glasnik RS, broj 25/2015
 

@@ -28,13 +28,13 @@ O USLOVIMA KOJE MORAJU ISPUNJAVATI STANICE I PRISTANIŠTA ZA UTOVAR, PRETOVAR I 
 
 <a id="cl4-st3"></a>Pokretne rampe moraju imati na uzdužnim stranama dovoljno visoku zaštitnu ogradu koja onemogućava ispadanje životinja za vreme prelaska premo rampe, a na podu – poprečne letve, na pogodnim mestima, koje olakšavaju kretanje životinja preko rampe.
 
-<a id="cl4-st4"></a>Člann 5.
+###### Član 5
 
-<a id="cl4-st5"></a>Kontejneri se grade od čvrstog materijala koji može da izdrži težinu životinja koje se utovaraju, odnosno istovaraju.
+<a id="cl5-st1"></a>Kontejneri se grade od čvrstog materijala koji može da izdrži težinu životinja koje se utovaraju, odnosno istovaraju.
 
-<a id="cl4-st6"></a>Kontejneri moraju imati na uzdužnim i poprečnim stranama dovoljno visoku i čvrstu zaštitnu ogradu koja sprečava ispadanje životinja za vreme utovara, odnosno istovara.
+<a id="cl5-st2"></a>Kontejneri moraju imati na uzdužnim i poprečnim stranama dovoljno visoku i čvrstu zaštitnu ogradu koja sprečava ispadanje životinja za vreme utovara, odnosno istovara.
 
-<a id="cl4-st7"></a>Ako se utovaruju ili istovaruju sitne životinje, kontejneri moraju biti zaštićeni i sa gornje strane kako bi se sprečilo iskakanje životinja iz kontejnera za vreme utovara ili istovara.
+<a id="cl5-st3"></a>Ako se utovaruju ili istovaruju sitne životinje, kontejneri moraju biti zaštićeni i sa gornje strane kako bi se sprečilo iskakanje životinja iz kontejnera za vreme utovara ili istovara.
 
 ###### Član 6
 

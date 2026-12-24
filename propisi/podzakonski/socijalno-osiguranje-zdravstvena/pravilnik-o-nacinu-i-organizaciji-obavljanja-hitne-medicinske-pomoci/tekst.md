@@ -366,13 +366,13 @@ o načinu i organizaciji obavljanja hitne medicinske pomoći
 
 <a id="cl23-st12"></a>Izuzetno, usluga prevoza sanitetskim vozilom, koji nije hitan, može se pružiti i izvan ekipe za saniteski prevoz, odnosno bez prisustva medicinske sestre – tehničara tj. samo sa vozačem sanitetskog vozila, od mesta prebivališta, odnosno boravišta do doma zdravlja, samo u slučaju naloga i procene doktora medicine, odnosno doktora medicine specijaliste da ne postoji potreba za bilo kojim vidom medicinskog zbrinjavanja tokom prevoza, po otpustu pacijenta iz zdravstvene ustanove primarnog, sekundarnog i tercijarnog nivoa zdravstvene zaštite do mesta prebivališta, odnosno boravišta, u slučaju prevoza pacijenata na hemodijalizu, hiperbaričnu komoru, prilikom upućivanja na konzilijarne preglede, upućivanja na stacionarnu rehabilitaciju u zdravstvenim ustanovama specijalizovanim za rehabilitaciju komisijske procene Republičkog fonda za zdravstveno osiguranje i Republičkog fonda za penzijsko i invalidsko osiguranje.
 
-<a id="cl23-st13"></a>IV. ZAJEDNIČKE ODREDBE
+### IV. ZAJEDNIČKE ODREDBE
 
-<a id="cl23-st14"></a>Član. 24.
+###### Član 24
 
-<a id="cl23-st15"></a>Organizatori javnih priredbi i drugih oblika okupljanja, odnosno teritorijalno nadležni organ, a s obzirom na očekivani broj posetilaca ili svrhu okupljanja mogu zavodu, odnosno domu zdravlja uputiti zahtev za prisutnost jedne ili više urgentnih ekipa hitne medicinske pomoći ili ekipa za sanitetski prevoz zavoda, odnosno doma zdravlja.
+<a id="cl24-st1"></a>Organizatori javnih priredbi i drugih oblika okupljanja, odnosno teritorijalno nadležni organ, a s obzirom na očekivani broj posetilaca ili svrhu okupljanja mogu zavodu, odnosno domu zdravlja uputiti zahtev za prisutnost jedne ili više urgentnih ekipa hitne medicinske pomoći ili ekipa za sanitetski prevoz zavoda, odnosno doma zdravlja.
 
-<a id="cl23-st16"></a>Ekipa hitne medicinske pomoći, po nalogu direktora, može se angažovati radi sanitetskog obezbeđivanja i drugih javnih skupova i manifestacija, osim onih koji su navedeni u članu 4 stav. 4 tačka 6) i članu 17. stav 1. tačka 15), na zahtev organizatora, isključivo van redovnog radnog vremena ekipe i uz prethodno pribavljenu pisanu saglasnost članova ekipe u skladu sa zakonom, a u kom slučaju organizator snosi troškove tog angažovanja, prema cenovniku koji utvrdi Upravni odbor zdravstvene ustanove.
+<a id="cl24-st2"></a>Ekipa hitne medicinske pomoći, po nalogu direktora, može se angažovati radi sanitetskog obezbeđivanja i drugih javnih skupova i manifestacija, osim onih koji su navedeni u članu 4 stav. 4 tačka 6) i članu 17. stav 1. tačka 15), na zahtev organizatora, isključivo van redovnog radnog vremena ekipe i uz prethodno pribavljenu pisanu saglasnost članova ekipe u skladu sa zakonom, a u kom slučaju organizator snosi troškove tog angažovanja, prema cenovniku koji utvrdi Upravni odbor zdravstvene ustanove.
 
 ###### Član 25
 

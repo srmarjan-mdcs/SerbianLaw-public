@@ -269,13 +269,13 @@ O TEHNIČKIM NORMATIVIMA ZA STABILNE INSTALACIJE ZA DETEKCIJU EKSPLOZIVNIH GASOV
 
 <a id="cl35-st1"></a>Spekifična otpornost izolacije između provodnika i zemlje mora iznositi najmanje 500 kΩm
 
-<a id="cl35-st2"></a>Za merenje otpornosti izolacije koriste se instrumenti sa naponom ispod 50 V, osim ako su svi delovi stabilne instalacije odvojeni od kablova i provodnika
+#### Za merenje otpornosti izolacije koriste se instrumenti sa naponom ispod 50 V, osim ako su svi delovi stabilne instalacije odvojeni od kablova i provodnika
 
-- 6) Izvori napajanja
+###### Član 36 – 6) Izvori napajanja
 
-#### Člai 36
+<a id="cl36-st1"></a>Napajanje energijom centralnog uređaja vrši se prema jugoslovenskom standardu JUS N S6 061
 
-###### Član 37 – Napajanje energijom centralnog uređaja vrši se prema jugoslovenskom standardu JUS N S6 061
+###### Član 37
 
 <a id="cl37-st1"></a>Izvori napajanja energijom moraju biti spojeni pouzdanim priključcima sa stabilnom instalacijom za detekciju eksplozivnih gasova i para Ispad jednog nzvora ne sme prouzrokovati ispad drugog izvora energije, a mora biti svetlosno i zvučno registrovan na centralnom uređaju Prilikom prelaska napajanja sa jednog izvora na drugi ne sme doći do štetnog uticaja na rad stabilne instalacije
 

@@ -6,11 +6,11 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA PEKARSKI KVASAC
 
 "Službeni list SRJ", broj 9 od 15. februara 2002, "Službeni list SCG", br. 56 od 26. decembra 2003, 4 od 23. jnauara 2004.
 
-Člap 1.
+###### Član 1
 
-Ovim pravilnikom propisuju se kvalitet i drugi zahtevi za pekarski kvasac koji moraju biti ispunjeni u proizvodnji i pro- metu.
+<a id="cl1-st1"></a>Ovim pravilnikom propisuju se kvalitet i drugi zahtevi za pekarski kvasac koji moraju biti ispunjeni u proizvodnji i pro- metu.
 
-Pekarski kvasac, u smislu ovog pravilnika, jeste proizvod koji se sastoji od živih ćelija Sacharomyces cerevisiae, a namenjen je rastenju testa.
+<a id="cl1-st2"></a>Pekarski kvasac, u smislu ovog pravilnika, jeste proizvod koji se sastoji od živih ćelija Sacharomyces cerevisiae, a namenjen je rastenju testa.
 
 ###### Član 2
 

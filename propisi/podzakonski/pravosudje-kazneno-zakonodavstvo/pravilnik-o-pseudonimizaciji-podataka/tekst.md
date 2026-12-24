@@ -68,11 +68,9 @@ o pseudonimizaciji podataka
 
 <a id="cl9-st1"></a>Odredbe ovog pravilnika shodno se primenjuju i na akte radnih tela Saveta.
 
-<a id="cl9-st2"></a>Prestanak važenja ranijeg pravilnika
+###### Član 10 – Prestanak važenja ranijeg pravilnika
 
-<a id="cl9-st3"></a>Član. 10.
-
-<a id="cl9-st4"></a>Stupanjem na snagu ovog pravilnika prestaje da važi Pravilnik o izostavljanju i zameni (anonimizaciji i pseudonimizaciji) podataka u odlukama Visokog saveta sudstva („Službeni glasnik RS”, broj 47/19).
+<a id="cl10-st1"></a>Stupanjem na snagu ovog pravilnika prestaje da važi Pravilnik o izostavljanju i zameni (anonimizaciji i pseudonimizaciji) podataka u odlukama Visokog saveta sudstva („Službeni glasnik RS”, broj 47/19).
 
 ###### Član 11 – Stupanje na snagu
 

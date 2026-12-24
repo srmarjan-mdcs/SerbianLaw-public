@@ -193,13 +193,13 @@ o hrani sa izmenjenim nutritivnim sastavom
 
 <a id="cl17-st5"></a>Notifikacija – Obaveštenje o hrani sa dodatim vitaminima, mineralima, drugim supstancama sa hranljivim i/ili fiziološkim efektom, odnosno o hrani koja sadrži supstance čija je upotreba ograničena ili pod nadzorom
 
-<a id="cl17-st6"></a>Člana 18.
+###### Član 18
 
-<a id="cl17-st7"></a>Kad se hrana obogaćena vitaminima i/ili mineralima, drugim supstancama sa hranljivim i/ili fiziološkim efektom, odnosno hrana koja sadrži supstance čija je upotreba ograničena ili pod nadzorom, navedene u Prilogu 5. delovima B i V, prvi put stavlja na tržište Republike Srbije, subjekat u poslovanju hranom o tome obaveštava Ministarstvo zdravlja (u daljem tekstu: Ministarstvo).
+<a id="cl18-st1"></a>Kad se hrana obogaćena vitaminima i/ili mineralima, drugim supstancama sa hranljivim i/ili fiziološkim efektom, odnosno hrana koja sadrži supstance čija je upotreba ograničena ili pod nadzorom, navedene u Prilogu 5. delovima B i V, prvi put stavlja na tržište Republike Srbije, subjekat u poslovanju hranom o tome obaveštava Ministarstvo zdravlja (u daljem tekstu: Ministarstvo).
 
-<a id="cl17-st8"></a>Obrazac obaveštenja iz stava 1. ovog člana dat je u Prilogu 6. ovog pravilnika.
+<a id="cl18-st2"></a>Obrazac obaveštenja iz stava 1. ovog člana dat je u Prilogu 6. ovog pravilnika.
 
-<a id="cl17-st9"></a>Obaveštenje iz stava 1. ovog člana sadrži najmanje sledeće podatke:
+<a id="cl18-st3"></a>Obaveštenje iz stava 1. ovog člana sadrži najmanje sledeće podatke:
 
 - 1) podatke o nazivu i adresi subjekta u poslovanju hranom koji obogaćenu hranu stavlja na tržište, a registrovan je u Republici Srbiji;
 - 2) naziv proizvoda ili grupa proizvoda;
@@ -212,13 +212,13 @@ o hrani sa izmenjenim nutritivnim sastavom
 - 9) dokaz o upisu u Centralni registar subjekata u poslovanju sa hranom u skladu sa Zakonom o bezbednosti hrane;
 - 10) dokaz o uplati republičke administrativne takse radi upisa u bazu podataka Ministarstva o hrani sa izmenjenim nutritivnim sastavom/obogaćenoj vitaminima ili mineralima odnosno drugim supstancama koje imaju fiziološko dejstvo.
 
-<a id="cl17-st10"></a>Obaveštenje se podnosi elektronski i u pisanom obliku u skladu sa uputstvom koje se nalazi na web-stranici Ministarstva (www.zdravlje.gov.rs).
+<a id="cl18-st4"></a>Obaveštenje se podnosi elektronski i u pisanom obliku u skladu sa uputstvom koje se nalazi na web-stranici Ministarstva (www.zdravlje.gov.rs).
 
-<a id="cl17-st11"></a>Na osnovu zaprimljenih obaveštenja iz stava 1. ovog pravilnika Ministarstvo vodi bazu podataka o hrani obogaćenoj nutrijentima koja je stavljena na tržište Republike Srbije u elektronskom obliku. Registar hrane nalazi se na web-stanici Ministarstva (www.zdravlje.gov.rs).
+<a id="cl18-st5"></a>Na osnovu zaprimljenih obaveštenja iz stava 1. ovog pravilnika Ministarstvo vodi bazu podataka o hrani obogaćenoj nutrijentima koja je stavljena na tržište Republike Srbije u elektronskom obliku. Registar hrane nalazi se na web-stanici Ministarstva (www.zdravlje.gov.rs).
 
-<a id="cl17-st12"></a>Podaci iz podnetih obaveštenja koriste se u svrhe efikasnog monitoringa hrane sa izmenjenim nutritivnim sastavom.
+<a id="cl18-st6"></a>Podaci iz podnetih obaveštenja koriste se u svrhe efikasnog monitoringa hrane sa izmenjenim nutritivnim sastavom.
 
-<a id="cl17-st13"></a>Prilog 6. odštampan je uz ovaj pravilnik i čini njegov sastavni deo.
+<a id="cl18-st7"></a>Prilog 6. odštampan je uz ovaj pravilnik i čini njegov sastavni deo.
 
 ###### Član 19 – Slobodno kretanje robe
 

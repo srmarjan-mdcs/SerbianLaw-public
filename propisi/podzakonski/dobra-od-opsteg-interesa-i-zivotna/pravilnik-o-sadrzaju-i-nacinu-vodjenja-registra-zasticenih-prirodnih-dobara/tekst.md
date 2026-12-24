@@ -131,17 +131,17 @@ o sadržaju i načinu vođenja registra zaštićenih prirodnih dobara
 
 <a id="cl11-st2"></a>Ispravka pogrešno upisanih podataka vrši se tako što se pogrešno upisan tekst prevuče linijom da ostane čitak, a ispravka se upisuje u slobodnom prostoru strane.
 
-<a id="cl11-st3"></a>Član 12 .
+###### Član 12
 
-<a id="cl11-st4"></a>Brisanje zaštićenog prirodnog dobra iz registra vrši se na osnovu akta kojim je utvrđeno da je izgubilo svojstvo zaštićenog prirodnog dobra.
+<a id="cl12-st1"></a>Brisanje zaštićenog prirodnog dobra iz registra vrši se na osnovu akta kojim je utvrđeno da je izgubilo svojstvo zaštićenog prirodnog dobra.
 
-<a id="cl11-st5"></a>Brisanje zaštićenog prirodnog dobra vrši se prevlačenjem dijagonalne linije preko svih rubrika obrasca i upisivanjem u rubriku „broj i datum akta o prestanku zaštite”.
+<a id="cl12-st2"></a>Brisanje zaštićenog prirodnog dobra vrši se prevlačenjem dijagonalne linije preko svih rubrika obrasca i upisivanjem u rubriku „broj i datum akta o prestanku zaštite”.
 
-<a id="cl11-st6"></a>Upis i brisanje zaštićenog prirodnog dobra iz registra vrši se najkasnije u roku od 30 dana od dana dostave odgovarajućeg akta.
+<a id="cl12-st3"></a>Upis i brisanje zaštićenog prirodnog dobra iz registra vrši se najkasnije u roku od 30 dana od dana dostave odgovarajućeg akta.
 
-<a id="cl11-st7"></a>Član 13 .
+###### Član 13
 
-<a id="cl11-st8"></a>Glavna knjiga u papirnoj formi i zbirka isprava vode se ažurno i kontrolišu najmanje jedanput godišnje o čemu ovlašćeno lice podnosi izveštaj.
+<a id="cl13-st1"></a>Glavna knjiga u papirnoj formi i zbirka isprava vode se ažurno i kontrolišu najmanje jedanput godišnje o čemu ovlašćeno lice podnosi izveštaj.
 
 ###### Član 14
 

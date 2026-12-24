@@ -588,9 +588,9 @@ o budžetu Republike Srbije za 2020. godinu
 
 <a id="cl2-st6"></a>Ukoliko se u toku godine obezbede primanja od privatizacije ili povoljnijih dugoročnih koncesionalnih zajmova, proporcionalno će se smanjivati drugi kreditni izvori i emisije državnih hartija od vrednosti na domaćem i međunarodnom finansijskom tržištu iz stava 1. ovog člana.
 
-<a id="cl2-st7"></a>Član 3.1
+###### Član 3
 
-#### A. U 2020. godini izdaće se garancije Republike Srbije do iznosa od 105.120.922.800 dinara (EUR 807.000.000 i KWD 18.000.000), i to:1
+<a id="cl3-st1"></a>A. U 2020. godini izdaće se garancije Republike Srbije do iznosa od 105.120.922.800 dinara (EUR 807.000.000 i KWD 18.000.000), i to:1
 
 ###### Član 4 – 1Službeni glasnik RS, broj 135/2020
 

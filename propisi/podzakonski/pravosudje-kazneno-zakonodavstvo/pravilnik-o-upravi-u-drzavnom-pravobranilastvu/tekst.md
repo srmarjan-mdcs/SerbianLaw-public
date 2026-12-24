@@ -404,11 +404,9 @@ o upravi u Državnom pravobranilaštvu
 
 <a id="cl57-st1"></a>Kada je pismeno primljeno, zaposleni u pisarnici vrši pretragu po sudskom broju, broju drugog državnog organa, odnosno drugog pošiljaoca, kako bi se proverilo da li je pismeno vezano za predmet koji je već formiran u Državnom pravobranilaštvu.
 
-<a id="cl57-st2"></a>Knjiga prijema pošte
+###### Član 58 – Knjiga prijema pošte
 
-<a id="cl57-st3"></a>Član 58 .
-
-<a id="cl57-st4"></a>Nakon što se utvrdi da li treba formirati novi predmet ili pismeno združiti već postojećem predmetu, prispela pošta se upisuje u knjigu prijema pošte. Podaci koji se upisuju u knjigu prijema pošte su: naziv suda, drugog organa ili fizičkog lica od kojeg je pismeno primljeno, sudski broj ili broj drugog organa i broj Državnog pravobranilaštva ukoliko postoji.
+<a id="cl58-st1"></a>Nakon što se utvrdi da li treba formirati novi predmet ili pismeno združiti već postojećem predmetu, prispela pošta se upisuje u knjigu prijema pošte. Podaci koji se upisuju u knjigu prijema pošte su: naziv suda, drugog organa ili fizičkog lica od kojeg je pismeno primljeno, sudski broj ili broj drugog organa i broj Državnog pravobranilaštva ukoliko postoji.
 
 ###### Član 59 – Razvrstavanje pismena za ranije formirane predmete
 

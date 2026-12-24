@@ -40,11 +40,11 @@ o vrednovanju naučnoistraživačkog rada i postupku akreditacije instituta, int
 
 <a id="cl4-st4"></a>U postupku akreditacije Odbor za akreditaciju naučnoistraživačkih organizacija (u daljem tekstu: Odbor za akreditaciju), primenjuje kriterijume propisane ovim pravilnikom.
 
-<a id="cl4-st5"></a>II. KRITERIJUMI ZA VREDNOVANJE NAUČNOISTRAŽIVAČKOG RADA NAUČNOISTRAŽIVAČKIH ORGANIZACIJA
+### II. KRITERIJUMI ZA VREDNOVANJE NAUČNOISTRAŽIVAČKOG RADA NAUČNOISTRAŽIVAČKIH ORGANIZACIJA
 
-<a id="cl4-st6"></a>Član 5 .
+###### Član 5
 
-<a id="cl4-st7"></a>U postupku akreditacije naučnoistraživačkih organizacija vrednuje se ukupna naučnoistraživačka kompetentnost naučnoistraživačke organizacije i naučnoistraživačka kompetentnost istraživača.
+<a id="cl5-st1"></a>U postupku akreditacije naučnoistraživačkih organizacija vrednuje se ukupna naučnoistraživačka kompetentnost naučnoistraživačke organizacije i naučnoistraživačka kompetentnost istraživača.
 
 ###### Član 6
 

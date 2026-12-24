@@ -277,11 +277,12 @@ o bližim uslovima za obavljanje sportskih aktivnosti i sportskih delatnosti
 - 5) dnevne aktivnosti utvrđene programom sportskih priprema budu realizovane do 22 časa;
 - 6) za sportske pripreme bude obezbeđen lekar – pratilac, ili lekar na mestu priprema;
 - 7) za pripreme duže od sedam dana roditelj, odnosno staratelj dostavi zdravstveni list za dete sportistu, koji sadrži podatke o zdravstvenom, fizičkom i psihičkom stanju deteta, izdat od strane izabranog lekara na osnovu zdravstvenog kartona.
-- 9. Uslovi u pogledu broja životinja
 
-<a id="cl20-st2"></a>Član 21 .
+#### 9. Uslovi u pogledu broja životinja
 
-<a id="cl20-st3"></a>Smata se da sportska organizacija ima potreban broj konja za obavljanje sportskih aktivnosti i pratećih sportskih delatnosti ako ima registrovana, kod nadležnog nacionalnog granskog sportskog saveza, najmanje tri konja za jednu ili više sportskih disciplina.
+###### Član 21
+
+<a id="cl21-st1"></a>Smata se da sportska organizacija ima potreban broj konja za obavljanje sportskih aktivnosti i pratećih sportskih delatnosti ako ima registrovana, kod nadležnog nacionalnog granskog sportskog saveza, najmanje tri konja za jednu ili više sportskih disciplina.
 
 #### 10. Završne odredbe
 

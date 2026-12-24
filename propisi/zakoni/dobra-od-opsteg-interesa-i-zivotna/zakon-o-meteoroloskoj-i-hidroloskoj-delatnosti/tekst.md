@@ -343,13 +343,11 @@ o meteorološkoj i hidrološkoj delatnosti
 
 <a id="cl27-st4"></a>Nesmetano i kontinuirano funkcionisanje hidrometeorološkog telekomunikacionog sistema obezbeđuje nadležna republička organizacija za elektronske komunikacije.
 
-<a id="cl27-st5"></a>Podregionalni centar za klimatske promene za Jugistočnu Evropu
+###### Član 28 – Podregionalni centar za klimatske promene za Jugistočnu Evropu
 
-<a id="cl27-st6"></a>Člana 28.
+<a id="cl28-st1"></a>Zavod obavlja stručno-tehničke poslove i izvršava operativne i razvojno-istraživačke funkcije kao Podregionalni centar za klimatske promene za Jugistočnu Evropu u sistemu regionalnih klimatskih centara Svetske meteorološke organizacije.
 
-<a id="cl27-st7"></a>Zavod obavlja stručno-tehničke poslove i izvršava operativne i razvojno-istraživačke funkcije kao Podregionalni centar za klimatske promene za Jugistočnu Evropu u sistemu regionalnih klimatskih centara Svetske meteorološke organizacije.
-
-<a id="cl27-st8"></a>Međunarodna razmena klimatskih podataka i informacija Podregionalnog centra iz stava 1. ovog člana vrši se hidrometeorološkim telekomunikacionim sistemom Zavoda.
+<a id="cl28-st2"></a>Međunarodna razmena klimatskih podataka i informacija Podregionalnog centra iz stava 1. ovog člana vrši se hidrometeorološkim telekomunikacionim sistemom Zavoda.
 
 ### VI. FOND METEOROLOŠKIH I HIDROLOŠKIH PODATAKA I INFORMACIJA
 

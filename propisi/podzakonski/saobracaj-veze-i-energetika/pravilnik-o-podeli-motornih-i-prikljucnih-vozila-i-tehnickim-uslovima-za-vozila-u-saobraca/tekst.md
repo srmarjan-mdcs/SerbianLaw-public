@@ -1019,388 +1019,388 @@ o podeli motornih i priključnih vozila i tehničkim uslovima za vozila u saobra
 
 <a id="cl40-st6"></a>Vozila vrste K, osim vozila vrste K1, moraju da imaju radno kočenje.
 
-<a id="cl40-st7"></a>Član 41.1
+###### Član 41
 
-<a id="cl40-st8"></a>Ocena ispravnosti rada kočnog sistema se može doneti u odnosu na propisane kočne koeficijente ili tzv. referentne sile kočenja za vozila sa pneumatičkim kočnim sistemom. U slučaju refrerentnih sila kočenja, izmerene sile kočenja na uređaju za merenje sile kočenja – kočnim valjcima, u odnosu na pritisak aktiviranja kočnica, moraju biti veće ili jednake od sila kočenja izmerene u trenutku homologacije kočnog sistema vozila.1
+<a id="cl41-st1"></a>Ocena ispravnosti rada kočnog sistema se može doneti u odnosu na propisane kočne koeficijente ili tzv. referentne sile kočenja za vozila sa pneumatičkim kočnim sistemom. U slučaju refrerentnih sila kočenja, izmerene sile kočenja na uređaju za merenje sile kočenja – kočnim valjcima, u odnosu na pritisak aktiviranja kočnica, moraju biti veće ili jednake od sila kočenja izmerene u trenutku homologacije kočnog sistema vozila.1
 
-<a id="cl40-st9"></a>Utvrđivanje vrednosti kočnog koeficijenta može se izvršiti i merenjem usporenja za vozila koja se ne mogu ispitati na kočnim valjcima.1
+<a id="cl41-st2"></a>Utvrđivanje vrednosti kočnog koeficijenta može se izvršiti i merenjem usporenja za vozila koja se ne mogu ispitati na kočnim valjcima.1
 
-<a id="cl40-st10"></a>Vrednost kočnog koeficijenta, u slučaju merenja sila kočenja, se izračunava kao odnos zbira sila kočenja ostvarenih na obimu točkova i ukupne težine vozila. Vrednost kočnog koeficijenta, u slučaju merenja sila kočenja i osovinskih opterećenja vozila, se izračunava kao odnos zbira sila kočenja ostvarenih na obimu točkova i ukupne težine vozila. Izuzetno, pri proračunu kočnog koeficijenta sistema za parkirno kočenje poluprikolice, koristi se težina koja je reprezent ukupne mase poluprikolice (zbir mase osovinskog opterećenja i mase koja se prenosi na vučno sedlo tegljača).1
+<a id="cl41-st3"></a>Vrednost kočnog koeficijenta, u slučaju merenja sila kočenja, se izračunava kao odnos zbira sila kočenja ostvarenih na obimu točkova i ukupne težine vozila. Vrednost kočnog koeficijenta, u slučaju merenja sila kočenja i osovinskih opterećenja vozila, se izračunava kao odnos zbira sila kočenja ostvarenih na obimu točkova i ukupne težine vozila. Izuzetno, pri proračunu kočnog koeficijenta sistema za parkirno kočenje poluprikolice, koristi se težina koja je reprezent ukupne mase poluprikolice (zbir mase osovinskog opterećenja i mase koja se prenosi na vučno sedlo tegljača).1
 
-<a id="cl40-st11"></a>U Tabeli 1. dati su normativi kočnog koeficijenta radnog i pomoćnog kočenja, odnosno najmanje vrednosti kočnog koeficijenta radnog, odnosno pomoćnog kočenja, koje moraju biti ostvarene pri aktiviranju komande radnog, odnosno pomoćnog kočenja, za vozila koja su proizvedena pre 1. januara 2017. godine i pri čemu sile aktiviranja komandi nisu veća od vrednosti koje su date u istoj tabeli.1
+<a id="cl41-st4"></a>U Tabeli 1. dati su normativi kočnog koeficijenta radnog i pomoćnog kočenja, odnosno najmanje vrednosti kočnog koeficijenta radnog, odnosno pomoćnog kočenja, koje moraju biti ostvarene pri aktiviranju komande radnog, odnosno pomoćnog kočenja, za vozila koja su proizvedena pre 1. januara 2017. godine i pri čemu sile aktiviranja komandi nisu veća od vrednosti koje su date u istoj tabeli.1
 
-<a id="cl40-st12"></a>U Tabeli 2. dati su normativi kočnog koeficijenta radnog i pomoćnog kočenja, odnosno najmanje vrednosti kočnog koeficijenta radnog, odnosno pomoćnog kočenja, koje moraju biti ostvarene pri aktiviranju komande radnog, odnosno pomoćnog kočenja, za vozila koja su proizvedena posle 1. januara 2017. godine.1
+<a id="cl41-st5"></a>U Tabeli 2. dati su normativi kočnog koeficijenta radnog i pomoćnog kočenja, odnosno najmanje vrednosti kočnog koeficijenta radnog, odnosno pomoćnog kočenja, koje moraju biti ostvarene pri aktiviranju komande radnog, odnosno pomoćnog kočenja, za vozila koja su proizvedena posle 1. januara 2017. godine.1
 
-<a id="cl40-st13"></a>Izuzetno od stava 5. ovog člana normativi iz tabele 2. važe za vozila vrste L, T, TR, R, C, S, K5a i K5b koja su proizvedena nakon 30. juna 2018. godine.1
+<a id="cl41-st6"></a>Izuzetno od stava 5. ovog člana normativi iz tabele 2. važe za vozila vrste L, T, TR, R, C, S, K5a i K5b koja su proizvedena nakon 30. juna 2018. godine.1
 
-<a id="cl40-st14"></a>Tabela 1.1
+<a id="cl41-st7"></a>Tabela 1.1
 
-<a id="cl40-st15"></a>VRSTA VOZILA1
+<a id="cl41-st8"></a>VRSTA VOZILA1
 
-<a id="cl40-st16"></a>RADNO KOČENJE1
+<a id="cl41-st9"></a>RADNO KOČENJE1
 
-<a id="cl40-st17"></a>POMOĆNO KOČENJE**1
+<a id="cl41-st10"></a>POMOĆNO KOČENJE**1
 
-<a id="cl40-st18"></a>Kočni koeficijent1
+<a id="cl41-st11"></a>Kočni koeficijent1
 
-<a id="cl40-st19"></a>Sila aktiviranja1
+<a id="cl41-st12"></a>Sila aktiviranja1
 
-<a id="cl40-st20"></a>Kočni koeficijent1
+<a id="cl41-st13"></a>Kočni koeficijent1
 
-<a id="cl40-st21"></a>Sila aktiviranja1
+<a id="cl41-st14"></a>Sila aktiviranja1
 
-<a id="cl40-st22"></a>Nožno aktiviranje1
+<a id="cl41-st15"></a>Nožno aktiviranje1
 
-<a id="cl40-st23"></a>Ručno aktiviranje1
+<a id="cl41-st16"></a>Ručno aktiviranje1
 
-<a id="cl40-st24"></a>Nožno aktiviranje1
+<a id="cl41-st17"></a>Nožno aktiviranje1
 
-<a id="cl40-st25"></a>Ručno aktiviranje1
+<a id="cl41-st18"></a>Ručno aktiviranje1
 
-<a id="cl40-st26"></a>Kr ≥ [%]1
+<a id="cl41-st19"></a>Kr ≥ [%]1
 
-<a id="cl40-st27"></a>F ≤ [daN]1
+<a id="cl41-st20"></a>F ≤ [daN]1
 
-<a id="cl40-st28"></a>F ≤ [daN]1
+<a id="cl41-st21"></a>F ≤ [daN]1
 
-<a id="cl40-st29"></a>Kp ≥ [%]1
+<a id="cl41-st22"></a>Kp ≥ [%]1
 
-<a id="cl40-st30"></a>F ≤ [daN]1
+<a id="cl41-st23"></a>F ≤ [daN]1
 
-<a id="cl40-st31"></a>F ≤ [daN]1
+<a id="cl41-st24"></a>F ≤ [daN]1
 
-<a id="cl40-st32"></a>L1
+<a id="cl41-st25"></a>L1
 
-<a id="cl40-st33"></a>401
+<a id="cl41-st26"></a>401
 
-<a id="cl40-st34"></a>501
+<a id="cl41-st27"></a>501
 
-<a id="cl40-st35"></a>201
+<a id="cl41-st28"></a>201
 
-<a id="cl40-st36"></a>201
+<a id="cl41-st29"></a>201
 
-<a id="cl40-st37"></a>501
+<a id="cl41-st30"></a>501
 
-<a id="cl40-st38"></a>201
+<a id="cl41-st31"></a>201
 
-<a id="cl40-st39"></a>M11
+<a id="cl41-st32"></a>M11
 
-<a id="cl40-st40"></a>501
+<a id="cl41-st33"></a>501
 
-<a id="cl40-st41"></a>501
+<a id="cl41-st34"></a>501
 
-<a id="cl40-st42"></a>-1
+<a id="cl41-st35"></a>-1
 
-<a id="cl40-st43"></a>204
+<a id="cl41-st36"></a>204
 
-<a id="cl40-st44"></a>501
+<a id="cl41-st37"></a>501
 
-<a id="cl40-st45"></a>401
+<a id="cl41-st38"></a>401
 
-<a id="cl40-st46"></a>M2,M31
+<a id="cl41-st39"></a>M2,M31
 
-<a id="cl40-st47"></a>501
+<a id="cl41-st40"></a>501
 
-<a id="cl40-st48"></a>701
+<a id="cl41-st41"></a>701
 
-<a id="cl40-st49"></a>-1
+<a id="cl41-st42"></a>-1
 
-<a id="cl40-st50"></a>201
+<a id="cl41-st43"></a>201
 
-<a id="cl40-st51"></a>701
+<a id="cl41-st44"></a>701
 
-<a id="cl40-st52"></a>601
+<a id="cl41-st45"></a>601
 
-<a id="cl40-st53"></a>N1
+<a id="cl41-st46"></a>N1
 
-<a id="cl40-st54"></a>451
+<a id="cl41-st47"></a>451
 
-<a id="cl40-st55"></a>701
+<a id="cl41-st48"></a>701
 
-<a id="cl40-st56"></a>-1
+<a id="cl41-st49"></a>-1
 
-<a id="cl40-st57"></a>201
+<a id="cl41-st50"></a>201
 
-<a id="cl40-st58"></a>701
+<a id="cl41-st51"></a>701
 
-<a id="cl40-st59"></a>601
+<a id="cl41-st52"></a>601
 
-<a id="cl40-st60"></a>O1
+<a id="cl41-st53"></a>O1
 
-<a id="cl40-st61"></a>401
+<a id="cl41-st54"></a>401
 
-<a id="cl40-st62"></a>pk ≤ 6,5 bar*1
+<a id="cl41-st55"></a>pk ≤ 6,5 bar*1
 
-<a id="cl40-st63"></a>-1
+<a id="cl41-st56"></a>-1
 
-<a id="cl40-st64"></a>-1
+<a id="cl41-st57"></a>-1
 
-<a id="cl40-st65"></a>-1
+<a id="cl41-st58"></a>-1
 
-<a id="cl40-st66"></a>-1
+<a id="cl41-st59"></a>-1
 
-<a id="cl40-st67"></a>T, TR, Tm, C, K5a1
+<a id="cl41-st60"></a>T, TR, Tm, C, K5a1
 
-<a id="cl40-st68"></a>251
+<a id="cl41-st61"></a>251
 
-<a id="cl40-st69"></a>601
+<a id="cl41-st62"></a>601
 
-<a id="cl40-st70"></a>401
+<a id="cl41-st63"></a>401
 
-<a id="cl40-st71"></a>-1
+<a id="cl41-st64"></a>-1
 
-<a id="cl40-st72"></a>-1
+<a id="cl41-st65"></a>-1
 
-<a id="cl40-st73"></a>-1
+<a id="cl41-st66"></a>-1
 
-<a id="cl40-st74"></a>R, S, K5b1
+<a id="cl41-st67"></a>R, S, K5b1
 
-<a id="cl40-st75"></a>251
+<a id="cl41-st68"></a>251
 
-<a id="cl40-st76"></a>-1
+<a id="cl41-st69"></a>-1
 
-<a id="cl40-st77"></a>-1
+<a id="cl41-st70"></a>-1
 
-<a id="cl40-st78"></a>-1
+<a id="cl41-st71"></a>-1
 
-<a id="cl40-st79"></a>-1
+<a id="cl41-st72"></a>-1
 
-<a id="cl40-st80"></a>-1
+<a id="cl41-st73"></a>-1
 
-<a id="cl40-st81"></a>Tabela 2.1
+<a id="cl41-st74"></a>Tabela 2.1
 
-<a id="cl40-st82"></a>VRSTA VOZILA1
+<a id="cl41-st75"></a>VRSTA VOZILA1
 
-<a id="cl40-st83"></a>RADNO KOČENJE1
+<a id="cl41-st76"></a>RADNO KOČENJE1
 
-<a id="cl40-st84"></a>POMOĆNO KOČENJE**1
+<a id="cl41-st77"></a>POMOĆNO KOČENJE**1
 
-<a id="cl40-st85"></a>Kočni koeficijent1
+<a id="cl41-st78"></a>Kočni koeficijent1
 
-<a id="cl40-st86"></a>Sila aktiviranja1
+<a id="cl41-st79"></a>Sila aktiviranja1
 
-<a id="cl40-st87"></a>Kočni koeficijent1
+<a id="cl41-st80"></a>Kočni koeficijent1
 
-<a id="cl40-st88"></a>Sila aktiviranja1
+<a id="cl41-st81"></a>Sila aktiviranja1
 
-<a id="cl40-st89"></a>Nožno aktiviranje1
+<a id="cl41-st82"></a>Nožno aktiviranje1
 
-<a id="cl40-st90"></a>Ručno aktiviranje1
+<a id="cl41-st83"></a>Ručno aktiviranje1
 
-<a id="cl40-st91"></a>Nožno aktiviranje1
+<a id="cl41-st84"></a>Nožno aktiviranje1
 
-<a id="cl40-st92"></a>Ručno aktiviranje1
+<a id="cl41-st85"></a>Ručno aktiviranje1
 
-<a id="cl40-st93"></a>Kr ≥ [%]1
+<a id="cl41-st86"></a>Kr ≥ [%]1
 
-<a id="cl40-st94"></a>F ≤ [daN]1
+<a id="cl41-st87"></a>F ≤ [daN]1
 
-<a id="cl40-st95"></a>F ≤ [daN]1
+<a id="cl41-st88"></a>F ≤ [daN]1
 
-<a id="cl40-st96"></a>Kp ≥ [%]1
+<a id="cl41-st89"></a>Kp ≥ [%]1
 
-<a id="cl40-st97"></a>F ≤ [daN]1
+<a id="cl41-st90"></a>F ≤ [daN]1
 
-<a id="cl40-st98"></a>F ≤ [daN]1
+<a id="cl41-st91"></a>F ≤ [daN]1
 
-<a id="cl40-st99"></a>L11
+<a id="cl41-st92"></a>L11
 
-<a id="cl40-st100"></a>421
+<a id="cl41-st93"></a>421
 
-<a id="cl40-st101"></a>501
+<a id="cl41-st94"></a>501
 
-<a id="cl40-st102"></a>201
+<a id="cl41-st95"></a>201
 
-<a id="cl40-st103"></a>201
+<a id="cl41-st96"></a>201
 
-<a id="cl40-st104"></a>501
+<a id="cl41-st97"></a>501
 
-<a id="cl40-st105"></a>201
+<a id="cl41-st98"></a>201
 
-<a id="cl40-st106"></a>L2, L61
+<a id="cl41-st99"></a>L2, L61
 
-<a id="cl40-st107"></a>401
+<a id="cl41-st100"></a>401
 
-<a id="cl40-st108"></a>501
+<a id="cl41-st101"></a>501
 
-<a id="cl40-st109"></a>201
+<a id="cl41-st102"></a>201
 
-<a id="cl40-st110"></a>201
+<a id="cl41-st103"></a>201
 
-<a id="cl40-st111"></a>501
+<a id="cl41-st104"></a>501
 
-<a id="cl40-st112"></a>201
+<a id="cl41-st105"></a>201
 
-<a id="cl40-st113"></a>L3,1
+<a id="cl41-st106"></a>L3,1
 
-<a id="cl40-st114"></a>501
+<a id="cl41-st107"></a>501
 
-<a id="cl40-st115"></a>501
+<a id="cl41-st108"></a>501
 
-<a id="cl40-st116"></a>201
+<a id="cl41-st109"></a>201
 
-<a id="cl40-st117"></a>201
+<a id="cl41-st110"></a>201
 
-<a id="cl40-st118"></a>501
+<a id="cl41-st111"></a>501
 
-<a id="cl40-st119"></a>201
+<a id="cl41-st112"></a>201
 
-<a id="cl40-st120"></a>L41
+<a id="cl41-st113"></a>L41
 
-<a id="cl40-st121"></a>461
+<a id="cl41-st114"></a>461
 
-<a id="cl40-st122"></a>501
+<a id="cl41-st115"></a>501
 
-<a id="cl40-st123"></a>201
+<a id="cl41-st116"></a>201
 
-<a id="cl40-st124"></a>201
+<a id="cl41-st117"></a>201
 
-<a id="cl40-st125"></a>501
+<a id="cl41-st118"></a>501
 
-<a id="cl40-st126"></a>201
+<a id="cl41-st119"></a>201
 
-<a id="cl40-st127"></a>L5, L71
+<a id="cl41-st120"></a>L5, L71
 
-<a id="cl40-st128"></a>441
+<a id="cl41-st121"></a>441
 
-<a id="cl40-st129"></a>501
+<a id="cl41-st122"></a>501
 
-<a id="cl40-st130"></a>201
+<a id="cl41-st123"></a>201
 
-<a id="cl40-st131"></a>201
+<a id="cl41-st124"></a>201
 
-<a id="cl40-st132"></a>501
+<a id="cl41-st125"></a>501
 
-<a id="cl40-st133"></a>201
+<a id="cl41-st126"></a>201
 
-<a id="cl40-st134"></a>M11
+<a id="cl41-st127"></a>M11
 
-<a id="cl40-st135"></a>581
+<a id="cl41-st128"></a>581
 
-<a id="cl40-st136"></a>501
+<a id="cl41-st129"></a>501
 
-<a id="cl40-st137"></a>-1
+<a id="cl41-st130"></a>-1
 
-<a id="cl40-st138"></a>201
+<a id="cl41-st131"></a>201
 
-<a id="cl40-st139"></a>501
+<a id="cl41-st132"></a>501
 
-<a id="cl40-st140"></a>401
+<a id="cl41-st133"></a>401
 
-<a id="cl40-st141"></a>M2,M31
+<a id="cl41-st134"></a>M2,M31
 
-<a id="cl40-st142"></a>501
+<a id="cl41-st135"></a>501
 
-<a id="cl40-st143"></a>701
+<a id="cl41-st136"></a>701
 
-<a id="cl40-st144"></a>-1
+<a id="cl41-st137"></a>-1
 
-<a id="cl40-st145"></a>201
+<a id="cl41-st138"></a>201
 
-<a id="cl40-st146"></a>701
+<a id="cl41-st139"></a>701
 
-<a id="cl40-st147"></a>601
+<a id="cl41-st140"></a>601
 
-<a id="cl40-st148"></a>N1, N2, N31
+<a id="cl41-st141"></a>N1, N2, N31
 
-<a id="cl40-st149"></a>501
+<a id="cl41-st142"></a>501
 
-<a id="cl40-st150"></a>701
+<a id="cl41-st143"></a>701
 
-<a id="cl40-st151"></a>-1
+<a id="cl41-st144"></a>-1
 
-<a id="cl40-st152"></a>201
+<a id="cl41-st145"></a>201
 
-<a id="cl40-st153"></a>701
+<a id="cl41-st146"></a>701
 
-<a id="cl40-st154"></a>601
+<a id="cl41-st147"></a>601
 
-<a id="cl40-st155"></a>O1(1)1
+<a id="cl41-st148"></a>O1(1)1
 
-<a id="cl40-st156"></a>O2,1
+<a id="cl41-st149"></a>O2,1
 
-<a id="cl40-st157"></a>O3,1
+<a id="cl41-st150"></a>O3,1
 
-<a id="cl40-st158"></a>O4,1
+<a id="cl41-st151"></a>O4,1
 
-<a id="cl40-st159"></a>45 (poluprikolice)1
+<a id="cl41-st152"></a>45 (poluprikolice)1
 
-<a id="cl40-st160"></a>pk ≤ 6,5 bar*1
+<a id="cl41-st153"></a>pk ≤ 6,5 bar*1
 
-<a id="cl40-st161"></a>-1
+<a id="cl41-st154"></a>-1
 
-<a id="cl40-st162"></a>-1
+<a id="cl41-st155"></a>-1
 
-<a id="cl40-st163"></a>-1
+<a id="cl41-st156"></a>-1
 
-<a id="cl40-st164"></a>-1
+<a id="cl41-st157"></a>-1
 
-<a id="cl40-st165"></a>50 (prikolice)1
+<a id="cl41-st158"></a>50 (prikolice)1
 
-<a id="cl40-st166"></a>T, TR, Tm, C, K5a1
+<a id="cl41-st159"></a>T, TR, Tm, C, K5a1
 
-<a id="cl40-st167"></a>35 (50(2))1
+<a id="cl41-st160"></a>35 (50(2))1
 
-<a id="cl40-st168"></a>601
+<a id="cl41-st161"></a>601
 
-<a id="cl40-st169"></a>401
+<a id="cl41-st162"></a>401
 
-<a id="cl40-st170"></a>-1
+<a id="cl41-st163"></a>-1
 
-<a id="cl40-st171"></a>-1
+<a id="cl41-st164"></a>-1
 
-<a id="cl40-st172"></a>-1
+<a id="cl41-st165"></a>-1
 
-<a id="cl40-st173"></a>R1(1), R2, R3, R4, S(1), K5b1
+<a id="cl41-st166"></a>R1(1), R2, R3, R4, S(1), K5b1
 
-<a id="cl40-st174"></a>35(50(3))1
+<a id="cl41-st167"></a>35(50(3))1
 
-<a id="cl40-st175"></a>-1
+<a id="cl41-st168"></a>-1
 
-<a id="cl40-st176"></a>-1
+<a id="cl41-st169"></a>-1
 
-<a id="cl40-st177"></a>-1
+<a id="cl41-st170"></a>-1
 
-<a id="cl40-st178"></a>-1
+<a id="cl41-st171"></a>-1
 
-<a id="cl40-st179"></a>-1
+<a id="cl41-st172"></a>-1
 
-<a id="cl40-st180"></a>* „pk” je pritisak u komandnom vodu prilikom kočenja u dvovodnim pneumatičkim sistemima.1
+<a id="cl41-st173"></a>* „pk” je pritisak u komandnom vodu prilikom kočenja u dvovodnim pneumatičkim sistemima.1
 
-<a id="cl40-st181"></a>** Vrednosti za „pomoćno kočenje” u Tabeli 1. i 2. su date za slučaj kada je pomoćno kočenje izvedeno kao poseban sistem.1
+<a id="cl41-st174"></a>** Vrednosti za „pomoćno kočenje” u Tabeli 1. i 2. su date za slučaj kada je pomoćno kočenje izvedeno kao poseban sistem.1
 
-<a id="cl40-st182"></a>(1) Ukoliko je ugrađen sistem za radno kočenje1
+<a id="cl41-st175"></a>(1) Ukoliko je ugrađen sistem za radno kočenje1
 
-<a id="cl40-st183"></a>(2) Za vozila vrste T, TR, Tm, čija najveća konstruktivna brzina prelazi 30 km/h1
+<a id="cl41-st176"></a>(2) Za vozila vrste T, TR, Tm, čija najveća konstruktivna brzina prelazi 30 km/h1
 
-<a id="cl40-st184"></a>(3) Za vozila vrste S i R čija najveća konstruktivna brzina prelazi 30 km/h1
+<a id="cl41-st177"></a>(3) Za vozila vrste S i R čija najveća konstruktivna brzina prelazi 30 km/h1
 
-<a id="cl40-st185"></a>Vrednosti kočnog koeficijenta koje su najmanje jednake normativima kočnog koeficijenta date u tabelama 1. i 2. ovog člana moraju se ostvariti u svim dozvoljenim uslovima opterećenja vozila. Propisani normativi kočnog koeficijenta za vozila vrste T, TR, Tm, odnosno R i S primenjuju se i pri merenju usporenja skupa vozila koji čine vozilo vrste T, TR, Tm, i priključna vozila vrste R, odnosno S. Za izračunavanje kočnog koeficijenta datog vozila koje se ispituje u okviru skupa vozila koristi se korigovana vrednost kočnog koeficijenta kao proizvod izmerenog usporenja skupa vozila i odnosa masa ispitivanih vozila (zbir masa vučnog vozila i priključnog vozila podeljeno sa masom priključnog vozila), izraženo u procentima.1
+<a id="cl41-st178"></a>Vrednosti kočnog koeficijenta koje su najmanje jednake normativima kočnog koeficijenta date u tabelama 1. i 2. ovog člana moraju se ostvariti u svim dozvoljenim uslovima opterećenja vozila. Propisani normativi kočnog koeficijenta za vozila vrste T, TR, Tm, odnosno R i S primenjuju se i pri merenju usporenja skupa vozila koji čine vozilo vrste T, TR, Tm, i priključna vozila vrste R, odnosno S. Za izračunavanje kočnog koeficijenta datog vozila koje se ispituje u okviru skupa vozila koristi se korigovana vrednost kočnog koeficijenta kao proizvod izmerenog usporenja skupa vozila i odnosa masa ispitivanih vozila (zbir masa vučnog vozila i priključnog vozila podeljeno sa masom priključnog vozila), izraženo u procentima.1
 
-<a id="cl40-st186"></a>Parkirno kočenje motornog vozila, mora obezbediti kočenje sa kočnim koeficijentom od 15%. Parkirno kočenje priključnog vozila, kada je prekinuta veza kočnog sistema vučnog i priključnog vozila, odnosno kad se ručno aktivira komanda parkirnog kočenja mora obezbediti kočenje sa kočnim koeficijentom od 15%.1
+<a id="cl41-st179"></a>Parkirno kočenje motornog vozila, mora obezbediti kočenje sa kočnim koeficijentom od 15%. Parkirno kočenje priključnog vozila, kada je prekinuta veza kočnog sistema vučnog i priključnog vozila, odnosno kad se ručno aktivira komanda parkirnog kočenja mora obezbediti kočenje sa kočnim koeficijentom od 15%.1
 
-<a id="cl40-st187"></a>Sila kojom se dejstvuje na komandu sistema za parkirno kočenje za vozila vrste M1 i T ne sme biti veća od 40 daN, a za druga motorna vozila ne sme biti veća od 60 daN.1
+<a id="cl41-st180"></a>Sila kojom se dejstvuje na komandu sistema za parkirno kočenje za vozila vrste M1 i T ne sme biti veća od 40 daN, a za druga motorna vozila ne sme biti veća od 60 daN.1
 
-<a id="cl40-st188"></a>Najveća dozvoljena razlika sila kočenja za radno kočenje, na točkovima iste osovine, u bilo kom trenutku od kada prva sila kočenja dostigne jednu trećinu svoje maksimalne vrednosti, do trenutka kada su na oba točka postignute najveće sile kočenja, iznosi 30%. Za osnovicu izračunavanja procenta razlike sile kočenja na točkovima iste osovine, u svakom trenutku, uzima se veća sila kočenja u tom trenutku.1
+<a id="cl41-st181"></a>Najveća dozvoljena razlika sila kočenja za radno kočenje, na točkovima iste osovine, u bilo kom trenutku od kada prva sila kočenja dostigne jednu trećinu svoje maksimalne vrednosti, do trenutka kada su na oba točka postignute najveće sile kočenja, iznosi 30%. Za osnovicu izračunavanja procenta razlike sile kočenja na točkovima iste osovine, u svakom trenutku, uzima se veća sila kočenja u tom trenutku.1
 
-<a id="cl40-st189"></a>Neujednačenost sile kočenja po obrtu točka, nakon 5. jula1 2027.3 godine,1 osim vozila od istorijskog značaja,2 ne sme biti veća od 20% za vozila vrste M1 i N1, odnosno 30% za vozila vrste N2, N3, M2, M3, O3 i O4.1
+<a id="cl41-st182"></a>Neujednačenost sile kočenja po obrtu točka, nakon 5. jula1 2027.3 godine,1 osim vozila od istorijskog značaja,2 ne sme biti veća od 20% za vozila vrste M1 i N1, odnosno 30% za vozila vrste N2, N3, M2, M3, O3 i O4.1
 
-<a id="cl40-st190"></a>Neujednačenost sila kočenja po obrtu točka se izračunava pri sili na komandi sistema za radno kočenje od 3 daN (u opsegu od 2,5 do 3,5 daN) za vozila vrste M1 i N1, odnosno 6 daN (u opsegu od 5 do 7 daN) za vozila vrste N2, N3, M2, M3, O3 i O4, uzimajući u obzir odnos izmerene sile kočenja (maksimalne Fmax i minimalne Fmin) i pri tome ostvarene sile na komandi (Fk) u posmatranom intervalu merenja od 5 sekundi, prema formuli:│(Fmax/Fk – Fmin/Fk)/(Fmax/Fk), izraženo u procentima.1
+<a id="cl41-st183"></a>Neujednačenost sila kočenja po obrtu točka se izračunava pri sili na komandi sistema za radno kočenje od 3 daN (u opsegu od 2,5 do 3,5 daN) za vozila vrste M1 i N1, odnosno 6 daN (u opsegu od 5 do 7 daN) za vozila vrste N2, N3, M2, M3, O3 i O4, uzimajući u obzir odnos izmerene sile kočenja (maksimalne Fmax i minimalne Fmin) i pri tome ostvarene sile na komandi (Fk) u posmatranom intervalu merenja od 5 sekundi, prema formuli:│(Fmax/Fk – Fmin/Fk)/(Fmax/Fk), izraženo u procentima.1
 
-<a id="cl40-st191"></a>Normativi iz st. 4, 5, 8, 10. i 11. ovog člana, prilikom ispitivanja uređajem za merenje kočnih sila, se odnose na kočni koeficijent koji se računa kao odnos zbira najvećih sila kočenja (izmerenih, odnosno korigovanih vrednosti sila kočenja po obimu svakog od točkova na osnovu trenutnog i najvećeg pritiska u kočnom sistemu za pojedinačne osovine u skladu sa standardima SRPS ISO 21069-1:2017 i SRPS ISO 21069-2:2017 i ukupne težine vozila, odnosno težine koja predstavlja zbir osovinskih opterećenja u slučaju poluprikolice, i izražava se u procentima.1
+<a id="cl41-st184"></a>Normativi iz st. 4, 5, 8, 10. i 11. ovog člana, prilikom ispitivanja uređajem za merenje kočnih sila, se odnose na kočni koeficijent koji se računa kao odnos zbira najvećih sila kočenja (izmerenih, odnosno korigovanih vrednosti sila kočenja po obimu svakog od točkova na osnovu trenutnog i najvećeg pritiska u kočnom sistemu za pojedinačne osovine u skladu sa standardima SRPS ISO 21069-1:2017 i SRPS ISO 21069-2:2017 i ukupne težine vozila, odnosno težine koja predstavlja zbir osovinskih opterećenja u slučaju poluprikolice, i izražava se u procentima.1
 
-<a id="cl40-st192"></a>Komanda sistema za radno kočenje mora da izdrži silu od 100 daN.1
+<a id="cl41-st185"></a>Komanda sistema za radno kočenje mora da izdrži silu od 100 daN.1
 
-<a id="cl40-st193"></a>Kočna tečnost mora da zadovolji zahteve standarda SRPS ISO 4925:2020. Tačka ključanja tečnosti u kočnom sistemu ne sme da bude niža od vrednosti propisane za datu klasu kočne tečnosti (DOT 3 – 140 °C; DOT 4 – 155 °C, klasa 4; DOT 4 – 165 °C, klasa 6; DOT 5.1 – 180 °C). Kočna tečnost ne sme da ima više od 4% vlage.1
+<a id="cl41-st186"></a>Kočna tečnost mora da zadovolji zahteve standarda SRPS ISO 4925:2020. Tačka ključanja tečnosti u kočnom sistemu ne sme da bude niža od vrednosti propisane za datu klasu kočne tečnosti (DOT 3 – 140 °C; DOT 4 – 155 °C, klasa 4; DOT 4 – 165 °C, klasa 6; DOT 5.1 – 180 °C). Kočna tečnost ne sme da ima više od 4% vlage.1
 
-<a id="cl40-st194"></a>Merenje usporenja vozila u pokretu vrši se pod sledećim uslovima:1
+<a id="cl41-st187"></a>Merenje usporenja vozila u pokretu vrši se pod sledećim uslovima:1
 
 - 1) površina po kojoj se vozilo kreće mora biti vodoravna, ravna, čista i sa savremenim kolovoznim zastorom;1
 - 2) brzina vozila na početku kočenja iznosi najmanje 50 km/h za putnička vozila, odnosno 30 km/h za ostala motorna vozila, a za vozila koja ne mogu postići te brzine najmanje 60% od njihove najveće konstruktivne brzine.1
 
-<a id="cl40-st195"></a>Službeni glasnik RS, broj 53/20254
+<a id="cl41-st188"></a>Službeni glasnik RS, broj 53/20254
 
-<a id="cl40-st196"></a>4Službeni 54/2026
+<a id="cl41-st189"></a>4Službeni 54/2026
 
 #### 3. Svetlosno i svetlosno signalni uređaji
 

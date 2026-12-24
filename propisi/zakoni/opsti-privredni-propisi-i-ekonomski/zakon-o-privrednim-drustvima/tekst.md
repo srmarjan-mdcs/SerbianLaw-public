@@ -7112,15 +7112,13 @@ o privrednim društvima
 
 <a id="cl577j-st5"></a>Zajednički nacrt ugovora o pripajanju smatra se ugovorom o pripajanju kada ga usvoje skupštine svih društava koja učestvuju u pripajanju.
 
-<a id="cl577j-st6"></a>Javnobeležnička isprava koja prethodi registraciji
+###### Član 577k – Javnobeležnička isprava koja prethodi registraciji
 
-<a id="cl577j-st7"></a>Član 577 k
+<a id="cl577k-st1"></a>Na zahtev društva koje je registrovano na teritoriji Republike Srbije, a koje učestvuje u pripajanju, javni beležnik, u skladu sa zakonom kojim se uređuje javno beležništvo, izdaje javnobeležničku ispravu o tome da su sve radnje i aktivnosti u vezi sa pripajanjem sprovedene u skladu sa odredbama ovog zakona, odnosno da su ispunjeni svi propisani uslovi za pripajanje.
 
-<a id="cl577j-st8"></a>Na zahtev društva koje je registrovano na teritoriji Republike Srbije, a koje učestvuje u pripajanju, javni beležnik, u skladu sa zakonom kojim se uređuje javno beležništvo, izdaje javnobeležničku ispravu o tome da su sve radnje i aktivnosti u vezi sa pripajanjem sprovedene u skladu sa odredbama ovog zakona, odnosno da su ispunjeni svi propisani uslovi za pripajanje.
+<a id="cl577k-st2"></a>Javni beležnik je ovlašćen da od društva iz stava 1. ovog člana zatraži sve podatke, isprave i druge dokumente, kao i da preduzme sve ostale radnje za proveru ispunjenosti uslova za pripajanje.
 
-<a id="cl577j-st9"></a>Javni beležnik je ovlašćen da od društva iz stava 1. ovog člana zatraži sve podatke, isprave i druge dokumente, kao i da preduzme sve ostale radnje za proveru ispunjenosti uslova za pripajanje.
-
-<a id="cl577j-st10"></a>U slučaju sudskih postupaka iz člana 577j stav 3. ovog zakona, javni beležnik u javnobeležničkoj ispravi iz stava 1. ovog člana obavezno navodi da su ti sudski postupci u toku.
+<a id="cl577k-st3"></a>U slučaju sudskih postupaka iz člana 577j stav 3. ovog zakona, javni beležnik u javnobeležničkoj ispravi iz stava 1. ovog člana obavezno navodi da su ti sudski postupci u toku.
 
 ###### Član 577l – Registracija
 

@@ -3650,13 +3650,11 @@ o energetici
 
 <a id="cl168d-st6"></a>Agencija je dužna da dostavi izveštaj Sekretarijatu Energetske zajednice u skladu sa Ugovorom o osnivanju Energetske zajednice o merama iz stava 5. ovog člana u roku od šest meseci od dana utvrđenja mogućnosti ograničenja formiranja veleprodajnih cena.
 
-<a id="cl168d-st7"></a>Vrednost neisporučene električne energije
+###### Član 168đ – Vrednost neisporučene električne energije
 
-<a id="cl168d-st8"></a>Član 168 đ
+<a id="cl168đ-st1"></a>Operator prenosnog sistema je dužan da proceni vrednost neisporučene električne energije u skladu sa metodologijom ENTSO-E i da je javno objavi.
 
-<a id="cl168d-st9"></a>Operator prenosnog sistema je dužan da proceni vrednost neisporučene električne energije u skladu sa metodologijom ENTSO-E i da je javno objavi.
-
-<a id="cl168d-st10"></a>Vrednost neisporučene električne energije operator prenosnog sistema preispituje svakih pet godina ili ranije ako su nastupile značajne promene od kojih zavisi njena procena.
+<a id="cl168đ-st2"></a>Vrednost neisporučene električne energije operator prenosnog sistema preispituje svakih pet godina ili ranije ako su nastupile značajne promene od kojih zavisi njena procena.
 
 ###### Član 169 – Učesnici na tržištu električne energije
 

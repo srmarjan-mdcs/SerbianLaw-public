@@ -225,41 +225,41 @@ o sastavu konkursne komisije, načinu provere kompetencija, kriterijuma i merili
 
 <a id="cl20-st2"></a>Maksimalan broj bodova je 20, odnosno sa bodovima na proveri znanja stranog jezika 25 bodova.
 
-<a id="cl20-st3"></a>Član. 21.
+###### Član 21
 
-<a id="cl20-st4"></a>Posebna funkcionalna kompetencija koja se odnosi na znanje stranog jezika za položaje kojima je to potrebna kompetencija, proverava se pismeno – testom i usmenim razgovorom.
+<a id="cl21-st1"></a>Posebna funkcionalna kompetencija koja se odnosi na znanje stranog jezika za položaje kojima je to potrebna kompetencija, proverava se pismeno – testom i usmenim razgovorom.
 
-<a id="cl20-st5"></a>Proveru vrši institut za strane jezike, specijalizovana škola za učenje stranih jezika ili diplomirani filolog-anglista, za tu proveru ovlašćen od Komisije.
+<a id="cl21-st2"></a>Proveru vrši institut za strane jezike, specijalizovana škola za učenje stranih jezika ili diplomirani filolog-anglista, za tu proveru ovlašćen od Komisije.
 
-<a id="cl20-st6"></a>Kandidati po obavljenom pismenom testu provere posebnih funkcionalnih kompetencija, pismeno odgovaraju na dodatnih pet pitanja na stranom jeziku, zaokruživanjem jednog od ponuđenih odgovora.
+<a id="cl21-st3"></a>Kandidati po obavljenom pismenom testu provere posebnih funkcionalnih kompetencija, pismeno odgovaraju na dodatnih pet pitanja na stranom jeziku, zaokruživanjem jednog od ponuđenih odgovora.
 
-<a id="cl20-st7"></a>Vreme za odgovore na ova pitanja ne može biti duže od 15 minuta.
+<a id="cl21-st4"></a>Vreme za odgovore na ova pitanja ne može biti duže od 15 minuta.
 
-<a id="cl20-st8"></a>Vrednovanje kompetencije Znanje stranog jezika, traženog nivoa, prema rezultatima sa pismenog testa, iskazuje se na bodovnoj skali:
+<a id="cl21-st5"></a>Vrednovanje kompetencije Znanje stranog jezika, traženog nivoa, prema rezultatima sa pismenog testa, iskazuje se na bodovnoj skali:
 
 - 1) Do 50% tačnih odgovora – 1 bod;
 - 2) 51%–75% tačnih odgovora – 3 boda;
 - 3) 76% i više tačnih odgovora – 5 bodova.
 
-<a id="cl20-st9"></a>Usmena provera znanja stranog jezika vrši se u prisustvu Komisije, postavljanjem tri pitanja.
+<a id="cl21-st6"></a>Usmena provera znanja stranog jezika vrši se u prisustvu Komisije, postavljanjem tri pitanja.
 
-<a id="cl20-st10"></a>Vrednovanje ove kompetencije putem razgovora iskazuje se na bodovnoj skali:
+<a id="cl21-st7"></a>Vrednovanje ove kompetencije putem razgovora iskazuje se na bodovnoj skali:
 
 - 1) Konverzacija ne odgovara traženom nivou znanja – 1 bod;
 - 2) Konverzacija delimično odgovora traženom nivou znanja – 3 boda;
 - 3) Konverzacija odgovara traženom nivou znanja – 5 bodova.
 
-<a id="cl20-st11"></a>Rezultat obe provere se uzima u obzir, s tim da je maksimalan broj bodova na proveri znanja stranog jezika 5 bodova, a kompetencija se vrednuje:
+<a id="cl21-st8"></a>Rezultat obe provere se uzima u obzir, s tim da je maksimalan broj bodova na proveri znanja stranog jezika 5 bodova, a kompetencija se vrednuje:
 
 - 1) Nezadovoljavajući nivo kompetencije – 1 bod;
 - 2) Delimično zadovoljavajući novo kompetencije – 3 boda;
 - 3) Zadovoljavajući nivo kompetencije – 5 bodova.
 
-<a id="cl20-st12"></a>Nezadovoljavajući nivo kompetencije podrazumeva da je kandidatu na obe provere ili na jednoj, ova kompetencija vrednovana sa jednim bodom, delimično zadovoljavajući nivo kompetencije, da je na obe ova kompetencija vrednovana sa tri boda i zadovoljavajući novi kompetencija podrazumeva da je kandidatu na obe ili na jednoj od provera ova kompetencija vrednovana sa pet bodova, a druga sa tri boda.
+<a id="cl21-st9"></a>Nezadovoljavajući nivo kompetencije podrazumeva da je kandidatu na obe provere ili na jednoj, ova kompetencija vrednovana sa jednim bodom, delimično zadovoljavajući nivo kompetencije, da je na obe ova kompetencija vrednovana sa tri boda i zadovoljavajući novi kompetencija podrazumeva da je kandidatu na obe ili na jednoj od provera ova kompetencija vrednovana sa pet bodova, a druga sa tri boda.
 
-<a id="cl20-st13"></a>Kandidati koji su, u skladu sa oglasom o konkursu, priložili odgovarajući sertifikat, potvrdu ili drugi pismeni dokaz o posedovanju ove kompetencije se ne proveravaju i dobijaju 5 bodova.
+<a id="cl21-st10"></a>Kandidati koji su, u skladu sa oglasom o konkursu, priložili odgovarajući sertifikat, potvrdu ili drugi pismeni dokaz o posedovanju ove kompetencije se ne proveravaju i dobijaju 5 bodova.
 
-<a id="cl20-st14"></a>Komisija utvrđuje spisak kandidata koji se oslobađaju provere ove kompetencije.
+<a id="cl21-st11"></a>Komisija utvrđuje spisak kandidata koji se oslobađaju provere ove kompetencije.
 
 #### 9. Provera ponašajnih kompetencija
 

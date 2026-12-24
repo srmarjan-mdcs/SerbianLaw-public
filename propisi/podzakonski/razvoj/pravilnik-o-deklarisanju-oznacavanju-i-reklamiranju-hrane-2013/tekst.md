@@ -12,9 +12,9 @@ o deklarisanju, označavanju i reklamiranju hrane
 
 <a id="cl47-st1"></a>Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o deklarisanju i označavanju upakovanih namirnica („Službeni list SCG”, br. 4/04, 12/04 i 48/04), osim odredbe člana 30. tog pravilnika.
 
-<a id="cl47-st2"></a>Član. 48
+###### Član 48
 
-## Potpis i prilozi (posle člana 47)
+## Potpis i prilozi (posle člana 48)
 
 Broj 110-00-112/2013-09
 

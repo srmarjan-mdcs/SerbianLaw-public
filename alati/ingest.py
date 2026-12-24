@@ -31,6 +31,9 @@ from pis import latinica  # noqa: E402
 CLAN_RE = re.compile(r"^Član (\d+(?:lj|nj|dž|[a-zčćđšž])?)\.?$")
 # PIS izmenjene članove označava zvezdicom („Član 28.*“); zvezdica nije deo broja
 CLAN_ZVEZDICA_RE = re.compile(r"^(Član \d+(?:lj|nj|dž|[a-zčćđšž])?\.?)\*+$")
+# oštećeno zaglavlje u izvoru: „Član 10 .“, „Član11.“, „Član. 24.“, „Člana 28.“, „Člai 36“, „Član 19..“, „Član 49./p>“,
+# „Član 3.1“ (oznaka fusnote); prihvata se samo kad je to sledeći broj člana
+CLAN_OSTECEN_RE = re.compile(r"^[Čč]la[a-zčćđšž]{1,2}\.?\s*(\d+)\s*(lj|nj|dž|[a-zčćđšž])?\s*(?:\.{1,2}|\.\d|\./p>)?$")
 # zaglavlje spojeno sa prvim stavom („Član 63. Stavljanje u promet …“); deli se samo kad je
 # broj tačno sledeći, da se upućivanje („Član 5. Zakona o …“) ne bi uzelo za zaglavlje
 CLAN_SPOJEN_RE = re.compile(
@@ -135,6 +138,11 @@ def popravi_zaglavlja(blocks: list[str]) -> list[str]:
         if m and CLAN_RE.match(m.group(1)).group(1) != str(poslednji):
             # „Član 8*“ odmah posle „Član 8.“ je oznaka fusnote u izvoru, ne novi član: ostaje tekst
             b = m.group(1)
+        m = CLAN_OSTECEN_RE.match(b)
+        if m and not prilog and not CLAN_RE.match(b):
+            n = int(m.group(1))
+            if (n == poslednji and n) if m.group(2) else (poslednji < n <= poslednji + 3):
+                b = f"Član {n}{m.group(2) or ''}."
         m = CLAN_SPOJEN_RE.match(b)
         if m and not prilog:
             n = int(m.group(1))

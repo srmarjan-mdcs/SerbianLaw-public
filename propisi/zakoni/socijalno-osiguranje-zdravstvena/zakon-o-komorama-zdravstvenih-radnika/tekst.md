@@ -405,13 +405,13 @@ o komorama zdravstvenih radnika
 
 <a id="cl37-st1"></a>Radi vansudskog rešavanja sporova između članova komore, kao i između člana komore i pacijenata, u vezi sa obavljanjem zdravstvene delatnosti, imenuje se posrednik.
 
-<a id="cl37-st2"></a>Član38.
+###### Član 38
 
-<a id="cl37-st3"></a>Postupak posredovanja pokreće se na zahtev strana u sporu iz člana 37. ovog zakona.
+<a id="cl38-st1"></a>Postupak posredovanja pokreće se na zahtev strana u sporu iz člana 37. ovog zakona.
 
-<a id="cl37-st4"></a>O ličnosti posrednika neophodno je da se saglase strane u sporu.
+<a id="cl38-st2"></a>O ličnosti posrednika neophodno je da se saglase strane u sporu.
 
-<a id="cl37-st5"></a>Postupak posredovanja okončava se izmirenjem, odnosno sporazumom strana u sporu ili konstatacijom da posredovanje nije uspelo, o čemu se donosi zaključak.
+<a id="cl38-st3"></a>Postupak posredovanja okončava se izmirenjem, odnosno sporazumom strana u sporu ili konstatacijom da posredovanje nije uspelo, o čemu se donosi zaključak.
 
 ###### Član 39 – Disciplinska odgovornost članova komore
 

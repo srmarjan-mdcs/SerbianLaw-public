@@ -1345,9 +1345,9 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA MLEKO, MLEČNE PROIZVODE, KOMPOZITNE MLEČNE P
 - 3) polutvrdi sirevi;
 - 4) meki sirevi.
 
-<a id="cl145-st2"></a>Član146.
+###### Član 146
 
-<a id="cl145-st3"></a>Karakteristike pojedinih sireva: oblik, veličina, spoljni izgled, izgled preseka, ukus, miris i konzistencija treba da budu navedene u proizvođačkoj specifikaciji.
+<a id="cl146-st1"></a>Karakteristike pojedinih sireva: oblik, veličina, spoljni izgled, izgled preseka, ukus, miris i konzistencija treba da budu navedene u proizvođačkoj specifikaciji.
 
 ###### Član 147
 

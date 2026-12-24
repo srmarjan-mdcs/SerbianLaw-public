@@ -131,28 +131,28 @@ o preventivnim merama za bezbedan i zdrav rad pri izlaganju hemijskim materijama
 
 <a id="cl7-st13"></a>Poslodavac je dužan da sprovodi mere kontrole i/ili ispitivanja sklopova postrojenja, opreme za rad i bezbednosnih sistema ili obezbeđuje opremu za sprečavanje eksplozija, ili uređaje za oslobađanje eksplozivnog pritiska.
 
-- 4. Postupci u slučaju povreda na radu i opasnih pojava
+#### 4. Postupci u slučaju povreda na radu i opasnih pojava
 
-<a id="cl7-st14"></a>Član. 8.
+###### Član 8
 
-<a id="cl7-st15"></a>U cilju sprovođenja bezbednosti i zdravlja na radu, radi sprečavanja povreda na radu i oštećenja zdravlja zaposlenih ili opasnih pojava, zbog prisustva opasnih hemijskih materija na radnom mestu, poslodavac je dužan da utvrdi postupke koji se primenjuju kada do takvog događaja dođe. Tim postupcima utvrđuje se praktično osposobljavanje zaposlenih koje treba da se sprovodi u redovnim intervalima, uključujući i obezbeđivanje pružanja prve pomoći i opreme za prvu pomoć.
+<a id="cl8-st1"></a>U cilju sprovođenja bezbednosti i zdravlja na radu, radi sprečavanja povreda na radu i oštećenja zdravlja zaposlenih ili opasnih pojava, zbog prisustva opasnih hemijskih materija na radnom mestu, poslodavac je dužan da utvrdi postupke koji se primenjuju kada do takvog događaja dođe. Tim postupcima utvrđuje se praktično osposobljavanje zaposlenih koje treba da se sprovodi u redovnim intervalima, uključujući i obezbeđivanje pružanja prve pomoći i opreme za prvu pomoć.
 
-<a id="cl7-st16"></a>U slučaju kada dođe do događaja, iz stava 1. ovog člana, poslodavac je dužan da odmah preduzme mere za smanjenje uticaja tog događaja i obaveštava zaposlene koji su određeni za otklanjanje uticaja tog događaja.
+<a id="cl8-st2"></a>U slučaju kada dođe do događaja, iz stava 1. ovog člana, poslodavac je dužan da odmah preduzme mere za smanjenje uticaja tog događaja i obaveštava zaposlene koji su određeni za otklanjanje uticaja tog događaja.
 
-<a id="cl7-st17"></a>U cilju uspostavljanja normalnog stanja, poslodavac je dužan da:
+<a id="cl8-st3"></a>U cilju uspostavljanja normalnog stanja, poslodavac je dužan da:
 
 - 1) sprovede odgovarajuće mere za otklanjanje nastale situacije, što je pre moguće;
 - 2) dozvoli rad u ugroženom području ili druge neophodne radnje samo onim zaposlenima koji su neophodni za rad u ugroženom području.
 
-<a id="cl7-st18"></a>Poslodavac je dužan da, zaposlenima kojima je dozvolio rad u ugroženom području, obezbedi odgovarajuća sredstva i opremu za ličnu zaštitu na radu, kao i drugu specijalnu bezbednosnu opremu. Zaposleni su dužni da koriste sredstva i opremu za ličnu zaštitu kao i bezbednosnu opremu sve dok takvo stanje traje. Takvo stanje ne sme biti trajno.
+<a id="cl8-st4"></a>Poslodavac je dužan da, zaposlenima kojima je dozvolio rad u ugroženom području, obezbedi odgovarajuća sredstva i opremu za ličnu zaštitu na radu, kao i drugu specijalnu bezbednosnu opremu. Zaposleni su dužni da koriste sredstva i opremu za ličnu zaštitu kao i bezbednosnu opremu sve dok takvo stanje traje. Takvo stanje ne sme biti trajno.
 
-<a id="cl7-st19"></a>Poslodavac je dužan da spreči prisustvo u ugroženom području licima koja nisu zaštićena odgovarajućim sredstvima i opremom za ličnu zaštitu, odnosno koja ne upotrebljavaju drugu specijalnu bezbednosnu opremu.
+<a id="cl8-st5"></a>Poslodavac je dužan da spreči prisustvo u ugroženom području licima koja nisu zaštićena odgovarajućim sredstvima i opremom za ličnu zaštitu, odnosno koja ne upotrebljavaju drugu specijalnu bezbednosnu opremu.
 
-<a id="cl7-st20"></a>Poslodavac je dužan da obezbedi sisteme za upozorenje i komunikaciju kojima se signalizira povećana opasnost za bezbednost i zdravlje na radu zaposlenih, koje uključuju odgovarajuće postupanje i mere sanacije, kao i akcije usmerene na ukazivanje pomoći, evakuaciju i spasavanje, odmah kada nastane potreba.
+<a id="cl8-st6"></a>Poslodavac je dužan da obezbedi sisteme za upozorenje i komunikaciju kojima se signalizira povećana opasnost za bezbednost i zdravlje na radu zaposlenih, koje uključuju odgovarajuće postupanje i mere sanacije, kao i akcije usmerene na ukazivanje pomoći, evakuaciju i spasavanje, odmah kada nastane potreba.
 
-<a id="cl7-st21"></a>Poslodavac je dužan da obezbedi da sve informacije o hitnim postupcima, koje obuhvataju opasne hemijske materije, budu dostupne nadležnim unutrašnjim i spoljnim službama za postupanje u slučaju povreda na radu i opasnih pojava.
+<a id="cl8-st7"></a>Poslodavac je dužan da obezbedi da sve informacije o hitnim postupcima, koje obuhvataju opasne hemijske materije, budu dostupne nadležnim unutrašnjim i spoljnim službama za postupanje u slučaju povreda na radu i opasnih pojava.
 
-<a id="cl7-st22"></a>Te informacije moraju da sadrže:
+<a id="cl8-st8"></a>Te informacije moraju da sadrže:
 
 - 1) prethodno obaveštenje o svim mogućim opasnostima i štetnostima na radu, postupke o utvrđivanju opasnosti i štetnosti, i način i mere za njihovo otklanjanje, tako da službe za hitne slučajeve mogu da pripreme sopstvene postupke za reakciju i druge potrebne mere;
 - 2) sve dostupne informacije o opasnostima i štetnostima koje se javljaju ili mogu da se jave u vreme povreda na radu ili opasnih pojava, uključujući i podatke o postupcima propisanim u skladu sa ovim članom.

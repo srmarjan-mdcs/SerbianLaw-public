@@ -135,15 +135,13 @@ o stručnom ispitu za izradu procene rizika od katastrofa i plana zaštite i spa
 
 <a id="cl9-st3"></a>Uredno prijavljen stručni ispit odlaže se iz opravdanih razloga jednom, a odlaganje ne može da traje duže od šest meseci.
 
-<a id="cl9-st4"></a>Otkazivanje ispita
+###### Član 10 – Otkazivanje ispita
 
-<a id="cl9-st5"></a>Član10.
+<a id="cl10-st1"></a>Ispit se otkazuje ako članovi Komisije i njihovi zamenici nisu u mogućnosti da prisustvuju ispitu iz razloga više sile, odnosno nepredviđenog događaja, elementarne nepogode, druge nesreće, radnog angažovanja ili iz drugih opravdanih i neodložnih razloga.
 
-<a id="cl9-st6"></a>Ispit se otkazuje ako članovi Komisije i njihovi zamenici nisu u mogućnosti da prisustvuju ispitu iz razloga više sile, odnosno nepredviđenog događaja, elementarne nepogode, druge nesreće, radnog angažovanja ili iz drugih opravdanih i neodložnih razloga.
+<a id="cl10-st2"></a>Ispit se može odložiti i ako organizator ispita nije u mogućnosti da obezbedi realizaciju ispita usled nepredviđenih i opravdanih okolnosti koje se odnose na organizaciono-tehničke razloge.
 
-<a id="cl9-st7"></a>Ispit se može odložiti i ako organizator ispita nije u mogućnosti da obezbedi realizaciju ispita usled nepredviđenih i opravdanih okolnosti koje se odnose na organizaciono-tehničke razloge.
-
-<a id="cl9-st8"></a>Po prestanku razloga ili okolnosti usled kojih ispit nije održan, ispit se zakazuje ponovo – uz blagovremeno obaveštavanje kandidata kojima je ispit bio otkazan, u skladu sa članom 8. ovog pravilnika.
+<a id="cl10-st3"></a>Po prestanku razloga ili okolnosti usled kojih ispit nije održan, ispit se zakazuje ponovo – uz blagovremeno obaveštavanje kandidata kojima je ispit bio otkazan, u skladu sa članom 8. ovog pravilnika.
 
 ###### Član 11 – Struktura stručnog ispita
 

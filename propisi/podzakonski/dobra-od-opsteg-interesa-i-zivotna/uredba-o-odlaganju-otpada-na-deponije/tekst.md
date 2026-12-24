@@ -265,13 +265,11 @@ o odlaganju otpada na deponije
 
 <a id="cl18-st6"></a>Za komunalni otpad koji se prihvata na deponiju bez ispitivanja, ne sprovodi se provera usaglašenosti.
 
-<a id="cl18-st7"></a>Provere na terenu – licu mesta
+###### Član 19 – Provere na terenu – licu mesta
 
-<a id="cl18-st8"></a>Član 19..
+<a id="cl19-st1"></a>Provera na licu mesta sastoji se od vizuelnog pregleda svake šarže otpada pre i posle istovara, kao i provere prateće dokumentacije u skladu sa ovom uredbom.
 
-<a id="cl18-st9"></a>Provera na licu mesta sastoji se od vizuelnog pregleda svake šarže otpada pre i posle istovara, kao i provere prateće dokumentacije u skladu sa ovom uredbom.
-
-<a id="cl18-st10"></a>Otpad se prihvata na deponiju ukoliko je na licu mesta utvrđeno da je identičan otpadu za koji je vršeno ispitivanje, odnosno proveri usaglašenosti, kao i opisu u izveštaju iz stava 16. stav 6. ove uredbe.
+<a id="cl19-st2"></a>Otpad se prihvata na deponiju ukoliko je na licu mesta utvrđeno da je identičan otpadu za koji je vršeno ispitivanje, odnosno proveri usaglašenosti, kao i opisu u izveštaju iz stava 16. stav 6. ove uredbe.
 
 ###### Član 20 – Izuzeci kada se inertni otpad prihvata na deponiju bez ispitivanja
 
