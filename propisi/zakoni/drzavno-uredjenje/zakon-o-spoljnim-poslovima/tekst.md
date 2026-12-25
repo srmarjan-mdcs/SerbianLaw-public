@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 ZAKON
 
 o spoljnim poslovima

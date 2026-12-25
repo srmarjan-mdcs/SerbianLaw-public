@@ -733,7 +733,7 @@ o državnom premeru i katastru
 
 <a id="cl85-st3"></a>(3) Kad se vrši upis stvarnih prava na objektu koji se prvi put upisuje u katastar nepokretnosti ili na stanu stečenom ugovorom o otkupu stana u društvenoj, odnosno državnoj svojini ne zahteva se postojanje upisanog prethodnika.
 
-###### Član 86
+###### Član 86 – Isprava za upis
 
 <a id="cl86-st1"></a>(1) Upis u katastar nepokretnosti vrši se na osnovu privatne ili javne isprave, koja je po sadržini i formi podobna za upis.
 
@@ -770,7 +770,7 @@ o državnom premeru i katastru
 
 <a id="cl88-st4"></a>(4) Strana javna isprava, odnosno isprava koja se u državi sastavljanja smatra javnom ispravom, smatra se podobnom za upis, ako je priznata u Republici Srbiji, u skladu sa zakonom.
 
-###### Član 88a
+###### Član 88a – Ostale isprave za upis
 
 <a id="cl88a-st1"></a>Upis u katastar nepokretnosti, osim upisa prava, vrši se i na osnovu odgovarajućih potvrda i uverenja koje izdaju nadležni organi, odnosno vršioci javnih ovlašćenja, elaborata premera, odnosno elaborata geodetskih radova, nalaza i mišljenja stalnog sudskog veštaka i tužbe podnete nadležnom sudu kojima se dokazuju činjenice koje su od uticaja na podatke katastra nepokretnosti.
 
@@ -887,7 +887,7 @@ o državnom premeru i katastru
   - (2) Izuzetno od stava 1. ovog člana, za imaoca prava svojine na posebnom delu objekta upisuje se lice koje priloži ugovor o otkupu stana u društvenoj, odnosno državnoj svojini, sačinjen u skladu sa zakonom.
   - (3) Ako se primenom odredaba st. 1. i 2. ovog člana ne može upisati imalac prava svojine na posebnom delu objekta, lice u posedu posebnog dela objekta upisuje se kao držalac, ako ima ispravu koja vodi sticanju svojine na posebnom delu objekta.
 
-###### Član 99
+###### Član 99 – 4.1.2. Upis prava svojine prema podacima zemljišne knjige, knjige tapija i intabulacione knjige
 
 <a id="cl99-st1"></a>(1) U katastarskim opštinama u kojima, pored katastra zemljišta, postoji i zemljišna knjiga, knjiga tapija, odnosno intabulaciona knjiga za imaoca prava svojine na parceli, objektu i posebnom delu objekta upisuje se jedno od sledećih lica:
 

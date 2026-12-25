@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 ZAKON
 
 o rešavanju sukoba zakona sa propisima drugih zemalja *

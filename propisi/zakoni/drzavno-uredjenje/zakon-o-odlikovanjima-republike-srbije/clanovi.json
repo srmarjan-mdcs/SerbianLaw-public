@@ -2,10 +2,14 @@
  "akt": "zakon-o-odlikovanjima-republike-srbije",
  "verzija": "36/2010",
  "uvod": [
-  "Redakcijski prečišćen tekst",
-  "ZAKON o odlikovanjima Republike Srbije „Službeni glasnik RS“, br. 88 od 28. oktobra 2009, 36 od 28. maja 2010."
+  "ZAKON",
+  "o odlikovanjima Republike Srbije",
+  "„Službeni glasnik RS“, br. 88 od 28. oktobra 2009, 36 od 28. maja 2010."
  ],
- "sluzbeni_glasnik": null,
+ "sluzbeni_glasnik": [
+  "88/2009",
+  "36/2010"
+ ],
  "clanovi": [
   {
    "broj": "1",
@@ -32,9 +36,14 @@
    "pododeljak": null,
    "stavovi": [
     {
-     "tekst": "Odlikovanja su najviši znaci javnog priznanja koji se dodeljuju za izuzetne zasluge i dela od velikog značaja za Republiku Srbiju. Odlikovanja se utvrđuju zakonom.",
+     "tekst": "Odlikovanja su najviši znaci javnog priznanja koji se dodeljuju za izuzetne zasluge i dela od velikog značaja za Republiku Srbiju.",
      "tacke": [],
      "id": "zakon-o-odlikovanjima-republike-srbije/cl-2/st-1"
+    },
+    {
+     "tekst": "Odlikovanja se utvrđuju zakonom.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-2/st-2"
     }
    ],
    "id": "zakon-o-odlikovanjima-republike-srbije/cl-2"
@@ -48,9 +57,19 @@
    "pododeljak": null,
    "stavovi": [
     {
-     "tekst": "Odlikovanja mogu biti dodeljena državljanima Republike Srbije, domaćim pravnim licima i drugim subjektima. Odlikovanja mogu biti dodeljena i posmrtno. Odlikovanja mogu biti dodeljena i stranim državljanima, stranim pravnim licima i međunarodnim organizacijama.",
+     "tekst": "Odlikovanja mogu biti dodeljena državljanima Republike Srbije, domaćim pravnim licima i drugim subjektima.",
      "tacke": [],
      "id": "zakon-o-odlikovanjima-republike-srbije/cl-3/st-1"
+    },
+    {
+     "tekst": "Odlikovanja mogu biti dodeljena i posmrtno.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-3/st-2"
+    },
+    {
+     "tekst": "Odlikovanja mogu biti dodeljena i stranim državljanima, stranim pravnim licima i međunarodnim organizacijama.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-3/st-3"
     }
    ],
    "id": "zakon-o-odlikovanjima-republike-srbije/cl-3"
@@ -112,9 +131,14 @@
    "pododeljak": null,
    "stavovi": [
     {
-     "tekst": "Odlikovanja su: ordeni, medalje i spomenice. Najviši stepen odlikovanja koje ima više stepena jeste prvi stepen tog odlikovanja.",
+     "tekst": "Odlikovanja su: ordeni, medalje i spomenice.",
      "tacke": [],
      "id": "zakon-o-odlikovanjima-republike-srbije/cl-7/st-1"
+    },
+    {
+     "tekst": "Najviši stepen odlikovanja koje ima više stepena jeste prvi stepen tog odlikovanja.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-7/st-2"
     }
    ],
    "id": "zakon-o-odlikovanjima-republike-srbije/cl-7"
@@ -128,9 +152,64 @@
    "pododeljak": null,
    "stavovi": [
     {
-     "tekst": "Ordeni su: 1) Orden Republike Srbije; 2) Orden srpske zastave; 3) Orden „Karađorđeve zvezde“;* 4) Sretenjski orden;* 5) Orden belog orla sa mačevima; 6) Orden zasluga za odbranu i bezbednost. Orden Republike Srbije ima dva stepena i dodeljuje se u prvom stepenu na velikoj ogrlici (predsednicima ili suverenima država), a u drugom stepenu na lenti (predsednicima država ili vlada). Orden srpske zastave ima tri stepena i dodeljuje se za naročite zasluge u razvijanju međunarodnih odnosa između Republike Srbije i drugih država, odnosno međunarodnih organizacija, kao i za istaknute zasluge u razvijanju i učvršćivanju miroljubive saradnje i prijateljskih odnosa između Republike Srbije i drugih država. Orden „Karađorđeve zvezde“ ima tri stepena i dodeljuje se za naročite zasluge i uspehe u predstavljanju države i njenih građana.* Sretenjski orden ima tri stepena i dodeljuje se za naročite zasluge za Republiku Srbiju i njene građane u oblastima javnih, privrednih, kulturnih, prosvetnih, sportskih i humanitarnih delatnosti. Brisan je raniji stav 5. (vidi član 1. Zakona – 36/2010-10) Orden belog orla sa mačevima ima tri stepena i dodeljuje se za naročite zasluge u izgradnji sistema odbrane ili naročite zasluge u komandovanju i rukovođenju vojnim jedinicama, odnosno vojnim ustanovama i njihovom osposobljavanju za odbranu Republike Srbije. Orden zasluga za odbranu i bezbednost ima tri stepena i dodeljuje se za natprosečno, uzorno i časno izvršavanje dužnosti i zadataka u oblastima odbrane i bezbednosti.",
-     "tacke": [],
+     "tekst": "Ordeni su:",
+     "tacke": [
+      {
+       "id": "zakon-o-odlikovanjima-republike-srbije/cl-8/st-1/t-1",
+       "tekst": "1) Orden Republike Srbije;"
+      },
+      {
+       "id": "zakon-o-odlikovanjima-republike-srbije/cl-8/st-1/t-2",
+       "tekst": "2) Orden srpske zastave;"
+      },
+      {
+       "id": "zakon-o-odlikovanjima-republike-srbije/cl-8/st-1/t-3",
+       "tekst": "3) Orden „Karađorđeve zvezde“;*"
+      },
+      {
+       "id": "zakon-o-odlikovanjima-republike-srbije/cl-8/st-1/t-4",
+       "tekst": "4) Sretenjski orden;*"
+      },
+      {
+       "id": "zakon-o-odlikovanjima-republike-srbije/cl-8/st-1/t-5",
+       "tekst": "5) Orden belog orla sa mačevima;"
+      },
+      {
+       "id": "zakon-o-odlikovanjima-republike-srbije/cl-8/st-1/t-6",
+       "tekst": "6) Orden zasluga za odbranu i bezbednost."
+      }
+     ],
      "id": "zakon-o-odlikovanjima-republike-srbije/cl-8/st-1"
+    },
+    {
+     "tekst": "Orden Republike Srbije ima dva stepena i dodeljuje se u prvom stepenu na velikoj ogrlici (predsednicima ili suverenima država), a u drugom stepenu na lenti (predsednicima država ili vlada).",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-8/st-2"
+    },
+    {
+     "tekst": "Orden srpske zastave ima tri stepena i dodeljuje se za naročite zasluge u razvijanju međunarodnih odnosa između Republike Srbije i drugih država, odnosno međunarodnih organizacija, kao i za istaknute zasluge u razvijanju i učvršćivanju miroljubive saradnje i prijateljskih odnosa između Republike Srbije i drugih država.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-8/st-3"
+    },
+    {
+     "tekst": "Orden „Karađorđeve zvezde“ ima tri stepena i dodeljuje se za naročite zasluge i uspehe u predstavljanju države i njenih građana.*",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-8/st-4"
+    },
+    {
+     "tekst": "Sretenjski orden ima tri stepena i dodeljuje se za naročite zasluge za Republiku Srbiju i njene građane u oblastima javnih, privrednih, kulturnih, prosvetnih, sportskih i humanitarnih delatnosti.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-8/st-5"
+    },
+    {
+     "tekst": "Orden belog orla sa mačevima ima tri stepena i dodeljuje se za naročite zasluge u izgradnji sistema odbrane ili naročite zasluge u komandovanju i rukovođenju vojnim jedinicama, odnosno vojnim ustanovama i njihovom osposobljavanju za odbranu Republike Srbije.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-8/st-6"
+    },
+    {
+     "tekst": "Orden zasluga za odbranu i bezbednost ima tri stepena i dodeljuje se za natprosečno, uzorno i časno izvršavanje dužnosti i zadataka u oblastima odbrane i bezbednosti.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-8/st-7"
     }
    ],
    "id": "zakon-o-odlikovanjima-republike-srbije/cl-8"
@@ -144,9 +223,37 @@
    "pododeljak": null,
    "stavovi": [
     {
-     "tekst": "Medalje su: 1) Medalja za hrabrost \"Miloš Obilić\"*; 2) Medalja za zasluge; 3) Medalja za revnosnu službu*. Medalja za hrabrost \"Miloš Obilić\"* ima dva stepena (zlatna i srebrna medalja) i dodeljuje se za dela u kojima je do snažnog izražaja došla lična hrabrost ili za dela u kojima je u izuzetno opasnim situacijama u spasavanju ljudskih života ili materijalnih dobara ispoljena izvanredna hrabrost i samopregor. Medalja za zasluge ima dva stepena (zlatna i srebrna medalja) i dodeljuje se za izuzetne zasluge i postignute rezultate u svim oblastima života i rada. Medalja za revnosnu službu* ima dva stepena (zlatna i srebrna medalja) i dodeljuje se za zasluge i izuzetne rezultate pokazane u obavljanju dužnosti i zadataka u oblastima odbrane i bezbednosti.",
-     "tacke": [],
+     "tekst": "Medalje su:",
+     "tacke": [
+      {
+       "id": "zakon-o-odlikovanjima-republike-srbije/cl-9/st-1/t-1",
+       "tekst": "1) Medalja za hrabrost \"Miloš Obilić\"*;"
+      },
+      {
+       "id": "zakon-o-odlikovanjima-republike-srbije/cl-9/st-1/t-2",
+       "tekst": "2) Medalja za zasluge;"
+      },
+      {
+       "id": "zakon-o-odlikovanjima-republike-srbije/cl-9/st-1/t-3",
+       "tekst": "3) Medalja za revnosnu službu*."
+      }
+     ],
      "id": "zakon-o-odlikovanjima-republike-srbije/cl-9/st-1"
+    },
+    {
+     "tekst": "Medalja za hrabrost \"Miloš Obilić\"* ima dva stepena (zlatna i srebrna medalja) i dodeljuje se za dela u kojima je do snažnog izražaja došla lična hrabrost ili za dela u kojima je u izuzetno opasnim situacijama u spasavanju ljudskih života ili materijalnih dobara ispoljena izvanredna hrabrost i samopregor.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-9/st-2"
+    },
+    {
+     "tekst": "Medalja za zasluge ima dva stepena (zlatna i srebrna medalja) i dodeljuje se za izuzetne zasluge i postignute rezultate u svim oblastima života i rada.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-9/st-3"
+    },
+    {
+     "tekst": "Medalja za revnosnu službu* ima dva stepena (zlatna i srebrna medalja) i dodeljuje se za zasluge i izuzetne rezultate pokazane u obavljanju dužnosti i zadataka u oblastima odbrane i bezbednosti.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-9/st-4"
     }
    ],
    "id": "zakon-o-odlikovanjima-republike-srbije/cl-9"
@@ -192,9 +299,14 @@
    "pododeljak": null,
    "stavovi": [
     {
-     "tekst": "Predsednik Republike ukazom dodeljuje odlikovanja. Ukaz o dodeli odlikovanja objavljuje se u „Službenom glasniku Republike Srbije”.",
+     "tekst": "Predsednik Republike ukazom dodeljuje odlikovanja.",
      "tacke": [],
      "id": "zakon-o-odlikovanjima-republike-srbije/cl-12/st-1"
+    },
+    {
+     "tekst": "Ukaz o dodeli odlikovanja objavljuje se u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-12/st-2"
     }
    ],
    "id": "zakon-o-odlikovanjima-republike-srbije/cl-12"
@@ -208,9 +320,14 @@
    "pododeljak": null,
    "stavovi": [
     {
-     "tekst": "Odlikovanja se dodeljuju, po pravilu, dva puta godišnje, u februaru i junu. Predsednik Republike može dodeliti odlikovanja i van termina određenog u stavu 1. ovog člana.",
+     "tekst": "Odlikovanja se dodeljuju, po pravilu, dva puta godišnje, u februaru i junu.",
      "tacke": [],
      "id": "zakon-o-odlikovanjima-republike-srbije/cl-13/st-1"
+    },
+    {
+     "tekst": "Predsednik Republike može dodeliti odlikovanja i van termina određenog u stavu 1. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-13/st-2"
     }
    ],
    "id": "zakon-o-odlikovanjima-republike-srbije/cl-13"
@@ -224,9 +341,34 @@
    "pododeljak": null,
    "stavovi": [
     {
-     "tekst": "Predlog za dodelu odlikovanja mogu podneti državni organi, Srpska akademija nauka i umetnosti, organi autonomne pokrajine i jedinice lokalne samouprave, organizacije i udruženja (u daljem tekstu: ovlašćeni predlagači). Predlog iz stava 1. ovog člana dostavlja se Kancelariji ordena, u pismenom obliku, sa obrazloženjem. Uz predlog za dodelu odlikovanja stranim državljanima, stranim pravnim licima i međunarodnim organizacijama ovlašćeni predlagač dostavlja i mišljenje ministarstva nadležnog za spoljne poslove. Uz predlog za dodelu odlikovanja pripadnicima, jedinicama i ustanovama Vojske Srbije ovlašćeni predlagač dostavlja i mišljenje ministarstva nadležnog za odbranu. Uz predlog za dodelu odlikovanja policijskim službenicima ovlašćeni predlagač dostavlja i mišljenje ministarstva nadležnog za unutrašnje poslove. Predsednik Republike može dodeliti odlikovanje i samoinicijativno.",
+     "tekst": "Predlog za dodelu odlikovanja mogu podneti državni organi, Srpska akademija nauka i umetnosti, organi autonomne pokrajine i jedinice lokalne samouprave, organizacije i udruženja (u daljem tekstu: ovlašćeni predlagači).",
      "tacke": [],
      "id": "zakon-o-odlikovanjima-republike-srbije/cl-14/st-1"
+    },
+    {
+     "tekst": "Predlog iz stava 1. ovog člana dostavlja se Kancelariji ordena, u pismenom obliku, sa obrazloženjem.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-14/st-2"
+    },
+    {
+     "tekst": "Uz predlog za dodelu odlikovanja stranim državljanima, stranim pravnim licima i međunarodnim organizacijama ovlašćeni predlagač dostavlja i mišljenje ministarstva nadležnog za spoljne poslove.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-14/st-3"
+    },
+    {
+     "tekst": "Uz predlog za dodelu odlikovanja pripadnicima, jedinicama i ustanovama Vojske Srbije ovlašćeni predlagač dostavlja i mišljenje ministarstva nadležnog za odbranu.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-14/st-4"
+    },
+    {
+     "tekst": "Uz predlog za dodelu odlikovanja policijskim službenicima ovlašćeni predlagač dostavlja i mišljenje ministarstva nadležnog za unutrašnje poslove.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-14/st-5"
+    },
+    {
+     "tekst": "Predsednik Republike može dodeliti odlikovanje i samoinicijativno.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-14/st-6"
     }
    ],
    "id": "zakon-o-odlikovanjima-republike-srbije/cl-14"
@@ -240,9 +382,24 @@
    "pododeljak": null,
    "stavovi": [
     {
-     "tekst": "Licu koje se prvi put odlikuje određenim ordenom ili medaljom to odlikovanje daje se, po pravilu, u najnižem stepenu. Niko ne može biti odlikovan istim ordenom ili medaljom u nižem stepenu od onoga kojim je već odlikovan. Nosiocu ordena ili medalje izuzetno se može dodeliti isti orden, odnosno medalja, u istom stepenu. U slučaju iz stava 3. ovog člana ne dodeljuje se ponovo odlikovanje, već posebna oznaka koja se nosi na prethodno dodeljenom odlikovanju.",
+     "tekst": "Licu koje se prvi put odlikuje određenim ordenom ili medaljom to odlikovanje daje se, po pravilu, u najnižem stepenu.",
      "tacke": [],
      "id": "zakon-o-odlikovanjima-republike-srbije/cl-15/st-1"
+    },
+    {
+     "tekst": "Niko ne može biti odlikovan istim ordenom ili medaljom u nižem stepenu od onoga kojim je već odlikovan.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-15/st-2"
+    },
+    {
+     "tekst": "Nosiocu ordena ili medalje izuzetno se može dodeliti isti orden, odnosno medalja, u istom stepenu.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-15/st-3"
+    },
+    {
+     "tekst": "U slučaju iz stava 3. ovog člana ne dodeljuje se ponovo odlikovanje, već posebna oznaka koja se nosi na prethodno dodeljenom odlikovanju.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-15/st-4"
     }
    ],
    "id": "zakon-o-odlikovanjima-republike-srbije/cl-15"
@@ -256,9 +413,19 @@
    "pododeljak": null,
    "stavovi": [
     {
-     "tekst": "Komisiju za odlikovanja obrazuje Generalni sekretar predsednika Republike, a predsednik Republike postavlja predsednika i članove Komisije iz reda uglednih ličnosti u Republici Srbiji. Komisija za odlikovanja razmatra predloge za dodelu i oduzimanje odlikovanja i dostavlja ih predsedniku Republike, zajedno sa svojim stavom, na konačno odlučivanje. Komisija za odlikovanja obavlja poslove u skladu sa poslovnikom.",
+     "tekst": "Komisiju za odlikovanja obrazuje Generalni sekretar predsednika Republike, a predsednik Republike postavlja predsednika i članove Komisije iz reda uglednih ličnosti u Republici Srbiji.",
      "tacke": [],
      "id": "zakon-o-odlikovanjima-republike-srbije/cl-16/st-1"
+    },
+    {
+     "tekst": "Komisija za odlikovanja razmatra predloge za dodelu i oduzimanje odlikovanja i dostavlja ih predsedniku Republike, zajedno sa svojim stavom, na konačno odlučivanje.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-16/st-2"
+    },
+    {
+     "tekst": "Komisija za odlikovanja obavlja poslove u skladu sa poslovnikom.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-16/st-3"
     }
    ],
    "id": "zakon-o-odlikovanjima-republike-srbije/cl-16"
@@ -288,9 +455,19 @@
    "pododeljak": null,
    "stavovi": [
     {
-     "tekst": "Svečano uručivanje odlikovanja sastoji se od javnog saopštavanja teksta ukaza o odlikovanju, predaje odlikovanja i uručenja povelje o odlikovanju odlikovanim licima. Svečano uručivanje ordena i medalja vrši predsednik Republike ili lični izaslanik predsednika Republike. Svečano uručivanje spomenica vrši lice koje ovlasti predsednik Republike.",
+     "tekst": "Svečano uručivanje odlikovanja sastoji se od javnog saopštavanja teksta ukaza o odlikovanju, predaje odlikovanja i uručenja povelje o odlikovanju odlikovanim licima.",
      "tacke": [],
      "id": "zakon-o-odlikovanjima-republike-srbije/cl-18/st-1"
+    },
+    {
+     "tekst": "Svečano uručivanje ordena i medalja vrši predsednik Republike ili lični izaslanik predsednika Republike.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-18/st-2"
+    },
+    {
+     "tekst": "Svečano uručivanje spomenica vrši lice koje ovlasti predsednik Republike.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-18/st-3"
     }
    ],
    "id": "zakon-o-odlikovanjima-republike-srbije/cl-18"
@@ -320,9 +497,19 @@
    "pododeljak": null,
    "stavovi": [
     {
-     "tekst": "Odlikovanje i povelja o odlikovanju posmrtno odlikovanog lica, odnosno lica kojem odlikovanje nije uručeno za života, predaju se članovima porodice tog lica. Članovima porodice, u smislu ovog zakona, smatraju se supružnik, deca, usvojenici, unuci, roditelji, usvojitelji i braća i sestre odlikovanog lica. Ako odlikovano lice nema članove porodice iz stava 2. ovog člana, ukaz o odlikovanju javno će se saopštiti, a odlikovanje i povelja o odlikovanju mogu, po odluci predsednika Republike, da se predaju na čuvanje muzeju, u skladu sa propisima kojima se uređuje zaštita kulturnih dobara.",
+     "tekst": "Odlikovanje i povelja o odlikovanju posmrtno odlikovanog lica, odnosno lica kojem odlikovanje nije uručeno za života, predaju se članovima porodice tog lica.",
      "tacke": [],
      "id": "zakon-o-odlikovanjima-republike-srbije/cl-20/st-1"
+    },
+    {
+     "tekst": "Članovima porodice, u smislu ovog zakona, smatraju se supružnik, deca, usvojenici, unuci, roditelji, usvojitelji i braća i sestre odlikovanog lica.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-20/st-2"
+    },
+    {
+     "tekst": "Ako odlikovano lice nema članove porodice iz stava 2. ovog člana, ukaz o odlikovanju javno će se saopštiti, a odlikovanje i povelja o odlikovanju mogu, po odluci predsednika Republike, da se predaju na čuvanje muzeju, u skladu sa propisima kojima se uređuje zaštita kulturnih dobara.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-20/st-3"
     }
    ],
    "id": "zakon-o-odlikovanjima-republike-srbije/cl-20"
@@ -336,9 +523,19 @@
    "pododeljak": null,
    "stavovi": [
     {
-     "tekst": "Ako odlikovano lice umre a nema naslednika, odnosno ako pravno lice prestane da postoji a nema pravnog sledbenika, odlikovanje i povelja o odlikovanju vraćaju se predsedniku Republike. Odlikovanja vraćena u skladu sa stavom 1. ovog člana mogu, po odluci predsednika Republike, da se predaju na čuvanje muzeju, u skladu sa propisima kojima se uređuje zaštita kulturnih dobara. Ako odlikovano lice odbije da primi odlikovanje, smatra se da odlikovanje nije ni dodeljeno.",
+     "tekst": "Ako odlikovano lice umre a nema naslednika, odnosno ako pravno lice prestane da postoji a nema pravnog sledbenika, odlikovanje i povelja o odlikovanju vraćaju se predsedniku Republike.",
      "tacke": [],
      "id": "zakon-o-odlikovanjima-republike-srbije/cl-21/st-1"
+    },
+    {
+     "tekst": "Odlikovanja vraćena u skladu sa stavom 1. ovog člana mogu, po odluci predsednika Republike, da se predaju na čuvanje muzeju, u skladu sa propisima kojima se uređuje zaštita kulturnih dobara.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-21/st-2"
+    },
+    {
+     "tekst": "Ako odlikovano lice odbije da primi odlikovanje, smatra se da odlikovanje nije ni dodeljeno.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-21/st-3"
     }
    ],
    "id": "zakon-o-odlikovanjima-republike-srbije/cl-21"
@@ -352,9 +549,19 @@
    "pododeljak": null,
    "stavovi": [
     {
-     "tekst": "Odlikovanje može nositi samo odlikovano lice, na propisani način. Odlikovanja se nose u vreme državnih praznika i u drugim svečanim prilikama. Lice koje je izgubilo odlikovanje, ostalo bez njega bez svoje krivice ili čije je odlikovanje oštećeno ima pravo da zahteva i uz odgovarajuću naknadu dobije duplikat dodeljenog odlikovanja. U slučaju gubitka ili oštećenja povelje o dodeljenom odlikovanju može se, na zahtev odlikovanog lica, uz odgovarajuću naknadu, izdati njen prepis.",
+     "tekst": "Odlikovanje može nositi samo odlikovano lice, na propisani način.",
      "tacke": [],
      "id": "zakon-o-odlikovanjima-republike-srbije/cl-22/st-1"
+    },
+    {
+     "tekst": "Odlikovanja se nose u vreme državnih praznika i u drugim svečanim prilikama.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-22/st-2"
+    },
+    {
+     "tekst": "Lice koje je izgubilo odlikovanje, ostalo bez njega bez svoje krivice ili čije je odlikovanje oštećeno ima pravo da zahteva i uz odgovarajuću naknadu dobije duplikat dodeljenog odlikovanja. U slučaju gubitka ili oštećenja povelje o dodeljenom odlikovanju može se, na zahtev odlikovanog lica, uz odgovarajuću naknadu, izdati njen prepis.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-22/st-3"
     }
    ],
    "id": "zakon-o-odlikovanjima-republike-srbije/cl-22"
@@ -384,9 +591,29 @@
    "pododeljak": null,
    "stavovi": [
     {
-     "tekst": "Odlikovanom licu može se oduzeti odlikovanje ako postupa suprotno javnom poretku i moralu ili iz drugih razloga koji ga čine nedostojnim položaja nosioca odlikovanja. Predsednik Republike ukazom oduzima odlikovanje. Predlog za oduzimanje odlikovanja mogu podneti ovlašćeni predlagači po postupku predviđenom u članu 14. ovog zakona. Predsednik Republike može oduzeti odlikovanje i samoinicijativno. Ukaz o oduzimanju odlikovanja objavljuje se u „Službenom glasniku Republike Srbije”.",
+     "tekst": "Odlikovanom licu može se oduzeti odlikovanje ako postupa suprotno javnom poretku i moralu ili iz drugih razloga koji ga čine nedostojnim položaja nosioca odlikovanja.",
      "tacke": [],
      "id": "zakon-o-odlikovanjima-republike-srbije/cl-24/st-1"
+    },
+    {
+     "tekst": "Predsednik Republike ukazom oduzima odlikovanje.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-24/st-2"
+    },
+    {
+     "tekst": "Predlog za oduzimanje odlikovanja mogu podneti ovlašćeni predlagači po postupku predviđenom u članu 14. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-24/st-3"
+    },
+    {
+     "tekst": "Predsednik Republike može oduzeti odlikovanje i samoinicijativno.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-24/st-4"
+    },
+    {
+     "tekst": "Ukaz o oduzimanju odlikovanja objavljuje se u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-24/st-5"
     }
    ],
    "id": "zakon-o-odlikovanjima-republike-srbije/cl-24"
@@ -400,22 +627,43 @@
    "pododeljak": null,
    "stavovi": [
     {
-     "tekst": "O odlikovanim licima vodi se evidencija, koja sadrži ime i prezime nosioca odlikovanja sa podacima o nazivu i stepenu odlikovanja i datumu donošenja ukaza o odlikovanju, eventualnom oduzimanju odlikovanja, kao i druge propisane podatke. Evidenciju iz stava 1. ovog člana vodi Kancelarija ordena. Kancelarija ordena vodi i evidenciju o državljanima Republike Srbije koji su primili odlikovanje strane države, odnosno međunarodne organizacije. Državljanin Republike Srbije obaveštava Kancelariju ordena o tome da je primio odlikovanje strane države, odnosno međunarodne organizacije.",
+     "tekst": "O odlikovanim licima vodi se evidencija, koja sadrži ime i prezime nosioca odlikovanja sa podacima o nazivu i stepenu odlikovanja i datumu donošenja ukaza o odlikovanju, eventualnom oduzimanju odlikovanja, kao i druge propisane podatke.",
      "tacke": [],
      "id": "zakon-o-odlikovanjima-republike-srbije/cl-25/st-1"
     },
     {
-     "tekst": "IX. OVLAŠĆENJE ZA DONOŠENJE PROPISA",
+     "tekst": "Evidenciju iz stava 1. ovog člana vodi Kancelarija ordena.",
      "tacke": [],
      "id": "zakon-o-odlikovanjima-republike-srbije/cl-25/st-2"
     },
     {
-     "tekst": "Član 26. Statute ordena i medalja, način izrade odlikovanja, bliža pravila o svečanom uručivanju odlikovanja u zemlji i inostranstvu, predaji odlikovanja i povelje o odlikovanju posmrtno odlikovanog lica, nošenju odlikovanja, podacima u evidenciji odlikovanih lica, naknadama iz člana 22. stav 3. i člana 30. ovog zakona, kao i druga pitanja od značaja za sprovođenje ovog zakona propisuje Vlada na predlog ministarstva nadležnog za kulturu.",
+     "tekst": "Kancelarija ordena vodi i evidenciju o državljanima Republike Srbije koji su primili odlikovanje strane države, odnosno međunarodne organizacije.",
      "tacke": [],
      "id": "zakon-o-odlikovanjima-republike-srbije/cl-25/st-3"
+    },
+    {
+     "tekst": "Državljanin Republike Srbije obaveštava Kancelariju ordena o tome da je primio odlikovanje strane države, odnosno međunarodne organizacije.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-25/st-4"
     }
    ],
    "id": "zakon-o-odlikovanjima-republike-srbije/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": null,
+   "deo": null,
+   "glava": "IX. OVLAŠĆENJE ZA DONOŠENJE PROPISA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Statute ordena i medalja, način izrade odlikovanja, bliža pravila o svečanom uručivanju odlikovanja u zemlji i inostranstvu, predaji odlikovanja i povelje o odlikovanju posmrtno odlikovanog lica, nošenju odlikovanja, podacima u evidenciji odlikovanih lica, naknadama iz člana 22. stav 3. i člana 30. ovog zakona, kao i druga pitanja od značaja za sprovođenje ovog zakona propisuje Vlada na predlog ministarstva nadležnog za kulturu.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-26/st-1"
+    }
+   ],
+   "id": "zakon-o-odlikovanjima-republike-srbije/cl-26"
   },
   {
    "broj": "27",
@@ -426,9 +674,19 @@
    "pododeljak": null,
    "stavovi": [
     {
-     "tekst": "Novčanom kaznom u iznosu od 50.000 do 500.000 dinara kazniće se za privredni prestup privredno društvo ili drugo pravno lice ako izradi, upotrebi ili pusti u promet znak ili drugi predmet koji ima izgled odlikovanja Republike Srbije (član 5. ovog zakona). Za privredni prestup iz stava 1. ovog člana kazniće se i odgovorno lice u privrednom društvu ili drugom pravnom licu novčanom kaznom u iznosu od 10.000 do 100.000 dinara. Predmeti nastali i imovinska korist stečena izvršenjem privrednog prestupa iz stava 1. ovog člana oduzeće se.",
+     "tekst": "Novčanom kaznom u iznosu od 50.000 do 500.000 dinara kazniće se za privredni prestup privredno društvo ili drugo pravno lice ako izradi, upotrebi ili pusti u promet znak ili drugi predmet koji ima izgled odlikovanja Republike Srbije (član 5. ovog zakona).",
      "tacke": [],
      "id": "zakon-o-odlikovanjima-republike-srbije/cl-27/st-1"
+    },
+    {
+     "tekst": "Za privredni prestup iz stava 1. ovog člana kazniće se i odgovorno lice u privrednom društvu ili drugom pravnom licu novčanom kaznom u iznosu od 10.000 do 100.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-27/st-2"
+    },
+    {
+     "tekst": "Predmeti nastali i imovinska korist stečena izvršenjem privrednog prestupa iz stava 1. ovog člana oduzeće se.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-27/st-3"
     }
    ],
    "id": "zakon-o-odlikovanjima-republike-srbije/cl-27"
@@ -442,9 +700,14 @@
    "pododeljak": null,
    "stavovi": [
     {
-     "tekst": "Novčanom kaznom u iznosu od 40.000 do 200.000 dinara kazniće se za prekršaj preduzetnik ako izradi, upotrebi ili pusti u promet znak ili drugi predmet koji ima izgled odlikovanja Republike Srbije (član 5. ovog zakona). Uz kaznu za prekršaj iz stava 1. ovog člana obavezno se izriče zaštitna mera oduzimanja predmeta.",
+     "tekst": "Novčanom kaznom u iznosu od 40.000 do 200.000 dinara kazniće se za prekršaj preduzetnik ako izradi, upotrebi ili pusti u promet znak ili drugi predmet koji ima izgled odlikovanja Republike Srbije (član 5. ovog zakona).",
      "tacke": [],
      "id": "zakon-o-odlikovanjima-republike-srbije/cl-28/st-1"
+    },
+    {
+     "tekst": "Uz kaznu za prekršaj iz stava 1. ovog člana obavezno se izriče zaštitna mera oduzimanja predmeta.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-28/st-2"
     }
    ],
    "id": "zakon-o-odlikovanjima-republike-srbije/cl-28"
@@ -458,35 +721,69 @@
    "pododeljak": null,
    "stavovi": [
     {
-     "tekst": "Novčanom kaznom u iznosu od 10.000 do 50.000 dinara kazniće se za prekršaj fizičko lice: 1) koje nosi strano odlikovanje bez pribavljene saglasnosti nadležnog organa (član 4. ovog zakona); 2) koje nosi ili upotrebljava znak ili drugi predmet koji ima izgled odlikovanja Republike Srbije (član 5. ovog zakona); 3) koje nosi odlikovanje Republike Srbije kojim nije odlikovano ili koje nosi odlikovanje na način koji je suprotan propisima (član 22. ovog zakona).",
-     "tacke": [],
+     "tekst": "Novčanom kaznom u iznosu od 10.000 do 50.000 dinara kazniće se za prekršaj fizičko lice:",
+     "tacke": [
+      {
+       "id": "zakon-o-odlikovanjima-republike-srbije/cl-29/st-1/t-1",
+       "tekst": "1) koje nosi strano odlikovanje bez pribavljene saglasnosti nadležnog organa (član 4. ovog zakona);"
+      },
+      {
+       "id": "zakon-o-odlikovanjima-republike-srbije/cl-29/st-1/t-2",
+       "tekst": "2) koje nosi ili upotrebljava znak ili drugi predmet koji ima izgled odlikovanja Republike Srbije (član 5. ovog zakona);"
+      },
+      {
+       "id": "zakon-o-odlikovanjima-republike-srbije/cl-29/st-1/t-3",
+       "tekst": "3) koje nosi odlikovanje Republike Srbije kojim nije odlikovano ili koje nosi odlikovanje na način koji je suprotan propisima (član 22. ovog zakona)."
+      }
+     ],
      "id": "zakon-o-odlikovanjima-republike-srbije/cl-29/st-1"
-    },
-    {
-     "tekst": "XI. PRELAZNE I ZAVRŠNE ODREDBE",
-     "tacke": [],
-     "id": "zakon-o-odlikovanjima-republike-srbije/cl-29/st-2"
-    },
-    {
-     "tekst": "Član 30.* Državljaninu Republike Srbije odlikovanom po ranijim propisima o odlikovanjima koji je izgubio povelju o odlikovanju, može se, na njegov zahtev, uz odgovarajuću naknadu, izdati njen prepis.*",
-     "tacke": [],
-     "id": "zakon-o-odlikovanjima-republike-srbije/cl-29/st-3"
     }
    ],
    "id": "zakon-o-odlikovanjima-republike-srbije/cl-29"
   },
   {
-   "broj": "31",
+   "broj": "30",
    "naslov": null,
    "deo": null,
-   "glava": "X. KAZNENE ODREDBE",
+   "glava": "XI. PRELAZNE I ZAVRŠNE ODREDBE",
    "odeljak": null,
    "pododeljak": null,
    "stavovi": [
     {
-     "tekst": "Akt o unutrašnjem uređenju i sistematizaciji radnih mesta u Generalnom sekretarijatu predsednika Republike uskladiće se sa ovim zakonom u roku od 30 dana od dana stupanja na snagu ovog zakona. Propis iz člana 26. ovog zakona Vlada će doneti u roku od 90 dana od dana stupanja na snagu ovog zakona. Generalni sekretar predsednika Republike obrazovaće Komisiju za odlikovanja u roku od 30 dana od dana stupanja na snagu propisa iz člana 26. ovog zakona. Komisija za odlikovanja doneće poslovnik na svojoj prvoj sednici.",
+     "tekst": "Državljaninu Republike Srbije odlikovanom po ranijim propisima o odlikovanjima koji je izgubio povelju o odlikovanju, može se, na njegov zahtev, uz odgovarajuću naknadu, izdati njen prepis.*",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-30/st-1"
+    }
+   ],
+   "id": "zakon-o-odlikovanjima-republike-srbije/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": null,
+   "deo": null,
+   "glava": "XI. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Akt o unutrašnjem uređenju i sistematizaciji radnih mesta u Generalnom sekretarijatu predsednika Republike uskladiće se sa ovim zakonom u roku od 30 dana od dana stupanja na snagu ovog zakona.",
      "tacke": [],
      "id": "zakon-o-odlikovanjima-republike-srbije/cl-31/st-1"
+    },
+    {
+     "tekst": "Propis iz člana 26. ovog zakona Vlada će doneti u roku od 90 dana od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-31/st-2"
+    },
+    {
+     "tekst": "Generalni sekretar predsednika Republike obrazovaće Komisiju za odlikovanja u roku od 30 dana od dana stupanja na snagu propisa iz člana 26. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-31/st-3"
+    },
+    {
+     "tekst": "Komisija za odlikovanja doneće poslovnik na svojoj prvoj sednici.",
+     "tacke": [],
+     "id": "zakon-o-odlikovanjima-republike-srbije/cl-31/st-4"
     }
    ],
    "id": "zakon-o-odlikovanjima-republike-srbije/cl-31"
@@ -495,7 +792,7 @@
    "broj": "32",
    "naslov": null,
    "deo": null,
-   "glava": "X. KAZNENE ODREDBE",
+   "glava": "XI. PRELAZNE I ZAVRŠNE ODREDBE",
    "odeljak": null,
    "pododeljak": null,
    "stavovi": [
@@ -511,7 +808,7 @@
    "broj": "33",
    "naslov": null,
    "deo": null,
-   "glava": "X. KAZNENE ODREDBE",
+   "glava": "XI. PRELAZNE I ZAVRŠNE ODREDBE",
    "odeljak": null,
    "pododeljak": null,
    "stavovi": [
@@ -524,5 +821,10 @@
    "id": "zakon-o-odlikovanjima-republike-srbije/cl-33"
   }
  ],
- "napomene_redakcije": []
+ "napomene_redakcije": [
+  {
+   "posle_clana": "8",
+   "tekst": "Brisan je raniji stav 5. (vidi član 1. Zakona – 36/2010-10)"
+  }
+ ]
 }

@@ -104,51 +104,55 @@ o prijavljivanju i evidentiranju oduzete imovine
 
 <a id="cl11-st23"></a>(stan, kuća, poslovni prostor, zemljište i drugo)
 
-<a id="cl11-st24"></a>I POVRŠINA U M2 LOKACIJA NEPOKRETNOSTI
+<a id="cl11-st24"></a>I POVRŠINA U M2
 
-<a id="cl11-st25"></a>(opština, mesto, ulica, broj, KO) NAZIV,
+<a id="cl11-st25"></a>LOKACIJA NEPOKRETNOSTI
 
-<a id="cl11-st26"></a>odnosno ime lica koje je u posedu nepokretnosti
+<a id="cl11-st26"></a>(opština, mesto, ulica, broj, KO)
 
-<a id="cl11-st27"></a>V) POKRETNE STVARI
+<a id="cl11-st27"></a>NAZIV,
 
-<a id="cl11-st28"></a>___________________________________________________________________________________________
+<a id="cl11-st28"></a>odnosno ime lica koje je u posedu nepokretnosti
 
-<a id="cl11-st29"></a>___________________________________________________________________________________________
+<a id="cl11-st29"></a>V) POKRETNE STVARI
 
 <a id="cl11-st30"></a>___________________________________________________________________________________________
 
-<a id="cl11-st31"></a>(vrsta, količina)
+<a id="cl11-st31"></a>___________________________________________________________________________________________
 
-<a id="cl11-st32"></a>G) IMOVINSKA PRAVA
+<a id="cl11-st32"></a>___________________________________________________________________________________________
 
-<a id="cl11-st33"></a>___________________________________________________________________________________________
+<a id="cl11-st33"></a>(vrsta, količina)
 
-<a id="cl11-st34"></a>___________________________________________________________________________________________
+<a id="cl11-st34"></a>G) IMOVINSKA PRAVA
 
 <a id="cl11-st35"></a>___________________________________________________________________________________________
 
-<a id="cl11-st36"></a>(vrsta, količina)
+<a id="cl11-st36"></a>___________________________________________________________________________________________
 
-<a id="cl11-st37"></a>Uz prijavu podnosim:
+<a id="cl11-st37"></a>___________________________________________________________________________________________
+
+<a id="cl11-st38"></a>(vrsta, količina)
+
+<a id="cl11-st39"></a>Uz prijavu podnosim:
 
 - 1. Akt o oduzimanju imovine ili drugi materijalni dokaz iz koga se vide podaci o oduzetoj imovini ili osnov oduzimanja
 - 2. Dokaz o svojstvu podnosioca prijave, ukoliko nije raniji vlasnik (rešenje o nasleđivanju ili dokaz o smrti lica čija je imovina oduzeta i dokaz o srodstvu sa tim licem)
 - 3. ________________________________________________________________________________________
 
-<a id="cl11-st38"></a>________________________________________________________________________________________
-
-<a id="cl11-st39"></a>________________________________________________________________________________________
-
 <a id="cl11-st40"></a>________________________________________________________________________________________
 
-<a id="cl11-st41"></a>U _____________________________________, dana _____________ godine
+<a id="cl11-st41"></a>________________________________________________________________________________________
 
-<a id="cl11-st42"></a>Podnosilac prijave
+<a id="cl11-st42"></a>________________________________________________________________________________________
 
-<a id="cl11-st43"></a>_____________________________
+<a id="cl11-st43"></a>U _____________________________________, dana _____________ godine
 
-<a id="cl11-st44"></a>Napomena Direkcije:
+<a id="cl11-st44"></a>Podnosilac prijave
+
+<a id="cl11-st45"></a>_____________________________
+
+<a id="cl11-st46"></a>Napomena Direkcije:
 
 ## Potpis i prilozi (posle člana 11)
 

@@ -26,8 +26,6 @@ o dobrovoljnim penzijskim fondovima i penzijskim planovima
 - 4) javnost rada;
 - 5) akumulacija sredstava.
 
-#### Redakcijski prečišćen tekst
-
 ###### Član 3 – Značenje pojedinih pojmova
 
 <a id="cl3-st1"></a>Pojedini pojmovi, u smislu ovog zakona, imaju sledeća značenja:

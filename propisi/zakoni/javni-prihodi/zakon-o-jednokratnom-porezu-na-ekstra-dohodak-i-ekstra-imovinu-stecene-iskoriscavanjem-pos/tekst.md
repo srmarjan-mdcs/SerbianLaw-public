@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 ZAKON
 
 o jednokratnom porezu na ekstra dohodak i ekstra imovinu stečene iskorišćavanjem posebnih pogodnosti

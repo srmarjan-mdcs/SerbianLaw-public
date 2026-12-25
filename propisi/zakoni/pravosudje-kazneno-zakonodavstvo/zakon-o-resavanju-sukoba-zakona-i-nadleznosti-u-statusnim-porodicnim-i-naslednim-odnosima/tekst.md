@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 ZAKON
 
 o rešavanju sukoba zakona i nadležnosti u statusnim, porodičnim i naslednim odnosima

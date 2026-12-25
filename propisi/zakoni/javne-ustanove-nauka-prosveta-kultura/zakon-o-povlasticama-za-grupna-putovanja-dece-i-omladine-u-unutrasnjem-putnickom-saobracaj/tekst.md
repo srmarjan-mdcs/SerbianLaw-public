@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 ZAKON
 
 o povlasticama za grupna putovanja dece i omladine u unutrašnjem putničkom saobraćaju

@@ -8,4 +8,6 @@ Zakon je prestao da važi 1. februara 2012. godine, danom početka primene Zakon
 
 ###### Član 456
 
-<a id="cl456-st1"></a>Danom stupanja na snagu ovog zakona, prestaje da važi Zakon o preduzećima („Službeni list SRJ”, br. 29/96, 33/96, 29/97, 59/98, 74/99, 9/01 i 36/02), osim čl. 392 do 399. i čl. 400a, 400b, 400v i 421a koji ostaju na snazi do isteka rokova za privatizaciju utvrđenih zakonom kojim se uređuje privatizacija. Čl. 457.
+<a id="cl456-st1"></a>Danom stupanja na snagu ovog zakona, prestaje da važi Zakon o preduzećima („Službeni list SRJ”, br. 29/96, 33/96, 29/97, 59/98, 74/99, 9/01 i 36/02), osim čl. 392 do 399. i čl. 400a, 400b, 400v i 421a koji ostaju na snazi do isteka rokova za privatizaciju utvrđenih zakonom kojim se uređuje privatizacija.
+
+<a id="cl456-st2"></a>Čl. 457.

@@ -8,9 +8,9 @@ o programu i načinu polaganja državnog stručnog ispita
 
 „Službeni glasnik RS“, br 16 od 6. marta 2009, 84 od 8. avgusta 2014, 81 od 5. oktobra 2016, 76 od 9. avgusta 2017, 60 od 3. avgusta 2018.
 
-Sadržina uredbe Član 1.
+###### Član 1 – Sadržina uredbe
 
-Ovom uredbom uređuje se program i način polaganja državnog stručnog ispita za rad u ministarstvima, organima uprave u sastavu ministarstava, posebnim organizacijama, sudovima, javnim tužilaštvima, Republičkom javnom pravobranilaštvu, službama Narodne skupštine, predsednika Republike, Vlade, Ustavnog suda, službama organa čije članove bira Narodna skupština, kao i stručnim službama upravnih okruga.
+<a id="cl1-st1"></a>Ovom uredbom uređuje se program i način polaganja državnog stručnog ispita za rad u ministarstvima, organima uprave u sastavu ministarstava, posebnim organizacijama, sudovima, javnim tužilaštvima, Republičkom javnom pravobranilaštvu, službama Narodne skupštine, predsednika Republike, Vlade, Ustavnog suda, službama organa čije članove bira Narodna skupština, kao i stručnim službama upravnih okruga.
 
 ###### Član 2 – Obim primene uredbe
 

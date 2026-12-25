@@ -62,7 +62,7 @@
     ],
     "preuzeto": "2026-12-07",
     "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
-    "sha256_izvorni_txt": "e695eef0c85029aea656bf9b8260879f4015d55600a9d2b0a71fea5821f6e111",
+    "sha256_izvorni_txt": "287d815b2b3aa89901d0d304ef37dc2af34ee471f5e7ceb9b89ec399a195058b",
     "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
   },
   "uvoz": {
@@ -81,11 +81,7 @@
   "problem": [
     {
       "kod": "rupe_u_numeraciji",
-      "opis": "nedostaje 129 brojeva članova: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 …"
-    },
-    {
-      "kod": "glasnik_nije_u_zaglavlju",
-      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+      "opis": "nedostaje 126 brojeva članova: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 …"
     }
   ]
 }

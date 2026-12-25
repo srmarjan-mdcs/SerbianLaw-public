@@ -1,6 +1,6 @@
-Redakcijski prečišćen tekst
+ZAKON
 
-ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u postupku privatizacije
+o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u postupku privatizacije
 
 „Službeni glasnik RS”, br. 123 od 26. decembra 2007, 30 od 7. maja 2010, 115 od 24. oktobra 2014, 112 od 30. decembra 2015, 19 od 6. marta 2025.
 
@@ -202,7 +202,7 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 
 <a id="cl12-st6"></a>Vlada bliže uređuje postupak i način prodaje udela i akcija u akcionarskim društvima čije akcije nisu uključene u trgovanje na regulisanom tržištu, odnosno multilateralnoj trgovačkoj platformi u smislu zakona kojim se uređuje tržište kapitala, u vlasništvu Fonda, kao i u vlasništvu Fonda za razvoj Republike Srbije i Republičkog fonda za penzijsko i invalidsko osiguranje*,**.*
 
-###### Član 12a
+###### Član 12a – Korišćenje prava glasa po osnovu akcija čiji je zakoniti imalac Fond*
 
 <a id="cl12a-st1"></a>Ministarstvo nadležno za poslove privatizacije koristi pravo glasa po osnovu akcija čiji je zakoniti imalac Fond, prilikom donošenja odluke o: smanjenju, odnosno povećanju kapitala akcionarskog društva; reorganizaciji akcionarskog društva; zalaganju stvari, uspostavljanju hipoteke i u drugim slučajevima opterećivanja imovine; davanju ili uzimanju imovine u dugoročni zakup; poravnanju sa poveriocima; sticanju, odnosno raspolaganju nepokretnom imovinom i imovinom velike vrednosti; pokretanju stečajnog postupka po predlogu tog ministarstva u skladu sa zakonom kojim se uređuje privatizacija; povlačenju jedne ili više klasa akcija sa regulisanog tržišta, odnosno multilateralne trgovačke platforme u smislu zakona kojim se uređuje tržište kapitala, kao i svih drugih odluka za koje je predviđena mogućnost korišćenja prava nesaglasnih akcionara u skladu sa zakonom kojim se uređuje pravni položaj privrednih društava; imenovanju predstavnika Fonda u organ upravljanja u akcionarskom društvu u kome Fond ima najmanje 25% akcija ukupnog kapitala društva.*
 
@@ -226,7 +226,9 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 
 <a id="cl13-st1"></a>Uslovi pretvaranja javnih akcionarskih društava u akcionarska društva čije akcije nisu uključene u trgovanje na regulisanom tržištu, odnosno multilateralnoj trgovačkoj platformi u smislu zakona kojim se uređuje tržište kapitala i promena pravne forme akcionarskog društva u društvo sa ograničenom odgovornošću*
 
-<a id="cl13-st2"></a>Javno akcionarsko društvo ne može promeniti pravnu formu u društvo s ograničenom odgovornošću niti javno akcionarsko društvo može povući jednu ili više klasa akcija sa regulisanog tržišta, odnosno multilateralne trgovačke platforme u smislu zakona kojim se uređuje tržište kapitala, do ispunjenja jednog od sledećih uslova:*
+###### Član 14
+
+<a id="cl14-st1"></a>Javno akcionarsko društvo ne može promeniti pravnu formu u društvo s ograničenom odgovornošću niti javno akcionarsko društvo može povući jednu ili više klasa akcija sa regulisanog tržišta, odnosno multilateralne trgovačke platforme u smislu zakona kojim se uređuje tržište kapitala, do ispunjenja jednog od sledećih uslova:*
 
 - 1) okončanja postupka prodaje svih akcija tog društva u skladu sa ovim zakonom;*
 - 2) okončanja postupka isplate Fonda u slučaju da je* ministarstvo nadležno za poslove privatizacije** u obavljanju poslova u ime i za račun Fonda koristilo pravo nesaglasnog akcionara.*

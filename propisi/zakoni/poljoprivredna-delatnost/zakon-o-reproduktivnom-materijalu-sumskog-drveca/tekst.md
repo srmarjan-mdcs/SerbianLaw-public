@@ -62,20 +62,22 @@ o reproduktivnom materijalu šumskog drveća
 - 19) dobavljač reproduktivnog materijala je pravno lice ili preduzetnik koji je registrovan za promet reproduktivnog materijala;
 - 20) nadležni organ za sprovođenje ovog zakona je ministarstvo nadležno za poslove šumarstva (u daljem tekstu: ministarstvo).
 
-<a id="cl5-st2"></a>Kategorije reproduktivnog materijala, u smislu ovog zakona, su:
+###### Član 6
+
+<a id="cl6-st1"></a>Kategorije reproduktivnog materijala, u smislu ovog zakona, su:
 
 - 1) reproduktivni materijal poznatog porekla;
 - 2) selekcionisan reproduktivni materijal;
 - 3) kvalifikovan reproduktivni materijal;
 - 4) testiran (sortni) reproduktivni materijal.
 
-<a id="cl5-st3"></a>Reproduktivni materijal poznatog porekla je reproduktivni materijal koji potiče od stabla ili iz sastojine, čija su nadmorska visina i region provenijencije poznati.
+<a id="cl6-st2"></a>Reproduktivni materijal poznatog porekla je reproduktivni materijal koji potiče od stabla ili iz sastojine, čija su nadmorska visina i region provenijencije poznati.
 
-<a id="cl5-st4"></a>Selekcionisan reproduktivni materijal je reproduktivni materijal koji je proizveden u semenskoj sastojini, koja je fenotipski odabrana na nivou populacije.
+<a id="cl6-st3"></a>Selekcionisan reproduktivni materijal je reproduktivni materijal koji je proizveden u semenskoj sastojini, koja je fenotipski odabrana na nivou populacije.
 
-<a id="cl5-st5"></a>Kvalifikovan reproduktivni materijal je reproduktivni materijal koji je proizveden od roditeljskih stabala, klonova, klonskih smeša ili u semenskim plantažama, fenotipski odabranih na nivou individue.
+<a id="cl6-st4"></a>Kvalifikovan reproduktivni materijal je reproduktivni materijal koji je proizveden od roditeljskih stabala, klonova, klonskih smeša ili u semenskim plantažama, fenotipski odabranih na nivou individue.
 
-<a id="cl5-st6"></a>Testiran (sortni) reproduktivni materijal je reproduktivni materijal koji je proizveden u semenskim sastojinama, semenskim plantažama, od roditeljskih stabala, klonova ili klonskih smeša, čija superiornost mora biti dokazana u uporednim testovima u skladu sa propisima iz oblasti priznavanja sorti šumskog bilja ili je procenjena na osnovu genetske ocene delova polaznog materijala.
+<a id="cl6-st5"></a>Testiran (sortni) reproduktivni materijal je reproduktivni materijal koji je proizveden u semenskim sastojinama, semenskim plantažama, od roditeljskih stabala, klonova ili klonskih smeša, čija superiornost mora biti dokazana u uporednim testovima u skladu sa propisima iz oblasti priznavanja sorti šumskog bilja ili je procenjena na osnovu genetske ocene delova polaznog materijala.
 
 ###### Član 7
 

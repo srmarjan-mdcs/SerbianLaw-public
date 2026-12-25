@@ -438,6 +438,8 @@ Sporazumom o produženju roka važenja Posebnog kolektivnog ugovora za zaposlene
 - 1) u visini 65% prosečne plate u prethodnih 12 meseci pre meseca u kojem je nastupila privremena sprečenost za rad, s tim da ne može biti niža od minimalne zarade utvrđene u skladu sa Zakonom o radu, ako je sprečenost za rad prouzrokovana bolešću ili povredom van rada, ako zakonom nije drugačije određeno;
 - 2) u visini 100% prosečne plate u prethodnih 12 meseci pre meseca u kojem je nastupila privremena sprečenost za rad, ako je ona prouzrokovana povredom na radu, profesionalnom bolešću, malignim oboljenjem ili privremenim udaljenjem sa rada zbog pozitivnog brisa u postupku obaveznog sanitarnog pregleda (samo za zaposlene na poslovima ishrane, nege i održavanja higijene) i pod uslovom da je zaposleni blagovremeno pristupio pregledu po nalogu poslodavca.
 
+<a id="cl40-st2"></a>Pravo na naknadu plate u visini od 100% po osnovu privremenog udaljenja sa rada zbog pozitivnog brisa u postupku obaveznog sanitarnog pregleda, u skladu sa tačkom 2) stava 1. ovog člana, zaposleni ostvaruje najduže 15 dana.
+
 ###### Član 40a
 
 <a id="cl40a-st1"></a>Zaposleni ima pravo na naknadu plate za vreme odsustvovanja sa rada preko 30 dana zbog privremene sprečenosti za rad, u visini od 100% prosečne plate u prethodnih 12 meseci pre meseca u kom je nastupila privremena sprečenost za rad prouzrokovana malignim oboljenjem.
