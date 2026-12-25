@@ -291,6 +291,8 @@ def uvezi(r: dict, kes: Path, koren: Path = ZAKONI, dopuna=None) -> tuple[str, l
         spojeni = [{"kod": "spojeni_pasusi",
                     "opis": "PIS HTML nema podelu na pasuse; zaglavlja članova izdvojena automatski"}]
     reg_gl = [g["broj"] for g in r["glasnik"]]
+    if not reg_gl:
+        return izostavi(dst, [{"kod": "nema_glasnika", "opis": "registar nema broj glasila, pa verzija nije poznata"}])
     probl = spojeni + problemi(doc, tekst, reg_gl)
     if manjak := potpunost.uporedi(html.read_text(encoding="utf-8"), tekst):
         return izostavi(dst, [{"kod": "nepotpun_tekst", "opis": "; ".join(manjak[:3])}])

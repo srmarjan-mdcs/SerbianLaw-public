@@ -129,8 +129,25 @@ def split_glasnik(s: str) -> list[str]:
     return [f"{broj}/{godina}" for broj, godina in nadjeni]
 
 
+# „Član 1. Predmet“, „ČLAN 2 – TRAJANJE“ (memorandumi, sporazumi): broj i naslov člana u istom redu
+CLAN_SA_NASLOVOM_RE = re.compile(r"^(?:Član|ČLAN) (\d+)(?:\s*[.:–-]+\s*|\s+)([A-ZČĆŠŽĐ].*)$")
+
+
+def odvoji_naslove_clanova(blocks: list[str]) -> list[str]:
+    """Akt u kome svako zaglavlje člana nosi i naslov: naslov prelazi u red ispred člana („Predmet“ / „Član 1.“).
+    Samo ako drugih zaglavlja nema, a brojevi idu redom od 1."""
+    if any(CLAN_RE.match(b) for b in blocks):
+        return blocks
+    nadjeni = {i: m for i, b in enumerate(blocks) if (m := CLAN_SA_NASLOVOM_RE.match(b)) and is_heading_candidate(b)}
+    if len(nadjeni) < 2 or [int(m.group(1)) for m in nadjeni.values()] != list(range(1, len(nadjeni) + 1)):
+        return blocks
+    return [x for i, b in enumerate(blocks)
+            for x in ([nadjeni[i].group(2), f"Član {nadjeni[i].group(1)}."] if i in nadjeni else [b])]
+
+
 def popravi_zaglavlja(blocks: list[str]) -> list[str]:
     """„Član N.*“ → „Član N.“; „Član N. Tekst…“ → „Član N.“ + „Tekst…“ kad je N sledeći broj člana."""
+    blocks = odvoji_naslove_clanova(blocks)
     out: list[str] = []
     poslednji = 0
     prilog = False  # u tekstu člana počela je numeracija ispočetka (ugovor, konvencija): ne deli

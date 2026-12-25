@@ -89,7 +89,8 @@ def proveri_podzakonske(koren: Path, akti: dict[str, tuple[Path, dict]]) -> tupl
                 continue
             vm = akti[o["akt"]][1]
             vp = vm.get("polozaj") or polozaj_zakona(vm["vrsta"])
-            if pol is not None and not visi_od(vp, pol):
+            # nepoznat položaj (Poslovnik Vlade, strategija) je neuporediv, pa nije ni greška
+            if pol is not None and vp is not None and not visi_od(vp, pol):
                 greske.append(f"{rel}: osnov donošenja {o['akt']} ({vp}) nije viši od akta ({pol}) – lex superior")
             if o["akt"] not in clanovi_cache:
                 cl = json.loads((akti[o["akt"]][0] / "clanovi.json").read_text(encoding="utf-8"))

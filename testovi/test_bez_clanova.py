@@ -76,6 +76,27 @@ class BezClanova(unittest.TestCase):
         with self.assertRaises(StopIteration):
             razlozi("", potpis="")
 
+    def test_uzastopni_naslovi_odeljaka(self):
+        doc = razlozi("I. ОПШТИ ДЕО\nII. МЕРЕ\n1. Прва.\n2. Друга.\nIII. ЗАВРШНИ ДЕО\n", potpis="")
+        self.assertEqual(doc["clanovi"][0]["glava"], "I. OPŠTI DEO – II. MERE")
+        self.assertEqual(doc["clanovi"][-1]["stavovi"][-1]["tekst"], "III. ZAVRŠNI DEO")
+
+    def test_umetnuta_tacka_bez_tacke_iza_broja(self):
+        doc = razlozi("1. Прва.\n2. Друга.\n2а Уметнута.\n3. Трећа.\n7а Није тачка.\n")
+        self.assertEqual(id_jevi(doc), ["akt/tac-1", "akt/tac-2", "akt/tac-2a", "akt/tac-3"])
+
+    def test_samo_pdf(self):
+        for zaglavlje in ("", "„Службени лист СРЈ”, број 28 од 4. јуна 1993.\n"):
+            with self.assertRaises(StopIteration):
+                ingest.parse(zaglavlje + "НАПОМЕНА ИЗДАВАЧА:\nPDF-ови гласила у којима су објављени основни текст "
+                             "прописа и текстови измена и допуна налазе се са десне стране\n", podzakonski=True)
+
+    def test_naslov_u_redu_sa_brojem_clana(self):
+        for a, b in (("Члан 1. Предмет", "Члан 2. Трајање"), ("ЧЛАН 1 – ПРЕДМЕТ", "ЧЛАН 2 – ТРАЈАЊЕ")):
+            doc = razlozi(f"{a}\nТекст.\n{b}\nДруги.\n")
+            self.assertEqual(id_jevi(doc), ["akt/cl-1", "akt/cl-2"])
+            self.assertEqual([(c["naslov"] or c["odeljak"]).lower() for c in doc["clanovi"]], ["predmet", "trajanje"])
+
     def test_clanovi_imaju_prednost(self):
         doc = razlozi("Члан 1.\nТекст.\n1. тачка\nЧлан 2.\nТекст.\n")
         self.assertEqual(id_jevi(doc), ["akt/cl-1", "akt/cl-2"])

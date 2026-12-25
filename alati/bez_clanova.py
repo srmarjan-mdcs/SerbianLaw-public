@@ -19,6 +19,10 @@ MAX_ZAGLAVLJE = 30  # glasnik je u zaglavlju, među prvim redovima
 _TACKA = re.compile(r"^(\d{1,3}(?:[a-zčćđšž])?)\*?\.\*? ?(?![\d)])(\S.*)$")
 _TACKA_SAMA = re.compile(r"^(\d{1,3}(?:[a-zčćđšž])?)\.$")
 _TACKA_ZAGRADA = re.compile(r"^(\d{1,3})\) *(\S.*)$")
+# umetnuta tačka bez tačke iza broja („5a Tekst“): samo odmah posle tačke 5
+_TACKA_SLOVO = re.compile(r"^(\d{1,3}[a-zčćđšž])\*? ([A-ZČĆŠŽĐ„].*)$")
+# akt čiji je tekst u PIS-u samo PDF: „NAPOMENA IZDAVAČA:“ / „PDF-ovi glasila u kojima su objavljeni …“
+_SAMO_PDF = re.compile(r"^(?:NAPOMENA IZDAVAČA\s*:?\s*)?(?:PDF(?:-ovi)? glasila u koj.*)?$")
 _STRANI_CLAN = re.compile(r"^Article \d+\.?$")  # tekst na engleskom: ne deli se na odredbe
 _RIMSKI = re.compile(r"^([IVXLC]+)(?:\.|\b)\s*[-–]?\s*(.*)$")
 _VREDNOST = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}
@@ -70,6 +74,8 @@ def _tacke(redovi: list[str], odeljci: dict[int, tuple[int, str, str]], obrasci=
             nov, spisak = True, 0
             continue
         m = next((x for o in obrasci if (x := o.match(b))), None)
+        if m is None and (m := _TACKA_SLOVO.match(b)) and (spisak or int(m.group(1)[:-1]) != poslednji):
+            m = None
         if m is None:
             continue
         broj, tekst = m.group(1), (m.group(2) if m.re.groups > 1 else "")
@@ -128,7 +134,7 @@ def podeli(redovi: list[str], tacka_re, podtacka_re, je_glasnik) -> dict:
     prilog: list[str] = []
     if (p := _potpis(telo)) is not None:
         telo, prilog = telo[:p], telo[p:]
-    if not telo:
+    if all(_SAMO_PDF.match(b) or je_glasnik(b) for b in telo):
         raise StopIteration
 
     strani = any(_STRANI_CLAN.match(b) for b in telo)
@@ -167,7 +173,7 @@ def podeli(redovi: list[str], tacka_re, podtacka_re, je_glasnik) -> dict:
         ostaje = []
         j = 0
         while j < len(redovi):
-            if jedinica == "tacka" and od + j in odeljci:
+            if jedinica == "tacka" and od + j in odeljci and not poslednja:
                 g = redovi[j]
                 if not odeljci[od + j][2] and j + 1 < len(redovi) and _naslov(redovi[j + 1]):
                     g += " " + redovi[j + 1]
@@ -183,7 +189,7 @@ def podeli(redovi: list[str], tacka_re, podtacka_re, je_glasnik) -> dict:
         return ostaje, nas, glave
 
     pre, naslov, glave = odvoji(pre, 0, False)
-    glava = glave[max(glave)] if glave else None
+    glava = " – ".join(glave[g] for g in sorted(glave)) or None  # više naslova zaredom: nijedan se ne gubi
     if pre:
         clanovi.append({"broj": "tekst", "naslov": None, "jedinica": "tekst",
                         "stavovi": _stavovi(pre, tacka_re, podtacka_re)})
@@ -199,7 +205,7 @@ def podeli(redovi: list[str], tacka_re, podtacka_re, je_glasnik) -> dict:
                         "stavovi": _stavovi(([tekst] if tekst else []) + ostaje, tacka_re, podtacka_re)})
         naslov = sledeci
         if glave:
-            glava = glave[max(glave)]
+            glava = " – ".join(glave[g] for g in sorted(glave))
     return {"uvod": uvod, "prilog": prilog, "nejasno": nejasno if jedinica == "tacka" else 0, "clanovi": clanovi}
 
 
