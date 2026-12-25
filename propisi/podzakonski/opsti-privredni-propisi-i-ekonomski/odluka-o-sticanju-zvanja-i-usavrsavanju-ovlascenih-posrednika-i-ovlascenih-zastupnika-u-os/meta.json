@@ -1,0 +1,76 @@
+{
+  "id": "odluka-o-sticanju-zvanja-i-usavrsavanju-ovlascenih-posrednika-i-ovlascenih-zastupnika-u-os",
+  "naziv": "Odluka o sticanju zvanja i usavršavanju ovlašćenih posrednika i ovlašćenih zastupnika u osiguranju",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osiguranju",
+      "clanovi": [
+        "92",
+        "105"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "38/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-04-29"
+    },
+    {
+      "broj": "11/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-02-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/13a42086-e232-4dc3-904d-4a1672d0bd3f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/13a42086-e232-4dc3-904d-4a1672d0bd3f?lawActId=421733",
+    "pis_guid": "13a42086-e232-4dc3-904d-4a1672d0bd3f",
+    "pis_id": 421733,
+    "verzija_guid": "CCA26B5E-3515-47BD-B367-794EF32AE95B",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2015/38/3",
+    "glasnici_u_pis": [
+      "38/2015",
+      "11/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1b2b74c692fe4c21ee9a18da2f5534e16eb93016e6a2e3309dbd81a77d0647bf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

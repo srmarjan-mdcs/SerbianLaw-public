@@ -1,0 +1,70 @@
+{
+  "id": "resenje-o-usvajanju-standarda-kvalifikacije-mehanicar-grejne-i-rashladne-tehnike",
+  "naziv": "Rešenje o usvajanju standarda kvalifikacije „Mehaničar grejne i rashladne tehnike”",
+  "vrsta": "resenje",
+  "donosilac": "Ministar prosvete",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-nacionalnom-okviru-kvalifikacija-republike-srbije",
+      "clanovi": [
+        "29"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "PROPISI IZ OBLASTI PROSVETE",
+    "III GIMNAZIJE, STRUČNE ŠKOLE I OBRAZOVANjE ODRASLIH",
+    "4. Standardi kvalifikacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-08-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/09a5807b-e385-41d2-9679-60637bd8cc2c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/09a5807b-e385-41d2-9679-60637bd8cc2c?lawActId=435945",
+    "pis_guid": "09a5807b-e385-41d2-9679-60637bd8cc2c",
+    "pis_id": 435945,
+    "verzija_guid": "5839D472-5E2D-4DB8-83C2-B6F8EB992B8E",
+    "eli": "/eli/rep/pg/ministarstva/resenje/2023/10/2",
+    "glasnici_u_pis": [
+      "10/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5c8ac60c4c22087d5f1e993dfe06befb8ce95b0db3ed44fef403235734764581",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 672 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

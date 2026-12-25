@@ -1,0 +1,76 @@
+{
+  "id": "odluka-vlade-o-ulasku-drzavljana-albanije-u-republiku-srbiju-sa-vazecom-biometrijskom-licn",
+  "naziv": "Odluka Vlade (o ulasku državljana Albanije u Republiku Srbiju sa važećom biometrijskom ličnom kartom)",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-strancima",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "9. Boravak stranaca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "140/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-11-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "140/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e727f142-4f41-4067-ac31-77a90d85e2ca",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e727f142-4f41-4067-ac31-77a90d85e2ca?lawActId=431147",
+    "pis_guid": "e727f142-4f41-4067-ac31-77a90d85e2ca",
+    "pis_id": 431147,
+    "verzija_guid": "D91DCDD1-379D-4BF7-8434-3FFE3940FC34",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2020/140/5",
+    "glasnici_u_pis": [
+      "140/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6dd74f132740612cb114f0c7dbe46800fa5da77f01f6ddc118e4b1f62ef63d3c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 852 znakova"
+    }
+  ]
+}

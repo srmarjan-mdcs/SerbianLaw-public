@@ -1,0 +1,82 @@
+{
+  "id": "zakljucak-o-usvajanju-smernice-za-izradu-godisnjih-planova-poslovanja-za-2026-godinu-drust",
+  "naziv": "Zaključak o usvajanju Smernice za izradu godišnjih planova poslovanja za 2026. godinu društava kapitala koja su u vlasništvu Republike Srbije",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "103/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-11-21"
+    },
+    {
+      "broj": "98/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-10-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "98/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9d56d0bc-f89b-4c65-9364-86cd247ddaa5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9d56d0bc-f89b-4c65-9364-86cd247ddaa5?lawActId=440713",
+    "pis_guid": "9d56d0bc-f89b-4c65-9364-86cd247ddaa5",
+    "pis_id": 440713,
+    "verzija_guid": "7d9fcb35-48ed-4818-946a-50b9499194b4",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2025/103/1",
+    "glasnici_u_pis": [
+      "103/2025",
+      "98/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "37902f3e3ad021b169ea1574e29de5920f44ef4222027ccccc313c6e4cec76bc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

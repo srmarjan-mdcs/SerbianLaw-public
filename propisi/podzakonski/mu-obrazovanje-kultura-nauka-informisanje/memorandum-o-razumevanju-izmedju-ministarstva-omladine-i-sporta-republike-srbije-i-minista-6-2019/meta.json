@@ -1,0 +1,62 @@
+{
+  "id": "memorandum-o-razumevanju-izmedju-ministarstva-omladine-i-sporta-republike-srbije-i-minista-6-2019",
+  "naziv": "Memorandum o razumevanju između Ministarstva omladine i sporta Republike Srbije i Ministarstva za ljudske resurse Mađarske o saradnji u oblastima omladine i sporta",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.3 Akti objavljeni u periodu od 2015. do 2020."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-05-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a492db50-e35f-4c3d-9d97-71b7f1c510cb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a492db50-e35f-4c3d-9d97-71b7f1c510cb?lawActId=428409",
+    "pis_guid": "a492db50-e35f-4c3d-9d97-71b7f1c510cb",
+    "pis_id": 428409,
+    "verzija_guid": "275681FF-BEBA-45B8-8F12-E7ADFCDEA2F3",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2019/6/2",
+    "glasnici_u_pis": [
+      "6/2019"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0ae163d52c79967055f0fe2d0948adbf0f9f2279b1536cfbf772722d288181c6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

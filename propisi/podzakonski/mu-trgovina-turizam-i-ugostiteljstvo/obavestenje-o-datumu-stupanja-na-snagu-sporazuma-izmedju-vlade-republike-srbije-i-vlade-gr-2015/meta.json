@@ -1,0 +1,71 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sporazuma-izmedju-vlade-republike-srbije-i-vlade-gr-2015",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sporazuma između Vlade Republike Srbije i Vlade Gruzije o saradnji u oblasti turizma",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "2. Turizam i ugostiteljstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-06-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5397ce8c-6246-4da6-b1d5-ac4493c8555f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5397ce8c-6246-4da6-b1d5-ac4493c8555f?lawActId=413316",
+    "pis_guid": "5397ce8c-6246-4da6-b1d5-ac4493c8555f",
+    "pis_id": 413316,
+    "verzija_guid": "E57CDEEB-EA2E-471D-A174-AABDB29B2228",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2015/12/5",
+    "glasnici_u_pis": [
+      "12/2015"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2f460358f200c6d2cfecd1fe5798f71fc980e67606e360e676de8860a92b12fb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 505 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

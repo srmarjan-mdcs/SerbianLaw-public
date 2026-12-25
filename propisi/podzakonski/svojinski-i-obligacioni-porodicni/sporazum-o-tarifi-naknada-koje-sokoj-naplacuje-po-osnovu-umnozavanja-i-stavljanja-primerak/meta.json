@@ -1,0 +1,68 @@
+{
+  "id": "sporazum-o-tarifi-naknada-koje-sokoj-naplacuje-po-osnovu-umnozavanja-i-stavljanja-primerak",
+  "naziv": "Sporazum o tarifi naknada koje Sokoj naplaćuje po osnovu umnožavanja i stavljanja primeraka muzičkih dela u promet",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-autorskom-i-srodnim-pravima",
+      "clanovi": [
+        "174"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "6. Autorsko i srodna prava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-01-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ea471115-07f3-4b64-b731-293b5492f979",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ea471115-07f3-4b64-b731-293b5492f979?lawActId=429747",
+    "pis_guid": "ea471115-07f3-4b64-b731-293b5492f979",
+    "pis_id": 429747,
+    "verzija_guid": "D5FE1E25-486B-46AE-8600-EDBC7151FFAF",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/sporazum/2020/5/1",
+    "glasnici_u_pis": [
+      "5/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ae1b400d626c3f88cf56c46e9e5bebf531b79507b53673fb31f9b56eefd2487e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

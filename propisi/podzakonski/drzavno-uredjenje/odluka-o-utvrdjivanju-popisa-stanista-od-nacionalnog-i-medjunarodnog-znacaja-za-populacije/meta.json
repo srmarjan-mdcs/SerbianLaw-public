@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-utvrdjivanju-popisa-stanista-od-nacionalnog-i-medjunarodnog-znacaja-za-populacije",
+  "naziv": "Odluka o utvrđivanju popisa staništa od nacionalnog i međunarodnog značaja za populacije migratornih ptica vodenih staništa u Republici Srbiji",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o potvrđivanju Sporazuma o očuvanju afričko-evroazijskih migratornih ptica vodenih staništa",
+      "pis_id": 426793,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-02-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bd9f905c-7513-472e-b7b4-8a4857401d0e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bd9f905c-7513-472e-b7b4-8a4857401d0e?lawActId=431718",
+    "pis_guid": "bd9f905c-7513-472e-b7b4-8a4857401d0e",
+    "pis_id": 431718,
+    "verzija_guid": "99040565-ED83-4761-A667-6858D5FAAA6C",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/11/4",
+    "glasnici_u_pis": [
+      "11/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "017d65ea0074f5b841ad89b4a9b4b39fbce7d2b2494738b65b9b0f4a64b48a0d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

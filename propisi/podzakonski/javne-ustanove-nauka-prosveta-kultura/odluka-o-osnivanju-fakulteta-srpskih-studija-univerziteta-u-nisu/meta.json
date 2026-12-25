@@ -1,0 +1,77 @@
+{
+  "id": "odluka-o-osnivanju-fakulteta-srpskih-studija-univerziteta-u-nisu",
+  "naziv": "Odluka o osnivanju Fakulteta srpskih studija Univerziteta u Nišu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-visokom-obrazovanju",
+      "clanovi": [
+        "57"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "97/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-11-07"
+    },
+    {
+      "broj": "120/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "120/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b85fdde8-b3e7-4867-b145-b6dca5e23c60",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b85fdde8-b3e7-4867-b145-b6dca5e23c60?lawActId=439579",
+    "pis_guid": "b85fdde8-b3e7-4867-b145-b6dca5e23c60",
+    "pis_id": 439579,
+    "verzija_guid": "062a03ed-f6fc-4b89-b978-522141579eed",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2025/97/1",
+    "glasnici_u_pis": [
+      "97/2025",
+      "120/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "154b6231a60a4da0e4b7c7c60834e0d6c76c5f6579cae97f2349f96c6675e489",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

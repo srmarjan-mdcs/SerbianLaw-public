@@ -1,0 +1,70 @@
+{
+  "id": "resenje-o-usvajanju-standarda-kvalifikacije-tehnicar-tehnologije-drveta-i-oblikovanja-name",
+  "naziv": "Rešenje o usvajanju standarda kvalifikacije „Tehničar tehnologije drveta i oblikovanja nameštaja”",
+  "vrsta": "resenje",
+  "donosilac": "Ministar prosvete",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-nacionalnom-okviru-kvalifikacija-republike-srbije",
+      "clanovi": [
+        "29"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "PROPISI IZ OBLASTI PROSVETE",
+    "III GIMNAZIJE, STRUČNE ŠKOLE I OBRAZOVANjE ODRASLIH",
+    "4. Standardi kvalifikacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-08-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/172219b6-5b5a-429c-99d5-fc327f28250a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/172219b6-5b5a-429c-99d5-fc327f28250a?lawActId=435947",
+    "pis_guid": "172219b6-5b5a-429c-99d5-fc327f28250a",
+    "pis_id": 435947,
+    "verzija_guid": "8C71A407-9226-46A7-A2CD-C5D84DCF41D2",
+    "eli": "/eli/rep/pg/ministarstva/resenje/2023/10/4",
+    "glasnici_u_pis": [
+      "10/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b2ee1b9faa24e008b9ec477c3c3cc6f5499fc5564bd06527d60d3c1960c37bd1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 700 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

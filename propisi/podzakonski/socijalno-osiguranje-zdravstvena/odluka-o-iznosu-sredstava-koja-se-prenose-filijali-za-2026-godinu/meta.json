@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-iznosu-sredstava-koja-se-prenose-filijali-za-2026-godinu",
+  "naziv": "Odluka o iznosu sredstava koja se prenose filijali za 2026. godinu",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor Republičkog fonda za zdravstveno osiguranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenom-osiguranju",
+      "clanovi": [
+        "169",
+        "241"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "4. Zdravstveno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "25/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-03-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "25/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/71cc05ca-b3ee-4ccb-ad5d-0e408f81d60c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/71cc05ca-b3ee-4ccb-ad5d-0e408f81d60c?lawActId=439865",
+    "pis_guid": "71cc05ca-b3ee-4ccb-ad5d-0e408f81d60c",
+    "pis_id": 439865,
+    "verzija_guid": "089f1278-a11f-44df-b972-169dffbf98b9",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2026/25/2",
+    "glasnici_u_pis": [
+      "25/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f5fb6991c871386ae76f76cf54eb573eadac93eb708dec08bd878d25d22e1760",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

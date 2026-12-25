@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-obavezama-drzavnih-organa-republike-srbije-u-ostvarivanju-nadleznosti-republike-s",
+  "naziv": "Odluka o obavezama državnih organa Republike Srbije u ostvarivanju nadležnosti Republike Srbije kao sledbenika državne zajednice Srbija i Crna Gora",
+  "vrsta": "odluka",
+  "donosilac": "Narodna skupština Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "73"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "6. Narodna skupština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-06-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e8d8d0dd-4616-47b7-9b7b-8881ca55187e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e8d8d0dd-4616-47b7-9b7b-8881ca55187e?lawActId=422131",
+    "pis_guid": "e8d8d0dd-4616-47b7-9b7b-8881ca55187e",
+    "pis_id": 422131,
+    "verzija_guid": "AC3ED0E5-B9F8-44F1-8616-206A3A15824D",
+    "eli": "/eli/rep/sgrs/skupstina/odluka/2006/48/1",
+    "glasnici_u_pis": [
+      "48/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2686456df58110cd55d1f74872858395c11ba8199ba9ce4af440814cc7ada1e5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

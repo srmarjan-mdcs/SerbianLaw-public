@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-izradi-strateske-procene-uticaja-prostornog-plana-podrucja-posebne-namene-rudnog",
+  "naziv": "Odluka o izradi Strateške procene uticaja Prostornog plana područja posebne namene rudnog ležišta „Čoka Rakita” u rejonu Crnog Vrha na životnu sredinu",
+  "vrsta": "odluka",
+  "donosilac": "Agencija za prostorno planiranje i urbanizam Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-02-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/07e1ce36-469a-4eb9-8e87-8c25918b19cd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/07e1ce36-469a-4eb9-8e87-8c25918b19cd?lawActId=438241",
+    "pis_guid": "07e1ce36-469a-4eb9-8e87-8c25918b19cd",
+    "pis_id": 438241,
+    "verzija_guid": "f492f9a4-e7ce-4fb9-afb3-b886f10f7e6b",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2025/15/1",
+    "glasnici_u_pis": [
+      "15/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "08319830b2faf7eed76a5be4d6612aba692f853d45134e4d8ef9e7e5d09f1fc6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

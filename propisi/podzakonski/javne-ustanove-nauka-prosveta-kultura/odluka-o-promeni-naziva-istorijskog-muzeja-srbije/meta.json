@@ -1,0 +1,80 @@
+{
+  "id": "odluka-o-promeni-naziva-istorijskog-muzeja-srbije",
+  "naziv": "Odluka o promeni naziva Istorijskog muzeja Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-muzejskoj-delatnosti",
+      "clanovi": [
+        "3"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kulturi",
+      "clanovi": [
+        "26"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "13. Biblioteke, muzeji i arhivi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "82/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-09-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "82/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7b3a7165-169e-4c4f-bd3e-1bf63f8f303e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7b3a7165-169e-4c4f-bd3e-1bf63f8f303e?lawActId=440589",
+    "pis_guid": "7b3a7165-169e-4c4f-bd3e-1bf63f8f303e",
+    "pis_id": 440589,
+    "verzija_guid": "e6f14e97-b41a-4c29-b5fb-0ee06b0cf22f",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/82/4",
+    "glasnici_u_pis": [
+      "82/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "026457567578832cfa7bbbfea4734c35efea915421096a557c02790907f82ac4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

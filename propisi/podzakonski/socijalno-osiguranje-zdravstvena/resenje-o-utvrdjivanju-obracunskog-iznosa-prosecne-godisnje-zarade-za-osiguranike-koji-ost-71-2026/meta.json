@@ -1,0 +1,77 @@
+{
+  "id": "resenje-o-utvrdjivanju-obracunskog-iznosa-prosecne-godisnje-zarade-za-osiguranike-koji-ost-71-2026",
+  "naziv": "Rešenje o utvrđivanju obračunskog iznosa prosečne godišnje zarade za osiguranike koji ostvaruju pravo u julu 2026. godine",
+  "vrsta": "resenje",
+  "donosilac": "Direktor Republičkog fonda za penzijsko i invalidsko osiguranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "statut-republickog-fonda-za-penzijsko-i-invalidsko-osiguranje",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "clanovi": [
+        "63a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "71/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-07-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "71/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/66af4737-8f09-441d-a167-76c42eff213f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/66af4737-8f09-441d-a167-76c42eff213f?lawActId=440434",
+    "pis_guid": "66af4737-8f09-441d-a167-76c42eff213f",
+    "pis_id": 440434,
+    "verzija_guid": "cb7f6d98-1f7f-4859-bdba-be3c8177f699",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/resenje/2026/71/1",
+    "glasnici_u_pis": [
+      "71/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "842a719cbac7bfdb32472c88cd1b5174c67d2525a2e1a8d3431f0ebc7285fd1a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 939 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sporazuma-o-vazdusnom-saobracaju-izmedju-vlade-repu-2023",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sporazuma o vazdušnom saobraćaju između Vlade Republike Srbije i Vlade Narodne Republike Kine",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/89f89f92-2f0b-4298-b004-4b2291ffa6ac",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/89f89f92-2f0b-4298-b004-4b2291ffa6ac?lawActId=436453",
+    "pis_guid": "89f89f92-2f0b-4298-b004-4b2291ffa6ac",
+    "pis_id": 436453,
+    "verzija_guid": "952E67CE-821A-479C-B84E-A674A01BCFB1",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2023/6/4",
+    "glasnici_u_pis": [
+      "6/2023"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f09500a41e0c39770c2f41c1f4743742316b01d00ec3c1edce704bd0574a4a15",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 533 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

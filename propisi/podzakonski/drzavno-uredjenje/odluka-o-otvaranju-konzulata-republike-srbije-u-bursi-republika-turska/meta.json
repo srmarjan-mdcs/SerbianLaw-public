@@ -1,0 +1,76 @@
+{
+  "id": "odluka-o-otvaranju-konzulata-republike-srbije-u-bursi-republika-turska",
+  "naziv": "Odluka o otvaranju Konzulata Republike Srbije u Bursi, Republika Turska",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-01-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6a52fe9c-9467-463b-ada7-670a61c4b959",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6a52fe9c-9467-463b-ada7-670a61c4b959?lawActId=431592",
+    "pis_guid": "6a52fe9c-9467-463b-ada7-670a61c4b959",
+    "pis_id": 431592,
+    "verzija_guid": "9F1FF4AE-463A-452D-8112-C06F4388E61E",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/6/1",
+    "glasnici_u_pis": [
+      "6/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "be94a719b9503af38c1ec46a9bcd908063f81d0199e1ac36fd4acffde70074aa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 874 znakova"
+    }
+  ]
+}

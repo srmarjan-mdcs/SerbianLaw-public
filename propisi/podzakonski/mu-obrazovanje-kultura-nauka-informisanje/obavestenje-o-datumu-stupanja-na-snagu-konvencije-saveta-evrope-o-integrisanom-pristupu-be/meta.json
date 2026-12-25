@@ -1,0 +1,73 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-konvencije-saveta-evrope-o-integrisanom-pristupu-be",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Konvencije Saveta Evrope o integrisanom pristupu bezbednosti, sigurnosti i uslugama na fudbalskim utakmicama i drugim sportskim priredbama",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.2 Akti objavljeni u periodu od 2021. do 2025."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ab9327e8-7ff3-4386-bb6b-8079bdf6bfa0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ab9327e8-7ff3-4386-bb6b-8079bdf6bfa0?lawActId=438404",
+    "pis_guid": "ab9327e8-7ff3-4386-bb6b-8079bdf6bfa0",
+    "pis_id": 438404,
+    "verzija_guid": "9e891df5-d5ab-4264-ae8c-23f0a0ac463d",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2025/1/8",
+    "glasnici_u_pis": [
+      "1/2025"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cd834ae135a4a39802b2f0dcbf4b1624a8de33270192f53af5d894cb8c25fa73",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 589 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-obrazovanju-medjuresornog-radnog-tela-za-planiranje-pracenje-i-koordinaciju-polit",
+  "naziv": "Odluka o obrazovanju Međuresornog radnog tela za planiranje, praćenje i koordinaciju politika u oblasti konkurentnosti i zapošljavanja",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-01-15"
+    },
+    {
+      "broj": "45/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-05-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "45/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8bdb03a9-8895-4811-8439-0172a1d378a0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8bdb03a9-8895-4811-8439-0172a1d378a0?lawActId=407731",
+    "pis_guid": "8bdb03a9-8895-4811-8439-0172a1d378a0",
+    "pis_id": 407731,
+    "verzija_guid": "223168C2-8C43-44A2-A0DD-C9E424A84E75",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2016/3/1",
+    "glasnici_u_pis": [
+      "3/2016",
+      "45/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "95bce762a4798b7cf5057a467f63f8f19303cc397527f1ce9f9a4ac861d09908",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

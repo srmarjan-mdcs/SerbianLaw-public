@@ -1,0 +1,75 @@
+{
+  "id": "pravila-o-promeni-snabdevaca",
+  "naziv": "Pravila o promeni snabdevača",
+  "vrsta": "pravila",
+  "donosilac": "Savet Agencije za energetiku Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "51",
+        "197",
+        "305",
+        "39"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-07-24"
+    },
+    {
+      "broj": "10/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-02-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fcb11d94-562e-411d-9f5f-a192cacfe37c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fcb11d94-562e-411d-9f5f-a192cacfe37c?lawActId=421666",
+    "pis_guid": "fcb11d94-562e-411d-9f5f-a192cacfe37c",
+    "pis_id": 421666,
+    "verzija_guid": "0D0229F1-3D35-4BA0-82B0-6897D5CCD44E",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravila/2015/65/1",
+    "glasnici_u_pis": [
+      "65/2015",
+      "10/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fa3359c4b8fc321e00a6e1b7a45e70dff4a40bd1e4c5528630c8f0e89785820e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

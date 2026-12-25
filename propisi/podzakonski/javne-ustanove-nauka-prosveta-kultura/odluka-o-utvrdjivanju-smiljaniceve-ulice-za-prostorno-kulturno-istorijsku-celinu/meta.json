@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-utvrdjivanju-smiljaniceve-ulice-za-prostorno-kulturno-istorijsku-celinu",
+  "naziv": "Odluka o utvrđivanju Smiljanićeve ulice za prostorno kulturno-istorijsku celinu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2021. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-04-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6a78e9dd-2be6-4821-81be-37820405ca42",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6a78e9dd-2be6-4821-81be-37820405ca42?lawActId=432003",
+    "pis_guid": "6a78e9dd-2be6-4821-81be-37820405ca42",
+    "pis_id": 432003,
+    "verzija_guid": "02675503-2850-45AC-8CE6-90356CED3D53",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/36/1",
+    "glasnici_u_pis": [
+      "36/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cdeef2c2b313dd91d061d8815af5d8ef2b62bdf8576897bc2ecfd296877fb160",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "odluka-o-odredjivanju-plovnih-puteva-od-medjunarodnog-znacaja",
+  "naziv": "Odluka o određivanju plovnih puteva od međunarodnog značaja",
+  "vrsta": "odluka",
+  "donosilac": "Savezno izvršno veće",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 14 stav 3 Osnovnog zakona o službi bezbednosti plovidbe („Službeni list SFRJ“, br. 39/64)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/1965",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1965-05-05"
+    },
+    {
+      "broj": "32/1974",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "39/1975",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1975-08-08"
+    },
+    {
+      "broj": "58/1976",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "58/1976",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c5464f30-0f2c-425e-96a5-13de79375d31",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c5464f30-0f2c-425e-96a5-13de79375d31?lawActId=416380",
+    "pis_guid": "c5464f30-0f2c-425e-96a5-13de79375d31",
+    "pis_id": 416380,
+    "verzija_guid": "9A058557-DD66-43B8-AD58-2C971E526F95",
+    "eli": "/eli/rep/slsfrj/vlada/odluka/1965/21/2",
+    "glasnici_u_pis": [
+      "21/1965",
+      "32/1974",
+      "39/1975",
+      "58/1976"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c33a2c5f669db2e531236408409eeb0df5a21f59241a900e69edd077e4045c9c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[32/1974].datum_objave",
+      "sluzbeni_glasnik[58/1976].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 21/1965, 39/1975; registar: 21/1965, 32/1974, 39/1975, 58/1976"
+    }
+  ]
+}

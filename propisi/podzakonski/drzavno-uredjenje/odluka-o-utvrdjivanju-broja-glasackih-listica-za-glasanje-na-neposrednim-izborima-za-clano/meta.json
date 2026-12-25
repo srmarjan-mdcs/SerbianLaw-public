@@ -1,0 +1,87 @@
+{
+  "id": "odluka-o-utvrdjivanju-broja-glasackih-listica-za-glasanje-na-neposrednim-izborima-za-clano",
+  "naziv": "Odluka o utvrđivanju broja glasačkih listića za glasanje na neposrednim izborima za članove nacionalnih saveta nacionalnih manjina, raspisanim za 8. novembar 2026. godine",
+  "vrsta": "odluka",
+  "donosilac": "Republička izborna komisija",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-nacionalnim-savetima-nacionalnih-manjina",
+      "clanovi": [
+        "90"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "uputstvo-za-sprovodjenje-neposrednih-izbora-za-clanove-nacionalnih-saveta-nacionalnih-manj",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "resenje-o-zakljucenju-posebnog-birackog-spiska-nacionalnih-manjina",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-10-28"
+    },
+    {
+      "broj": "109/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-11-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a118eb46-7bf9-41c7-9bc9-5ede7d9a49eb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a118eb46-7bf9-41c7-9bc9-5ede7d9a49eb?lawActId=440826",
+    "pis_guid": "a118eb46-7bf9-41c7-9bc9-5ede7d9a49eb",
+    "pis_id": 440826,
+    "verzija_guid": "f970f422-1104-40a6-892b-8d42885ef923",
+    "eli": "/eli/rep/sgrs/izbornakomisija/odluka/2026/104/22",
+    "glasnici_u_pis": [
+      "104/2026",
+      "109/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "037157d749a567d79d33c1a8cf3f4f0810eed50aa36e0143d2f42a66404def98",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

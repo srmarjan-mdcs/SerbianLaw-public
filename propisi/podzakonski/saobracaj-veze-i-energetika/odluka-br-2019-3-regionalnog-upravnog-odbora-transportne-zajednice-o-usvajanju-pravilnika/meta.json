@@ -1,0 +1,67 @@
+{
+  "id": "odluka-br-2019-3-regionalnog-upravnog-odbora-transportne-zajednice-o-usvajanju-pravilnika",
+  "naziv": "Odluka br. 2019/3 Regionalnog upravnog odbora Transportne zajednice o usvajanju Pravilnika o zapošljavanju, uslovima rada i ravnomernoj geografskoj zastupljenosti osoblja Stalnog sekretarijata Transportne zajednice, Pravilnika o osoblju Transportne zajednice i konkursa za direktora i zamenika direktora Stalnog sekretarijata Transportne zajednice",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Zakon o potvrđivanju Ugovora o osnivanju Transportne zajednice",
+      "pis_id": 424398,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "5. Istraživanje nesreća u saobraćaju, Transportna zajednica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "57/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-08-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "57/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c256bfc0-b631-4d12-b619-1a281c85dc10",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c256bfc0-b631-4d12-b619-1a281c85dc10?lawActId=428873",
+    "pis_guid": "c256bfc0-b631-4d12-b619-1a281c85dc10",
+    "pis_id": 428873,
+    "verzija_guid": "413A5C7E-80D5-45C1-9A49-234CDEC48730",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2019/57/3",
+    "glasnici_u_pis": [
+      "57/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3cb3c649c311aef321f39fa02728d56bc19ed8e02e3314b6105a8a799bc18241",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

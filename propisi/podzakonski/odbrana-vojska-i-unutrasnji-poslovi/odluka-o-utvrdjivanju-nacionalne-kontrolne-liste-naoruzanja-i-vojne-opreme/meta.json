@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-utvrdjivanju-nacionalne-kontrolne-liste-naoruzanja-i-vojne-opreme",
+  "naziv": "Odluka o utvrđivanju Nacionalne kontrolne liste naoružanja i vojne opreme",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-izvozu-i-uvozu-naoruzanja-i-vojne-opreme",
+      "clanovi": [
+        "4"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "3. Vojna oprema, naoružanje i roba dvostruke namene"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "64/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-07-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "64/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/04e6e309-eb0e-40a8-abcd-0cf58236f255",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/04e6e309-eb0e-40a8-abcd-0cf58236f255?lawActId=440366",
+    "pis_guid": "04e6e309-eb0e-40a8-abcd-0cf58236f255",
+    "pis_id": 440366,
+    "verzija_guid": "b44d03fe-e3e5-49a5-a0a7-bfc97c9a9873",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/64/1",
+    "glasnici_u_pis": [
+      "64/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d3bd138e856ba33bdb819f038f0c0d4fb8be757e0d0fd191dcf7c9786421790d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

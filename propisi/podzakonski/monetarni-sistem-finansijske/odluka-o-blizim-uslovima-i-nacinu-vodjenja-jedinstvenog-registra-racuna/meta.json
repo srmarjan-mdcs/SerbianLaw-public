@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-blizim-uslovima-i-nacinu-vodjenja-jedinstvenog-registra-racuna",
+  "naziv": "Odluka o bližim uslovima i načinu vođenja jedinstvenog registra računa",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-platnim-uslugama",
+      "clanovi": [
+        "73"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Platni sistem i platne usluge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "54/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "54/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/62c9c7b8-c8f0-4365-806e-213ba334a4e7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/62c9c7b8-c8f0-4365-806e-213ba334a4e7?lawActId=440243",
+    "pis_guid": "62c9c7b8-c8f0-4365-806e-213ba334a4e7",
+    "pis_id": 440243,
+    "verzija_guid": "8c158aa6-0831-43bd-9e16-4ba43a00f613",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2026/54/1",
+    "glasnici_u_pis": [
+      "54/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6aff7313afd042d2ce6b398a8d94ea93bf2b35f5f62b413657b69eeb7cf6d610",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

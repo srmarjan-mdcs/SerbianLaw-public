@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-izradi-strateske-procene-uticaja-regionalnog-prostornog-plana-kolubarske-i-macvan",
+  "naziv": "Odluka o izradi Strateške procene uticaja Regionalnog prostornog plana Kolubarske i Mačvanske oblasti na životnu sredinu",
+  "vrsta": "odluka",
+  "donosilac": "Republička agencija za prostorno planiranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-02-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3c7f9513-9359-4a16-ab30-6e9f7948df43",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3c7f9513-9359-4a16-ab30-6e9f7948df43?lawActId=417084",
+    "pis_guid": "3c7f9513-9359-4a16-ab30-6e9f7948df43",
+    "pis_id": 417084,
+    "verzija_guid": "D82B9EAE-E660-4F4D-97E6-29FA602087B2",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2010/8/1",
+    "glasnici_u_pis": [
+      "8/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "26a40687393fb2239533027af78595335fc63a3bac71ba1df880f6e76be328bc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

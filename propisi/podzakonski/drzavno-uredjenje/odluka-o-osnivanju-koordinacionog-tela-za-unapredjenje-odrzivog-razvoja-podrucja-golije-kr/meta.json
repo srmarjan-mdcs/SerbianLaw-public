@@ -1,0 +1,75 @@
+{
+  "id": "odluka-o-osnivanju-koordinacionog-tela-za-unapredjenje-odrzivog-razvoja-podrucja-golije-kr",
+  "naziv": "Odluka o osnivanju Koordinacionog tela za unapređenje održivog razvoja područja Golije kroz infrastrukturna ulaganja i zaštitu životne sredine",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Uredba o načelima za unutrašnje uređenje i sistematizaciju radnih mesta u ministarstvima, posebnim organizacijama i službama Vlade",
+      "pis_id": 431882,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "86/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "86/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/50b98a7f-16f4-4763-8f47-853c8836a1b0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/50b98a7f-16f4-4763-8f47-853c8836a1b0?lawActId=440613",
+    "pis_guid": "50b98a7f-16f4-4763-8f47-853c8836a1b0",
+    "pis_id": 440613,
+    "verzija_guid": "acde5de7-0a37-4a69-b4d4-4fc14f91f000",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/86/3",
+    "glasnici_u_pis": [
+      "86/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9cfedc4d6b504685e8b2a62469bd6d9e790dc682352974e62315a4d9d882ce27",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[86/2026].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 85/2026; registar: 86/2026"
+    }
+  ]
+}

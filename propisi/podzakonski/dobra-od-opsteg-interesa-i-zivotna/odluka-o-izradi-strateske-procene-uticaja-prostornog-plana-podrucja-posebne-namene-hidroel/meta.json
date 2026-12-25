@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-izradi-strateske-procene-uticaja-prostornog-plana-podrucja-posebne-namene-hidroel",
+  "naziv": "Odluka o izradi Strateške procene uticaja Prostornog plana područja posebne namene hidroelektrana Brodarevo 1 i 2 na reci Lim na životnu sredinu",
+  "vrsta": "odluka",
+  "donosilac": "Republička agencija za prostorno planiranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-04-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6b0d5e62-7709-4788-96d6-2e50acf2ca36",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6b0d5e62-7709-4788-96d6-2e50acf2ca36?lawActId=417060",
+    "pis_guid": "6b0d5e62-7709-4788-96d6-2e50acf2ca36",
+    "pis_id": 417060,
+    "verzija_guid": "6BA0B495-E348-4558-98B3-2D8208265E6E",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2011/27/5",
+    "glasnici_u_pis": [
+      "27/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "198a2670677a0ffcae831ae7ca72fc744f1cdd7d925a188f472e76ea56e70f5a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

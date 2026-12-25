@@ -1,0 +1,82 @@
+{
+  "id": "dugorocna-strategija-za-podsticanje-ulaganja-u-obnovu-nacionalnog-fonda-zgrada-republike-s",
+  "naziv": "Dugoročna strategija za podsticanje ulaganja u obnovu nacionalnog fonda zgrada Republike Srbije do 2050. godine",
+  "vrsta": "dugorocna",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38",
+        "49",
+        "50"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "4"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-02-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/24b68646-2272-4ad2-bce8-7038d5df738c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/24b68646-2272-4ad2-bce8-7038d5df738c?lawActId=433654",
+    "pis_guid": "24b68646-2272-4ad2-bce8-7038d5df738c",
+    "pis_id": 433654,
+    "verzija_guid": "1E00CE25-7568-4DBD-A180-3BB436EB1508",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2022/27/1",
+    "glasnici_u_pis": [
+      "27/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c71b0db2e02f44d70b400120f68a4d81cc84b920219db854e114f285e099a323",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "nejasna_numeracija",
+      "opis": "na 1 mesta broj može pripadati i unutrašnjem spisku i tačkama akta"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

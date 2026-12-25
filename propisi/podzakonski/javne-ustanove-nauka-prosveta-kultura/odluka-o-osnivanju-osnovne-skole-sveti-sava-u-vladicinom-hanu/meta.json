@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-osnivanju-osnovne-skole-sveti-sava-u-vladicinom-hanu",
+  "naziv": "Odluka o osnivanju Osnovne škole „Sveti Sava” u Vladičinom Hanu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 9. Zakona o osnovnoj školi (\"Službeni glasnik RS\", broj 50/92)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "7. Osnovno i predškolsko obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/1995",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1995-11-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/1995",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1ef9c92d-5bd0-4c4d-81ff-8f4d9525c5c3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1ef9c92d-5bd0-4c4d-81ff-8f4d9525c5c3?lawActId=422387",
+    "pis_guid": "1ef9c92d-5bd0-4c4d-81ff-8f4d9525c5c3",
+    "pis_id": 422387,
+    "verzija_guid": "AD62515D-64E7-431E-A47B-AD581192AD0F",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1995/49/14",
+    "glasnici_u_pis": [
+      "49/1995"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "58bfd63556ba01f3a333eb1125b48fa52fde1bfe05df36084a9699e70cbc8ef8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

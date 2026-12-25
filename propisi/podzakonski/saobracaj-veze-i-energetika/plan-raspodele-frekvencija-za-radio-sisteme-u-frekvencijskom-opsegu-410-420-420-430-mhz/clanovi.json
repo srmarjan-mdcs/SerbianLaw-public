@@ -1,0 +1,805 @@
+{
+ "akt": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz",
+ "verzija": "8/2009",
+ "uvod": [
+  "Na osnovu člana 6. stav 1. tačka 3) Zakona o telekomunikacijama („Službeni glasnik RS”, br. 44/03 i 36/06), a u vezi sa Planom namene radio-frekvencijskih opsega („Službeni glasnik RS”, br. 112/04 i 86/08),",
+  "Ministarstvo za telekomunikacije i informaciono društvo donosi",
+  "PLAN",
+  "raspodele frekvencija za radio sisteme u frekvencijskom opsegu 410-420/420-430 MHZ",
+  "„Službeni glasnik RS“, broj 8 od 3. februara 2009."
+ ],
+ "sluzbeni_glasnik": [
+  "8/2009"
+ ],
+ "clanovi": [
+  {
+   "broj": "tekst",
+   "naslov": null,
+   "jedinica": "tekst",
+   "stavovi": [
+    {
+     "tekst": "Osnov za donošenje Plana raspodele frekvencija za radio sisteme u frekvencijskom opsegu 410-420/420-430 MHz (u daljem tekstu: Plan raspodele frekvencija) sadržan je u sledećim dokumentima:",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tekst/st-1"
+    }
+   ],
+   "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tekst"
+  },
+  {
+   "broj": "I-1",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": "I. UVOD",
+   "stavovi": [
+    {
+     "tekst": "Zakonu o telekomunikacijama („Službeni glasnik RS”, br. 44/03 i 36/06);",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-1/st-1"
+    }
+   ],
+   "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-1"
+  },
+  {
+   "broj": "I-2",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": "I. UVOD",
+   "stavovi": [
+    {
+     "tekst": "Planu namene radio-frekvencijskih opsega („Službeni glasnik RS”, br. 112/04 i 86/08 - u daljem tekstu: Plan namene);",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-2/st-1"
+    }
+   ],
+   "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-2"
+  },
+  {
+   "broj": "I-3",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": "I. UVOD",
+   "stavovi": [
+    {
+     "tekst": "Pravilniku o utvrđivanju vrsta javnih telekomunikacionih usluga za koje se izdaje licenca („Službeni glasnik RS”, broj 29/06);",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-3/st-1"
+    }
+   ],
+   "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-3"
+  },
+  {
+   "broj": "I-4",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": "I. UVOD",
+   "stavovi": [
+    {
+     "tekst": "Međunarodnom Pravilniku o radio-komunikacijama, Ženeva 2008;",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-4/st-1"
+    }
+   ],
+   "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-4"
+  },
+  {
+   "broj": "I-5",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": "I. UVOD",
+   "stavovi": [
+    {
+     "tekst": "ERC i ESS odlukama i preporukama Konferencije evropskih Administracija za poštu i telekomunikacije (u daljem tekstu: CEPT):",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-5/st-1"
+    },
+    {
+     "tekst": "– ESS Preporuka T/R 25-08. Kriterijumi planiranja i koordinacije frekvencija u kopnenoj mobilnoj službi u opsegu 29.7-921 MHz;",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-5/st-2"
+    },
+    {
+     "tekst": "– ECC/DEC/(04)06. Raspoloživost frekvencijskih opsega za uvođenje širokopojasnog kopnenog mobilnog PMR/PAMR sistema u opsezima 400 MHz i 800/900 MHz.",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-5/st-3"
+    },
+    {
+     "tekst": "Izrazi korišćeni za potrebe Plana raspodele frekvencija imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-5/st-4/t-1",
+       "tekst": "1) profesionalni (privatni) mobilni radio (professional (private) mobile radio – PMR) je deo kopnene mobilne službe zasnovan na korišćenju simpleksnog, poludupleksnog i po mogućstvu dupleksnog načina rada na nivou terminala u cilju obezbeđivanja komunikacija zatvorenoj korisničkoj grupi;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-5/st-4/t-2",
+       "tekst": "2) javni pristupni mobilni radio (public access mobile radio – PAMR) je mobilni radio komunikacioni sistem izgrađen od strane operatora i namenjen za profesionalne poslovne korisnike i određene korisničke grupe, ne ograničavajući prirodu ili vrstu korisničkih grupa i bez potrebe za njihovim povezivanjem;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-5/st-4/t-3",
+       "tekst": "3) kod je sistem pravila koji definiše korespodenciju jedan na jedan između informacije i njenog prikazivanja pomoću karaktera, simbola ili jediničnih elemenata;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-5/st-4/t-4",
+       "tekst": "4) CDMA kod je pseudoslučajni kod koji se koristi u CDMA sistemu za formiranje pristupnih kanala;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-5/st-4/t-5",
+       "tekst": "5) kodni indeks je indeks vremenskog pomeraja CDMA koda;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-5/st-4/t-6",
+       "tekst": "6) raspodela kodova (code division) je tehnika koja koristi ortogonalne signale da obezbedi odvojene prenosne kanale, na primer u multipleksiranju, komutaciji ili postupcima sa višestrukim pristupom; takvi signali postaju prepoznatljivi i kada koriste iste frekvencijske opsege i iste vremenske intervale;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-5/st-4/t-7",
+       "tekst": "7) višestruki pristup sa kodnom raspodelom (Code Division Multiple Access – CDMA) je višestruki pristup na bazi kodne raspodele kanala;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-5/st-4/t-8",
+       "tekst": "8) CDMA radio sistem je radio sistem u kome korisnici zajednički koriste iste frekvencijske nosioce i u kome različiti korisnici/kanali postaju prepoznatljivi po različitim pseudoslučajnim sekvencama (kodovima);"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-5/st-4/t-9",
+       "tekst": "9) CDMA radio kanal je radio frekvencijski kanal u kome je primenjen višestruki pristup sa kodnom raspodelom;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-5/st-4/t-10",
+       "tekst": "10) uzlazna veza (up-link) je pravac od pretplatničke stanice do bazne stanice;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-5/st-4/t-11",
+       "tekst": "11) silazna veza (down-link) je pravac od bazne stanice do pretplatničke stanice;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-5/st-4/t-12",
+       "tekst": "12) krajnja stanica (terminal station) je korisnička ili krajnja korisnička stanica;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-5/st-4/t-13",
+       "tekst": "13) FWA (fixed wireless access) je primena bežičnog pristupa u kojoj su fiksne lokacija krajnjeg korisničkog završetka i tačka pristupne mreže na koju je spojen krajnji korisnik."
+      }
+     ],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-5/st-4"
+    }
+   ],
+   "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-I-5"
+  },
+  {
+   "broj": "II-1",
+   "naslov": "Uslovi za izradu Plana raspodele frekvencija",
+   "jedinica": "tacka",
+   "glava": "II. SADRŽINA PLANA",
+   "stavovi": [
+    {
+     "tekst": "U izradi Plana raspodele frekvencija pošlo se od sledećih uslova i principa:",
+     "tacke": [
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-1/st-1/t-1",
+       "tekst": "1) kompatibilnog korišćenja namenjenog frekvencijskog opsega od strane operatora na nacionalnom i međunarodnom nivou;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-1/st-1/t-2",
+       "tekst": "2) korišćenja osnovnih regulatornih postavki za izradu i realizaciju Plana raspodele frekvencija, koji se primenjuju u okviru zemalja članica CEPT-a;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-1/st-1/t-3",
+       "tekst": "3) primene osnovnih tehničkih parametara za izradu i realizaciju Plana raspodele frekvencija, koji se primenjuju u okviru zemalja članica CEPT-a;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-1/st-1/t-4",
+       "tekst": "4) da Plan raspodele frekvencija za CDMA PAMR i FWA radio sisteme omogući operatorima optimalno tehničko i ekonomsko planiranje, izgradnju i funkcionisanje ovih radio sistema na teritoriji Republike Srbije;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-1/st-1/t-5",
+       "tekst": "5) usaglašenog korišćenja CDMA radio kanala i CDMA kodova od strane operatora na nacionalnom i međunarodnom nivou;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-1/st-1/t-6",
+       "tekst": "6) funcionisanja radio stanica u okviru CDMA PAMR, FWA sa PMR radio sistemima bez pojave međusobnih štetnih smetnji."
+      }
+     ],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-1/st-1"
+    }
+   ],
+   "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-1"
+  },
+  {
+   "broj": "II-2",
+   "naslov": "Regulatorna i tehnička osnova za izradu Plana raspodele frekvencija",
+   "jedinica": "tacka",
+   "glava": "II. SADRŽINA PLANA",
+   "stavovi": [
+    {
+     "tekst": "Pri izradi Plana raspodele frekvencija primenjeni su usaglašeni principi planiranja spektra u okviru zemalja članica CEPT-a imajući u vidu osnovne regulatorne postavke i tehničke parametre, a sve u cilju optimalne raspodele ovih radio kanala i njihovog efikasnijeg korišćenja.",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-1"
+    },
+    {
+     "tekst": "2.1. Plan namene",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-2"
+    },
+    {
+     "tekst": "Planom namene opsezi 410-420/420-430 MHz namenjeni su za fiksnu službu i analogne i digitalne kopnene mobilne sisteme u okviru mobilne službe.",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-3"
+    },
+    {
+     "tekst": "2.2. Osnovne regulatorne postavke",
+     "tacke": [
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-4/t-1",
+       "tekst": "1) CEPT regulativom predviđeno je usaglašeno korišćenje frekvencijskog opsega 410-420/420-430 MHz za uskopojasne i širokopojasne kopnene digitalne radio-sisteme. Utvrđivanjem usaglašenog spektra za ove radio sisteme izlazi se u susret zahtevima tržišta i obezbeđuje efikasna i efektivna upotreba frekvencijskog spektra;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-4/t-2",
+       "tekst": "2) Radio-frekvencijski opseg 410-420/420-430 MHz koristi se za CDMA PAMR i FWA , kao i PMR primene na teritoriji Republike Srbije;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-4/t-3",
+       "tekst": "3) Planiranje frekvencija i koordinacija kodova u pograničnoj oblasti zasnovani su na koordinaciji frekvencija i kodova između Administracija susednih država u saradnji sa operatorima. Koordinacija frekvencija za CDMA PAMR i FWA , kao i PMR radio sistem u pograničnoj oblasti vrši se na osnovu bilateralnih ili multilateralnih sporazuma nadležnih Administracija;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-4/t-4",
+       "tekst": "4) Ukoliko se na istom prostoru koriste isti RF opsezi za različite CDMA PAMR i FWA mreže potrebno je izvršiti koordinaciju CDMA kodova dodeljivanjem grupa kodova (tzv. indeksnih grupa) koje mogu da koriste koordinirane mreže;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-4/t-5",
+       "tekst": "5) U pograničnom području, operatori koriste preferentne kodove koje su koordinirale nadležne Administracije;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-4/t-6",
+       "tekst": "6) Nadležna Administracija treba da podstakne i omogući sklapanje sporazuma između operatora koji koriste iste frekvencije i preferentne kodove u Republici Srbiji i operatora u susednim državma u cilju efikasnijeg korišćenja spektra i pokrivanja u pograničnoj oblasti. Nivo elektromagnetskog polja na granici sa susednom državom treba da bude manji od relevantnog nivoa praga;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-4/t-7",
+       "tekst": "7) Raspoloživi broj radio-frekvencijskih kanala u frekvencijskom opsegu 410-420/420-430 MHz (FDD) daje mogućnost za rad više operatora."
+      }
+     ],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-4"
+    },
+    {
+     "tekst": "2.3. Osnovni tehnički parametri",
+     "tacke": [
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-5/t-1",
+       "tekst": "1) Širina radio-frekvencijskih CDMA PAMR i FWA kanala iznosi 1,25 MHz, a razmak između centralnih frekvencija susednih radio-frekvencijskih kanala takođe iznosi 1,25 MHz. Razmak između dupleksnih frekvencija (predajne i prijemne) iznosi 10 MHz;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-5/t-2",
+       "tekst": "2) CDMA kanali u opsegu 410-420/420-430 MHz numerišu se brojevima od 1001 do 1400 i njima odgovaraju centralne frekvencije CDMA kanala prema tabeli:"
+      }
+     ],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-5"
+    },
+    {
+     "tekst": "Predajnik",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-6"
+    },
+    {
+     "tekst": "Broj CDMA RF kanala",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-7"
+    },
+    {
+     "tekst": "Centralne frekvencije",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-8"
+    },
+    {
+     "tekst": "CDMA RF kanala (MHz)",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-9"
+    },
+    {
+     "tekst": "Mobilna stanica",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-10"
+    },
+    {
+     "tekst": "1001 £ N £ 1400",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-11"
+    },
+    {
+     "tekst": "0,025 (N-1001)+410",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-12"
+    },
+    {
+     "tekst": "Bazna stanica",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-13"
+    },
+    {
+     "tekst": "1001 £ N £ 1400",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-14"
+    },
+    {
+     "tekst": "0,025 (N-1001)+420",
+     "tacke": [
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-15/t-1",
+       "tekst": "3) Namenjeni opseg za CDMA PAMR i FWA (411,875-418,125/421,875-428,125 MHz) podeljen je na 5 dupleksnih susednih radio-frekvencijskih kanala širine 1,25 MHz;"
+      }
+     ],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-15"
+    },
+    {
+     "tekst": "Redni broj",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-16"
+    },
+    {
+     "tekst": "Broj CDMA RF kanala",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-17"
+    },
+    {
+     "tekst": "Centralne frekvencije",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-18"
+    },
+    {
+     "tekst": "za uzlazni/silazni kanal",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-19"
+    },
+    {
+     "tekst": "1.",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-20"
+    },
+    {
+     "tekst": "CDMA RF kanal broj 1101",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-21"
+    },
+    {
+     "tekst": "412,500 MHz/422,500 MHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-22"
+    },
+    {
+     "tekst": "2.",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-23"
+    },
+    {
+     "tekst": "CDMA RF kanal broj 1151",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-24"
+    },
+    {
+     "tekst": "413,750 MHz/423,750 MHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2/st-25"
+    }
+   ],
+   "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-2"
+  },
+  {
+   "broj": "II-3",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": "II. SADRŽINA PLANA",
+   "stavovi": [
+    {
+     "tekst": "CDMA RF kanal broj 1201",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-3/st-1"
+    },
+    {
+     "tekst": "415,000 MHz/425,000 MHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-3/st-2"
+    }
+   ],
+   "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-3"
+  },
+  {
+   "broj": "II-4",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": "II. SADRŽINA PLANA",
+   "stavovi": [
+    {
+     "tekst": "CDMA RF kanal broj 1251",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-4/st-1"
+    },
+    {
+     "tekst": "416,250 MHz/426,250 MHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-4/st-2"
+    }
+   ],
+   "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-4"
+  },
+  {
+   "broj": "II-5",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": "II. SADRŽINA PLANA",
+   "stavovi": [
+    {
+     "tekst": "CDMA RF kanal broj 1301",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-1"
+    },
+    {
+     "tekst": "417,500 MHz/427,500 MHz",
+     "tacke": [
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-2/t-1",
+       "tekst": "4) Za svaki dupleksni par CDMA radio-frekvencijskih kanala širine 1,25 MHz, namenjeno je 6 indeksnih grupa CDMA kodova i to: 2-83, 88-168, 173-253, 258-338, 343-423 i 428-509;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-2/t-2",
+       "tekst": "5) Zaštitni opseg između CDMA PAMR i FWA opsega uzlazne veze i PMR opsega uzlazne veze, kao i između CDMA PAMR i FWA opsega silazne veze i PMR opsega silazne veze iznosi 200 kHz;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-2/t-3",
+       "tekst": "6) Tranzicioni opseg između predajnog opsega bazne stanice CDMA PAMR i FWA i prijemnog opsega bazne stanice PMR, kao i predajnog opsega mobilne stanice CDMA-PAMR i prijemnog opsega mobilne stanice PMR iznosi 1,875 MHz;"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-2/t-4",
+       "tekst": "7) Maksimalna izlazna snaga CDMA PAMR i FWA radio-stanica data je u sledećoj tabeli:"
+      }
+     ],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-2"
+    },
+    {
+     "tekst": "Tip radio stanice",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-3"
+    },
+    {
+     "tekst": "Maksimalna izlazna snaga [dBm]",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-4"
+    },
+    {
+     "tekst": "Mobilna radio",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-5"
+    },
+    {
+     "tekst": "stanica 23",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-6"
+    },
+    {
+     "tekst": "Bazna radio",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-7"
+    },
+    {
+     "tekst": "stanica 44",
+     "tacke": [
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-8/t-1",
+       "tekst": "8) Relevantni nivoi praga navedeni su u tabeli:"
+      }
+     ],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-8"
+    },
+    {
+     "tekst": "Centralna",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-9"
+    },
+    {
+     "tekst": "Nivo praga polja",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-10"
+    },
+    {
+     "tekst": "Nivo praga polja",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-11"
+    },
+    {
+     "tekst": "frekvencija",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-12"
+    },
+    {
+     "tekst": "na granici (rounded)*",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-13"
+    },
+    {
+     "tekst": "ukupnog CDMA",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-14"
+    },
+    {
+     "tekst": "silaznog opsega",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-15"
+    },
+    {
+     "tekst": "unutar opsega od 25 kHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-16"
+    },
+    {
+     "tekst": "signala BS",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-17"
+    },
+    {
+     "tekst": "na granici**",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-18"
+    },
+    {
+     "tekst": "425 MHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-19"
+    },
+    {
+     "tekst": "26,5 dB(mV/m)/ 25 kHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-20"
+    },
+    {
+     "tekst": "43,5 dB(mV/m)/ 1.25 MHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-21"
+    },
+    {
+     "tekst": "* – mereno unutar opsega širine 25 kHZ na visini 3 m iznad tla za 50% vremena.",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-22"
+    },
+    {
+     "tekst": "** – mereno unutar opsega širine 1250 kHZ na visini 3 m iznad tla za 50% vremena (preporučeno).",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-23"
+    },
+    {
+     "tekst": "Relevantni nivo praga polja od 43,5 dBmV/m, u slučaju kada se koordiniraju dve mreže koje koriste iste frekvencije i preferentne kodove, predstavlja nivo polja bazne stanice koji je prevaziđen u toku 50% vremena unutar opsega 1,25 MHz na visini 3 m iznad tla na granici između država. Za nekoordinirane mreže, kada nema tačne informacije o frekvencijskim planovima, relevantni nivo praga od 40 dBmV/m predstavlja nivo polja bazne stanice koji je prevaziđen u toku 50% vremena unutar opsega 1,25 MHz na visini 3 m iznad tla na granici između država;",
+     "tacke": [
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-24/t-1",
+       "tekst": "9) Granični nivoi nedozvoljenog zračenja uređaja za CDMA PAMR i FWA sisteme navedeni su u tabelama:"
+      }
+     ],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-24"
+    },
+    {
+     "tekst": "Bazna stanica",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-25"
+    },
+    {
+     "tekst": "Udaljenost od centralne frekvencije",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-26"
+    },
+    {
+     "tekst": "Granični nivo nedozvoljenog zračenja",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-27"
+    },
+    {
+     "tekst": "750 kHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-28"
+    },
+    {
+     "tekst": "-45dBc/30 kHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-29"
+    },
+    {
+     "tekst": "885 kHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-30"
+    },
+    {
+     "tekst": "-60dBc/30 kHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-31"
+    },
+    {
+     "tekst": "1,125 do 1,98 MHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-32"
+    },
+    {
+     "tekst": "-65dBc/30 kHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-33"
+    },
+    {
+     "tekst": "1,98 do 4,00 MHZ",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-34"
+    },
+    {
+     "tekst": "-75dBc/30 kHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-35"
+    },
+    {
+     "tekst": "4,00 do 6,00 MHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-36"
+    },
+    {
+     "tekst": "-36dBm/100 kHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-37"
+    },
+    {
+     "tekst": ">6,00 MHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-38"
+    },
+    {
+     "tekst": "-45dBm/100 kHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-39"
+    },
+    {
+     "tekst": "Mobilna stanica:",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-40"
+    },
+    {
+     "tekst": "Udaljenost od centralne frekvencije Granični nivo nedozvoljenog zračenja",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-41"
+    },
+    {
+     "tekst": "885 kHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-42"
+    },
+    {
+     "tekst": "47dBc/30 kHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-43"
+    },
+    {
+     "tekst": "1,125 MHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-44"
+    },
+    {
+     "tekst": "54dBc/30 kHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-45"
+    },
+    {
+     "tekst": "1,98 MHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-46"
+    },
+    {
+     "tekst": "67dBc/30 kHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-47"
+    },
+    {
+     "tekst": "4,00 MHZ",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-48"
+    },
+    {
+     "tekst": "82dBc/30 kHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-49"
+    },
+    {
+     "tekst": "4,00 do 10,00 MHz",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-50"
+    },
+    {
+     "tekst": "51dBm/100 kHz",
+     "tacke": [
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-51/t-1",
+       "tekst": "10) U pograničnom području, CDMA kodovi se dele u 6 „indeksnih grupa” tako da svaka grupa sadrži jednu šestinu raspoloživih indeksa CDMA kodova. Kada se vrši bilateralna koordinacija duž granice između dve države, svakoj su dodeljene tri indeksne grupe (polovina ukupnog broja indeksa), a u slučaju trilateralne koordinacije za područja oko tromeđe, svakoj državi su dodeljene dve indeksne grupe (trećina ukupnog broja indeksa). Definisane su četri grupe država na taj način da ni jedna država ne koristi iste indeksne grupe sa bilo kojom susednom državom. Raspodela indeksnih grupa za evropske države data je kako sledi:"
+      }
+     ],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-51"
+    },
+    {
+     "tekst": "Grupa država 1: BEL, CVA, CYP, CZE, DNK, E, FIN, GRC, IRL, ISL, LTU, MCO, SMR, SUI, SVN, UKR, AZE, SRB.",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-52"
+    },
+    {
+     "tekst": "Grupa država 2: AND, BIH, BLR, BUL, D, EST, G, HNG, I, MDA, RUS (Exclave), GEO",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-53"
+    },
+    {
+     "tekst": "Grupa država 3: AUT, F, HOL, HRV, MKD, POL, POR, ROU, RUS, S, MLT",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-54"
+    },
+    {
+     "tekst": "Grupa država 4: ALB, LIE, LUX, LVA, MNE, NOR, SVK, TUR;",
+     "tacke": [
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-55/t-1",
+       "tekst": "11) Na sledećoj slici prikazana je raspodela indeksa za države iz grupe država 1 sa susednim državama. Preporučuje se korišćenje preferentnih indeksa."
+      }
+     ],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-55"
+    },
+    {
+     "tekst": "Dodela grupa indeksa CDMA kodova po državama za pograničnu koordinaciju",
+     "tacke": [
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-56/t-1",
+       "tekst": "1. Republika Srbija"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-56/t-2",
+       "tekst": "2. Republika Mađarska, Republika Bosna i Hercegovina, Republika Bugarska"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-56/t-3",
+       "tekst": "3. Republika Hrvatska, Republika Makedonija, Republika Rumunija"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-56/t-4",
+       "tekst": "4. Republika Crna Gora, Republika Albanija"
+      },
+      {
+       "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-56/t-5",
+       "tekst": "3. Realizacija Plana raspodele frekvencija"
+      }
+     ],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-56"
+    },
+    {
+     "tekst": "Radio-frekvencijski opseg 410-420/420-430 MHz može se koristiti za CDMA PAMR i FWA radio-sisteme i za PMR/PAMR i druge sisteme prema Planu namene.",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-57"
+    },
+    {
+     "tekst": "Radio-frekvencijski opseg 411,875-418,125 MHz/421,875-428,125 MHz može se koristiti za obezbeđivanje širokopojasnog pristupa za mobilne i fiksne korisnike na bazi SDMA.",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-58"
+    },
+    {
+     "tekst": "CDMA PAMR i FWA radio-frekvencijski kanali mogu se dodeljivati po upravnim okruzima na teritoriji Republike Srbije.",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-59"
+    },
+    {
+     "tekst": "III. ZAVRŠNA ODREDBA",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-60"
+    },
+    {
+     "tekst": "Ovaj plan raspodele frekvencija stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5/st-61"
+    }
+   ],
+   "id": "plan-raspodele-frekvencija-za-radio-sisteme-u-frekvencijskom-opsegu-410-420-420-430-mhz/tac-II-5"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "II-5",
+   "tekst": [
+    "Broj 345-01-572/2008-01",
+    "U Beogradu, 2. decembra 2008. godine",
+    "Ministarka,",
+    "Jasna Matić, s.r."
+   ]
+  }
+ ]
+}

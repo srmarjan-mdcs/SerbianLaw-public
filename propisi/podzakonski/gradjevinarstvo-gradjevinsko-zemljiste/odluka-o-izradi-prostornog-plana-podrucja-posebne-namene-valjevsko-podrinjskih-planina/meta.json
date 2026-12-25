@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-valjevsko-podrinjskih-planina",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene Valjevsko-podrinjskih planina",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-05-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "50/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0f3f0cbe-278c-4918-821d-38f54d4c1dcc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0f3f0cbe-278c-4918-821d-38f54d4c1dcc?lawActId=418200",
+    "pis_guid": "0f3f0cbe-278c-4918-821d-38f54d4c1dcc",
+    "pis_id": 418200,
+    "verzija_guid": "7D7907C4-F9E6-4938-BEDC-FBF883623661",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2012/50/19",
+    "glasnici_u_pis": [
+      "50/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1ac88c874c7a0cabf7ebc01197d8c08103306782c1381be94d31f7e0a6898c36",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

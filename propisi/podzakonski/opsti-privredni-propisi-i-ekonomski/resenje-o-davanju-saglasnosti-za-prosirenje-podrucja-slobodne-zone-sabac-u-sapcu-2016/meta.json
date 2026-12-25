@@ -1,0 +1,79 @@
+{
+  "id": "resenje-o-davanju-saglasnosti-za-prosirenje-podrucja-slobodne-zone-sabac-u-sapcu-2016",
+  "naziv": "Rešenje o davanju saglasnosti za proširenje područja Slobodne zone „Šabac” u Šapcu",
+  "vrsta": "resenje",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-slobodnim-zonama",
+      "clanovi": [
+        "8",
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "6. Slobodne zone"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "100/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "100/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/415ca621-2b3f-41d8-85a0-559720dc973e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/415ca621-2b3f-41d8-85a0-559720dc973e?lawActId=419265",
+    "pis_guid": "415ca621-2b3f-41d8-85a0-559720dc973e",
+    "pis_id": 419265,
+    "verzija_guid": "C19C9B8E-7762-4B19-9A70-AABA843854D9",
+    "eli": "/eli/rep/sgrs/vlada/resenje/2016/100/33",
+    "glasnici_u_pis": [
+      "100/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5734c738923736b6aed65e2ebbae62b4a50e5380a5d23fde413054268e419d2a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 921 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

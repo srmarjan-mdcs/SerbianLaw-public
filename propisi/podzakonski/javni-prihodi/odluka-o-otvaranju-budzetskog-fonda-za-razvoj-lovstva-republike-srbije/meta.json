@@ -1,0 +1,78 @@
+{
+  "id": "odluka-o-otvaranju-budzetskog-fonda-za-razvoj-lovstva-republike-srbije",
+  "naziv": "Odluka o otvaranju Budžetskog fonda za razvoj lovstva Republike Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-budzetskom-sistemu",
+      "clanovi": [
+        "64"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-divljaci-i-lovstvu",
+      "clanovi": [
+        "78"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "100/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "100/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b6aead41-47ff-4e17-b801-09200ba1eadb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b6aead41-47ff-4e17-b801-09200ba1eadb?lawActId=418437",
+    "pis_guid": "b6aead41-47ff-4e17-b801-09200ba1eadb",
+    "pis_id": 418437,
+    "verzija_guid": "FCE7C361-4BA8-4E29-B4C8-170B36354237",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2010/100/2",
+    "glasnici_u_pis": [
+      "100/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a726b6ff15e3df90fb08eca13b36b31e200330f670cfa2de8fb923e634feb62a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

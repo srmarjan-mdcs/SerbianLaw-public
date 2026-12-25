@@ -1,0 +1,71 @@
+{
+  "id": "rezolucija-narodne-skupstine-republike-srbije-o-kosovu-i-metohiji",
+  "naziv": "Rezolucija Narodne skupštine Republike Srbije o Kosovu i Metohiji",
+  "vrsta": "rezolucija",
+  "donosilac": "Narodna skupština Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "73"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "6. Narodna skupština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "34/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "34/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bea64a5a-e3b0-4b82-b6b1-f0b09b87d745",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bea64a5a-e3b0-4b82-b6b1-f0b09b87d745?lawActId=422153",
+    "pis_guid": "bea64a5a-e3b0-4b82-b6b1-f0b09b87d745",
+    "pis_id": 422153,
+    "verzija_guid": "B7990E59-0E70-41EE-B424-CA3E7E2D4829",
+    "eli": "/eli/rep/sgrs/skupstina/rezolucija/2004/34/1",
+    "glasnici_u_pis": [
+      "34/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e9cfafc32d77ccc1f6773a6ad9ef70cf8b8bbb3bdc1a4f91d9fa3ce99d81f330",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[34/2004].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 34/2004"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

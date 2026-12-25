@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-utvrdjivanju-novog-kupatila-u-josanickoj-banji-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju novog kupatila u Jošaničkoj Banji za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 1997. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0440e934-549b-435d-89d3-9484847f1f5a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0440e934-549b-435d-89d3-9484847f1f5a?lawActId=421134",
+    "pis_guid": "0440e934-549b-435d-89d3-9484847f1f5a",
+    "pis_id": 421134,
+    "verzija_guid": "BE02F9DF-96D4-48B8-B095-4CCB8C18900B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1997/27/25",
+    "glasnici_u_pis": [
+      "27/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cb8a079bfbb82e5e6090799708c4b3d3e99eb02eec284c517014aa273bd05df6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[27/1997].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

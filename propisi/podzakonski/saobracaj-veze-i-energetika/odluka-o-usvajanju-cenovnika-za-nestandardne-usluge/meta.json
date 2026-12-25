@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-usvajanju-cenovnika-za-nestandardne-usluge",
+  "naziv": "Odluka o usvajanju cenovnika za nestandardne usluge",
+  "vrsta": "odluka",
+  "donosilac": "Direktor Društva „Resava-gas” d.o.o. Svilajnac, 9. decembra 2019. godine",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "261"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-02-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b512d664-fa57-4b90-a673-a54990c2aa6c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b512d664-fa57-4b90-a673-a54990c2aa6c?lawActId=429910",
+    "pis_guid": "b512d664-fa57-4b90-a673-a54990c2aa6c",
+    "pis_id": 429910,
+    "verzija_guid": "1E3917FD-6DCD-450A-9C31-B1C8216D1113",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2020/13/1",
+    "glasnici_u_pis": [
+      "13/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "58800fa0776f403dd93111f821aac36abbe58ed09321649ff885d161a6d5769b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

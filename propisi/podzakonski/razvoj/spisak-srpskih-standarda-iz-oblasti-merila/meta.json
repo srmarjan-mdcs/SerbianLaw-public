@@ -1,0 +1,85 @@
+{
+  "id": "spisak-srpskih-standarda-iz-oblasti-merila",
+  "naziv": "Spisak srpskih standarda iz oblasti merila",
+  "vrsta": "spisak",
+  "donosilac": "Ministar privrede",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-metrologiji",
+      "clanovi": [
+        "20"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "pravilnik-o-merilima",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "3. Metrologija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "57/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-05-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "57/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bd1963ce-62f2-4156-a71c-7a5baf45a73f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bd1963ce-62f2-4156-a71c-7a5baf45a73f?lawActId=433982",
+    "pis_guid": "bd1963ce-62f2-4156-a71c-7a5baf45a73f",
+    "pis_id": 433982,
+    "verzija_guid": "388FDDEC-89E1-45CC-A30A-BA519138385D",
+    "eli": "/eli/rep/sgrs/ministarstva/spisak/2022/57/1",
+    "glasnici_u_pis": [
+      "57/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dfde7e168d4eb5250236a831400d442d3e868f06f6873d199377b4c930116fe3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

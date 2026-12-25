@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-promeni-granice-ko-kovacica-i-debeljaca",
+  "naziv": "Odluka o promeni granice KO Kovačica i Debeljača",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-06-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/74c748b4-0bdd-481f-b939-78d436b7df42",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/74c748b4-0bdd-481f-b939-78d436b7df42?lawActId=416923",
+    "pis_guid": "74c748b4-0bdd-481f-b939-78d436b7df42",
+    "pis_id": 416923,
+    "verzija_guid": "B84957C9-5E67-414B-BCEE-BDB62A007551",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2003/62/1",
+    "glasnici_u_pis": [
+      "62/2003"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eda23d01114e54ed058f379ea9ad5631b5d415746698703a477daddefcf79e6c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "odluka-kojom-se-predlazu-clanovi-centralne-izborne-komisije-za-izbor-delegata-skupstine-sk",
+  "naziv": "Odluka kojom se predlažu članovi Centralne izborne komisije, za izbor delegata Skupštine SKS 2021–2025",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-komorama-zdravstvenih-radnika",
+      "clanovi": [
+        "19"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Statut Stomatološke komore Srbije",
+      "pis_id": 431105,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "8. Komore zdravstvenih radnika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "20/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-03-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "20/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d1390ab7-9ba8-4781-a592-d73cb58eb38b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d1390ab7-9ba8-4781-a592-d73cb58eb38b?lawActId=431840",
+    "pis_guid": "d1390ab7-9ba8-4781-a592-d73cb58eb38b",
+    "pis_id": 431840,
+    "verzija_guid": "50CB2A2F-FC9B-4835-8FF7-92CBDE226AEE",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2021/20/2",
+    "glasnici_u_pis": [
+      "20/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cc1cd549b3e3d951e49b95061920e659b1752d7df4eb84e503ef68533cd1bc2c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

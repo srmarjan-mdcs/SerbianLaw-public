@@ -1,0 +1,67 @@
+{
+  "id": "poslovnik-komisije-za-reviziju-verifikaciju-i-kontrolu-tacnosti-i-azuriranja-birackog-spis",
+  "naziv": "Poslovnik Komisije za reviziju, verifikaciju i kontrolu tačnosti i ažuriranja biračkog spiska",
+  "vrsta": "poslovnik",
+  "donosilac": "Komisija za reviziju, verifikaciju i kontrolu tačnosti i ažuriranja biračkog spiska",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zjbs",
+      "clanovi": [
+        "22j",
+        "22m"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "13. Izbori, referendum i narodna inicijativa"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-02-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a63a1872-565a-4bdf-9b90-d3f9ea26dd42",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a63a1872-565a-4bdf-9b90-d3f9ea26dd42?lawActId=439754",
+    "pis_guid": "a63a1872-565a-4bdf-9b90-d3f9ea26dd42",
+    "pis_id": 439754,
+    "verzija_guid": "185c5fde-f21a-4928-b67e-8d8ae9db15bc",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/poslovnik/2026/14/1",
+    "glasnici_u_pis": [
+      "14/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e8b48d7670eb07594ca2404c61bda065a60ce683c9972a9eca6c0eb4d53b2e52",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

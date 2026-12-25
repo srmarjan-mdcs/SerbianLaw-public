@@ -1,0 +1,65 @@
+{
+  "id": "naredba-o-odredjivanju-vazdusnih-puteva-i-ruta",
+  "naziv": "Naredba o određivanju vazdušnih puteva i ruta",
+  "vrsta": "naredba",
+  "donosilac": "Generalni direktor Direktorata civilnog vazduhoplovstva države Srbije i države Crne Gore",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "176"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-01-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7494ce45-a34c-4470-b413-3c591dd6a74d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7494ce45-a34c-4470-b413-3c591dd6a74d?lawActId=413716",
+    "pis_guid": "7494ce45-a34c-4470-b413-3c591dd6a74d",
+    "pis_id": 413716,
+    "verzija_guid": "11EDDA61-6DDD-45B0-8B37-EF72F93E736B",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/naredba/2006/9/1",
+    "glasnici_u_pis": [
+      "9/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d15157b1d233ecc5eb57e9f16618cba8a37411b9c2ea8e91d49291594339df10",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "odluka-o-otkupu-dugorocnih-drzavnih-hartija-od-vrednosti-na-medjunarodnom-finansijskom-trz",
+  "naziv": "Odluka o otkupu dugoročnih državnih hartija od vrednosti na međunarodnom finansijskom tržištu pre roka dospeća",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "5. Emisija državnih zapisa i hartija od vrednosti",
+    "Odluke o emisiji državnih zapisa i hartija od vrednosti objavljene u \"Službenom glasniku Republike Srbije\" u 2026. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "39/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "39/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3785c4fb-611c-4866-8bca-d01ad1e44c58",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3785c4fb-611c-4866-8bca-d01ad1e44c58?lawActId=440050",
+    "pis_guid": "3785c4fb-611c-4866-8bca-d01ad1e44c58",
+    "pis_id": 440050,
+    "verzija_guid": "1c8cb5e7-c402-4b6b-a530-28cc3afab0c1",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/39/4",
+    "glasnici_u_pis": [
+      "39/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b387f6df1b3bd86013413591337d74b133a4ee77be9f08bda5eb3d7a49e2f33f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-opstim-uslovima-za-emisiju-i-prodaju-dugorocnih-drzavnih-hartija-od-vrednosti-na"
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-pruzanje-podrske-u-postupku-proglasenja-turistickih-pr",
+  "naziv": "Odluka o obrazovanju Radne grupe za pružanje podrške u postupku proglašenja turističkih prostora Vranjska Banja, Jošanička Banja, Vrdnik, Petrovaradin i Vinča",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-turizmu",
+      "clanovi": [
+        "14"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "86/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-12-06"
+    },
+    {
+      "broj": "8/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-01-31"
+    },
+    {
+      "broj": "8/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-01-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/60c58d77-0bad-4ae1-8e09-a3509e41b5b3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/60c58d77-0bad-4ae1-8e09-a3509e41b5b3?lawActId=429806",
+    "pis_guid": "60c58d77-0bad-4ae1-8e09-a3509e41b5b3",
+    "pis_id": 429806,
+    "verzija_guid": "7266AE0E-8429-4E0E-A27E-31E749730D1A",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/86/4",
+    "glasnici_u_pis": [
+      "86/2019",
+      "8/2020",
+      "8/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cec1403df5d09364a16ba4f6ac7530be508dae3b458cc1c5e1984c0c4d147d38",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 86/2019, 8/2020; registar: 86/2019, 8/2020, 8/2020"
+    }
+  ]
+}

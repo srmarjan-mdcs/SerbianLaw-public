@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-infrastrukturnog-koridora-nis-granica-bugarske",
+  "naziv": "Odluka o izradi Prostornog plana područja infrastrukturnog koridora Niš – granica Bugarske",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 27. stav 1. i člana 35. stav 2. Zakona o planiranju i uređenju prostora i naselja („Službeni glasnik RS”, br. 44/95, 23/96, 16/97 i 46/98)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "22/2000",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2000-06-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "22/2000",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/513ecf46-4a29-4d7f-9a62-084393b8bd4f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/513ecf46-4a29-4d7f-9a62-084393b8bd4f?lawActId=418183",
+    "pis_guid": "513ecf46-4a29-4d7f-9a62-084393b8bd4f",
+    "pis_id": 418183,
+    "verzija_guid": "BEF69B6F-174D-4F55-B4C6-F8E51F4BEAC6",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2000/22/2",
+    "glasnici_u_pis": [
+      "22/2000"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0ac9c2c51891608f8a6b2fa2e70726db0e27382b8044806d0e00293b0262d177",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

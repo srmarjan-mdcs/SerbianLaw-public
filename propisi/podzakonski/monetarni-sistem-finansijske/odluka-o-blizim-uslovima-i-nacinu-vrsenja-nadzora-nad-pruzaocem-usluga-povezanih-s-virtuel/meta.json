@@ -1,0 +1,72 @@
+{
+  "id": "odluka-o-blizim-uslovima-i-nacinu-vrsenja-nadzora-nad-pruzaocem-usluga-povezanih-s-virtuel",
+  "naziv": "Odluka o bližim uslovima i načinu vršenja nadzora nad pružaocem usluga povezanih s virtuelnim valutama i izdavaocem i imaocem virtuelnih valuta",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-digitalnoj-imovini",
+      "clanovi": [
+        "10",
+        "124",
+        "125"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-05-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8ea96486-3326-45cc-8b11-222428b0cfd9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8ea96486-3326-45cc-8b11-222428b0cfd9?lawActId=432201",
+    "pis_guid": "8ea96486-3326-45cc-8b11-222428b0cfd9",
+    "pis_id": 432201,
+    "verzija_guid": "1F25C8FD-82D9-4CD1-8055-6FEA83682A10",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2021/49/7",
+    "glasnici_u_pis": [
+      "49/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e649e18d0c11f7ef4380490e843e810618474d7a955bebb3df8b9cc421780f26",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

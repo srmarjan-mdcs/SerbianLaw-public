@@ -1,0 +1,82 @@
+{
+  "id": "metodologija-za-pruzanje-usluga-putem-veb-portala-za-isporuke-podataka-i-izvestaja",
+  "naziv": "Metodologija za pružanje usluga putem veb Portala za isporuke podataka i izveštaja",
+  "vrsta": "metodologija",
+  "donosilac": "Upravni odbor Agencije za privredne registre",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-agenciji-za-privredne-registre",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "statut-agencije-za-privredne-registre",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Odluka o naknadama za poslove registracije i druge usluge koje pruža Agencija za privredne registre",
+      "pis_id": 439025,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "11. Registracija privrednih subjekata"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "80/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-09-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1124898a-e9fa-414c-86c4-96a243f9311c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1124898a-e9fa-414c-86c4-96a243f9311c?lawActId=439026",
+    "pis_guid": "1124898a-e9fa-414c-86c4-96a243f9311c",
+    "pis_id": 439026,
+    "verzija_guid": "7addb00e-f4d2-409b-95a7-9709fba7a823",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/metodologija/2025/80/1",
+    "glasnici_u_pis": [
+      "80/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f70c4abb488fbf5c2934d326a9f69cdb19af1b5d118eea9fbb3d1bd38b24750f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

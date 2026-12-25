@@ -1,0 +1,78 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-predela-izuzetnih-odlika-avala-ko",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene Predela izuzetnih odlika Avala–Kosmaj",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "103/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-11-21"
+    },
+    {
+      "broj": "65/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-08-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9fe1e979-0e9d-4816-8823-0786ac1c32aa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9fe1e979-0e9d-4816-8823-0786ac1c32aa?lawActId=437455",
+    "pis_guid": "9fe1e979-0e9d-4816-8823-0786ac1c32aa",
+    "pis_id": 437455,
+    "verzija_guid": "47aeee6e-d3a6-4432-b93e-2e147152164b",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/103/2",
+    "glasnici_u_pis": [
+      "103/2023",
+      "65/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5a70883d5ef5ee6622b806ab0c1277e3a91c800f0c130d1fdc8c250c140b04ac",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

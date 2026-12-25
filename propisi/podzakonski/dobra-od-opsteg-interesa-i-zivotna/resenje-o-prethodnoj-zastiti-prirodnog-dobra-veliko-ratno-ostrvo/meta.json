@@ -1,0 +1,67 @@
+{
+  "id": "resenje-o-prethodnoj-zastiti-prirodnog-dobra-veliko-ratno-ostrvo",
+  "naziv": "Rešenje o prethodnoj zaštiti prirodnog dobra „Veliko ratno ostrvo”",
+  "vrsta": "resenje",
+  "donosilac": "Zavod za zaštitu prirode Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-zivotne-sredine",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/826bf8ca-ec56-43f3-861c-27f3a9247277",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/826bf8ca-ec56-43f3-861c-27f3a9247277?lawActId=425234",
+    "pis_guid": "826bf8ca-ec56-43f3-861c-27f3a9247277",
+    "pis_id": 425234,
+    "verzija_guid": "498A7F32-6CA1-4CBF-A6AC-405D67F8900C",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/resenje/1997/14/1",
+    "glasnici_u_pis": [
+      "14/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "61cb6aa56a281c3cdd814e6f37bf0fdabc8d77991cc75fd317abc148a8f4173a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[14/1997].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

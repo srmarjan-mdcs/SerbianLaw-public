@@ -1,0 +1,61 @@
+{
+  "id": "izmene-i-dopune-37-38-i-39-carinske-konvencije-o-medjunarodnom-prevozu-robe-na-osnovu-ispr",
+  "naziv": "Izmene i dopune 37, 38 i 39 Carinske konvencije o međunarodnom prevozu robe na osnovu isprave MDP (Karneta TIR) (Konvencija TIR, 1975)",
+  "vrsta": "izmene",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-08-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/455facb3-c989-4773-8f00-8fad5950e72d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/455facb3-c989-4773-8f00-8fad5950e72d?lawActId=435849",
+    "pis_guid": "455facb3-c989-4773-8f00-8fad5950e72d",
+    "pis_id": 435849,
+    "verzija_guid": "2E04B8FD-92CC-4F8F-AB94-698E8DEDE599",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2023/4/1",
+    "glasnici_u_pis": [
+      "4/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "04ce030e453b564f1ee3789e9f17e29309a1c774a73bd566953f981168cfb132",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

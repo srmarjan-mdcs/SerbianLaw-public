@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-osnivanju-gimnazije-u-novom-sadu",
+  "naziv": "Odluka o osnivanju Gimnazije u Novom Sadu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-srednjoj-skoli",
+      "clanovi": [
+        "11"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "6. Srednje obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "20/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-05-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "20/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4b940e48-afb4-4f20-b5ef-29209a4524ce",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4b940e48-afb4-4f20-b5ef-29209a4524ce?lawActId=424245",
+    "pis_guid": "4b940e48-afb4-4f20-b5ef-29209a4524ce",
+    "pis_id": 424245,
+    "verzija_guid": "332492B8-5221-45B3-80BC-67C5551A92C5",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1998/20/3",
+    "glasnici_u_pis": [
+      "20/1998"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fdd72d4d70e658b902f2fce557d40d0c62cac5fbd0345a4e1926011405c49866",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

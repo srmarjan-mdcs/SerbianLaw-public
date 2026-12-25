@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-obavljanju-placanja-u-devizama-u-vezi-s-transakcijama-s-digitalnom-imovinom",
+  "naziv": "Odluka o obavljanju plaćanja u devizama u vezi s transakcijama s digitalnom imovinom",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-digitalnoj-imovini",
+      "clanovi": [
+        "12"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "14"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-05-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/30f22137-2d96-4194-93a9-abe5400e417c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/30f22137-2d96-4194-93a9-abe5400e417c?lawActId=432195",
+    "pis_guid": "30f22137-2d96-4194-93a9-abe5400e417c",
+    "pis_id": 432195,
+    "verzija_guid": "6FB7A51D-ACB8-4B28-82FB-8AE97B0E16DA",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2021/49/4",
+    "glasnici_u_pis": [
+      "49/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9a0faecd71c991c01d1b7ded8b59ce6e64eb32e617a3bd374429e43433f45c52",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "memorandum-o-saradnji-izmedju-diplomatske-akademije-ministartva-spoljnih-poslova-republike-2022",
+  "naziv": "Memorandum o saradnji između Diplomatske akademije Ministartva spoljnih poslova Republike Srbije i Višeg instituta za međunarodne odnose „Raul Roa Garsija” Ministarstva spoljnih poslova Republike Kube",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "2. Spoljna politika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-11-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0c6a57b3-080f-4afa-9820-1e8df17c6c9c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0c6a57b3-080f-4afa-9820-1e8df17c6c9c?lawActId=434620",
+    "pis_guid": "0c6a57b3-080f-4afa-9820-1e8df17c6c9c",
+    "pis_id": 434620,
+    "verzija_guid": "8269B2F3-1744-4319-85DF-3D8573D28DDD",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2022/4/5",
+    "glasnici_u_pis": [
+      "4/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "16c986cb95bc560f9697a039e0e5ee4dafefe8b9f59e85308f46135ffc63daf1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

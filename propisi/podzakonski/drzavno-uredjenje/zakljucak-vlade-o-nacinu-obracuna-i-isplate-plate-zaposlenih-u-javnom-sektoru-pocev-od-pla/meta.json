@@ -1,0 +1,71 @@
+{
+  "id": "zakljucak-vlade-o-nacinu-obracuna-i-isplate-plate-zaposlenih-u-javnom-sektoru-pocev-od-pla",
+  "naziv": "Zaključak Vlade (o načinu obračuna i isplate plate zaposlenih u javnom sektoru, počev od plate za januar 2025. godine, do otklanjanja neusaglašenosti zakona)",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-01-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/da65101b-986e-4c10-8083-1e50907b900a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/da65101b-986e-4c10-8083-1e50907b900a?lawActId=438112",
+    "pis_guid": "da65101b-986e-4c10-8083-1e50907b900a",
+    "pis_id": 438112,
+    "verzija_guid": "94442d73-c8b0-487e-8d5d-c3edb3810fad",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2025/2/1",
+    "glasnici_u_pis": [
+      "2/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6508c988b953b0e3f7601ce47025168a4e0f3e7fb64b41bad60d9bf1269952c0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

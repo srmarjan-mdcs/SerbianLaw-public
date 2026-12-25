@@ -1,0 +1,73 @@
+{
+  "id": "strategija-zaposljavanja-u-republici-srbiji-za-period-od-2021-do-2026-godine",
+  "naziv": "Strategija zapošljavanja u Republici Srbiji za period od 2021. do 2026. godine",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "3. Zapošljavanje i upućivanje zaposlenih na privremeni rad u inostranstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-03-01"
+    },
+    {
+      "broj": "36/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-04-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1b5799bc-c16a-4624-8e1e-80be9c86dddc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1b5799bc-c16a-4624-8e1e-80be9c86dddc?lawActId=431803",
+    "pis_guid": "1b5799bc-c16a-4624-8e1e-80be9c86dddc",
+    "pis_id": 431803,
+    "verzija_guid": "8D4A53D4-BDC4-4B0E-AED5-2710AB2D33AC",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2021/18/1",
+    "glasnici_u_pis": [
+      "18/2021",
+      "36/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "adadf4b971914d639faade69f78aa6d962af9420b5e787dc94a2c5d9d854be37",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

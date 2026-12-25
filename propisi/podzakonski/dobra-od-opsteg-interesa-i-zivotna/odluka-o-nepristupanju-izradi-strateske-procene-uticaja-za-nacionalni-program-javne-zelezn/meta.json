@@ -1,0 +1,63 @@
+{
+  "id": "odluka-o-nepristupanju-izradi-strateske-procene-uticaja-za-nacionalni-program-javne-zelezn",
+  "naziv": "Odluka o nepristupanju izradi Strateške procene uticaja za Nacionalni program javne železničke infrastrukture za period od 2017. do 2021. godine na životnu sredinu",
+  "vrsta": "odluka",
+  "donosilac": "Ministarstvo građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-02-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/640dc089-568a-4cce-9ed8-baf6e48bc4a7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/640dc089-568a-4cce-9ed8-baf6e48bc4a7?lawActId=421647",
+    "pis_guid": "640dc089-568a-4cce-9ed8-baf6e48bc4a7",
+    "pis_id": 421647,
+    "verzija_guid": "80022562-8B41-4137-A154-41BBE2402681",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2017/10/1",
+    "glasnici_u_pis": [
+      "10/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "421f6f52ff92fe65d737eb510b346f0f3a26b2e70abeb5c0476d1342bc24f8a5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

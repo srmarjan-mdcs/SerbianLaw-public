@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-utvrdjivanju-parnog-kupatila-brace-krsmanovic-u-beogradu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju parnog kupatila braće Krsmanović u Beogradu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2001. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "32/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "62/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-06-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cebbd8b7-ec0e-4d32-ba5c-56ca7c5deb54",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cebbd8b7-ec0e-4d32-ba5c-56ca7c5deb54?lawActId=432379",
+    "pis_guid": "cebbd8b7-ec0e-4d32-ba5c-56ca7c5deb54",
+    "pis_id": 432379,
+    "verzija_guid": "AA3B648A-1E8E-46B0-941B-BC078A794288",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2001/32/25",
+    "glasnici_u_pis": [
+      "32/2001",
+      "62/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "efd4ca59fe2738eb1004fe067c6f72a2cb3dc6b3a8eb0a387ce3aa542cca6ae9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[32/2001].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "izvestaj-o-ukupnim-rezultatima-republickog-referenduma-radi-potvrdjivanja-akta-o-promeni-u",
+  "naziv": "Izveštaj o ukupnim rezultatima republičkog referenduma radi potvrđivanja Akta o promeni Ustava Republike Srbije",
+  "vrsta": "izvestaj",
+  "donosilac": "Republička izborna komisija",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-referendumu-i-narodnoj-inicijativi",
+      "clanovi": [
+        "19",
+        "21",
+        "79"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zinp",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o izboru narodnih poslanika",
+      "pis_id": 430385,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "13. Izbori, referendum i narodna inicijativa"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-02-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c922f1c2-9d74-4c1b-ba8b-03afb0d22fb0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c922f1c2-9d74-4c1b-ba8b-03afb0d22fb0?lawActId=433522",
+    "pis_guid": "c922f1c2-9d74-4c1b-ba8b-03afb0d22fb0",
+    "pis_id": 433522,
+    "verzija_guid": "C091DB31-8C45-4BDF-A975-C7AF61F6527B",
+    "eli": "/eli/rep/sgrs/izbornakomisija/izvestaj/2022/13/1",
+    "glasnici_u_pis": [
+      "13/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e671fcb6ec4241dc3122d75741dfb591d596c0b37dc24167da81b15566399203",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

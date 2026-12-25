@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-utvrdjivanju-zgrade-u-ulici-antona-cehova-broj-4-u-novom-sadu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju zgrade  u Ulici Antona Čehova broj 4.  u Novom Sadu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2007. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-03-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cc1c4b97-42c0-4be6-a508-4195ba87ef05",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cc1c4b97-42c0-4be6-a508-4195ba87ef05?lawActId=420736",
+    "pis_guid": "cc1c4b97-42c0-4be6-a508-4195ba87ef05",
+    "pis_id": 420736,
+    "verzija_guid": "A97E5A1A-0BBF-4580-A18D-EA3BF9CCC804",
+    "eli": null,
+    "glasnici_u_pis": [
+      "30/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3d5246c12276b40603f2b355c7c3adbaa7f7040849f78502a3e36551be11c120",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

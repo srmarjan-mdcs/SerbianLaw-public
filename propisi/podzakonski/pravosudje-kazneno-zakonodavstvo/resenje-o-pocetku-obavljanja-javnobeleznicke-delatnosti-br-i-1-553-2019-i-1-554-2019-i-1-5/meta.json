@@ -1,0 +1,70 @@
+{
+  "id": "resenje-o-pocetku-obavljanja-javnobeleznicke-delatnosti-br-i-1-553-2019-i-1-554-2019-i-1-5",
+  "naziv": "Rešenje o početku obavljanja javnobeležničke delatnosti (br. I-1-553/2019, I-1-554/2019, I-1-561/2019, I-1-567/2019, I-1-568/2019, I-1-569/2019, I-1-570/2019, I-1-571/2019)",
+  "vrsta": "resenje",
+  "donosilac": "Predsednik Javnobeležničke komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnom-beleznistvu",
+      "clanovi": [
+        "22"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "4. Advokatura, javno beležništvo i besplatna pravna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/17e9f4ba-4ab7-4211-8969-9139fa9c538d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/17e9f4ba-4ab7-4211-8969-9139fa9c538d?lawActId=427753",
+    "pis_guid": "17e9f4ba-4ab7-4211-8969-9139fa9c538d",
+    "pis_id": 427753,
+    "verzija_guid": "F6F208A2-A3FF-40BF-84A9-F8A24D70E4BC",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/resenje/2019/6/4",
+    "glasnici_u_pis": [
+      "6/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5ba7317277c37662003f796eafd7aab1768042c294ac6b5516c4d98674e97152",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (7); njihov tekst je u prilogu, bez podele na odredbe"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

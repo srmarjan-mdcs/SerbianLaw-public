@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-davanju-koncesije-za-izgradnju-koriscenje-i-odrzavanje-dela-autoputa-e-75-od-nisa",
+  "naziv": "Odluka o davanju koncesije za izgradnju, korišćenje i održavanje dela autoputa E-75 od Niša do granice sa Republikom Makedonijom",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "11",
+        "30"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "14. Javno-privatno partnerstvo i koncesije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/1999",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1999-01-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/1999",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d110ec45-fc0e-45f6-a282-7881a0c2cbbd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d110ec45-fc0e-45f6-a282-7881a0c2cbbd?lawActId=420208",
+    "pis_guid": "d110ec45-fc0e-45f6-a282-7881a0c2cbbd",
+    "pis_id": 420208,
+    "verzija_guid": "A9382B6A-5F95-4F9D-BCD0-81D395E2AEBF",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1999/3/1",
+    "glasnici_u_pis": [
+      "3/1999"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6c60f1381e56c509b47e7eeca0833b6d73bf549c32109510da0a8cea6d5927f9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

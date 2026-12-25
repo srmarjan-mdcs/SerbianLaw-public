@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-cenama-nefrekventnih-pomocnih-usluga-za-2026-godinu",
+  "naziv": "Odluka o cenama nefrekventnih pomoćnih usluga za 2026. godinu",
+  "vrsta": "odluka",
+  "donosilac": "Savet Agencije za energetiku Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "52",
+        "88"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "odluka-o-donosenju-metodologije-za-odredjivanje-cena-nefrekventnih-pomocnih-usluga",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-02-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0699faf4-e307-4fe0-a2af-7471a7c68924",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0699faf4-e307-4fe0-a2af-7471a7c68924?lawActId=439723",
+    "pis_guid": "0699faf4-e307-4fe0-a2af-7471a7c68924",
+    "pis_id": 439723,
+    "verzija_guid": "176ca8d0-de32-42d4-8819-5bdfc359c162",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2026/12/1",
+    "glasnici_u_pis": [
+      "12/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b05541d8edacae9c5b4daa531dec63723ff7ffe4c25443611ec2de0eba06192f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sporazuma-izmedju-republike-srbije-i-japana-o-podst",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sporazuma između Republike Srbije i Japana o podsticanju i zaštiti ulaganja",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IX PRAVO PRIVREDNIH DRUŠTAVA I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Strana ulaganja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/eef8cf43-1ea4-4ed7-bc87-6eb55b5ea4f1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/eef8cf43-1ea4-4ed7-bc87-6eb55b5ea4f1?lawActId=440364",
+    "pis_guid": "eef8cf43-1ea4-4ed7-bc87-6eb55b5ea4f1",
+    "pis_id": 440364,
+    "verzija_guid": "6f5db5f5-a2a6-419b-9506-eda2d3f01708",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2026/6/3",
+    "glasnici_u_pis": [
+      "6/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2da8ff6f0dec058080b605b55a67c21464c174ba45f2718eb4eb9440094d4f78",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[6/2026].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 6/2021; registar: 6/2026"
+    },
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 500 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sporazuma-izmedju-vlade-republike-srbije-i-vlade-sa-2020",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sporazuma između Vlade Republike Srbije i Vlade Savezne Republike Brazil o bavljenju plaćenim poslovima izdržavanih lica diplomatskog, konzularnog, vojnog, administrativnog i tehničkog osoblja diplomatskih i konzularnih predstavništava",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VII RAD I ZAPOŠLjAVANjE",
+    "1. Rad, zapošljavanje i zaštita na radu"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-09-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1e8ccefd-bcad-42d1-af4b-b3bc2f6f3cdd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1e8ccefd-bcad-42d1-af4b-b3bc2f6f3cdd?lawActId=430951",
+    "pis_guid": "1e8ccefd-bcad-42d1-af4b-b3bc2f6f3cdd",
+    "pis_id": 430951,
+    "verzija_guid": "A57A1AA9-4074-4324-A9E0-62C988B2D70A",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2020/5/10",
+    "glasnici_u_pis": [
+      "5/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1db7b7c0a94a7d7ccedabd0d879098f2c5d128db7295d4ea753c5dc239cae5fe",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 748 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

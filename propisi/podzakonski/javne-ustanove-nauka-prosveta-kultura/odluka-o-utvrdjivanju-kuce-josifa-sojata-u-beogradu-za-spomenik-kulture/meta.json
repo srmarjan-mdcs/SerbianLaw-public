@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-utvrdjivanju-kuce-josifa-sojata-u-beogradu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju kuće Josifa Šojata u Beogradu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2019. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-09-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7e7be25b-6743-45f3-8bc7-294d0d6d393a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7e7be25b-6743-45f3-8bc7-294d0d6d393a?lawActId=429037",
+    "pis_guid": "7e7be25b-6743-45f3-8bc7-294d0d6d393a",
+    "pis_id": 429037,
+    "verzija_guid": "31BB33F8-9B76-4CE9-BD6F-DA30A51BC5CE",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/65/4",
+    "glasnici_u_pis": [
+      "65/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f78c2b4d427f6c04cc3b9a6e46d97d17192ffc2c05de262aa701710d148eb7ba",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

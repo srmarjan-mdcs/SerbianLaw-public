@@ -1,0 +1,77 @@
+{
+  "id": "odluka-o-osnivanju-agencije-za-upravljanje-lukama",
+  "naziv": "Odluka o osnivanju Agencije za upravljanje lukama",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama",
+      "clanovi": [
+        "206"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-agencijama",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "70/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-09-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "70/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4fd17111-1a62-4e9c-8198-fe3346c38ccd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4fd17111-1a62-4e9c-8198-fe3346c38ccd?lawActId=416332",
+    "pis_guid": "4fd17111-1a62-4e9c-8198-fe3346c38ccd",
+    "pis_id": 416332,
+    "verzija_guid": "4F4F6B6C-6B37-41E0-8E02-E5E9599D424B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2011/70/5",
+    "glasnici_u_pis": [
+      "70/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4adddea715f58fc8cbd29550156b9ca3d2fc7791aab2bb7efbe283a17dac5437",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

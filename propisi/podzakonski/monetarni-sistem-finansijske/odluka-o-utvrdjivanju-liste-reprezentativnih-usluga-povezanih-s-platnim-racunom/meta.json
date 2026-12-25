@@ -1,0 +1,76 @@
+{
+  "id": "odluka-o-utvrdjivanju-liste-reprezentativnih-usluga-povezanih-s-platnim-racunom",
+  "naziv": "Odluka o utvrđivanju liste reprezentativnih usluga povezanih s platnim računom",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-platnim-uslugama",
+      "clanovi": [
+        "73v"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Platni sistem i platne usluge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "99/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/50573b75-d52c-42b9-97c3-ba9faa2239cf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/50573b75-d52c-42b9-97c3-ba9faa2239cf?lawActId=427405",
+    "pis_guid": "50573b75-d52c-42b9-97c3-ba9faa2239cf",
+    "pis_id": 427405,
+    "verzija_guid": "7D22695C-24FA-4BC9-970C-54FFBA232CC2",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2018/99/1",
+    "glasnici_u_pis": [
+      "99/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4402eb47b5d341f5c97b77c944bf13250f0ce462a45c5471f5b019155342947b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (2); njihov tekst je u prilogu, bez podele na odredbe"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-bio4-kampus",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene „BIO4 Kampus”",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "89/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "89/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/eeb3c740-8b2d-4b1f-b70a-c913f4f1dd75",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/eeb3c740-8b2d-4b1f-b70a-c913f4f1dd75?lawActId=436198",
+    "pis_guid": "eeb3c740-8b2d-4b1f-b70a-c913f4f1dd75",
+    "pis_id": 436198,
+    "verzija_guid": "01A33714-2668-409E-86CD-DE1DAB5BBDF2",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/89/2",
+    "glasnici_u_pis": [
+      "89/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6f6045685cafc5cc21bbdba4622b5a443a90fbc18166081e3468081bd142b50a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

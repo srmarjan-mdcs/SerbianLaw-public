@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-promeni-granica-katastarskih-opstina-radinac-ralja-i-vranovo",
+  "naziv": "Odluka o promeni granica katastarskih opština Radinac, Ralja i Vranovo",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "45/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-08-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "45/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b6aa0400-c03a-4cd5-ab53-f237772be823",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b6aa0400-c03a-4cd5-ab53-f237772be823?lawActId=416929",
+    "pis_guid": "b6aa0400-c03a-4cd5-ab53-f237772be823",
+    "pis_id": 416929,
+    "verzija_guid": "54D71241-7F39-4B23-A827-34838CD3A407",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2002/45/1",
+    "glasnici_u_pis": [
+      "45/2002"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bcf31ae6773edd1f011c537d13a94a07422bd3c7c6dab91dba5a5405ce04e3c5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "odluku-o-osnivanju-klinicko-bolnickog-centra-kosovska-mitrovica",
+  "naziv": "Odluku o osnivanju Kliničko-bolničkog centra Kosovska Mitrovica",
+  "vrsta": "odluku",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "99",
+        "268"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "3. Osnivački akti zdravstvenih ustanova"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-02-12"
+    },
+    {
+      "broj": "66/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-06-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "66/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f0fdf0e3-abf6-4882-9e76-b559fadf3d47",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f0fdf0e3-abf6-4882-9e76-b559fadf3d47?lawActId=434049",
+    "pis_guid": "f0fdf0e3-abf6-4882-9e76-b559fadf3d47",
+    "pis_id": 434049,
+    "verzija_guid": "9B3CED1E-73A8-49BE-83A9-D03795F3F73D",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/11/6",
+    "glasnici_u_pis": [
+      "11/2021",
+      "66/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b17cf9006cd7ead7ed29ccc468f70183c0bc9da1a2e6bca8eb0b01b454f2b381",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

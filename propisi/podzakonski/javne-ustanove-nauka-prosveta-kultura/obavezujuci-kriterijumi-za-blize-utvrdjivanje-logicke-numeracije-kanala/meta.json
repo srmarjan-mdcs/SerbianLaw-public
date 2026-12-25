@@ -1,0 +1,78 @@
+{
+  "id": "obavezujuci-kriterijumi-za-blize-utvrdjivanje-logicke-numeracije-kanala",
+  "naziv": "Obavezujući kriterijumi za bliže utvrđivanje logičke numeracije kanala",
+  "vrsta": "obavezujuci",
+  "donosilac": "Savet Regulatornog tela za elektronske medije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-elektronskim-medijima",
+      "clanovi": [
+        "22"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o elektronskim medijima",
+      "pis_id": 433286,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "9. Informisanje i oglašavanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "23/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-03-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "23/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7c7eb045-4b8c-4eb1-9faf-3ce9439bfc58",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7c7eb045-4b8c-4eb1-9faf-3ce9439bfc58?lawActId=428121",
+    "pis_guid": "7c7eb045-4b8c-4eb1-9faf-3ce9439bfc58",
+    "pis_id": 428121,
+    "verzija_guid": "9B23A3C0-BF49-4161-A947-D3DC07E3EE6A",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/kriterijum/2019/23/1",
+    "glasnici_u_pis": [
+      "23/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dc32a507e995b56affb12edd8e15c6aa055cab832c2c9c6fa9a7c887fad2df02",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 104 brojeva članova: 1, 2, 3, 5, 6, 7, 8, 9, 10, 11 …"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

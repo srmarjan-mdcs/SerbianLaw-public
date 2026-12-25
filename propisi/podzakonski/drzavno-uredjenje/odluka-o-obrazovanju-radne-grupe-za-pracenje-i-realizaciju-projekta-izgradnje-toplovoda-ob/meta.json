@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-pracenje-i-realizaciju-projekta-izgradnje-toplovoda-ob",
+  "naziv": "Odluka o obrazovanju Radne grupe za praćenje i realizaciju projekta izgradnje toplovoda Obrenovac – Novi Beograd",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-11-22"
+    },
+    {
+      "broj": "93/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-11-30"
+    },
+    {
+      "broj": "48/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-07-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ba6a2e46-ea20-47fa-9db8-b25d69e5b364",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ba6a2e46-ea20-47fa-9db8-b25d69e5b364?lawActId=428698",
+    "pis_guid": "ba6a2e46-ea20-47fa-9db8-b25d69e5b364",
+    "pis_id": 428698,
+    "verzija_guid": "5C6E97A7-08FB-413A-9AE4-49FBD034AE05",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2017/104/4",
+    "glasnici_u_pis": [
+      "104/2017",
+      "93/2018",
+      "48/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4b5a6ff52d514a68a4d6a779e108df4d541cd69420ba68240ffde2f17a2ed9ec",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

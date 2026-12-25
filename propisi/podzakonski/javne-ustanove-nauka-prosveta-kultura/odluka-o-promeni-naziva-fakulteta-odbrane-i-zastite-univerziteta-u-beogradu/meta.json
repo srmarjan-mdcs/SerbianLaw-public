@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-promeni-naziva-fakulteta-odbrane-i-zastite-univerziteta-u-beogradu",
+  "naziv": "Odluka o promeni naziva Fakulteta odbrane i zaštite Univerziteta u Beogradu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 17. Zakona o univerzitetu („Službeni glasnik RS”, broj 20/98)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2000",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2000-04-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2000",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/42952b32-c4d3-4294-9b53-794f0cf754fb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/42952b32-c4d3-4294-9b53-794f0cf754fb?lawActId=417796",
+    "pis_guid": "42952b32-c4d3-4294-9b53-794f0cf754fb",
+    "pis_id": 417796,
+    "verzija_guid": "BF92AB63-F24C-4AA1-B172-F9C7C057C4AF",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2000/10/8",
+    "glasnici_u_pis": [
+      "10/2000"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "185e2910276245abfc5255d7bae792d8900e99abf4f0516956e31919812bf7ba",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 860 znakova"
+    }
+  ]
+}

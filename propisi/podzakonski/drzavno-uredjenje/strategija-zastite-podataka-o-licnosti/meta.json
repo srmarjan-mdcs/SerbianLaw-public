@@ -1,0 +1,65 @@
+{
+  "id": "strategija-zastite-podataka-o-licnosti",
+  "naziv": "Strategija zaštite podataka o ličnosti",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "58/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-08-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "58/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7e69d2e4-6a12-423f-bcf3-0fa4dd35375f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7e69d2e4-6a12-423f-bcf3-0fa4dd35375f?lawActId=423665",
+    "pis_guid": "7e69d2e4-6a12-423f-bcf3-0fa4dd35375f",
+    "pis_id": 423665,
+    "verzija_guid": "EA33CF15-C64D-4F57-A386-AAFC1DCF3D88",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2010/58/1",
+    "glasnici_u_pis": [
+      "58/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1ce4e9e1f350e3f3524a4f00bdde7b45746cef037ed8f3bd6ee607245c19393d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

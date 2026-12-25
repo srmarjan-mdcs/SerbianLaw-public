@@ -1,0 +1,65 @@
+{
+  "id": "uputstvo-o-proceduri-javnog-nadmetanja-za-izdavanje-licence",
+  "naziv": "Uputstvo o proceduri javnog nadmetanja za izdavanje licence",
+  "vrsta": "uputstvo",
+  "donosilac": "Upravni odbor Republičke agencije za telekomunikacije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 10. Pravilnika o postupku izdavanja dozvola za javne telekomunikacione mreže i javne telekomunikacone usluge i vođenju registra („Službeni glasnik RS”, broj 29/06) i člana 18. tačka (11) Statuta Republičke agencije za telekomunikacije („Službeni glasnik RS”, broj 78/05)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-02-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1e51f043-5880-46bc-8cf8-5a25ed7e11ac",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1e51f043-5880-46bc-8cf8-5a25ed7e11ac?lawActId=419485",
+    "pis_guid": "1e51f043-5880-46bc-8cf8-5a25ed7e11ac",
+    "pis_id": 419485,
+    "verzija_guid": "DAB2CF59-0A91-4ACA-A21F-0A2561FEB1EF",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/uputstvo/2009/12/1",
+    "glasnici_u_pis": [
+      "12/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d00496900623b6041f37f5462a9c5bc836df26c45033241451c73840a9f129a7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

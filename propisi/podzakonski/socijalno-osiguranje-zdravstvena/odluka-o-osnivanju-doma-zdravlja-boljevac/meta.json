@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-osnivanju-doma-zdravlja-boljevac",
+  "naziv": "Odluka o osnivanju Doma zdravlja Boljevac",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "3. Osnivački akti zdravstvenih ustanova"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-03-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7dafcc85-f1a3-4f5c-b7f9-214fc97a6943",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7dafcc85-f1a3-4f5c-b7f9-214fc97a6943?lawActId=425481",
+    "pis_guid": "7dafcc85-f1a3-4f5c-b7f9-214fc97a6943",
+    "pis_id": 425481,
+    "verzija_guid": "381A63E5-4733-4238-A5FD-45CEE7430317",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1998/7/1",
+    "glasnici_u_pis": [
+      "7/1998"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e12e14ee1c074bb871a2a83fc158dfe6b581c4108ee18a5b9b52fd1d22458e30",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-planu-mreze-zdravstvenih-ustanova"
+    ]
+  }
+}

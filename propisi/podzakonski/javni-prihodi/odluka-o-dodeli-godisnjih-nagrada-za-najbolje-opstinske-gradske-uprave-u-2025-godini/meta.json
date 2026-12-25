@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-dodeli-godisnjih-nagrada-za-najbolje-opstinske-gradske-uprave-u-2025-godini",
+  "naziv": "Odluka o dodeli godišnjih nagrada za najbolje opštinske/gradske uprave u 2025. godini",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "pravilnik-o-nacinu-i-kriterijumima-raspodele-sredstava-za-finansiranje-programa-podrske-ra",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "7. Igre na sreću"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "34/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "34/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/60512c82-c53a-4b3a-abd2-a1256ca9ed70",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/60512c82-c53a-4b3a-abd2-a1256ca9ed70?lawActId=439972",
+    "pis_guid": "60512c82-c53a-4b3a-abd2-a1256ca9ed70",
+    "pis_id": 439972,
+    "verzija_guid": "b5fbc5a6-8958-43f1-80ea-4d71b1a9b734",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2026/34/1",
+    "glasnici_u_pis": [
+      "34/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f956ba112901e80558f364585861c86be730d547590f3b9fd120466b12d12600",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

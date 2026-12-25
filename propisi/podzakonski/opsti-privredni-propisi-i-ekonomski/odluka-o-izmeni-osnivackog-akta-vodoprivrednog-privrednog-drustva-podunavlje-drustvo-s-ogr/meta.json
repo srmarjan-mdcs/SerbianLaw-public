@@ -1,0 +1,79 @@
+{
+  "id": "odluka-o-izmeni-osnivackog-akta-vodoprivrednog-privrednog-drustva-podunavlje-drustvo-s-ogr",
+  "naziv": "Odluka o izmeni osnivačkog akta Vodoprivrednog privrednog društva „Podunavlje”, društvo s ograničenom odgovornošću, Kovin",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "11",
+        "12",
+        "141"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-preduzecima",
+      "clanovi": [
+        "6"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "77/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-10-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "77/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/41f483b7-189c-448d-a957-b71c1d178552",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/41f483b7-189c-448d-a957-b71c1d178552?lawActId=426800",
+    "pis_guid": "41f483b7-189c-448d-a957-b71c1d178552",
+    "pis_id": 426800,
+    "verzija_guid": "A869F910-EF9D-4593-926C-F4DD11F65D74",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2018/77/9",
+    "glasnici_u_pis": [
+      "77/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ca9bffa2f39301c47a958beacc04c30a2b4140268be9107691db875ee7ef49d4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

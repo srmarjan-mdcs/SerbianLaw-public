@@ -1,0 +1,77 @@
+{
+  "id": "odluka-o-sticanju-statusa-instituta-od-nacionalnog-znacaja-arheoloski-institut-u-beogradu",
+  "naziv": "Odluka o sticanju statusa instituta od nacionalnog značaja (Arheološki institut u Beogradu)",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-nauci-i-istrazivanjima",
+      "clanovi": [
+        "51"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "4. Naučnoistraživačka delatnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-03-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e7915f48-3f1e-4cc4-8f58-694ff23cf37a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e7915f48-3f1e-4cc4-8f58-694ff23cf37a?lawActId=437032",
+    "pis_guid": "e7915f48-3f1e-4cc4-8f58-694ff23cf37a",
+    "pis_id": 437032,
+    "verzija_guid": "484f62f3-f02b-4d12-957e-b681618f257e",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2024/24/2",
+    "glasnici_u_pis": [
+      "24/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7d7f78afaa73197f7cc952ab863c8f42a4c544e1686dddf12b6e52968db3cfc3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 739 znakova"
+    }
+  ]
+}

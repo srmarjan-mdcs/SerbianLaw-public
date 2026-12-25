@@ -1,0 +1,70 @@
+{
+  "id": "program-za-borbu-protiv-terorizma-i-svih-oblika-radikalizacije-i-nasilnog-ekstremizma-za-p",
+  "naziv": "Program za borbu protiv terorizma i svih oblika radikalizacije i nasilnog ekstremizma za period od 2026. do 2030. godine bez obzira na političko, versko ili etnonacionalističko tzv. opravdanje, što obuhvata i predviđanje konkretnih koraka za sprečavanje regrutovanja i učešća srpskih državljana kao stranih boraca, kao i krivično gonjenje stranih boraca povratnika koji se vraćaju u Republiku Srbiju",
+  "vrsta": "program",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "58/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "58/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a83e85e8-6d68-4fe2-863f-ad39ab48db37",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a83e85e8-6d68-4fe2-863f-ad39ab48db37?lawActId=440301",
+    "pis_guid": "a83e85e8-6d68-4fe2-863f-ad39ab48db37",
+    "pis_id": 440301,
+    "verzija_guid": "3d9d104e-da07-4064-9d1c-cbdc7b5b051f",
+    "eli": "/eli/rep/sgrs/vlada/drugiakt/2026/58/1",
+    "glasnici_u_pis": [
+      "58/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3a30ab9f35d2fb9033e12e4b92dbe3c7e62673bdc57e2b4fa4da15da06bdb50b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "nejasna_numeracija",
+      "opis": "na 1 mesta broj može pripadati i unutrašnjem spisku i tačkama akta"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

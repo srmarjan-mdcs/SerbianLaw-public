@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-predela-izuzetnih-odlika-planina",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene Predela izuzetnih odlika „Planina Rudnik”",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-10-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f5d796de-9062-4c5e-96b6-728f726589a5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f5d796de-9062-4c5e-96b6-728f726589a5?lawActId=440739",
+    "pis_guid": "f5d796de-9062-4c5e-96b6-728f726589a5",
+    "pis_id": 440739,
+    "verzija_guid": "4a6186ee-7515-4a80-840f-1f19bc57a9af",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/101/3",
+    "glasnici_u_pis": [
+      "101/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "272cc22f9bcf7a80b29bccae9c1b3910c681ab64e7e60c64081b03f1457c4628",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

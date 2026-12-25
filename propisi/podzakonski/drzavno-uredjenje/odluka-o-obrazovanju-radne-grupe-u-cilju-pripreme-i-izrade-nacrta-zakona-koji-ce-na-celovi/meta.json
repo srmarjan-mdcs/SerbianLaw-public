@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-u-cilju-pripreme-i-izrade-nacrta-zakona-koji-ce-na-celovi",
+  "naziv": "Odluka o obrazovanju Radne grupe u cilju pripreme i izrade Nacrta zakona koji će na celovit način regulisati pitanje finansijske pomoći i podrške srpskom stanovništvu na teritoriji AP Kosovo i Metohija",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "86/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-11-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "86/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9595195c-041a-44e7-8a5b-f992a0e729df",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9595195c-041a-44e7-8a5b-f992a0e729df?lawActId=427012",
+    "pis_guid": "9595195c-041a-44e7-8a5b-f992a0e729df",
+    "pis_id": 427012,
+    "verzija_guid": "C86089BD-44C8-4E7D-B974-E5BBFA9F41DC",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2018/86/10",
+    "glasnici_u_pis": [
+      "86/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3af04bff7e8d0022adae7022c5d1af70ba0eb4dcd635b44598bb9ad6d728c071",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

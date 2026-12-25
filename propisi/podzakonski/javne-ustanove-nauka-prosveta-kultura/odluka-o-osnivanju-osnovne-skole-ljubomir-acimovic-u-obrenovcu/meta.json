@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-osnivanju-osnovne-skole-ljubomir-acimovic-u-obrenovcu",
+  "naziv": "Odluka o osnivanju Osnovne škole „Ljubomir Aćimović” u Obrenovcu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 9. Zakona o osnovnoj školi (\"Službeni glasnik RS\", br. 50/92, 53/93, 67/93,48/94 i 66/94)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "7. Osnovno i predškolsko obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "40/1999",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1999-09-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "40/1999",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/46c00ca0-b8d7-4690-9660-1090965d76c8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/46c00ca0-b8d7-4690-9660-1090965d76c8?lawActId=422368",
+    "pis_guid": "46c00ca0-b8d7-4690-9660-1090965d76c8",
+    "pis_id": 422368,
+    "verzija_guid": "2B84C738-388D-4FA8-ADD9-820978D3BA68",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1999/40/10",
+    "glasnici_u_pis": [
+      "40/1999"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f3030678f76fb5d8380fa77ac055542c2473c44c79510ba061b9fd61e6dd5354",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "odluka-prosirene-komisije-evrokontrola-broj-154-od-29-novembra-2018-godine",
+  "naziv": "Odluka Proširene komisije Evrokontrola broj 154 od 29. novembra 2018. godine",
+  "vrsta": "odluka",
+  "donosilac": "Direktor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "pravilnik-o-merilima-za-obracun-i-odredjivanje-visine-naknada-za-pruzanje-usluga-u-vazdusn",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "239"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "103/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "103/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/41ea79f0-0aae-428a-b6cd-d55d4a61a8b6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/41ea79f0-0aae-428a-b6cd-d55d4a61a8b6?lawActId=427490",
+    "pis_guid": "41ea79f0-0aae-428a-b6cd-d55d4a61a8b6",
+    "pis_id": 427490,
+    "verzija_guid": "B512EA2E-6844-44C2-A9D3-036A66E5DFB1",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2018/103/1",
+    "glasnici_u_pis": [
+      "103/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8cff47b8e14f313477ca4da53d7831ff21ec96c3a66968314e5512f26c1d223f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

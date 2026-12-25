@@ -1,0 +1,90 @@
+{
+  "id": "zakljucak-vlade-o-preporuci-poslodavcima-u-pogledu-obezbedjivanja-prava-na-naknadu-zarade",
+  "naziv": "Zaključak (Vlade o preporuci poslodavcima u pogledu obezbeđivanja prava na naknadu zarade u visini od 100% osnova za naknadu zarade zaposlenima koji privremeno odsustvuju sa rada zbog potvrđene zarazne bolesti COVID-19 ili zbog mere izolacije ili samoizolacije naložene u vezi sa tom bolešću)",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-radu",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Odluka o proglašenju vanrednog stanja",
+      "pis_id": 430092,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "2. Zdravstvena zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-04-03"
+    },
+    {
+      "broj": "46/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-05-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "46/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8565d26b-ec6d-42a4-a04d-cccf87924e3b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8565d26b-ec6d-42a4-a04d-cccf87924e3b?lawActId=432146",
+    "pis_guid": "8565d26b-ec6d-42a4-a04d-cccf87924e3b",
+    "pis_id": 432146,
+    "verzija_guid": "5B09F2D7-8BC8-4992-9D78-013BD9277C13",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2020/50/2",
+    "glasnici_u_pis": [
+      "50/2020",
+      "46/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b1f8815b3d2744e64b79e24315f3f2b78995fff41aa1242897330f0b70e2c824",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-odredjivanju-vojnih-i-drugih-objekata-i-rejona-koji-su-zabranjeni-za-osmatranje-s",
+  "naziv": "Odluka o određivanju vojnih i drugih objekata i rejona koji su zabranjeni za osmatranje, snimanje i pristup i o merama za njihovu zaštitu",
+  "vrsta": "odluka",
+  "donosilac": "Savezna vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-odbrani",
+      "clanovi": [
+        "71"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/1996",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1996-03-08"
+    },
+    {
+      "broj": "42/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-10-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "42/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e1ea5e54-4414-408f-9fe6-19b4e8c6d2ad",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e1ea5e54-4414-408f-9fe6-19b4e8c6d2ad?lawActId=401853",
+    "pis_guid": "e1ea5e54-4414-408f-9fe6-19b4e8c6d2ad",
+    "pis_id": 401853,
+    "verzija_guid": "17F14BCF-2407-4ADA-9D88-AA3365240E9D",
+    "eli": "/eli/rep/slsrj/vlada/odluka/1996/11/2",
+    "glasnici_u_pis": [
+      "11/1996",
+      "42/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1fa21592b266b277d12b84e62f7be446fe3a2b913f3323e104ac7e73bbd4bf7d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "sporazum-izmedju-vlade-republike-srbije-i-vlade-drzave-kuvajta-o-donaciji-drzave-kuvajt-re",
+  "naziv": "Sporazum između Vlade Republike Srbije i Vlade Države Kuvajta o donaciji Države Kuvajt Republici Srbiji za obnovu od razarajućih poplava koje su pogodile Republiku Srbiju maja 2014. godine",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-02-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bae7f665-37e3-43f1-880b-cecca5a894f4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bae7f665-37e3-43f1-880b-cecca5a894f4?lawActId=409721",
+    "pis_guid": "bae7f665-37e3-43f1-880b-cecca5a894f4",
+    "pis_id": 409721,
+    "verzija_guid": "7C1A8850-B485-4AC0-8C8F-4B3D9CC778A7",
+    "eli": "/eli/rep/mu/ministarstva/sporazum/2016/2/1",
+    "glasnici_u_pis": [
+      "2/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4d8d65adbdd4bb06349f382ebe724d166a6fbd20240e911ef04ee240b453d177",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

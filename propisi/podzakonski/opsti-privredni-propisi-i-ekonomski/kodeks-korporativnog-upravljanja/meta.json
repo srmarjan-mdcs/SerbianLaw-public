@@ -1,0 +1,65 @@
+{
+  "id": "kodeks-korporativnog-upravljanja",
+  "naziv": "Kodeks korporativnog upravljanja",
+  "vrsta": "kodeks",
+  "donosilac": "Skupština Privredne komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-komorama",
+      "clanovi": [
+        "11"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "5. Privredne komore"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-10-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "99/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/46b612ee-8cfc-4f06-9103-e2139eb92f4c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/46b612ee-8cfc-4f06-9103-e2139eb92f4c?lawActId=419408",
+    "pis_guid": "46b612ee-8cfc-4f06-9103-e2139eb92f4c",
+    "pis_id": 419408,
+    "verzija_guid": "4782AEF5-8DA8-4708-8281-43277E9A9592",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/ostalo/2012/99/1",
+    "glasnici_u_pis": [
+      "99/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e6903552547e0328d7a750e8e0100cc083da717e33ed2d8dcaf4c1ebbbb3ad55",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

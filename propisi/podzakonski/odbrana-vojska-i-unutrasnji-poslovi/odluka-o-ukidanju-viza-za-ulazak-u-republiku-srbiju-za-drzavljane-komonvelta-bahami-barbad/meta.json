@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-ukidanju-viza-za-ulazak-u-republiku-srbiju-za-drzavljane-komonvelta-bahami-barbad",
+  "naziv": "Odluka o ukidanju viza za ulazak u Republiku Srbiju za državljane Komonvelta Bahami, Barbadosa, Jamajke, Svetog Vinsenta i Grenadini, Republike Paragvaj i Republike Kolumbija",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strancima",
+      "clanovi": [
+        "12"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "9. Boravak stranaca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-02-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d7acf527-a74a-48fd-b3dc-67376595f2f7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d7acf527-a74a-48fd-b3dc-67376595f2f7?lawActId=424818",
+    "pis_guid": "d7acf527-a74a-48fd-b3dc-67376595f2f7",
+    "pis_id": 424818,
+    "verzija_guid": "969DE6B2-DA2C-41B9-A992-1345FFA1E923",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2018/10/2",
+    "glasnici_u_pis": [
+      "10/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5318e61783b7e9d78b0ff08681655f4990ecc5c22181e6a9ec735d20966dcb03",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

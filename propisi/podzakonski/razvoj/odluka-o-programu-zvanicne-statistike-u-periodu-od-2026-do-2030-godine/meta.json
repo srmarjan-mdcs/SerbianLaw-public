@@ -1,0 +1,84 @@
+{
+  "id": "odluka-o-programu-zvanicne-statistike-u-periodu-od-2026-do-2030-godine",
+  "naziv": "Odluka o Programu zvanične statistike u periodu od 2026. do 2030. godine",
+  "vrsta": "odluka",
+  "donosilac": "Narodna skupština Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-skupstini",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zvanicnoj-statistici",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o zvaničnoj statistici",
+      "pis_id": 420075,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "2. Statistika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/845b0893-1f5e-46be-b113-498d081a1d5c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/845b0893-1f5e-46be-b113-498d081a1d5c?lawActId=439352",
+    "pis_guid": "845b0893-1f5e-46be-b113-498d081a1d5c",
+    "pis_id": 439352,
+    "verzija_guid": "a45de94c-62e9-4a8b-9aec-6a042f33f2c2",
+    "eli": "/eli/rep/sgrs/skupstina/odluka/2025/109/1",
+    "glasnici_u_pis": [
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5c0259b84cb03d3e0ca27c6c1cf7af5f06f76fdc4a08670149c6a8331fb8d8f8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

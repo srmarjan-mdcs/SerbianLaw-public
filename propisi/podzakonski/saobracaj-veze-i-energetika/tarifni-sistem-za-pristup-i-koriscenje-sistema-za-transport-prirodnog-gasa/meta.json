@@ -1,0 +1,67 @@
+{
+  "id": "tarifni-sistem-za-pristup-i-koriscenje-sistema-za-transport-prirodnog-gasa",
+  "naziv": "Tarifni sistem za pristup i korišćenje sistema za transport prirodnog gasa",
+  "vrsta": "tarifni",
+  "donosilac": "Savet Agencije za energetiku Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "15",
+        "67",
+        "68"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-01-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1f237e3c-ea34-4012-b7a6-63a696e236d4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1f237e3c-ea34-4012-b7a6-63a696e236d4?lawActId=419834",
+    "pis_guid": "1f237e3c-ea34-4012-b7a6-63a696e236d4",
+    "pis_id": 419834,
+    "verzija_guid": "C4CB9973-E8F6-4D5D-B31C-8D7E87F61053",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/tarifa/2007/1/4",
+    "glasnici_u_pis": [
+      "1/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0fe721b6df67a9d65335f972a9c4c22ba9c31bb7bdaf7d32126e91e187051f08",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

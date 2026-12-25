@@ -1,0 +1,95 @@
+{
+  "id": "strategija-razvoja-vodnog-saobracaja-republike-srbije-od-2015-do-2025-godine",
+  "naziv": "Strategija razvoja vodnog saobraćaja Republike Srbije od 2015. do 2025. godine",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "66/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-05-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "66/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8efe9bfa-04a5-4ca6-a3a9-f82c90d002fd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8efe9bfa-04a5-4ca6-a3a9-f82c90d002fd?lawActId=430372",
+    "pis_guid": "8efe9bfa-04a5-4ca6-a3a9-f82c90d002fd",
+    "pis_id": 430372,
+    "verzija_guid": "7B4768D7-E54A-4905-8B11-D3679A2DF81D",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2015/3/2",
+    "glasnici_u_pis": [
+      "3/2015",
+      "66/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "12f08a9e5ccb3d4e7be1752741803fc8926af63867f9a77f2a41ebf3401d1392",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[3/2015].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "nejasna_numeracija",
+      "opis": "na 3 mesta broj može pripadati i unutrašnjem spisku i tačkama akta"
+    },
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (10); njihov tekst je u prilogu, bez podele na odredbe"
+    },
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 3/2014, 66/2020; registar: 3/2015, 66/2020"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

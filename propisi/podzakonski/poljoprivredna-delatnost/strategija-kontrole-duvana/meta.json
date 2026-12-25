@@ -1,0 +1,69 @@
+{
+  "id": "strategija-kontrole-duvana",
+  "naziv": "Strategija kontrole duvana",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "6. Duvan"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-01-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4656e3cd-c7be-4b16-82b7-db6e6151130d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4656e3cd-c7be-4b16-82b7-db6e6151130d?lawActId=425660",
+    "pis_guid": "4656e3cd-c7be-4b16-82b7-db6e6151130d",
+    "pis_id": 425660,
+    "verzija_guid": "5EDE235B-537E-4ED8-9BFF-91152BB717F1",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2007/8/2",
+    "glasnici_u_pis": [
+      "8/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1375afc4bd1d3c12442552da5569f08d679f292b09ad7fb99286edb42660d12d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "nejasna_numeracija",
+      "opis": "na 4 mesta broj može pripadati i unutrašnjem spisku i tačkama akta"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

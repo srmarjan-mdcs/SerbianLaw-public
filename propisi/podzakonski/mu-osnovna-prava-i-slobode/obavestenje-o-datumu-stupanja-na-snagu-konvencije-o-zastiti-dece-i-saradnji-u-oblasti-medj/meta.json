@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-konvencije-o-zastiti-dece-i-saradnji-u-oblasti-medj",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Konvencije o zaštiti dece i saradnji u oblasti međunarodnog usvojenja",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "1. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina",
+    "1.6 Pravo poštovanja privatnog i porodičnog života i prava deteta"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-05-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e3940618-ab2e-4f1c-bee5-b2227d859c52",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e3940618-ab2e-4f1c-bee5-b2227d859c52?lawActId=408448",
+    "pis_guid": "e3940618-ab2e-4f1c-bee5-b2227d859c52",
+    "pis_id": 408448,
+    "verzija_guid": "0DC8348A-E90F-449C-8B16-9CE2A043A1DB",
+    "eli": null,
+    "glasnici_u_pis": [
+      "4/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a446ee254ab8aa7ebae99f46366d9630137cca64bd8c060446083f79a23101a4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 575 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "zakljucak-o-postupku-oglasavanja-internog-konkursa-za-popunjavanje-izvrsilackih-radnih-mes",
+  "naziv": "Zaključak o postupku oglašavanja internog konkursa za popunjavanje izvršilačkih radnih mesta u državnoj upravi",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [
+        "61"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "75/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-09-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "75/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b2a80a7a-7db5-4c2c-807c-c707f1822123",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b2a80a7a-7db5-4c2c-807c-c707f1822123?lawActId=418690",
+    "pis_guid": "b2a80a7a-7db5-4c2c-807c-c707f1822123",
+    "pis_id": 418690,
+    "verzija_guid": "51850E66-D166-45F6-9FC1-9FCCA72BAA14",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2006/75/2",
+    "glasnici_u_pis": [
+      "75/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "44c5156e1b231885a8e22b370d8bbf99de5cf91c9596ba9e4027cda42fb12077",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

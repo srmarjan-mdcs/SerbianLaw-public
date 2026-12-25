@@ -1,0 +1,66 @@
+{
+  "id": "spisak-srpskih-standarda-iz-oblasti-bezbednosti-plovila-za-rekreaciju-i-plovila-na-vodomla",
+  "naziv": "Spisak srpskih standarda iz oblasti bezbednosti plovila za rekreaciju i plovila na vodomlazni pogon",
+  "vrsta": "spisak",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-tehnickim-zahtevima-za-proizvode-i-ocenjivanju-usaglasenosti",
+      "clanovi": [
+        "7"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "2. Tehnički zahtevi za proizvode i ocenjivanje usaglašenosti"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-11-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "93/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8e9a1611-73e0-4889-a040-48c6b9694601",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8e9a1611-73e0-4889-a040-48c6b9694601?lawActId=418698",
+    "pis_guid": "8e9a1611-73e0-4889-a040-48c6b9694601",
+    "pis_id": 418698,
+    "verzija_guid": "66DD47FF-E584-4070-9224-4092F94FA006",
+    "eli": "/eli/rep/sgrs/ministarstva/spisak/2016/93/1",
+    "glasnici_u_pis": [
+      "93/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a8aba78fa417f5e150f1bcb10fadd24856326138118283460e75b4d4b4458189",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "odluka-o-emisiji-dugorocnih-drzavnih-hartija-od-vrednosti-05-broj-424-12502-2019",
+  "naziv": "Odluka o emisiji dugoročnih državnih hartija od vrednosti (05 broj 424-12502/2019)",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnom-dugu",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "5. Emisija državnih zapisa i hartija od vrednosti",
+    "Odluke o emisiji državnih zapisa i hartija od vrednosti objavljene u \"Službenom glasniku Republike Srbije\" u 2019. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-12-13"
+    },
+    {
+      "broj": "3/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-01-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fa62731b-90e5-4d57-88d3-7f1b7917fb0b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fa62731b-90e5-4d57-88d3-7f1b7917fb0b?lawActId=431532",
+    "pis_guid": "fa62731b-90e5-4d57-88d3-7f1b7917fb0b",
+    "pis_id": 431532,
+    "verzija_guid": "65E4B2A9-01A6-4C12-93EF-ADB0CEC4F902",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/88/4",
+    "glasnici_u_pis": [
+      "88/2019",
+      "3/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c08bbcde4f08c06ba05c8d9a4994d6a2aa67189f5d514e46c1006663d8101606",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

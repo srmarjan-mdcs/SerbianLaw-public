@@ -1,0 +1,65 @@
+{
+  "id": "protokol-o-nastavku-vazenja-bilateralnih-sporazuma-zakljucenih-sa-socijalistickom-federati",
+  "naziv": "Protokol o nastavku važenja bilateralnih sporazuma zaključenih sa Socijalističkom Federativnom Republikom Jugoslavijom između Vlade Republike Srbije i Vlade Republike Gabon",
+  "vrsta": "protokol",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "3. Zaključivanje, važenje i sukcesija međunarodnih ugovora"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-08-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6f218ba7-df88-4edc-93d7-5d0e273b35f0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6f218ba7-df88-4edc-93d7-5d0e273b35f0?lawActId=435850",
+    "pis_guid": "6f218ba7-df88-4edc-93d7-5d0e273b35f0",
+    "pis_id": 435850,
+    "verzija_guid": "2B5DDC41-6421-4B7D-8E59-6AE99735D358",
+    "eli": "/eli/rep/mu/ministarstva/protokol/2023/4/2",
+    "glasnici_u_pis": [
+      "4/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "edb415eb776a5c56514e35e20d63cad648858b8ebf423e599f00a45cd56c06d8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

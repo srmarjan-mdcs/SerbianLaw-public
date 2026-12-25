@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-nacinu-vodjenja-evidencije-o-transportovanim-kolicinama-gasovitih-ili-tecnih-uglj",
+  "naziv": "Odluka o načinu vođenja evidencije o transportovanim količinama gasovitih ili tečnih ugljovodonika gasovodima, naftovodima ili produktovodima za međunarodni ili magistralni transport i rokovima za dostavljanje podataka iz te evidencije",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 26. Zakona o cevovodnom transportu gasovitih i tečnih ugljovodonika (“Službeni list SRJ” br. 29/97), Savezna vlada donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "22/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-05-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "22/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/008fd551-dd90-4694-a956-ecfe13fb23d7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/008fd551-dd90-4694-a956-ecfe13fb23d7?lawActId=425633",
+    "pis_guid": "008fd551-dd90-4694-a956-ecfe13fb23d7",
+    "pis_id": 425633,
+    "verzija_guid": "B2567DD1-AE1D-44E7-8D9F-F5D8D5FB04CF",
+    "eli": "/eli/rep/slsrj/vlada/odluka/1998/22/3",
+    "glasnici_u_pis": [
+      "22/1998"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "76e348fbe72f2fcfd80710eab9b2b6cb80505f7f29dca280b770e849b2e2ce3e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

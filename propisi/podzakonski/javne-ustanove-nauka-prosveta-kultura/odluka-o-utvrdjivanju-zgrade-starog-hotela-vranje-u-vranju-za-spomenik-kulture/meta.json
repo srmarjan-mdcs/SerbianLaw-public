@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-utvrdjivanju-zgrade-starog-hotela-vranje-u-vranju-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju zgrade starog hotela „Vranje” u Vranju za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 1997. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "39/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "39/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9dcab88b-3fbd-4fa1-b90b-7e09b76ece67",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9dcab88b-3fbd-4fa1-b90b-7e09b76ece67?lawActId=421087",
+    "pis_guid": "9dcab88b-3fbd-4fa1-b90b-7e09b76ece67",
+    "pis_id": 421087,
+    "verzija_guid": "4420F08C-40B1-4C6F-AB98-17B59C5266A4",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1997/39/16",
+    "glasnici_u_pis": [
+      "39/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f8ee5d616560ede5b143d49b88609d587f6a212133ca8818e4ee00bf30736c13",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[39/1997].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

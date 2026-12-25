@@ -1,0 +1,73 @@
+{
+  "id": "resenje-o-utvrdjivanju-visine-naknade-pogrebnih-troskova-za-korisnike-penzija-od-decembra",
+  "naziv": "Rešenje o utvrđivanju visine naknade pogrebnih troškova za korisnike penzija  od decembra 2026. godine",
+  "vrsta": "resenje",
+  "donosilac": "Direktor Republičkog fonda za penzijsko i invalidsko osiguranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "statut-republickog-fonda-za-penzijsko-i-invalidsko-osiguranje",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "clanovi": [
+        "124b"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "112/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "112/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cc87b9ec-4535-4aa3-92f2-6a550b607330",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cc87b9ec-4535-4aa3-92f2-6a550b607330?lawActId=440866",
+    "pis_guid": "cc87b9ec-4535-4aa3-92f2-6a550b607330",
+    "pis_id": 440866,
+    "verzija_guid": "eedf6bfa-65be-467f-b517-afc8009e4c68",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/resenje/2026/112/4",
+    "glasnici_u_pis": [
+      "112/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d736a80c779a566e77163da25d0ea0fb456cc36b5e1aadb664dd031e5072cb08",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

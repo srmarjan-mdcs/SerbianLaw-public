@@ -1,0 +1,75 @@
+{
+  "id": "odluka-o-utvrdjivanju-granicnog-pojasa-na-pojedinim-delovima-drzavne-granice-srbije-i-crne",
+  "naziv": "Odluka o utvrđivanju graničnog pojasa na pojedinim delovima državne granice Srbije i Crne Gore",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 2. stav 3. Zakona o prelaženju državne granice i kretanju u graničnom pojasu (“Službeni list SFRJ”, br. 34/79, 56/80 i 53/85 i “Službeni list SRJ”, br. 24/94), na predlog saveznog ministra za odbranu, Savezna vlada donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "7. Državna granica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "35/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-07-21"
+    },
+    {
+      "broj": "11/1999",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1999-03-05"
+    },
+    {
+      "broj": "4/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-01-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/aef173a4-b90e-450d-82e4-1c2779078da3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/aef173a4-b90e-450d-82e4-1c2779078da3?lawActId=425101",
+    "pis_guid": "aef173a4-b90e-450d-82e4-1c2779078da3",
+    "pis_id": 425101,
+    "verzija_guid": "F9FF3CDD-8740-4C7F-8FAD-F02EE1C9D375",
+    "eli": "/eli/rep/slsrj/vlada/odluka/1998/35/1",
+    "glasnici_u_pis": [
+      "35/1998",
+      "11/1999",
+      "4/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9bd29a16df5bc76198b43491baee9c135ca54b19603d1634498fc4fe26d8c927",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-promeni-granice-katastarskih-opstina-soderce-i-bunusevac",
+  "naziv": "Odluka o promeni granice katastarskih opština Soderce i Bunuševac",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "77/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-09-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "77/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1a8fc69a-2010-48fe-820b-7727b69e4b8d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1a8fc69a-2010-48fe-820b-7727b69e4b8d?lawActId=437570",
+    "pis_guid": "1a8fc69a-2010-48fe-820b-7727b69e4b8d",
+    "pis_id": 437570,
+    "verzija_guid": "b8219e32-9e07-4561-9727-879baaabaa77",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2024/77/6",
+    "glasnici_u_pis": [
+      "77/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a25058520b97a000f457c7d48eb40a8254ebaa7329ae3a7ec0678e186b8ef4a5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

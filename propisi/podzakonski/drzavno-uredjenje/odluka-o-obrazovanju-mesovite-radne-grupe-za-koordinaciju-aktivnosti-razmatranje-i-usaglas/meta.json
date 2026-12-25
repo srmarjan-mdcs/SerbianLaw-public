@@ -1,0 +1,69 @@
+{
+  "id": "odluka-o-obrazovanju-mesovite-radne-grupe-za-koordinaciju-aktivnosti-razmatranje-i-usaglas",
+  "naziv": "Odluka o obrazovanju mešovite Radne grupe za koordinaciju aktivnosti, razmatranje i usaglašavanje pitanja plaćanja naknade za zemljište na prostoru Republike Srpske u Podrinju (od Višegrada do Zvornika), koje je potopljeno nakon izgradnje hidroakumulacija HE Bajina Bašta i HE Zvornik",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-01-13"
+    },
+    {
+      "broj": "33/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "33/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/22bd51d6-8168-4b07-b0ea-9ffeb50b7d22",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/22bd51d6-8168-4b07-b0ea-9ffeb50b7d22?lawActId=422316",
+    "pis_guid": "22bd51d6-8168-4b07-b0ea-9ffeb50b7d22",
+    "pis_id": 422316,
+    "verzija_guid": "F6D9D1B6-08D4-4FCE-9DCA-73744D7D898C",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2017/2/3",
+    "glasnici_u_pis": [
+      "2/2017",
+      "33/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3d73ee5b66ccaefac07c417a083ae88dd3ba5a7471b28dab073bc65cf79a1fb5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[33/2017].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

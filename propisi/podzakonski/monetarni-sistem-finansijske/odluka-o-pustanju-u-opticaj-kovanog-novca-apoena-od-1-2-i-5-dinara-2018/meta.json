@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-pustanju-u-opticaj-kovanog-novca-apoena-od-1-2-i-5-dinara-2018",
+  "naziv": "Odluka o puštanju u opticaj kovanog novca apoena od 1, 2 i 5 dinara",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18",
+        "55"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "6. Izdavanje, osnovna obeležja i puštanje u opticaj novčanica, kovanog novca i prigodnog kovanog novca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-04-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/25e25169-29de-4250-b430-274c635ca73e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/25e25169-29de-4250-b430-274c635ca73e?lawActId=425750",
+    "pis_guid": "25e25169-29de-4250-b430-274c635ca73e",
+    "pis_id": 425750,
+    "verzija_guid": "227981B0-193F-4938-95E9-E67607B894F3",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2018/31/1",
+    "glasnici_u_pis": [
+      "31/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "080ddcf4b917c8a543811f3490023da3e0da7a85487e461f0a944a77ed7af4a8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 850 znakova"
+    }
+  ]
+}

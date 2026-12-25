@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-osnivanju-filolosko-umetnickog-fakulteta-u-kragujevcu",
+  "naziv": "Odluka o osnivanju Filološko-umetničkog fakulteta u Kragujevcu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 14. stav 1. Zakona o univerzitetu („Službeni glasnik RS”, broj 20/98)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-04-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d2fd67cc-f61c-40f9-8cf7-a699c0bffc49",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d2fd67cc-f61c-40f9-8cf7-a699c0bffc49?lawActId=417792",
+    "pis_guid": "d2fd67cc-f61c-40f9-8cf7-a699c0bffc49",
+    "pis_id": 417792,
+    "verzija_guid": "E09B76E4-FC96-4854-839C-9E1B46E30E14",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2002/21/1",
+    "glasnici_u_pis": [
+      "21/2002"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c2487d96e7d9d54fef56dedfe9845ba7da523daf1a7a17c0fa66b62983778600",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

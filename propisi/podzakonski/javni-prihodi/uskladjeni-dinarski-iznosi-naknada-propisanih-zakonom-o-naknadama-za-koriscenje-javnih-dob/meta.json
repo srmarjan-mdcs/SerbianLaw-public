@@ -1,0 +1,81 @@
+{
+  "id": "uskladjeni-dinarski-iznosi-naknada-propisanih-zakonom-o-naknadama-za-koriscenje-javnih-dob",
+  "naziv": "Usklađeni dinarski iznosi naknada propisanih Zakonom o naknadama za korišćenje javnih dobara",
+  "vrsta": "uskladjeni",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-naknadama-za-koriscenje-javnih-dobara",
+      "clanovi": [
+        "273",
+        "45"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "3. Takse i druge dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "120/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-11-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "120/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/76a8b87d-1433-450e-8bb4-ec6b9101044a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/76a8b87d-1433-450e-8bb4-ec6b9101044a?lawActId=440901",
+    "pis_guid": "76a8b87d-1433-450e-8bb4-ec6b9101044a",
+    "pis_id": 440901,
+    "verzija_guid": "4e3e7f7f-1705-4c49-a8f6-8886a224c2f9",
+    "eli": "/eli/rep/sgrs/vlada/iznos/2026/120/1",
+    "glasnici_u_pis": [
+      "120/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "803743f05665e1633000ebab6aacf6979db551a4c5aedce1e8a07c1d5cb34975",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva tačaka: IV-2"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

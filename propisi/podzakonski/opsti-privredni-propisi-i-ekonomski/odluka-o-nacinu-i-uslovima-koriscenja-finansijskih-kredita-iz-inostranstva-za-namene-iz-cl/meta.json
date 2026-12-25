@@ -1,0 +1,94 @@
+{
+  "id": "odluka-o-nacinu-i-uslovima-koriscenja-finansijskih-kredita-iz-inostranstva-za-namene-iz-cl",
+  "naziv": "Odluka o načinu i uslovima korišćenja finansijskih kredita iz inostranstva za namene iz člana 21. stav 2. Zakona o deviznom poslovanju",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "14",
+        "34"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-deviznom-poslovanju",
+      "clanovi": [
+        "21"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "8. Devizno poslovanje i strana ulaganja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-01-18"
+    },
+    {
+      "broj": "74/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "32/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-04-30"
+    },
+    {
+      "broj": "3/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-01-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fbe2048e-668d-4a22-867f-0e15131900e7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fbe2048e-668d-4a22-867f-0e15131900e7?lawActId=431539",
+    "pis_guid": "fbe2048e-668d-4a22-867f-0e15131900e7",
+    "pis_id": 431539,
+    "verzija_guid": "16B3860B-C365-46E9-AB02-810F7207B6F1",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2013/6/2",
+    "glasnici_u_pis": [
+      "6/2013",
+      "74/2013",
+      "32/2018",
+      "3/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2b9b888ed87e541d957b5d73fd63e89d1c2e2648bbe24434358da18a36bfe88e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[74/2013].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

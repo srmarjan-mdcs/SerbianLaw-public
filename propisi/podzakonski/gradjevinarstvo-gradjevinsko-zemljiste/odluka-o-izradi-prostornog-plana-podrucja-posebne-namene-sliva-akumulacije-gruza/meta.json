@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-sliva-akumulacije-gruza",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene sliva akumulacije „Gruža”",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-03-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "33/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c06355ed-8e84-4c4b-a976-084eb038fe5d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c06355ed-8e84-4c4b-a976-084eb038fe5d?lawActId=433750",
+    "pis_guid": "c06355ed-8e84-4c4b-a976-084eb038fe5d",
+    "pis_id": 433750,
+    "verzija_guid": "60922219-6C7D-4917-86F4-8BE813BD1531",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/33/6",
+    "glasnici_u_pis": [
+      "33/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8bbe3174d1aefc79a76f22366ae86c589aba12bc40bed84f9bcbfc439a925772",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

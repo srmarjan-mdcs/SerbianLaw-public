@@ -1,0 +1,61 @@
+{
+  "id": "autenticno-tumacenje-dispozitiva-resenja-vlade-republike-srbije-05-broj-02-82-2004-od-9-ja",
+  "naziv": "Autentično tumačenje dispozitiva Rešenja Vlade Republike Srbije 05 broj 02-82/2004 od 9. januara 2004. godine",
+  "vrsta": "autenticno",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-05-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e61726d7-12e2-4ea0-aa89-75045d4a34e5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e61726d7-12e2-4ea0-aa89-75045d4a34e5?lawActId=423934",
+    "pis_guid": "e61726d7-12e2-4ea0-aa89-75045d4a34e5",
+    "pis_id": 423934,
+    "verzija_guid": "8F3C49A3-2C05-46F2-A69A-3FE851B56AB9",
+    "eli": null,
+    "glasnici_u_pis": [
+      "51/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "48ac23241fcb655003480988805b9e205bdcf9c34f36d6aff2778f082e15e8ae",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

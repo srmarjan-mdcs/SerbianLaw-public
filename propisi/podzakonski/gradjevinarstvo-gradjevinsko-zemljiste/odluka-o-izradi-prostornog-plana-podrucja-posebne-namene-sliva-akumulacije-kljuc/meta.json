@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-sliva-akumulacije-kljuc",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene sliva akumulacije „Ključ“",
+  "vrsta": "odluka",
+  "donosilac": "Vlada, na predlog Republičke agencije za prostorno planiranje",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "24"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-01-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dea9e7be-7f85-4b00-945e-5d6b16ca9a73",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dea9e7be-7f85-4b00-945e-5d6b16ca9a73?lawActId=418177",
+    "pis_guid": "dea9e7be-7f85-4b00-945e-5d6b16ca9a73",
+    "pis_id": 418177,
+    "verzija_guid": "84026C71-CBDE-46E7-8BE8-1B32826287B6",
+    "eli": null,
+    "glasnici_u_pis": [
+      "6/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8b5ea36bcb71d9bd92fbb4ce9ac738f5b4490655712fbc0795954f9db47303f4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (5); njihov tekst je u prilogu, bez podele na odredbe"
+    }
+  ]
+}

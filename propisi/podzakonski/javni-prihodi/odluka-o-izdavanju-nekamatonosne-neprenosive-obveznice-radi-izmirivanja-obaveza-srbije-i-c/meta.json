@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-izdavanju-nekamatonosne-neprenosive-obveznice-radi-izmirivanja-obaveza-srbije-i-c",
+  "naziv": "Odluka o izdavanju nekamatonosne neprenosive obveznice radi izmirivanja obaveza Srbije i Crne Gore po osnovu popune kapitala Međunarodnog udruženja za razvoj (Rezolucije br. 150, 174, 183, 184 i 194)",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 6. Uredbe o članstvu Savezne Republike Jugoslavije u Međunarodnom monetarnom fondu i drugim međunarodnim finansijskim organizacijama (“Službeni list SRJ”, br. 40/96), Savet ministara donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "4. Javni zajmovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-05-27"
+    },
+    {
+      "broj": "25/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-06-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "25/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/419e85c5-4dd5-4007-a5ef-c1ae9e00f857",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/419e85c5-4dd5-4007-a5ef-c1ae9e00f857?lawActId=420000",
+    "pis_guid": "419e85c5-4dd5-4007-a5ef-c1ae9e00f857",
+    "pis_id": 420000,
+    "verzija_guid": "492EE141-EB31-49DA-9143-C7ABCDB65AE2",
+    "eli": "/eli/rep/slscg/vlada/odluka/2005/21/3",
+    "glasnici_u_pis": [
+      "21/2005",
+      "25/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "28c3c5e435c3ac8eb28da79e75cd742cf4d1aca6ab734bdeb8427c43084b37df",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-clanstvu-savezne-republike-jugoslavije-u-medjunarodnom-monetarnom-fondu-i-drugim"
+    ]
+  }
+}

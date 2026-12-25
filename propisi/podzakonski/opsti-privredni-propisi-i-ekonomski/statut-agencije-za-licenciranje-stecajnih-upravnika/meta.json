@@ -1,0 +1,86 @@
+{
+  "id": "statut-agencije-za-licenciranje-stecajnih-upravnika",
+  "naziv": "Statut Agencije za licenciranje stečajnih upravnika",
+  "vrsta": "statut",
+  "donosilac": "Upravni odbor Agencije za licenciranje stečajnih upravnika",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-agenciji-za-licenciranje-stecajnih-upravnika",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "10. Stečaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "52/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-06-21"
+    },
+    {
+      "broj": "116/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-12-29"
+    },
+    {
+      "broj": "32/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-05-14"
+    },
+    {
+      "broj": "58/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-06-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "58/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9396c4ea-ffcd-4ee6-b687-d509daa465b9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9396c4ea-ffcd-4ee6-b687-d509daa465b9?lawActId=425361",
+    "pis_guid": "9396c4ea-ffcd-4ee6-b687-d509daa465b9",
+    "pis_id": 425361,
+    "verzija_guid": "4F3FC57E-F333-4053-A8F0-081006C4005C",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/statut/2005/52/1",
+    "glasnici_u_pis": [
+      "52/2005",
+      "116/2005",
+      "32/2010",
+      "58/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "127fc76f730a3a2a3359c9e2c3bceb81bcd32a7aadf55959a776f60d8c1e393f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

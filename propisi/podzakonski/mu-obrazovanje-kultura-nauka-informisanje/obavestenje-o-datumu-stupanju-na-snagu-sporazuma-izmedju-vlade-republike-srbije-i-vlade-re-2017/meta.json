@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-datumu-stupanju-na-snagu-sporazuma-izmedju-vlade-republike-srbije-i-vlade-re-2017",
+  "naziv": "Obaveštenje o datumu stupanju na snagu Sporazuma između Vlade Republike Srbije i Vlade Republike Turske o saradnji u oblasti omladine i sporta",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.3 Akti objavljeni u periodu od 2015. do 2020."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-10-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/67edb20b-fd68-4b9a-959b-4d2505d599f2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/67edb20b-fd68-4b9a-959b-4d2505d599f2?lawActId=423989",
+    "pis_guid": "67edb20b-fd68-4b9a-959b-4d2505d599f2",
+    "pis_id": 423989,
+    "verzija_guid": "81932CA9-DE9F-4BAA-9B11-8FDD79EFAE0F",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2017/9/5",
+    "glasnici_u_pis": [
+      "9/2017"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c6dd1eaa4d8396b6e90826fcf1802ef29947f6eaf673223459982c3662472884",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 534 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

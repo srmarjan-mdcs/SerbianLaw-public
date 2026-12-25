@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-utvrdjivanju-energetskog-bilansa-republike-srbije-za-2026-godinu",
+  "naziv": "Odluka o utvrđivanju Energetskog bilansa Republike Srbije za 2026. godinu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "13"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-02-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ea172b74-b8dc-4047-b632-c4786b0a4ff9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ea172b74-b8dc-4047-b632-c4786b0a4ff9?lawActId=439788",
+    "pis_guid": "ea172b74-b8dc-4047-b632-c4786b0a4ff9",
+    "pis_id": 439788,
+    "verzija_guid": "95720c61-ad53-4a05-8123-52465ab6d212",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/19/1",
+    "glasnici_u_pis": [
+      "19/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6fd90c72b898078f672a01e2a1f2fc7c7d40136e67f2f348900a860c0ccb3029",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "odluka-o-upravljanju-tokovima-gotovine",
+  "naziv": "Odluka o upravljanju tokovima gotovine",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18",
+        "58a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "1. Narodna banka"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "60/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-06-20"
+    },
+    {
+      "broj": "64/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-07-24"
+    },
+    {
+      "broj": "115/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-12-26"
+    },
+    {
+      "broj": "76/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-09-09"
+    },
+    {
+      "broj": "111/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-10-07"
+    },
+    {
+      "broj": "112/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "112/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d65654e5-ad14-430a-853a-13e256889c13",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d65654e5-ad14-430a-853a-13e256889c13?lawActId=440858",
+    "pis_guid": "d65654e5-ad14-430a-853a-13e256889c13",
+    "pis_id": 440858,
+    "verzija_guid": "97e14440-55dc-4f91-aa44-db004d770fa8",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2012/60/2",
+    "glasnici_u_pis": [
+      "60/2012",
+      "64/2013",
+      "115/2013",
+      "76/2016",
+      "111/2022",
+      "112/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6d3f7f79cef5d7ba95ef044096f6741ca131fd74d446122360a2d7a1ab1b06c5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "odluka-o-utvrdjivanju-gradine-u-radaljevu-i-tresnjevici-za-arheolosko-nalaziste",
+  "naziv": "Odluka o utvrđivanju Gradine u Radaljevu i Trešnjevici za arheološko nalazište",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kulturnom-nasledju",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2023. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "107/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-12-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "107/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f12c7968-e5a8-4bd9-a7f6-9334f4738a6e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f12c7968-e5a8-4bd9-a7f6-9334f4738a6e?lawActId=436546",
+    "pis_guid": "f12c7968-e5a8-4bd9-a7f6-9334f4738a6e",
+    "pis_id": 436546,
+    "verzija_guid": "7433C8A3-4BA3-4715-9ECB-C30AF34EAC7C",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/107/2",
+    "glasnici_u_pis": [
+      "107/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d27bc53e5850e41a420aa960049895df03eee355c282d445f32722c1bb1291f9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

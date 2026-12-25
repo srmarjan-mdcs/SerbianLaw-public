@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-obrazovanju-nacionalnog-savetodavnog-komiteta-za-pracenje-primene-haske-konvencij",
+  "naziv": "Odluka o obrazovanju Nacionalnog savetodavnog komiteta za praćenje primene Haške Konvencije za zaštitu kulturnih dobara u slučaju oružanih sukoba",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "81/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-09-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "81/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c91f73bc-b399-4b32-ae1d-e773e7a8e801",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c91f73bc-b399-4b32-ae1d-e773e7a8e801?lawActId=410095",
+    "pis_guid": "c91f73bc-b399-4b32-ae1d-e773e7a8e801",
+    "pis_id": 410095,
+    "verzija_guid": "1DD4F9D7-0A10-4A92-A3DB-E96DF6E65C41",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2015/81/2",
+    "glasnici_u_pis": [
+      "81/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "64f397a3b5b1605c89399f090df56c4c03c70421a6ee5faacf4d2fc138f00900",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

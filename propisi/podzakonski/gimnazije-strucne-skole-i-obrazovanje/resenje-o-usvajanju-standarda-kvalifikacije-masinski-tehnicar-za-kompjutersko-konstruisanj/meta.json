@@ -1,0 +1,70 @@
+{
+  "id": "resenje-o-usvajanju-standarda-kvalifikacije-masinski-tehnicar-za-kompjutersko-konstruisanj",
+  "naziv": "Rešenje o usvajanju standarda kvalifikacije „Mašinski tehničar za kompjutersko konstruisanje”",
+  "vrsta": "resenje",
+  "donosilac": "Ministar prosvete, nauke i tehnološkog razvoja",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-nacionalnom-okviru-kvalifikacija-republike-srbije",
+      "clanovi": [
+        "29"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "PROPISI IZ OBLASTI PROSVETE",
+    "III GIMNAZIJE, STRUČNE ŠKOLE I OBRAZOVANjE ODRASLIH",
+    "4. Standardi kvalifikacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d50d0d06-d0f5-46d7-9993-75ece9b5937d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d50d0d06-d0f5-46d7-9993-75ece9b5937d?lawActId=431435",
+    "pis_guid": "d50d0d06-d0f5-46d7-9993-75ece9b5937d",
+    "pis_id": 431435,
+    "verzija_guid": "88D50DDC-C818-4A96-981B-D6004CB294BB",
+    "eli": "/eli/rep/pg/ministarstva/resenje/2020/19/13",
+    "glasnici_u_pis": [
+      "19/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "96f6d8879ae9611f731df5c88b69774255dee1aa762e003c2649b2f0afb24dfd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 683 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

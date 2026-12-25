@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-promeni-granice-katastarskih-opstina-sopic-dren-medosevac-vreoci-burovo-i-lukavic",
+  "naziv": "Odluka o promeni granice katastarskih opština Šopić, Dren, Medoševac, Vreoci, Burovo i Lukavica",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "98/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-08-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "98/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/928ee236-8540-4cd1-8ad2-75b62f7c92d2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/928ee236-8540-4cd1-8ad2-75b62f7c92d2?lawActId=416914",
+    "pis_guid": "928ee236-8540-4cd1-8ad2-75b62f7c92d2",
+    "pis_id": 416914,
+    "verzija_guid": "D5EE902E-70FE-4C86-9591-48A6B48940B3",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2004/98/1",
+    "glasnici_u_pis": [
+      "98/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fdb8474d0db1521cf85e5b240103bfa5e4853a89e63db1bb985b25835c13fb27",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

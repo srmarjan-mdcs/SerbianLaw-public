@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-utvrdjivanju-zgrade-hemijsko-tehnoloske-srednje-skole-lazar-nesic-u-subotici-za-s",
+  "naziv": "Odluka o utvrđivanju zgrade Hemijsko-tehnološke srednje škole „Lazar Nešić” u Subotici za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2001. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-08-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6092df4b-06d2-4837-8e20-ac18b16fbbe1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6092df4b-06d2-4837-8e20-ac18b16fbbe1?lawActId=420850",
+    "pis_guid": "6092df4b-06d2-4837-8e20-ac18b16fbbe1",
+    "pis_id": 420850,
+    "verzija_guid": "98EFD770-244E-4CE4-A87F-AFAE05ABCD6B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2001/48/23",
+    "glasnici_u_pis": [
+      "48/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fee6dc008b7ca61bf492d9ca121f94e80761d522607578229d9e9048f04f5b1a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

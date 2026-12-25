@@ -1,0 +1,90 @@
+{
+  "id": "odluka-o-utvrdjivanju-i-objavljivanju-konacnog-broja-glasaca-u-republici-srbiji",
+  "naziv": "Odluka o utvrđivanju i objavljivanju konačnog broja glasača u Republici Srbiji",
+  "vrsta": "odluka",
+  "donosilac": "Republička izborna komisija",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-referendumu-i-narodnoj-inicijativi",
+      "clanovi": [
+        "3"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zjbs",
+      "clanovi": [
+        "20"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "13. Izbori, referendum i narodna inicijativa"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "6/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7788c471-6b89-45bf-9687-290c9ab71277",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7788c471-6b89-45bf-9687-290c9ab71277?lawActId=433399",
+    "pis_guid": "7788c471-6b89-45bf-9687-290c9ab71277",
+    "pis_id": 433399,
+    "verzija_guid": "FEDBD853-ECEB-4BA4-9C6B-2502B1F5EA19",
+    "eli": "/eli/rep/sgrs/izbornakomisija/odluka/2022/5/1",
+    "glasnici_u_pis": [
+      "5/2022",
+      "6/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a537d2be7d0aff0c2c4f70734d9b8396e80a622157a983f7c6a604dab49f4878",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[5/2022].datum_objave",
+      "sluzbeni_glasnik[6/2022].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

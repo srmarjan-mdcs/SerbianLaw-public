@@ -1,0 +1,77 @@
+{
+  "id": "naredba-o-homologaciji-dizel-motora-i-motora-na-prirodni-gas-pg-kao-i-oto-motora-na-tecni",
+  "naziv": "Naredba o homologaciji dizel motora i motora na prirodni gas (PG) kao i oto motora na tečni naftni gas (TNG) i vozila opremljenih dizel motorima i motorima na PG i oto motorima na TNG, u pogledu emisije zagađivača od motora",
+  "vrsta": "naredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 2. stav 2. Uredbe o homologaciji vozila (“Službeni list SRJ”, br. 51/98), direktor Saveznog zavoda za standardizaciju izdaje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "60/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "64/2002",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "64/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/691a4661-fa6d-4525-bdc3-8c19cef16454",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/691a4661-fa6d-4525-bdc3-8c19cef16454?lawActId=421472",
+    "pis_guid": "691a4661-fa6d-4525-bdc3-8c19cef16454",
+    "pis_id": 421472,
+    "verzija_guid": "1358FB74-5DFC-4860-8742-61F70A02ED6E",
+    "eli": "/eli/rep/slsrj/drugidrzavniorganiorganizacije/naredba/2002/60/1",
+    "glasnici_u_pis": [
+      "60/2002",
+      "64/2002"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d4fd8e8ed614523249ae01b9236e6c7d6dfdf348d4d13bf98a175746fde77063",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[60/2002].datum_objave",
+      "sluzbeni_glasnik[64/2002].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

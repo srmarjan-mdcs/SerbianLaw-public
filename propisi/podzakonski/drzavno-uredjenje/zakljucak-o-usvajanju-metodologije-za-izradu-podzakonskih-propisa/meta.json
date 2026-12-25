@@ -1,0 +1,86 @@
+{
+  "id": "zakljucak-o-usvajanju-metodologije-za-izradu-podzakonskih-propisa",
+  "naziv": "Zaključak (o usvajanju Metodologije za izradu podzakonskih propisa)",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [
+        "61"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "75/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-10-20"
+    },
+    {
+      "broj": "81/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-11-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "81/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a9c7e248-611d-49ed-9921-3d76ffe2380a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a9c7e248-611d-49ed-9921-3d76ffe2380a?lawActId=418687",
+    "pis_guid": "a9c7e248-611d-49ed-9921-3d76ffe2380a",
+    "pis_id": 418687,
+    "verzija_guid": "EC2833DA-6FD0-4927-B315-42A478DB3CBE",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2010/75/1",
+    "glasnici_u_pis": [
+      "75/2010",
+      "81/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fe1d7f57e9679a24b95e940fae84f68ab536e6da35aececfab788c4084ebbacc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 4 brojeva članova: 1, 2, 3, 4"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

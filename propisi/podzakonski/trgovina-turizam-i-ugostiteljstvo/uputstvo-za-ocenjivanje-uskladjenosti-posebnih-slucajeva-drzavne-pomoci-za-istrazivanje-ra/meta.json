@@ -1,0 +1,77 @@
+{
+  "id": "uputstvo-za-ocenjivanje-uskladjenosti-posebnih-slucajeva-drzavne-pomoci-za-istrazivanje-ra",
+  "naziv": "Uputstvo za ocenjivanje usklađenosti posebnih slučajeva državne pomoći za istraživanje, razvoj i inovacije",
+  "vrsta": "uputstvo",
+  "donosilac": "Savet Komisije za kontrolu državne pomoći",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kontroli-drzavne-pomoci",
+      "clanovi": [
+        "10",
+        "11"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "uredba-o-uslovima-i-kriterijumima-uskladjenosti-horizontalne-drzavne-pomoci",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "3. Zaštita konkurencije i kontrola državne pomoći"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "55/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bc9ac801-ddfc-4f7f-9423-f13f92000503",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bc9ac801-ddfc-4f7f-9423-f13f92000503?lawActId=440257",
+    "pis_guid": "bc9ac801-ddfc-4f7f-9423-f13f92000503",
+    "pis_id": 440257,
+    "verzija_guid": "adc6033c-c847-4df4-a082-5769ca7b4462",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/uputstvo/2026/55/1",
+    "glasnici_u_pis": [
+      "55/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "92e5f79b8604ede3ece8317f63e5de68a9019f3c9f4cc2eeeabaeedd5675f306",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

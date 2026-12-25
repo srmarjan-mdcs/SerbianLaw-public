@@ -1,0 +1,65 @@
+{
+  "id": "uputstvo-o-nacinu-sprovodjenja-postupka-izdavanja-i-overe-poreskih-izjava-kao-i-o-nacinu-p",
+  "naziv": "Uputstvo o načinu sprovođenja postupka izdavanja i overe poreskih izjava, kao i o načinu praćenja i kontrole prometa robe sa AP Kosovo i Metohija",
+  "vrsta": "uputstvo",
+  "donosilac": "Direktor Republičke uprave javnih prihoda",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 17. stav 2. Uredbe o uslovima i načinu obračunavanja javnih prihoda, sadržini i načinu vođenja evidencije za promet robe sa AP Kosovo i Metohija („Službeni glasnik RS”, broj 48/2001)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "54/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-09-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "54/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/914efc73-ccf8-4b57-b101-26efd970f5bb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/914efc73-ccf8-4b57-b101-26efd970f5bb?lawActId=418667",
+    "pis_guid": "914efc73-ccf8-4b57-b101-26efd970f5bb",
+    "pis_id": 418667,
+    "verzija_guid": "6F7F1CD4-5AC6-4700-9F4A-9E68C500C007",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/uputstvo/2001/54/1",
+    "glasnici_u_pis": [
+      "54/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "99d7bcc9f44fd2d2173c4912395c75969e070c6607f2a0c292ead361d154ec46",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

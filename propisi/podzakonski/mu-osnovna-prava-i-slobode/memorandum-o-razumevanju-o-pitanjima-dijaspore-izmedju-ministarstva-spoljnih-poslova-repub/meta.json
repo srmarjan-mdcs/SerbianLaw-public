@@ -1,0 +1,61 @@
+{
+  "id": "memorandum-o-razumevanju-o-pitanjima-dijaspore-izmedju-ministarstva-spoljnih-poslova-repub",
+  "naziv": "Memorandum o razumevanju o pitanjima dijaspore između Ministarstva spoljnih poslova Republike Srbije i Kancelarije komesara u Predsedništvu Republike Kipar",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "2. Spoljna politika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-01-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/01b0687e-e1bc-432f-825b-5ff13e2cd0ab",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/01b0687e-e1bc-432f-825b-5ff13e2cd0ab?lawActId=427614",
+    "pis_guid": "01b0687e-e1bc-432f-825b-5ff13e2cd0ab",
+    "pis_id": 427614,
+    "verzija_guid": "97B87488-5BFE-48C9-BF38-1412525B68FB",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2019/1/5",
+    "glasnici_u_pis": [
+      "1/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7d6c6d9b75c92c364ea45bc41656cdd6f8a3a321f5bd6e9dfa1bbd7d7f4d72f6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

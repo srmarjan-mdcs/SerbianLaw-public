@@ -1,0 +1,69 @@
+{
+  "id": "odluka-o-utvrdjivanju-crkve-svete-trojice-u-ripnju-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju crkve Svete Trojice u Ripnju za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2010. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "29/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-05-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "29/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/50516dc3-09fa-489a-bcad-2d6caa3cf57e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/50516dc3-09fa-489a-bcad-2d6caa3cf57e?lawActId=420693",
+    "pis_guid": "50516dc3-09fa-489a-bcad-2d6caa3cf57e",
+    "pis_id": 420693,
+    "verzija_guid": "9E50B8E1-389B-42C6-B019-53EF78962E6B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2010/29/6",
+    "glasnici_u_pis": [
+      "29/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e0b84f31c73a66c42b86d3734884540eea4fe3072f5925b470e8828704396616",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

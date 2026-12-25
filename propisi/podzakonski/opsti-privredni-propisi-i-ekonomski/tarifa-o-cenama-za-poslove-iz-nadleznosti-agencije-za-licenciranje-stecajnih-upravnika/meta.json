@@ -1,0 +1,80 @@
+{
+  "id": "tarifa-o-cenama-za-poslove-iz-nadleznosti-agencije-za-licenciranje-stecajnih-upravnika",
+  "naziv": "Tarifa o cenama za poslove iz nadležnosti Agencije za licenciranje stečajnih upravnika",
+  "vrsta": "tarifa",
+  "donosilac": "Upravni odbor Agencije za licenciranje stečajnih upravnika, 25. aprila 2013. godine",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-agenciji-za-licenciranje-stecajnih-upravnika",
+      "clanovi": [
+        "8",
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-agencijama",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "10. Stečaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-05-24"
+    },
+    {
+      "broj": "25/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-03-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "25/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/35394ea2-d64a-4661-8b8c-4892df18dc75",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/35394ea2-d64a-4661-8b8c-4892df18dc75?lawActId=425260",
+    "pis_guid": "35394ea2-d64a-4661-8b8c-4892df18dc75",
+    "pis_id": 425260,
+    "verzija_guid": "A631F58C-C052-40F4-8C90-B366811FC9CE",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/tarifa/2013/46/1",
+    "glasnici_u_pis": [
+      "46/2013",
+      "25/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9e148a7a7a25a8cca5ce79f9e819c75eb8c1e086cd0864c218795cb2bbc92167",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

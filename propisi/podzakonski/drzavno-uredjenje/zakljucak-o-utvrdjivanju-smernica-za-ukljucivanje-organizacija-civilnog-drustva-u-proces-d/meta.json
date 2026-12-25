@@ -1,0 +1,73 @@
+{
+  "id": "zakljucak-o-utvrdjivanju-smernica-za-ukljucivanje-organizacija-civilnog-drustva-u-proces-d",
+  "naziv": "Zaključak o utvrđivanju Smernica za uključivanje organizacija civilnog društva u proces donošenja propisa",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "90/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-08-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "90/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/97d1d488-9904-4bbf-8e04-fe734cbe13a9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/97d1d488-9904-4bbf-8e04-fe734cbe13a9?lawActId=418684",
+    "pis_guid": "97d1d488-9904-4bbf-8e04-fe734cbe13a9",
+    "pis_id": 418684,
+    "verzija_guid": "AFF78C4A-EE67-4C15-953E-2BF91EA5DCCA",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2014/90/1",
+    "glasnici_u_pis": [
+      "90/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "83c67e17609f6e644f6e16ab1cc4e00270eb3f9d14bf4c9b5a4b4a214671c0c0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

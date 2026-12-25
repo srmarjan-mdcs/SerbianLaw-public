@@ -1,0 +1,90 @@
+{
+  "id": "odluka-o-nacinu-preuzimanja-prikupljanja-i-cuvanja-motornih-i-prikljucnih-vozila-i-njihovi",
+  "naziv": "Odluka o načinu preuzimanja, prikupljanja i čuvanja motornih i priključnih vozila i njihovih delova, prodaji tih vozila i delova i rasporedu sredstava dobivenih tom prodajom",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "carinski-zakon",
+      "clanovi": [
+        "5",
+        "397"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "8. Auto-moto savez"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "68/1978",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1978-12-22"
+    },
+    {
+      "broj": "61/1985",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1985-11-15"
+    },
+    {
+      "broj": "1/1986",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1986-01-10"
+    },
+    {
+      "broj": "30/1990",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1990-06-15"
+    },
+    {
+      "broj": "70/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-11-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "70/1993",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1bc1d73f-d2a6-4cdd-a65c-a4daebb18c3a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1bc1d73f-d2a6-4cdd-a65c-a4daebb18c3a?lawActId=425635",
+    "pis_guid": "1bc1d73f-d2a6-4cdd-a65c-a4daebb18c3a",
+    "pis_id": 425635,
+    "verzija_guid": "0CD50AB8-DECA-4EB4-B28D-25E94AD97E11",
+    "eli": "/eli/rep/slsfrj/vlada/odluka/1978/68/1",
+    "glasnici_u_pis": [
+      "68/1978",
+      "61/1985",
+      "1/1986",
+      "30/1990",
+      "70/1993"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "667b62b8203862a37a518b73f09a3ce5434d61e42a55e99ca8b067b23dbbf0b5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-sadrzini-i-nacinu-dostavljanja-i-objavljivanja-podataka-o-naknadama-koje-pruzaoci",
+  "naziv": "Odluka o sadržini i načinu dostavljanja i objavljivanja podataka o naknadama koje pružaoci platnih usluga naplaćuju korisnicima platnih usluga",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-platnim-uslugama",
+      "clanovi": [
+        "73ž"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Platni sistem i platne usluge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "99/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b4f60208-aec2-4dd0-8ece-e862142dc08a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b4f60208-aec2-4dd0-8ece-e862142dc08a?lawActId=427412",
+    "pis_guid": "b4f60208-aec2-4dd0-8ece-e862142dc08a",
+    "pis_id": 427412,
+    "verzija_guid": "3DE3BABA-5AC5-45B4-B278-C91859BC21BA",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2018/99/4",
+    "glasnici_u_pis": [
+      "99/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cd9a74f0fb8b9c9fa7f2fa93c8a048243c78205781631325015c6729c9afa6e4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

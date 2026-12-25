@@ -1,0 +1,89 @@
+{
+  "id": "odluka-o-utvrdjivanju-tarife-stvarnih-troskova-za-usluge-izdavanja-informacije-o-lokaciji",
+  "naziv": "Odluka o utvrđivanju tarife stvarnih troškova za usluge izdavanja Informacije o lokaciji i Potvrde ispunjenosti uslova za konverziju zemljišta, stručne kontrole dokumenata Prostornog i urbanističkog planiranja – urbanističko–tehničkih dokumenata, Izvoda iz planskog dokumenta i Izvoda iz druge i razvojne dokumentacije, u nadležnosti Agencije za prostorno planiranje i urbanizam Republike Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor Agencije za prostorno planiranje i urbanizam Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-agencijama",
+      "clanovi": [
+        "40"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "statut-agencije-za-prostorno-planiranje-i-urbanizam-republike-srbije",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "53",
+        "47",
+        "60",
+        "63a",
+        "102",
+        "166v",
+        "166g"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "1. Planiranje i izgradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-03-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "26/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/52c20b01-791d-4ba3-adf4-c19dc9ea3a5f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/52c20b01-791d-4ba3-adf4-c19dc9ea3a5f?lawActId=439921",
+    "pis_guid": "52c20b01-791d-4ba3-adf4-c19dc9ea3a5f",
+    "pis_id": 439921,
+    "verzija_guid": "580f9754-8914-45f1-a0fa-4d40db16ff5e",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2024/26/1",
+    "glasnici_u_pis": [
+      "26/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7fda2ae9e6e623626a96497722cc18273a3009f8b7ba65eff25838806ed78b67",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "uskladjeni-dinarski-iznosi-poreza-na-upotrebu-drzanje-i-nosenje-dobara",
+  "naziv": "Usklađeni dinarski iznosi poreza na upotrebu, držanje i nošenje dobara",
+  "vrsta": "uskladjeni",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-porezima-na-upotrebu-drzanje-i-nosenje-dobara",
+      "clanovi": [
+        "27a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "118/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "118/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d971a76f-c084-475d-9b8f-069c2543055c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d971a76f-c084-475d-9b8f-069c2543055c?lawActId=439521",
+    "pis_guid": "d971a76f-c084-475d-9b8f-069c2543055c",
+    "pis_id": 439521,
+    "verzija_guid": "fefeccae-6f41-431c-bfab-8eca1a6030b8",
+    "eli": "/eli/rep/sgrs/vlada/iznos/2025/118/1",
+    "glasnici_u_pis": [
+      "118/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e14d0800f3a749deb10b1fa2fd272da4912ae55854775d89f07816afa39e378a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

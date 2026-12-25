@@ -1,0 +1,78 @@
+{
+  "id": "zakljucak-o-usvajanju-programa-razvoja-odrzivog-ruralnog-turizma-u-republici-srbiji",
+  "naziv": "Zaključak (o usvajanju Programa razvoja održivog ruralnog turizma u Republici Srbiji)",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-turizmu",
+      "clanovi": [
+        "11"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "2. Turizam i ugostiteljstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "85/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-11-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "85/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/61c05567-d979-4b46-8b7a-79e318d63acd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/61c05567-d979-4b46-8b7a-79e318d63acd?lawActId=416706",
+    "pis_guid": "61c05567-d979-4b46-8b7a-79e318d63acd",
+    "pis_id": 416706,
+    "verzija_guid": "34BED385-EB2D-4568-BA7F-64896738A7B7",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2011/85/1",
+    "glasnici_u_pis": [
+      "85/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "30839623bcb5d95540d80f21d20dfbf2bf0b4f2c345503610706d2913db8ed9f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (1); njihov tekst je u prilogu, bez podele na odredbe"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

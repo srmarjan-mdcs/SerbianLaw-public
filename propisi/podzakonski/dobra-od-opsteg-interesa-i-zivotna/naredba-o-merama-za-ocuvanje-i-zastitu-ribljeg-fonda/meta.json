@@ -1,0 +1,66 @@
+{
+  "id": "naredba-o-merama-za-ocuvanje-i-zastitu-ribljeg-fonda",
+  "naziv": "Naredba o merama za očuvanje i zaštitu ribljeg fonda",
+  "vrsta": "naredba",
+  "donosilac": "Ministar poljoprivrede i zaštite životne sredine",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-i-odrzivom-koriscenju-ribljeg-fonda",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "10. Ribarstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "56/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-06-26"
+    },
+    {
+      "broj": "94/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "94/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6f45c0b6-47b9-4405-bbc0-0064c7a51293",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6f45c0b6-47b9-4405-bbc0-0064c7a51293?lawActId=427321",
+    "pis_guid": "6f45c0b6-47b9-4405-bbc0-0064c7a51293",
+    "pis_id": 427321,
+    "verzija_guid": "7A3DEEFF-7CA9-4B12-9D84-E2405B8DC050",
+    "eli": "/eli/rep/sgrs/ministarstva/naredba/2015/56/1",
+    "glasnici_u_pis": [
+      "56/2015",
+      "94/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "45286e4fc3c8d9001ec22c988db73ae38c9d10ac8daf69c16417999c44bfaf13",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

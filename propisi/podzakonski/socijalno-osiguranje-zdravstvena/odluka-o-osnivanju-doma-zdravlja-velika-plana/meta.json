@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-osnivanju-doma-zdravlja-velika-plana",
+  "naziv": "Odluka o osnivanju Doma zdravlja Velika Plana",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "3. Osnivački akti zdravstvenih ustanova"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2000",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2000-02-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2000",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c8a51325-989e-4b43-bc9c-6c53cb67ea44",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c8a51325-989e-4b43-bc9c-6c53cb67ea44?lawActId=425457",
+    "pis_guid": "c8a51325-989e-4b43-bc9c-6c53cb67ea44",
+    "pis_id": 425457,
+    "verzija_guid": "780FC1E3-4097-48B9-BAA1-12053599992D",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2000/5/2",
+    "glasnici_u_pis": [
+      "5/2000"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "76fd113629a9444fc11105ee76963b8e43de512beed02982fdabcbba10f3a6fc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-planu-mreze-zdravstvenih-ustanova"
+    ]
+  }
+}

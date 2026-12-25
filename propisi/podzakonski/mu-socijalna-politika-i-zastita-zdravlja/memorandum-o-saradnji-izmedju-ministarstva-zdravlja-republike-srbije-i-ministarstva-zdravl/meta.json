@@ -1,0 +1,66 @@
+{
+  "id": "memorandum-o-saradnji-izmedju-ministarstva-zdravlja-republike-srbije-i-ministarstva-zdravl",
+  "naziv": "Memorandum o saradnji između Ministarstva zdravlja Republike Srbije i Ministarstva zdravlja Republike Hrvatske u oblasti zdravlja i medicine",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XVI SOCIJALNA POLITIKA I ZAŠTITA ZDRAVLjA",
+    "1. Zdravstvo, socijalno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7e4c254a-9d1a-4fcc-937a-4000fb2cee70",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7e4c254a-9d1a-4fcc-937a-4000fb2cee70?lawActId=411454",
+    "pis_guid": "7e4c254a-9d1a-4fcc-937a-4000fb2cee70",
+    "pis_id": 411454,
+    "verzija_guid": "27EE354B-ADC9-4CB2-B337-4BC4C2E371F2",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2013/10/1",
+    "glasnici_u_pis": [
+      "10/2013"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c4c1e42a25bf51965ecb4c0a5d6dd49b71fc678e328cbd63d7f8d81f150243b9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[10/2013].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 10/2013"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

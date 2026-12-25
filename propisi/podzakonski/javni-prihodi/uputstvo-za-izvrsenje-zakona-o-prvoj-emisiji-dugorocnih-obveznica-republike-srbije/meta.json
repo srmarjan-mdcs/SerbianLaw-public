@@ -1,0 +1,80 @@
+{
+  "id": "uputstvo-za-izvrsenje-zakona-o-prvoj-emisiji-dugorocnih-obveznica-republike-srbije",
+  "naziv": "Uputstvo za izvršenje Zakona o prvoj emisiji dugoročnih obveznica Republike Srbije",
+  "vrsta": "uputstvo",
+  "donosilac": "Ministar za brigu o porodici u sporazumu sa ministrom finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-prvoj-emisiji-dugorocnih-obveznica-republike-srbije",
+      "clanovi": [
+        "13"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "4. Javni zajmovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2000",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2000-07-26"
+    },
+    {
+      "broj": "57/2000",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2000-12-28"
+    },
+    {
+      "broj": "73/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-06-25"
+    },
+    {
+      "broj": "98/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-08-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "98/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3722316b-688a-48a4-827e-4aff54f8fad9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3722316b-688a-48a4-827e-4aff54f8fad9?lawActId=419970",
+    "pis_guid": "3722316b-688a-48a4-827e-4aff54f8fad9",
+    "pis_id": 419970,
+    "verzija_guid": "CE797592-B088-4761-9DE5-0D460891A074",
+    "eli": "/eli/rep/sgrs/ministarstva/uputstvo/2000/27/1",
+    "glasnici_u_pis": [
+      "27/2000",
+      "57/2000",
+      "73/2004",
+      "98/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a14e7f0eea288b1587297b04ef6783ba4fdde03d94a4688db9269c1306b2712e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

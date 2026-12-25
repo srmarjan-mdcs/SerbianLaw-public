@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-odredjivanju-120-godisnjice-narodne-banke-srbije-kao-dogadjaja-povodom-koga-ce-se",
+  "naziv": "Odluka o određivanju 120. godišnjice Narodne banke Srbije kao događaja povodom koga će se u 2004. godini izdati prigodni kovani novac",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "90"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "6. Izdavanje, osnovna obeležja i puštanje u opticaj novčanica, kovanog novca i prigodnog kovanog novca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-07-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0dca1bfb-e627-4978-91a8-cab4388d1be9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0dca1bfb-e627-4978-91a8-cab4388d1be9?lawActId=407988",
+    "pis_guid": "0dca1bfb-e627-4978-91a8-cab4388d1be9",
+    "pis_id": 407988,
+    "verzija_guid": "AA27B0D8-512E-4194-8418-084600CABC6B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2004/51/2",
+    "glasnici_u_pis": [
+      "51/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2f0ab6116191f71c3ef079b068dad5b672c9f15f9c5921518fa376710d783879",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 956 znakova"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-emisiji-obveznica-republike-srbije-za-izmirenje-obaveza-po-osnovu-devizne-stednje",
+  "naziv": "Odluka o emisiji obveznica Republike Srbije za izmirenje obaveza po osnovu devizne štednje građana",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 5. Zakona o regulisawu javnog duga Savezne Republike Jugoslavije po osnovu devizne štednje građana („Službeni list SRJ\", broj 36/2002) i člana 5. Zakona o regulisanju javnog duga Savezne Republike Jugoslavije po ugovorima o deviznim depozitima građana oročenim kod Dafiment banke a.d. Beograd, u likvidaciji i po deviznim sredstvima građana položenim kod Banke privatne privrede Crne Gore d.d. Podgorica („Službeni list SRJ\", broj 36/2002)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "4. Javni zajmovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-08-19"
+    },
+    {
+      "broj": "56/2002",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2002-09-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "56/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ca27f2ab-85f1-4410-857b-cf58b872ab65",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ca27f2ab-85f1-4410-857b-cf58b872ab65?lawActId=419979",
+    "pis_guid": "ca27f2ab-85f1-4410-857b-cf58b872ab65",
+    "pis_id": 419979,
+    "verzija_guid": "CD968C12-9DFE-43AC-B411-F3D5097DA729",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2002/48/1",
+    "glasnici_u_pis": [
+      "48/2002",
+      "56/2002"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "89a977b97c184b626c4f43ed26df2bee74c6f870eb010d968e3267482529a100",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

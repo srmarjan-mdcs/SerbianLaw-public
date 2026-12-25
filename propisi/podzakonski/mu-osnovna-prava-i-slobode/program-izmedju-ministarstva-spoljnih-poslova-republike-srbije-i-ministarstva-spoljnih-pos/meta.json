@@ -1,0 +1,65 @@
+{
+  "id": "program-izmedju-ministarstva-spoljnih-poslova-republike-srbije-i-ministarstva-spoljnih-pos",
+  "naziv": "Program između Ministarstva spoljnih poslova Republike Srbije i Ministarstva spoljnih poslova Republike Uzbekistan za 2026–2027. godinu",
+  "vrsta": "program",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "2. Spoljna politika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b72074b9-8dd2-4aa1-a80e-dba45ea871c3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b72074b9-8dd2-4aa1-a80e-dba45ea871c3?lawActId=439403",
+    "pis_guid": "b72074b9-8dd2-4aa1-a80e-dba45ea871c3",
+    "pis_id": 439403,
+    "verzija_guid": "29f8d5cc-93d5-4a06-bc17-42337e1c0162",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2025/12/1",
+    "glasnici_u_pis": [
+      "12/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e4ede6f90ac44e47b3f7f9698b2e225c25466e140c82794ff29ea98200680d96",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

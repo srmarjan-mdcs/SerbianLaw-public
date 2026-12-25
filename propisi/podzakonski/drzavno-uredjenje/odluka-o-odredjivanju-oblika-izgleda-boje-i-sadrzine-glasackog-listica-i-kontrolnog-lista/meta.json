@@ -1,0 +1,93 @@
+{
+  "id": "odluka-o-odredjivanju-oblika-izgleda-boje-i-sadrzine-glasackog-listica-i-kontrolnog-lista",
+  "naziv": "Odluka o određivanju oblika, izgleda, boje i sadržine glasačkog listića i kontrolnog lista za proveru ispravnosti glasačke kutije za ponovno glasanje na republičkom referendumu radi potvrđivanja Akta o promeni Ustava Republike Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Republička izborna komisija",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "uputstvo-za-pripremu-glasackog-materijala-za-sprovodjenje-republickog-referenduma",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-referendumu-i-narodnoj-inicijativi",
+      "clanovi": [
+        "21",
+        "37",
+        "79"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zinp",
+      "clanovi": [
+        "60"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o izboru narodnih poslanika",
+      "pis_id": 430385,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "13. Izbori, referendum i narodna inicijativa"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-01-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6f3bc855-1612-4c0a-b8ec-7db5f1e2ec45",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6f3bc855-1612-4c0a-b8ec-7db5f1e2ec45?lawActId=433478",
+    "pis_guid": "6f3bc855-1612-4c0a-b8ec-7db5f1e2ec45",
+    "pis_id": 433478,
+    "verzija_guid": "71D6C17B-AA07-4A1D-B1D5-983CC6CB0FC3",
+    "eli": "/eli/rep/sgrs/izbornakomisija/odluka/2022/11/1",
+    "glasnici_u_pis": [
+      "11/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "caa83c56f0ecae7d14875e0262e98d4813c21b07f67ee78750cf595efe0c2031",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

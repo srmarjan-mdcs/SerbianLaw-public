@@ -1,0 +1,85 @@
+{
+  "id": "odluka-saveta-agencije-za-energetiku-republike-srbije-o-donosenju-metodologije-za-odredjiv-103-2021",
+  "naziv": "Odluka Saveta Agencije za energetiku Republike Srbije (o donošenju  Metodologije za određivanje maksimalne fid-in tarife za električnu energiju)",
+  "vrsta": "odluka",
+  "donosilac": "Savet Agencije za energetiku Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-koriscenju-obnovljivih-izvora-energije",
+      "clanovi": [
+        "34"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "39"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Statut Agencije za energetiku Republike Srbije",
+      "pis_id": 419817,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "103/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-11-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "103/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cbaacf60-81c5-4146-bdd2-5b8861f0c5cd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cbaacf60-81c5-4146-bdd2-5b8861f0c5cd?lawActId=432953",
+    "pis_guid": "cbaacf60-81c5-4146-bdd2-5b8861f0c5cd",
+    "pis_id": 432953,
+    "verzija_guid": "BD4C2B63-2F71-42F5-9D9F-1AB7DB949013",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2021/103/4",
+    "glasnici_u_pis": [
+      "103/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a6f48e8062c2cd26d2502bb6ec7941c23d2ae1e8e985d66eaba6e982d0b00ecf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

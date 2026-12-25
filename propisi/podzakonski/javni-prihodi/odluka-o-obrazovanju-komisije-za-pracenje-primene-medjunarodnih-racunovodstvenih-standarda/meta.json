@@ -1,0 +1,85 @@
+{
+  "id": "odluka-o-obrazovanju-komisije-za-pracenje-primene-medjunarodnih-racunovodstvenih-standarda",
+  "naziv": "Odluka o obrazovanju Komisije za praćenje primene Međunarodnih računovodstvenih standarda za javni sektor",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-budzetskom-sistemu",
+      "clanovi": [
+        "75a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-12-20"
+    },
+    {
+      "broj": "44/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-05-23"
+    },
+    {
+      "broj": "48/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-06-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/051d2109-5843-487c-8b0f-4946404ac5b9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/051d2109-5843-487c-8b0f-4946404ac5b9?lawActId=438680",
+    "pis_guid": "051d2109-5843-487c-8b0f-4946404ac5b9",
+    "pis_id": 438680,
+    "verzija_guid": "cb3e76df-5c7d-400d-8ebb-4688e5b8c358",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2024/101/7",
+    "glasnici_u_pis": [
+      "101/2024",
+      "44/2025",
+      "48/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f9506ebb1cc6dd2dcf8a4619d97d82daa1c6c43ff43d94eafe00c4eb903674b8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

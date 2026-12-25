@@ -1,0 +1,65 @@
+{
+  "id": "protokol-izmedju-ministarstva-poljoprivrede-sumarstva-i-vodoprivrede-republike-srbije-i-ge-2023",
+  "naziv": "Protokol između Ministarstva poljoprivrede, šumarstva i vodoprivrede Republike Srbije i Generalne uprave carina Narodne Republike Kine o inspekcijskim, karantinskim i veterinarsko-sanitarnim zahtevima za izvoz meda iz Republike Srbije u Narodnu Republiku Kinu",
+  "vrsta": "protokol",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIII POLjOPRIVREDA I RURALNI RAZVOJ",
+    "1. Veterinarstvo i zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-09-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/229011b8-e98a-4f0e-b81a-9fdc656eb725",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/229011b8-e98a-4f0e-b81a-9fdc656eb725?lawActId=436019",
+    "pis_guid": "229011b8-e98a-4f0e-b81a-9fdc656eb725",
+    "pis_id": 436019,
+    "verzija_guid": "BA9365B1-BA07-4C5F-BA1B-8E87DFD67340",
+    "eli": "/eli/rep/mu/ministarstva/protokol/2023/5/2",
+    "glasnici_u_pis": [
+      "5/2023"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e1c002ab3867c0794e98a2b8b4b1a7617633bc18870a11c7e8bcf9625e2c6fda",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

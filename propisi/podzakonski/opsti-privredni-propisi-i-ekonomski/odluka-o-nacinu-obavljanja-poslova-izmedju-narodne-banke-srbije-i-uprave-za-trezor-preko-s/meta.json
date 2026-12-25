@@ -1,0 +1,78 @@
+{
+  "id": "odluka-o-nacinu-obavljanja-poslova-izmedju-narodne-banke-srbije-i-uprave-za-trezor-preko-s",
+  "naziv": "Odluka o načinu obavljanja poslova između Narodne banke Srbije i Uprave za trezor preko sistema konsolidovanog računa trezora za devizna sredstva",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "14",
+        "34"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-deviznom-poslovanju",
+      "clanovi": [
+        "36"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "8. Devizno poslovanje i strana ulaganja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "78/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-09-11"
+    },
+    {
+      "broj": "36/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-04-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/71bb386c-ee43-4146-8136-e7b797c6afea",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/71bb386c-ee43-4146-8136-e7b797c6afea?lawActId=440009",
+    "pis_guid": "71bb386c-ee43-4146-8136-e7b797c6afea",
+    "pis_id": 440009,
+    "verzija_guid": "2f7abe77-5ceb-489e-ade0-1b2e49962ba2",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2015/78/2",
+    "glasnici_u_pis": [
+      "78/2015",
+      "36/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "68e1ee29d94344a4b184f007a67cd45d3ed256c94c3d55d20bd90d5067719b88",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

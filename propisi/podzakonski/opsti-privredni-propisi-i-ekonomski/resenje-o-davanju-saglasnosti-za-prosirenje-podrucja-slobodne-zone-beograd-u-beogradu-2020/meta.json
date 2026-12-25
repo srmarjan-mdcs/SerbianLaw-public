@@ -1,0 +1,81 @@
+{
+  "id": "resenje-o-davanju-saglasnosti-za-prosirenje-podrucja-slobodne-zone-beograd-u-beogradu-2020",
+  "naziv": "Rešenje o davanju saglasnosti za proširenje područja Slobodne zone „Beograd” u Beogradu",
+  "vrsta": "resenje",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-slobodnim-zonama",
+      "clanovi": [
+        "8",
+        "9"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "6. Slobodne zone"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-07-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "104/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dfc02180-dede-49ea-931d-1812a1a63507",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dfc02180-dede-49ea-931d-1812a1a63507?lawActId=433265",
+    "pis_guid": "dfc02180-dede-49ea-931d-1812a1a63507",
+    "pis_id": 433265,
+    "verzija_guid": "0C6CA809-FABC-419F-A948-92344062AD17",
+    "eli": "/eli/rep/sgrs/vlada/resenje/2020/104/49",
+    "glasnici_u_pis": [
+      "104/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9dcfe8fe3ee415d74d48c59540a19abe05315f91df21e146ed32026123117684",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 973 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

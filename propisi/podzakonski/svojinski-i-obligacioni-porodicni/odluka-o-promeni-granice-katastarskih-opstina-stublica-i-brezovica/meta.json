@@ -1,0 +1,69 @@
+{
+  "id": "odluka-o-promeni-granice-katastarskih-opstina-stublica-i-brezovica",
+  "naziv": "Odluka o promeni granice katastarskih opština Stublica i Brezovica",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-08-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "72/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e66b3327-4002-4bfe-9831-e344eb9829e3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e66b3327-4002-4bfe-9831-e344eb9829e3?lawActId=416855",
+    "pis_guid": "e66b3327-4002-4bfe-9831-e344eb9829e3",
+    "pis_id": 416855,
+    "verzija_guid": "5CB82D62-80DA-4F54-BA91-3969E1B81083",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2013/72/11",
+    "glasnici_u_pis": [
+      "72/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9e0f8b02290bd843e4aa88d5e50d21c95aac463f44ec5de88c1974507afeee24",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

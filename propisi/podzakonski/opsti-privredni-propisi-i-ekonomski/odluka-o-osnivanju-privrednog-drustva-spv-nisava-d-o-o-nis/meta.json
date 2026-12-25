@@ -1,0 +1,93 @@
+{
+  "id": "odluka-o-osnivanju-privrednog-drustva-spv-nisava-d-o-o-nis",
+  "naziv": "Odluka o osnivanju Privrednog društva „SPV NISAVA” d.o.o. Niš",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-posebnim-uslovima-za-realizaciju-projekta-izgradnje-stanova-za-pripadnike-snaga-be",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "11",
+        "141"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-01"
+    },
+    {
+      "broj": "65/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-08-02"
+    },
+    {
+      "broj": "116/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-11-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "116/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/22d7f237-9291-4704-a3db-0b04b4bbd6a6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/22d7f237-9291-4704-a3db-0b04b4bbd6a6?lawActId=440879",
+    "pis_guid": "22d7f237-9291-4704-a3db-0b04b4bbd6a6",
+    "pis_id": 440879,
+    "verzija_guid": "46eafda3-81d1-45b9-b924-50b8e42b84b7",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/6/2",
+    "glasnici_u_pis": [
+      "6/2019",
+      "65/2024",
+      "116/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e1f6745c9935a12d649f0d178137e10b12508a4786e00ca2e2c996b02d701bc4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "zakljucak-o-usvajanju-teksta-programa-finansijske-podrske-mera-i-aktivnosti-u-oblasti-ocuv",
+  "naziv": "Zaključak o usvajanju teksta Programa finansijske podrške, mera i aktivnosti u oblasti očuvanja i jačanja odnosa Republike Srbije i dijaspore kroz organizaciju kampova za mlade iz dijaspore i regiona u 2026. godini",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "32/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "32/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e3135201-8315-4afd-859f-7adb162e2c26",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e3135201-8315-4afd-859f-7adb162e2c26?lawActId=439939",
+    "pis_guid": "e3135201-8315-4afd-859f-7adb162e2c26",
+    "pis_id": 439939,
+    "verzija_guid": "99f32e97-b867-4017-81e0-bb2d0588e782",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2026/32/2",
+    "glasnici_u_pis": [
+      "32/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3b669cc4546cb62123d7188ed1f5a025aff5e2289ce750928a7f5f4374a32a95",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (2); njihov tekst je u prilogu, bez podele na odredbe"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

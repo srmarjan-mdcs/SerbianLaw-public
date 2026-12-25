@@ -1,0 +1,78 @@
+{
+  "id": "odluka-o-privremenim-merama-za-davaoce-finansijskog-lizinga-u-cilju-adekvatnog-upravljanja",
+  "naziv": "Odluka o privremenim merama za davaoce finansijskog lizinga u cilju adekvatnog upravljanja kreditnim rizikom u uslovima pandemije COVID-19",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-finansijskom-lizingu",
+      "clanovi": [
+        "13i"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "4",
+        "14"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "11. Opšti obligacioni odnosi, finansijski lizing i faktoring"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "150/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-14"
+    },
+    {
+      "broj": "21/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-03-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e6a94865-f761-4aa9-8c09-589e10cc3298",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e6a94865-f761-4aa9-8c09-589e10cc3298?lawActId=431844",
+    "pis_guid": "e6a94865-f761-4aa9-8c09-589e10cc3298",
+    "pis_id": 431844,
+    "verzija_guid": "61925125-3C20-4643-9665-F85D32CDC16A",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2020/150/2",
+    "glasnici_u_pis": [
+      "150/2020",
+      "21/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b6d21911babe4123ccb15e7b0ef57d89e48cb550755f266826828aea0e5b2805",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

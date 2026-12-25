@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-visini-naknada-za-pokrice-troskova-obavezne-dezinfekcije-motornih-vozila-prilikom",
+  "naziv": "Odluka o visini naknada za pokriće troškova obavezne dezinfekcije motornih vozila prilikom ulaska u Saveznu Republiku Jugoslaviju iz Republike Makedonije, Republike Bugarske, Republike Rumunije, Republike Mađarske, Republike Hrvatske, Federacije Bosne i Hercegovine i Republike Albanije",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 99. tačka 4. Ustava Savezne Republike Jugoslavije, a u vezi sa članom 52. tačka 1. Zakona o zaštiti životinja od zaraznih bolesti koje ugrožavaju celu zemlju (“Službeni list SFRJ”, br. 43/86 i 53/91 i “Službeni list SRJ”, br. 28/96), Savezna vlada donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "2. Zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-04-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/23d6a6d6-2139-4141-88f3-be67f2665bd4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/23d6a6d6-2139-4141-88f3-be67f2665bd4?lawActId=419113",
+    "pis_guid": "23d6a6d6-2139-4141-88f3-be67f2665bd4",
+    "pis_id": 419113,
+    "verzija_guid": "38CDF64B-5103-4FE2-AF9F-DD455111FDB7",
+    "eli": "/eli/rep/slsrj/vlada/odluka/2001/17/4",
+    "glasnici_u_pis": [
+      "17/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e4d5e52cee5374fc7d3723f9033310f04403b4e2f62533cb6d1059862b88c439",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 4/2001, 17/2001; registar: 17/2001"
+    }
+  ]
+}

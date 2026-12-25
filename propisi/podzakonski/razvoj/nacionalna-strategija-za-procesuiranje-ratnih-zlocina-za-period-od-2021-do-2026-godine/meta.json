@@ -1,0 +1,66 @@
+{
+  "id": "nacionalna-strategija-za-procesuiranje-ratnih-zlocina-za-period-od-2021-do-2026-godine",
+  "naziv": "Nacionalna strategija za procesuiranje ratnih zločina za period od 2021. do 2026. godine",
+  "vrsta": "nacionalna",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "97/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-10-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "97/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/194e257d-234c-4c07-aaf7-e7b0ecb29e35",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/194e257d-234c-4c07-aaf7-e7b0ecb29e35?lawActId=432860",
+    "pis_guid": "194e257d-234c-4c07-aaf7-e7b0ecb29e35",
+    "pis_id": 432860,
+    "verzija_guid": "9212D2A0-0CAE-429A-BBC2-FFF3F4F44978",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2021/97/1",
+    "glasnici_u_pis": [
+      "97/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7a273e99418ed81ed8110a2258a7fd0510fd9ef11fa4473841a79bb5dc8e36f2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

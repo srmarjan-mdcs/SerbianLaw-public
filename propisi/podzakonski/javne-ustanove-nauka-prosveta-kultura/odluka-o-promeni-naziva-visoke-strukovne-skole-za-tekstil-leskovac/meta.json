@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-promeni-naziva-visoke-strukovne-skole-za-tekstil-leskovac",
+  "naziv": "Odluka o promeni naziva Visoke strukovne škole za tekstil Leskovac",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-visokom-obrazovanju",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-01-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b0029f87-ce1b-4126-9c18-f402ebe6ceba",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b0029f87-ce1b-4126-9c18-f402ebe6ceba?lawActId=417774",
+    "pis_guid": "b0029f87-ce1b-4126-9c18-f402ebe6ceba",
+    "pis_id": 417774,
+    "verzija_guid": "4DB763EE-A25C-4422-884B-8BC81A2BF0CB",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2016/5/5",
+    "glasnici_u_pis": [
+      "5/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ba1781f69e42be907f455b6ba9e62e123f37fb3269eb606bb415efd2de7b0c09",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

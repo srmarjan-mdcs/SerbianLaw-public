@@ -1,0 +1,83 @@
+{
+  "id": "odluka-o-nacinu-obracuna-i-placanja-zatezne-kamate-na-neblagovremeno-placene-obaveze-banak",
+  "naziv": "Odluka o načinu obračuna i plaćanja zatezne kamate na neblagovremeno plaćene obaveze banaka po osnovu premije osiguranja depozita fizičkih lica, preduzetnika, mikro, malih i srednjih pravnih lica",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-agenciji-za-osiguranje-depozita",
+      "clanovi": [
+        "13"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-osiguranju-depozita",
+      "clanovi": [
+        "1"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-04-24"
+    },
+    {
+      "broj": "83/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-09-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "83/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fda43e9a-3ee6-486c-aff1-dd7431cf051c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fda43e9a-3ee6-486c-aff1-dd7431cf051c?lawActId=423864",
+    "pis_guid": "fda43e9a-3ee6-486c-aff1-dd7431cf051c",
+    "pis_id": 423864,
+    "verzija_guid": "30E57240-2D56-4DB3-B967-B12880A324AD",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2015/37/2",
+    "glasnici_u_pis": [
+      "37/2015",
+      "83/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "be47187583fdc7081da99421490fb8cbe464cdc75c9f43e5e50055a211b05a35",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

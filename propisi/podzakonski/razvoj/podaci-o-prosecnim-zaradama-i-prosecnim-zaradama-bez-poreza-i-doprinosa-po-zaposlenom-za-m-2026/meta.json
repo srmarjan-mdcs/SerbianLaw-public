@@ -1,0 +1,67 @@
+{
+  "id": "podaci-o-prosecnim-zaradama-i-prosecnim-zaradama-bez-poreza-i-doprinosa-po-zaposlenom-za-m-2026",
+  "naziv": "Podaci o prosečnim zaradama i prosečnim zaradama bez poreza i doprinosa po zaposlenom, za mart 2026. godine",
+  "vrsta": "podaci",
+  "donosilac": "Republički zavod za statistiku",
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "2. Statistika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-05-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/830f81e5-df7c-42cb-9fd7-f87e6baa20da",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/830f81e5-df7c-42cb-9fd7-f87e6baa20da?lawActId=440160",
+    "pis_guid": "830f81e5-df7c-42cb-9fd7-f87e6baa20da",
+    "pis_id": 440160,
+    "verzija_guid": "3f80c803-6a51-4ecb-af81-65f2e899fa72",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/podatak/2026/49/1",
+    "glasnici_u_pis": [
+      "49/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "be4d3a16b3f325d1926b0cba50d6c95c5bb6eaab0d439249303da89ea648a2b5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva tačaka: 2"
+    },
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 618 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "akcioni-plan-za-sprovodjenje-strategije-zastite-potrosaca-za-period-2019-2024-godine-u-per",
+  "naziv": "Akcioni plan za sprovođenje Strategije zaštite potrošača za period 2019–2024. godine, u periodu 2023. i 2024. godine",
+  "vrsta": "akcioni",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zastiti-potrosaca",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o zaštiti potrošača",
+      "pis_id": 432708,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina, javne nabavke i zaštita potrošača"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "91/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "91/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3b71f8f6-df7a-4897-bb41-bda6dfeaa705",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3b71f8f6-df7a-4897-bb41-bda6dfeaa705?lawActId=436222",
+    "pis_guid": "3b71f8f6-df7a-4897-bb41-bda6dfeaa705",
+    "pis_id": 436222,
+    "verzija_guid": "5FC1BE1E-3CE6-4C26-B686-95B89AEDF453",
+    "eli": "/eli/rep/sgrs/vlada/drugiakt/2023/91/1",
+    "glasnici_u_pis": [
+      "91/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "27b849777bd8ff6518d13e2100e8a3e2795040c537c823428368a597c3d25b44",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

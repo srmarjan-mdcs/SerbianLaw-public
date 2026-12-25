@@ -1,0 +1,98 @@
+{
+  "id": "odluka-o-obrazovanju-upravnog-odbora-projekta-unapredjenja-trgovine-i-saobracaja-zapadnog",
+  "naziv": "Odluka o obrazovanju Upravnog odbora Projekta unapređenja trgovine i saobraćaja Zapadnog Balkana uz primenu višefaznog programskog pristupa",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "3. Vojna oprema, naoružanje i roba dvostruke namene"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "75/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-05-15"
+    },
+    {
+      "broj": "156/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-12-25"
+    },
+    {
+      "broj": "74/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-07-23"
+    },
+    {
+      "broj": "13/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-02-04"
+    },
+    {
+      "broj": "107/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-09-16"
+    },
+    {
+      "broj": "27/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/76a289b7-7a36-45a9-a348-5bf2b548e478",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/76a289b7-7a36-45a9-a348-5bf2b548e478?lawActId=438435",
+    "pis_guid": "76a289b7-7a36-45a9-a348-5bf2b548e478",
+    "pis_id": 438435,
+    "verzija_guid": "0af03ddf-4935-41d1-96c0-127e899b968a",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2020/75/3",
+    "glasnici_u_pis": [
+      "75/2020",
+      "156/2020",
+      "74/2021",
+      "13/2022",
+      "107/2022",
+      "27/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b1a264c65a45e56d56cb558ad44b4d3e297c8c5a86e2a31bd974ad43ca76acae",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-grupaciji-odbrambena-industrija-srbije"
+    ]
+  }
+}

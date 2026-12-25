@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-pravnim-posledicama-prestanka-savezne-javne-ustanove-radio-jugoslavija",
+  "naziv": "Odluka o pravnim posledicama prestanka Savezne javne ustanove Radio-Jugoslavija",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnom-informisanju-i-medijima",
+      "clanovi": [
+        "148"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "9. Informisanje i oglašavanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "67/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-07-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "67/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/10906527-258f-4955-86a7-1438cc178d4a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/10906527-258f-4955-86a7-1438cc178d4a?lawActId=388672",
+    "pis_guid": "10906527-258f-4955-86a7-1438cc178d4a",
+    "pis_id": 388672,
+    "verzija_guid": "5F68965D-B489-4CEC-93CC-F78FBBC5A683",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2015/67/2",
+    "glasnici_u_pis": [
+      "67/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7fb8918441424f6eeececfde0268e5f160231e7b759bb3cdf4b651388427eb8b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

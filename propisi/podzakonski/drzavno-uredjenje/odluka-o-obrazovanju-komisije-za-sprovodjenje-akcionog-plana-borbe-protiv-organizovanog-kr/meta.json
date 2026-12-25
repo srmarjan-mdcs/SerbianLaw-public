@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-obrazovanju-komisije-za-sprovodjenje-akcionog-plana-borbe-protiv-organizovanog-kr",
+  "naziv": "Odluka o obrazovanju Komisije za sprovođenje akcionog plana borbe protiv organizovanog kriminala",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "26"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "132/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-12-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "132/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/78b9ff1c-1004-43de-b236-c4e487cc3a94",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/78b9ff1c-1004-43de-b236-c4e487cc3a94?lawActId=410206",
+    "pis_guid": "78b9ff1c-1004-43de-b236-c4e487cc3a94",
+    "pis_id": 410206,
+    "verzija_guid": "60BD1D50-D3C6-4D02-B524-6446FE6EBD83",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2004/132/5",
+    "glasnici_u_pis": [
+      "132/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0163931fbf38769d7449e3983f2109dc57b8debc6c8ac5977c81179543b7463f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

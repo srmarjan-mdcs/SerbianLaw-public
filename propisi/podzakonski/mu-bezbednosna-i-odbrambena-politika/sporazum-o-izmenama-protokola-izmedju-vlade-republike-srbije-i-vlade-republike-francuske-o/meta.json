@@ -1,0 +1,61 @@
+{
+  "id": "sporazum-o-izmenama-protokola-izmedju-vlade-republike-srbije-i-vlade-republike-francuske-o",
+  "naziv": "Sporazum o izmenama Protokola između Vlade Republike Srbije i Vlade Republike Francuske o readmisiji lica koja nezakonito borave od 18. septembra 2007. godine",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "8. Migraciona politika, izbeglice i raseljena lica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/de465837-0034-489c-abdb-588663cf00a2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/de465837-0034-489c-abdb-588663cf00a2?lawActId=409151",
+    "pis_guid": "de465837-0034-489c-abdb-588663cf00a2",
+    "pis_id": 409151,
+    "verzija_guid": "698E8B02-71A4-4E44-89F3-C3F8AFE9C4EC",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2015/24/1",
+    "glasnici_u_pis": [
+      "24/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "403ba5279e03116428355a4fa8553e637ee49c333ad22927b51955b54f28898a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

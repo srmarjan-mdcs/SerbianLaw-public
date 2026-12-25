@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-zameni-poljoprivrednog-zemljista-u-drzavnoj-svojini-05-broj-464-5043-2026",
+  "naziv": "Odluka o zameni poljoprivrednog zemljišta u državnoj svojini (05 broj 464-5043/2026)",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-poljoprivrednom-zemljistu",
+      "clanovi": [
+        "73"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "1. Zemljište"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-05-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c6f66748-8760-406c-8e8a-34dcb92542ee",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c6f66748-8760-406c-8e8a-34dcb92542ee?lawActId=440163",
+    "pis_guid": "c6f66748-8760-406c-8e8a-34dcb92542ee",
+    "pis_id": 440163,
+    "verzija_guid": "3a9f4884-fb3a-4426-b3b3-ee59f331eea0",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/49/2",
+    "glasnici_u_pis": [
+      "49/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f25b41d0ecd519b231a6fb46a7df21c303a1918b4f13101abf37ea1a07c3ddca",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

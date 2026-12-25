@@ -1,0 +1,87 @@
+{
+  "id": "odluka-o-obrazovanju-koordinacionog-tela-za-procenu-uskladjenosti-posebnih-zakona-sa-zakon",
+  "naziv": "Odluka o obrazovanju Koordinacionog tela za procenu usklađenosti posebnih zakona sa Zakonom o upravljanju privrednim društvima koja su u vlasništvu Republike Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-upravljanju-privrednim-drustvima-koja-su-u-vlasnistvu-republike-srbije",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Uredba o načelima za unutrašnje uređenje i sistematizaciju radnih mesta u ministarstvima, posebnim organizacijama i službama Vlade",
+      "pis_id": 431882,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "1. Privredna društva, preduzeća i preduzetnici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-11-15"
+    },
+    {
+      "broj": "80/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-10-04"
+    },
+    {
+      "broj": "57/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-06-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "57/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9c3d298e-c8dc-4b05-88a5-6edd64fe4895",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9c3d298e-c8dc-4b05-88a5-6edd64fe4895?lawActId=440280",
+    "pis_guid": "9c3d298e-c8dc-4b05-88a5-6edd64fe4895",
+    "pis_id": 440280,
+    "verzija_guid": "80de80fe-d02a-4777-a98d-686cf4c32dae",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/101/1",
+    "glasnici_u_pis": [
+      "101/2023",
+      "80/2024",
+      "57/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9e91cb10f1a5411f0d0c032b422a82f1ebfe8de0f97cfcf8aac7ebc59f8ef079",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

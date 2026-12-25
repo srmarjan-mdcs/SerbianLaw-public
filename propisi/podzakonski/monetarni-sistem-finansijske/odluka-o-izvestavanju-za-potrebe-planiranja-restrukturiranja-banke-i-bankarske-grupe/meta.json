@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-izvestavanju-za-potrebe-planiranja-restrukturiranja-banke-i-bankarske-grupe",
+  "naziv": "Odluka o izveštavanju za potrebe planiranja restrukturiranja banke i bankarske grupe",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "15a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-bankama",
+      "clanovi": [
+        "128v"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "2. Banke i druge finansijske organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-06-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a7a7a67b-8eca-4a9f-8e2d-2bba2ef1ddaf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a7a7a67b-8eca-4a9f-8e2d-2bba2ef1ddaf?lawActId=438745",
+    "pis_guid": "a7a7a67b-8eca-4a9f-8e2d-2bba2ef1ddaf",
+    "pis_id": 438745,
+    "verzija_guid": "78bdaf94-29b3-4789-b835-5c69b08d9acd",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2025/51/11",
+    "glasnici_u_pis": [
+      "51/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "35faba37893ac848126b1c16430fc98c8ab2acb01db76582ff6d4ba2c88ab708",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

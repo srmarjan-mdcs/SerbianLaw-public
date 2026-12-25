@@ -1,0 +1,73 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-aneksa-1-sporazuma-izmedju-vlade-republike-srbije-i-2026",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Aneksa 1 Sporazuma između Vlade Republike Srbije i Vlade Republike Francuske o aktivnostima Francuske za razvoj i institucije PROPARCO u Srbiji",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IX PRAVO PRIVREDNIH DRUŠTAVA I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "4. Međunarodna privredna i tehnička saradnja",
+    "4.2 Akti objavljeni u periodu od 2016. do 2025."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-03-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/560d0c4c-60c4-4061-bca3-eef607a7b350",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/560d0c4c-60c4-4061-bca3-eef607a7b350?lawActId=439860",
+    "pis_guid": "560d0c4c-60c4-4061-bca3-eef607a7b350",
+    "pis_id": 439860,
+    "verzija_guid": "b560a97d-b642-4bd8-83ee-4bc9236d169c",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2026/2/4",
+    "glasnici_u_pis": [
+      "2/2026"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b8a8aae4a43d5583a4564410e8b3eef99da6d3798625449a8c60f04b75a74cf4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 566 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

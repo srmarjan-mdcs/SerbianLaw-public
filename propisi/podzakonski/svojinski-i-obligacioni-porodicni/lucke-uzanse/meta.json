@@ -1,0 +1,65 @@
+{
+  "id": "lucke-uzanse",
+  "naziv": "Lučke uzanse",
+  "vrsta": "lucke",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "11. Opšti obligacioni odnosi, finansijski lizing i faktoring"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/1951",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1951-01-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/1951",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cf7316d1-a3fb-4f2f-a7df-f7fd0dc1f1b8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cf7316d1-a3fb-4f2f-a7df-f7fd0dc1f1b8?lawActId=425564",
+    "pis_guid": "cf7316d1-a3fb-4f2f-a7df-f7fd0dc1f1b8",
+    "pis_id": 425564,
+    "verzija_guid": "A423C1CB-7257-4F70-A98C-B8B80268FD3D",
+    "eli": "/eli/rep/slfnrj/ostalidonosioci/ostalo/1951/2/1",
+    "glasnici_u_pis": [
+      "2/1951"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6e3bd6554a9943e794086d3b3fe3eea31e7d194224a1992dfa6a6c34547b431e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 2 brojeva tačaka: 12, 20"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

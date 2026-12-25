@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-nacinu-postupku-i-rokovima-vodjenja-knjigovodstvenih-evidencija-sprovodjenja-razd",
+  "naziv": "Odluka o načinu, postupku i rokovima vođenja knjigovodstvenih evidencija, sprovođenja razdvajanja računa po delatnostima i dostave podataka i dokumentacije za potrebe regulacije",
+  "vrsta": "odluka",
+  "donosilac": "Savet Agencije za energetiku Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "46",
+        "37"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-06-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6b8ca441-1032-4087-bdb1-69ed1987045a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6b8ca441-1032-4087-bdb1-69ed1987045a?lawActId=423261",
+    "pis_guid": "6b8ca441-1032-4087-bdb1-69ed1987045a",
+    "pis_id": 423261,
+    "verzija_guid": "8A63AD12-1E60-4CFE-8003-A025D9F4C8E6",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2014/65/1",
+    "glasnici_u_pis": [
+      "65/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f6f232cf4bb9ea4256dc08d0e53f263f7118cf87311235710d796286770a03f5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "odluka-o-odredjivanju-robe-za-ciji-je-uvoz-izvoz-odnosno-tranzit-propisano-pribavljanje-od",
+  "naziv": "Odluka o određivanju robe za čiji je uvoz, izvoz, odnosno tranzit propisano pribavljanje određenih isprava",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnotrgovinskom-poslovanju",
+      "clanovi": [
+        "14"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "7. Spoljnotrgovinsko poslovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "59/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-05-20"
+    },
+    {
+      "broj": "107/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-09-16"
+    },
+    {
+      "broj": "3/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-01-20"
+    },
+    {
+      "broj": "27/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "85/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-06"
+    },
+    {
+      "broj": "120/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-12-29"
+    },
+    {
+      "broj": "13/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-02-14"
+    },
+    {
+      "broj": "16/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-02-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6e326d12-f4dc-4088-a418-ece315531e0c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6e326d12-f4dc-4088-a418-ece315531e0c?lawActId=439760",
+    "pis_guid": "6e326d12-f4dc-4088-a418-ece315531e0c",
+    "pis_id": 439760,
+    "verzija_guid": "f5e61186-c323-4b48-9b50-22ce825da5f9",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/59/2",
+    "glasnici_u_pis": [
+      "59/2022",
+      "107/2022",
+      "3/2023",
+      "27/2023",
+      "85/2023",
+      "120/2023",
+      "13/2025",
+      "16/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "815a338bffe59b74cea421ac6e2e9eab0dc6d5149608eaf00d6251e4b2d942c2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[27/2023].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 59/2022, 107/2022, 3/2023, 85/2023, 120/2023, 13/2025, 16/2026; registar: 59/2022, 107/2022, 3/2023, 27/2023, 85/2023, 120/2023, 13/2025, 16/2026"
+    }
+  ]
+}

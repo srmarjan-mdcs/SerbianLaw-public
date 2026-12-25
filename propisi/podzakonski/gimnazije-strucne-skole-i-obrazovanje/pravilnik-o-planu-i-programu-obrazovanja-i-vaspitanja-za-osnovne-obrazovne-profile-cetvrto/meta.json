@@ -1,0 +1,71 @@
+{
+  "id": "pravilnik-o-planu-i-programu-obrazovanja-i-vaspitanja-za-osnovne-obrazovne-profile-cetvrto",
+  "naziv": "Pravilnik o planu i programu obrazovanja i vaspitanja za osnovne obrazovne profile četvrtog stepena stručne spreme u prirodno-matematičkoj struci",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "PROPISI IZ OBLASTI PROSVETE",
+    "III GIMNAZIJE, STRUČNE ŠKOLE I OBRAZOVANjE ODRASLIH",
+    "2. Stručne škole",
+    "2.4 Prirodno-matematička struka"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/1990",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/1990",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e71b66c4-0d1d-4ecc-b127-9b824d6ff48a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e71b66c4-0d1d-4ecc-b127-9b824d6ff48a?lawActId=408189",
+    "pis_guid": "e71b66c4-0d1d-4ecc-b127-9b824d6ff48a",
+    "pis_id": 408189,
+    "verzija_guid": "982B77D0-C05D-4737-90D4-1BEB6EC6D01C",
+    "eli": "/eli/rep/pg/ministarstva/pravilnik/1990/1/6",
+    "glasnici_u_pis": [
+      "1/1990"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "343011ac6c41965a77ac08911479620db653d35ce35186081f59d60efdabeac7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[1/1990].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    },
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 368 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

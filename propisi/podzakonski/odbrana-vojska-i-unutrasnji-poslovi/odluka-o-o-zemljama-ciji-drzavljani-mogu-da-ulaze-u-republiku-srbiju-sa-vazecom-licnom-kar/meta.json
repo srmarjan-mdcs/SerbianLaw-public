@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-o-zemljama-ciji-drzavljani-mogu-da-ulaze-u-republiku-srbiju-sa-vazecom-licnom-kar",
+  "naziv": "Odluka o o zemljama čiji državljani mogu da ulaze u Republiku Srbiju sa važećom ličnom kartom",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strancima",
+      "clanovi": [
+        "12"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "9. Boravak stranaca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "38/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-06-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "38/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5284a1d3-df57-4c0c-b3fb-9f43362b66fa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5284a1d3-df57-4c0c-b3fb-9f43362b66fa?lawActId=416576",
+    "pis_guid": "5284a1d3-df57-4c0c-b3fb-9f43362b66fa",
+    "pis_id": 416576,
+    "verzija_guid": "FFD6B6CC-3B04-4758-AF0E-85CD97756E4C",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2010/38/7",
+    "glasnici_u_pis": [
+      "38/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4a55b35fd7b8a66e2e4c84a7f108ebbac2ddf40b921a2c2874a562c5ee04b254",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 620 znakova"
+    }
+  ]
+}

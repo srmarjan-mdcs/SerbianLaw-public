@@ -1,0 +1,83 @@
+{
+  "id": "odluka-o-utvrdjivanju-boje-glasackog-listica-i-boje-kontrolnog-lista-za-proveru-ispravnost",
+  "naziv": "Odluka o utvrđivanju boje glasačkog listića i boje kontrolnog lista za proveru ispravnosti glasačke kutije, za glasanje na izborima za predsednika Republike, raspisanim za 27. decembar 2026. godine",
+  "vrsta": "odluka",
+  "donosilac": "Republička izborna komisija",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zipr",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zinp",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "uputstvo-o-jedinstvenim-standardima-za-izborni-materijal-preciscen-tekst",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "13. Izbori, referendum i narodna inicijativa"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "119/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-11-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "119/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c9f91ea8-a973-4aa4-bb1f-4b63c3b9662d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c9f91ea8-a973-4aa4-bb1f-4b63c3b9662d?lawActId=440887",
+    "pis_guid": "c9f91ea8-a973-4aa4-bb1f-4b63c3b9662d",
+    "pis_id": 440887,
+    "verzija_guid": "14e02a79-d740-4958-9cbb-c373b882386a",
+    "eli": "/eli/rep/sgrs/izbornakomisija/odluka/2026/119/1",
+    "glasnici_u_pis": [
+      "119/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d49d049461bbb1bf874812b37e9476a38c0c85f5749f244f73a4feb0e9446ec2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

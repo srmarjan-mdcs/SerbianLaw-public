@@ -1,0 +1,72 @@
+{
+  "id": "odluka-o-donosenju-metodologije-za-odredjivanje-troskova-prikljucenja-na-sistem-za-transpo",
+  "naziv": "Odluka o donošenju Metodologije za određivanje troškova priključenja na sistem za transport i distribuciju prirodnog gasa",
+  "vrsta": "odluka",
+  "donosilac": "Savet Agencije za energetiku Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "50"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "42/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-04-22"
+    },
+    {
+      "broj": "140/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-12-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "140/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0c15dd14-1f8d-493b-b16b-7a6a9b2d5ba9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0c15dd14-1f8d-493b-b16b-7a6a9b2d5ba9?lawActId=434832",
+    "pis_guid": "0c15dd14-1f8d-493b-b16b-7a6a9b2d5ba9",
+    "pis_id": 434832,
+    "verzija_guid": "056CD940-3AB1-4FB0-A2C7-5759E7534F7F",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2016/42/1",
+    "glasnici_u_pis": [
+      "42/2016",
+      "140/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "10199c9d155dcecffba439b96c7937670831a4bfa53db97cd6ab277850e5e4a3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

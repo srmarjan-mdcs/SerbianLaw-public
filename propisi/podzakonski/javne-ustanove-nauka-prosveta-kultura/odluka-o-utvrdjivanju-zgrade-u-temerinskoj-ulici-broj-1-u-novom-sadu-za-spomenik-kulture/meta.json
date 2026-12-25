@@ -1,0 +1,69 @@
+{
+  "id": "odluka-o-utvrdjivanju-zgrade-u-temerinskoj-ulici-broj-1-u-novom-sadu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju zgrade u Temerinskoj ulici broj 1 u Novom Sadu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2013. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-04-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "33/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bbf054fb-cf70-464a-868a-04319f443c09",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bbf054fb-cf70-464a-868a-04319f443c09?lawActId=420679",
+    "pis_guid": "bbf054fb-cf70-464a-868a-04319f443c09",
+    "pis_id": 420679,
+    "verzija_guid": "49974996-7934-4CE8-9701-E4202ED1BCF3",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2013/33/9",
+    "glasnici_u_pis": [
+      "33/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e56ddab58ff0e5a6811651680bd484b0e481d383383c38266f711853b62a5645",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

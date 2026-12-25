@@ -1,0 +1,62 @@
+{
+  "id": "odluka-broj-2-2024-zajednickog-komiteta-regionalne-konvencije-o-pan-evro-mediteranskim-pre",
+  "naziv": "Odluka broj 2/2024 Zajedničkog komiteta Regionalne konvencije o pan-evro-mediteranskim preferencijalnim pravilima o poreklu",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina",
+    "1.1 Akti objavljeni u periodu od 2005."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-12-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/79478267-aa82-4455-998a-97bcd246d2d0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/79478267-aa82-4455-998a-97bcd246d2d0?lawActId=438103",
+    "pis_guid": "79478267-aa82-4455-998a-97bcd246d2d0",
+    "pis_id": 438103,
+    "verzija_guid": "649daf8e-98f1-467c-bec6-6a82b75b23f1",
+    "eli": "/eli/rep/mu/ministarstva/odluka/2024/10/2",
+    "glasnici_u_pis": [
+      "10/2024"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2805a4b01903bb5ec9085c8e117a28ee1b4ac2618119957d2e3622564bcd089b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "strategija-razvoja-industrije-informacionih-tehnologija-za-period-od-2017-do-2020-godine",
+  "naziv": "Strategija razvoja industrije informacionih tehnologija za period od 2017. do 2020. godine",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "3. Informacione tehnologije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "95/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-11-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2db39af8-90b2-4754-b64c-cd3bbc8101f3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2db39af8-90b2-4754-b64c-cd3bbc8101f3?lawActId=418798",
+    "pis_guid": "2db39af8-90b2-4754-b64c-cd3bbc8101f3",
+    "pis_id": 418798,
+    "verzija_guid": "9153727D-2272-4333-923D-218BD514F810",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2016/95/1",
+    "glasnici_u_pis": [
+      "95/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "53e681afa4cf140122a03ac47917ee2581b566278588ca4430e3da8e2a066fb9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

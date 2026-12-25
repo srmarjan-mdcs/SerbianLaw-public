@@ -1,0 +1,77 @@
+{
+  "id": "odluka-o-izmenama-i-dopunama-osnivackog-akta-drustvenog-preduzeca-za-profesionalno-osposob",
+  "naziv": "Odluka o izmenama i dopunama osnivačkog akta Društvenog preduzeća za profesionalno osposobljavanje i zapošljavanje invalidnih lica „Plast-Metal” Kraljevo",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "104"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-profesionalnoj-rehabilitaciji-i-zaposljavanju-osoba-sa-invaliditetom",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "29/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-05-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "29/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2e54d09d-c2eb-46cf-928f-c416c87a802f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2e54d09d-c2eb-46cf-928f-c416c87a802f?lawActId=418017",
+    "pis_guid": "2e54d09d-c2eb-46cf-928f-c416c87a802f",
+    "pis_id": 418017,
+    "verzija_guid": "B35BC28A-C439-4E19-83BD-0E69856D428D",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2010/29/2",
+    "glasnici_u_pis": [
+      "29/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ccb5c4ff407c1d1f7e51fe0095868c45d694836dcd094da046c88ac883177524",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

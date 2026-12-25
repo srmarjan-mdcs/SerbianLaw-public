@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-promeni-granice-katastarskih-opstina-becej-i-backo-petrovo-selo",
+  "naziv": "Odluka o promeni granice katastarskih opština Bečej i Bačko Petrovo Selo",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-04-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e84378c6-6c96-43a7-83fb-0fbc2ad85970",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e84378c6-6c96-43a7-83fb-0fbc2ad85970?lawActId=416849",
+    "pis_guid": "e84378c6-6c96-43a7-83fb-0fbc2ad85970",
+    "pis_id": 416849,
+    "verzija_guid": "1AFD63B2-FEC3-46A6-8BAB-F252D74AD81E",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2016/44/3",
+    "glasnici_u_pis": [
+      "44/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ddf35de1076bf1a72bf13e3f6f595565c44779e8d126051d85f90fd8d1b36665",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

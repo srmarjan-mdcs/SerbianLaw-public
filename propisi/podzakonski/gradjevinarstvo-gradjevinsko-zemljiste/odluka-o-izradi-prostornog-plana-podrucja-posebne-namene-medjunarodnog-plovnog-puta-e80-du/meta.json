@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-medjunarodnog-plovnog-puta-e80-du",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene međunarodnog plovnog puta E80 – Dunav (Panevropski koridor VII) ",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-01-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/380fc926-84f5-44d8-a065-5f021243f9cd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/380fc926-84f5-44d8-a065-5f021243f9cd?lawActId=418120",
+    "pis_guid": "380fc926-84f5-44d8-a065-5f021243f9cd",
+    "pis_id": 418120,
+    "verzija_guid": "F218A0CB-41FC-4342-AC7C-F4AFF0DBC811",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2010/3/4",
+    "glasnici_u_pis": [
+      "3/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b24b348eebc41d8466947a2a158ef9bf49e09356b045f16accc6296bdbf18233",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

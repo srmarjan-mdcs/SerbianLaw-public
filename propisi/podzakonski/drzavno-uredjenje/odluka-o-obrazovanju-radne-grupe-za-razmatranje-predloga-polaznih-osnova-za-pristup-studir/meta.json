@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-razmatranje-predloga-polaznih-osnova-za-pristup-studir",
+  "naziv": "Odluka o obrazovanju Radne grupe za razmatranje predloga polaznih osnova za pristup studiranju i prijemu u visoko obrazovanje na Zapadnom Balkanu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-08-04"
+    },
+    {
+      "broj": "77/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-09-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "77/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/03590733-2ca6-4da4-8327-e77bf78a7924",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/03590733-2ca6-4da4-8327-e77bf78a7924?lawActId=436004",
+    "pis_guid": "03590733-2ca6-4da4-8327-e77bf78a7924",
+    "pis_id": 436004,
+    "verzija_guid": "14038328-4D8E-4078-9F46-2E9350344D53",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/65/2",
+    "glasnici_u_pis": [
+      "65/2023",
+      "77/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a275d5dee0d4e2e77d8e1c311665651a4dd774acfe6188f326a83263bb59f6d2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

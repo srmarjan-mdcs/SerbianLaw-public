@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-promeni-granica-katastarskih-opstina-babusnica-izvor-i-suracevo",
+  "naziv": "Odluka o promeni granica katastarskih opština Babušnica, Izvor i Suračevo",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "34/1999",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1999-07-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "34/1999",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/10cfdafe-bfcb-43ca-afe8-a4f3c092517f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/10cfdafe-bfcb-43ca-afe8-a4f3c092517f?lawActId=416961",
+    "pis_guid": "10cfdafe-bfcb-43ca-afe8-a4f3c092517f",
+    "pis_id": 416961,
+    "verzija_guid": "86108775-E09C-48D4-8825-AEBE6A176418",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1999/34/1",
+    "glasnici_u_pis": [
+      "34/1999"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1f07bfbd7169beeb2a69eafcfdf9b4568c19ab342b9d1a01ac53c3f9108e3626",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

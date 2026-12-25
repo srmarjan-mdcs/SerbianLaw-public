@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-osnivanju-odbora-za-upravljanje-apeks-zajmom-za-mala-i-srednja-preduzeca-i-druge",
+  "naziv": "Odluka o osnivanju Odbora za upravljanje Apeks zajmom za mala i srednja preduzeća i druge prioritete",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "6",
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-04-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bfb60213-f5a8-4c62-a2e2-b107b6f6a77b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bfb60213-f5a8-4c62-a2e2-b107b6f6a77b?lawActId=422457",
+    "pis_guid": "bfb60213-f5a8-4c62-a2e2-b107b6f6a77b",
+    "pis_id": 422457,
+    "verzija_guid": "DAD214C4-9DB1-4A1C-A106-619A2E40E21B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2017/36/2",
+    "glasnici_u_pis": [
+      "36/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9b59dabd451a3fe99265d45c5b4726a52d576e5501012450557c2469317bf4b3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

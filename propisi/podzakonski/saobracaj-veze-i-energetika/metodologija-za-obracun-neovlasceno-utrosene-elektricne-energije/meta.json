@@ -1,0 +1,74 @@
+{
+  "id": "metodologija-za-obracun-neovlasceno-utrosene-elektricne-energije",
+  "naziv": "Metodologija za obračun neovlašćeno utrošene električne energije",
+  "vrsta": "metodologija",
+  "donosilac": "Savet Agencije za energetiku Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "50",
+        "39"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "90/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-24"
+    },
+    {
+      "broj": "74/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-09-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "74/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/12990652-6d6a-43fa-b029-517565300ff8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/12990652-6d6a-43fa-b029-517565300ff8?lawActId=437537",
+    "pis_guid": "12990652-6d6a-43fa-b029-517565300ff8",
+    "pis_id": 437537,
+    "verzija_guid": "159f897f-3e8c-4b7f-b5fd-bd01d1b29cb4",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/metodologija/2023/90/1",
+    "glasnici_u_pis": [
+      "90/2023",
+      "74/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9d653e3fdf40273371c8f41d758e91c59440e8450f4e9d77f4a672c81ef83ab2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

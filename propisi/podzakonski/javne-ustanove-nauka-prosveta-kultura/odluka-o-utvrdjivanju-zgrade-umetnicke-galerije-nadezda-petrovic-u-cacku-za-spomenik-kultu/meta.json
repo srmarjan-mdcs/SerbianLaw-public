@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-utvrdjivanju-zgrade-umetnicke-galerije-nadezda-petrovic-u-cacku-za-spomenik-kultu",
+  "naziv": "Odluka o utvrđivanju zgrade Umetničke galerije „Nadežda Petrović“ u Čačku za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2004. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "140/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "140/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8db81828-b43f-4e13-b3ba-928d28e5e73f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8db81828-b43f-4e13-b3ba-928d28e5e73f?lawActId=420799",
+    "pis_guid": "8db81828-b43f-4e13-b3ba-928d28e5e73f",
+    "pis_id": 420799,
+    "verzija_guid": "E7CFA81D-20C1-4C00-8206-EE12414E070B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2004/140/3",
+    "glasnici_u_pis": [
+      "140/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fe362d15ea01542cd3571679ffc9e758c918baa7d245d41331f24d09b5c4d410",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[140/2004].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 140/2004"
+    }
+  ]
+}

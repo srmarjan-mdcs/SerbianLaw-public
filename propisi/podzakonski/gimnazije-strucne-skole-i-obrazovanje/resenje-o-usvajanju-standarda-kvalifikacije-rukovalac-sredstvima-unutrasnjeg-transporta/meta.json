@@ -1,0 +1,70 @@
+{
+  "id": "resenje-o-usvajanju-standarda-kvalifikacije-rukovalac-sredstvima-unutrasnjeg-transporta",
+  "naziv": "Rešenje o usvajanju standarda kvalifikacije „Rukovalac sredstvima unutrašnjeg transporta”",
+  "vrsta": "resenje",
+  "donosilac": "Ministar prosvete, nauke i tehnološkog razvoja",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-nacionalnom-okviru-kvalifikacija-republike-srbije",
+      "clanovi": [
+        "29"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "PROPISI IZ OBLASTI PROSVETE",
+    "III GIMNAZIJE, STRUČNE ŠKOLE I OBRAZOVANjE ODRASLIH",
+    "4. Standardi kvalifikacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2fb62383-e5ae-441f-b1c8-7141f83069ab",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2fb62383-e5ae-441f-b1c8-7141f83069ab?lawActId=431438",
+    "pis_guid": "2fb62383-e5ae-441f-b1c8-7141f83069ab",
+    "pis_id": 431438,
+    "verzija_guid": "FCBDE8ED-3910-45DF-AE85-B67935B5644A",
+    "eli": "/eli/rep/pg/ministarstva/resenje/2020/19/16",
+    "glasnici_u_pis": [
+      "19/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "55de65032168ed98368b68825075bb3181370585230002b30b29ae651f67795b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 675 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

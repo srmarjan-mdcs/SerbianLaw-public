@@ -1,0 +1,65 @@
+{
+  "id": "eticki-kodeks-biohemicara",
+  "naziv": "Etički kodeks biohemičara",
+  "vrsta": "eticki",
+  "donosilac": "Skupština Komore biohemičara Srbije na Sednici održanoj 6. oktobra 2006. godine",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 7. tačka 1. Zakona o komorama, i člana 35. Statuta Komore biohemičara Srbije",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "8. Komore zdravstvenih radnika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "106/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-11-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "106/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ad3cd8fa-0f13-4581-a591-e1a92fbd4cf6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ad3cd8fa-0f13-4581-a591-e1a92fbd4cf6?lawActId=419749",
+    "pis_guid": "ad3cd8fa-0f13-4581-a591-e1a92fbd4cf6",
+    "pis_id": 419749,
+    "verzija_guid": "4839164D-ADAC-4128-A264-84D649DA8590",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/kodeks/2006/106/1",
+    "glasnici_u_pis": [
+      "106/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "396f61d84a6910a24f916ad79c7991e587d03cb8ae0b449afcaaa7c0b8f59757",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

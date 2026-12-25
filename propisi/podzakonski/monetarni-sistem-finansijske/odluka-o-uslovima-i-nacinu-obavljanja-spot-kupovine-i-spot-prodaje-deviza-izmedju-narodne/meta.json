@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-uslovima-i-nacinu-obavljanja-spot-kupovine-i-spot-prodaje-deviza-izmedju-narodne",
+  "naziv": "Odluka o uslovima i načinu obavljanja spot kupovine i spot prodaje deviza između Narodne banke Srbije i banaka",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "14"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "1. Narodna banka"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-02-18"
+    },
+    {
+      "broj": "18/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-03-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/901057b9-3120-461f-adc2-13abc5df32e5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/901057b9-3120-461f-adc2-13abc5df32e5?lawActId=419182",
+    "pis_guid": "901057b9-3120-461f-adc2-13abc5df32e5",
+    "pis_id": 419182,
+    "verzija_guid": "E73E607D-0825-466A-8005-C6A99A145D85",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2011/10/3",
+    "glasnici_u_pis": [
+      "10/2011",
+      "18/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cae5c1338ef70fc6fb1dda0f4abfe7821d4ae6bf0b76e9bb4f5633c615f85688",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

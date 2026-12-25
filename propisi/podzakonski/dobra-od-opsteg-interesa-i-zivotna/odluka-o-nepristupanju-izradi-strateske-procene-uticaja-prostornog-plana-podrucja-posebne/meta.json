@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-nepristupanju-izradi-strateske-procene-uticaja-prostornog-plana-podrucja-posebne",
+  "naziv": "Odluka o nepristupanju izradi strateške procene uticaja Prostornog plana područja posebne namene sa elementima detaljne regulacije za nepokretno kulturno dobro od izuzetnog značaja manastira Žiča i okoline na životnu sredinu",
+  "vrsta": "odluka",
+  "donosilac": "Agencija za prostorno planiranje i urbanizam Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "10"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-02-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0f882d47-419a-423a-a048-be3ac78e41a8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0f882d47-419a-423a-a048-be3ac78e41a8?lawActId=439799",
+    "pis_guid": "0f882d47-419a-423a-a048-be3ac78e41a8",
+    "pis_id": 439799,
+    "verzija_guid": "c2a4fbbc-6740-4cff-bcdc-92ff49b78526",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2026/19/2",
+    "glasnici_u_pis": [
+      "19/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ed40e8ed8ed2d2522ccf7af6013fc67bc774f593398eafb0dea3a344bf750376",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

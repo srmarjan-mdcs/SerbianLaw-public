@@ -1,0 +1,80 @@
+{
+  "id": "odluka-o-odredjivanju-prve-kragujevacke-gimnazije-za-skolu-od-posebnog-interesa-za-republi",
+  "naziv": "Odluka o određivanju Prve kragujevačke gimnazije za školu od posebnog interesa za Republiku Srbiju",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja",
+      "clanovi": [
+        "142"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "1. Osnovi obrazovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "113/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "113/2008",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a70b46e5-2599-4dbf-a637-921070f737b9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a70b46e5-2599-4dbf-a637-921070f737b9?lawActId=422572",
+    "pis_guid": "a70b46e5-2599-4dbf-a637-921070f737b9",
+    "pis_id": 422572,
+    "verzija_guid": "279B93CF-9668-47A5-B645-930CDA0E3095",
+    "eli": null,
+    "glasnici_u_pis": [
+      "113/2008"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e0e54aca3be7e34cb3e571464fdd1f12585bab99c16f1b012896d7a1b59d2e42",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[113/2008].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 113/2008"
+    },
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 779 znakova"
+    }
+  ]
+}

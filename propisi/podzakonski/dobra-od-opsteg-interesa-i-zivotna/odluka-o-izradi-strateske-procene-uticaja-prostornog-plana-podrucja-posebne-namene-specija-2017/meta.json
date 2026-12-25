@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-izradi-strateske-procene-uticaja-prostornog-plana-podrucja-posebne-namene-specija-2017",
+  "naziv": "Odluka o izradi Strateške procene uticaja Prostornog plana područja posebne namene Specijalnog rezervata prirode „Jerma” na životnu sredinu",
+  "vrsta": "odluka",
+  "donosilac": "Ministarstvo građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-03-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2c807e33-e41d-47e1-a03a-456d86067346",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2c807e33-e41d-47e1-a03a-456d86067346?lawActId=422043",
+    "pis_guid": "2c807e33-e41d-47e1-a03a-456d86067346",
+    "pis_id": 422043,
+    "verzija_guid": "213276F7-7211-4B78-9464-0BEA7C2AAFB8",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2017/21/2",
+    "glasnici_u_pis": [
+      "21/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9060ec1700b2e9a9e22b4b36be57ce0540a1f79dca7c254d9583f9538d2eb8ff",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

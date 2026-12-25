@@ -1,0 +1,103 @@
+{
+  "id": "odluka-o-naknadama-za-koriscenje-spomenika-prirode-park-bukovicke-banje",
+  "naziv": "Odluka o naknadama za korišćenje Spomenika prirode „Park Bukovičke Banje”",
+  "vrsta": "odluka",
+  "donosilac": "Nadzorni odbor Javnog komunalnog preduzeća „Zelenilo Aranđelovac”, Aranđelovac",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "uredba-o-proglasenju-spomenika-prirode-park-bukovicke-banje",
+      "clanovi": [
+        "7",
+        "13"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "69"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-naknadama-za-koriscenje-javnih-dobara",
+      "clanovi": [
+        "107"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-preduzecima",
+      "clanovi": [
+        "22"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "3. Takse i druge dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "43/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-05-26"
+    },
+    {
+      "broj": "31/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-04-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c16d2304-76a8-4a17-8eb1-be759cb46b47",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c16d2304-76a8-4a17-8eb1-be759cb46b47?lawActId=437115",
+    "pis_guid": "c16d2304-76a8-4a17-8eb1-be759cb46b47",
+    "pis_id": 437115,
+    "verzija_guid": "42171b4e-5c9a-4064-9a7b-72ebf029f852",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2023/43/1",
+    "glasnici_u_pis": [
+      "43/2023",
+      "31/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d685fbf8781b24ac9f7ac83b377ab92d49953deb27adb90607cf2511c472cb3a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

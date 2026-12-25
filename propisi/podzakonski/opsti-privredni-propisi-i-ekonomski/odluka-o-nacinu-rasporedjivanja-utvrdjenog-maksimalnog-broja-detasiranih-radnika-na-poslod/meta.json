@@ -1,0 +1,63 @@
+{
+  "id": "odluka-o-nacinu-rasporedjivanja-utvrdjenog-maksimalnog-broja-detasiranih-radnika-na-poslod",
+  "naziv": "Odluka o načinu raspoređivanja utvrđenog maksimalnog broja detaširanih radnika na poslodavce sa teritorije Republike Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor Privredne komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "statut-privredne-komore-srbije",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "5. Privredne komore"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "106/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-11-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "106/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/95d88cf6-363c-454a-9bb6-0b90c104bab4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/95d88cf6-363c-454a-9bb6-0b90c104bab4?lawActId=439303",
+    "pis_guid": "95d88cf6-363c-454a-9bb6-0b90c104bab4",
+    "pis_id": 439303,
+    "verzija_guid": "8bd7ee51-25a7-4e15-8aaf-eb1af83735a9",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2025/106/1",
+    "glasnici_u_pis": [
+      "106/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4f89cfadc138a503d15a45210a4173ab8350256f3aabc233456c9606a21c9adb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "zakljucak-o-prihvatanju-izvestaja-o-stanju-zivotne-sredine-u-republici-srbiji-za-2024-godi",
+  "naziv": "Zaključak o prihvatanju Izveštaja o stanju životne sredine u Republici Srbiji za 2024. godinu",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zastiti-zivotne-sredine",
+      "clanovi": [
+        "76"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "113/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "113/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/506cf012-92f3-451a-8e4e-476c95abc147",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/506cf012-92f3-451a-8e4e-476c95abc147?lawActId=439440",
+    "pis_guid": "506cf012-92f3-451a-8e4e-476c95abc147",
+    "pis_id": 439440,
+    "verzija_guid": "4724bca5-b2c4-4bd1-8dfe-b34c7f9a5635",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2025/113/1",
+    "glasnici_u_pis": [
+      "113/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cabc8781c639d11413ed6da761ca977e96f5f8f037e81355b25a06f68ca16eda",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (15); njihov tekst je u prilogu, bez podele na odredbe"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

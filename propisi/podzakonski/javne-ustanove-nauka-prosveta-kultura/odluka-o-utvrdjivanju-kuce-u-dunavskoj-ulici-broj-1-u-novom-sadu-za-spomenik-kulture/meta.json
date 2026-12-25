@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-utvrdjivanju-kuce-u-dunavskoj-ulici-broj-1-u-novom-sadu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju kuće u Dunavskoj ulici broj 1 u Novom Sadu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 1997. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1997-08-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cc74eb53-1d58-4da7-bf84-bc971c8595e1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cc74eb53-1d58-4da7-bf84-bc971c8595e1?lawActId=421123",
+    "pis_guid": "cc74eb53-1d58-4da7-bf84-bc971c8595e1",
+    "pis_id": 421123,
+    "verzija_guid": "7B7869D9-C0BA-4067-A7F2-25F53D876474",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1997/37/7",
+    "glasnici_u_pis": [
+      "37/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "06a1d47c39f37da58ae53ad709d115f160164de25889ed2c52ec194772852b85",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "odluka-o-osnivanju-privrednog-drustva-spv-nisava-tri-d-o-o-nis",
+  "naziv": "Odluka o osnivanju Privrednog društva „SPV NISAVA TRI\" d.o.o. Niš",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-posebnim-uslovima-za-realizaciju-projekta-izgradnje-stanova-za-pripadnike-snaga-be",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "11",
+        "141"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-05-24"
+    },
+    {
+      "broj": "65/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-08-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/81f3d5a3-bb97-41dc-ac24-10a6fe2f798b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/81f3d5a3-bb97-41dc-ac24-10a6fe2f798b?lawActId=437463",
+    "pis_guid": "81f3d5a3-bb97-41dc-ac24-10a6fe2f798b",
+    "pis_id": 437463,
+    "verzija_guid": "1d786d9e-6397-4845-99f4-b1b03835ae22",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/36/4",
+    "glasnici_u_pis": [
+      "36/2019",
+      "65/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a2918e636de099b310c1a46bd581023d1b5fef3fc0287af329e6b89934720b15",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

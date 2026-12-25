@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-izdavanju-prigodnog-kovanog-novca-povodom-150-godisnjice-rodjenja-nikole-tesle",
+  "naziv": "Odluka o izdavanju prigodnog kovanog novca povodom 150-godišnjice rođenja Nikole Tesle",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "21"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "6. Izdavanje, osnovna obeležja i puštanje u opticaj novčanica, kovanog novca i prigodnog kovanog novca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "47/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-06-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "47/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/147e9ddb-0b45-4d23-80da-84c6c1988f8b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/147e9ddb-0b45-4d23-80da-84c6c1988f8b?lawActId=407983",
+    "pis_guid": "147e9ddb-0b45-4d23-80da-84c6c1988f8b",
+    "pis_id": 407983,
+    "verzija_guid": "0C136462-4AAB-4CB3-AA2C-B3E83C4E2A49",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2006/47/1",
+    "glasnici_u_pis": [
+      "47/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "84cca3d258f953a8e0e134115ff2a3bdc046fb7c978398c60b3f0cb694ef1cc9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

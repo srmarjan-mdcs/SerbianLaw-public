@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-okvirnog-sporazuma-o-finansijskom-partnerstvu-izmed",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Okvirnog sporazuma o finansijskom partnerstvu između Republike Srbije koju zastupa Vlada Republike Srbije i Evropske komisije o pravilima za sprovođenje finansijske pomoći Evropske unije Republici Srbiji u okviru instrumenta za pretpristupnu pomoć (IPA III)",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "3. Zaključivanje, važenje i sukcesija međunarodnih ugovora"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-02-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c1114949-4c11-42c0-8def-22e5f0f869f3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c1114949-4c11-42c0-8def-22e5f0f869f3?lawActId=435099",
+    "pis_guid": "c1114949-4c11-42c0-8def-22e5f0f869f3",
+    "pis_id": 435099,
+    "verzija_guid": "60549699-6832-4CBD-8C72-2BFF092C191A",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2023/1/2",
+    "glasnici_u_pis": [
+      "1/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0d5b06dd8cf67c0097adba35abfe861945fd7fce70bea15e4ef33fefac484a88",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 829 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

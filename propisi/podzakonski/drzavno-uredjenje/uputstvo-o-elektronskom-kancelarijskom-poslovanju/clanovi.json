@@ -1,0 +1,317 @@
+{
+ "akt": "uputstvo-o-elektronskom-kancelarijskom-poslovanju",
+ "verzija": "102/2010",
+ "uvod": [
+  "Na osnovu člana 7. Uredbe o elektronskom kancelarijskom poslovanju organa državne uprave („Službeni glasnik RS”, broj 40/10),",
+  "Ministar za državnu upravu i lokalnu samoupravu donosi",
+  "UPUTSTVO",
+  "o elektronskom kancelarijskom poslovanju",
+  "\"Službeni glasnik RS\", broj 102 od 30. decembra 2010."
+ ],
+ "sluzbeni_glasnik": [
+  "102/2010"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim uputstvom uređuju se uslovi koje moraju da ispunjavaju informacioni sistem i elektronska dokumenta sa kojima se postupa u informacionom sistemu.",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-1/st-1"
+    }
+   ],
+   "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Značenje pojedinih izraza",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom uputstvu imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-2/st-1/t-1",
+       "tekst": "1) korisnik informacionog sistema je svako lice koje vrši uvid, preuzimanje, unos ili izmenu podataka u informacionom sistemu, odnosno putem informacionog sistema vrši radnje koje obuhvata kancelarijsko poslovanje;"
+      },
+      {
+       "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-2/st-1/t-2",
+       "tekst": "2) elektronski spisak akata u predmetu je spisak akata u predmetu u okviru omota spisa koji se u informacionom sistemu vodi u elektronskom obliku;"
+      },
+      {
+       "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-2/st-1/t-3",
+       "tekst": "3) datoteka je skup podataka u elektronskoj formi koja u računarskim operativnim sistemima predstavlja osnovnu jedinicu u organizaciji podataka na uređajima za skladištenje podataka;"
+      },
+      {
+       "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-2/st-1/t-4",
+       "tekst": "4) format datoteke je unutrašnja forma prikaza elektronskog dokumenta koji je zapisan u okviru datoteke."
+      }
+     ],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-2/st-1"
+    }
+   ],
+   "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Primena odredaba o vođenju evidencija putem automatske obrade podataka",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na vođenje evidencija u informacionom sistemu primenjuju se odredbe Uputstva o kancelarijskom poslovanju organa državne uprave („Službeni glasnik RS”, br. 10/93 i 14/93) koje se odnose na vođenje evidencija putem automatske obrade podataka, osim ukoliko ovim uputstvom nije drugačije uređeno.",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-3/st-1"
+    }
+   ],
+   "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Dostupnost informacionog sistema obrađivačima",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Informacioni sistem mora pružiti takve tehničke mogućnosti da svako lice kome je predmet dat u rad može korišćenjem odgovarajuće računarske opreme pristupiti elektronskim dokumentima iz predmeta, pridružiti predmetu akt koji je izrađen ili lično primljen u elektronskom obliku i vršiti druge radnje nad predmetom koje obuhvata kancelarijsko poslovanje, a koje je potrebno obaviti prilikom rada na predmetu.",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-4/st-1"
+    }
+   ],
+   "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Identitet i ovlašćenja korisnika",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Informacioni sistem vrši proveru identiteta korisnika na bazi lozinke ili elektronskog sertifikata.",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-5/st-1"
+    },
+    {
+     "tekst": "Rukovodilac organa u kome se obrađuju predmeti ovlašćuje jedno ili više lica da u ime tog organa u informacioni sistem unosi podatke o ovlašćenjima korisnika, na osnovu čega informacioni sistem korisniku može tehnički ograničiti pristup određenim podacima, odnosno funkcionalnostima.",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-5/st-2"
+    }
+   ],
+   "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Akta u predmetu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za svaki akt u elektronskom spisku akata u predmetu, u slučaju kada se sadržaj akta čuva u elektronskom obliku u informacionom sistemu, u elektronskom spisku akata u predmetu upisana je i lista datoteka koje čine sadržaj akta u elektronskom obliku.",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-6/st-1"
+    },
+    {
+     "tekst": "Prilikom štampanja omota spisa, kod onih akata na spisku akata čiji se sadržaj čuva u elektronskom obliku u informacionom sistemu, štampaju se i odgovarajući nazivi datoteka.",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-6/st-2"
+    },
+    {
+     "tekst": "Kada se akt čiji se sadržaj čuva u elektronskom obliku u informacionom sistemu ekspeduje elektronskom poštom, sadržaj akta se priključuje poruci elektronske pošte u obliku ZIP paketa (PKWARE ZIP format – „ZIP File Format Specification”), pri čemu nazivi datoteka u ZIP paketu dobijaju prefiks od tri cifre iza kojih se nalazi crtica, tako da te tri cifre predstavljaju redni broj datoteke na listi.",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-6/st-3"
+    },
+    {
+     "tekst": "Sadržaj akta koji se nalazi na elektronskom spisku akata u predmetu ne može se izmeniti, kao ni sadržaj zapisa u spisku akata.",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-6/st-4"
+    },
+    {
+     "tekst": "Ukoliko se akt isključuje sa elektronskog spiska akata u predmetu ili se zamenjuje drugim sadržajem, isključen, odnosno zamenjen sadržaj akta nastavlja da se čuva u informacionom sistemu i dostupan je prilikom pregleda sadržaja predmeta putem informacionog sistema.",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-6/st-5"
+    },
+    {
+     "tekst": "Ukoliko informacioni sistem omogućava čuvanje radnih elektronskih dokumenata koja nisu uvrštena u elektronski spisak akata u predmetu, takva elektronska dokumenta ne smatraju se delom spisa predmeta.",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-6/st-6"
+    }
+   ],
+   "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Elektronsko potpisivanje",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prilikom kvalifikovanog elektronskog potpisivanja, elektronskom dokumentu se pridružuje i vremenski žig.",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-7/st-1"
+    },
+    {
+     "tekst": "Ukoliko zbog tehničke nemogućnosti, prilikom elektronskog potpisivanja elektronskom dokumentu koji se nalazi u informacionom sistemu nije pridružen vremenski žig, informacioni sistem će mu naknadno pridružiti vremenski žig, čim se budu stekli tehnički uslovi za to.",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-7/st-2"
+    },
+    {
+     "tekst": "Pre roka isticanja elektronskog sertifikata vremenskog žiga pridruženog dokumentu koji se čuva u informacionom sistemu, informacioni sistem automatski vrši dodatno pridruživanje vremenskog žiga, da isticanjem elektronskog sertifikata ne bi prestala mogućnost uspešne provere elektronskog potpisa.",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-7/st-3"
+    },
+    {
+     "tekst": "Prilikom pridruživanja vremenskog žiga iz st. 2, 3. i 4. ovog člana, informacioni sistem pridružuje i informacije o statusu opoziva elektronskog sertifikata na bazi koga je kreiran elektronski potpis na dokumentu kome se pridružuje vremenski žig.",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-7/st-4"
+    },
+    {
+     "tekst": "Pridruživanje vremenskog žiga elektronski potpisanom dokumentu vrši se u skladu sa formatom elektronskog potpisa koji je korišćen za elektronsko potpisivanje dokumenta.",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-7/st-5"
+    }
+   ],
+   "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Elektronska arhiva",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tehnički postupci od čijeg pravilnog sprovođenja zavisi pouzdan rad elektronske arhive, kao i zaduženja lica u vezi tih postupaka moraju biti određeni aktima organa u čijem sastavu se nalazi pisarnica.",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-8/st-1"
+    },
+    {
+     "tekst": "Oprema za skladištenje podataka na kojoj se fizički nalaze upisana elektronska dokumenta i drugi podaci koji se čuvaju u elektronskoj arhivi mora se nalaziti u prostoriji u kojoj je zaštićena od vlage i fizičkog oštećenja i u kojoj su obezbeđeni uslovi temperature vazduha i drugi uslovi okruženja u granicama određenim tehničkom specifikacijom proizvođača opreme.",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-8/st-2"
+    },
+    {
+     "tekst": "Ulazak u prostoriju iz stava 1. ovog člana mora da bude kontrolisan na način da se onemogući neovlašćen pristup opremi za skladištenje podataka.",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-8/st-3"
+    },
+    {
+     "tekst": "Oprema za skladištenje podataka mora da obezbedi redudantno zapisivanje podataka tako da otkaz jednog od uređaja za skladištenje podataka ne prouzrokuje gubitak podataka.",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-8/st-4"
+    },
+    {
+     "tekst": "Redovno se formiraju rezervne kopije svih podataka iz elektronske arhive na za to predviđenim medijima, tako da u svakom trenutku postoji skup medija za rezervne kopije sa kojih se može izvršiti oporavak elektronske arhive sa stanjem koje nije starije od 36 sati.",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-8/st-5"
+    }
+   ],
+   "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Format datoteke",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za datoteke koje čine sadržaj akta u elektronskom obliku koristi se format datoteke ISO 19005 – Electronic document file format for long-term preservation (u daljem tekstu: PDF/A).",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-9/st-1"
+    },
+    {
+     "tekst": "Za priloge koji predstavljaju nacrte, predloge ili radne verzije akata, odnosno sadrže tekst za koji se može pretpostaviti da će biti korišćen za izradu drugih akata, pored formata datoteke iz stava 1. ovog člana može se koristiti i jedan od sledećih formata datoteka:",
+     "tacke": [
+      {
+       "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-9/st-2/t-1",
+       "tekst": "1) ISO 26300 – Open Document Format for Office Applications (OpenDocument) v1.0 (u daljem tekstu: ODF);"
+      },
+      {
+       "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-9/st-2/t-2",
+       "tekst": "2) ISO 29500 – Office Open XML File Formats (u daljem tekstu: OOXML)."
+      }
+     ],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-9/st-2"
+    },
+    {
+     "tekst": "Do 31. decembra 2012. godine, pod uslovima iz stava 2, mogu se koristiti i formati datoteka koje koristi softverski proizvod Microsoft Office 2003.",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-9/st-3"
+    },
+    {
+     "tekst": "Izuzetno, u slučejevima kada postoje tehnički razlozi za korišćenje nekog drugog, specijalizovanog formata datoteka, a strane koje razmenjuju elektronska dokumenta su saglasne i imaju tehničku mogućnost da koriste takav format, koristi se specijalizovan format datoteka.",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-9/st-4"
+    },
+    {
+     "tekst": "Za elektronski potpisan dokument koristi se jedan od sledećih formata elektronskog potpisa:",
+     "tacke": [
+      {
+       "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-9/st-5/t-1",
+       "tekst": "1) PAdES (PDF Advanced Electronic Signatures) format prema ETSI TS 101 778 standardu, za elektronska dokumenta zapisana u formatu datoteke PDF/A;"
+      },
+      {
+       "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-9/st-5/t-2",
+       "tekst": "2) HAdES (XML Advanced Electronic Signatures) format prema ETSI TS 101 903 standardu, za specijalizovane formate datoteka iz stava 4. ovog člana;"
+      },
+      {
+       "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-9/st-5/t-3",
+       "tekst": "3) SAdES (CMS Advanced Electronic Signatures) format prema ETSI TS 101 733 standardu, za specijalizovane formate datoteka iz stava 4. ovog člana."
+      }
+     ],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-9/st-5"
+    }
+   ],
+   "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovo uputstvo stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-10/st-1"
+    }
+   ],
+   "id": "uputstvo-o-elektronskom-kancelarijskom-poslovanju/cl-10"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "10",
+   "tekst": [
+    "Broj 130-031-00-00529/2010-01",
+    "U Beogradu, 24. decembra 2010. godine",
+    "Ministar,",
+    "Milan Marković, s.r."
+   ]
+  }
+ ]
+}

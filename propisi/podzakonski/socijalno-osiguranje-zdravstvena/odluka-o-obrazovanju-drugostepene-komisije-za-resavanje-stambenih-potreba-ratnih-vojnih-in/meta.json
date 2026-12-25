@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-obrazovanju-drugostepene-komisije-za-resavanje-stambenih-potreba-ratnih-vojnih-in",
+  "naziv": "Odluka o obrazovanju drugostepene komisije za rešavanje stambenih potreba ratnih vojnih invalida i porodica palih boraca",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "11. Boračka zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "71/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-07-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "71/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d1cbd11b-b27b-44d0-bc86-5b80cf67943b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d1cbd11b-b27b-44d0-bc86-5b80cf67943b?lawActId=423529",
+    "pis_guid": "d1cbd11b-b27b-44d0-bc86-5b80cf67943b",
+    "pis_id": 423529,
+    "verzija_guid": "59918124-90C6-4727-99BA-048AD3D9C003",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2007/71/6",
+    "glasnici_u_pis": [
+      "71/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7485ab5db4a20f54b45e8a950f44d5c493fdabb832b4de320ee196805b42ecdc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-resavanju-stambenih-potreba-ratnih-vojnih-invalida-i-porodica-palih-boraca"
+    ]
+  }
+}

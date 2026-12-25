@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-obavljanju-poslova-s-finansijskim-derivatima",
+  "naziv": "Odluka o obavljanju poslova s finansijskim derivatima",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-deviznom-poslovanju",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "14"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "8. Devizno poslovanje i strana ulaganja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "76/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-10-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "76/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/011703f5-32bd-42ed-9d80-4e816425dcfe",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/011703f5-32bd-42ed-9d80-4e816425dcfe?lawActId=426777",
+    "pis_guid": "011703f5-32bd-42ed-9d80-4e816425dcfe",
+    "pis_id": 426777,
+    "verzija_guid": "42E5D907-705A-44CD-B109-FA72B34F2674",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2018/76/2",
+    "glasnici_u_pis": [
+      "76/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "296043fdddd6d8258dc5cdd405effc14cecba9ca7eaecc203b8a805f7eb548f9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

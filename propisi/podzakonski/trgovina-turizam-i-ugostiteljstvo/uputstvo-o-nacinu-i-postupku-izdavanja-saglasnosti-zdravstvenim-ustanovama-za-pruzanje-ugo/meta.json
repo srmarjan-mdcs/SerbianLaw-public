@@ -1,0 +1,65 @@
+{
+  "id": "uputstvo-o-nacinu-i-postupku-izdavanja-saglasnosti-zdravstvenim-ustanovama-za-pruzanje-ugo",
+  "naziv": "Uputstvo o načinu i postupku izdavanja saglasnosti zdravstvenim ustanovama za pružanje ugostiteljskih usluga trećim licima",
+  "vrsta": "uputstvo",
+  "donosilac": "Upravni odbor Privredne komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "uredba-o-uslovima-koje-mora-da-ispunjava-zdravstvena-ustanova-za-pruzanje-ugostiteljskih-u",
+      "clanovi": [
+        "4"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "2. Turizam i ugostiteljstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "73/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "73/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b128327e-ffd5-4a2a-966a-b478dc36aa85",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b128327e-ffd5-4a2a-966a-b478dc36aa85?lawActId=419764",
+    "pis_guid": "b128327e-ffd5-4a2a-966a-b478dc36aa85",
+    "pis_id": 419764,
+    "verzija_guid": "813D0ECF-05D4-4C29-84B7-81724DB634A9",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/uputstvo/2016/73/4",
+    "glasnici_u_pis": [
+      "73/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f7f630d4cf335b62b917ccaa2d693dc1065ade91f83e6853c012179ebedfc195",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

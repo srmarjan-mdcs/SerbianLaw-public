@@ -1,0 +1,71 @@
+{
+  "id": "smernice-dobre-laboratorijske-prakse",
+  "naziv": "Smernice Dobre laboratorijske prakse",
+  "vrsta": "smernice",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-lekovima-i-medicinskim-sredstvima",
+      "clanovi": [
+        "29"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "28/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "28/2008",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6981523c-dee6-403a-97bc-7a04897c05a3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6981523c-dee6-403a-97bc-7a04897c05a3?lawActId=422838",
+    "pis_guid": "6981523c-dee6-403a-97bc-7a04897c05a3",
+    "pis_id": 422838,
+    "verzija_guid": "1929977F-3698-4BC8-8872-AE377EAD2A35",
+    "eli": "/eli/rep/sgrs/ministarstva/smernica/2008/28/2",
+    "glasnici_u_pis": [
+      "28/2008"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "009afd0d9ae58a2e06a92e240fbb8cae2fa915e0c1b1ceb4f478eb1b52969383",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[28/2008].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 28/2008"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

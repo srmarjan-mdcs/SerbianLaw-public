@@ -1,0 +1,98 @@
+{
+  "id": "odluka-o-nacinu-vrsenja-prinudne-naplate-s-racuna-klijenta",
+  "naziv": "Odluka o načinu vršenja prinudne naplate s računa klijenta",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-platnom-prometu",
+      "clanovi": [
+        "57"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Platni sistem i platne usluge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-02-07"
+    },
+    {
+      "broj": "76/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-09-09"
+    },
+    {
+      "broj": "8/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-01-31"
+    },
+    {
+      "broj": "21/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-03-12"
+    },
+    {
+      "broj": "95/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-10-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5c631246-18c2-4f32-9d11-ee95e510e9d2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5c631246-18c2-4f32-9d11-ee95e510e9d2?lawActId=439192",
+    "pis_guid": "5c631246-18c2-4f32-9d11-ee95e510e9d2",
+    "pis_id": 439192,
+    "verzija_guid": "afe608cc-77ac-402b-b3d5-d13004bcec20",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2014/14/1",
+    "glasnici_u_pis": [
+      "14/2014",
+      "76/2016",
+      "8/2020",
+      "21/2021",
+      "95/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d2f38f080bdfb8149440a9fec6700360dc141a6b7532865f9fac7f52f9d0d94b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

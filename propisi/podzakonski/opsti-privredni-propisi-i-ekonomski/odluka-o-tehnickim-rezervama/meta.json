@@ -1,0 +1,75 @@
+{
+  "id": "odluka-o-tehnickim-rezervama",
+  "naziv": "Odluka o tehničkim rezervama",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osiguranju",
+      "clanovi": [
+        "116"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "42/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-05-11"
+    },
+    {
+      "broj": "36/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-04-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f104d403-c33e-48c7-a56f-96c8eb422e0f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f104d403-c33e-48c7-a56f-96c8eb422e0f?lawActId=422456",
+    "pis_guid": "f104d403-c33e-48c7-a56f-96c8eb422e0f",
+    "pis_id": 422456,
+    "verzija_guid": "F3265307-51BB-486F-8A0C-C2FE467C9799",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2015/42/1",
+    "glasnici_u_pis": [
+      "42/2015",
+      "36/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b1a2262c91cb3be3b94aa999e76ae9370ca2339e209c50b0a06a1615f0578bcc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

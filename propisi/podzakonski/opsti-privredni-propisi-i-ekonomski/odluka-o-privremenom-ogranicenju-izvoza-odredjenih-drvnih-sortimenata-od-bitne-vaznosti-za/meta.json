@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-privremenom-ogranicenju-izvoza-odredjenih-drvnih-sortimenata-od-bitne-vaznosti-za",
+  "naziv": "Odluka o privremenom ograničenju izvoza određenih drvnih sortimenata od bitne važnosti za Republiku Srbiju",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnotrgovinskom-poslovanju",
+      "clanovi": [
+        "19"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "7. Spoljnotrgovinsko poslovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "87/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-08-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "87/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/06c7df3b-42a7-4966-89ae-e099c2452c12",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/06c7df3b-42a7-4966-89ae-e099c2452c12?lawActId=434295",
+    "pis_guid": "06c7df3b-42a7-4966-89ae-e099c2452c12",
+    "pis_id": 434295,
+    "verzija_guid": "E060CEBC-79F6-4A55-B5C0-C433208C2660",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/87/2",
+    "glasnici_u_pis": [
+      "87/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "71e289c6a78f7113e947cb2740ad984ded3dcea0599904592b3735913554d183",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

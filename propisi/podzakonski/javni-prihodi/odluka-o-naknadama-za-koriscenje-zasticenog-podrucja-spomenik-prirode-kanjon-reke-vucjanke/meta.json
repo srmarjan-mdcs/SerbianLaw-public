@@ -1,0 +1,79 @@
+{
+  "id": "odluka-o-naknadama-za-koriscenje-zasticenog-podrucja-spomenik-prirode-kanjon-reke-vucjanke",
+  "naziv": "Odluka o naknadama za korišćenje zaštićenog područja Spomenik prirode „Kanjon reke Vučjanke”",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor Turističke organizacije grada Leskovca",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "uredba-o-proglasenju-spomenika-prirode-kanjon-reke-vucjanke",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-naknadama-za-koriscenje-javnih-dobara",
+      "clanovi": [
+        "105",
+        "106",
+        "107",
+        "108",
+        "109",
+        "110"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "3. Takse i druge dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "45/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-05-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "45/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c145616e-0aec-4ed8-a504-517561e13b48",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c145616e-0aec-4ed8-a504-517561e13b48?lawActId=440116",
+    "pis_guid": "c145616e-0aec-4ed8-a504-517561e13b48",
+    "pis_id": 440116,
+    "verzija_guid": "37b1ae31-b696-4fde-9755-3c8904a3c6eb",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2026/45/1",
+    "glasnici_u_pis": [
+      "45/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dce0f1e9cecd67da293095c00cf891871e81b31cf02c434bf56b4f248624e1d2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "odluka-o-sticanju-statusa-instituta-od-nacionalnog-znacaja-institut-za-medicinska-istraziv",
+  "naziv": "Odluka o sticanju statusa instituta od nacionalnog značaja (Institut za medicinska istraživanja, Beograd)",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-nauci-i-istrazivanjima",
+      "clanovi": [
+        "51"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "4. Naučnoistraživačka delatnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "67/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-06-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "67/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/da1b7b5e-e3fd-446d-8c11-dcac43248e8d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/da1b7b5e-e3fd-446d-8c11-dcac43248e8d?lawActId=434093",
+    "pis_guid": "da1b7b5e-e3fd-446d-8c11-dcac43248e8d",
+    "pis_id": 434093,
+    "verzija_guid": "D4B6A260-BC2D-45DC-871D-15F713C16FE0",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/67/5",
+    "glasnici_u_pis": [
+      "67/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "339362c2afa34c448c0f1c63ee4f6571f29fc2752202164d4c5dfd1c72147c99",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 908 znakova"
+    }
+  ]
+}

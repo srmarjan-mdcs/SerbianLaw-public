@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-ispravci-datuma-stupanja-na-snagu-sporazuma-u-skladu-sa-konvencijom-un-o-pra",
+  "naziv": "Obaveštenje o ispravci datuma stupanja na snagu Sporazuma u skladu sa Konvencijom UN o pravu mora i očuvanja i održivom korišćenju morske biološke raznovrsnosti područja izvan nacionalne jurisdikcije",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "1. Vode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-11-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ab51018b-8e81-433a-a4d4-abc6b1a927ea",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ab51018b-8e81-433a-a4d4-abc6b1a927ea?lawActId=440813",
+    "pis_guid": "ab51018b-8e81-433a-a4d4-abc6b1a927ea",
+    "pis_id": 440813,
+    "verzija_guid": "6d998465-21bb-4084-980a-54338491dd58",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2026/8/6",
+    "glasnici_u_pis": [
+      "8/2026"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "169daed43836bb969b50e33d450901b0c9420abf99e30eab82fc2932aead5176",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 782 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

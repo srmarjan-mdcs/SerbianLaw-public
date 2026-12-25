@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-otvaranju-konzulata-srbije-u-gradu-kordoba-provincija-de-kordoba-republika-argent",
+  "naziv": "Odluka o otvaranju Konzulata Srbije u gradu Kordoba, Provincija De Kordoba, Republika Argentina",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 6. stav 3. Zakona o inostranim poslovima („Službeni list SRJ“, br. 59/98 i 68/2002), Savet ministara donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-05-27"
+    },
+    {
+      "broj": "38/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-06-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "38/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b1fe092b-1598-4ae8-9ee8-3277d195eae7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b1fe092b-1598-4ae8-9ee8-3277d195eae7?lawActId=419009",
+    "pis_guid": "b1fe092b-1598-4ae8-9ee8-3277d195eae7",
+    "pis_id": 419009,
+    "verzija_guid": "505C0A52-A960-495B-BE6D-E442A7F8B43D",
+    "eli": "/eli/rep/slscg/vlada/odluka/2005/21/4",
+    "glasnici_u_pis": [
+      "21/2005",
+      "38/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3ed149eba41bea9d9ab51727e2586e98336733481789471234b891f2a11e9e6a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 862 znakova"
+    }
+  ]
+}

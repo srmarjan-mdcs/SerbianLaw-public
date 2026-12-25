@@ -1,0 +1,90 @@
+{
+  "id": "odluka-o-obrazovanju-budzetskog-fonda-za-kosovo-i-metohiju",
+  "naziv": "Odluka o obrazovanju budžetskog fonda za Kosovo i Metohiju",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "29"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-budzetskom-sistemu",
+      "clanovi": [
+        "44"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "139/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-12-30"
+    },
+    {
+      "broj": "3/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-01-14"
+    },
+    {
+      "broj": "5/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-01-21"
+    },
+    {
+      "broj": "15/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-02-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/83c2bb18-38b0-43d9-8b0c-18c2eab3f5c5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/83c2bb18-38b0-43d9-8b0c-18c2eab3f5c5?lawActId=418463",
+    "pis_guid": "83c2bb18-38b0-43d9-8b0c-18c2eab3f5c5",
+    "pis_id": 418463,
+    "verzija_guid": "9636E93A-FE15-4394-93BA-A71BF0597BEE",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2004/139/2",
+    "glasnici_u_pis": [
+      "139/2004",
+      "3/2005",
+      "5/2005",
+      "15/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c4d386cd16eeb54aa72542e3a647c148fb3a842684d22b22ba8950c92df9c2da",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

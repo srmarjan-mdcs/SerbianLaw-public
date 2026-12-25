@@ -1,0 +1,63 @@
+{
+  "id": "uputstvo-o-izvestavanju-o-obradi-i-prometu-novcanica-i-kovanog-novca-koji-glase-na-evro",
+  "naziv": "Uputstvo o izveštavanju o obradi i prometu novčanica i kovanog novca koji glase na evro",
+  "vrsta": "uputstvo",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "1. Narodna banka"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "82/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-11-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "82/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/aeafdeb9-dd38-44e7-a92e-376d8f55725a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/aeafdeb9-dd38-44e7-a92e-376d8f55725a?lawActId=429339",
+    "pis_guid": "aeafdeb9-dd38-44e7-a92e-376d8f55725a",
+    "pis_id": 429339,
+    "verzija_guid": "FD2D0577-A1AF-4622-9B39-84A281939111",
+    "eli": "/eli/rep/sgrs/narodnabanka/uputstvo/2019/82/1",
+    "glasnici_u_pis": [
+      "82/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "064e30208d1a42ddc376fb362ed07f41863807b5e54301a2bfb6ecb6eb99116c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "odluka-o-postupanju-s-novcem-za-koji-postoji-sumnja-da-je-falsifikovan"
+    ]
+  }
+}

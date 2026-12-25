@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-memoranduma-o-razumevanju-o-ekonomskoj-saradnji-izm",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Memoranduma o razumevanju o ekonomskoj saradnji između Vlada Republike Srbije i Komisije Afričke unije",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IX PRAVO PRIVREDNIH DRUŠTAVA I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "4. Međunarodna privredna i tehnička saradnja",
+    "4.2 Akti objavljeni u periodu od 2016. do 2025."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-02-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9555b2a3-3d1d-475b-bc4d-a87f5a693211",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9555b2a3-3d1d-475b-bc4d-a87f5a693211?lawActId=411031",
+    "pis_guid": "9555b2a3-3d1d-475b-bc4d-a87f5a693211",
+    "pis_id": 411031,
+    "verzija_guid": "33F5494C-A7D5-4CFD-9B90-A6A67AC9F748",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2016/2/3",
+    "glasnici_u_pis": [
+      "2/2016"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "109681de04b5cb7f239fe40d0508a614c7cc2d0c0892cabecf63cc94648d7145",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 528 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

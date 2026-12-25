@@ -1,0 +1,75 @@
+{
+  "id": "odluka-o-otvaranju-konzulata-republike-srbije-u-banguiu-centralnoafricka-republika",
+  "naziv": "Odluka o otvaranju Konzulata Republike Srbije u Banguiu, Centralnoafrička Republika",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "57/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "57/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/45901313-048e-4b7e-8238-67bd0325fc3c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/45901313-048e-4b7e-8238-67bd0325fc3c?lawActId=440276",
+    "pis_guid": "45901313-048e-4b7e-8238-67bd0325fc3c",
+    "pis_id": 440276,
+    "verzija_guid": "1ceb40c9-8201-4b1d-8308-9a6835882331",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/57/3",
+    "glasnici_u_pis": [
+      "57/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "df34e07bbb0aed4bca20af40dfc438dac2c5f66d3ee9158c064467eafcc34c92",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 915 znakova"
+    }
+  ]
+}

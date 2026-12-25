@@ -1,0 +1,91 @@
+{
+  "id": "odluka-o-naknadama-za-koriscenje-zasticenog-podrucja-specijalni-rezervat-prirode-selevenjs",
+  "naziv": "Odluka o naknadama za korišćenje zaštićenog područja Specijalni rezervat prirode „Selevenjske pustare”",
+  "vrsta": "odluka",
+  "donosilac": "Nadzorni odbor Javnog preduzeća „Palić – Ludaš”",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-preduzecima",
+      "clanovi": [
+        "22"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "68"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-naknadama-za-koriscenje-javnih-dobara",
+      "clanovi": [
+        "105",
+        "106",
+        "107",
+        "108",
+        "109",
+        "110"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "3. Takse i druge dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-02-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d80e45b2-ee1e-410e-8b4d-fbe62aa9b72b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d80e45b2-ee1e-410e-8b4d-fbe62aa9b72b?lawActId=438245",
+    "pis_guid": "d80e45b2-ee1e-410e-8b4d-fbe62aa9b72b",
+    "pis_id": 438245,
+    "verzija_guid": "cfd2cacf-c1be-4d32-ae94-6b58e2a246d0",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2025/15/3",
+    "glasnici_u_pis": [
+      "15/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4cef707ccf5691c3259033245e564dcd9da1c8bc6e4e97691d03728bec8c0566",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

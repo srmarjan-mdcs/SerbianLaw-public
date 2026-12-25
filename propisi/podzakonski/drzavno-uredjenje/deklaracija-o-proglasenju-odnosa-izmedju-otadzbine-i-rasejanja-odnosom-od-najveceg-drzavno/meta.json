@@ -1,0 +1,66 @@
+{
+  "id": "deklaracija-o-proglasenju-odnosa-izmedju-otadzbine-i-rasejanja-odnosom-od-najveceg-drzavno",
+  "naziv": "Deklaracija o proglašenju odnosa između otadžbine i rasejanja odnosom od najvećeg državnog i nacionalnog interesa",
+  "vrsta": "deklaracija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "86/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-10-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "86/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d7c63068-41e2-4427-9780-85b998a7e817",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d7c63068-41e2-4427-9780-85b998a7e817?lawActId=416718",
+    "pis_guid": "d7c63068-41e2-4427-9780-85b998a7e817",
+    "pis_id": 416718,
+    "verzija_guid": "A02360D0-3AFD-4531-A5E8-544D7C28E373",
+    "eli": "/eli/rep/sgrs/vlada/deklaracija/2006/86/1",
+    "glasnici_u_pis": [
+      "86/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7b8d2a5abebdcec3d889615490d5690e6de8abe8a9d5f15185c5acc325994fe4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

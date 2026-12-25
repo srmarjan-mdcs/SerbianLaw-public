@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-odredjivanju-proizvoda-i-usluga-od-posebnog-znacaja-za-proizvodnju-naoruzanja-i-v",
+  "naziv": "Odluka o određivanju proizvoda i usluga od posebnog značaja za proizvodnju naoružanja i vojne opreme",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 90. tačka 1. Zakona o proizvodnji naoružanja i vojne opreme („Službeni list SFRJ“, br. 30/79) i člana 75. stav 4. Zakona o narodnoj odbrani („Službeni list SFRJ“, br. 22/74), Savezno izvršno veće donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "3. Vojna oprema, naoružanje i roba dvostruke namene"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "57/1980",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1980-10-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "57/1980",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b79d91ff-b78d-49c8-a817-6481d5ecc00b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b79d91ff-b78d-49c8-a817-6481d5ecc00b?lawActId=425868",
+    "pis_guid": "b79d91ff-b78d-49c8-a817-6481d5ecc00b",
+    "pis_id": 425868,
+    "verzija_guid": "B7F6697E-D30A-4FF2-A807-9E7264AE0655",
+    "eli": "/eli/rep/slsfrj/vlada/odluka/1980/57/4",
+    "glasnici_u_pis": [
+      "57/1980"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7d24dde2f1b2da78b73160d87ffba909cce2393850f1501c689f58f654b052e4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

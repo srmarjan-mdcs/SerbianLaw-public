@@ -1,0 +1,61 @@
+{
+  "id": "memorandum-o-razumevanju-izmedju-ministarstva-spoljnih-poslova-republike-srbije-i-ministar-2549c732",
+  "naziv": "Memorandum o razumevanju između Ministarstva spoljnih poslova Republike Srbije i Ministarstva spoljnih poslova Republike Nikaragve o uspostavljanju mehanizma političkih konsultacija",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "2. Spoljna politika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-06-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2549c732-02e9-4b93-a85a-f768f710daa9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2549c732-02e9-4b93-a85a-f768f710daa9?lawActId=428638",
+    "pis_guid": "2549c732-02e9-4b93-a85a-f768f710daa9",
+    "pis_id": 428638,
+    "verzija_guid": "C8AAB1D5-0D12-4B76-9E59-0A77CF046251",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2019/7/1",
+    "glasnici_u_pis": [
+      "7/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "78beb53015f13d36a69f184435e927b35f7929d7558913e7784c7794c1f13399",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

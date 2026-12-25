@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-koordinaciju-aktivnosti-tokom-postupka-prodaje-javnog",
+  "naziv": "Odluka o obrazovanju Radne grupe za koordinaciju aktivnosti tokom postupka prodaje javnog kapitala, odnosno akcija Preduzeća za telekomunikacije „Telekom Srbija” a.d. Beograd",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "2. Privatizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-07-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/16c74d7e-d61c-41f5-80cf-07212e68ff58",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/16c74d7e-d61c-41f5-80cf-07212e68ff58?lawActId=418340",
+    "pis_guid": "16c74d7e-d61c-41f5-80cf-07212e68ff58",
+    "pis_id": 418340,
+    "verzija_guid": "552E70BB-8C20-4233-9924-B9D7FB4E962E",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2015/63/1",
+    "glasnici_u_pis": [
+      "63/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "57e174bca462728085a9af926579bd7cd6786f23e4a7663c52128a28128c0c5f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-uslovima-nacinu-i-postupku-sprovodjenja-prodaje-kapitala-velikih-subjekata-privat"
+    ]
+  }
+}

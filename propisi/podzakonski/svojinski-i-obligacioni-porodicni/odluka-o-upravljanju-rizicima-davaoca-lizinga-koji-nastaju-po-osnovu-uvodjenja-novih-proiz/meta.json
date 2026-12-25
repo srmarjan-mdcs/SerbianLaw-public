@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-upravljanju-rizicima-davaoca-lizinga-koji-nastaju-po-osnovu-uvodjenja-novih-proiz",
+  "naziv": "Odluka o upravljanju rizicima davaoca lizinga koji nastaju po osnovu uvođenja novih proizvoda/usluga",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-finansijskom-lizingu",
+      "clanovi": [
+        "13i"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "11. Opšti obligacioni odnosi, finansijski lizing i faktoring"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "149/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "149/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1937225a-4a69-4441-a56a-29beccfe297b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1937225a-4a69-4441-a56a-29beccfe297b?lawActId=431253",
+    "pis_guid": "1937225a-4a69-4441-a56a-29beccfe297b",
+    "pis_id": 431253,
+    "verzija_guid": "5827124B-1554-478F-812E-F30EBAB1AA8B",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2020/149/4",
+    "glasnici_u_pis": [
+      "149/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a3f5e1871c8a3147fc4be9b45a12817094fd5a2f6be8511612534d6e65b52fe5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

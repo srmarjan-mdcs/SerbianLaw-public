@@ -1,0 +1,65 @@
+{
+  "id": "sporazum-o-radio-televizijskoj-i-onlajn-audio-vizuelnoj-saradnji-izmedju-ministarstva-info",
+  "naziv": "Sporazum o radio-televizijskoj i onlajn audio-vizuelnoj saradnji između Ministarstva informisanja i telekomunikacija Republike Srbije i Nacionalne uprave za radio i televiziju NR Kine",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "3. Informisanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-06-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/772d03e6-da38-4002-bb69-93e1a2b3ba79",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/772d03e6-da38-4002-bb69-93e1a2b3ba79?lawActId=437252",
+    "pis_guid": "772d03e6-da38-4002-bb69-93e1a2b3ba79",
+    "pis_id": 437252,
+    "verzija_guid": "f03bfaf7-faec-46a3-82e3-9c562b9a9f13",
+    "eli": "/eli/rep/mu/ministarstva/sporazum/2024/2/1",
+    "glasnici_u_pis": [
+      "2/2024"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1c22684b1a72f4adb432586b7c00aa3dfef92cb2cab96ac57d26e7dc480d9118",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

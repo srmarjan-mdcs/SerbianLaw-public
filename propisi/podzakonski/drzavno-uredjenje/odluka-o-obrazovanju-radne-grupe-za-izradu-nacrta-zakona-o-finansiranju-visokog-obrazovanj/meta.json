@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-izradu-nacrta-zakona-o-finansiranju-visokog-obrazovanj",
+  "naziv": "Odluka o obrazovanju Radne grupe za izradu Nacrta zakona o finansiranju visokog obrazovanja",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "25/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-03-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "25/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ed5af87b-8e42-4f4d-a483-0d9180004a5e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ed5af87b-8e42-4f4d-a483-0d9180004a5e?lawActId=435305",
+    "pis_guid": "ed5af87b-8e42-4f4d-a483-0d9180004a5e",
+    "pis_id": 435305,
+    "verzija_guid": "F7254E8E-F1FB-41E0-BF41-233B1D8D7B12",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/25/3",
+    "glasnici_u_pis": [
+      "25/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "39bdc9ea5666dfa71236cab559e5b41e8d274dd7af81963488ffa03e5a3f8b96",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

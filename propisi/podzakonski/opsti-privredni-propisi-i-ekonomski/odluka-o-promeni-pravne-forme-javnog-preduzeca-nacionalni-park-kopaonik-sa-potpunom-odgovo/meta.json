@@ -1,0 +1,79 @@
+{
+  "id": "odluka-o-promeni-pravne-forme-javnog-preduzeca-nacionalni-park-kopaonik-sa-potpunom-odgovo",
+  "naziv": "Odluka o promeni pravne forme Javnog preduzeća „Nacionalni park Kopaonik” sa potpunom odgovornošću, Kopaonik",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-upravljanju-privrednim-drustvima-koja-su-u-vlasnistvu-republike-srbije",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "478",
+        "481"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "43/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-05-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "43/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4ac9409b-d3bd-448a-bf0f-b0207cf9c031",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4ac9409b-d3bd-448a-bf0f-b0207cf9c031?lawActId=440080",
+    "pis_guid": "4ac9409b-d3bd-448a-bf0f-b0207cf9c031",
+    "pis_id": 440080,
+    "verzija_guid": "bee7b644-4840-4ce2-99ef-cafbca917095",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/43/1",
+    "glasnici_u_pis": [
+      "43/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9f2d4a44cc4968904d8bdda2f239c82184c495f25619b2ec58d44eebe90b82e9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

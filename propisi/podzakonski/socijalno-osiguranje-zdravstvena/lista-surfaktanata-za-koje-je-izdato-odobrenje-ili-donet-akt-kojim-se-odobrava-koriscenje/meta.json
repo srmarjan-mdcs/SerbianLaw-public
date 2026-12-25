@@ -1,0 +1,67 @@
+{
+  "id": "lista-surfaktanata-za-koje-je-izdato-odobrenje-ili-donet-akt-kojim-se-odobrava-koriscenje",
+  "naziv": "Lista surfaktanata za koje je izdato odobrenje ili donet akt kojim se odobrava korišćenje surfaktanta u detergentu u EU i Lista surfaktanata za koje je odbijen zahtev za odobrenje i surfaktanata koji su zabranjeni u EU",
+  "vrsta": "lista",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-hemikalijama",
+      "clanovi": [
+        "79"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "94/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-12-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "94/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/747e3e1e-8e85-4bd7-aaba-b29041a4e5ec",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/747e3e1e-8e85-4bd7-aaba-b29041a4e5ec?lawActId=420443",
+    "pis_guid": "747e3e1e-8e85-4bd7-aaba-b29041a4e5ec",
+    "pis_id": 420443,
+    "verzija_guid": "764D9188-9BF2-4047-923F-9D9C1540344D",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/lista/2010/94/1",
+    "glasnici_u_pis": [
+      "94/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8ad026789070fee90bd24ac05a51e9789b404180e392961875ad24cc8ce42cd2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

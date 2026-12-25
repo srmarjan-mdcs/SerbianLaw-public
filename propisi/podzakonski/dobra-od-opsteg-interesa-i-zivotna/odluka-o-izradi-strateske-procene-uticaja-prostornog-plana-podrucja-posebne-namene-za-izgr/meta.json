@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-izradi-strateske-procene-uticaja-prostornog-plana-podrucja-posebne-namene-za-izgr",
+  "naziv": "Odluka o izradi Strateške procene uticaja Prostornog plana područja posebne namene za izgradnju Termoelektrane „Kolubara B”",
+  "vrsta": "odluka",
+  "donosilac": "Ministarstvo građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o strateškoj proceni uticaja na životnu sredinu",
+      "pis_id": 420418,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-06-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "46/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7466a8e0-0d8e-44c7-9928-ab7d243aec4b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7466a8e0-0d8e-44c7-9928-ab7d243aec4b?lawActId=428635",
+    "pis_guid": "7466a8e0-0d8e-44c7-9928-ab7d243aec4b",
+    "pis_id": 428635,
+    "verzija_guid": "F2A0B258-5EB5-4780-BF87-DF4D4165A109",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2019/46/1",
+    "glasnici_u_pis": [
+      "46/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b077262134f848a13e376b7352042c5d6fcf1e1b7fb4b779f7a5e19a3d8ed251",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

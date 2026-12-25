@@ -1,0 +1,82 @@
+{
+  "id": "uputstvo-o-sluzbenoj-pratnji-vanrednog-prevoza-u-drumskom-saobracaju",
+  "naziv": "Uputstvo o službenoj pratnji vanrednog prevoza u drumskom saobraćaju",
+  "vrsta": "uputstvo",
+  "donosilac": "Ministar unutrašnjih poslova",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-policiji",
+      "clanovi": [
+        "10"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "4. Policija, javni red i mir i javno okupljanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "68/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-08-01"
+    },
+    {
+      "broj": "96/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-11-01"
+    },
+    {
+      "broj": "1/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-01-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d9de9cdc-f59b-48e3-8f13-e64a5fa51cae",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d9de9cdc-f59b-48e3-8f13-e64a5fa51cae?lawActId=420110",
+    "pis_guid": "d9de9cdc-f59b-48e3-8f13-e64a5fa51cae",
+    "pis_id": 420110,
+    "verzija_guid": "FF4881A8-70B7-4668-9F5F-B7A4329D6E35",
+    "eli": "/eli/rep/sgrs/ministarstva/uputstvo/2013/68/1",
+    "glasnici_u_pis": [
+      "68/2013",
+      "96/2013",
+      "1/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ac242ad9b7422bc709f14a1c5df6f2dffef92a4bc0b4e9e376cd1011760fc7aa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "odluka-o-pruzanju-privremene-zastite-u-republici-srbiji-raseljenim-licima-koja-dolaze-iz-u",
+  "naziv": "Odluka o pružanju privremene zaštite u Republici Srbiji raseljenim licima koja dolaze iz Ukrajine",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-azilu-i-privremenoj-zastiti",
+      "clanovi": [
+        "74"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "9. Boravak stranaca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-03-18"
+    },
+    {
+      "broj": "21/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-03-17"
+    },
+    {
+      "broj": "21/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-03-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/01378211-3167-41ae-942b-a6545e32857a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/01378211-3167-41ae-942b-a6545e32857a?lawActId=437004",
+    "pis_guid": "01378211-3167-41ae-942b-a6545e32857a",
+    "pis_id": 437004,
+    "verzija_guid": "ea14ddb4-bed1-49a6-afb4-469ca77b9d2c",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/36/1",
+    "glasnici_u_pis": [
+      "36/2022",
+      "21/2023",
+      "21/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4fcfdf768c12a8e886c8c035769f77d7f8d6cd70c2cc8ff6131e8a971281e1b4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

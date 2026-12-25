@@ -1,0 +1,91 @@
+{
+  "id": "odluka-o-utvrdjivanju-cene-skladistenja-obaveznih-rezervi-nafte-i-derivata-nafte-u-skladis",
+  "naziv": "Odluka o utvrđivanju cene skladištenja obaveznih rezervi nafte i derivata nafte u skladištima u javnoj svojini",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-robnim-rezervama",
+      "clanovi": [
+        "25"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "4. Robne rezerve"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-06-02"
+    },
+    {
+      "broj": "76/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-08-09"
+    },
+    {
+      "broj": "86/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-11-09"
+    },
+    {
+      "broj": "48/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-06-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/50583bbf-bf24-47e1-b85d-8cc07e444aa8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/50583bbf-bf24-47e1-b85d-8cc07e444aa8?lawActId=435632",
+    "pis_guid": "50583bbf-bf24-47e1-b85d-8cc07e444aa8",
+    "pis_id": 435632,
+    "verzija_guid": "48F5F99F-2AA9-451D-B5AD-3D9A42F667BD",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2017/55/1",
+    "glasnici_u_pis": [
+      "55/2017",
+      "76/2017",
+      "86/2018",
+      "48/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9adadd2c43e5626521fdb2fba59acd339a6aff823d07a2bec18447824d9df066",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

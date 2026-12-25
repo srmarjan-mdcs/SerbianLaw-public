@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-obrazovanju-odbora-za-organizaciju-petog-dijaloga-o-politikama-u-obrazovanju-nr-k",
+  "naziv": "Odluka o obrazovanju Odbora za organizaciju Petog dijaloga o politikama u obrazovanju NR Kina – CIEZ i Četvrtog sastanka Konzorcijuma institucija visokog obrazovanja NR Kina – CIEZ",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "74/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "74/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/58a78ca9-1ab3-44a7-9289-4b01ccbae0c0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/58a78ca9-1ab3-44a7-9289-4b01ccbae0c0?lawActId=423603",
+    "pis_guid": "58a78ca9-1ab3-44a7-9289-4b01ccbae0c0",
+    "pis_id": 423603,
+    "verzija_guid": "D9B065E6-4822-457A-A805-391EA1BF6BED",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2017/74/1",
+    "glasnici_u_pis": [
+      "74/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7f2d7ec6f2b06d409fe67d7817e68df1789d3cb792d70bb1d07a83479ecfa356",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[74/2017].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 4/2017; registar: 74/2017"
+    }
+  ]
+}

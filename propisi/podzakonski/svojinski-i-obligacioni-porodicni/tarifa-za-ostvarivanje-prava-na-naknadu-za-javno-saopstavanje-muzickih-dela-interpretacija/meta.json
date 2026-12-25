@@ -1,0 +1,68 @@
+{
+  "id": "tarifa-za-ostvarivanje-prava-na-naknadu-za-javno-saopstavanje-muzickih-dela-interpretacija",
+  "naziv": "Tarifa za ostvarivanje prava na naknadu za javno saopštavanje muzičkih dela, interpretacija i fonograma u prevoznim sredstvima, bioskopima, pozorištima, bilijar salama, holovima i recepcijama",
+  "vrsta": "tarifa",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-autorskom-i-srodnim-pravima",
+      "clanovi": [
+        "12",
+        "176"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "6. Autorsko i srodna prava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-08-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3bb9ebe3-a6fc-470c-8785-bb317db2c145",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3bb9ebe3-a6fc-470c-8785-bb317db2c145?lawActId=426529",
+    "pis_guid": "3bb9ebe3-a6fc-470c-8785-bb317db2c145",
+    "pis_id": 426529,
+    "verzija_guid": "0273E6FE-BB7C-409A-B40C-2C935245D1DF",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/tarifa/2018/63/1",
+    "glasnici_u_pis": [
+      "63/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ce4c21a71fc789653b7911e3b533cce2e1a08697a883cfbb9b4ee6a5b0a30c87",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

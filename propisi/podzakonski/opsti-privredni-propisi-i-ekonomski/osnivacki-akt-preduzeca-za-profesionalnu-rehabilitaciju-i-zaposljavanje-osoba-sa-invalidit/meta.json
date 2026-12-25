@@ -1,0 +1,88 @@
+{
+  "id": "osnivacki-akt-preduzeca-za-profesionalnu-rehabilitaciju-i-zaposljavanje-osoba-sa-invalidit",
+  "naziv": "Osnivački akt preduzeća za profesionalnu rehabilitaciju i zapošljavanje osoba sa invaliditetom \"Goša Solko\" d,o.o. Smederevska Palanka",
+  "vrsta": "osnivacki",
+  "donosilac": "Skupština preduzeća",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "11",
+        "591"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-profesionalnoj-rehabilitaciji-i-zaposljavanju-osoba-sa-invaliditetom",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "58/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-06-13"
+    },
+    {
+      "broj": "73/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "73/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fe762413-8bb9-41dc-ae33-910cdf3be074",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fe762413-8bb9-41dc-ae33-910cdf3be074?lawActId=426727",
+    "pis_guid": "fe762413-8bb9-41dc-ae33-910cdf3be074",
+    "pis_id": 426727,
+    "verzija_guid": "86ED0FB7-C903-4DD7-9138-FAD42B6597B9",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2012/58/1",
+    "glasnici_u_pis": [
+      "58/2012",
+      "73/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "05e3ed39f9b41f15d64cd17e720cb252a333816094080e1c9f75ce35653616cf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[73/2018].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 58/2012; registar: 58/2012, 73/2018"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

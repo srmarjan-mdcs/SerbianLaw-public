@@ -1,0 +1,80 @@
+{
+  "id": "strategija-razvoja-turizma-republike-srbije-za-period-od-2026-do-2030-godine",
+  "naziv": "Strategija razvoja turizma Republike Srbije za period od 2026. do 2030. godine",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-turizmu",
+      "clanovi": [
+        "7"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-09-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "88/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f773bfa0-4cd7-482b-8ba5-c38479e48cf8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f773bfa0-4cd7-482b-8ba5-c38479e48cf8?lawActId=440630",
+    "pis_guid": "f773bfa0-4cd7-482b-8ba5-c38479e48cf8",
+    "pis_id": 440630,
+    "verzija_guid": "70312990-b4e1-483e-8ae8-6ec6df2981aa",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2026/88/1",
+    "glasnici_u_pis": [
+      "88/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "afccdf44f05115563d6279c944a8a2c6043d475815b1fb18d42aa7f68beb4f7c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "nejasna_numeracija",
+      "opis": "na 1 mesta broj može pripadati i unutrašnjem spisku i tačkama akta"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

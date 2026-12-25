@@ -1,0 +1,78 @@
+{
+  "id": "resenje-o-utvrdjivanju-prevoda-medjunarodnih-standarda-revizije",
+  "naziv": "Rešenje o utvrđivanju prevoda Međunarodnih standarda revizije",
+  "vrsta": "resenje",
+  "donosilac": "Ministar finansija",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-reviziji",
+      "clanovi": [
+        "3"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o reviziji",
+      "pis_id": 425571,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "4. Računovodstvo i revizija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "100/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "100/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c3e2c89a-d38b-47ab-9ebf-39fae14ba489",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c3e2c89a-d38b-47ab-9ebf-39fae14ba489?lawActId=427416",
+    "pis_guid": "c3e2c89a-d38b-47ab-9ebf-39fae14ba489",
+    "pis_id": 427416,
+    "verzija_guid": "734C1709-B4CF-492A-B5C5-1834EEC775CA",
+    "eli": "/eli/rep/sgrs/ministarstva/resenje/2018/100/1",
+    "glasnici_u_pis": [
+      "100/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8907fdb6b3ccc55ac2fa3168c6045bb8ba84e32f6624b18e6adf90d4d6fdb454",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (13); njihov tekst je u prilogu, bez podele na odredbe"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

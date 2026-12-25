@@ -1,0 +1,65 @@
+{
+  "id": "rezolucija-o-stanju-na-kosovu-i-metohiji-i-polozaju-srpskog-naroda-i-pripadnika-drugih-nea",
+  "naziv": "Rezolucija o stanju na Kosovu i Metohiji i položaju srpskog naroda i pripadnika drugih nealbanskih zajednica",
+  "vrsta": "rezolucija",
+  "donosilac": "Narodna skupština Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 127. Poslovnika Narodne skupštine Republike Srbije („Službeni glasnik RS”, broj 18/2001)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "6. Narodna skupština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "28/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-05-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "28/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fe86a60e-d4fc-4160-8e62-ebe0238fe3b7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fe86a60e-d4fc-4160-8e62-ebe0238fe3b7?lawActId=422155",
+    "pis_guid": "fe86a60e-d4fc-4160-8e62-ebe0238fe3b7",
+    "pis_id": 422155,
+    "verzija_guid": "FA88C261-452B-41B2-9536-36B0B2261452",
+    "eli": "/eli/rep/sgrs/skupstina/rezolucija/2001/28/1",
+    "glasnici_u_pis": [
+      "28/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "11abe246d778a53506d55f5804f3ebd01a5cfe30b2584784fe5725194f84c68c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

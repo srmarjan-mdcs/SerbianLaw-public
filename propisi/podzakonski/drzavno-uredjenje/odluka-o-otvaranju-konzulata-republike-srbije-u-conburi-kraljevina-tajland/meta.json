@@ -1,0 +1,77 @@
+{
+  "id": "odluka-o-otvaranju-konzulata-republike-srbije-u-conburi-kraljevina-tajland",
+  "naziv": "Odluka o otvaranju Konzulata Republike Srbije u Čonburi, Kraljevina Tajland",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "42/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-05-19"
+    },
+    {
+      "broj": "73/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-09-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "73/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f0772a08-0f40-47ce-a9d5-19e0532891fd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f0772a08-0f40-47ce-a9d5-19e0532891fd?lawActId=435973",
+    "pis_guid": "f0772a08-0f40-47ce-a9d5-19e0532891fd",
+    "pis_id": 435973,
+    "verzija_guid": "D52FA1A7-65F8-4770-A84F-D72BFA1E7A85",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/42/5",
+    "glasnici_u_pis": [
+      "42/2023",
+      "73/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9197a81344e002ee32190f479aa875393c826ff229ff9a31c9d03ef8c2071d34",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

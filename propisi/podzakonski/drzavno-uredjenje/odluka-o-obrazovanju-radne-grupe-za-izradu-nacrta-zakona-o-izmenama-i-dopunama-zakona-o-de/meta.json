@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-izradu-nacrta-zakona-o-izmenama-i-dopunama-zakona-o-de",
+  "naziv": "Odluka o obrazovanju Radne grupe za izradu Nacrta zakona o izmenama i dopunama Zakona o deviznom poslovanju",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-12-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "99/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/63cf924b-d81c-4a74-b27a-a5e9e7656b06",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/63cf924b-d81c-4a74-b27a-a5e9e7656b06?lawActId=437947",
+    "pis_guid": "63cf924b-d81c-4a74-b27a-a5e9e7656b06",
+    "pis_id": 437947,
+    "verzija_guid": "b588bac1-daea-4744-b633-9f92f36be1a5",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2024/99/9",
+    "glasnici_u_pis": [
+      "99/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fd831d1b11be205291a09227328a2952c9a00500ace80609138902ce2759c192",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

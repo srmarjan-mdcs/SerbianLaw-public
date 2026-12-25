@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-promeni-granice-katastarskih-opstina-palic-i-donji-grad-2006",
+  "naziv": "Odluka o promeni granice katastarskih opština Palić i Donji grad",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-04-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/084aebf5-36d0-4ce5-8860-238cad2eac2d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/084aebf5-36d0-4ce5-8860-238cad2eac2d?lawActId=416894",
+    "pis_guid": "084aebf5-36d0-4ce5-8860-238cad2eac2d",
+    "pis_id": 416894,
+    "verzija_guid": "9E54099C-2F7F-40AF-B45E-B533F42C3889",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2006/30/4",
+    "glasnici_u_pis": [
+      "30/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ac78a51feba313ae042b7b1ee737403d7a44f79eba668288f6650df3b6faefda",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

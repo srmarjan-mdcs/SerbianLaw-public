@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-sliva-akumulacije-bovan",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene sliva akumulacije Bovan",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vodama",
+      "clanovi": [
+        "27",
+        "35",
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-04-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "41/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/24a10bb3-9381-4e67-bf2f-4fac00acca49",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/24a10bb3-9381-4e67-bf2f-4fac00acca49?lawActId=418214",
+    "pis_guid": "24a10bb3-9381-4e67-bf2f-4fac00acca49",
+    "pis_id": 418214,
+    "verzija_guid": "B29FD454-A924-4E04-886A-0F0283972584",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2003/41/3",
+    "glasnici_u_pis": [
+      "41/2003"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f820055ecd3179b6d6205061826d26aa6072af3d1561574564f0647b1483c242",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-obrazovanju-saveta-za-prava-deteta",
+  "naziv": "Odluka o obrazovanju Saveta za prava deteta",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "33/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e41b2d32-0f92-4dcd-a5cf-29c87e7b794a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e41b2d32-0f92-4dcd-a5cf-29c87e7b794a?lawActId=439951",
+    "pis_guid": "e41b2d32-0f92-4dcd-a5cf-29c87e7b794a",
+    "pis_id": 439951,
+    "verzija_guid": "bc59898e-4fa6-46df-8743-e573912d8989",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/33/3",
+    "glasnici_u_pis": [
+      "33/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a28ffa47de603abc9f0ba80081f5c7d198909c10920e054473c46f452b95030e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

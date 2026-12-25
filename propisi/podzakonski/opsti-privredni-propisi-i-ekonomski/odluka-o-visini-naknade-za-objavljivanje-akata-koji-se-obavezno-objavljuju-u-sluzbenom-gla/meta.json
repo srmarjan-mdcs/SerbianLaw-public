@@ -1,0 +1,80 @@
+{
+  "id": "odluka-o-visini-naknade-za-objavljivanje-akata-koji-se-obavezno-objavljuju-u-sluzbenom-gla",
+  "naziv": "Odluka o visini naknade za objavljivanje akata koji se obavezno objavljuju u „Službenom glasniku RS” uz plaćanje naknade i visini naknade za objavljivanje akata pravnih i fizičkih lica čije objavljivanje u „Službenom glasniku RS” nije obavezno, u 2026. godini",
+  "vrsta": "odluka",
+  "donosilac": "Nadzorni odbor Javnog preduzeća „Službeni glasnik”",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "pravilnik-o-metodologiji-i-nacinu-utvrdjivanja-troskova-pruzanja-javne-usluge",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "odluka-o-uskladjivanju-poslovanja-javnog-preduzeca-sluzbeni-glasnik-beograd-sa-zakonom-o-j",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-objavljivanju-zakona-i-drugih-propisa-i-akata",
+      "clanovi": [
+        "17"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "1. Privredna društva, preduzeća i preduzetnici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "87/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-10-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "87/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b53ccb1a-c36e-44cc-84d1-137719ba0bdd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b53ccb1a-c36e-44cc-84d1-137719ba0bdd?lawActId=439088",
+    "pis_guid": "b53ccb1a-c36e-44cc-84d1-137719ba0bdd",
+    "pis_id": 439088,
+    "verzija_guid": "c32b8bc1-a54d-4a44-878a-6a4ee7c068be",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2025/87/1",
+    "glasnici_u_pis": [
+      "87/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f541a78849534582d24c5bdccb168f4a10ea512aed172c58af9a528e5a5bdd8e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-utvrdjivanju-crkve-spomen-kosturnice-i-kompleksa-spomenika-ranijih-ratova-u-dublj",
+  "naziv": "Odluka o utvrđivanju Crkve – spomen kosturnice i kompleksa spomenika ranijih ratova u Dublju za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 1997. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/730c884c-46ce-45ed-b729-94ef7cb1fa3a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/730c884c-46ce-45ed-b729-94ef7cb1fa3a?lawActId=421068",
+    "pis_guid": "730c884c-46ce-45ed-b729-94ef7cb1fa3a",
+    "pis_id": 421068,
+    "verzija_guid": "6B686A37-3579-4EDA-9F7B-0DCA20A755F1",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1997/51/10",
+    "glasnici_u_pis": [
+      "51/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6d1b991f69f213a3475984c26e7c6b6ca4d3275d1130fbf1f57eba64b4433ba4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[51/1997].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

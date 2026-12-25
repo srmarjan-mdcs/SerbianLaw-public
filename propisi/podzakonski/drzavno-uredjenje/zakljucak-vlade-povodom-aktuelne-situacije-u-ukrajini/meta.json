@@ -1,0 +1,68 @@
+{
+  "id": "zakljucak-vlade-povodom-aktuelne-situacije-u-ukrajini",
+  "naziv": "Zaključak Vlade (povodom aktuelne situacije u Ukrajini)",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "28/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-02-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "28/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4fa688b0-88a6-453b-9216-1ee2cace7751",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4fa688b0-88a6-453b-9216-1ee2cace7751?lawActId=433649",
+    "pis_guid": "4fa688b0-88a6-453b-9216-1ee2cace7751",
+    "pis_id": 433649,
+    "verzija_guid": "0FB86C66-00EE-4AEA-B24E-17CCC07FA40E",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2022/28/1",
+    "glasnici_u_pis": [
+      "28/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "04e4bc070dee84fb23634b0481aa91c5df6448d6ef457cf456895a3e3307d9a6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

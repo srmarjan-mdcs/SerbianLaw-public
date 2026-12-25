@@ -1,0 +1,76 @@
+{
+  "id": "strategija-razvoja-sistema-elektronskih-komunikacija-u-republici-srbiji-do-2027-godine",
+  "naziv": "Strategija razvoja sistema elektronskih komunikacija u Republici Srbiji do 2027. godine",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-elektronskim-komunikacijama",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "70/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-08-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "70/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/463bd836-47e4-4dae-b25d-d58116e30549",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/463bd836-47e4-4dae-b25d-d58116e30549?lawActId=437489",
+    "pis_guid": "463bd836-47e4-4dae-b25d-d58116e30549",
+    "pis_id": 437489,
+    "verzija_guid": "5f8d0b08-7771-4f0a-bec7-a0b89b92df78",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2024/70/1",
+    "glasnici_u_pis": [
+      "70/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d64a5792e1bd4b154e5bd603ce5dedd5d6ccfdf984898cedc78269a34a0a11bb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

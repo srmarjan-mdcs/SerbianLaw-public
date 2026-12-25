@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-infrastrukturnog-koridora-drzavno-2020",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene infrastrukturnog koridora državnog puta IB reda Paraćin–Zaječar–Negotin",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-08-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/461fec18-1311-4749-8ca7-ffeea7969caa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/461fec18-1311-4749-8ca7-ffeea7969caa?lawActId=430861",
+    "pis_guid": "461fec18-1311-4749-8ca7-ffeea7969caa",
+    "pis_id": 430861,
+    "verzija_guid": "9678BE9D-AD22-48D8-9F45-C255C400666D",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2020/109/1",
+    "glasnici_u_pis": [
+      "109/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "420472ff16e7662a5c3600ebea4a7590fbf27d58c4f77c556baf85c132d3a84f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

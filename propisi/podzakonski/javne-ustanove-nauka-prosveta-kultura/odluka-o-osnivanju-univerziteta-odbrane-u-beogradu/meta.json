@@ -1,0 +1,84 @@
+{
+  "id": "odluka-o-osnivanju-univerziteta-odbrane-u-beogradu",
+  "naziv": "Odluka o osnivanju Univerziteta odbrane u Beogradu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-visokom-obrazovanju",
+      "clanovi": [
+        "40"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-03-04"
+    },
+    {
+      "broj": "90/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-10-30"
+    },
+    {
+      "broj": "77/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-07-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "77/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/eed2dd55-ba1a-4ca0-a01c-07ee1f09e2d3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/eed2dd55-ba1a-4ca0-a01c-07ee1f09e2d3?lawActId=432599",
+    "pis_guid": "eed2dd55-ba1a-4ca0-a01c-07ee1f09e2d3",
+    "pis_id": 432599,
+    "verzija_guid": "48D7981F-862C-41DF-9E65-235C07A6C58D",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2011/14/6",
+    "glasnici_u_pis": [
+      "14/2011",
+      "90/2015",
+      "77/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f05dfd32e8844ad9bbacd3ba782bf3248751844a22fc33ac1219fb73760e8de1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

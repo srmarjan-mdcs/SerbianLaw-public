@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-prenosu-novcane-naknade-gradjanima-nosiocima-prava-iz-sredstava-ostvarenih-prodaj",
+  "naziv": "Odluka o prenosu novčane naknade građanima – nosiocima prava iz sredstava ostvarenih prodajom akcija, odnosno udela evidentiranih u Privatizacionom registru",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-pravu-na-besplatne-akcije-i-novcanu-naknadu-koju-gradjani-ostvaruju-u-postupku-pri",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "2. Privatizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "106/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-12-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "106/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1c004f2a-2858-4505-abd2-136344cb96fa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1c004f2a-2858-4505-abd2-136344cb96fa?lawActId=422282",
+    "pis_guid": "1c004f2a-2858-4505-abd2-136344cb96fa",
+    "pis_id": 422282,
+    "verzija_guid": "811A31D7-C1B7-4B47-8945-72BA0CE6E7D1",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2009/106/4",
+    "glasnici_u_pis": [
+      "106/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ff7c8e11ce112af8ba428d9ded8975bea1228e0ae29f8a61d727a468daedaf85",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

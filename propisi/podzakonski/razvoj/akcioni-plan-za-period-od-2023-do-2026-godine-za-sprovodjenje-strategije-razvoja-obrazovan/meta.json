@@ -1,0 +1,70 @@
+{
+  "id": "akcioni-plan-za-period-od-2023-do-2026-godine-za-sprovodjenje-strategije-razvoja-obrazovan",
+  "naziv": "Akcioni plan za period od 2023. do 2026. godine za sprovođenje Strategije razvoja obrazovanja i vaspitanja u Republici Srbiji do 2030. godine",
+  "vrsta": "akcioni",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "96/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-11-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "96/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dc460516-3a27-4723-b8d2-a3d0425f50fe",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dc460516-3a27-4723-b8d2-a3d0425f50fe?lawActId=436389",
+    "pis_guid": "dc460516-3a27-4723-b8d2-a3d0425f50fe",
+    "pis_id": 436389,
+    "verzija_guid": "FA809597-31F4-4262-88D1-37B2A36B4238",
+    "eli": "/eli/rep/sgrs/vlada/drugiakt/2023/96/1",
+    "glasnici_u_pis": [
+      "96/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "06cd189583af96077a293b77837803d13e6a5311c4076d275e4198a0e281d8d4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva tačaka: 8"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

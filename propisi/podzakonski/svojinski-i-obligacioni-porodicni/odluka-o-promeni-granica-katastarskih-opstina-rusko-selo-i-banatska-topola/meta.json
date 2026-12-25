@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-promeni-granica-katastarskih-opstina-rusko-selo-i-banatska-topola",
+  "naziv": "Odluka o promeni granica katastarskih opština Rusko Selo i Banatska Topola",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "32/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-06-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "32/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ce001b8d-599f-46c2-ad42-9e1f25182eef",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ce001b8d-599f-46c2-ad42-9e1f25182eef?lawActId=416944",
+    "pis_guid": "ce001b8d-599f-46c2-ad42-9e1f25182eef",
+    "pis_id": 416944,
+    "verzija_guid": "293C6542-8BE9-4872-B756-33FC4979726A",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2001/32/68",
+    "glasnici_u_pis": [
+      "32/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e8a70775dadfd8d34c9f2f681dea9eda22b0a00f8757eebe92aa68729d9de2ab",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

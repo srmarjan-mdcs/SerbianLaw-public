@@ -1,0 +1,65 @@
+{
+  "id": "pravila-o-radu-prenosnog-sistema-jp-elektromreza-srbije-beograd",
+  "naziv": "Pravila o radu prenosnog sistema, JP Elektromreža Srbije, Beograd",
+  "vrsta": "pravila",
+  "donosilac": "Nadzorni odbor Javnog preduzeća „Elektromreža Srbije”, Beograd",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "126"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "79/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-07-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "79/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/60f93723-7e37-47e3-bdd3-d8defb2a420e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/60f93723-7e37-47e3-bdd3-d8defb2a420e?lawActId=419813",
+    "pis_guid": "60f93723-7e37-47e3-bdd3-d8defb2a420e",
+    "pis_id": 419813,
+    "verzija_guid": "AA0537C0-316C-42FB-8C9F-354626305C40",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravila/2014/79/1",
+    "glasnici_u_pis": [
+      "79/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e30524d317c033f98167ed1698a5a7d97c89bc1da47de24b1021f35f6342f54d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

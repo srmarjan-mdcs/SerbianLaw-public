@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-dodatnog-protokola-evropskoj-povelji-o-lokalnoj-sam",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Dodatnog protokola Evropskoj povelji o lokalnoj samoupravi o pravu da se učestvuje u poslovima lokalnih vlasti",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "1. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina",
+    "1.9 Pravo na lokalnu samoupravu"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-07-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fcf20920-025e-4121-87f7-bea96ad7ae34",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fcf20920-025e-4121-87f7-bea96ad7ae34?lawActId=426403",
+    "pis_guid": "fcf20920-025e-4121-87f7-bea96ad7ae34",
+    "pis_id": 426403,
+    "verzija_guid": "2BCE47B7-88AB-4E2D-BF14-4B99F09D4600",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2018/10/4",
+    "glasnici_u_pis": [
+      "10/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b986ad135356756a77013986629fe33b00efb1e4389d4f1620333378ac394fc1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 613 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

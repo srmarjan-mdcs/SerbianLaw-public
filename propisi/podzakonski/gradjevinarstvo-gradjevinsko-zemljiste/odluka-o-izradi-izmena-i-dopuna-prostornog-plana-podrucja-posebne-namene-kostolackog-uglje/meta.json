@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-izradi-izmena-i-dopuna-prostornog-plana-podrucja-posebne-namene-kostolackog-uglje",
+  "naziv": "Odluka o izradi izmena i dopuna Prostornog plana područja posebne namene Kostolačkog ugljenog basena",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-01-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bba4db04-0d72-4af3-9979-9489ead362e0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bba4db04-0d72-4af3-9979-9489ead362e0?lawActId=418150",
+    "pis_guid": "bba4db04-0d72-4af3-9979-9489ead362e0",
+    "pis_id": 418150,
+    "verzija_guid": "92EBD237-62D3-49D8-8CE7-2FCC3EC1DE6A",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2016/7/3",
+    "glasnici_u_pis": [
+      "7/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5a1d38f1444e7953c83afba99fe8c72c25949d7378417fcefe02fae457d1cfff",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

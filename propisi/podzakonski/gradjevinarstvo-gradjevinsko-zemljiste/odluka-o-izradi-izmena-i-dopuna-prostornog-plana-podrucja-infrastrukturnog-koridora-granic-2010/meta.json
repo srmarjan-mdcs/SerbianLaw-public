@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-izradi-izmena-i-dopuna-prostornog-plana-podrucja-infrastrukturnog-koridora-granic-2010",
+  "naziv": "Odluka o izradi izmena i dopuna Prostornog plana područja infrastrukturnog koridora granica Hrvatske – Beograd (Dobanovci)",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "102/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "102/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/df3d5733-e9ae-4a1e-b177-58df67adf238",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/df3d5733-e9ae-4a1e-b177-58df67adf238?lawActId=418228",
+    "pis_guid": "df3d5733-e9ae-4a1e-b177-58df67adf238",
+    "pis_id": 418228,
+    "verzija_guid": "604BC39D-6C76-4453-8A71-1547A6E2CE91",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2010/102/3",
+    "glasnici_u_pis": [
+      "102/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "061c17bbf20a81fa04fef7c96144fc3308836e30676b65dbf9ececfca87c53de",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

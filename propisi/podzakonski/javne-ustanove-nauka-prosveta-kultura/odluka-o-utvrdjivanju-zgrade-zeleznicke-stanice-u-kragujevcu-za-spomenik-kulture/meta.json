@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-utvrdjivanju-zgrade-zeleznicke-stanice-u-kragujevcu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju zgrade železničke stanice u Kragujevcu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 1997. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "39/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "39/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/aed5ca69-7a64-4211-a8be-7c7c5bc8961e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/aed5ca69-7a64-4211-a8be-7c7c5bc8961e?lawActId=421092",
+    "pis_guid": "aed5ca69-7a64-4211-a8be-7c7c5bc8961e",
+    "pis_id": 421092,
+    "verzija_guid": "F9658EF4-87A3-4D3F-A6B3-BE606D2D4E09",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1997/39/11",
+    "glasnici_u_pis": [
+      "39/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "daf2a41443ac381fb9c95abca6d22be23c565e28d1c0a4d13987f87a31408b7d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[39/1997].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

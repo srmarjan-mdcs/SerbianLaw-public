@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-izradi-strateske-procene-uticaja-programa-navodnjavanja-i-odvodnjavanja-u-republi",
+  "naziv": "Odluka o izradi Strateške procene uticaja Programa navodnjavanja i odvodnjavanja u Republici Srbiji za period od 2027. do 2036. godine na životnu sredinu",
+  "vrsta": "odluka",
+  "donosilac": "Ministarstvo poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-02-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f3148847-e586-4cf3-b88e-35b902a09b3a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f3148847-e586-4cf3-b88e-35b902a09b3a?lawActId=439753",
+    "pis_guid": "f3148847-e586-4cf3-b88e-35b902a09b3a",
+    "pis_id": 439753,
+    "verzija_guid": "0cd524d0-ef7b-4eea-b773-e744ca70d205",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2026/14/1",
+    "glasnici_u_pis": [
+      "14/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6019cf103979a863a09fdcef1c4e290a5195a23bf582ae5c7ccdfe9cb589dcba",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

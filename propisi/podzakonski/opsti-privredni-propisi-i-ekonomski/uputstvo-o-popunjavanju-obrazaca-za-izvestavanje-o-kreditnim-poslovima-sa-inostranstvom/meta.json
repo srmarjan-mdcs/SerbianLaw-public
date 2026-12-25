@@ -1,0 +1,63 @@
+{
+  "id": "uputstvo-o-popunjavanju-obrazaca-za-izvestavanje-o-kreditnim-poslovima-sa-inostranstvom",
+  "naziv": "Uputstvo o popunjavanju obrazaca za izveštavanje o kreditnim poslovima sa inostranstvom",
+  "vrsta": "uputstvo",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "8. Devizno poslovanje i strana ulaganja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "102/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "102/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8f6d8a27-87b5-4470-a899-0fc8c2c1bd30",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8f6d8a27-87b5-4470-a899-0fc8c2c1bd30?lawActId=427453",
+    "pis_guid": "8f6d8a27-87b5-4470-a899-0fc8c2c1bd30",
+    "pis_id": 427453,
+    "verzija_guid": "4EE01B7F-AE0B-47D8-A4EA-6B6B5893BD5C",
+    "eli": "/eli/rep/sgrs/narodnabanka/uputstvo/2018/102/1",
+    "glasnici_u_pis": [
+      "102/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bd4139570e9b36fd51a492c3c8ca1b262604e0dcc3e1d323dc7748ef14840229",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "odluka-o-izvestavanju-o-kreditnim-poslovima-sa-inostranstvom"
+    ]
+  }
+}

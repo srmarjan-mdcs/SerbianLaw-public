@@ -1,0 +1,69 @@
+{
+  "id": "odluka-o-imenovanju-komiteta-za-upravljanje-javnim-dugom-i-sredstvima-finansijske-imovine",
+  "naziv": "Odluka o imenovanju Komiteta za upravljanje javnim dugom i sredstvima finansijske imovine Republike Srbije pod upravljanjem",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnom-dugu",
+      "clanovi": [
+        "11"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "4. Javni zajmovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "28/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-03-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "28/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/48d0e5c7-7040-4047-91b3-1ba394d5dc90",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/48d0e5c7-7040-4047-91b3-1ba394d5dc90?lawActId=423710",
+    "pis_guid": "48d0e5c7-7040-4047-91b3-1ba394d5dc90",
+    "pis_id": 423710,
+    "verzija_guid": "0533132D-3F6F-4243-AFE3-4ACD982A57F5",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2016/28/3",
+    "glasnici_u_pis": [
+      "28/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c9e2f9756abaf7b4b52661db5ff5394399622ccda31a3617abb8d285adff7448",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

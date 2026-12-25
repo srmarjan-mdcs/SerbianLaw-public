@@ -1,0 +1,65 @@
+{
+  "id": "sporazum-izmedju-vlade-republike-srbije-i-vlade-rumunije-o-ustupanju-imovinskih-prava-nad",
+  "naziv": "Sporazum između Vlade Republike Srbije i Vlade Rumunije o ustupanju imovinskih prava nad zgradom „Lućafarul” Rumuniji",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VI IMOVINSKI, BRAČNI I PORODIČNI ODNOSI, PRAVO INTELEKTUALNE SVOJINE I NASLEĐIVANjE",
+    "1. Imovinski odnosi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-12-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e4dc18cc-5d5e-4831-a1c1-021084759eee",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e4dc18cc-5d5e-4831-a1c1-021084759eee?lawActId=434707",
+    "pis_guid": "e4dc18cc-5d5e-4831-a1c1-021084759eee",
+    "pis_id": 434707,
+    "verzija_guid": "C1B029B7-A604-4C92-94DC-2C996C625134",
+    "eli": "/eli/rep/mu/ministarstva/sporazum/2022/5/1",
+    "glasnici_u_pis": [
+      "5/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f70fa5ebdd49f9827701dd87bddc2af61eff070a1ae11538266dd3b79d2cf959",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

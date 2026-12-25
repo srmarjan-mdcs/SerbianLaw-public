@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-pocetnom-kapitalu-kapitalu-i-kapitalnom-zahtevu-operatora-platnog-sistema",
+  "naziv": "Odluka o početnom kapitalu, kapitalu i kapitalnom zahtevu operatora platnog sistema",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-platnim-uslugama",
+      "clanovi": [
+        "152",
+        "157"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "59"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Platni sistem i platne usluge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "99/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c0a206cf-6598-4a64-a0ab-bf864c5ed4b7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c0a206cf-6598-4a64-a0ab-bf864c5ed4b7?lawActId=427413",
+    "pis_guid": "c0a206cf-6598-4a64-a0ab-bf864c5ed4b7",
+    "pis_id": 427413,
+    "verzija_guid": "262D7437-2873-4419-B63B-933AD3EB12C7",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2018/99/5",
+    "glasnici_u_pis": [
+      "99/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "375fc26f49b568f795fce0c5776d942da9c5639f70cbe98093c3883752ed69d6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-izradi-strateske-procene-uticaja-prostornog-plana-podrucja-posebne-namene-za-infr",
+  "naziv": "Odluka o izradi Strateške procene uticaja Prostornog plana područja posebne namene za infrastrukturni koridor visokonaponskog dalekovoda 110 kV broj 113/x od TS Niš 1 do Vrle III na životnu sredinu",
+  "vrsta": "odluka",
+  "donosilac": "Republička agencija za prostorno planiranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "112/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-12-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "112/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/af45de1c-0c4c-4fcc-b405-d84fcd59c6f9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/af45de1c-0c4c-4fcc-b405-d84fcd59c6f9?lawActId=417040",
+    "pis_guid": "af45de1c-0c4c-4fcc-b405-d84fcd59c6f9",
+    "pis_id": 417040,
+    "verzija_guid": "3222217E-A198-4414-AF0A-9EC4CE0B084B",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2013/112/5",
+    "glasnici_u_pis": [
+      "112/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bb892b257857964189d959d2bcf30a83d5c2a3c42641048ab15eb2c777d6fe6f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "dinarska-vrednost-evropskih-pragova",
+  "naziv": "Dinarska vrednost evropskih pragova",
+  "vrsta": "dinarska",
+  "donosilac": "Ministarstvo finansija",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-nabavkama",
+      "clanovi": [
+        "28"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina, javne nabavke i zaštita potrošača"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "118/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "118/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b84808fb-b5df-46c5-b2f2-daa4ab8ce5af",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b84808fb-b5df-46c5-b2f2-daa4ab8ce5af?lawActId=439558",
+    "pis_guid": "b84808fb-b5df-46c5-b2f2-daa4ab8ce5af",
+    "pis_id": 439558,
+    "verzija_guid": "b23bdd5b-f295-467a-9421-ccfed9ba0f28",
+    "eli": "/eli/rep/sgrs/ministarstva/drugiakt/2025/118/1",
+    "glasnici_u_pis": [
+      "118/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e736fc2853747612d25ee7ffdb8bad50cb89ba1cd0b68de0804dadc53ac414f1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

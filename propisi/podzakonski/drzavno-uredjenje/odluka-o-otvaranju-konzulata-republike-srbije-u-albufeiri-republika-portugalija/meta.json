@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-otvaranju-konzulata-republike-srbije-u-albufeiri-republika-portugalija",
+  "naziv": "Odluka o otvaranju Konzulata Republike Srbije u Albufeiri, Republika Portugalija",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c4cae933-fe1d-4136-8684-4e35c3c3c5e7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c4cae933-fe1d-4136-8684-4e35c3c3c5e7?lawActId=421959",
+    "pis_guid": "c4cae933-fe1d-4136-8684-4e35c3c3c5e7",
+    "pis_id": 421959,
+    "verzija_guid": "66F45A37-9171-4E21-8E76-AECFC78C13B1",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2017/17/4",
+    "glasnici_u_pis": [
+      "17/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "db3e6599f7fd718ef3fa0a6a8f9f3a9a529c282b140a3244cfbc1849fc312563",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 880 znakova"
+    }
+  ]
+}

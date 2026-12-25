@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-utvrdjivanju-ambara-u-selu-berkasovu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju ambara u selu Berkasovu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2002. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "73/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-11-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "73/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9a93aab6-4a67-4c2a-8b00-d00747d517e6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9a93aab6-4a67-4c2a-8b00-d00747d517e6?lawActId=420844",
+    "pis_guid": "9a93aab6-4a67-4c2a-8b00-d00747d517e6",
+    "pis_id": 420844,
+    "verzija_guid": "D03B1073-913B-4EB9-B8E8-13630A00FC61",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2002/73/3",
+    "glasnici_u_pis": [
+      "73/2002"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "00a091eb168017dfd938676f3ac28514e197890750c47445a107e3f6fc900c0a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva tačaka: 4"
+    }
+  ]
+}

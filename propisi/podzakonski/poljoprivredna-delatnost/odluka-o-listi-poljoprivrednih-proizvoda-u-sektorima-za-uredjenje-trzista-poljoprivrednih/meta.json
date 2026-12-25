@@ -1,0 +1,77 @@
+{
+  "id": "odluka-o-listi-poljoprivrednih-proizvoda-u-sektorima-za-uredjenje-trzista-poljoprivrednih",
+  "naziv": "Odluka o listi poljoprivrednih proizvoda u sektorima za uređenje tržišta poljoprivrednih proizvoda",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-uredjenju-trzista-poljoprivrednih-proizvoda",
+      "clanovi": [
+        "3"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "7. Poljoprivreda i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-02-11"
+    },
+    {
+      "broj": "55/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-06-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "55/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6c9de848-233a-461c-ad22-90617dc14af0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6c9de848-233a-461c-ad22-90617dc14af0?lawActId=438776",
+    "pis_guid": "6c9de848-233a-461c-ad22-90617dc14af0",
+    "pis_id": 438776,
+    "verzija_guid": "7f754c39-54ac-462e-b263-95f2cd6742f7",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/18/3",
+    "glasnici_u_pis": [
+      "18/2022",
+      "55/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6ac85fda2d736e511c00a6bb730c1e6118b1e795ac260fc42c18fa5636b3b4cf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

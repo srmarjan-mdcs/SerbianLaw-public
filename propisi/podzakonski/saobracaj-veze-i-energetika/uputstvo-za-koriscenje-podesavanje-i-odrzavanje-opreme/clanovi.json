@@ -1,0 +1,1331 @@
+{
+ "akt": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme",
+ "verzija": "2/2023",
+ "uvod": [
+  "Na osnovu člana 7. stav 1. tačka 11. Uredbe o obeležavanju (markiranju) derivata nafte („Službeni glasnik RS”, br. 51/15, 5/17 i 115/22), i člana 4. Ugovora o pružanju usluge obeležavanja (markiranja) derivata nafte u Republici Srbiji,",
+  "Predstavnik grupe ponuđača („SGS Beograd” d.o.o., Authentix Inc Addison, Texas i Nanoinspekt d.o.o. Beograd) „SGS Beograd” d.o.o. objavljuje",
+  "UPUTSTVO",
+  "za korišćenje podešavanje i održavanje opreme",
+  "\"Službeni glasnik RS\", broj 2 od 13. januara 2023."
+ ],
+ "sluzbeni_glasnik": [
+  "2/2023"
+ ],
+ "clanovi": [
+  {
+   "broj": "tekst",
+   "naslov": null,
+   "jedinica": "tekst",
+   "stavovi": [
+    {
+     "tekst": "OPREMA ZA ODREĐIVANJE PRISUSTVA I KONCENTRACIJE MARKERA U DERIVATIMA NAFTE",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst/st-1"
+    },
+    {
+     "tekst": "Određivanje prisustva i koncentracije markera u derivatima nafte ostvaruje se korišćenjem različite opreme i uz pomoć metodologija koje programu pružaju najveću moguću sigurnost. Oprema koja se koristi u programu obeležavanja (markiranja) derivata nafte u Republici Srbiji obuhvata terenske uređaje LSX i LPX, laboratorijske (forenzičke) uređaje MSX i HPLC kao i imuno afinitetne kolone (IAC kolone).",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst/st-2"
+    },
+    {
+     "tekst": "Terenski uređaj za merenje koncentracije markera tipa A u bezolovnim motornim benzinima, gasnom ulju EVRO DIZEL i dizel gorivu GASNO ULJE 0,1",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst/st-3"
+    },
+    {
+     "tekst": "Terenski uređaj LSX detektuje jednu komponentu dvokomponentnog nacionalnog markera tipa A. Ovaj uređaj odmah po uzorkovanju omogućava brzu identifikaciju i određivanje količine komponente nacionalnog markera tipa A.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst/st-4"
+    },
+    {
+     "tekst": "Rad uređaja LSX zasniva se na jedinstvenom svojstvu fluorescencije komponente nacionalnog markera tipa A koje se utvrđuje tehnikom fluorescentne spektroskopije. Uređaj LSX koristi specijalizovan sistem pobudnih lasera, filtriranja svetlosti i detektovanja putem prilagođene optoelektronike. Kada uređaj registruje signal koji emituje marker, unutrašnji softver koristi složene algoritme kako bi razložio signal, detektovao marker i odredio količinu markera u uzorku. Uprkos svim ovim složenim operacijama, ovaj terenski uređaj jednostavan je za upotrebu.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst/st-5"
+    },
+    {
+     "tekst": "Testiranje uzoraka jednostavan je proces koji se izvodi u nekoliko koraka i traje manje od dva minuta. Osnovna namena ovog uređaja je indikacija rezultata testa:",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst/st-6"
+    },
+    {
+     "tekst": "a) Pozitivan Rezultat",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst/st-7"
+    },
+    {
+     "tekst": "90% ≤ Koncentracija markera tipa A u derivatu nafte ≤ 105%",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst/st-8"
+    },
+    {
+     "tekst": "Na ekranu uređaja LSX: zeleno tj. „Pozitivan”",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst/st-9"
+    },
+    {
+     "tekst": "b) Rezultat Upozorenje",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst/st-10"
+    },
+    {
+     "tekst": "80% ≤ Koncentracija markera tipa A u derivatu nafte < 90%",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst/st-11"
+    },
+    {
+     "tekst": "Na ekranu uređaja LSX: žuto tj. „Upozorenje”",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst/st-12"
+    },
+    {
+     "tekst": "c) Negativan Rezultat",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst/st-13"
+    },
+    {
+     "tekst": "Koncentracija markera tipa A u derivatu nafte < 80%",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst/st-14"
+    },
+    {
+     "tekst": "Na ekranu uređaja LSX: crveno tj. „Negativan”",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst/st-15"
+    },
+    {
+     "tekst": "d) Rezultat Potrebna MSX analiza zelenom bojom",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst/st-16"
+    },
+    {
+     "tekst": "Koncentracija markera tipa A u derivatu nafte > 105%",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst/st-17"
+    },
+    {
+     "tekst": "Na ekranu uređaja LSX: „Potrebna analiza na MSX uređaju” zelenom bojom",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst/st-18"
+    },
+    {
+     "tekst": "e) Rezultat Potrebna MSX analiza žutom bjom",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst/st-19"
+    },
+    {
+     "tekst": "Koncentracija markera tipa A u derivatu nafte nije određena jer je uzorak izvan softverskog modela uređaja",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst/st-20"
+    },
+    {
+     "tekst": "Na ekranu uređaja LSX: „Potrebna analiza na MSX uređaju” žutom bojom",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst/st-21"
+    },
+    {
+     "tekst": "Postupak kontrole prisustva i koncentracije markera u derivatima nafte detaljno je opisan u Upustvu za markiranje derivata nafte.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst/st-22"
+    },
+    {
+     "tekst": "Neophodna oprema i potrošni materijal",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst/st-23"
+    },
+    {
+     "tekst": "Za testiranje uzoraka derivata nafte uz pomoć uređaja LSX, neophodno je sledeće:",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst/st-24"
+    }
+   ],
+   "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tekst"
+  },
+  {
+   "broj": "1",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Uređaj LSX",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-1/st-1"
+    }
+   ],
+   "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Vijale od 5 ml za jednokratnu upotrebu za uzorke i poklopci",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-2/st-1"
+    }
+   ],
+   "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Plastične pipete od 3 ml ili 5 ml za jednokratnu upotrebu za prenos uzoraka",
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Rukovanje uređajem",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-1"
+    },
+    {
+     "tekst": "Pridržavati se sledeće procedure za rukovanje uređajem:",
+     "tacke": [
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-2/t-1",
+       "tekst": "1. Izabrati neogrebanu i neokrnjenu praznu vijalu za uzorak"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-2/t-2",
+       "tekst": "2. Napuniti vijalu derivatom nafte do grlića i čvrsto zavrnuti poklopac"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-2/t-3",
+       "tekst": "3. Temeljno obrisati vijalu čistom tkaninom kako bi se uklonili svi otisci prstiju i ostaci derivata nafte"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-2/t-4",
+       "tekst": "4. Ubaciti vijalu u komoru za uzorke i zatvoriti poklopac uređaja"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-2/t-5",
+       "tekst": "5. Na ekranu uređaja odabirom odgovarajuće opcije potvrditi da li se testiranje vrši u prisustvu tržišnog inspektora ili ne. Ukoliko prisustvuje testiranju, tržišni inspektor unosi ime i prezime kao i svoju šifru."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-2/t-6",
+       "tekst": "6. Na ekranu uređaja odabrati opciju „Test”, a potom izabrati i vrstu derivata nafte"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-2/t-7",
+       "tekst": "7. Uneti naziv uzorka (npr. ime maloprodajnog objekta)"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-2/t-8",
+       "tekst": "8. Uneti ostale podatke vezane za uzorak (npr. da li je uzorkovano iz pištolja ili iz rezervoara, zatim iz kog rezervoara ili sa kog pištolja i slično)"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-2/t-9",
+       "tekst": "9. Kada je analiza gotova (približno za 1,5 minut), rezultat će se pojaviti na ekranu uređaja"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-2/t-10",
+       "tekst": "10. Rezulat se prikazuje na sledeći način:",
+       "podtacke": [
+        {
+         "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-2/t-10/pt-1",
+         "tekst": "a) „Pozitivan” (na ekranu ispisano zelenom bojom)"
+        },
+        {
+         "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-2/t-10/pt-2",
+         "tekst": "b) „Upozorenje” (na ekranu ispisano žutom bojom)"
+        },
+        {
+         "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-2/t-10/pt-3",
+         "tekst": "c) „Negativan” (na ekranu ispisano crvenom bojom)"
+        },
+        {
+         "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-2/t-10/pt-4",
+         "tekst": "d) „Potrebna MSX analiza” (na ekranu ispisano zelenom bojom)"
+        },
+        {
+         "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-2/t-10/pt-5",
+         "tekst": "e) „Potrebna MSX analiza” (na ekranu ispisano žutom bojom)"
+        }
+       ]
+      }
+     ],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-2"
+    },
+    {
+     "tekst": "Podešavanje i kontrola kvaliteta",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-3"
+    },
+    {
+     "tekst": "Uređaj LSX podešen je od strane proizvođača. Podešavanje se vrši na osnovu spektralnih karakteristika derivata nafte u Republici Srbiji. Uređaj se podešava putem algoritamskih modela softvera tako da prepoznaje spektralni otisak derivata nafte. Ovaj otisak prepoznaje se kao pozadinski zvuk i filtrira se kroz softver uređaja LSX kako bi se signal lakše prepoznao i preciznije izmerio. Kako bi se osiguralo da svi uređaji budu adekvatno podešeni vrše se stalne revizije rezultata testiranja dobijenih upotrebom ovog uređaja.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-4"
+    },
+    {
+     "tekst": "Provera pravilnog rada uređaja se vrši pomoću verifikacionih standarda kako bi se osiguralo da uređaj funkcioniše na pravi način. Verifikacija se vrši na dnevnoj bazi (ujutru i uveče prilikom izdavanja uređaja) kao i na terenu pre testiranja. Ukoliko verifikacija tj. provera podešavanja pokaže nepravilnosti, uređaj će biti servisiran ili zamenjen.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-5"
+    },
+    {
+     "tekst": "Transport:",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-6"
+    },
+    {
+     "tekst": "Uređaj LSX transportuje se u otpornom prenosivom koferu. Da bi se uređaj koristio, treba ga jednostavno izvaditi iz kofera i dozvoliti mu da se stabilizuje. Uređaj radi na baterije.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-7"
+    },
+    {
+     "tekst": "Održavanje:",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-8"
+    },
+    {
+     "tekst": "Održavanje uređaja ograničeno je na svakodnevno čišćenje spoljašnjosti uređaja mekom tkaninom (ne treba koristiti nikakva sredstva za čišćenje niti hemikalije) kako bi se uklonila zemlja, prašina ili bilo kakve nečistoće. Korisnici bi trebalo posebno da povedu računa kako se na ventilacionim otvorima ne bi zadržala nikakva prljavština ili strana tela koja bi ih blokirala. Pre upotrebe, korisnici treba da izvrše vizuelnu kontrolu uređaja kako bi se ustanovilo postojanje vidljivih oštećenja, poput pukotina, tastera koji nedostaju ili udubljenja. One uređaje na kojima se utvrde vidljiva oštećenja treba vratiti Licu koje pruža uslugu markiranja radi daljeg pregleda i utvrđivanja pogodnosti za korišćenje.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-9"
+    },
+    {
+     "tekst": "Nikakav prenos derivata nafte (npr. sipanje u vijalu za uzorke) ne treba vršiti iznad uređaja kako bi se osiguralo da, u slučaju prosipanja, derivat nafte ne dođe u dodir sa uređajem.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-10"
+    },
+    {
+     "tekst": "Izuzev u slučajevima postavljanja i uklanjanja vijale sa uzorkom, poklopac komore za uzorke uvek treba da bude zatvoren.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-11"
+    },
+    {
+     "tekst": "Nakon upotrebe na terenu, uređaj LSX treba priključiti na dostupan izvor naizmenične struje kako bi se baterija napunila. Kako bi se istrošena baterija u potpunosti napunila, potrebno je najmanje šest časova.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-12"
+    },
+    {
+     "tekst": "Terenski uređaj za merenje koncentracije markera tipa A u TNG-u",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-13"
+    },
+    {
+     "tekst": "Terenski uređaj LPX meri koncentraciju markera tipa A u TNG-u. Ovaj uređaj odmah po uzorkovanju omogućava brzu identifikaciju i određivanje količine markera u datom uzorku.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-14"
+    },
+    {
+     "tekst": "Proces merenja koncentracije markera se sastoji od uvođenja uzorka TNG-a u staklenu kivetu koja je sastavni deo uređaja.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-15"
+    },
+    {
+     "tekst": "Merenje koncentracije markera jednostavan je proces koji se izvodi u nekoliko koraka. Očitavanje se vrši jednostavnim pritiskom na dugme a rezultati prikazuju na ekranu tablet računara koji se povezuje sa LPX uređajem. Ovi rezultati određuju se na osnovu koncentracije komponente za markiranje koja je detektovana u uzorku:",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-16"
+    },
+    {
+     "tekst": "a) Pozitivan rezultat",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-17"
+    },
+    {
+     "tekst": "Koncentracija markera tipa A u derivatu nafte ≥ 80%",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-18"
+    },
+    {
+     "tekst": "Na ekranu tablet računara uz LPX: „Pozitivan”",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-19"
+    },
+    {
+     "tekst": "b) Negativan rezultat",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-20"
+    },
+    {
+     "tekst": "Koncentracija markera tipa A u derivatu nafte < 80%",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-21"
+    },
+    {
+     "tekst": "Na ekranu tablet računara uz LPX: „Negativan”",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-22"
+    },
+    {
+     "tekst": "Rad uređaja LPX zasniva se na jedinstvenom svojstvu fluorescencije markera koje se utvrđuje tehnikom fluorescentne spektroskopije. Uređaj LPX koristi specijalizovan sistem pobudnih lasera, filtriranja svetlosti i detektovanja putem prilagođene optoelektronike.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-23"
+    },
+    {
+     "tekst": "Neophodna oprema i potrošni materijal",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-24"
+    },
+    {
+     "tekst": "Za testiranje uzoraka derivata nafte uz pomoć uređaja LPX, neophodno je sledeće:",
+     "tacke": [
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-25/t-1",
+       "tekst": "1. Uređaj LPX"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-25/t-2",
+       "tekst": "2. Tablet računar sa Authentix aplikacijom"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-25/t-3",
+       "tekst": "3. Kabl RS232"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-25/t-4",
+       "tekst": "4. Adapteri za lako i brzo povezivanje uređaja sa izvorom TNG-a"
+      }
+     ],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-25"
+    },
+    {
+     "tekst": "Rukovanje uređajem",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-26"
+    },
+    {
+     "tekst": "LPX uređaj ima dva ventila uz pomoć kojih se reguliše dovod odnosno odvod TNG-a iz kivete koja je smeštena unutar uređaja.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-27"
+    },
+    {
+     "tekst": "Ventil 1 – koji se nalazi sa desne strane uređaja, je trosmerni:",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-28"
+    },
+    {
+     "tekst": "– Smer 1 – „FILL” ↓ Dovod TNG-a u uređaj (punjenje kivete)",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-29"
+    },
+    {
+     "tekst": "– Smer 2 – „READ” ← Očitavanje rezultata (zatvaranje ventila 1)",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-30"
+    },
+    {
+     "tekst": "– Smer 3 – „EMPTY” ↑ Pražnjenje kivete",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-31"
+    },
+    {
+     "tekst": "Ventil 2 – koji se nalazi sa leve strane uređaja, je dvosmerni:",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-32"
+    },
+    {
+     "tekst": "– Smer 1 – „PURGE” ↑ Ispuštanje TNG-a iz uređaja",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-33"
+    },
+    {
+     "tekst": "– Smer 2 – „CLOSED” → Zatvaranje ventila 2",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-34"
+    },
+    {
+     "tekst": "Pročišćavanje kivete",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-35"
+    },
+    {
+     "tekst": "Pre očitavanja koncentracije markera u TNG-u neophodno je najpre pročistiti kivetu koja se nalazi unutar uređaja i to uz pomoć ventila, prateći sledeću proceduru.",
+     "tacke": [
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-36/t-1",
+       "tekst": "1. Postarati se da su ventili 1 i 2 zatvoreni."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-36/t-2",
+       "tekst": "2. Povezati uređaj preko adaptera sa izvorom TNG-a."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-36/t-3",
+       "tekst": "3. Okrenuti ventil 1 u položaj za punjenje kivete."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-36/t-4",
+       "tekst": "4. Istovremeno lagano okrenuti ventil 2 u položaj za ispuštanje TNG-a i pustiti TNG da lagano protiče kroz kivetu tokom najduže 10 sekundi."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-36/t-5",
+       "tekst": "5. Zatvoriti ventil 2."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-36/t-6",
+       "tekst": "6. Okrenuti ventil 1 u položaj za pražnjenje kivete i pustiti TNG da izađe."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-36/t-7",
+       "tekst": "7. Okrenuti ventil 1 u položaj za punjenje kivete tokom 3 sekunde."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-36/t-8",
+       "tekst": "8. Okrenuti ventil 1 u položaj za pražnjenje kivete i pustiti TNG da izađe."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-36/t-9",
+       "tekst": "9. Ponoviti korake 7 i 8 tri puta."
+      }
+     ],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-36"
+    },
+    {
+     "tekst": "Proceduru pročišćavanja kivete ponoviti 3 puta svaki put pre početka merenja koncentracije markera u novom uzorku.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-37"
+    },
+    {
+     "tekst": "Merenje koncentacije markera u uzorku",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-38"
+    },
+    {
+     "tekst": "Pre merenja koncentracije markera u uzorku, neophodno je povezati LPX uređaj na izvor TNGa pomoću odgovarajućeg adaptera.",
+     "tacke": [
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-39/t-1",
+       "tekst": "1. Okrenuti ventil 1 u položaj za pražnjenje kivete i zatim pritisnuti „READ” (prazna kiveta)"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-39/t-2",
+       "tekst": "2. Okrenuti ventil 1 u položaj za punjenje kivete tokom 3 sekunde."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-39/t-3",
+       "tekst": "3. Okrenuti ventil 1 u položaj za očitavanje rezultata."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-39/t-4",
+       "tekst": "4. Pritisnuti „READ”"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-39/t-5",
+       "tekst": "5. Okrenuti ventil 1 u položaj za pražnjenje kivete."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-39/t-6",
+       "tekst": "6. Ponoviti korake 2–5 još 2 puta."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-39/t-7",
+       "tekst": "7. Nakon tri očitana rezultata, pročistiti kivetu prema proceduri za pročišćavanje kivete."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-39/t-8",
+       "tekst": "8. Ponoviti tri puta korake od 2 do 7."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-39/t-9",
+       "tekst": "9. Okrenuti ventil 1 u položaj za pražnjenje kivete i zatim pritisnuti „READ” (prazna kiveta)"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-39/t-10",
+       "tekst": "10. Nakon završenog merenja okrenuti oba ventila u položaj zatvoreno i odvojiti uređaj LPX od izvora TNGa."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-39/t-11",
+       "tekst": "11. Izvan zone opasnosti od izbijanja i širenja požara, uključiti tablet računar sa Authentix aplikacijom."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-39/t-12",
+       "tekst": "12. Uneti detalje kontrole u zadata polja i sve dodatne informacije upisati u polje ‹Napomena›."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-39/t-13",
+       "tekst": "13. Odabirom odgovarajuće opcije potvrditi da li se testiranje vrši u prisustvu tržišnog inspektora ili ne. Ukoliko prisustvuje testiranju, tržišni inspektor unosi ime i prezime kao i svoju šifru."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-39/t-14",
+       "tekst": "14. Kada se na tablet računaru pojavi poruka „Molimo vas da uradite ’download’ podataka” povezati uređaj LPX1000 na tablet računar pomoću kabla RS232."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-39/t-15",
+       "tekst": "15. Po uspešnom prenosu podataka sa LPX uređaja na tablet računar, pojaviće se poruka na ekranu LPX uređaja „All Downloaded!”."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-39/t-16",
+       "tekst": "16. Na ekranu tablet računara će biti ispisan rezultat merenja koncentracije markera u TNG-u:",
+       "podtacke": [
+        {
+         "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-39/t-16/pt-1",
+         "tekst": "a) Pozitivan ukoliko je koncentracija markera tipa A u uzorku ≥ 80%, tj."
+        },
+        {
+         "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-39/t-16/pt-2",
+         "tekst": "b) Negativan ukoliko je koncentracija markera tipa A u uzorku < 80%."
+        }
+       ]
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-39/t-17",
+       "tekst": "17. Ukoliko su merenja bila nepravilna, na ekranu tablet računara će se pojaviti poruke da se merenje ponovi."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-39/t-18",
+       "tekst": "18. Po dobijanju konačnog rezultata, isključiti tablet računar i popuniti odgovarajuće obrasce koji se odnose na merenje koncentracije markera u TNG- u."
+      }
+     ],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-39"
+    },
+    {
+     "tekst": "Podešavanje i kontrola kvaliteta",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-40"
+    },
+    {
+     "tekst": "Pre prvog korišćenja uređaj LPX je podešen od strane proizvođača.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-41"
+    },
+    {
+     "tekst": "Tokom rukovanja, uređaj se periodično proverava (na svaka tri meseca) od strane Lica koje pruža uslugu markiranja koristeći kalibracione standarde za proveru, kako bi se osiguralo da uređaj funkcioniše na pravi način. Ukoliko provera podešavanja pokaže nepravilnosti, uređaj će biti servisiran ili zamenjen. Nema potrebe za podešavanjima na terenu.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-42"
+    },
+    {
+     "tekst": "Transport",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-43"
+    },
+    {
+     "tekst": "Uređaj LPX transportuje se bez posebne kutije i pogodan je za upotrebu na terenu. Uređaj radi na baterije.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-44"
+    },
+    {
+     "tekst": "Održavanje",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-45"
+    },
+    {
+     "tekst": "Održavanje uređaja ograničeno je na svakodnevno čišćenje spoljašnjosti uređaja mekom tkaninom (ne treba koristiti nikakva sredstva za čišćenje niti hemikalije) kako bi se uklonila zemlja, prašina ili bilo kakve nečistoće. Pre upotrebe, korisnici treba da izvrše vizuelnu kontrolu uređaja kako bi se ustanovilo postojanje vidljivih oštećenja, poput pukotina, delova koji nedostaju ili udubljenja. Uređaje na kojima se utvrde vidljiva oštećenja treba vratiti Licu koje pruža uslugu markiranja radi daljeg pregleda i utvrđivanja pogodnosti za korišćenje.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-46"
+    },
+    {
+     "tekst": "Sve priključne delove opreme, poput adaptera za povezivanje, treba periodično proveravati u smislu da li su dovoljno zategnuti ili oštećeni.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-47"
+    },
+    {
+     "tekst": "Posle upotrebe, uređaj LPX treba ugasiti. Ukoliko je neophodna zamena baterija, izvodi se tako što se ukloni pregrada sa baterijama koja se nalazi s prednje strane uređaja, i zatim se zameni novim baterijama.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-48"
+    },
+    {
+     "tekst": "Nakon upotrebe na terenu, tablet računar treba ugasiti i priključiti na dostupan izvor naizmenične struje kako bi se baterija napunila. Kako bi se istrošena baterija u potpunosti napunila, potrebno je",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-49"
+    },
+    {
+     "tekst": "Laboratorijski (forenzički) uređaj za merenje koncentracije markera tipa A i tipa B u bezolovnim motornim benzinima, gasnom ulju EVRO DIZEL i dizel gorivu GASNO ULJE 0,1",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-50"
+    },
+    {
+     "tekst": "Laboratorijski (forenzički) uređaj MSX identifikuje i meri koncentraciju druge komponente dvokomponentnog nacionalnog markera tipa A, kao i prisustvo nacionalnog markera tipa B markera.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-51"
+    },
+    {
+     "tekst": "Metoda se zasniva na simultanoj indentifikaciji i kvantifikaciji NMA i NMB masenim spektroskopom nakon razdvajanja na LTM koloni. Akvizicija podataka vrši se u SIM modu.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-52"
+    },
+    {
+     "tekst": "Neophodna oprema, hemikalije i pribor",
+     "tacke": [
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-53/t-1",
+       "tekst": "1. Kerozin"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-53/t-2",
+       "tekst": "2. Kalibracioni standard CAL1"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-53/t-3",
+       "tekst": "3. Kalibracioni standard CAL2"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-53/t-4",
+       "tekst": "4. Kalibracioni standard CAL3"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-53/t-5",
+       "tekst": "5. Kalibracioni standard CAL4"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-53/t-6",
+       "tekst": "6. Kalibracioni standard CC"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-53/t-7",
+       "tekst": "7. Kontrolni standard QC"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-53/t-8",
+       "tekst": "8. Interni standard ISTD"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-53/t-9",
+       "tekst": "9. GS-MS"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-53/t-10",
+       "tekst": "10. GC autosempler"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-53/t-11",
+       "tekst": "11. Softver za akviziju i obradu podataka"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-53/t-12",
+       "tekst": "12. LTM GC kolona"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-53/t-13",
+       "tekst": "13. Dispenzer za interni standard"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-53/t-14",
+       "tekst": "14. Dispenzer za kerozin"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-53/t-15",
+       "tekst": "15. Automatska pipete"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-53/t-16",
+       "tekst": "16. Vorteh"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-53/t-17",
+       "tekst": "17. Vijali 2 cm³ sa pratećim čepovima."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-53/t-18",
+       "tekst": "18. Vijali 5 cm³ sa pratećim čepovima."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-53/t-19",
+       "tekst": "19. Umetci za vijale od 0.5 cm³"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-53/t-20",
+       "tekst": "20. Transfer pipete"
+      }
+     ],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-53"
+    },
+    {
+     "tekst": "Napomena: Kalibracioni standardi, QC i interni standard pripremljeni su u laboratoriji Authentix-a, akreditovanoj prema standardima ISO/IEC 17025 i ISO/IEC 17034. Navedeni standardi – sertifikovani referentni materijali dostavljaju se uz sertifikate o analizi izdate u skladu sa zahtevima standarda ISO/IEC 17034.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-54"
+    },
+    {
+     "tekst": "Priprema kalibracione krive",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-55"
+    },
+    {
+     "tekst": "Za kalibracionu krivu koristi se pet kalibracionih nivoa – sertifikovanih referentnih materijala. Kalibracioni rastvori se isporučuju spremni za upotrebu i kao takvi samo se sipaju u vijale od 2 cm³.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-56"
+    },
+    {
+     "tekst": "Priprema uzoraka i sprovođenje interne kontrole kvaliteta",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-57"
+    },
+    {
+     "tekst": "Za potrebe sprovođenja interne kontrole pripremaju se sledeći reagensi:",
+     "tacke": [
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-58/t-1",
+       "tekst": "1. DB (Double Blank),"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-58/t-2",
+       "tekst": "2. IB (Instrument Blank)"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-58/t-3",
+       "tekst": "3. QC (Quality Control)."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-58/t-4",
+       "tekst": "4. CC (Calibration Control)"
+      }
+     ],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-58"
+    },
+    {
+     "tekst": "DB (Double Blank) se priprema doziranjem kerozina u vijale od 2 cm³. IB (Instrument Blank) se priprema doziranjem kerozina i internog standarda ISTD u vijale od 5 cm³, iz kojih se nakon homogenizacije transferuje u vijale od 2 cm³. CC (Calibration Control) je sertifikovani referentni materijal koji se isporučuje spreman za upotrebu i kao takav se sipa u vijale od 2 cm³.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-59"
+    },
+    {
+     "tekst": "QC (Quality Control) i radni uzorci pripremaju se doziranjem istih u vijale od 5 cm³. Nakon toga se u iste vijale doziraju kerozin i interni standarda. Nakon homogenizacije QC i radni uzorci se takođe transferuju u vijale od 2 cm³. U cilju ocene ispunjenja zahteva za ponovljivost metode, radni uzorci se pripremaju u dve probe.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-60"
+    },
+    {
+     "tekst": "Rukovanje urađajem i ispitivanje uzoraka",
+     "tacke": [
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-61/t-1",
+       "tekst": "1. U cilju verifikacije ispravnosti uređaja uraditi Tune evaluation proveru preko softvera uređaja."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-61/t-2",
+       "tekst": "2. Nakon pozitivnih rezultata verifikacije postaviti vijale sa uzorcima i reagensima za sprovođenje interne kontrole kvaliteta na numerisane pozije GC autosemplera."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-61/t-3",
+       "tekst": "3. Koristeći softver ispisati sekvencu za rad uređaja."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-61/t-4",
+       "tekst": "4. Započeti analizu."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-61/t-5",
+       "tekst": "5. Po završetku analize i prikupljanja podataka, softver uređaja izvršiće obradu rezultata."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-61/t-6",
+       "tekst": "6. Nakon koja je sprovedena uz ispitivanje radnih uzoraka, rezultati se prenose u izveštaje u ispitivanju verifikacije ispunjenja zahteva interne kontrole."
+      }
+     ],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-61"
+    },
+    {
+     "tekst": "Održavanje uređaja",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-62"
+    },
+    {
+     "tekst": "Održavanje koje sprovodi osoblje laboratorije",
+     "tacke": [
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-63/t-1",
+       "tekst": "1. Pražnjenje Waste viala, pranje i punjenje Wacx viala autosemplera sprovodi se najčešće jednom nedeljno, preporučno ponedeljkom u skladu sa originalnim uputstvom proizvođača opreme (How to Rinse and Replenish Rinse and Wacx Vials – Authentix Guide ID 190)."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-63/t-2",
+       "tekst": "2. Zamena septe vrši se po potrebi. Ukoliko na to ukažu Tune, rezultati interne kontrole i/ili druge hromatografske anomalije. Zamena se vrši u skladu sa originalnim uputstvom proizvođača opreme (How to change a cepta – Authentix Guide ID 191)."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-63/t-3",
+       "tekst": "3. Zamena linera vrši se po potrebi. Ukoliko na to ukažu rezultati interne kontrole i/ili druge hromatografske anomalije. Zamena se vrši u skladu sa originalnim uputstvom proizvođača opreme (Changing the Inlet Liner – Authentix Guide ID 189)"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-63/t-4",
+       "tekst": "4. Zamena se vrši u skladu sa originalnim uputstvom proizvođača opreme (How to change a – Authentix Guide ID 191)."
+      }
+     ],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-63"
+    },
+    {
+     "tekst": "Održavanje koje sprovodi isporučilac opreme",
+     "tacke": [
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-64/t-1",
+       "tekst": "1. Preventivno održavanje i funkcionalnu proveru opreme, svaka četri meseca, sprovodi servisno osoblje proizvođača markera – Authentix US. Rezultati provere sa ocenom usaglašenosti dostavljaju se rukovodiocu laboratorije i čuvaju se uz kartone predmetne opreme."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-64/t-2",
+       "tekst": "2. Interventno održavanje, takođe sprovodi sprovodi servisno osoblje proizvođača markera – Authentix US."
+      }
+     ],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-64"
+    },
+    {
+     "tekst": "Laboratorijski (forenzički) uređaj za merenje koncentracije markera tipa A u TNG-u",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-65"
+    },
+    {
+     "tekst": "Laboratorijski uređaj HPLC identifikuje i meri koncentraciju nacionalnog markera tipa A u TNG-u, nakon ekstrakcije.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-66"
+    },
+    {
+     "tekst": "Uređaj HPLC primenjuje tehniku tečne hromatografije pod visokim pritiskom za analizu koncentracije markera u tečnom naftnom gasu nakon ekstrakcije. Tečna hromatografija predstavlja separacionu metodu koja se zasniva na različitoj raspodeli komponenata tečne smeše između mobilne (tečne) faze i stacionarne (čvrste) faze u koloni.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-67"
+    },
+    {
+     "tekst": "Ovaj uređaj je modifikovan i prilagođen radi lakše detekcije specifične komponente markera koji se koristi za markiranje tečnog naftog gasa. Mobilna faza se kroz kolonu propušta pod visokim pritiskom. Automatski injektor uređaja pruža mogućnost kontinualnog uvođenja uzorka u mobilnu fazu koja uvodi uzorak u kolonu uređaja. Kolona uređaja je smeštena u termostatirani odeljak za kolonu. Unutrašnjost kolone sadrži specijalno pakovanje koje predstavlja stacionarnu fazu i koje je neophodno da bi se izvršilo razdvajanje komponenata uzorka. Na fluorescentnom detektoru uređaja vrši se identifikacija i kvantifikacija jedinjenja markera.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-68"
+    },
+    {
+     "tekst": "Neophodna oprema, hemikalije i pribor",
+     "tacke": [
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-69/t-1",
+       "tekst": "1. Uređaj HPLC"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-69/t-2",
+       "tekst": "2. Vaga sa tačnošću 0.01 g"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-69/t-3",
+       "tekst": "3. Termometar pogodan za merenje ambijentalne temperature sa rezolucijom od 0.1 °C"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-69/t-4",
+       "tekst": "4. Ultrazvučno kupatilo"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-69/t-5",
+       "tekst": "5. Ostala prateća laboratorijska oprema i pribor"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-69/t-6",
+       "tekst": "6. Vijale od 2 cm³"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-69/t-7",
+       "tekst": "7. Metanol"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-69/t-8",
+       "tekst": "8. Bidestilovana voda"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-69/t-9",
+       "tekst": "9. LG-A standard za pripremu kalibracione krive"
+      }
+     ],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-69"
+    },
+    {
+     "tekst": "Priprema kalibracione krive",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-70"
+    },
+    {
+     "tekst": "Za kalibracionu krivu priprema se sedam kalibracionih nivoa od interesa. Za pripremu se koristi LG-A standard koji se rezblažuje metanolom u skladu sa metodom ispitivanja. Pripremljeni kalibracioni rastvori se sipaju u vijale od 2 cm³.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-71"
+    },
+    {
+     "tekst": "Priprema uzoraka i sprovođenje interne kontrole kvaliteta",
+     "tacke": [
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-72/t-1",
+       "tekst": "1. Na vagi sa tačnošću 0.01 g odmeriti bocu sa uzorkom TNG-a."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-72/t-2",
+       "tekst": "2. Nakon merenja na bocu postaviti adapter za crevo."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-72/t-3",
+       "tekst": "3. U dve ispiralice pomoću dispanzete sipati metanol za ekstrakciju markera."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-72/t-4",
+       "tekst": "4. Ulazni krak sa T-račve ispiralice spojiti pomoću silikonskog creva se adapterom na boci sa uzorkom TNG-a. Izlazni krak prve ispiralice pomoću silikonskog creva spojiti sa ulaznim krakom druge ispiralice, a izlazni krak druge ispiralice pomoću silikonskog creva povezati za spoljnom atmosferom u svrhu nesmetanog otparavanja TNG-a."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-72/t-5",
+       "tekst": "5. Početak ektrakcije: Pažljivo otvoriti ventil za ispuštanje tečne faze i pratiti porast nivoa tečnosti u prvoj ispiralici. Kada se nivo poveća oko dva puta, što odgovara ispuštanju u trajanju od oko 90 sekundi, ekstrakcija se prekida zatvaranjem ventila."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-72/t-6",
+       "tekst": "6. Posle spontanog otparavanje tečne faze na sobnoj temperaturi pristupa se ultrazvučnom tretmanu u cilju odstranjivanja zaostalog TNG-a u metanolu."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-72/t-7",
+       "tekst": "7. Po isteku vremena rastvor ispiralice prebaciti u normalni sud u kojem je priklupljan metanol od ispiranja ostalih delova aparature kroz koje je prolazio TNG."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-72/t-8",
+       "tekst": "8. Kada je završeno prebacivanja i ispiranje, normalni sud dopuniti do crte i sadržaj u njemu homogenizovati mućkanjem. Deo rastvora presuti u špric, profiltrirati u vijal od 2 cm³, preko najlonskog filtera veličine pora 0.2 μm. Ovako pripremljen uzorak je spreman za određivanje na HPLC-u. Sadržaj druge ispiralice se koristi za svrhu provere efikasnosti ekstrakcije."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-72/t-9",
+       "tekst": "9. Pored provere efikasnosti ekstrakcije, a u svrhu interne kontrole kvaliteta, uz uzorke se ispituju Blank uzorci i CC (Calibration Control) uzorci. Blank uzorka se priprema sipanjem čistog metanola u vijale od 2 cm³. CC (Calibration Control) uzorak je jedan od kalibracionih nivo iz središnjeg dela kalibracione krive koji se sipa u vijala od od 2 cm³."
+      }
+     ],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-72"
+    },
+    {
+     "tekst": "Rukovanje urađajem i ispitivanje uzoraka",
+     "tacke": [
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-73/t-1",
+       "tekst": "1. Postaviti vijalu sa uzorkom na podlogu za automatsko uzorkovanje u uređaju HPLC"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-73/t-2",
+       "tekst": "2. U softveru uređaja HPLC:"
+      }
+     ],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-73"
+    },
+    {
+     "tekst": "a . obeležiti poziciju vijala za uzorak koji se testira,",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-74"
+    },
+    {
+     "tekst": "b . uneti sekvencu,",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-75"
+    },
+    {
+     "tekst": "c . započeti analizu.",
+     "tacke": [
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-76/t-1",
+       "tekst": "3. Po završetku analize i prikupljanja podataka, softver uređaja izvršiće obradu rezultata."
+      }
+     ],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-76"
+    },
+    {
+     "tekst": "Nakon koja je sprovedena uz ispitivanje radnih uzoraka, rezultati se prenose u izveštaje u ispitivanju verifikacije ispunjenja zahteva interne kontrole.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3/st-77"
+    }
+   ],
+   "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Na osnovu razlika masa boce, gustine TNG-a i temperature izračunava se koncentracija markera u TNG-u.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-1"
+    },
+    {
+     "tekst": "Održavanje uređaja",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-2"
+    },
+    {
+     "tekst": "Održavanje koje sprovodi osoblje laboratorije",
+     "tacke": [
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-3/t-1",
+       "tekst": "1. Zamena HPLC predkolona i kolona u skladu sa uputsvom proizvođača opreme."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-3/t-2",
+       "tekst": "2. Zamena frite i sintera u skladu sa uputsvom proizvođača opreme."
+      }
+     ],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-3"
+    },
+    {
+     "tekst": "Održavanje koje sprovodi isporučilac opreme",
+     "tacke": [
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-4/t-1",
+       "tekst": "1. Preventivno održavanje i funkcionalnu proveru opreme, svaka četri meseca, sprovodi servisno osoblje proizvođača markera – Authentix US. Rezultati provere sa ocenom usaglašenosti dostavljaju se rukovodiocu laboratorije i čuvaju se uz kartone predmetne opreme."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-4/t-2",
+       "tekst": "2. Interventno održavanje, takođe sprovodi sprovodi servisno osoblje proizvođača markera – Authentix US."
+      }
+     ],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-4"
+    },
+    {
+     "tekst": "Laboratorijska oprema za određivanje prisustva markera tipa B i izvoznog markera u TNG-u",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-5"
+    },
+    {
+     "tekst": "Za određivanje prisustva markera tipa B i izvoznog markera u TNG-u koriste se imuno afinitetne kolone (IAC kolone) koje omogućavaju brzu identifikaciju markera tipa B ili izvoznog markera u uzorku. Pomoću IAC kolona vrši se kvalitativno određivanje prisustva markera.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-6"
+    },
+    {
+     "tekst": "Metoda se zasniva na otparavanju TNG-a, rastvaranju suvog ostatka i eluiranju rastvora kroz imunoafinitetnu kolonu.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-7"
+    },
+    {
+     "tekst": "Neophodna oprema, hemikalije i pribor",
+     "tacke": [
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-8/t-1",
+       "tekst": "1. Imuno afinitetna kolona (IAC kolona)"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-8/t-2",
+       "tekst": "2. Boca sa uzorkom TNG-a"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-8/t-3",
+       "tekst": "3. Hemijski reagensi"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-8/t-4",
+       "tekst": "4. Vaga sa tačnošću 0.01 g"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-8/t-5",
+       "tekst": "5. Ostala prateća laboratorijska oprema"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-8/t-6",
+       "tekst": "6. Bidestilovana voda"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-8/t-7",
+       "tekst": "7. Fosfatni pufer – PBS"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-8/t-8",
+       "tekst": "8. Apsolutni etanol (p.a.)"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-8/t-9",
+       "tekst": "9. LG -B standard za pripremu kontrolnih rastvora"
+      }
+     ],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-8"
+    },
+    {
+     "tekst": "Rukovanje IAC kolonama",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-9"
+    },
+    {
+     "tekst": "Pridržavati se sledeće procedure za korišćenje IAC kolona:",
+     "tacke": [
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-10/t-1",
+       "tekst": "1. Na vagi sa tačnošću 0.01 g odmeriti bocu sa uzorkom TNG-a. Pre merenja bocu je neophodno očistiti od vidljivih nečistoća i staviti da se termostatira u laboratorijskim ambijentalnim uslovima minimum dva sata. Boca se meri sa zaštitnim čepom na ventilu za ispuštanje tečne faze."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-10/t-2",
+       "tekst": "2. Nakon merenja sa boce se odvrne zaštitini čep sa ventila za ispuštanje tečne faze i na njegovu poziciju postavi adapter za crevo. Boca sa adapterom se postavi na laboratorijski lift, tako da je tako da je adapter u donjem položaju."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-10/t-3",
+       "tekst": "3. U ispiralice se sipa rastvor za ekstrakciju dobijen mešanjem etanola i fosfatnog pufera."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-10/t-4",
+       "tekst": "4. U telo ispiralice se postave T-račve i spoj na šlifu osigura klipsom."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-10/t-5",
+       "tekst": "5. Ulazni krak sa T-račve ispiralice se spoji pomoću silikonskog creva se adapterom na boci sa uzorkom TNG-a. Izlazni krak ispiralica se pomoću silikonskog creva poveže za spoljnom atmosferom u svrhu nesmetanog otparavanja TNG-a."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-10/t-6",
+       "tekst": "6. U cilju uspostavljanja što kraćih veza između boce i ispiralice visina se podesi pomoću laboratorijskog lifta i kleme za ispiralice."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-10/t-7",
+       "tekst": "7. Nakon toga pristupa se ispuštanju i otparavanju TNG-a. Pažljivo se otvori ventil za ispuštanje tečne faze i prati porast nivoa tečnosti u prvoj ispiralici. Kada se ispusti oko 50 cm³ ispuštanje se prekida zatvaranjem ventila."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-10/t-8",
+       "tekst": "8. Nakon toga aparatura se ostavlja na sobnoj temeperaturi da bi tečna faza isparila. Isparavanje se može podsesiti pažljivim mešanjem tečnosti u ispiralici."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-10/t-9",
+       "tekst": "9. Po završetku ispiranja aparatura se rasklapa. U telo ispiralice pomoću dispanzete sipa se 50 cm³ pripremljenog rastvora. Nakon toga pristupa se mešanju u trajanju od oko 2 min."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-10/t-10",
+       "tekst": "10. Na bocu sa preostalim uzorkom TNG-a vrati se zaštitni čep i boca se izmeri na vagi sa tačnošću od 0.01 g."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-10/t-11",
+       "tekst": "11. Imunoafinitetnu kolonu pričvrstiti na stativ, a na vrat kolone fiksirati špric. U špric sipati rastvor iz ispiralice i otpočeti eluranje. Brzina eluranja treba da bude 3–4 kapi u sekundi i može se podešavati klipom šprica. Ne sme se dopustiti da se gel u koloni osuši."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-10/t-12",
+       "tekst": "12. Ukoliko je marker LG-B prisutan u uzorkovanom TNG-u, u IAC koloni će se pojaviti crveni/roze prsten."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-10/t-13",
+       "tekst": "13. Ukoliko marker LG-B nije prisutan u uzorkovanom TNG-u, neće doći do obojenja u IAC koloni. U ovom slučaju ista kolona se može ponovo koristiti u toku serije ispitivanja. Na kolonu je potrebno vratiti najpre donji pa potom gornji poklopac. Pre vraćnja donjeg poklopca potrebno je pritiskom prstiju istisnuti vazduh iz poklopca a zatim vratiti polopac na test kolonu."
+      }
+     ],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-10"
+    },
+    {
+     "tekst": "Rok upotrebe",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-11"
+    },
+    {
+     "tekst": "IAC kolone imaju rok upotrebe nakon čijeg isteka se ne mogu koristiti za potrebe nacionalnog programa markiranja goriva u Republici Srbiji. Ista kolona može se koristiti najviše 10 puta u toku serije ispitivanja, ukoliko su svi testovi bili negativni.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-12"
+    },
+    {
+     "tekst": "LFD kitovi za određivanje prisustva nacionalnog markera tipa X u uljima za loženje.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-13"
+    },
+    {
+     "tekst": "Za određivanje prisustva nacionalnog markera tipa X u uljima za loženje koriste se LFD kitovi. LFD (lateral flow immunochromatographic assay) ispitivanje radi na principima afinitetne hromatografije i omogućava brzu identifikaciju nacionalnog markera tipa X u uljima za loženje.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-14"
+    },
+    {
+     "tekst": "Neophodna oprema, hemikalije i pribor",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-15"
+    },
+    {
+     "tekst": "Komplet za LFD testiranje upakovan u zapečaćenu foliju koji sadrži sledeće komponente:",
+     "tacke": [
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-16/t-1",
+       "tekst": "1. LFD uređaj upakovan u zapečaćenu foliju,"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-16/t-2",
+       "tekst": "2. Plastična pipeta za jednokratnu upotrebu zapremine 3 cm³,"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-16/t-3",
+       "tekst": "3. Plastična boca za mešanje zapremine 20 cm³,"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-16/t-4",
+       "tekst": "4. Pripadajući poklopac sa ugrađenom kapaljkom za boca za mešanje,"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-16/t-5",
+       "tekst": "5. Bočica koja sadrži pufer za ekstrakciju zapremine 2 cm³."
+      }
+     ],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-16"
+    },
+    {
+     "tekst": "Priprema i ispitivanje uzorka",
+     "tacke": [
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-17/t-1",
+       "tekst": "1. Uzima se uzorak goriva ulja za loženje koji se testira."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-17/t-2",
+       "tekst": "2. Sadržaj bočice koja sadrži pufer za ekstrakciju prespe se u plastičnu bocu za mešanje."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-17/t-3",
+       "tekst": "3. Baca za mešanje puni se do grla uzorkovanim uljem za loženje upotrebom pipete iz kompleta."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-17/t-4",
+       "tekst": "4. Zavrne se pripadajući poklopac sa ugrađenom kapaljkom za bocu za mešanje, poto zatvori i snažno mućka 60 sekundi."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-17/t-5",
+       "tekst": "5. Boca za mešanje se postavi na ravnu površinu i ostavi da se slegne sve dok se sadržaj vidljivo ne razdvoji na dva različita sloja."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-17/t-6",
+       "tekst": "6. Izvadi se LFD uređaj iz zapečaćene folije."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-17/t-7",
+       "tekst": "7. Otvori se poklopac boce za mešanje."
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-17/t-8",
+       "tekst": "8. Boca nežno okrene i nanese se 5 kapi rastvora u kružno udubljenje (bunar) LFD uređaja"
+      },
+      {
+       "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-17/t-9",
+       "tekst": "9. Sačeka se 5 minuta da se test završi."
+      }
+     ],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-17"
+    },
+    {
+     "tekst": "Tumačenje rezultata",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-18"
+    },
+    {
+     "tekst": "a) Jedna linija na poziciji C",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-19"
+    },
+    {
+     "tekst": "Test uspešan, rezultat pozitivan, prisutan nacionalni marker tipa X",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-20"
+    },
+    {
+     "tekst": "b) Dve linije, po jedna na pozicijama C i T",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-21"
+    },
+    {
+     "tekst": "Test uspešan, rezultat negativan, nacionalni marker tipa X nije prisutan",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-22"
+    },
+    {
+     "tekst": "Napomena : U malo slučaju da se C linija ne pojavi, test nije uspeo i treba ponoviti određivanje upotrebom novog LFD kompleta. C linija je kontrola i uvek treba da se pojavi.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-23"
+    },
+    {
+     "tekst": "Rok upotrebe",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-24"
+    },
+    {
+     "tekst": "Pre upotrebe provera se rok upotrebe na spoljnoj strani pakovanja LFD kompleta. LFD kompleti kojima je istekao rok ne smeju se koristiti i treba ih vratiti Authentix-u.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-25"
+    },
+    {
+     "tekst": "NAPOMENA",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-26"
+    },
+    {
+     "tekst": "U cilju proširenja i poboljšanja efikasnosti programa, sve gore navedene procedure će biti podložne promenama u skladu sa procesom kontrole i sistema upravljanja kvalitetom Lica koje pruža uslugu markiranja uz prethodnu saglasnost ministarstva nadležnog za poslove energetike.",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-27"
+    },
+    {
+     "tekst": "Ovo uputstvo stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a danom stupanja na snagu ovog uputstva prestaje da važi Uputstvo za korišćenje, podešavanje i održavanje opreme („Službeni glasnik RS”, broj 67/17).",
+     "tacke": [],
+     "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4/st-28"
+    }
+   ],
+   "id": "uputstvo-za-koriscenje-podesavanje-i-odrzavanje-opreme/tac-4"
+  }
+ ],
+ "napomene_redakcije": [],
+ "nejasna_numeracija": 14,
+ "prilozi": [
+  {
+   "posle_clana": "4",
+   "tekst": [
+    "Broj 003/23",
+    "U Beogradu, 5. januara 2023. godine",
+    "Direktor.",
+    "Marinko Ukropina, s.r."
+   ]
+  }
+ ]
+}

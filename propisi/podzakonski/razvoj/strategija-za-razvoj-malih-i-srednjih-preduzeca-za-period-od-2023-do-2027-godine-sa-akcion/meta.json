@@ -1,0 +1,70 @@
+{
+  "id": "strategija-za-razvoj-malih-i-srednjih-preduzeca-za-period-od-2023-do-2027-godine-sa-akcion",
+  "naziv": "Strategija za razvoj malih i srednjih preduzeća za period od 2023. do 2027. godine, sa Akcionim planom za period od 2023. do 2024. godine",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "97/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-11-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "97/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/afcdd123-f848-41e3-a998-190f2bfa3a64",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/afcdd123-f848-41e3-a998-190f2bfa3a64?lawActId=436421",
+    "pis_guid": "afcdd123-f848-41e3-a998-190f2bfa3a64",
+    "pis_id": 436421,
+    "verzija_guid": "EF5D7693-AC1C-4478-B0F1-4A0CEB86B774",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2023/97/1",
+    "glasnici_u_pis": [
+      "97/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7e3e4607b78a4c46e0ad6df7684f03ab517933979b4c8d31a877c36c1391da38",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 2 brojeva tačaka: V-1, V-2"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

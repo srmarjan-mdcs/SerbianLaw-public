@@ -1,0 +1,65 @@
+{
+  "id": "odluka-prosirene-komisije-evrokontrola-broj-149-od-1-decembra-2017-godine",
+  "naziv": "Odluka Proširene komisije Evrokontrola broj 149 od 1. decembra 2017. godine",
+  "vrsta": "odluka",
+  "donosilac": "Direktor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "239"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "114/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-12-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "114/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5a7a61bc-1eda-4f46-b0e3-2d66ca1cda26",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5a7a61bc-1eda-4f46-b0e3-2d66ca1cda26?lawActId=424591",
+    "pis_guid": "5a7a61bc-1eda-4f46-b0e3-2d66ca1cda26",
+    "pis_id": 424591,
+    "verzija_guid": "52B5EB3E-9C12-4303-9F6C-7B9D31352296",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2017/114/5",
+    "glasnici_u_pis": [
+      "114/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7f8f662b8f26ea671d4b1055c75c94e3d1b2ff7caa7b7957f05a28d937963123",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "posebne-uzanse-u-turizmu",
+  "naziv": "Posebne uzanse u turizmu",
+  "vrsta": "posebne",
+  "donosilac": "Skupština Privredne komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 25. Zakona o udruživanju u privredne komore („Službeni glasnik SRS”, br. 25/79 i 8/81) i člana 23. Statuta Privredne komore Srbije, („Službeni glasnik RS”, br. 1/96, 21/96, 1/99, 7/00 i 17/00)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "11. Opšti obligacioni odnosi, finansijski lizing i faktoring"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-06-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "33/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/89f7616f-fec7-433b-98f9-c0d2910cc5e9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/89f7616f-fec7-433b-98f9-c0d2910cc5e9?lawActId=276952",
+    "pis_guid": "89f7616f-fec7-433b-98f9-c0d2910cc5e9",
+    "pis_id": 276952,
+    "verzija_guid": "FC957C89-B480-45BE-8027-1853C63B3BA9",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/ostalo/2001/33/1",
+    "glasnici_u_pis": [
+      "33/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d374fc417a9d8237c93569a55394ae85ecac43b217657ae508aca6d3d88a9ef9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

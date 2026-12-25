@@ -1,0 +1,76 @@
+{
+  "id": "resenje-o-davanju-saglasnosti-za-odredjivanje-podrucja-slobodne-zone-beograd-u-beogradu",
+  "naziv": "Rešenje o davanju saglasnosti za određivanje područja Slobodne zone „Beograd” u Beogradu",
+  "vrsta": "resenje",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-slobodnim-zonama",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "6. Slobodne zone"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "89/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "89/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/96851f7b-6224-4b0e-aa84-701054481ad8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/96851f7b-6224-4b0e-aa84-701054481ad8?lawActId=433264",
+    "pis_guid": "96851f7b-6224-4b0e-aa84-701054481ad8",
+    "pis_id": 433264,
+    "verzija_guid": "D5944772-2DB7-407E-B8E4-9C24EDDE7B5A",
+    "eli": "/eli/rep/sgrs/vlada/resenje/2015/89/33",
+    "glasnici_u_pis": [
+      "89/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "11397502456807712ed55fe1ccbacba70f1331d432a13919fef525a7088c5bdb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

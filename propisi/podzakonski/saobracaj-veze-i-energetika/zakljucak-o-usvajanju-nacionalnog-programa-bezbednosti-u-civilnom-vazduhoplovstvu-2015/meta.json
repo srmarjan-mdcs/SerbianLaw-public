@@ -1,0 +1,74 @@
+{
+  "id": "zakljucak-o-usvajanju-nacionalnog-programa-bezbednosti-u-civilnom-vazduhoplovstvu-2015",
+  "naziv": "Zaključak o usvajanju Nacionalnog programa bezbednosti u civilnom vazduhoplovstvu",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "38/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-04-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "38/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dad94df7-a8d1-4599-8d24-8b95a2b0478d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dad94df7-a8d1-4599-8d24-8b95a2b0478d?lawActId=413695",
+    "pis_guid": "dad94df7-a8d1-4599-8d24-8b95a2b0478d",
+    "pis_id": 413695,
+    "verzija_guid": "E3A8088D-CFD4-4E19-92C1-532334A69B2B",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2015/38/1",
+    "glasnici_u_pis": [
+      "38/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "277183bce8009cb4b077aea07732cc18fdc78b624ce29293c5210313630e1af8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "naredba-o-odredjivanju-posebnih-kapaciteta-i-investicione-opreme-pri-izgradnji-ili-nabavci",
+  "naziv": "Naredba o određivanju posebnih kapaciteta i investicione opreme pri izgradnji ili nabavci kod kojih se na uložena novčana sredstva Jugoslovenske narodne armije porezi i druge dažbine mogu uvoditi samo saveznim zakonom",
+  "vrsta": "naredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 79. stav 2. Zakona o sredstvima i finansiranju Jugoslovenske narodne armije („Službeni list SFRJ“ br. 56/74), u sporazumu sa saveznim sekretarom za finansije, savezni sekretar za narodnu odbranu izdaje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "2. Vojska Srbije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/1976",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1976-06-04"
+    },
+    {
+      "broj": "8/1978",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1978-02-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/1978",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9d37ac3a-25ad-43c5-926d-7478c7662288",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9d37ac3a-25ad-43c5-926d-7478c7662288?lawActId=419952",
+    "pis_guid": "9d37ac3a-25ad-43c5-926d-7478c7662288",
+    "pis_id": 419952,
+    "verzija_guid": "AEBCF5F0-D706-42E4-B064-809AB5AD9091",
+    "eli": "/eli/rep/slsfrj/ministarstva/naredba/1976/24/2",
+    "glasnici_u_pis": [
+      "24/1976",
+      "8/1978"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b74c1c628ad428b127199fc436c7ea28149c4f28a2a2850cce3936114345ba35",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "naredba-o-obaveznoj-homologaciji-sijalica-sa-uzarenim-vlaknom-za-motorna-vozila-i-njihove",
+  "naziv": "Naredba o obaveznoj homologaciji sijalica sa užarenim vlaknom za motorna vozila i njihove prikolice",
+  "vrsta": "naredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-standardizaciji",
+      "clanovi": [
+        "56",
+        "58",
+        "60"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/1985",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1985-02-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/1985",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3ccb2c2b-f671-46c1-9f5f-06fc5d0415c8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3ccb2c2b-f671-46c1-9f5f-06fc5d0415c8?lawActId=421526",
+    "pis_guid": "3ccb2c2b-f671-46c1-9f5f-06fc5d0415c8",
+    "pis_id": 421526,
+    "verzija_guid": "86FC4A24-4C02-47A1-9644-7A2EACBF7BB1",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/naredba/1985/4/4",
+    "glasnici_u_pis": [
+      "4/1985"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f03f13d670c7a1ea6d8f0844a45b4e121d3ec53ff88a8c5f252e022e318c67e9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

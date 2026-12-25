@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-obrazovanju-komisije-za-programiranje-i-pracenje-fondova-evropske-unije-i-razvojn",
+  "naziv": "Odluka o obrazovanju Komisije za programiranje i praćenje fondova Evropske unije i razvojne pomoći",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "102/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-10-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "102/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/423dedd7-b3d5-41bb-a02a-ffb46e00b62c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/423dedd7-b3d5-41bb-a02a-ffb46e00b62c?lawActId=410159",
+    "pis_guid": "423dedd7-b3d5-41bb-a02a-ffb46e00b62c",
+    "pis_id": 410159,
+    "verzija_guid": "CAB7F996-677C-43FF-BE9C-AD54FE0A93F7",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2012/102/1",
+    "glasnici_u_pis": [
+      "102/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "24696b852b15b97984929e1fdb6e070be0bf68ba66717da6d1710ef8944c7ed5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

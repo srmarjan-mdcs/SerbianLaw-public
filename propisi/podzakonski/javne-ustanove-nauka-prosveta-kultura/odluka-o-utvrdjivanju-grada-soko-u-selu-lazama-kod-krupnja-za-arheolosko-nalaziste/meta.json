@@ -1,0 +1,69 @@
+{
+  "id": "odluka-o-utvrdjivanju-grada-soko-u-selu-lazama-kod-krupnja-za-arheolosko-nalaziste",
+  "naziv": "Odluka o utvrđivanju Grada Soko u selu Lazama kod Krupnja za arheološko nalazište",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju ostalih kulturnih dobara:"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-05-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "50/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9804dab0-0d3e-430b-89dc-4f63d0b03519",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9804dab0-0d3e-430b-89dc-4f63d0b03519?lawActId=421198",
+    "pis_guid": "9804dab0-0d3e-430b-89dc-4f63d0b03519",
+    "pis_id": 421198,
+    "verzija_guid": "F26B5DC9-B05D-4C27-B514-F549E5592CFB",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2012/50/9",
+    "glasnici_u_pis": [
+      "50/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5e0a3737e4518be42cbf06577ad22ae318e59ad97dd9b50c25c1ee1193f431fc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

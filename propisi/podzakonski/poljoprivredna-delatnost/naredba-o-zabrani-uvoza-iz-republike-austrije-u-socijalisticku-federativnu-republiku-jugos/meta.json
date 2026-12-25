@@ -1,0 +1,74 @@
+{
+  "id": "naredba-o-zabrani-uvoza-iz-republike-austrije-u-socijalisticku-federativnu-republiku-jugos",
+  "naziv": "Naredba o zabrani uvoza iz Republike Austrije u Socijalističku Federativnu Republiku Jugoslaviju pošiljki svinja i proizvoda i sirovina poreklom od svinja",
+  "vrsta": "naredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 52. tačka 2. Zakona o zaštiti životinja od zaraznih bolesti koje ugrožavaju celu zemlju (“Službeni list SFRJ”, br. 43/86), savezni sekretar za poljoprivredu izdaje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "2. Zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/1990",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1990-02-16"
+    },
+    {
+      "broj": "79/1990",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1990-12-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "79/1990",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/06fc79e2-b972-4225-9311-764996850d56",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/06fc79e2-b972-4225-9311-764996850d56?lawActId=419150",
+    "pis_guid": "06fc79e2-b972-4225-9311-764996850d56",
+    "pis_id": 419150,
+    "verzija_guid": "950E8734-5DCE-4830-8FE2-96B4BAB7067E",
+    "eli": null,
+    "glasnici_u_pis": [
+      "9/1990",
+      "79/1990"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "61771b1af720a5c800331944a558df91e9a061104e928d28705d579e4b8058d5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

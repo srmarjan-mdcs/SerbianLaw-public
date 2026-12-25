@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-utvrdjivanju-kuce-u-ulici-pere-segedinca-broj-25-u-kikindi-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju kuće u ulici Pere Segedinca broj 25 u Kikindi za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 1997. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bf49382d-48a1-4709-9b43-77698b54e7b0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bf49382d-48a1-4709-9b43-77698b54e7b0?lawActId=421114",
+    "pis_guid": "bf49382d-48a1-4709-9b43-77698b54e7b0",
+    "pis_id": 421114,
+    "verzija_guid": "0B767CD2-49BC-4695-B4AA-BF3F03752C57",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1997/37/16",
+    "glasnici_u_pis": [
+      "37/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c66d140b2dde56fd54070e55520d7c936c28d7389b396fb64cab5559c9e5d5bb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[37/1997].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "odluka-o-medaljama-i-zetonima-slicnim-kovanicama-evra",
+  "naziv": "Odluka o medaljama i žetonima sličnim kovanicama evra",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-deviznom-poslovanju",
+      "clanovi": [
+        "49a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "14",
+        "34"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "1. Narodna banka"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-07-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6875e549-1822-4291-b8d8-540cbb824598",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6875e549-1822-4291-b8d8-540cbb824598?lawActId=419167",
+    "pis_guid": "6875e549-1822-4291-b8d8-540cbb824598",
+    "pis_id": 419167,
+    "verzija_guid": "460B1A24-12DD-43BD-A4FD-8AF72D819826",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2013/62/4",
+    "glasnici_u_pis": [
+      "62/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a4d9b47b06a323eccdcf9bd8d4ae12e4fca7581a3d50d27416c96e55445cdff6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

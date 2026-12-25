@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-sa-elementima-detaljne-regulacije-2022",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene sa elementima detaljne regulacije za razvodni gasovod RG 08-20 Zlatibor–Prijepolje sa odvojcima za Priboj RG 08-21 i Novu Varoš RG 08-22 i razvodni gasovod RG 09-04/3 GRČ Glogovik–Sjenica",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "84/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-07-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "84/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0a0fd4be-794c-4d4c-90a7-c6f2846fa2c9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0a0fd4be-794c-4d4c-90a7-c6f2846fa2c9?lawActId=434281",
+    "pis_guid": "0a0fd4be-794c-4d4c-90a7-c6f2846fa2c9",
+    "pis_id": 434281,
+    "verzija_guid": "8961A629-AA14-43C6-87DD-955B9385B030",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/84/4",
+    "glasnici_u_pis": [
+      "84/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8be4a392c82b46d6ecb2ce3f77f3729a4424c968b470d0150d19692ca0ebf633",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

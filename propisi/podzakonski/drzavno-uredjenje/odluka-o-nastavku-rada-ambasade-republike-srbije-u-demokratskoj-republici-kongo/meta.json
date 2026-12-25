@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-nastavku-rada-ambasade-republike-srbije-u-demokratskoj-republici-kongo",
+  "naziv": "Odluka o nastavku rada Ambasade Republike Srbije u Demokratskoj Republici Kongo",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-07-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/edf470ae-d829-4221-aab9-f4049dd8ca64",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/edf470ae-d829-4221-aab9-f4049dd8ca64?lawActId=418978",
+    "pis_guid": "edf470ae-d829-4221-aab9-f4049dd8ca64",
+    "pis_id": 418978,
+    "verzija_guid": "326DC093-8A40-4FA5-881E-A56563C1034D",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2010/48/5",
+    "glasnici_u_pis": [
+      "48/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "013659dd6bfaaa7bd068a26ab5c33ae005ca0beec4b571f31d4b095fd8e01e92",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 781 znakova"
+    }
+  ]
+}

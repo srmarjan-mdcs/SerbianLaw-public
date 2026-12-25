@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-utvrdjivanju-vodice-svetog-ilije-u-bukovcu-kod-sombora-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju vodice Svetog Ilije u Bukovcu kod Sombora za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2003. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/be635f80-821e-496c-b36e-12b9c2916a1a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/be635f80-821e-496c-b36e-12b9c2916a1a?lawActId=420813",
+    "pis_guid": "be635f80-821e-496c-b36e-12b9c2916a1a",
+    "pis_id": 420813,
+    "verzija_guid": "3311CAF1-D6A1-4073-9BE8-0521D91EA6F1",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2003/2/6",
+    "glasnici_u_pis": [
+      "2/2003"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "35b79737f969fd8319f6778c564bd2a8fb7e152e34dcc5adfdccf66d56a10475",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[2/2003].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 2/2003"
+    }
+  ]
+}

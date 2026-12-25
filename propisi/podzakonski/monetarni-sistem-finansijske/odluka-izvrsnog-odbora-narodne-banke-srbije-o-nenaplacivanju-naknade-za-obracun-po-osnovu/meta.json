@@ -1,0 +1,66 @@
+{
+  "id": "odluka-izvrsnog-odbora-narodne-banke-srbije-o-nenaplacivanju-naknade-za-obracun-po-osnovu",
+  "naziv": "Odluka Izvršnog odbora Narodne banke Srbije o nenaplaćivanju naknade za obračun po osnovu naloga za uplatu, odnosno prenos sredstava u dinarima i devizama na namenske račune koji su otvoreni radi pomoći ugroženima i otklanjanje posledica vanrednih okolnosti (poplava) u Republici Srbiji",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "75"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "1. Narodna banka"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "53/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-05-19"
+    },
+    {
+      "broj": "62/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-06-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/96dd2fb1-a8df-42ff-bd2d-6bc37856b5aa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/96dd2fb1-a8df-42ff-bd2d-6bc37856b5aa?lawActId=419166",
+    "pis_guid": "96dd2fb1-a8df-42ff-bd2d-6bc37856b5aa",
+    "pis_id": 419166,
+    "verzija_guid": "DA956384-8579-4CEE-8801-9D28E528EBD1",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2014/53/1",
+    "glasnici_u_pis": [
+      "53/2014",
+      "62/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "641e30a392fff590a361face3a949d074218519267b2fa177f7f56a0fd02c9b9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

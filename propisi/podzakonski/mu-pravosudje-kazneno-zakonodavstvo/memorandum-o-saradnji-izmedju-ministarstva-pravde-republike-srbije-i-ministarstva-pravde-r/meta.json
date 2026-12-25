@@ -1,0 +1,61 @@
+{
+  "id": "memorandum-o-saradnji-izmedju-ministarstva-pravde-republike-srbije-i-ministarstva-pravde-r",
+  "naziv": "Memorandum o saradnji između Ministarstva pravde Republike Srbije i Ministarstva pravde Republike Azerbejdžan",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I MEĐUNARODNA PRAVNA POMOĆ",
+    "1. Saradnja u oblasti pravosuđa"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4f43f07e-42ad-419e-9724-29f38ac60537",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4f43f07e-42ad-419e-9724-29f38ac60537?lawActId=427289",
+    "pis_guid": "4f43f07e-42ad-419e-9724-29f38ac60537",
+    "pis_id": 427289,
+    "verzija_guid": "F478E107-A454-4BE6-89A9-3D86CFEB0F55",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2018/15/5",
+    "glasnici_u_pis": [
+      "15/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3c3f9b62105691e11294b5d980ac33702c6da6e726ec9bcaedd7fe200837aea1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

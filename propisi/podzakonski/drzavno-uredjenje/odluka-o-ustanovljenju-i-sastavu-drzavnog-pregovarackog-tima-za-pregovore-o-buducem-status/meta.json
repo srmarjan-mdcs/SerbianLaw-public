@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-ustanovljenju-i-sastavu-drzavnog-pregovarackog-tima-za-pregovore-o-buducem-status",
+  "naziv": "Odluka o ustanovljenju i sastavu Državnog pregovaračkog tima za pregovore o budućem statusu Kosova i Metohije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "6. Narodna skupština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "86/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-09-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "86/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ffa680e1-ef57-4711-a14f-42af476db9b6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ffa680e1-ef57-4711-a14f-42af476db9b6?lawActId=422149",
+    "pis_guid": "ffa680e1-ef57-4711-a14f-42af476db9b6",
+    "pis_id": 422149,
+    "verzija_guid": "6311D6CE-8019-4E84-9F91-3F18F28FC9F5",
+    "eli": null,
+    "glasnici_u_pis": [
+      "86/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c6f8427722208b5c2a14e0822be50b9e1757e45c02239e050d5f0a98e39cedf3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

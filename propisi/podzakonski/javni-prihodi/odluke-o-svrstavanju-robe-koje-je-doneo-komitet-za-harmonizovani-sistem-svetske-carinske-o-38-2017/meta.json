@@ -1,0 +1,62 @@
+{
+  "id": "odluke-o-svrstavanju-robe-koje-je-doneo-komitet-za-harmonizovani-sistem-svetske-carinske-o-38-2017",
+  "naziv": "Odluke o svrstavanju robe koje je doneo Komitet za Harmonizovani sistem Svetske carinske organizacije na svom 58. zasedanju oktobra 2016. godine",
+  "vrsta": "odluke",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "9. Propisi Svetske carinske organizacije",
+    "9.1 Propisi objavljeni u periodu nakon 2010."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "38/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-04-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "38/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/67047acc-3e10-4c8c-b546-692a1fb373d8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/67047acc-3e10-4c8c-b546-692a1fb373d8?lawActId=422585",
+    "pis_guid": "67047acc-3e10-4c8c-b546-692a1fb373d8",
+    "pis_id": 422585,
+    "verzija_guid": "8A636543-3B71-4180-A6D1-91013F3A843A",
+    "eli": "/eli/rep/sgrs/ministarstva/eu_sco/2017/38/1",
+    "glasnici_u_pis": [
+      "38/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "413676f17faeb07ff8cbee0064a7bf1a5c86d2ed7d5b1ea9c01e1f4577a619ff",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

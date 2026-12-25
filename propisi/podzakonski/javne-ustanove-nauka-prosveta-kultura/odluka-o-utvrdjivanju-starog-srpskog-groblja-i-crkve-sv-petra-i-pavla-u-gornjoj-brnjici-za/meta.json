@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-utvrdjivanju-starog-srpskog-groblja-i-crkve-sv-petra-i-pavla-u-gornjoj-brnjici-za",
+  "naziv": "Odluka o utvrđivanju starog srpskog groblja i crkve Sv. Petra i Pavla u Gornjoj Brnjici za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 1998. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/29274ea8-a76e-44ac-8b7d-bd5ef18264d8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/29274ea8-a76e-44ac-8b7d-bd5ef18264d8?lawActId=421017",
+    "pis_guid": "29274ea8-a76e-44ac-8b7d-bd5ef18264d8",
+    "pis_id": 421017,
+    "verzija_guid": "890312E6-5E68-46A3-AC6C-79E425020E63",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1998/8/19",
+    "glasnici_u_pis": [
+      "8/1998"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5e26a7f0cca994b182da92bf40520089618f4b52bb793e3f59db17eb974ee931",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[8/1998].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

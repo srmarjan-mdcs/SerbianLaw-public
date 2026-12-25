@@ -1,0 +1,77 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-sistemsko-resavanje-pitanja-zastite-vazduha-u-republic",
+  "naziv": "Odluka o obrazovanju Radne grupe za sistemsko rešavanje pitanja zaštite vazduha u Republici Srbiji",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-01-20"
+    },
+    {
+      "broj": "21/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "130/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-11-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "130/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5d475c4e-5129-4da9-a677-e505c3ef9108",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5d475c4e-5129-4da9-a677-e505c3ef9108?lawActId=434688",
+    "pis_guid": "5d475c4e-5129-4da9-a677-e505c3ef9108",
+    "pis_id": 434688,
+    "verzija_guid": "F7255342-BE73-4CA4-BD39-2B77797C35E6",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2020/4/6",
+    "glasnici_u_pis": [
+      "4/2020",
+      "21/2020",
+      "130/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "15b541d253a2fe86077ae2ab2934257b2a3a818eeb3b0319bc002a7b5bf707a8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[21/2020].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

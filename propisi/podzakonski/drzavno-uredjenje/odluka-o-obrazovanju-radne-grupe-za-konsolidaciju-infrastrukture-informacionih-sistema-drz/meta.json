@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-konsolidaciju-infrastrukture-informacionih-sistema-drz",
+  "naziv": "Odluka o obrazovanju Radne grupe za konsolidaciju infrastrukture informacionih sistema državnih organa",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "115/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-12-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "115/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e417338b-d9ef-4388-a13b-8146dd1def4d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e417338b-d9ef-4388-a13b-8146dd1def4d?lawActId=410143",
+    "pis_guid": "e417338b-d9ef-4388-a13b-8146dd1def4d",
+    "pis_id": 410143,
+    "verzija_guid": "61E1BC4E-9367-4740-B279-FD35D0DB769C",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2013/115/2",
+    "glasnici_u_pis": [
+      "115/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "afb102e29d8d2fe9720acc2884dee8310351af1018d8e547b1e599b83cca0175",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

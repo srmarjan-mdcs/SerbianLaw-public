@@ -1,0 +1,61 @@
+{
+  "id": "aranzman-izmedju-nadleznih-organa-sjedinjenih-americkih-drzava-i-republike-srbije",
+  "naziv": "Aranžman između nadležnih organa Sjedinjenih Američkih Država i Republike Srbije",
+  "vrsta": "aranzman",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-09-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1d740807-2b2b-46fe-b7c4-ceddd1f1d15a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1d740807-2b2b-46fe-b7c4-ceddd1f1d15a?lawActId=430932",
+    "pis_guid": "1d740807-2b2b-46fe-b7c4-ceddd1f1d15a",
+    "pis_id": 430932,
+    "verzija_guid": "DDC2FA78-C3FF-46A6-8439-7BEADE7F3358",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2020/5/1",
+    "glasnici_u_pis": [
+      "5/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "90e0567fd8c2d39e8967f0d7fa46e42488cc2a156c0e8b8aa35b09125f169e4f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

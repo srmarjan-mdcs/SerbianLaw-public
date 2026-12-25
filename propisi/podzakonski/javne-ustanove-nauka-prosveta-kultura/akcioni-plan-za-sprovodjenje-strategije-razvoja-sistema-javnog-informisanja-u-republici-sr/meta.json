@@ -1,0 +1,66 @@
+{
+  "id": "akcioni-plan-za-sprovodjenje-strategije-razvoja-sistema-javnog-informisanja-u-republici-sr",
+  "naziv": "Akcioni plan za sprovođenje Strategije razvoja sistema javnog informisanja u Republici Srbiji za period 2020–2025. godina, u periodu 2020–2022. godina",
+  "vrsta": "akcioni",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "9. Informisanje i oglašavanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "148/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "148/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/75427b2f-bff6-4715-abed-d297dfebcb26",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/75427b2f-bff6-4715-abed-d297dfebcb26?lawActId=431227",
+    "pis_guid": "75427b2f-bff6-4715-abed-d297dfebcb26",
+    "pis_id": 431227,
+    "verzija_guid": "32AA375C-E487-41B8-A112-0C6626921970",
+    "eli": "/eli/rep/sgrs/vlada/drugiakt/2020/148/1",
+    "glasnici_u_pis": [
+      "148/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0c013abc71c2c48b4d984fac6ab2e08792d880e7e79ac7f2350144e3dbed5415",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-raspodeli-likvidacionog-ostatka-savezne-javne-ustanove-radio-jugoslavija-u-likvid",
+  "naziv": "Odluka o raspodeli likvidacionog ostatka Savezne javne ustanove Radio-Jugoslavija – u likvidaciji",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "541"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "1. Privredna društva, preduzeća i preduzetnici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-01-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b7654108-69e4-43a6-aadb-0a721b49c04b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b7654108-69e4-43a6-aadb-0a721b49c04b?lawActId=427676",
+    "pis_guid": "b7654108-69e4-43a6-aadb-0a721b49c04b",
+    "pis_id": 427676,
+    "verzija_guid": "16C2F613-2D73-46B1-A9C9-AB7D2BACAE75",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/3/2",
+    "glasnici_u_pis": [
+      "3/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "72d0b7673188deead1f3cdfbb9431a1a8bd0f1dce4bb31854cd82e7488c04d29",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-izradi-izmena-i-dopuna-prostornog-plana-podrucja-posebne-namene-infrastrukturnog",
+  "naziv": "Odluka o izradi izmena i dopuna Prostornog plana područja posebne namene infrastrukturnog koridora železničke pruge Beograd–Niš",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-05-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/16e0ac87-07fc-4147-bc91-f093a646070e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/16e0ac87-07fc-4147-bc91-f093a646070e?lawActId=434028",
+    "pis_guid": "16e0ac87-07fc-4147-bc91-f093a646070e",
+    "pis_id": 434028,
+    "verzija_guid": "84F3965A-8E6A-46C5-B95C-C1118F703391",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/62/4",
+    "glasnici_u_pis": [
+      "62/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3f414c5b8014da60fbff4dd7227692c01f27ba0b81b6ed27449c083b9624f678",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

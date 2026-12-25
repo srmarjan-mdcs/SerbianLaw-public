@@ -1,0 +1,77 @@
+{
+  "id": "resenje-o-utvrdjivanju-prevoda-medjunarodnih-standarda-finansijskog-izvestavanja-msfi",
+  "naziv": "Rešenje o utvrđivanju prevoda Međunarodnih standarda finansijskog izveštavanja (MSFI)",
+  "vrsta": "resenje",
+  "donosilac": "Ministar finansija",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-racunovodstvu",
+      "clanovi": [
+        "3"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "4. Računovodstvo i revizija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "123/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-10-13"
+    },
+    {
+      "broj": "125/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-10-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "125/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9bc01676-66d0-4150-8126-6aef57ab9a80",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9bc01676-66d0-4150-8126-6aef57ab9a80?lawActId=431032",
+    "pis_guid": "9bc01676-66d0-4150-8126-6aef57ab9a80",
+    "pis_id": 431032,
+    "verzija_guid": "F26A467E-1226-43E2-9F1C-8A7D06A5AC03",
+    "eli": "/eli/rep/sgrs/ministarstva/resenje/2020/123/1",
+    "glasnici_u_pis": [
+      "123/2020",
+      "125/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ec4e82c1c406f26e21464e958637024b592d6d6bc3dd39fcd48757b119dee1d1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (1); njihov tekst je u prilogu, bez podele na odredbe"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

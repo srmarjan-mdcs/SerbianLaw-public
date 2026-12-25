@@ -1,0 +1,68 @@
+{
+  "id": "sporazum-o-tarifi-naknada-za-ostvarivanje-prava-na-godisnju-dodatnu-naknadu-interpretatori",
+  "naziv": "Sporazum o Tarifi naknada za ostvarivanje prava na godišnju dodatnu naknadu interpretatorima",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-autorskom-i-srodnim-pravima",
+      "clanovi": [
+        "174"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "6. Autorsko i srodna prava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-04-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f6ecca78-4688-4957-ae00-3ee5de2d748f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f6ecca78-4688-4957-ae00-3ee5de2d748f?lawActId=437178",
+    "pis_guid": "f6ecca78-4688-4957-ae00-3ee5de2d748f",
+    "pis_id": 437178,
+    "verzija_guid": "ccc08d0f-55df-4c32-8485-c9c99b56aae4",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/sporazum/2024/37/1",
+    "glasnici_u_pis": [
+      "37/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9a754be0225ea662b8b2460a6336b043ad63b0c4336687a82d6bcb89415c00b3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

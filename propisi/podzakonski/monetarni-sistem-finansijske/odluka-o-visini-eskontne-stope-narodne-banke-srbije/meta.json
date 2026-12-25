@@ -1,0 +1,79 @@
+{
+  "id": "odluka-o-visini-eskontne-stope-narodne-banke-srbije",
+  "naziv": "Odluka o visini eskontne stope Narodne banke Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Monetarni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "14"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "1. Narodna banka"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-12-16"
+    },
+    {
+      "broj": "17/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-03-23"
+    },
+    {
+      "broj": "31/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-05-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/16dc5f71-8b8c-4bb7-8854-87f7578e51a3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/16dc5f71-8b8c-4bb7-8854-87f7578e51a3?lawActId=408011",
+    "pis_guid": "16dc5f71-8b8c-4bb7-8854-87f7578e51a3",
+    "pis_id": 408011,
+    "verzija_guid": "A16554AD-2836-46C8-8DCF-BFF364623C54",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2009/104/6",
+    "glasnici_u_pis": [
+      "104/2009",
+      "17/2010",
+      "31/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "62abd045f4fbcc7e86ef125cc33d4efe32101794ee16648468ccd1fa990a0a9a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 982 znakova"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-obavezi-izvestavanja-u-poslovanju-sa-inostranstvom",
+  "naziv": "Odluka o obavezi izveštavanja u poslovanju sa inostranstvom",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-deviznom-poslovanju",
+      "clanovi": [
+        "13",
+        "14",
+        "37"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "8. Devizno poslovanje i strana ulaganja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "87/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-10-23"
+    },
+    {
+      "broj": "40/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-05-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "40/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6ccf95d2-71c6-4c8d-a6a2-0bced0d364b4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6ccf95d2-71c6-4c8d-a6a2-0bced0d364b4?lawActId=423070",
+    "pis_guid": "6ccf95d2-71c6-4c8d-a6a2-0bced0d364b4",
+    "pis_id": 423070,
+    "verzija_guid": "71E72BD1-26B3-4BC5-9C45-16569025FB24",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2009/87/1",
+    "glasnici_u_pis": [
+      "87/2009",
+      "40/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "438ccd37d650b19eb75a55b0e05d79c799811a95d0f0a94ad4afce0607dd0586",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-sistema-produktovoda-kroz-republi",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene sistema produktovoda kroz Republiku Srbiju (Sombor - Novi Sad- Pančevo – Beograd, - Smederevo – Jagodina – Niš)",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "24"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-02-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a58b1907-d78b-41ba-bb49-5609acfc5ba7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a58b1907-d78b-41ba-bb49-5609acfc5ba7?lawActId=418169",
+    "pis_guid": "a58b1907-d78b-41ba-bb49-5609acfc5ba7",
+    "pis_id": 418169,
+    "verzija_guid": "B6A4BF17-2C55-4AA6-A738-2942E549C264",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2009/15/4",
+    "glasnici_u_pis": [
+      "15/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "79a32e832ac003b3c6b4c94d6db2b4dd7e5935dbd61258ea8542f3cded8b5a85",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

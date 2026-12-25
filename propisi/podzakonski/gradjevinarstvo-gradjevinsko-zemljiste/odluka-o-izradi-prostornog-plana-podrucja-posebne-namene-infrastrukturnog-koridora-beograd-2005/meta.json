@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-infrastrukturnog-koridora-beograd-2005",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene infrastrukturnog koridora Beograd – Južni Jadran, deonica Beograd - Požega",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije, na predlog Republičke agencije za prostorno planiranje",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "24"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/39e363b6-1b26-48a8-b182-79d880341191",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/39e363b6-1b26-48a8-b182-79d880341191?lawActId=418220",
+    "pis_guid": "39e363b6-1b26-48a8-b182-79d880341191",
+    "pis_id": 418220,
+    "verzija_guid": "4149CB8A-8314-44B8-A35E-94E732DC7860",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2005/2/1",
+    "glasnici_u_pis": [
+      "2/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ea75b75d42bba148f4d8d247c1b17541fec58f9ab4c2a01051bc854d16869c96",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[2/2005].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 2/2005"
+    }
+  ]
+}

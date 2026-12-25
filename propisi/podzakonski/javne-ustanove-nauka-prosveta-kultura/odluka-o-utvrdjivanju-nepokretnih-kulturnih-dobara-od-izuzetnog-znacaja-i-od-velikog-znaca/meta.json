@@ -1,0 +1,75 @@
+{
+  "id": "odluka-o-utvrdjivanju-nepokretnih-kulturnih-dobara-od-izuzetnog-znacaja-i-od-velikog-znaca",
+  "naziv": "Odluka o utvrđivanju nepokretnih kulturnih dobara od izuzetnog značaja i od velikog značaja",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 72. stav 1. Zakona o zaštiti kulturnih dobara („Službeni glasnik SRS\", br. 28/77)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju ostalih kulturnih dobara:"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/1979",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1979-04-07"
+    },
+    {
+      "broj": "30/1989",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1989-07-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/1989",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1715b66f-f07a-406f-a788-8cc12bb06795",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1715b66f-f07a-406f-a788-8cc12bb06795?lawActId=421273",
+    "pis_guid": "1715b66f-f07a-406f-a788-8cc12bb06795",
+    "pis_id": 421273,
+    "verzija_guid": "BCF45459-3A22-48B8-B8A4-1C194FDCF235",
+    "eli": "/eli/rep/sgsrs/skupstina/odluka/1979/14/1",
+    "glasnici_u_pis": [
+      "14/1979",
+      "30/1989"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8629bfdc883eedf9edf3195c21a5d5ac3cf17ef9d1b3ab85830bf96b50170ec7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

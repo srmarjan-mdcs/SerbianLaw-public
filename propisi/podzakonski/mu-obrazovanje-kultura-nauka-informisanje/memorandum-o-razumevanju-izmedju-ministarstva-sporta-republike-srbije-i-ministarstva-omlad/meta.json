@@ -1,0 +1,66 @@
+{
+  "id": "memorandum-o-razumevanju-izmedju-ministarstva-sporta-republike-srbije-i-ministarstva-omlad",
+  "naziv": "Memorandum o razumevanju između Ministarstva sporta Republike Srbije i Ministarstva omladine i sporta Republike Azerbejdžan u oblasti sporta",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.1 Akti objavljeni u periodu od 2026. do 2030."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-03-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b2e721f7-fd6b-4f52-95fa-a8e199e91de4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b2e721f7-fd6b-4f52-95fa-a8e199e91de4?lawActId=439854",
+    "pis_guid": "b2e721f7-fd6b-4f52-95fa-a8e199e91de4",
+    "pis_id": 439854,
+    "verzija_guid": "847ca559-4150-4994-a247-9d9f29830418",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2026/2/2",
+    "glasnici_u_pis": [
+      "2/2026"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5b399dd13b04cc1cffc07cc4e95b60966820b2655ac0eb76bc17e61014125696",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

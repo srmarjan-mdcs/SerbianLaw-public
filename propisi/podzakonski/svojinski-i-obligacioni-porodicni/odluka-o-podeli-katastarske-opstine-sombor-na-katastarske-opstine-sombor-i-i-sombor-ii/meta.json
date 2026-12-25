@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-podeli-katastarske-opstine-sombor-na-katastarske-opstine-sombor-i-i-sombor-ii",
+  "naziv": "Odluka o podeli katastarske opštine Sombor na katastarske opštine Sombor I i Sombor II",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "25/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1997-06-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "25/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c3105cd3-d0b0-45f5-8f67-e94f0399a074",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c3105cd3-d0b0-45f5-8f67-e94f0399a074?lawActId=416965",
+    "pis_guid": "c3105cd3-d0b0-45f5-8f67-e94f0399a074",
+    "pis_id": 416965,
+    "verzija_guid": "5A9C9538-6DE8-4221-A88A-50B925AA4B82",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1997/25/4",
+    "glasnici_u_pis": [
+      "25/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a1b5ae949ee02b9fb689320f571272bd203d7ff045d85fa811a2c92cba6f5ab9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

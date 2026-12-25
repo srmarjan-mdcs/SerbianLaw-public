@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-otvaranju-ambasade-republike-srbije-u-ujedinjenoj-republici-tanzaniji",
+  "naziv": "Odluka o otvaranju Ambasade Republike Srbije u Ujedinjenoj Republici Tanzaniji",
+  "vrsta": "odluka",
+  "donosilac": "Ha osnovu člana 23. stav 1. Zakona o spoljnih poslovima („Službeni glasnik PC”, br. 116/07, 126/07 – ispravka i 41/09) i člana 43. stav 1. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 7/14 – US, 44/14 i 30/18 – dr. zakon), Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "68/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-08-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "68/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/38503f2c-1bcc-43d0-a9bf-07f0e57170d0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/38503f2c-1bcc-43d0-a9bf-07f0e57170d0?lawActId=438896",
+    "pis_guid": "38503f2c-1bcc-43d0-a9bf-07f0e57170d0",
+    "pis_id": 438896,
+    "verzija_guid": "9e645a77-b97b-4a96-87b7-535079964b5b",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2025/68/3",
+    "glasnici_u_pis": [
+      "68/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e6b9ac011be59e79ea68851eb63147a97f247c9a6d2dc5b6e42f2d651299aad8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 779 znakova"
+    }
+  ]
+}

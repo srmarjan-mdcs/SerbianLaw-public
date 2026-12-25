@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-resavanje-problema-mesovitih-migracionih-tokova",
+  "naziv": "Odluka o obrazovanju Radne grupe za rešavanje problema mešovitih migracionih tokova",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "76/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-08-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "76/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/82e6591a-6241-41a2-8a69-2f19ac23d726",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/82e6591a-6241-41a2-8a69-2f19ac23d726?lawActId=438976",
+    "pis_guid": "82e6591a-6241-41a2-8a69-2f19ac23d726",
+    "pis_id": 438976,
+    "verzija_guid": "4f982a19-7aa8-470f-a1e3-74e18cea88ac",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2025/76/4",
+    "glasnici_u_pis": [
+      "76/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6a366130c77682a13db9aee94d1ce1a0fbba18937a40b39f5ef7057cb6b23503",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

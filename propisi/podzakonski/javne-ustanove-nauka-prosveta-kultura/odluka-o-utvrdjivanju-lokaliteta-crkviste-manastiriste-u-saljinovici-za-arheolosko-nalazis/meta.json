@@ -1,0 +1,63 @@
+{
+  "id": "odluka-o-utvrdjivanju-lokaliteta-crkviste-manastiriste-u-saljinovici-za-arheolosko-nalazis",
+  "naziv": "Odluka o utvrđivanju lokaliteta Crkvište – Manastirište u Šaljinovici za arheološko nalazište",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju ostalih kulturnih dobara:"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/83342250-c8a6-4fdc-95ff-e2dc19bfa617",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/83342250-c8a6-4fdc-95ff-e2dc19bfa617?lawActId=421225",
+    "pis_guid": "83342250-c8a6-4fdc-95ff-e2dc19bfa617",
+    "pis_id": 421225,
+    "verzija_guid": "10367DA8-A750-43F6-8540-42EF24A05071",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2003/2/3",
+    "glasnici_u_pis": [
+      "2/2003"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2b2ff75988c5b1678e35968d1a7205e752cf4546bfa1d5c0e77b5f904c7dd77b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[2/2003].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

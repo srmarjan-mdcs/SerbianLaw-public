@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-prostorne-kulturno-istorijske-cel",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene prostorne kulturno-istorijske celine Stari Ras sa Sopoćanima",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "24"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-02-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b61792b1-2779-4d7c-bce1-d9feeef270d4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b61792b1-2779-4d7c-bce1-d9feeef270d4?lawActId=418161",
+    "pis_guid": "b61792b1-2779-4d7c-bce1-d9feeef270d4",
+    "pis_id": 418161,
+    "verzija_guid": "F2FC3D20-AF20-4A38-8B4B-77F4B75A0273",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2009/15/5",
+    "glasnici_u_pis": [
+      "15/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2abbebe63e07bd5c986e7800e9f2dfe6701075fe93f49b7d24ca78ba38235cb7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (2); njihov tekst je u prilogu, bez podele na odredbe"
+    }
+  ]
+}

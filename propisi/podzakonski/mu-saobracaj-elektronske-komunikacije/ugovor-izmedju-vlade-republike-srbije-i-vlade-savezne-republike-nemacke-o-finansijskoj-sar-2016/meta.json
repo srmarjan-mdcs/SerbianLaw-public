@@ -1,0 +1,61 @@
+{
+  "id": "ugovor-izmedju-vlade-republike-srbije-i-vlade-savezne-republike-nemacke-o-finansijskoj-sar-2016",
+  "naziv": "Ugovor između Vlade Republike Srbije i Vlade Savezne Republike Nemačke o finansijskoj saradnji za projekat „Podsticanje investicija u energetsku efikasnost i obnovljive izvore energije preko bankarskog sektora (eko-krediti)”",
+  "vrsta": "ugovor",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-02-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0bda8c8c-bca9-4606-9b5d-a376fc1712a1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0bda8c8c-bca9-4606-9b5d-a376fc1712a1?lawActId=414493",
+    "pis_guid": "0bda8c8c-bca9-4606-9b5d-a376fc1712a1",
+    "pis_id": 414493,
+    "verzija_guid": "C0611C2E-CF0B-4165-A8C4-B0FF481409E4",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2016/2/1",
+    "glasnici_u_pis": [
+      "2/2016"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9e496e3cc51e1cfd5a592443a0d3cb453a21798d83198ce38665a0aa2b9320ab",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

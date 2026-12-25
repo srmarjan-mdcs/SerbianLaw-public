@@ -1,0 +1,82 @@
+{
+  "id": "odluka-o-osnivanju-muzeja-cirilice",
+  "naziv": "Odluka o osnivanju Muzeja ćirilice",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-sluzbama",
+      "clanovi": [
+        "4",
+        "13"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kulturi",
+      "clanovi": [
+        "23",
+        "26"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "2. Javne službe i javne ustanove"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-05-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/553faebf-34b0-45f0-9c52-5e2240ab54fd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/553faebf-34b0-45f0-9c52-5e2240ab54fd?lawActId=438636",
+    "pis_guid": "553faebf-34b0-45f0-9c52-5e2240ab54fd",
+    "pis_id": 438636,
+    "verzija_guid": "d02c182e-4eb3-4454-9030-f3c7536b952d",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2025/44/1",
+    "glasnici_u_pis": [
+      "44/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "83012040441657c7a646b800ceaf53b14eeec994342a63fe3c59726aa7f6a424",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

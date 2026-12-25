@@ -1,0 +1,65 @@
+{
+  "id": "strategija-za-podrsku-razvoja-malih-i-srednjih-preduzeca-preduzetnistva-i-konkurentnosti-z",
+  "naziv": "Strategija za podršku razvoja malih i srednjih preduzeća, preduzetništva i konkurentnosti za period od 2015. do 2020. godine",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "1. Privredna društva, preduzeća i preduzetnici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "35/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-04-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dc4d9e31-f8b8-4b8d-952d-a013f7133982",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dc4d9e31-f8b8-4b8d-952d-a013f7133982?lawActId=425349",
+    "pis_guid": "dc4d9e31-f8b8-4b8d-952d-a013f7133982",
+    "pis_id": 425349,
+    "verzija_guid": "85681645-DD88-4332-B9B6-B4E28A30AF90",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2015/35/1",
+    "glasnici_u_pis": [
+      "35/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c19542648b6f8eb474d7864964ad3ebaaed1285cb044d9a6461e6cd98eb71668",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

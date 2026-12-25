@@ -1,0 +1,67 @@
+{
+  "id": "uputstvo-za-koriscenje-portala-javnih-nabavki",
+  "naziv": "Uputstvo za korišćenje Portala javnih nabavki",
+  "vrsta": "uputstvo",
+  "donosilac": "Kancelarija za javne nabavke i Kancelarija za informacione tehnologije i elektronsku upravu",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-nabavkama",
+      "clanovi": [
+        "184"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina, javne nabavke i zaštita potrošača"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-07-01"
+    },
+    {
+      "broj": "96/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-11-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "96/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/acc735b9-668b-43f9-a0dc-320ef8079cb5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/acc735b9-668b-43f9-a0dc-320ef8079cb5?lawActId=436404",
+    "pis_guid": "acc735b9-668b-43f9-a0dc-320ef8079cb5",
+    "pis_id": 436404,
+    "verzija_guid": "C359E529-14D2-4E91-958E-14B0B622E156",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/uputstvo/2020/93/2",
+    "glasnici_u_pis": [
+      "93/2020",
+      "96/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "50983aeb6eaec7389d7a542384a58eae9c00df79deaf98aeaf0ccf85dbfdab5a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

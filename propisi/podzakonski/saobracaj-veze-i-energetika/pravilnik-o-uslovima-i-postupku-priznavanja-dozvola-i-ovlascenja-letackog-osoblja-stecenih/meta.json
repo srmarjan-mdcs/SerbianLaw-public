@@ -1,0 +1,79 @@
+{
+  "id": "pravilnik-o-uslovima-i-postupku-priznavanja-dozvola-i-ovlascenja-letackog-osoblja-stecenih",
+  "naziv": "Pravilnik o uslovima i postupku priznavanja dozvola i ovlašćenja letačkog osoblja stečenih u inostranstvu",
+  "vrsta": "pravilnik",
+  "donosilac": "Generalni direktor Direktorata civilnog vazduhoplovstva države Srbije i države Crne Gore",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "113"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "94/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-11-04"
+    },
+    {
+      "broj": "56/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-06-19"
+    },
+    {
+      "broj": "98/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "98/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bcc4c818-1d05-43c0-9fd8-a3f688751ff8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bcc4c818-1d05-43c0-9fd8-a3f688751ff8?lawActId=413705",
+    "pis_guid": "bcc4c818-1d05-43c0-9fd8-a3f688751ff8",
+    "pis_id": 413705,
+    "verzija_guid": "15CA113A-583D-4E6D-8FE2-A40D70CF4D9A",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2005/94/1",
+    "glasnici_u_pis": [
+      "94/2005",
+      "56/2007",
+      "98/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cb9424e589e4bcac930083a844938386c4f94ac0abf48de4b52c9e4b25772e19",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

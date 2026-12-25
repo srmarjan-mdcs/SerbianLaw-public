@@ -1,0 +1,81 @@
+{
+  "id": "zakljucak-vlade-o-usmeravanju-i-uskladjivanju-rada-organa-drzavne-uprave-u-procesu-sprovod",
+  "naziv": "Zaključak (Vlade o usmeravanju i usklađivanju rada organa državne uprave u procesu sprovođenja analitičkog pregleda i ocene usklađenosti propisa Republike Srbije sa pravnim tekovinama Evropske unije i njihove implementacije)",
+  "vrsta": "zakljucak",
+  "donosilac": "Ha osnovu člana 61. Zakona o državnoj upravi („Službeni glasnik PC”, br. 79/05, 101/07 i 95/10) i člana 43. stav 3. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US i 72/12), na predlog Kancelarije za evropske integracije, Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "84/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-09-24"
+    },
+    {
+      "broj": "72/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-08-19"
+    },
+    {
+      "broj": "50/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-06-03"
+    },
+    {
+      "broj": "13/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-02-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a9a69a2a-861e-4780-850c-f1a74ca64d52",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a9a69a2a-861e-4780-850c-f1a74ca64d52?lawActId=421777",
+    "pis_guid": "a9a69a2a-861e-4780-850c-f1a74ca64d52",
+    "pis_id": 421777,
+    "verzija_guid": "07DE3A73-50FC-4AF6-85CF-C5A18ED3DBC7",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2013/84/2",
+    "glasnici_u_pis": [
+      "84/2013",
+      "72/2015",
+      "50/2016",
+      "13/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "afd46e040b070e524642af42c753cba8b070b022d4061f0c00357c98bcd8a6e3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

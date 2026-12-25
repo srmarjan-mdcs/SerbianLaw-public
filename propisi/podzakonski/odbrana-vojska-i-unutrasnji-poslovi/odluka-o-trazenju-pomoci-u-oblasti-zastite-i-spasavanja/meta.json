@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-trazenju-pomoci-u-oblasti-zastite-i-spasavanja",
+  "naziv": "Odluka o traženju pomoći u oblasti zaštite i spasavanja",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "10",
+        "140",
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "12. Vanredne situacije (civilna zaštita, elementarne i druge nepogode)"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "71/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-07-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "71/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c92beb95-5e6c-41fb-8eda-f6772d77367d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c92beb95-5e6c-41fb-8eda-f6772d77367d?lawActId=423500",
+    "pis_guid": "c92beb95-5e6c-41fb-8eda-f6772d77367d",
+    "pis_id": 423500,
+    "verzija_guid": "59B0ED5A-E4F8-4D91-86BE-4C16D0804D9F",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2017/71/2",
+    "glasnici_u_pis": [
+      "71/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "de24b3d36bf824e7a37d1f25bb01b6b4c1676a503218c939c4dcb9354803636c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

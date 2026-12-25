@@ -1,0 +1,84 @@
+{
+  "id": "odluka-o-sprovodjenju-odredaba-zakona-o-racunovodstvu-koje-se-odnose-na-kontni-okvir-finan",
+  "naziv": "Odluka o sprovođenju odredaba Zakona o računovodstvu koje se odnose na Kontni okvir, finansijske izveštaje i statistički izveštaj za platne institucije i institucije elektronskog novca",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-racunovodstvu",
+      "clanovi": [
+        "13",
+        "26",
+        "35"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-platnim-uslugama",
+      "clanovi": [
+        "98",
+        "99",
+        "100",
+        "134",
+        "161",
+        "162"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "4. Računovodstvo i revizija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-06-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "55/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/26b9a6d7-5304-42cd-9e23-03322095b2dd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/26b9a6d7-5304-42cd-9e23-03322095b2dd?lawActId=424264",
+    "pis_guid": "26b9a6d7-5304-42cd-9e23-03322095b2dd",
+    "pis_id": 424264,
+    "verzija_guid": "377A8472-DF9A-4A55-B1F7-B20480D60E05",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2015/55/12",
+    "glasnici_u_pis": [
+      "55/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "57f5135a20851724407b2041dfc7a2db8e9d49584e1fd5854f68341c9dcc39d7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

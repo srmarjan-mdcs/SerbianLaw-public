@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-pripajanju-visoke-skole-likovnih-i-primenjenih-umetnosti-strukovnih-studija-u-beo",
+  "naziv": "Odluka o pripajanju Visoke škole likovnih i primenjenih umetnosti strukovnih studija u Beogradu Akademiji poslovnih strukovnih studija Beograd i promeni naziva Akademije poslovnih strukovnih studija Beograd",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-visokom-obrazovanju",
+      "clanovi": [
+        "54"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "82/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-11-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "82/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d4c3c86e-1a4f-49e6-8b64-c2ff442dd3e6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d4c3c86e-1a4f-49e6-8b64-c2ff442dd3e6?lawActId=429332",
+    "pis_guid": "d4c3c86e-1a4f-49e6-8b64-c2ff442dd3e6",
+    "pis_id": 429332,
+    "verzija_guid": "E8B5A185-1E3F-4AA1-8C9F-CB04F6DED5EF",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/82/3",
+    "glasnici_u_pis": [
+      "82/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "099afc5223275577f9d4e9609d26f8a555adcabdcb17410d15964b5cd1a894d2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-utvrdjivanju-nacionalne-kontrolne-liste-robe-koja-bi-se-mogla-koristiti-za-izvrse",
+  "naziv": "Odluka o utvrđivanju Nacionalne kontrolne liste robe koja bi se mogla koristiti za izvršenje smrtne kazne, mučenje ili drugo okrutno, neljudsko ili ponižavajuće postupanje ili kažnjavanje",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "7. Spoljnotrgovinsko poslovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "54/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "54/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e5cf7af7-598e-4e57-b2d3-49f9647cf4af",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e5cf7af7-598e-4e57-b2d3-49f9647cf4af?lawActId=440233",
+    "pis_guid": "e5cf7af7-598e-4e57-b2d3-49f9647cf4af",
+    "pis_id": 440233,
+    "verzija_guid": "668a9d3a-242b-4f78-a619-49d0f6b7b24c",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/54/5",
+    "glasnici_u_pis": [
+      "54/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "41c22c3abd191e8e80e7b047aafb6d4604243ac777be378a42f849d0c1605030",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-izvozu-i-uvozu-robe-koja-bi-se-mogla-koristiti-za-izvrsenje-smrtne-kazne-mucenje"
+    ]
+  }
+}

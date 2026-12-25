@@ -1,0 +1,67 @@
+{
+  "id": "odluka-broj-03-2024-regionalnog-upravnog-odbora-transportne-zajednice-od-16-decembra-2024",
+  "naziv": "Odluka broj 03/2024 Regionalnog upravnog odbora Transportne zajednice od 16. decembra 2024. godine o usvajanju budžeta Transportne zajednice za 2025. godinu",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Zakon o potvrđivanju Ugovora o osnivanju Transportne zajednice",
+      "pis_id": 424398,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "5. Istraživanje nesreća u saobraćaju, Transportna zajednica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9db2272d-6e1d-4478-b812-7e711a04995c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9db2272d-6e1d-4478-b812-7e711a04995c?lawActId=438362",
+    "pis_guid": "9db2272d-6e1d-4478-b812-7e711a04995c",
+    "pis_id": 438362,
+    "verzija_guid": "73a26960-ca6b-46b3-8746-ff5e3b7b91dc",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2025/21/3",
+    "glasnici_u_pis": [
+      "21/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bfa3f2dbd6e6d02e0d45c75d228fdf2b52241ac93256f652eb5dbb0657c2da46",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

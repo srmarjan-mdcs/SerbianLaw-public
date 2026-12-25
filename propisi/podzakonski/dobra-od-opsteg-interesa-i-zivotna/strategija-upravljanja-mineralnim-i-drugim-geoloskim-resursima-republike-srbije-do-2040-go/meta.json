@@ -1,0 +1,76 @@
+{
+  "id": "strategija-upravljanja-mineralnim-i-drugim-geoloskim-resursima-republike-srbije-do-2040-go",
+  "naziv": "Strategija upravljanja mineralnim i drugim geološkim resursima Republike Srbije do 2040. godine sa projekcijama do 2050. godine",
+  "vrsta": "strategija",
+  "donosilac": "Narodna skupština Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-skupstini",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-rudarstvu-i-geoloskim-istrazivanjima",
+      "clanovi": [
+        "12"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "4. Rude i geološka istraživanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1d2ddd7a-f31a-47c0-bb22-412c2dd037e9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1d2ddd7a-f31a-47c0-bb22-412c2dd037e9?lawActId=440015",
+    "pis_guid": "1d2ddd7a-f31a-47c0-bb22-412c2dd037e9",
+    "pis_id": 440015,
+    "verzija_guid": "b5a14bea-0f32-49e8-862c-3037a1f5e327",
+    "eli": "/eli/rep/sgrs/skupstina/strategija/2026/37/1",
+    "glasnici_u_pis": [
+      "37/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3c32ab42ce5a61f80389f0a5bd1e70cbcedc69cfb7e973a3bcc9438047281b7e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

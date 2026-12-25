@@ -1,0 +1,61 @@
+{
+  "id": "sporazum-izmedju-republike-srbije-i-evropske-unije-o-ucescu-republike-srbije-u-programu-er",
+  "naziv": "Sporazum između Republike Srbije i Evropske unije o učešću Republike Srbije u Programu Erazmus+",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "1. Obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-08-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2c47e8dc-c949-4d91-a8cc-4b20c4b62750",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2c47e8dc-c949-4d91-a8cc-4b20c4b62750?lawActId=413773",
+    "pis_guid": "2c47e8dc-c949-4d91-a8cc-4b20c4b62750",
+    "pis_id": 413773,
+    "verzija_guid": "9BF26F63-3F5D-4DF6-9D89-0FDA7D820ED3",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2014/8/1",
+    "glasnici_u_pis": [
+      "8/2014"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "581add93889349e4d3cc07e5989f69d4e4d0820ae6d053cf31c3f52dad030190",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

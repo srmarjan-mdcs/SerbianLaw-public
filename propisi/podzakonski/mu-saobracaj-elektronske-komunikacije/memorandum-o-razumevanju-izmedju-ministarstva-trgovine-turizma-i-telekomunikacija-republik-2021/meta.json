@@ -1,0 +1,61 @@
+{
+  "id": "memorandum-o-razumevanju-izmedju-ministarstva-trgovine-turizma-i-telekomunikacija-republik-2021",
+  "naziv": "Memorandum o razumevanju između Ministarstva trgovine, turizma i telekomunikacija Republike Srbije i Ministarstva za digitalnu upravu Republike Grčke o smanjenju međunarodnih tarifa za roming elektronskih komunikacionih usluga",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "5. Elektronske komunikacije i poštanski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-07-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c7cb7c3c-294f-4846-be54-98b47c019843",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c7cb7c3c-294f-4846-be54-98b47c019843?lawActId=432441",
+    "pis_guid": "c7cb7c3c-294f-4846-be54-98b47c019843",
+    "pis_id": 432441,
+    "verzija_guid": "0B9C848C-0494-4F76-9748-806F06364E48",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2021/12/1",
+    "glasnici_u_pis": [
+      "12/2021"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f087b365f2984dcd1a73ae0ac5aaa91b846ce336afc5cc9b148548b9bc9e76d8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

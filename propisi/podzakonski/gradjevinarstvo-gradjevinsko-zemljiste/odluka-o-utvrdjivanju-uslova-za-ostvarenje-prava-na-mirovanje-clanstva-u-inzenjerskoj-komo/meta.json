@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-utvrdjivanju-uslova-za-ostvarenje-prava-na-mirovanje-clanstva-u-inzenjerskoj-komo",
+  "naziv": "Odluka o utvrđivanju uslova za ostvarenje prava na mirovanje članstva u Inženjerskoj komori Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Skupština Inženjerske komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Statut Inženjerske komore Srbije",
+      "pis_id": 428452,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "1. Planiranje i izgradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-03-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/de07cbfe-e699-4d18-9b14-e17a328d87cf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/de07cbfe-e699-4d18-9b14-e17a328d87cf?lawActId=431901",
+    "pis_guid": "de07cbfe-e699-4d18-9b14-e17a328d87cf",
+    "pis_id": 431901,
+    "verzija_guid": "11D2662B-3E93-4641-8131-8C99E5DE708C",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2021/24/1",
+    "glasnici_u_pis": [
+      "24/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "81915be13a444a0b382264e20315788ee638e6ef3cfc5429e565c905cdf681a5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

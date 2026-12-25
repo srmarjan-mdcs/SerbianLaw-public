@@ -1,0 +1,83 @@
+{
+  "id": "odluka-o-utvrdjivanju-visine-i-nacinu-placanja-tarifa-za-usluge-iz-nadleznosti-agencije-za",
+  "naziv": "Odluka o utvrđivanju visine i načinu plaćanja tarifa za usluge iz nadležnosti Agencije za lekove i medicinska sredstva Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor Agencije za lekove i medicinska sredstva Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "statut-agencije-za-lekove-i-medicinska-sredstva-srbije",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-medicinskim-sredstvima",
+      "clanovi": [
+        "7"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-lekovima-i-medicinskim-sredstvima",
+      "clanovi": [
+        "11"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "98/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-11-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "98/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/110678cb-3d7e-49a5-8369-4b61099e2b1d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/110678cb-3d7e-49a5-8369-4b61099e2b1d?lawActId=436462",
+    "pis_guid": "110678cb-3d7e-49a5-8369-4b61099e2b1d",
+    "pis_id": 436462,
+    "verzija_guid": "FB80A941-7451-4F3D-8928-DC329EC0FC54",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2023/98/1",
+    "glasnici_u_pis": [
+      "98/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dd63f6d44f3b8ee8e51d84d50ba943815925b2aeb3c4c869f48435a6d2554837",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "zakljucak-vlade-o-licima-koja-se-posle-1-maja-2008-godine-zateknu-na-duznosti",
+  "naziv": "Zaključak (Vlade o licima koja se posle 1. maja 2008. godine zateknu na dužnosti)",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [
+        "61"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2008-04-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "41/2008",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/853e694f-13e5-4498-94d4-6c749f67187f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/853e694f-13e5-4498-94d4-6c749f67187f?lawActId=418688",
+    "pis_guid": "853e694f-13e5-4498-94d4-6c749f67187f",
+    "pis_id": 418688,
+    "verzija_guid": "61A6D9D4-AD62-4B37-9ACB-40C9DFA7CBF3",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2008/41/1",
+    "glasnici_u_pis": [
+      "41/2008"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "17efddf6cf6d1b4fc68c1dad79f0a759fa99b12d8a37e2a99490f3b7a0af09b8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

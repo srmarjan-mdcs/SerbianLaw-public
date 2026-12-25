@@ -1,0 +1,71 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-protokola-izmedju-vlade-republike-srbije-i-vlade-kr-2018",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Protokola između Vlade Republike Srbije i Vlade Kraljevine Španije o sprovođenju Sporazuma između Republike Srbije i Evropske zajednice o readmisiji lica koja nezakonito borave (Protokol o sporovođenju)",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "8. Migraciona politika, izbeglice i raseljena lica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-03-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/32f17ce7-dc21-4136-a291-24b6f50ff0f0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/32f17ce7-dc21-4136-a291-24b6f50ff0f0?lawActId=425121",
+    "pis_guid": "32f17ce7-dc21-4136-a291-24b6f50ff0f0",
+    "pis_id": 425121,
+    "verzija_guid": "A4428CA5-A89B-4B95-9FBE-B60707A8E88B",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2018/2/3",
+    "glasnici_u_pis": [
+      "2/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f2795b1d76d489281d24c045d0d064f133f29ecfbea2a753f1b268450070bdd7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 633 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

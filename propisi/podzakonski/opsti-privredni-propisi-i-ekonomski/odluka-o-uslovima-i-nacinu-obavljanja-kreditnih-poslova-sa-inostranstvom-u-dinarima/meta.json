@@ -1,0 +1,69 @@
+{
+  "id": "odluka-o-uslovima-i-nacinu-obavljanja-kreditnih-poslova-sa-inostranstvom-u-dinarima",
+  "naziv": "Odluka o uslovima i načinu obavljanja kreditnih poslova sa inostranstvom u dinarima",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-deviznom-poslovanju",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "14",
+        "34"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "8. Devizno poslovanje i strana ulaganja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "98/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-11-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "98/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ddc0b3f7-02c6-428c-b780-728a878eaed8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ddc0b3f7-02c6-428c-b780-728a878eaed8?lawActId=423061",
+    "pis_guid": "ddc0b3f7-02c6-428c-b780-728a878eaed8",
+    "pis_id": 423061,
+    "verzija_guid": "7CC3E6B3-BD94-406A-88B7-B5CE306CF814",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2013/98/1",
+    "glasnici_u_pis": [
+      "98/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c1575bb10291dc8ff0cb97f702a9cd1c034bd9d39bbe498c6f9013d3e480a1c8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

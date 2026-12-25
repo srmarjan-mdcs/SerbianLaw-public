@@ -1,0 +1,69 @@
+{
+  "id": "odluka-o-utvrdjivanju-kuce-arhitekte-jovana-ilkica-u-beogradu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju kuće arhitekte Jovana Ilkića u Beogradu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2015. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-01-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/67a9a862-064a-42ed-bddd-b5ee06aa6f61",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/67a9a862-064a-42ed-bddd-b5ee06aa6f61?lawActId=420622",
+    "pis_guid": "67a9a862-064a-42ed-bddd-b5ee06aa6f61",
+    "pis_id": 420622,
+    "verzija_guid": "BBA51C84-0DCA-45DC-8A25-A3DF47FCC9AC",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2015/9/2",
+    "glasnici_u_pis": [
+      "9/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ee13a417e832b2fefe641b1541ff453c2e08036b36e9d118c6dcae7b3ecb7680",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

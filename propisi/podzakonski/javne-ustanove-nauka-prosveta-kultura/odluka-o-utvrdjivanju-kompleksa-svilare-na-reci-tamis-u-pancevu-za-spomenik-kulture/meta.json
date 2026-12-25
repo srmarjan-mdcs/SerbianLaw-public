@@ -1,0 +1,69 @@
+{
+  "id": "odluka-o-utvrdjivanju-kompleksa-svilare-na-reci-tamis-u-pancevu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju kompleksa Svilare na reci Tamiš u Pančevu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2013. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-06-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9167081d-4101-485e-8a50-b6e9c8fc49fe",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9167081d-4101-485e-8a50-b6e9c8fc49fe?lawActId=420656",
+    "pis_guid": "9167081d-4101-485e-8a50-b6e9c8fc49fe",
+    "pis_id": 420656,
+    "verzija_guid": "3F5BCFC5-9C20-40CC-990A-E60B2ED7392A",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2013/51/24",
+    "glasnici_u_pis": [
+      "51/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4ee6f785699d1f8e433e3146ba5b278a5fcd6c62087db7b8acce6f88fdd82c08",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

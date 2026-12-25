@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-otvaranju-konzulata-republike-srbije-u-argostoliji-republika-grcka",
+  "naziv": "Odluka o otvaranju Konzulata Republike Srbije u Argostoliji, Republika Grčka",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "6",
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "75/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-09-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "75/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/807d45c5-3f78-4055-8768-a777d59ae8f8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/807d45c5-3f78-4055-8768-a777d59ae8f8?lawActId=419007",
+    "pis_guid": "807d45c5-3f78-4055-8768-a777d59ae8f8",
+    "pis_id": 419007,
+    "verzija_guid": "1EB4C737-BEE6-4AF9-8A3F-BBF976DBA038",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2006/75/1",
+    "glasnici_u_pis": [
+      "75/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "70d3a7397bd64240c4f20e6792a33230171fccc90c78299f35b169062dc35be0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 826 znakova"
+    }
+  ]
+}

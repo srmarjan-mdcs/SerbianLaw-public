@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-odredjivanju-poljoprivrednih-i-prehrambenih-proizvoda-i-njihovih-preradjevina-nam-1996",
+  "naziv": "Odluka o određivanju poljoprivrednih i prehrambenih proizvoda i njihovih prerađevina namenjenih izvozu za koje kontrolu kvaliteta mogu vršiti pravna lica",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 4. stav 2. Zakona o kontroli kvaliteta poljoprivrednih i prehrambenih proizvoda u spoljnotrgovinskom prometu (“Službeni list SRJ”, br. 12/95), Savezna vlada donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "4. Kvalitet predmeta opšte upotrebe i životnih namirnica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/1996",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1996-03-22"
+    },
+    {
+      "broj": "39/1996",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1996-08-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "39/1996",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f1c25ecc-2b13-4e55-a338-ae4820e63a0a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f1c25ecc-2b13-4e55-a338-ae4820e63a0a?lawActId=418377",
+    "pis_guid": "f1c25ecc-2b13-4e55-a338-ae4820e63a0a",
+    "pis_id": 418377,
+    "verzija_guid": "08D90B73-A4EF-4099-83A1-267000055160",
+    "eli": "/eli/rep/slsrj/vlada/odluka/1996/13/3",
+    "glasnici_u_pis": [
+      "13/1996",
+      "39/1996"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dd6f74a0d94aa48906fe5a65d5737bb3295adc49df154884114a9584e235f58b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

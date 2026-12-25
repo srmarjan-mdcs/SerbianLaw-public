@@ -1,0 +1,65 @@
+{
+  "id": "program-fonda-za-razvoj-republike-srbije",
+  "naziv": "Program Fonda za razvoj Republike Srbije",
+  "vrsta": "program",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-fondu-za-razvoj-republike-srbije",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-11-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "104/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b5254060-2510-4c6b-83bd-4b22c51ab187",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b5254060-2510-4c6b-83bd-4b22c51ab187?lawActId=436518",
+    "pis_guid": "b5254060-2510-4c6b-83bd-4b22c51ab187",
+    "pis_id": 436518,
+    "verzija_guid": "EA6D3D95-919A-4D47-8979-B9367A0E205C",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/program/2023/104/1",
+    "glasnici_u_pis": [
+      "104/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3c34f98eabec952a1d55a86954eaf6fe119c737f52e5605d841ba0a5e0b85041",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

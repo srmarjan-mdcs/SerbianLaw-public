@@ -1,0 +1,78 @@
+{
+  "id": "odluka-o-izmenama-i-dopunama-osnivackog-akta-privrednog-drustva-energo-zelena-d-o-o-indjij",
+  "naziv": "Odluka o izmenama i dopunama osnivačkog akta Privrednog društva Energo-zelena d.o.o. Inđija",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "11",
+        "141"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "54/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-07-26"
+    },
+    {
+      "broj": "110/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-09-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "110/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c4b28681-2c09-43ac-a909-64a1192c70a3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c4b28681-2c09-43ac-a909-64a1192c70a3?lawActId=434461",
+    "pis_guid": "c4b28681-2c09-43ac-a909-64a1192c70a3",
+    "pis_id": 434461,
+    "verzija_guid": "841B67CE-28B9-4405-9727-DF3DB0F060C8",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/54/4",
+    "glasnici_u_pis": [
+      "54/2019",
+      "110/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "06bc17ac8f377f3fc7117eaba37895d3177e431344cf00c01692f1041f5ac9a6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

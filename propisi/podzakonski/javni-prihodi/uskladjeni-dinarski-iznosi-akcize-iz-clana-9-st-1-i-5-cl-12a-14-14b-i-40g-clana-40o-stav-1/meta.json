@@ -1,0 +1,67 @@
+{
+  "id": "uskladjeni-dinarski-iznosi-akcize-iz-clana-9-st-1-i-5-cl-12a-14-14b-i-40g-clana-40o-stav-1",
+  "naziv": "Usklađeni dinarski iznosi akcize iz člana 9. st. 1. i 5, čl. 12a, 14, 14b i 40g, člana 40o stav 1. i člana 40h stav 1. Zakona o akcizama godišnjim indeksom potrošačkih cena u 2025. godini",
+  "vrsta": "uskladjeni",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-akcizama",
+      "clanovi": [
+        "17",
+        "40v"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-02-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3679ddfc-2928-40a9-8b7b-6e8f7396e200",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3679ddfc-2928-40a9-8b7b-6e8f7396e200?lawActId=439720",
+    "pis_guid": "3679ddfc-2928-40a9-8b7b-6e8f7396e200",
+    "pis_id": 439720,
+    "verzija_guid": "17a01f80-bb8e-4067-8df8-dd8e067383cc",
+    "eli": "/eli/rep/sgrs/vlada/iznos/2026/12/1",
+    "glasnici_u_pis": [
+      "12/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f5e359c42917eb219d4bbc89c5d681592283acdcd871b2ec1c16014cb7f2e258",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

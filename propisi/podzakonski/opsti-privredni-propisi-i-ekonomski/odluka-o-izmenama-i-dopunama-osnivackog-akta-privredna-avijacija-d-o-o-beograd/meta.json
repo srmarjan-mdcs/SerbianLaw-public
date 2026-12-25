@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-izmenama-i-dopunama-osnivackog-akta-privredna-avijacija-d-o-o-beograd",
+  "naziv": "Odluka o izmenama i dopunama osnivačkog akta „Privredna avijacija” d.o.o. Beograd",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "173"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-03-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a80f0396-61d7-4e2d-bc33-77d830a00f35",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a80f0396-61d7-4e2d-bc33-77d830a00f35?lawActId=418021",
+    "pis_guid": "a80f0396-61d7-4e2d-bc33-77d830a00f35",
+    "pis_id": 418021,
+    "verzija_guid": "6EF74598-F476-452B-B1D1-A21906EF3C79",
+    "eli": null,
+    "glasnici_u_pis": [
+      "11/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "162805c43f2a7590e9f989ad0f19c744e185680dcee18517ea9cdcdcd71bce92",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

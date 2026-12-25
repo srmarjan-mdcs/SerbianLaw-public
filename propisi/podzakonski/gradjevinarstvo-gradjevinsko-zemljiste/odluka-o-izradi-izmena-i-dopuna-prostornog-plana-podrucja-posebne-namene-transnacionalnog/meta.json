@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-izradi-izmena-i-dopuna-prostornog-plana-podrucja-posebne-namene-transnacionalnog",
+  "naziv": "Odluka o izradi izmena i dopuna Prostornog plana područja posebne namene transnacionalnog gasovoda „Južni tok”",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-05-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "46/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4fea3cfe-8f06-4960-abb9-f858016fdb4d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4fea3cfe-8f06-4960-abb9-f858016fdb4d?lawActId=418197",
+    "pis_guid": "4fea3cfe-8f06-4960-abb9-f858016fdb4d",
+    "pis_id": 418197,
+    "verzija_guid": "806ECC9C-1B56-4EAC-BB4C-36AE2B1FD568",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2013/46/15",
+    "glasnici_u_pis": [
+      "46/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "53b4c92f6eeaf9b85904ba3ed2ba9002aa32e81436e98405d2ee79dfc347fb6c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

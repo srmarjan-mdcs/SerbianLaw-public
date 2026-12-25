@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sporazuma-o-vazdusnom-saobracaju-izmedju-vlade-repu-2026",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sporazuma o vazdušnom saobraćaju između Vlade Republike Srbije i Vlade Kraljevine Saudijske Arabije",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-02-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/df04590c-6e2e-40e1-a8b6-d20e5fc9f5c8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/df04590c-6e2e-40e1-a8b6-d20e5fc9f5c8?lawActId=439696",
+    "pis_guid": "df04590c-6e2e-40e1-a8b6-d20e5fc9f5c8",
+    "pis_id": 439696,
+    "verzija_guid": "0c79f28e-a7fb-4850-b5bf-a247edb0b9a4",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2026/1/2",
+    "glasnici_u_pis": [
+      "1/2026"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a199837932d8e6fdd5906b76bcb896a0cf2f92ca70ff736234cec6a9fa3d6b5f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 527 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

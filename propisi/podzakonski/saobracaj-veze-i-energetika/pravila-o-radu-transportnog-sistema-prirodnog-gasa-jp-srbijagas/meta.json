@@ -1,0 +1,82 @@
+{
+  "id": "pravila-o-radu-transportnog-sistema-prirodnog-gasa-jp-srbijagas",
+  "naziv": "Pravila o radu transportnog sistema prirodnog gasa, JP Srbijagas",
+  "vrsta": "pravila",
+  "donosilac": "Upravni odbor JP „Srbijagas” u obavljanju poslova Nadzornog odbora, u postupku vansedničnog izjašnjavanja članova od 5. avgusta 2013. godine",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-preduzecima",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "97",
+        "99"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "74/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-08-21"
+    },
+    {
+      "broj": "14/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-02-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cb24a866-59c6-408a-8829-9ae9510dafb5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cb24a866-59c6-408a-8829-9ae9510dafb5?lawActId=419815",
+    "pis_guid": "cb24a866-59c6-408a-8829-9ae9510dafb5",
+    "pis_id": 419815,
+    "verzija_guid": "C3ED5E2D-14AE-4736-A920-8038C2DCFC38",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravila/2013/74/1",
+    "glasnici_u_pis": [
+      "74/2013",
+      "14/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7d073df68f90b43757d1d02d1ce9d1965fa7a15a19a71248dd03af6d3207bd15",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

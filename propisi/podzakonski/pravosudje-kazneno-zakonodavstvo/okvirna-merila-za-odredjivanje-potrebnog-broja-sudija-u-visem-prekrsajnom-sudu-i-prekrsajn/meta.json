@@ -1,0 +1,78 @@
+{
+  "id": "okvirna-merila-za-odredjivanje-potrebnog-broja-sudija-u-visem-prekrsajnom-sudu-i-prekrsajn",
+  "naziv": "Okvirna merila za određivanje potrebnog broja sudija u Višem prekršajnom sudu i prekršajnim sudovima",
+  "vrsta": "okvirna",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-sudijama",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-visokom-savetu-sudstva",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "1. Sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-05-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2edaebb9-992a-44a0-a603-62264dc66b3e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2edaebb9-992a-44a0-a603-62264dc66b3e?lawActId=418759",
+    "pis_guid": "2edaebb9-992a-44a0-a603-62264dc66b3e",
+    "pis_id": 418759,
+    "verzija_guid": "C26AFCB3-8685-4755-851F-B9FA114B6E8A",
+    "eli": "/eli/rep/sgrs/pravosudje/uputstvosmernicapravilopreporuka/2009/37/1",
+    "glasnici_u_pis": [
+      "37/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b79304852816917aa40047bc0ff68545031aaed24d1a968a64d2cf1358f8c888",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 1"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

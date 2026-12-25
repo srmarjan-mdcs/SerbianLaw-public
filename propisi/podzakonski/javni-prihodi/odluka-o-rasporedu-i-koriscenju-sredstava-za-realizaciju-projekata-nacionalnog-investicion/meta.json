@@ -1,0 +1,80 @@
+{
+  "id": "odluka-o-rasporedu-i-koriscenju-sredstava-za-realizaciju-projekata-nacionalnog-investicion",
+  "naziv": "Odluka o rasporedu i korišćenju sredstava za realizaciju projekata Nacionalnog investicionog plana utvrđenih Zakonom o budžetu Republike Srbije za 2021. godinu",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-budzetu-republike-srbije-za-2021-godinu",
+      "clanovi": [
+        "25"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/802bc792-5a52-4b5b-be25-50af085b943e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/802bc792-5a52-4b5b-be25-50af085b943e?lawActId=431703",
+    "pis_guid": "802bc792-5a52-4b5b-be25-50af085b943e",
+    "pis_id": 431703,
+    "verzija_guid": "B575C641-BFB4-4066-BDA6-E33AD8A9F740",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/11/1",
+    "glasnici_u_pis": [
+      "11/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5c377f17033bb8435a4d47252abaa98e154e4b6a3802f2d81fb5decc0560707d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[11/2021].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

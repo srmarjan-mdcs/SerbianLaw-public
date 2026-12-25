@@ -1,0 +1,64 @@
+{
+  "id": "odluka-da-se-ne-sprovodi-postupak-strateske-procene-uticaja-na-zivotnu-sredinu-za-program-2026",
+  "naziv": "Odluka da se ne sprovodi postupak strateške procene uticaja na životnu sredinu za Program zaštite prirode Republike Srbije za period od 2026. do 2031. godine",
+  "vrsta": "odluka",
+  "donosilac": "Ministarstvo zaštite životne sredine",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "52/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "52/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3339379a-2877-495e-8817-fd433975289b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3339379a-2877-495e-8817-fd433975289b?lawActId=440203",
+    "pis_guid": "3339379a-2877-495e-8817-fd433975289b",
+    "pis_id": 440203,
+    "verzija_guid": "284bd098-891d-4cb3-9fc9-b51c471b91e0",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2026/52/1",
+    "glasnici_u_pis": [
+      "52/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ed0c626878015543ae1dac5474644c79b5348a6cf1e3aa78f18cec6bb3c41006",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

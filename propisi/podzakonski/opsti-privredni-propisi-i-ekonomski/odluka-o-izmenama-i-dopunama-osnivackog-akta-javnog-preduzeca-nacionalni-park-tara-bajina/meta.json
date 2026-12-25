@@ -1,0 +1,83 @@
+{
+  "id": "odluka-o-izmenama-i-dopunama-osnivackog-akta-javnog-preduzeca-nacionalni-park-tara-bajina",
+  "naziv": "Odluka o izmenama i dopunama osnivačkog akta Javnog preduzeća „Nacionalni park Taraˮ Bajina Bašta",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-upravljanju-privrednim-drustvima-koja-su-u-vlasnistvu-republike-srbije",
+      "clanovi": [
+        "19",
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "11",
+        "12",
+        "141"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-01-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3bc1c1a8-85b2-4bc3-aa6f-84577af09709",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3bc1c1a8-85b2-4bc3-aa6f-84577af09709?lawActId=439630",
+    "pis_guid": "3bc1c1a8-85b2-4bc3-aa6f-84577af09709",
+    "pis_id": 439630,
+    "verzija_guid": "8abdff1a-b17d-4917-a8bc-af42651a592c",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/4/10",
+    "glasnici_u_pis": [
+      "4/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d1df0c879bc7377b1d11c05bbb83c6d57c7c7b6bb434f0ac0de2038cd727da4b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-utvrdjivanju-crkve-svetog-proroka-ilije-u-jadranskoj-lesnici-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju crkve Svetog Proroka Ilije u Jadranskoj Lešnici za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2022. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "139/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-12-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "139/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/78816975-e71c-45e7-832e-8d988207de56",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/78816975-e71c-45e7-832e-8d988207de56?lawActId=434807",
+    "pis_guid": "78816975-e71c-45e7-832e-8d988207de56",
+    "pis_id": 434807,
+    "verzija_guid": "6C008348-52BB-4CC2-A9FE-9B2CE0867596",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/139/3",
+    "glasnici_u_pis": [
+      "139/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6eb5faa2a4d1a7e698f9655dcd4d54882591c1453edfc5ec1e2c0aea1d5d2e8c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

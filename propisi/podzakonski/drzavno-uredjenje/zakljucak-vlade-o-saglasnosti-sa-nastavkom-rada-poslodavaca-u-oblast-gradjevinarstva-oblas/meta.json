@@ -1,0 +1,76 @@
+{
+  "id": "zakljucak-vlade-o-saglasnosti-sa-nastavkom-rada-poslodavaca-u-oblast-gradjevinarstva-oblas",
+  "naziv": "Zaključak (Vlade o saglasnosti sa nastavkom rada poslodavaca u oblast građevinarstva, oblasti pružanja određenih usluga i trgovina na malo, kao i zelenih pijaca, uz primenu preventivnih mera)",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Odluka o proglašenju vanrednog stanja",
+      "pis_id": 430092,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "58/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-04-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "58/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3f254385-fb86-4135-913b-1a2883c9192f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3f254385-fb86-4135-913b-1a2883c9192f?lawActId=430294",
+    "pis_guid": "3f254385-fb86-4135-913b-1a2883c9192f",
+    "pis_id": 430294,
+    "verzija_guid": "93E6CFBA-8C5E-4AA6-A706-F258688065DE",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2020/58/1",
+    "glasnici_u_pis": [
+      "58/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a00b2334e5eacab198e65015870655cf89503eae53aad14cba1cb9fe0a49f0b6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

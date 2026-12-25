@@ -1,0 +1,82 @@
+{
+  "id": "odluka-o-uskladjivanju-poslovanja-javnog-preduzeca-za-sklonista-beograd-novi-beograd-sa-za",
+  "naziv": "Odluka o usklađivanju poslovanja Javnog preduzeća za skloništa Beograd – Novi Beograd sa Zakonom o javnim preduzećima",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-preduzecima",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "1. Privredna društva, preduzeća i preduzetnici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "95/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-11-30"
+    },
+    {
+      "broj": "38/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-05-18"
+    },
+    {
+      "broj": "81/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-06-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "81/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2465ca9f-66c0-477f-963a-dd8eab2e27d5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2465ca9f-66c0-477f-963a-dd8eab2e27d5?lawActId=430490",
+    "pis_guid": "2465ca9f-66c0-477f-963a-dd8eab2e27d5",
+    "pis_id": 430490,
+    "verzija_guid": "A0783146-7A7A-437F-BCB1-58390A7ECA5A",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2016/95/1",
+    "glasnici_u_pis": [
+      "95/2016",
+      "38/2018",
+      "81/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9007da9d47345917a5bd30cacc745b19c957ac22a60cc606ec7b3e4143493a5b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

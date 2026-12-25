@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-otvaranju-kancelarije-u-bejrutu-ambasade-republike-srbije-u-damasku",
+  "naziv": "Odluka o otvaranju Kancelarije u Bejrutu Ambasade Republike Srbije u Damasku",
+  "vrsta": "odluka",
+  "donosilac": "Ha osnovu člana 23. stav 2. Zakona o spoljnim poslovima („Službeni glasnik PC”, br. 116/07, 126/07 – ispravka 41/09) i člana 43. stav 1. Zakona o Vladi („Službeni glasnik PC”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US i 72/12), Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "77/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-09-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "77/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2f78da54-bba3-43d5-814f-ddb35ef5ef85",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2f78da54-bba3-43d5-814f-ddb35ef5ef85?lawActId=418972",
+    "pis_guid": "2f78da54-bba3-43d5-814f-ddb35ef5ef85",
+    "pis_id": 418972,
+    "verzija_guid": "869B9134-B564-4769-BD76-1F0C54FF443C",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2013/77/1",
+    "glasnici_u_pis": [
+      "77/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b80358c9d858a731053f404bc6884d0f2ae3fed8e8ddf64e7988138939269887",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 786 znakova"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

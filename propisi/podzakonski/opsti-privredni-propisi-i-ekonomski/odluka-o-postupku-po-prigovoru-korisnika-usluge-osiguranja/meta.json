@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-postupku-po-prigovoru-korisnika-usluge-osiguranja",
+  "naziv": "Odluka o postupku po prigovoru korisnika usluge osiguranja",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osiguranju",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "87/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-09-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "87/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c1d5da52-b605-4a76-949c-76ac8cd5a855",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c1d5da52-b605-4a76-949c-76ac8cd5a855?lawActId=432728",
+    "pis_guid": "c1d5da52-b605-4a76-949c-76ac8cd5a855",
+    "pis_id": 432728,
+    "verzija_guid": "32F4416A-60FB-4A04-953F-B437EFD6DE24",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2021/87/3",
+    "glasnici_u_pis": [
+      "87/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "78bc9bb58ef442bed3ac5877c27b0bebb9adbdd0025197c21e9111d5824938dc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "odluka-o-osnivanju-akademije-tehnicko-umetnickih-strukovnih-studija-beograd",
+  "naziv": "Odluka o osnivanju Akademije tehničko-umetničkih strukovnih studija Beograd",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-visokom-obrazovanju",
+      "clanovi": [
+        "51",
+        "54"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-08-30"
+    },
+    {
+      "broj": "82/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-11-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "82/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6c8cc8c2-cd22-4d13-b65f-749deea65625",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6c8cc8c2-cd22-4d13-b65f-749deea65625?lawActId=429335",
+    "pis_guid": "6c8cc8c2-cd22-4d13-b65f-749deea65625",
+    "pis_id": 429335,
+    "verzija_guid": "FEFAC5EA-3BC4-46C5-BD9C-F282A85E584A",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/62/4",
+    "glasnici_u_pis": [
+      "62/2019",
+      "82/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f6cdcb4a5e4544773b7a952e6adad84e103dd026a471023029aaf7e74dcf8b0e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "akcioni-plan-za-2026-i-2027-godinu-za-sprovodjenje-strategije-prevencije-i-zastite-od-disk",
+  "naziv": "Akcioni plan za 2026. i 2027. godinu za sprovođenje Strategije prevencije i zaštite od diskriminacije za period od 2022. do 2030. godine",
+  "vrsta": "akcioni",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-02-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a6e5f3a4-eb13-4b91-a300-7e1eaf06a520",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a6e5f3a4-eb13-4b91-a300-7e1eaf06a520?lawActId=439744",
+    "pis_guid": "a6e5f3a4-eb13-4b91-a300-7e1eaf06a520",
+    "pis_id": 439744,
+    "verzija_guid": "c4147d34-beae-426f-967f-f27a90f915ed",
+    "eli": "/eli/rep/sgrs/vlada/drugiakt/2026/14/1",
+    "glasnici_u_pis": [
+      "14/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "773f3e7e941a95ebd0a6bc727539a6e53c70b71380d31d4300ecbd858f2aa788",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva tačaka: 5"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

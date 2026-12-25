@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-utvrdjivanju-crkve-svetog-arhandjela-mihaila-u-stimlju-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju crkve Svetog Arhanđela Mihaila u Štimlju za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 1997. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6a5f650d-3bed-45f1-8900-076b7b1373ba",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6a5f650d-3bed-45f1-8900-076b7b1373ba?lawActId=421073",
+    "pis_guid": "6a5f650d-3bed-45f1-8900-076b7b1373ba",
+    "pis_id": 421073,
+    "verzija_guid": "B91D1394-C0C1-4284-BB72-D8CB4F4129E8",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1997/51/5",
+    "glasnici_u_pis": [
+      "51/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6342737a9f2df668a1efd01c272fcfd6700ef20c69a657f77597cb741ff6b7bb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[51/1997].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-promeni-granice-katastarskih-opstina-valjevo-i-popucke",
+  "naziv": "Odluka o promeni granice katastarskih opština Valjevo i Popučke",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "90/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-09-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "90/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7f9728f5-b2b9-4605-b6bc-ad5255365824",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7f9728f5-b2b9-4605-b6bc-ad5255365824?lawActId=432753",
+    "pis_guid": "7f9728f5-b2b9-4605-b6bc-ad5255365824",
+    "pis_id": 432753,
+    "verzija_guid": "04319C5C-627A-4249-BC5D-E3EE130F3648",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/90/5",
+    "glasnici_u_pis": [
+      "90/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "90d7f73fa71c6b644b18db29292fedfff572ec936a3ae30370fb667d2c5d438e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

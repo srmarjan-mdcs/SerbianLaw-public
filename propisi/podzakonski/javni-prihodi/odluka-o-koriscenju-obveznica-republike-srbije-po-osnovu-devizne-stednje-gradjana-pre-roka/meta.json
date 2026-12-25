@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-koriscenju-obveznica-republike-srbije-po-osnovu-devizne-stednje-gradjana-pre-roka",
+  "naziv": "Odluka o korišćenju obveznica Republike Srbije po osnovu devizne štednje građana pre roka dospeća radi plaćanja određenih troškova",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-regulisanju-javnog-duga-savezne-republike-jugoslavije-po-osnovu-devizne-stednje-gr",
+      "clanovi": [
+        "14"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "4. Javni zajmovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-08-23"
+    },
+    {
+      "broj": "56/2002",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2002-09-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "56/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3e6a68ad-3a55-4960-ac7a-7c8404ba90fc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3e6a68ad-3a55-4960-ac7a-7c8404ba90fc?lawActId=419977",
+    "pis_guid": "3e6a68ad-3a55-4960-ac7a-7c8404ba90fc",
+    "pis_id": 419977,
+    "verzija_guid": "4EA702B4-1F76-4557-82ED-66F81809C281",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2002/50/2",
+    "glasnici_u_pis": [
+      "50/2002",
+      "56/2002"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a3e078a383baf1ac572e4a5c39be7bfb69359ce3d1aa6945854bb94ee76e71da",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

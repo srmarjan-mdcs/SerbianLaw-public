@@ -1,0 +1,77 @@
+{
+  "id": "resenje-o-odredjivanju-snabdevaca-koji-ce-obavljati-rezervno-snabdevanje-elektricnom-energ",
+  "naziv": "Rešenje o određivanju snabdevača koji će obavljati rezervno snabdevanje električnom energijom",
+  "vrsta": "resenje",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "193"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "105/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-10-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "105/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c0d9d56f-f5b4-4b46-8279-659c5c0003f5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c0d9d56f-f5b4-4b46-8279-659c5c0003f5?lawActId=440786",
+    "pis_guid": "c0d9d56f-f5b4-4b46-8279-659c5c0003f5",
+    "pis_id": 440786,
+    "verzija_guid": "dd5f2126-349c-49ca-b2d0-13a6de71a95f",
+    "eli": "/eli/rep/sgrs/vlada/resenje/2026/105/31",
+    "glasnici_u_pis": [
+      "105/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a6f56bb869e63f3d1f35fc0314ae13979a7bcaffed9bfa03fbdbc1efde61319c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

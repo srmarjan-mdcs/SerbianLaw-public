@@ -1,0 +1,67 @@
+{
+  "id": "protokol-izmedju-vlade-republike-srbije-i-vlade-kraljevine-svedske-o-sprovodjenju-sporazum",
+  "naziv": "Protokol između Vlade Republike Srbije i Vlade Kraljevine Švedske o sprovođenju Sporazuma između Republike Srbije i Evropske zajednice o readmisiji lica koja nezakonito borave",
+  "vrsta": "protokol",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 19. Sporazuma između Republike Srbije i Evropske zajednice o readmisiji lica koja nezakonito borave, potpisanog u Briselu 18. septembra 2007. godine",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "8. Migraciona politika, izbeglice i raseljena lica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/39b0c27d-39d7-4c75-a0b5-2b88615e74dc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/39b0c27d-39d7-4c75-a0b5-2b88615e74dc?lawActId=409174",
+    "pis_guid": "39b0c27d-39d7-4c75-a0b5-2b88615e74dc",
+    "pis_id": 409174,
+    "verzija_guid": "1E200E24-5F92-4D10-A30E-EB6C53FAC2AD",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2015/4/1",
+    "glasnici_u_pis": [
+      "4/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bdaf33a6446634fa01e1e226e47971561d089bdf1004c084d9f7833791788193",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

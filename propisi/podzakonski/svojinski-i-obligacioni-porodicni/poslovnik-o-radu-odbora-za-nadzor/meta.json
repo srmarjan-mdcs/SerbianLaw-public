@@ -1,0 +1,65 @@
+{
+  "id": "poslovnik-o-radu-odbora-za-nadzor",
+  "naziv": "Poslovnik o radu Odbora za nadzor",
+  "vrsta": "poslovnik",
+  "donosilac": "Odbor za nadzor (u daljem tekstu: Odbor) većinom glasova",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-otklanjanju-posledica-oduzimanja-imovine-zrtvama-holokausta-koje-nemaju-zivih-zako",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "3. Eksproprijacija i drugi oblici ograničavanja svojine i vraćanje imovine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-06-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "50/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/36b040f2-5630-43b5-82a9-79e18f7a7427",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/36b040f2-5630-43b5-82a9-79e18f7a7427?lawActId=426244",
+    "pis_guid": "36b040f2-5630-43b5-82a9-79e18f7a7427",
+    "pis_id": 426244,
+    "verzija_guid": "E251C7A9-D483-4D35-B20C-0BDB905DB224",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/poslovnik/2018/50/1",
+    "glasnici_u_pis": [
+      "50/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "243dc11f300ffec4104b0a3fd6f79850e5faf959930d6ab9a256c8df7bc1d1c4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

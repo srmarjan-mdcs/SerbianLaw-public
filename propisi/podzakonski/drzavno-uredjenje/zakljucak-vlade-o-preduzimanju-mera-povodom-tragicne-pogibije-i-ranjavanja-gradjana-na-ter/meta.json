@@ -1,0 +1,84 @@
+{
+  "id": "zakljucak-vlade-o-preduzimanju-mera-povodom-tragicne-pogibije-i-ranjavanja-gradjana-na-ter",
+  "naziv": "Zaključak (Vlade o preduzimanju mera povodom tragične pogibije i ranjavanja građana na teritoriji gradske opštine Mladenovac i grada Smedereva)",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [
+        "61"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-05-05"
+    },
+    {
+      "broj": "93/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "93/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dfad2674-08a8-4353-a0e4-6619e92542ee",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dfad2674-08a8-4353-a0e4-6619e92542ee?lawActId=436291",
+    "pis_guid": "dfad2674-08a8-4353-a0e4-6619e92542ee",
+    "pis_id": 436291,
+    "verzija_guid": "EF7377DC-A27B-430F-8D84-5F5633724969",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2023/37/1",
+    "glasnici_u_pis": [
+      "37/2023",
+      "93/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "53d2b9aacf1c4860419ea7164a99c5876208a4f2b257eec503fac93ec5a6ba1e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

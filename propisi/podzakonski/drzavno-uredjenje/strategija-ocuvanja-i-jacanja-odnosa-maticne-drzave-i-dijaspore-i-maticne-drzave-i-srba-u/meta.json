@@ -1,0 +1,81 @@
+{
+  "id": "strategija-ocuvanja-i-jacanja-odnosa-maticne-drzave-i-dijaspore-i-maticne-drzave-i-srba-u",
+  "naziv": "Strategija očuvanja i jačanja odnosa matične države i dijaspore i matične države i Srba u regionu",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-dijaspori-i-srbima-u-regionu",
+      "clanovi": [
+        "12"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "21. Dijaspora i Srbi u regionu"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-01-28"
+    },
+    {
+      "broj": "14/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-03-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/919a587b-db20-40f7-b1f5-b7d3665be566",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/919a587b-db20-40f7-b1f5-b7d3665be566?lawActId=241552",
+    "pis_guid": "919a587b-db20-40f7-b1f5-b7d3665be566",
+    "pis_id": 241552,
+    "verzija_guid": "709AAEEA-E59E-4427-929D-5A3C1CE8E17B",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2011/4/1",
+    "glasnici_u_pis": [
+      "4/2011",
+      "14/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1140cba68f86062a0734f9b3705f410e1d293d34e4e359886685124eeeb548cf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "memorandum-o-razumevanju-o-unapredjenoj-saradnji-izmedju-ministarstva-spoljnih-poslova-rep",
+  "naziv": "Memorandum o razumevanju o unapređenoj saradnji između Ministarstva spoljnih poslova Republike Srbije i Ministarstva spoljnih poslova i trgovine Mađarske",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "2. Spoljna politika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-07-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6bc17ea5-829e-4f93-aaeb-e8ad377dcfa5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6bc17ea5-829e-4f93-aaeb-e8ad377dcfa5?lawActId=408473",
+    "pis_guid": "6bc17ea5-829e-4f93-aaeb-e8ad377dcfa5",
+    "pis_id": 408473,
+    "verzija_guid": "8B823E83-2C91-4310-B547-6655FF9D1F8D",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2015/15/1",
+    "glasnici_u_pis": [
+      "15/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e77c842d30870097ccbee974407a7fc8f9ea13fdd8e3dc432db31b6e54dc8f50",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

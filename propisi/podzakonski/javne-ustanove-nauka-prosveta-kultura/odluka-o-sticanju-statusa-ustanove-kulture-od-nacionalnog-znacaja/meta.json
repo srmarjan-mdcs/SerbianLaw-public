@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-sticanju-statusa-ustanove-kulture-od-nacionalnog-znacaja",
+  "naziv": "Odluka o sticanju statusa ustanove kulture od nacionalnog značaja",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturi",
+      "clanovi": [
+        "52"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "10. Kultura"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-05-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "41/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/182e7988-45b7-44ef-ba68-29a8a523a7d9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/182e7988-45b7-44ef-ba68-29a8a523a7d9?lawActId=419774",
+    "pis_guid": "182e7988-45b7-44ef-ba68-29a8a523a7d9",
+    "pis_id": 419774,
+    "verzija_guid": "A0661D1B-37B4-45BF-9752-8FDA4082568D",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2013/41/1",
+    "glasnici_u_pis": [
+      "41/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4425f145be0a6a17d1236f33d8b40590d4ea0b88f228bd01c1232ba8415ec537",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-uslovima-kriterijumima-i-nacinu-sticanja-odnosno-oduzimanja-statusa-ustanove-kult"
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "statut-stomatoloske-komore-srbije",
+  "naziv": "Statut Stomatološke komore Srbije",
+  "vrsta": "statut",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-komorama-zdravstvenih-radnika",
+      "clanovi": [
+        "19"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Statut Stomatološke komore Srbije",
+      "pis_id": 431105,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "8. Komore zdravstvenih radnika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-05-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "41/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d7e7b624-ccba-499c-b7d0-a1fb2d9c7ebe",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d7e7b624-ccba-499c-b7d0-a1fb2d9c7ebe?lawActId=437189",
+    "pis_guid": "d7e7b624-ccba-499c-b7d0-a1fb2d9c7ebe",
+    "pis_id": 437189,
+    "verzija_guid": "96668b6a-ab78-4634-8971-65e3d752b36a",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/statut/2024/41/1",
+    "glasnici_u_pis": [
+      "41/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "73c94ffb215be79787e724b7dbcc548ea7111b2f22b8573ca768399cd64a922d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

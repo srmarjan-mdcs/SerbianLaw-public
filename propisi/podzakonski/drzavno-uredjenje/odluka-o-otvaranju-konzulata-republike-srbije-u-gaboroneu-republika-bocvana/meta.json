@@ -1,0 +1,77 @@
+{
+  "id": "odluka-o-otvaranju-konzulata-republike-srbije-u-gaboroneu-republika-bocvana",
+  "naziv": "Odluka o otvaranju Konzulata Republike Srbije u Gaboroneu, Republika Bocvana",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-03-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "33/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4ebc1a55-460a-460a-ac49-f2caf79a73e2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4ebc1a55-460a-460a-ac49-f2caf79a73e2?lawActId=433756",
+    "pis_guid": "4ebc1a55-460a-460a-ac49-f2caf79a73e2",
+    "pis_id": 433756,
+    "verzija_guid": "EBFCB496-A7AB-4AF4-B547-A1B3A779BC60",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/33/9",
+    "glasnici_u_pis": [
+      "33/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "381637aa365073fdbe953fd665f0a6e4700f3823f2c1855404ef62e08daf944c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 904 znakova"
+    }
+  ]
+}

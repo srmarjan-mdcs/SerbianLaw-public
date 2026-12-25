@@ -1,0 +1,172 @@
+{
+  "id": "sudski-poslovnik",
+  "naziv": "Sudski poslovnik",
+  "vrsta": "sudski",
+  "donosilac": "Ministar pravde uz prethodno pribavljeno mišljenje predsednika Vrhovnog kasacionog suda",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-uredjenju-sudova",
+      "clanovi": [
+        "74"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o uređenju sudova",
+      "pis_id": 427061,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "1. Sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "110/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-12-28"
+    },
+    {
+      "broj": "70/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-09-23"
+    },
+    {
+      "broj": "19/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-03-13"
+    },
+    {
+      "broj": "89/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-10-10"
+    },
+    {
+      "broj": "96/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-11-26"
+    },
+    {
+      "broj": "104/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-12-17"
+    },
+    {
+      "broj": "113/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-12-30"
+    },
+    {
+      "broj": "39/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-04-15"
+    },
+    {
+      "broj": "56/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-06-15"
+    },
+    {
+      "broj": "77/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-09-14"
+    },
+    {
+      "broj": "16/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-03-05"
+    },
+    {
+      "broj": "78/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-10-19"
+    },
+    {
+      "broj": "43/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-06-19"
+    },
+    {
+      "broj": "93/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-12-26"
+    },
+    {
+      "broj": "18/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-02-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e0ae6ef0-70c6-404b-9c33-e78477bbe224",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e0ae6ef0-70c6-404b-9c33-e78477bbe224?lawActId=433598",
+    "pis_guid": "e0ae6ef0-70c6-404b-9c33-e78477bbe224",
+    "pis_id": 433598,
+    "verzija_guid": "07087618-3ACB-47F7-8921-B30633654E1C",
+    "eli": null,
+    "glasnici_u_pis": [
+      "110/2009",
+      "70/2011",
+      "19/2012",
+      "89/2013",
+      "96/2015",
+      "104/2015",
+      "113/2015",
+      "39/2016",
+      "56/2016",
+      "77/2016",
+      "16/2018",
+      "78/2018",
+      "43/2019",
+      "93/2019",
+      "18/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "203043004912f8a88e6856d3683a294033af05446343668153a12615921087fb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

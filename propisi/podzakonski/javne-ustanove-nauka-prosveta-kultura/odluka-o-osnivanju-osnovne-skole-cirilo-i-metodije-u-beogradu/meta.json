@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-osnivanju-osnovne-skole-cirilo-i-metodije-u-beogradu",
+  "naziv": "Odluka o osnivanju Osnovne škole „Ćirilo i Metodije” u Beogradu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 9. stav 1. Zakona o osnovnoj školi („Službeni glasnik RS”, br. 50/92, 53/93, 67/93, 48/94, 66/94 i 22/2002)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "7. Osnovno i predškolsko obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-06-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d0f8a152-29fe-47c7-84b8-9f3dd746bb8a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d0f8a152-29fe-47c7-84b8-9f3dd746bb8a?lawActId=422364",
+    "pis_guid": "d0f8a152-29fe-47c7-84b8-9f3dd746bb8a",
+    "pis_id": 422364,
+    "verzija_guid": "362C87B1-A0A7-4A1F-A08D-00E763DE1B50",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2002/37/9",
+    "glasnici_u_pis": [
+      "37/2002"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f13cacb9129183b2cb49008ec3fea6ea608490effabcb83938cd14802763b6fb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

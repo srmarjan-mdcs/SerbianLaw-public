@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-za-strateski-projekat-izgradnja-s",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene za strateški projekat „Izgradnja samo-balansiranih solarnih elektrana velikog kapaciteta sa baterijskim sistemom za skladištenje električne energije u Republici Srbiji”",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "77/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-09-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "77/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/07b13e79-d3f7-42b8-a15f-169307e4b1fc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/07b13e79-d3f7-42b8-a15f-169307e4b1fc?lawActId=437578",
+    "pis_guid": "07b13e79-d3f7-42b8-a15f-169307e4b1fc",
+    "pis_id": 437578,
+    "verzija_guid": "97def5c7-87f8-4f5d-915b-8d8ce8996bc7",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2024/77/5",
+    "glasnici_u_pis": [
+      "77/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4f684469f337487e948eb89f73100c938d971ef0680ff84e060440e9bed0ef29",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

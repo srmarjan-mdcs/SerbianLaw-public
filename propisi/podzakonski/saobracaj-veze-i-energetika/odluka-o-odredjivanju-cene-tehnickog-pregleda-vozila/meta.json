@@ -1,0 +1,64 @@
+{
+  "id": "odluka-o-odredjivanju-cene-tehnickog-pregleda-vozila",
+  "naziv": "Odluka o određivanju cene tehničkog pregleda vozila",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-bezbednosti-saobracaja-na-putevima",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-02-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3f4ebfc7-cb8e-4549-8b4a-e09c3e7816f1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3f4ebfc7-cb8e-4549-8b4a-e09c3e7816f1?lawActId=433515",
+    "pis_guid": "3f4ebfc7-cb8e-4549-8b4a-e09c3e7816f1",
+    "pis_id": 433515,
+    "verzija_guid": "59D859D0-E11C-432E-B0E1-DD9A2CB5CCC6",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/13/1",
+    "glasnici_u_pis": [
+      "13/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ef5c9f4ddf855677dc258879e4717dcab3f4cf728635795b6ae4aa3624bd8771",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

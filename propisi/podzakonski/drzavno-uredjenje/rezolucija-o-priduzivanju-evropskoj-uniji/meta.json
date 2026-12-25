@@ -1,0 +1,59 @@
+{
+  "id": "rezolucija-o-priduzivanju-evropskoj-uniji",
+  "naziv": "Rezolucija o priduživanju Evropskoj uniji ",
+  "vrsta": "rezolucija",
+  "donosilac": "Narodna skupština Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "6. Narodna skupština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "112/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-10-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "112/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/255e0444-d81d-4cba-8756-e042242a1b04",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/255e0444-d81d-4cba-8756-e042242a1b04?lawActId=422152",
+    "pis_guid": "255e0444-d81d-4cba-8756-e042242a1b04",
+    "pis_id": 422152,
+    "verzija_guid": "B336B36F-2ECA-44B6-8DBD-C96336CD17AD",
+    "eli": "/eli/rep/sgrs/skupstina/rezolucija/2004/112/1",
+    "glasnici_u_pis": [
+      "112/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e5b63566d6c72d77758283efea6c3e28aabbb9c30f62454c83062bc4191693cf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

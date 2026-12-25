@@ -1,0 +1,66 @@
+{
+  "id": "naredba-o-odredjivanju-uslovno-zabranjenih-zona-ly-r10-uvac-ly-r11-tresnjica-i-ly-r12-mile",
+  "naziv": "Naredba o određivanju uslovno zabranjenih zona LY R10 Uvac, LY R11 Trešnjica i LY R12 Mileševka",
+  "vrsta": "naredba",
+  "donosilac": "Direktor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "13"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "128/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-10-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "128/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1af1ab9a-61fe-40a7-9a7a-894fec4f76e1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1af1ab9a-61fe-40a7-9a7a-894fec4f76e1?lawActId=431083",
+    "pis_guid": "1af1ab9a-61fe-40a7-9a7a-894fec4f76e1",
+    "pis_id": 431083,
+    "verzija_guid": "982F468D-28DB-4412-89A1-9734F962601F",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/naredba/2020/128/1",
+    "glasnici_u_pis": [
+      "128/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f6c9385fb99e5ef21e1e1f341e9e2f246bbf0492c221e5eab3ce425e1783d650",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

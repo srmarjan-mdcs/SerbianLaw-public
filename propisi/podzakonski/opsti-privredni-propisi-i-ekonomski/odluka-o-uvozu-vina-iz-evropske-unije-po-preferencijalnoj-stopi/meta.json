@@ -1,0 +1,64 @@
+{
+  "id": "odluka-o-uvozu-vina-iz-evropske-unije-po-preferencijalnoj-stopi",
+  "naziv": "Odluka o uvozu vina iz Evropske unije po preferencijalnoj stopi",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnotrgovinskom-poslovanju",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "7. Spoljnotrgovinsko poslovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "141/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-12-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "141/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dc58a8f2-ccdf-44ea-8067-d10f739acf48",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dc58a8f2-ccdf-44ea-8067-d10f739acf48?lawActId=434845",
+    "pis_guid": "dc58a8f2-ccdf-44ea-8067-d10f739acf48",
+    "pis_id": 434845,
+    "verzija_guid": "0FD1C371-7DC6-433D-8A86-B9768DBE5482",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/141/4",
+    "glasnici_u_pis": [
+      "141/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "08220214998bbf635e2e9c592e5a3d85cbae302d14a4db422eaf6b2e96605965",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

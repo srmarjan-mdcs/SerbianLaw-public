@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-izvozu-odnosno-uvozu-robe-i-usluga-bez-naplate-odnosno-placanja",
+  "naziv": "Odluka o izvozu, odnosno uvozu robe i usluga bez naplate, odnosno plaćanja",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnotrgovinskom-poslovanju",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "7. Spoljnotrgovinsko poslovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-02-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/742ef4bc-cd9a-488a-8d7d-879a46e30097",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/742ef4bc-cd9a-488a-8d7d-879a46e30097?lawActId=424096",
+    "pis_guid": "742ef4bc-cd9a-488a-8d7d-879a46e30097",
+    "pis_id": 424096,
+    "verzija_guid": "BDBF4F3C-DE4A-4877-B9FC-D5FF31BA1198",
+    "eli": null,
+    "glasnici_u_pis": [
+      "7/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0d9967c32fb7b25b5eb07d94777972396b24d5fbb407489468a7f7f335cc8f24",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "akcioni-plan-za-period-2022-2024-godine-za-sprovodjenje-strategije-za-socijalno-ukljucivan",
+  "naziv": "Akcioni plan za period 2022–2024. godine za sprovođenje Strategije za socijalno uključivanje Roma i Romkinja u Republici Srbiji za period 2022–2030. godine",
+  "vrsta": "akcioni",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "105/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-09-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "105/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8fdb6f94-b5cf-4936-bc48-fd8a4c181e9b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8fdb6f94-b5cf-4936-bc48-fd8a4c181e9b?lawActId=434417",
+    "pis_guid": "8fdb6f94-b5cf-4936-bc48-fd8a4c181e9b",
+    "pis_id": 434417,
+    "verzija_guid": "5951B1BA-4C07-4766-B6B0-4B177A94B1A4",
+    "eli": "/eli/rep/sgrs/vlada/drugiakt/2022/105/1",
+    "glasnici_u_pis": [
+      "105/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d3363fa21e29f758763c840c5fe36c19d238f36e661f6169e75199e81a136457",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva tačaka: 6"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

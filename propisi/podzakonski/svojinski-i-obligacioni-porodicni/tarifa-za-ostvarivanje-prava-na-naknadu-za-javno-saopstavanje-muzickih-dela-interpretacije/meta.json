@@ -1,0 +1,83 @@
+{
+  "id": "tarifa-za-ostvarivanje-prava-na-naknadu-za-javno-saopstavanje-muzickih-dela-interpretacije",
+  "naziv": "Tarifa za ostvarivanje prava na naknadu za javno saopštavanje muzičkih dela, interpretacije i fonograma",
+  "vrsta": "tarifa",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-autorskom-i-srodnim-pravima",
+      "clanovi": [
+        "6",
+        "12",
+        "176"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "6. Autorsko i srodna prava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "117/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-12-30"
+    },
+    {
+      "broj": "114/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-20"
+    },
+    {
+      "broj": "63/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-08-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d7f5d0e3-9a86-489a-a5ff-33e214c24b39",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d7f5d0e3-9a86-489a-a5ff-33e214c24b39?lawActId=426531",
+    "pis_guid": "d7f5d0e3-9a86-489a-a5ff-33e214c24b39",
+    "pis_id": 426531,
+    "verzija_guid": "17C866C3-DB6B-4BFA-9AA1-5A6BA875FDEB",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/tarifa/2013/117/1",
+    "glasnici_u_pis": [
+      "117/2013",
+      "114/2017",
+      "63/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e6ecf462c9cc42f7f55f47efe6f3c9d409b34ef3cfa025d5f0442b938e1a3e36",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

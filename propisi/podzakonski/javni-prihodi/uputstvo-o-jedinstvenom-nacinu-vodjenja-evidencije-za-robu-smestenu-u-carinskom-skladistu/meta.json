@@ -1,0 +1,59 @@
+{
+  "id": "uputstvo-o-jedinstvenom-nacinu-vodjenja-evidencije-za-robu-smestenu-u-carinskom-skladistu",
+  "naziv": "Uputstvo o jedinstvenom načinu vođenja evidencije za robu smeštenu u carinskom skladištu",
+  "vrsta": "uputstvo",
+  "donosilac": "Direktor Uprave carina",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 216. stav 3. Uredbe o carinski dozvoljenom postupanju sa carinskom robom, puštanju carinske robe i naplati carinskog duga („Službeni glasnik RS”, br. 127/03 i 20/04)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "68/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-06-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "68/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/46799d5c-4284-4500-a20a-ecec76484706",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/46799d5c-4284-4500-a20a-ecec76484706?lawActId=427206",
+    "pis_guid": "46799d5c-4284-4500-a20a-ecec76484706",
+    "pis_id": 427206,
+    "verzija_guid": "4D3BAE7D-A637-4C9F-936F-3E6231D44035",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/uputstvo/2004/68/1",
+    "glasnici_u_pis": [
+      "68/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "efc3a49a1dd1cbbb0da8786452fe20f51cceeb254abe2b84bcaa32993ef427b6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

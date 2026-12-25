@@ -1,0 +1,67 @@
+{
+  "id": "uputstvo-o-postupku-u-slucaju-bekstva-clana-posade-jugoslovenskog-drzavljanina-sa-broda-ju",
+  "naziv": "Uputstvo o postupku u slučaju bekstva člana posade – jugoslovenskog državljanina sa broda Jugoslovenske trgovačke mornarice u inostranstvu i bekstva člana posade - stranca sa stranog broda u jugoslovenskoj luci",
+  "vrsta": "uputstvo",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 54 stav 3 Zakona o posadi brodova jugoslovenske trgovačke mornarice („Službeni list SFRJ“ br 8/65), savezni sekretar za saobraćaj i veze propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/1966",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1966-05-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/1966",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/04d1a254-0c74-4a61-bab2-e0b34a47e0c9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/04d1a254-0c74-4a61-bab2-e0b34a47e0c9?lawActId=416392",
+    "pis_guid": "04d1a254-0c74-4a61-bab2-e0b34a47e0c9",
+    "pis_id": 416392,
+    "verzija_guid": "99B4E766-02DD-41A0-B444-CB2654094BB0",
+    "eli": "/eli/rep/slsfrj/ministarstva/uputstvo/1966/19/1",
+    "glasnici_u_pis": [
+      "19/1966"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "88b6a8fc1f73fadf279ee5811aaf8864aaa01a177966f59b74d0dbb3b6f644a6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

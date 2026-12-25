@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-za-realizaciju-projekta-regionaln",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene za realizaciju projekta regionalnog prečišćavanja otpadnih voda na teritoriji jedinica lokalnih samouprava Požega, Užice i Arilje",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-08-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "88/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fe5af8a7-2957-4f7f-8e5f-3c45726fb409",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fe5af8a7-2957-4f7f-8e5f-3c45726fb409?lawActId=434301",
+    "pis_guid": "fe5af8a7-2957-4f7f-8e5f-3c45726fb409",
+    "pis_id": 434301,
+    "verzija_guid": "15B47002-D28C-4E45-98F2-20D3D45D8228",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/88/1",
+    "glasnici_u_pis": [
+      "88/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bf4c80380f413dc1513a3c89a06f19ac0929f5677c4d44f508c557961559e909",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

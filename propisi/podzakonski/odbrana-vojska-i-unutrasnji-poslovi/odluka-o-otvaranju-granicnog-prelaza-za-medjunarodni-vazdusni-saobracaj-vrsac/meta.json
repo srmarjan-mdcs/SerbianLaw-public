@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-otvaranju-granicnog-prelaza-za-medjunarodni-vazdusni-saobracaj-vrsac",
+  "naziv": "Odluka o otvaranju graničnog prelaza za međunarodni vazdušni saobraćaj „Vršac“",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "10",
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "7. Državna granica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "116/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "116/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c4b6ca5a-bb92-453a-a9f6-531ee3079371",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c4b6ca5a-bb92-453a-a9f6-531ee3079371?lawActId=425099",
+    "pis_guid": "c4b6ca5a-bb92-453a-a9f6-531ee3079371",
+    "pis_id": 425099,
+    "verzija_guid": "DE9BB430-CC7C-4BD2-B2DB-FE181654D583",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2006/116/3",
+    "glasnici_u_pis": [
+      "116/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bff77a602f1b3fa6e508aa57bad6fc121137eb630c6013fcfddd9f4d7450f845",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 829 znakova"
+    }
+  ]
+}

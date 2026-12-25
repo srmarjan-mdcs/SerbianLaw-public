@@ -1,0 +1,77 @@
+{
+  "id": "program-obuke-u-oblasti-sprecavanja-korupcije-i-jacanja-integriteta",
+  "naziv": "Program obuke u oblasti sprečavanja korupcije i jačanja integriteta",
+  "vrsta": "program",
+  "donosilac": "Direktor Agencije za sprečavanje korupcije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnim-sluzbenicima",
+      "clanovi": [
+        "97d"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-sprecavanju-korupcije",
+      "clanovi": [
+        "9",
+        "99"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "16. Sprečavanje korupcije, zaštita uzbunjivača i lobiranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "114/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-09-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "114/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/60fcc3c2-1498-4cec-94c6-167de2d08c08",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/60fcc3c2-1498-4cec-94c6-167de2d08c08?lawActId=430927",
+    "pis_guid": "60fcc3c2-1498-4cec-94c6-167de2d08c08",
+    "pis_id": 430927,
+    "verzija_guid": "08C3165B-9D39-4ECD-8C8F-45E643CB508B",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/program/2020/114/1",
+    "glasnici_u_pis": [
+      "114/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2c8c9f215fdb24be2993efb55765a53ef9f4e68f003e01e77e8c775b25dcb160",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

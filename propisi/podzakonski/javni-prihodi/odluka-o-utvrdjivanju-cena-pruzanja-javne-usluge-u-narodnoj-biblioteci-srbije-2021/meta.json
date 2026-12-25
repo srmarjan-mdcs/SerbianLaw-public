@@ -1,0 +1,64 @@
+{
+  "id": "odluka-o-utvrdjivanju-cena-pruzanja-javne-usluge-u-narodnoj-biblioteci-srbije-2021",
+  "naziv": "Odluka o utvrđivanju cena pružanja javne usluge u Narodnoj biblioteci Srbije",
+  "vrsta": "odluka",
+  "donosilac": "V.d. upravnika",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "pravilnik-o-metodologiji-i-nacinu-utvrdjivanja-troskova-pruzanja-javne-usluge",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-10-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "99/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c8feb93a-fc77-41d4-b210-1aa177fb9d35",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c8feb93a-fc77-41d4-b210-1aa177fb9d35?lawActId=432900",
+    "pis_guid": "c8feb93a-fc77-41d4-b210-1aa177fb9d35",
+    "pis_id": 432900,
+    "verzija_guid": "6F594CC6-EA17-49E0-9AE0-BE096C0EF87E",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2021/99/1",
+    "glasnici_u_pis": [
+      "99/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "953f5ac80083026de20251e485795b808bf2ebbd390dd52b3641ea25ddde3bd0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

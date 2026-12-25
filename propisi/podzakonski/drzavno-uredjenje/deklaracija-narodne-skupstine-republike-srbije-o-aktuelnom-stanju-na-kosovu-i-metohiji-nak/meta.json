@@ -1,0 +1,76 @@
+{
+  "id": "deklaracija-narodne-skupstine-republike-srbije-o-aktuelnom-stanju-na-kosovu-i-metohiji-nak",
+  "naziv": "Deklaracija Narodne skupštine Republike Srbije o aktuelnom stanju na Kosovu i Metohiji nakon jednostranih i nasilnih akata privremenih institucija samouprave u Prištini",
+  "vrsta": "deklaracija",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "99"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-skupstini",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "6. Narodna skupština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "57/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-08-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "57/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/72b2b7be-9290-46e8-b312-87701617bd7e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/72b2b7be-9290-46e8-b312-87701617bd7e?lawActId=422134",
+    "pis_guid": "72b2b7be-9290-46e8-b312-87701617bd7e",
+    "pis_id": 422134,
+    "verzija_guid": "58A64407-DE27-43CF-862B-6D0AFEEC73F9",
+    "eli": "/eli/rep/sgrs/skupstina/deklaracija/2011/57/1",
+    "glasnici_u_pis": [
+      "57/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ba201b532c568dd6462fd4b62488d13b70ea488256731929c8bd3e33b1fb13c2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

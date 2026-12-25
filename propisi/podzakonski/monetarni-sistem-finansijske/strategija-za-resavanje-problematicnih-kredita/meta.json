@@ -1,0 +1,65 @@
+{
+  "id": "strategija-za-resavanje-problematicnih-kredita",
+  "naziv": "Strategija za rešavanje problematičnih kredita",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "2. Banke i druge finansijske organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-08-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "72/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2d6c4e88-9857-46d0-8598-7f5b20484c60",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2d6c4e88-9857-46d0-8598-7f5b20484c60?lawActId=426034",
+    "pis_guid": "2d6c4e88-9857-46d0-8598-7f5b20484c60",
+    "pis_id": 426034,
+    "verzija_guid": "E6E47ACF-7EA8-470F-8BD6-6737651CE4CF",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2015/72/1",
+    "glasnici_u_pis": [
+      "72/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3ce2ed5e8c1c06e157595c5374d935b79571be4303ce692eb44abb5c83370a07",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

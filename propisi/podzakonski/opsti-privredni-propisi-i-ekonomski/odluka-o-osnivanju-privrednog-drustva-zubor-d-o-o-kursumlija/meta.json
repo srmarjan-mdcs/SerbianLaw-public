@@ -1,0 +1,69 @@
+{
+  "id": "odluka-o-osnivanju-privrednog-drustva-zubor-d-o-o-kursumlija",
+  "naziv": "Odluka o osnivanju Privrednog društva „Žubor” d.o.o., Kuršumlija",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "11",
+        "141"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "120/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-12-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "120/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5d5250c8-99cc-4658-8fb1-12c523a945b9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5d5250c8-99cc-4658-8fb1-12c523a945b9?lawActId=417992",
+    "pis_guid": "5d5250c8-99cc-4658-8fb1-12c523a945b9",
+    "pis_id": 417992,
+    "verzija_guid": "E7359515-7C76-44D9-B8AB-CD62781CD4F4",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2012/120/5",
+    "glasnici_u_pis": [
+      "120/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b7e15c91d3729858f6cef1232b6f3d23fba63482399bb81829c4d8c269f9e6ef",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

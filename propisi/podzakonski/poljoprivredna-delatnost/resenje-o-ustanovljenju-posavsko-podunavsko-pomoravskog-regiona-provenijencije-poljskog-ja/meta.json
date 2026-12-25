@@ -1,0 +1,65 @@
+{
+  "id": "resenje-o-ustanovljenju-posavsko-podunavsko-pomoravskog-regiona-provenijencije-poljskog-ja",
+  "naziv": "Rešenje o ustanovljenju Posavsko-podunavsko-pomoravskog regiona provenijencije poljskog jasena",
+  "vrsta": "resenje",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-reproduktivnom-materijalu-sumskog-drveca",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "3. Seme i sadni materijal"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "79/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-09-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "79/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8f75d67a-0ea0-4af1-874c-59384f399fc8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8f75d67a-0ea0-4af1-874c-59384f399fc8?lawActId=229400",
+    "pis_guid": "8f75d67a-0ea0-4af1-874c-59384f399fc8",
+    "pis_id": 229400,
+    "verzija_guid": "6B52CAA4-E341-4435-B069-1EA2BA7C8DF4",
+    "eli": "/eli/rep/sgrs/vlada/resenje/2009/79/20",
+    "glasnici_u_pis": [
+      "79/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8c79cc743d45206f1d526bf57de5e25f3e3cb2c66068f1dc5fb27391899f9f89",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

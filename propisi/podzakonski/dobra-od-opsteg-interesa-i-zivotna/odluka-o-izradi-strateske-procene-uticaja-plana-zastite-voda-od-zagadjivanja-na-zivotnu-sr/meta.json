@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-izradi-strateske-procene-uticaja-plana-zastite-voda-od-zagadjivanja-na-zivotnu-sr",
+  "naziv": "Odluka o izradi Strateške procene uticaja Plana zaštite voda od zagađivanja na životnu sredinu",
+  "vrsta": "odluka",
+  "donosilac": "Ministarstvo poljoprivrede i zaštite životne sredine – Republička direkcija za vode",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "9",
+        "11"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-05-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4482fae7-c87e-40fd-aad5-072244bf36a7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4482fae7-c87e-40fd-aad5-072244bf36a7?lawActId=417020",
+    "pis_guid": "4482fae7-c87e-40fd-aad5-072244bf36a7",
+    "pis_id": 417020,
+    "verzija_guid": "DB3C2301-D8DE-46BA-892E-322012A204AB",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2016/48/1",
+    "glasnici_u_pis": [
+      "48/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8a233c4895d616c221dc37fa1e8eed31a302ef04673d0a735a90d9ebdc22f231",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

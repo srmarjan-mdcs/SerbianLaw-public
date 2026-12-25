@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-iznosima-prosecnih-ponderisanih-maloprodajnih-cena-i-minimalnih-akciza-na-duvansk",
+  "naziv": "Odluka o iznosima prosečnih ponderisanih maloprodajnih cena i minimalnih akciza na duvanske prerađevine",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-akcizama",
+      "clanovi": [
+        "10"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-03-06"
+    },
+    {
+      "broj": "72/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "72/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/af8051f4-3955-4469-8b01-075216ab02af",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/af8051f4-3955-4469-8b01-075216ab02af?lawActId=440461",
+    "pis_guid": "af8051f4-3955-4469-8b01-075216ab02af",
+    "pis_id": 440461,
+    "verzija_guid": "018af9ab-6285-45bd-a609-8a1a703bc090",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/21/1",
+    "glasnici_u_pis": [
+      "21/2026",
+      "72/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b81a54cb8f6bba8e9d25498b6b82be81d4d6082c10abcb9c2e56f99e39747eaf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

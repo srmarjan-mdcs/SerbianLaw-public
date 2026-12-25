@@ -1,0 +1,65 @@
+{
+  "id": "memorandum-o-saradnji-izmedju-ministarstva-informisanja-i-telekomunikacija-republike-srbij",
+  "naziv": "Memorandum o saradnji između Ministarstva informisanja i telekomunikacija Republike Srbije i Ministarstva za digitalni razvoj, inovacije i aerokosmičku industriju Republike Kazahstan",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VIII RAZVOJ I INFORMACIONE TEHNOLOGIJE",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-12-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e46af98a-16f9-4109-9f0a-be20ab7d9cf5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e46af98a-16f9-4109-9f0a-be20ab7d9cf5?lawActId=437888",
+    "pis_guid": "e46af98a-16f9-4109-9f0a-be20ab7d9cf5",
+    "pis_id": 437888,
+    "verzija_guid": "51e539f6-379b-4021-aa27-1e5f6b64b4f6",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2024/9/7",
+    "glasnici_u_pis": [
+      "9/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7a3b16c5ff2722e4ce0dbf0340a611d2e30ce01117a5bf9e298832c7166706f4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

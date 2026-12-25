@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-davanju-koncesije-za-istrazivanje-i-eksploataciju-bakra-zlata-i-drugih-pratecih-m-2005",
+  "naziv": "Odluka o davanju koncesije za istraživanje i eksploataciju bakra, zlata i drugih pratećih metala u rudnom polju „Crni vrh“ na području Tilva Njagra",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "9",
+        "29"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "14. Javno-privatno partnerstvo i koncesije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "16/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-02-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b957e7ef-470b-40e0-937c-c2cb510a0318",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b957e7ef-470b-40e0-937c-c2cb510a0318?lawActId=420205",
+    "pis_guid": "b957e7ef-470b-40e0-937c-c2cb510a0318",
+    "pis_id": 420205,
+    "verzija_guid": "8D0A2D57-5406-423D-93B2-FF9727B7213A",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2005/16/2",
+    "glasnici_u_pis": [
+      "16/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1aea2daa632e3f4ee75f497ee33da8b4c50def553ca6d1e0158a96c4e3129e64",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva tačaka: 4"
+    }
+  ]
+}

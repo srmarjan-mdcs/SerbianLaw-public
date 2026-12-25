@@ -1,0 +1,74 @@
+{
+  "id": "uputstvo-kojim-se-blize-uredjuje-znacajna-pregovaracka-moc",
+  "naziv": "Uputstvo kojim se bliže uređuje značajna pregovaračka moć",
+  "vrsta": "uputstvo",
+  "donosilac": "Savet Komisije za zaštitu konkurencije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-trgovackim-praksama-za-odredjene-vrste-proizvoda",
+      "clanovi": [
+        "9",
+        "4"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina, javne nabavke i zaštita potrošača"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-07-10"
+    },
+    {
+      "broj": "66/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-07-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "66/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4ec84eda-9589-4a24-9f0b-927aac78c772",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4ec84eda-9589-4a24-9f0b-927aac78c772?lawActId=440351",
+    "pis_guid": "4ec84eda-9589-4a24-9f0b-927aac78c772",
+    "pis_id": 440351,
+    "verzija_guid": "57c3ab5b-997b-4848-9320-3309aae8b742",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/uputstvo/2026/63/1",
+    "glasnici_u_pis": [
+      "63/2026",
+      "66/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "71842cfc2300ee36a9ec255accf38c0da944e5548882245562fc2a816f1f171c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

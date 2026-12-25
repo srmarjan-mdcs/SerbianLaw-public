@@ -1,0 +1,61 @@
+{
+  "id": "memorandum-o-razumevanju-izmedju-ministarstva-poljoprivrede-i-zastite-zivotne-sredine-repu-2015",
+  "naziv": "Memorandum o razumevanju između Ministarstva poljoprivrede i zaštite životne sredine Republike Srbije i Ministarstva spoljne trgovine i ekonomskih odnosa Bosne i Hercegovine o saradnji na pripremi Projekta upravljanja vodama na slivu reke Drine u okviru programa za Zapadni Balkan",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "1. Vode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "16/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-08-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/527bc49e-7242-4c9d-903c-a1403724518b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/527bc49e-7242-4c9d-903c-a1403724518b?lawActId=413387",
+    "pis_guid": "527bc49e-7242-4c9d-903c-a1403724518b",
+    "pis_id": 413387,
+    "verzija_guid": "B02BD0DA-A731-49A7-9B58-44705666C3C7",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2015/16/3",
+    "glasnici_u_pis": [
+      "16/2015"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1c5332914e16577d09f4536e2eef84d5c5a554a7d94b7519cc114a96a981b4e9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

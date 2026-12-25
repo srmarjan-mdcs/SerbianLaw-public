@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-utvrdjivanju-plana-za-politicko-resenje-sadasnje-situacije-na-kosovu-i-metohiji",
+  "naziv": "Odluka o utvrđivanju Plana za političko rešenje sadašnje situacije na Kosovu i Metohiji",
+  "vrsta": "odluka",
+  "donosilac": "Narodna skupština Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "73"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "6. Narodna skupština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "47/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-04-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "47/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/818ecb89-a180-4e97-a0a5-85fc47de892a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/818ecb89-a180-4e97-a0a5-85fc47de892a?lawActId=422154",
+    "pis_guid": "818ecb89-a180-4e97-a0a5-85fc47de892a",
+    "pis_id": 422154,
+    "verzija_guid": "6478F028-87C6-4BE1-9364-2809CAA45BF9",
+    "eli": "/eli/rep/sgrs/skupstina/odluka/2004/47/1",
+    "glasnici_u_pis": [
+      "47/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "af2fdfcb3c7d0a910bdf0ca245196e3a99ef631d68c6ed011845306226d73984",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

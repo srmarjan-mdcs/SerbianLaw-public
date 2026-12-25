@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-promeni-granice-katastarskih-opstina-uzici-i-rupeljevo",
+  "naziv": "Odluka o promeni granice katastarskih opština Uzići i Rupeljevo",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-04-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8764a1a5-e1b7-44cd-b120-0d9d38a241aa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8764a1a5-e1b7-44cd-b120-0d9d38a241aa?lawActId=416848",
+    "pis_guid": "8764a1a5-e1b7-44cd-b120-0d9d38a241aa",
+    "pis_id": 416848,
+    "verzija_guid": "CD29871C-E66F-4991-B389-AF7076A04BF3",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2016/44/4",
+    "glasnici_u_pis": [
+      "44/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9af93269423707665d4bc1b5506ba02422bd42d269bdbb5adde440b1c2ccb7d7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

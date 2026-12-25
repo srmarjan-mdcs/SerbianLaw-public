@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-promeni-granice-katastarskih-opstina-slivje-i-lalinac",
+  "naziv": "Odluka o promeni granice katastarskih opština Slivje i Lalinac",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2000",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2000-06-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2000",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3e771ca9-397b-4fcf-9d0d-5f7d46fa02ee",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3e771ca9-397b-4fcf-9d0d-5f7d46fa02ee?lawActId=416951",
+    "pis_guid": "3e771ca9-397b-4fcf-9d0d-5f7d46fa02ee",
+    "pis_id": 416951,
+    "verzija_guid": "CD832B24-2BFE-43C8-9443-8A4535B87A13",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2000/21/3",
+    "glasnici_u_pis": [
+      "21/2000"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "68f3b646839c1abe2d2b173c4da36de745df1c679542994f2fe8ec7d00289921",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

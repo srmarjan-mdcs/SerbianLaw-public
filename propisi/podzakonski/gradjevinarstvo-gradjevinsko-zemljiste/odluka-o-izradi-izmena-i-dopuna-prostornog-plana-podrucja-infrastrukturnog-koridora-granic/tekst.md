@@ -1,0 +1,105 @@
+Na osnovu člana 46. st. 1. i 5. Zakona o planiranju i izgradnji („Službeni glasnik RS”, br. 72/09, 81/09 – ispravka, 64/10 – US, 24/11, 121/12, 42/13 – US, 50/13 – US, 98/13 – US, 132/14, 145/14, 83/18, 31/19 i 37/19 – dr. zakon) i člana 43. stav 1. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 7/14 – US, 44/14 i 30/18 – dr. zakon),
+
+Vlada donosi
+
+ODLUKU
+
+o izradi izmena i dopuna Prostornog plana područja infrastrukturnog koridora granica Hrvatske – Beograd (Dobanovci)
+
+"Službeni glasnik RS", broj 78 od 1. novembra 2019.
+
+###### Tačka 1
+
+<a id="tac-1-st1"></a>Pristupa se izradi izmena i dopuna Prostornog plana područja infrastrukturnog koridora granica Hrvatske – Beograd (Dobanovci) (u daljem tekstu: Prostorni plan).
+
+###### Tačka 2
+
+<a id="tac-2-st1"></a>Okvirna granica izmena i dopuna Prostornog plana obuhvata delove gradova Beograd i Sremska Mitrovica, kao i opština Šid, Ruma, Pećinci i Stara Pazova, i to:
+
+- 1) u gradu Beogradu delove katastarske opštine Ugrinovci (gradska opština Zemun) i Dobanovci (gradska opština Surčin);
+- 2) u gradu Sremskoj Mitrovici delove katastarskih opština Kuzmin, Martinci, Laćarak, Sremska Mitrovica i Šašinci;
+- 3) u opštini Šid delove katastarskih opština Batrovci, Adaševci, Bačinci, Višnjićevo i Kukujevci;
+- 4) u opštini Ruma delove katastarskih opština Voganj, Ruma, Kraljevci i Dobrinci;
+- 5) u opštini Pećinci delove katastarskih opština Sibač, Pećinci, Popinci, Prhovo i Šimanovci;
+- 6) u opštini Stara Pazova deo katastarske opštine Krnješevci.
+
+<a id="tac-2-st2"></a>Okvirna granica obuhvata izmena i dopuna Prostornog plana data je u Prilogu – Grafički prikaz okvirne granice obuhvata izmena i dopuna Prostornog plana, koji je odštampan uz ovu odluku i čini njen sastavni deo.
+
+<a id="tac-2-st3"></a>Konačna granica obuhvata izmena i dopuna Prostornog plana biće definisana Nacrtom izmena i dopuna Prostornog plana.
+
+###### Tačka 3
+
+<a id="tac-3-st1"></a>Uslovi i smernice planskih dokumenta višeg reda i razvojnih strategija za izradu izmena i dopuna Prostornog plana, sadržani su u:
+
+- 1) Zakonu o Prostornom planu Republike Srbije od 2010. do 2020. godine („Službeni glasnik RS”, broj 88/10), kojim je istaknut značaj Koridora X kao faktora integracije Republike Srbije u evropsko okruženje i jedne od razvojnih šansi za privredu Republike Srbije;
+- 2) Odluci o donošenju Regionalnog prostornog plana Autonomne pokrajine Vojvodine („Službeni list APV”, broj 22/11), kojom se među prioritetima razvoja putnog saobraćaja navode i prilagođavanje evropskim standardima i kvalitetnije upravljanje kroz planiranje, projektovanje i izvođenje, eksploataciju i održavanje putne infrastrukture.
+
+<a id="tac-3-st2"></a>Izrada izmena i dopuna Prostornog plana zasniva se na planskoj, studijskoj, tehničkoj i drugoj dokumentaciji, rezultatima dosadašnjih istraživanja i važećim dokumentima u Republici Srbiji.
+
+###### Tačka 4
+
+<a id="tac-4-st1"></a>Planiranje, uređenje, zaštita i korišćenje prostora zasniva se na principima uređenja i korišćenja prostora utvrđenim članom 3. Zakona o planiranju i izgradnji.
+
+###### Tačka 5
+
+<a id="tac-5-st1"></a>Vizija i ciljevi planiranja, korišćenja, uređenja i zaštite planskog područja je obezbeđenje uslova za realizaciju nacionalnih interesa u oblasti saobraćajne infrastrukture i održivi razvoj planskog područja u skladu sa razvojnim potencijalima.
+
+###### Tačka 6
+
+<a id="tac-6-st1"></a>Konceptualni okvir planiranja, korišćenja, uređenja i zaštite planskog područja zasniva se na uspostavljanju planskog osnova za izgradnju pratećih sadržaja u koridoru državnog puta IA reda broj 3 (autoput E-70) od granice sa Republikom Hrvatskom (granični prelaz Batrovci) do grada Beograda, i to posebno baza za održavanje puteva na tri nove lokacije u okviru postojećih petlji „Šid”, „Krnješevci” i „Dobanovci”, kao i kružnih raskrsnica kod petlji „Šid”, „Sremska Mitrovica”, „Ruma”, „Pećinci” i „Krnješevci” i saobraćajnog priključka za bazu za održavanje puteva u petlji „Kuzmin”.
+
+<a id="tac-6-st2"></a>Izmene i dopune Prostornog plana će sadržati detaljnu razradu, kao i pravila uređenja, građenja i korišćenja područja čime će se stvoriće odgovarajući planski osnov u smislu direktnog sprovođenja izdavanjem lokacijskih uslova u skladu sa zakonom.
+
+###### Tačka 7
+
+<a id="tac-7-st1"></a>Rok za izradu Nacrta izmena i dopuna Prostornog plana je 12 meseci od dana stupanja na snagu ove odluke.
+
+<a id="tac-7-st2"></a>Izmene i dopune Prostornog plana se obavljaju po skraćenom postupku.
+
+###### Tačka 8
+
+<a id="tac-8-st1"></a>Sredstva za izradu izmena i dopuna Prostornog plana obezbeđuje JP „Putevi Srbije”.
+
+###### Tačka 9
+
+<a id="tac-9-st1"></a>Nosilac izrade izmena i dopuna Prostornog plana je ministarstvo nadležno za poslove prostornog planiranja, u skladu sa članom 47. stav 1. Zakona o planiranju i izgradnji.
+
+<a id="tac-9-st2"></a>Nosilac izrade izmena i dopuna Prostornog plana dužan je da obezbedi pribavljanje mišljenja, uslova i saglasnosti nadležnih organa i organizacija propisanih zakonom, kao i da obezbedi saradnju i usaglašavanje stavova sa svim relevantnim subjektima planiranja.
+
+###### Tačka 10
+
+<a id="tac-10-st1"></a>Organi, posebne organizacije i imaoci javnih ovlašćenja dužni su da na zahtev nosioca izrade izmena i dopuna Prostornog plana, u roku utvrđenom Zakonom o planiranju i izgradnji, za deo planskog dokumenta koji se menja i dopunjuje, dostave sve uslove i raspoložive podatke bez naknade.
+
+<a id="tac-10-st2"></a>Na zahtev ministarstva nadležnog za poslove prostornog planiranja i urbanizma, nadležni organ, odnosno organizacija ustupaju postojeće kopije topografskog i katastarskog plana, odnosno digitalne zapise, odnosno katastar podzemnih instalacija, odnosno ortofoto snimke, bez naknade u roku utvrđenom Zakonom o planiranju i izgradnji.
+
+###### Tačka 11
+
+<a id="tac-11-st1"></a>Nacrt izmena i dopuna Prostornog plana biće izložen na javni uvid u trajanju od 15 dana u sedištima jedinica lokalne samouprave koje su u obuhvatu izmena i dopuna Prostornog plana.
+
+###### Tačka 12
+
+<a id="tac-12-st1"></a>Odluka o nepristupanju izradi strateške procene uticaja izmena i dopuna Prostornog plana područja infrastrukturnog koridora granica Hrvatske – Beograd (Dobanovci) na životnu sredinu („Službeni glasnik RS”, broj 59/19), čini sastavni deo ove odluke.
+
+###### Tačka 13
+
+<a id="tac-13-st1"></a>Broj primeraka izmena i dopuna Prostornog plana biće utvrđen posebnim aktom Vlade kojim se utvrđuju izmene i dopune Prostornog plana.
+
+###### Tačka 14
+
+<a id="tac-14-st1"></a>Odluka o izradi izmena i dopuna Prostornog plana područja infrastrukturnog koridora granica Hrvatske – Beograd (Dobanovci) se objavljuje u Centralnom registru planskih dokumenata.
+
+###### Tačka 15
+
+<a id="tac-15-st1"></a>Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
+
+## Potpis i prilozi
+
+05 broj 350-10822/2019
+
+U Beogradu, 31. oktobra 2019. godine
+
+Vlada
+
+Predsednik,
+
+Ana Brnabić, s.r.

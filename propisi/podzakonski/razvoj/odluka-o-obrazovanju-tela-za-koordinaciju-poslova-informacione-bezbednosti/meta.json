@@ -1,0 +1,64 @@
+{
+  "id": "odluka-o-obrazovanju-tela-za-koordinaciju-poslova-informacione-bezbednosti",
+  "naziv": "Odluka o obrazovanju Tela za koordinaciju poslova informacione bezbednosti",
+  "vrsta": "odluka",
+  "donosilac": "Ha osnovu člana 27. Zakona o informacionoj bezbednosti („Službeni glasnik PC”, broj 91/25) i člana 43. stav 1. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 ‒ ispravka, 101/07, 65/08, 16/11, 68/12 ‒ US, 72/12, 7/14 ‒ US, 44/14 i 30/18 ‒ dr. zakon), Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-informacionoj-bezbednosti",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "3. Informacione tehnologije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "86/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-09-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "86/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9f4513dc-42f8-41a1-8d19-e49fe3ef6d95",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9f4513dc-42f8-41a1-8d19-e49fe3ef6d95?lawActId=440616",
+    "pis_guid": "9f4513dc-42f8-41a1-8d19-e49fe3ef6d95",
+    "pis_id": 440616,
+    "verzija_guid": "5b4cfc76-82ec-4ab8-bd30-46bc60505cd9",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/86/2",
+    "glasnici_u_pis": [
+      "86/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9a42d5e41edab20b3d2915a01f0fc90be05ff3e57356cf6f78b2cfd6a40f6143",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

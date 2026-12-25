@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-utvrdjivanju-crkve-uspenja-presvete-bogorodice-u-oridu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju crkve Uspenja Presvete Bogorodice u Oridu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2020. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-02-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/19315f66-68ae-4f0d-80a8-ad07c819666d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/19315f66-68ae-4f0d-80a8-ad07c819666d?lawActId=429873",
+    "pis_guid": "19315f66-68ae-4f0d-80a8-ad07c819666d",
+    "pis_id": 429873,
+    "verzija_guid": "2A22D503-1CF6-4C1E-AD71-B8BB93C9AA80",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2020/11/4",
+    "glasnici_u_pis": [
+      "11/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7179a0fbdbe2bf09684df4ca4c082bf7caf6293d8d3bc2d348659f204e6c51c1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

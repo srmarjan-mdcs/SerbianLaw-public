@@ -1,0 +1,68 @@
+{
+  "id": "posebne-uzanse-za-trgovinu-pirincem",
+  "naziv": "Posebne uzanse za trgovinu pirinčem",
+  "vrsta": "posebne",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "11. Opšti obligacioni odnosi, finansijski lizing i faktoring"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "25/1960",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1960-06-22"
+    },
+    {
+      "broj": "29/1978",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1978-05-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "29/1978",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2ce71f38-5004-487f-869e-6f81b0854a0b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2ce71f38-5004-487f-869e-6f81b0854a0b?lawActId=425561",
+    "pis_guid": "2ce71f38-5004-487f-869e-6f81b0854a0b",
+    "pis_id": 425561,
+    "verzija_guid": "E8F23368-7414-4612-8E1D-C414049AF8A4",
+    "eli": "/eli/rep/slfnrj/drugeorganizacije/resenje/1960/25/3",
+    "glasnici_u_pis": [
+      "25/1960",
+      "29/1978"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a6f498b3eb4cccdb113b361712c946ca88f229af628e607700d9347bfde21dab",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

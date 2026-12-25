@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-izmenama-i-dopunama-osnivackog-akta-drustvenog-preduzeca-na-akcije-galenika-kliri",
+  "naziv": "Odluka o izmenama i dopunama osnivačkog akta Društvenog preduzeća na akcije „Galenika Klirit” Zemun",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "104"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-07-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "50/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4db1513a-4076-43e5-b1f6-dff06af51c60",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4db1513a-4076-43e5-b1f6-dff06af51c60?lawActId=418013",
+    "pis_guid": "4db1513a-4076-43e5-b1f6-dff06af51c60",
+    "pis_id": 418013,
+    "verzija_guid": "855661BC-7559-4B66-9AAE-8F395B94B9BB",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2010/50/3",
+    "glasnici_u_pis": [
+      "50/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cd447f67a1f43d324b500a08ebc187771b2a9e15666854ad7db3fe0d70acc271",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

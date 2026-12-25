@@ -1,0 +1,72 @@
+{
+  "id": "odluka-o-donosenju-metodologije-za-odredjivanje-cena-nefrekventnih-pomocnih-usluga",
+  "naziv": "Odluka o donošenju Metodologije za određivanje cena nefrekventnih pomoćnih usluga",
+  "vrsta": "odluka",
+  "donosilac": "Savet Agencije za energetiku Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "39",
+        "50",
+        "88"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-02-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/78929f5d-69c1-4eba-9771-4a9597b8970c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/78929f5d-69c1-4eba-9771-4a9597b8970c?lawActId=439699",
+    "pis_guid": "78929f5d-69c1-4eba-9771-4a9597b8970c",
+    "pis_id": 439699,
+    "verzija_guid": "5ccc497c-fff3-4dc8-92db-f036512991d7",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2026/11/1",
+    "glasnici_u_pis": [
+      "11/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e05d5ca106da682c7229d351150f09c895eb7f64f2f62190e0ef2c0f136d9a85",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (1); njihov tekst je u prilogu, bez podele na odredbe"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

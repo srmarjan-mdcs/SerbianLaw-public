@@ -1,0 +1,71 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sporazuma-o-izmeni-sporazuma-izmedju-vlade-republik-2017",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sporazuma o izmeni Sporazuma između Vlade Republike Srbije i Vlade Ruske Federacije o međunarodnom drumskom saobraćaju",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-08-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/49f446da-48df-495e-92fa-35a7bf0e1e85",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/49f446da-48df-495e-92fa-35a7bf0e1e85?lawActId=423639",
+    "pis_guid": "49f446da-48df-495e-92fa-35a7bf0e1e85",
+    "pis_id": 423639,
+    "verzija_guid": "B224465F-3237-4288-8FF0-8C12453A4B42",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2017/5/4",
+    "glasnici_u_pis": [
+      "5/2017"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "843ae420fbb0fc60a88ef72cf5b76ce328d7207cbe2875cfe604898c1e5ec758",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 567 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

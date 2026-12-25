@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-proglasenju-ribarskog-podrucja-mali-begej",
+  "naziv": "Odluka o proglašenju Ribarskog područja „Mali Begej”",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor Ustanove „Rezervati prirode”, Zrenjanin",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-i-odrzivom-koriscenju-ribljeg-fonda",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "uredba-o-proglasenju-specijalnog-rezervata-prirode-carska-bara",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "10. Ribarstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-03-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9d3471d6-69f6-404f-bef6-5c0cd124e34a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9d3471d6-69f6-404f-bef6-5c0cd124e34a?lawActId=433730",
+    "pis_guid": "9d3471d6-69f6-404f-bef6-5c0cd124e34a",
+    "pis_id": 433730,
+    "verzija_guid": "5D395B11-18F6-4BCA-8D98-9F5B82EEBFD8",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2022/31/2",
+    "glasnici_u_pis": [
+      "31/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e04f250ffb11350f27276a1c6d8d2bf39337965f6606efdc40fbe7c70d8d7db9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

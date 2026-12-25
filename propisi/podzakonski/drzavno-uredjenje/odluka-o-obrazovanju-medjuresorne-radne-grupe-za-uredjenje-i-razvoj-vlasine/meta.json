@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-obrazovanju-medjuresorne-radne-grupe-za-uredjenje-i-razvoj-vlasine",
+  "naziv": "Odluka o obrazovanju Međuresorne radne grupe za uređenje i razvoj Vlasine",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "29/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-04-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "29/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9ab43e8a-f766-468d-b4c4-a80f7e55b6b9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9ab43e8a-f766-468d-b4c4-a80f7e55b6b9?lawActId=435375",
+    "pis_guid": "9ab43e8a-f766-468d-b4c4-a80f7e55b6b9",
+    "pis_id": 435375,
+    "verzija_guid": "4CCAFB15-359D-4321-AE04-6C003C2167F1",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/29/4",
+    "glasnici_u_pis": [
+      "29/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "043e265b41e399c6ecbcbee9595cd4e22c005094733c4617d9b9ffffa890be2b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

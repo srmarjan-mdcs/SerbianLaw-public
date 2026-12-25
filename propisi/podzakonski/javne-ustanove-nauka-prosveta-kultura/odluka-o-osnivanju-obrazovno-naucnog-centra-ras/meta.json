@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-osnivanju-obrazovno-naucnog-centra-ras",
+  "naziv": "Odluka o osnivanju Obrazovno-naučnog centra „Ras”",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-sluzbama",
+      "clanovi": [
+        "4",
+        "13"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "2. Javne službe i javne ustanove"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-11-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/32f62f6d-2ce2-4349-83d3-5d5bae3e6797",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/32f62f6d-2ce2-4349-83d3-5d5bae3e6797?lawActId=433027",
+    "pis_guid": "32f62f6d-2ce2-4349-83d3-5d5bae3e6797",
+    "pis_id": 433027,
+    "verzija_guid": "521C28F9-E3D0-4F77-94F8-22BCEA844829",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/109/1",
+    "glasnici_u_pis": [
+      "109/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "276b57dee89c33d4be83472d9d2e994405d3bc6ca15ce39727a7378eb2456b4b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

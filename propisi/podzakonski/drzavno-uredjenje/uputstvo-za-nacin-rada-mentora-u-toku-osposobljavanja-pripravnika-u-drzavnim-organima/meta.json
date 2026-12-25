@@ -1,0 +1,61 @@
+{
+  "id": "uputstvo-za-nacin-rada-mentora-u-toku-osposobljavanja-pripravnika-u-drzavnim-organima",
+  "naziv": "Uputstvo za način rada mentora u toku osposobljavanja pripravnika u državnim organima",
+  "vrsta": "uputstvo",
+  "donosilac": "Direktor Nacionalne akademije za javnu upravu",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnim-sluzbenicima",
+      "clanovi": [
+        "105"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/164f908c-f5c2-43ea-a047-f28f2e72e642",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/164f908c-f5c2-43ea-a047-f28f2e72e642?lawActId=427424",
+    "pis_guid": "164f908c-f5c2-43ea-a047-f28f2e72e642",
+    "pis_id": 427424,
+    "verzija_guid": "09B5EC6F-43F0-49E3-8D55-A8234B119F5B",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/uputstvo/2018/101/1",
+    "glasnici_u_pis": [
+      "101/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "41d13ac4a1078c19b62793d4721e9672a35f5908d03b52738dc94b5e5d1929f2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

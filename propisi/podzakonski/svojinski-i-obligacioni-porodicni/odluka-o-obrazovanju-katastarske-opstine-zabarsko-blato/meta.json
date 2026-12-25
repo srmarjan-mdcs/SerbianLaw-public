@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-obrazovanju-katastarske-opstine-zabarsko-blato",
+  "naziv": "Odluka o obrazovanju katastarske opštine Žabarsko Blato",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "82/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-08-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "82/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3a946a02-94cc-44ac-aef9-6326e4851621",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3a946a02-94cc-44ac-aef9-6326e4851621?lawActId=416920",
+    "pis_guid": "3a946a02-94cc-44ac-aef9-6326e4851621",
+    "pis_id": 416920,
+    "verzija_guid": "624E35AB-B8BF-4982-B974-0D161EA3627F",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2003/82/6",
+    "glasnici_u_pis": [
+      "82/2003"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3359e4fd33d97bb39fdafb3b63086242438dcad2d7c27aa6b20942a1043e8096",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

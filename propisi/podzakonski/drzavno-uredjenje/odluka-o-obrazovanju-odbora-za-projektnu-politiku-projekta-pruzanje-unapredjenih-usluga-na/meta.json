@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-obrazovanju-odbora-za-projektnu-politiku-projekta-pruzanje-unapredjenih-usluga-na",
+  "naziv": "Odluka o obrazovanju Odbora za projektnu politiku Projekta „Pružanje unapređenih usluga na lokalnom nivou“",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-02-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6aea63e6-fbee-4189-a6ec-fefc21d0cb92",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6aea63e6-fbee-4189-a6ec-fefc21d0cb92?lawActId=407744",
+    "pis_guid": "6aea63e6-fbee-4189-a6ec-fefc21d0cb92",
+    "pis_id": 407744,
+    "verzija_guid": "4B2F90EF-96E8-4E00-BE12-06F08D544E1A",
+    "eli": null,
+    "glasnici_u_pis": [
+      "14/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "830904ce2f5cde42eaa34d142bf12f41e462eca1442cc59b08a16e510ecf7621",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

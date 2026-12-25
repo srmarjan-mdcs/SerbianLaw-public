@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-obrazovanju-saveta-za-razvoj-odbrambene-industrije",
+  "naziv": "Odluka o obrazovanju Saveta za razvoj odbrambene industrije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "25/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-03-13"
+    },
+    {
+      "broj": "40/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-05-07"
+    },
+    {
+      "broj": "61/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-06-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "61/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c8a1bc69-9f68-4825-bb9d-2fde865b2323",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c8a1bc69-9f68-4825-bb9d-2fde865b2323?lawActId=423231",
+    "pis_guid": "c8a1bc69-9f68-4825-bb9d-2fde865b2323",
+    "pis_id": 423231,
+    "verzija_guid": "BFF2C3D6-A924-487D-821E-F7AFB552DDAF",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2015/25/1",
+    "glasnici_u_pis": [
+      "25/2015",
+      "40/2015",
+      "61/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7d06d6434e512fe3e3cc6cd602f8d8221b1b9e9d47e6eba5a51804f805ca271b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

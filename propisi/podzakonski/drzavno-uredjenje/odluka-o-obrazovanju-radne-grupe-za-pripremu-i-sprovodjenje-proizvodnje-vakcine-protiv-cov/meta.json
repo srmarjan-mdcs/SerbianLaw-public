@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-pripremu-i-sprovodjenje-proizvodnje-vakcine-protiv-cov",
+  "naziv": "Odluka o obrazovanju Radne grupe za pripremu i sprovođenje proizvodnje vakcine protiv COVID-19",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-01-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ce68c2a1-6fe6-4b45-8f53-6189f7183fc6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ce68c2a1-6fe6-4b45-8f53-6189f7183fc6?lawActId=431599",
+    "pis_guid": "ce68c2a1-6fe6-4b45-8f53-6189f7183fc6",
+    "pis_id": 431599,
+    "verzija_guid": "F30DD373-9FF1-4252-A40D-15770E14A15C",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/6/6",
+    "glasnici_u_pis": [
+      "6/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "05968f78f010fb3f35e3848c4ef534e4cea5d96093e0d3ae4a09345d55eebd41",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

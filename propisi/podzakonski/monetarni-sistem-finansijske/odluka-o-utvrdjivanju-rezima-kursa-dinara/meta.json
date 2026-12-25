@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-utvrdjivanju-rezima-kursa-dinara",
+  "naziv": "Odluka o utvrđivanju režima kursa dinara",
+  "vrsta": "odluka",
+  "donosilac": "Savet guvernera Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "1. Narodna banka"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "95/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-12-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8fc9f5ea-e467-4a07-a85c-a531bb252359",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8fc9f5ea-e467-4a07-a85c-a531bb252359?lawActId=419189",
+    "pis_guid": "8fc9f5ea-e467-4a07-a85c-a531bb252359",
+    "pis_id": 419189,
+    "verzija_guid": "6CF6F67B-7E40-4A48-858C-67F0B42DABA4",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2010/95/1",
+    "glasnici_u_pis": [
+      "95/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1c9ea1db8d4eedd9900d3f7502e801700aaf6fae90ec9c3b03b1fa660c9b5ba5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 716 znakova"
+    }
+  ]
+}

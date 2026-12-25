@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-promeni-naziva-instituta-za-ortopedsko-hirurske-bolesti-banjica",
+  "naziv": "Odluka o promeni naziva Instituta za ortopedsko-hirurške bolesti „Banjica”",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "3. Osnivački akti zdravstvenih ustanova"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-01-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3b1f60a5-501d-4f9f-a386-9b54b04f59b2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3b1f60a5-501d-4f9f-a386-9b54b04f59b2?lawActId=431555",
+    "pis_guid": "3b1f60a5-501d-4f9f-a386-9b54b04f59b2",
+    "pis_id": 431555,
+    "verzija_guid": "6D8A2EBE-1775-4D76-BC6E-DD9CFAF95660",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/5/8",
+    "glasnici_u_pis": [
+      "5/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1af5c7b13696f9bc25288bdf4ad24819186c6f5d4880e2cd33b93cdeac334b5f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-planu-mreze-zdravstvenih-ustanova"
+    ]
+  }
+}

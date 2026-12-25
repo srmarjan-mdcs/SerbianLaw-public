@@ -1,0 +1,70 @@
+{
+  "id": "odluka-broj-1-2019-zajednickog-odbora-eu-i-zemalja-zajednickog-tranzita-od-4-decembra-2019",
+  "naziv": "Odluka broj 1/2019 zajedničkog odbora EU i zemalja zajedničkog tranzita od 4. decembra 2019. kojom se menja Konvencija od 20. maja 1987. o zajedničkom tranzitnom postupku",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina",
+    "1.1 Akti objavljeni u periodu od 2005."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-04-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b4b9a39e-bf39-42f2-9b55-ad4ef85cd672",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b4b9a39e-bf39-42f2-9b55-ad4ef85cd672?lawActId=432133",
+    "pis_guid": "b4b9a39e-bf39-42f2-9b55-ad4ef85cd672",
+    "pis_id": 432133,
+    "verzija_guid": "0F626987-105A-4A07-BAF1-9BCF428357BC",
+    "eli": "/eli/rep/mu/ministarstva/odluka/2021/8/1",
+    "glasnici_u_pis": [
+      "8/2021"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a0dabfa439df13f5b3e00b4324bc4e72760f5eba1c725aed0f45afeab2b0fccd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 18 brojeva članova: 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 …"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

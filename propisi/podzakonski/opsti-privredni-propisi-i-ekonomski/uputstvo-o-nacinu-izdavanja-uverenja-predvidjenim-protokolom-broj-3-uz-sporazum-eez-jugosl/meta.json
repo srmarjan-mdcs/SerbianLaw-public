@@ -1,0 +1,71 @@
+{
+  "id": "uputstvo-o-nacinu-izdavanja-uverenja-predvidjenim-protokolom-broj-3-uz-sporazum-eez-jugosl",
+  "naziv": "Uputstvo o načinu izdavanja uverenja predviđenim protokolom broj 3 uz Sporazum EEZ - Jugoslavija koja prate robu pri izvozu i uverenja o direktnoj pošiljci",
+  "vrsta": "uputstvo",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 15. Uredbe o izdavanju uverenja i overavanja isprava koje prate robu pri izvozu ili uvozu („Službeni list SFRJ“, br. 75/89 i 26/90), direktor Savezne uprave carina donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "7. Spoljnotrgovinsko poslovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/1990",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1990-05-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "26/1990",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/998f18ec-ccb1-45ef-8910-9a6e2390e1de",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/998f18ec-ccb1-45ef-8910-9a6e2390e1de?lawActId=424102",
+    "pis_guid": "998f18ec-ccb1-45ef-8910-9a6e2390e1de",
+    "pis_id": 424102,
+    "verzija_guid": "19EA16F6-86E7-4F0E-BB4A-9B740A034495",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/uputstvo/1990/26/1",
+    "glasnici_u_pis": [
+      "26/1990"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4ba22c4c690a7e072b07c9db7a43e256b451bd0b4a049ed3301fa7fce230c2e8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva tačaka: 16"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

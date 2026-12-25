@@ -1,0 +1,83 @@
+{
+  "id": "odluka-o-obrazovanju-budzetskog-fonda-za-restituciju",
+  "naziv": "Odluka o obrazovanju Budžetskog fonda za restituciju",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-budzetskom-sistemu",
+      "clanovi": [
+        "64"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-privatizaciji",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "35/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-05-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8a0da6e5-9f78-429a-9865-2b3e1545ce64",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8a0da6e5-9f78-429a-9865-2b3e1545ce64?lawActId=418441",
+    "pis_guid": "8a0da6e5-9f78-429a-9865-2b3e1545ce64",
+    "pis_id": 418441,
+    "verzija_guid": "1C6A30E4-C9EC-4FDF-A76D-F05C42C5ABBF",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2010/35/1",
+    "glasnici_u_pis": [
+      "35/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1dd0ca12f6e28c8d9e305c44a7f293e8152c395e127756fc35c7828b91f6d06e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

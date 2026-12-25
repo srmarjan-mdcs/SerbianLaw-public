@@ -1,0 +1,66 @@
+{
+  "id": "poslovnik-o-radu-poverenika-za-zastitu-ravnopravnosti",
+  "naziv": "Poslovnik o radu (Poverenika za zaštitu ravnopravnosti)",
+  "vrsta": "poslovnik",
+  "donosilac": "Poverenik za zaštitu ravnopravnosti",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zabrani-diskriminacije",
+      "clanovi": [
+        "34"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "78/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-09-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "78/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/817fcf76-a181-450d-b8cd-a0684b79ea74",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/817fcf76-a181-450d-b8cd-a0684b79ea74?lawActId=437629",
+    "pis_guid": "817fcf76-a181-450d-b8cd-a0684b79ea74",
+    "pis_id": 437629,
+    "verzija_guid": "34ed8f03-c616-4049-a93c-02b9c993e73f",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/poslovnik/2024/78/1",
+    "glasnici_u_pis": [
+      "78/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7fb9adc4beea5688b300de1e39f6cc3f1b96e82823430b3ed0e2626f94e1f79b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

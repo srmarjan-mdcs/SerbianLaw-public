@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-otvaranju-ambasade-republike-srbije-u-republici-zimbabve",
+  "naziv": "Odluka o otvaranju Ambasade Republike Srbije u Republici Zimbabve",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-09-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "88/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c4068bed-530f-4546-8755-0417261af289",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c4068bed-530f-4546-8755-0417261af289?lawActId=423950",
+    "pis_guid": "c4068bed-530f-4546-8755-0417261af289",
+    "pis_id": 423950,
+    "verzija_guid": "C38BAC3B-F85F-46E1-B86A-F5104B3A228B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2017/88/1",
+    "glasnici_u_pis": [
+      "88/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "47d2f21120ca3b2bb47d5f03af6f77de7cb5e4ccec9a4c85b284681eec110d4f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 759 znakova"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-sadrzaju-i-formi-obrazaca-finansijskih-izvestaja-za-narodnu-banku-srbije",
+  "naziv": "Odluka o sadržaju i formi obrazaca finansijskih izveštaja za Narodnu banku Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-racunovodstvu",
+      "clanovi": [
+        "30"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "4. Računovodstvo i revizija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-07-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "93/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b494b673-afab-4eaa-bbec-caeed800278b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b494b673-afab-4eaa-bbec-caeed800278b?lawActId=430650",
+    "pis_guid": "b494b673-afab-4eaa-bbec-caeed800278b",
+    "pis_id": 430650,
+    "verzija_guid": "D74B7ACE-761C-42D4-96D6-225FC920F701",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2020/93/2",
+    "glasnici_u_pis": [
+      "93/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c1c2d39726e71c27a94d2ff00d636460bcad9e06473c0e5ce07e386a60373782",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

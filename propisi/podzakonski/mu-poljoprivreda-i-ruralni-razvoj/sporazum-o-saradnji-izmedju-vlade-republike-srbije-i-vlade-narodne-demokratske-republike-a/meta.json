@@ -1,0 +1,65 @@
+{
+  "id": "sporazum-o-saradnji-izmedju-vlade-republike-srbije-i-vlade-narodne-demokratske-republike-a",
+  "naziv": "Sporazum o saradnji između Vlade Republike Srbije i Vlade Narodne Demokratske Republike Alžir u oblasti zaštite bilja i biljnog karantina",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIII POLjOPRIVREDA I RURALNI RAZVOJ",
+    "2. Seme, sadni materijal i zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/75c25de3-1d94-4c2c-9e53-0a520d4bd777",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/75c25de3-1d94-4c2c-9e53-0a520d4bd777?lawActId=440040",
+    "pis_guid": "75c25de3-1d94-4c2c-9e53-0a520d4bd777",
+    "pis_id": 440040,
+    "verzija_guid": "6aca416b-2e3b-4e08-bd09-823097884f28",
+    "eli": "/eli/rep/mu/ministarstva/sporazum/2026/3/1",
+    "glasnici_u_pis": [
+      "3/2026"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c4c1f7acb3f44916a8d0497be38e80279bbdc4186e076332e3c08c25265e0ede",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

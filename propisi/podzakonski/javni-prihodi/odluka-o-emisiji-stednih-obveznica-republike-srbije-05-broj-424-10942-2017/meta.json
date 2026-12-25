@@ -1,0 +1,82 @@
+{
+  "id": "odluka-o-emisiji-stednih-obveznica-republike-srbije-05-broj-424-10942-2017",
+  "naziv": "Odluka o emisiji štednih obveznica Republike Srbije (05 broj 424-10942/2017)",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnom-dugu",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "5. Emisija državnih zapisa i hartija od vrednosti",
+    "Odluke o emisiji državnih zapisa i hartija od vrednosti objavljene u \"Službenom glasniku Republike Srbije\" u 2017. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-11-10"
+    },
+    {
+      "broj": "110/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "110/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0d369ab3-6991-443a-b4a4-bacfa9c40305",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0d369ab3-6991-443a-b4a4-bacfa9c40305?lawActId=424443",
+    "pis_guid": "0d369ab3-6991-443a-b4a4-bacfa9c40305",
+    "pis_id": 424443,
+    "verzija_guid": "F15B60C5-6933-4029-91A5-CF0EF6F1A3AD",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2017/101/8",
+    "glasnici_u_pis": [
+      "101/2017",
+      "110/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4b368ba1cacdfda396718e5d0f900842fac1c710f99a2ca6dfb7c824c9755c76",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva tačaka: 2"
+    }
+  ]
+}

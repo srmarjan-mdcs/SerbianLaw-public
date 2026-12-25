@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-zameni-poljoprivrednog-zemljista-u-drzavnoj-svojini-05-broj-464-10992-2016",
+  "naziv": "Odluka o zameni poljoprivrednog zemljišta u državnoj svojini (05 broj 464-10992/2016)",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-poljoprivrednom-zemljistu",
+      "clanovi": [
+        "73"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "1. Zemljište"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-11-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "93/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/07458489-8541-4d51-9458-03e520af97b6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/07458489-8541-4d51-9458-03e520af97b6?lawActId=418669",
+    "pis_guid": "07458489-8541-4d51-9458-03e520af97b6",
+    "pis_id": 418669,
+    "verzija_guid": "DB43D374-CE35-4CB9-88CF-90107F56DEAC",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2016/93/2",
+    "glasnici_u_pis": [
+      "93/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "21a6cb758e860749a3127297b8605b0248fc160ac3d20170a7fd7f5ecd183ad1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

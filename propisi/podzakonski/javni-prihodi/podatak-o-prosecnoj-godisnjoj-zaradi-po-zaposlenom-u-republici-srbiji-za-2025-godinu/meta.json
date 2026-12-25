@@ -1,0 +1,70 @@
+{
+  "id": "podatak-o-prosecnoj-godisnjoj-zaradi-po-zaposlenom-u-republici-srbiji-za-2025-godinu",
+  "naziv": "Podatak o prosečnoj godišnjoj zaradi po zaposlenom u Republici Srbiji za 2025. godinu",
+  "vrsta": "podatak",
+  "donosilac": "Republički zavod za statistiku",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-porezu-na-dohodak-gradjana",
+      "clanovi": [
+        "87"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-02-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/91f2bdbb-5733-4ef3-8f2e-fa6fe8f3408f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/91f2bdbb-5733-4ef3-8f2e-fa6fe8f3408f?lawActId=439801",
+    "pis_guid": "91f2bdbb-5733-4ef3-8f2e-fa6fe8f3408f",
+    "pis_id": 439801,
+    "verzija_guid": "d8df0142-7949-45d2-9437-cc7f41f4a524",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/podatak/2026/19/4",
+    "glasnici_u_pis": [
+      "19/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3de7ebbf88cc24dc3981b0c2dc96008501519c165fa2887f7301ab94705349ff",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 646 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

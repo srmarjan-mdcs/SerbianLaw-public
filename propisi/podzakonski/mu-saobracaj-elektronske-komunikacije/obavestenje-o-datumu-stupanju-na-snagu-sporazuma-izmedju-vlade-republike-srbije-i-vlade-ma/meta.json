@@ -1,0 +1,71 @@
+{
+  "id": "obavestenje-o-datumu-stupanju-na-snagu-sporazuma-izmedju-vlade-republike-srbije-i-vlade-ma",
+  "naziv": "Obaveštenje o datumu stupanju na snagu Sporazuma između Vlade Republike Srbije i Vlade Mađarske o plovidbi rekom Tisom",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "4. Pomorska i unutrašnja plovidba"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-08-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e90b93ab-18a7-464e-90d8-3f270135deee",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e90b93ab-18a7-464e-90d8-3f270135deee?lawActId=423632",
+    "pis_guid": "e90b93ab-18a7-464e-90d8-3f270135deee",
+    "pis_id": 423632,
+    "verzija_guid": "460A53D6-2954-4794-80AF-1C027957ABA0",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2017/5/7",
+    "glasnici_u_pis": [
+      "5/2017"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cbd23244e03ed4f0ecb2ef5ca8abf7f104efec887051fced8095234a5668f9d6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 505 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

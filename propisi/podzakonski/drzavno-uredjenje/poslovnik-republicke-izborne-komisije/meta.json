@@ -1,0 +1,66 @@
+{
+  "id": "poslovnik-republicke-izborne-komisije",
+  "naziv": "Poslovnik Republičke izborne komisije",
+  "vrsta": "poslovnik",
+  "donosilac": "Republička izborna komisija",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zinp",
+      "clanovi": [
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "13. Izbori, referendum i narodna inicijativa"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-02-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ef5e505f-d4d6-4762-b18f-243b7e02dead",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ef5e505f-d4d6-4762-b18f-243b7e02dead?lawActId=433603",
+    "pis_guid": "ef5e505f-d4d6-4762-b18f-243b7e02dead",
+    "pis_id": 433603,
+    "verzija_guid": "DEA65C90-1420-41E4-9FC9-7BCBA3E4C42C",
+    "eli": "/eli/rep/sgrs/izbornakomisija/poslovnik/2022/19/1",
+    "glasnici_u_pis": [
+      "19/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1d4a5e6f7940b74ed36e76a0fb8c4e762b35fb3da0ae86a8f4bed28acd42150d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

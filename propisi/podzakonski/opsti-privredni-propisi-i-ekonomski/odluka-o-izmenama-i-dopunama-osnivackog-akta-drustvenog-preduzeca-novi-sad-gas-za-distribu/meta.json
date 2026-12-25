@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-izmenama-i-dopunama-osnivackog-akta-drustvenog-preduzeca-novi-sad-gas-za-distribu",
+  "naziv": "Odluka o izmenama i dopunama osnivačkog akta Društvenog preduzeća NOVI SAD-GAS za distribuciju gasa, održavanje i izvođenje, Novi Sad",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "11",
+        "141"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-03-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c89e8ded-e2e5-4b33-924e-f9ea77d283fd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c89e8ded-e2e5-4b33-924e-f9ea77d283fd?lawActId=430224",
+    "pis_guid": "c89e8ded-e2e5-4b33-924e-f9ea77d283fd",
+    "pis_id": 430224,
+    "verzija_guid": "03026CE8-C70A-4BD0-9ADB-5F8A7181C03B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2020/48/3",
+    "glasnici_u_pis": [
+      "48/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d098285ba81d0f1c69950a00cf8783034a3dbe532d1f452e9a1c1d2500e3e07f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

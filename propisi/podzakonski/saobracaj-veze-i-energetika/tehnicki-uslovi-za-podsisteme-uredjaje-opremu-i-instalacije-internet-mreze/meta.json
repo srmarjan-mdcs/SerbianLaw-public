@@ -1,0 +1,65 @@
+{
+  "id": "tehnicki-uslovi-za-podsisteme-uredjaje-opremu-i-instalacije-internet-mreze",
+  "naziv": "Tehnički uslovi za podsisteme, uređaje, opremu i instalacije internet mreže",
+  "vrsta": "tehnicki",
+  "donosilac": "Upravni odbor Republičke agencije za telekomunikacije u saradnji sa javnim telekomunikacionim operatorima i državnim organima nadležnim za neposredno sprovođenje elektronskog nadzora",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 55. stav 3. Zakona o telekomunikacijama (,,Službeni glasnik RS”, br. 44/03 i 36/06), člana 18. tačka 7. Statuta Republičke agencije za telekomunikacije (,,Službeni glasnik RS”, broj 78/05)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "120/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2008-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "120/2008",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d18545da-bd7c-4b60-be03-d20dea0b1151",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d18545da-bd7c-4b60-be03-d20dea0b1151?lawActId=419490",
+    "pis_guid": "d18545da-bd7c-4b60-be03-d20dea0b1151",
+    "pis_id": 419490,
+    "verzija_guid": "2B568DDC-AD79-47DE-B023-65750E65AFB4",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/ostalo/2008/120/1",
+    "glasnici_u_pis": [
+      "120/2008"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cee661fcf5ed1d9c21ecc0956896bcff43021a31ea122cd41cf96d2208d4fe8f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

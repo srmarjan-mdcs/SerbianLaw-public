@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-utvrdjivanju-programa-za-regulisanje-unutrasnjih-dugova",
+  "naziv": "Odluka o utvrđivanju Programa za regulisanje unutrašnjih dugova",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "29"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-05-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/92d7e794-919d-4b2a-a386-7fcbff7920b5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/92d7e794-919d-4b2a-a386-7fcbff7920b5?lawActId=407757",
+    "pis_guid": "92d7e794-919d-4b2a-a386-7fcbff7920b5",
+    "pis_id": 407757,
+    "verzija_guid": "BE3B6E4D-BAC6-433F-BFAA-94D040B6265E",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2001/31/8",
+    "glasnici_u_pis": [
+      "31/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a1201b06eb90e38eb21b5b4acc19b97447c97c7f351d54fcee69f26c308351f5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

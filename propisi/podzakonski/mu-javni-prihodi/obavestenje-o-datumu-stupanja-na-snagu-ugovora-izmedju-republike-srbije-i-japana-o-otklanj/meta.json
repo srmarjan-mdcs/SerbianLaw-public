@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-ugovora-izmedju-republike-srbije-i-japana-o-otklanj",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Ugovora između Republike Srbije i Japana o otklanjanju dvostrukog oporezivanja u odnosu na poreze na dohodak i sprečavanju poreske evazije i izbegavanja",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "23/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-11-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "23/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cd0e89e9-1b53-43a5-b106-4024ed43ee34",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cd0e89e9-1b53-43a5-b106-4024ed43ee34?lawActId=433043",
+    "pis_guid": "cd0e89e9-1b53-43a5-b106-4024ed43ee34",
+    "pis_id": 433043,
+    "verzija_guid": "B724D1E4-3B3C-4175-82E1-C9AEF000A5FB",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2021/23/2",
+    "glasnici_u_pis": [
+      "23/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5d8a7726b401b5643237780177d4925c1bbc5f3ac9e4c2ed23f4fbff21de785d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 582 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

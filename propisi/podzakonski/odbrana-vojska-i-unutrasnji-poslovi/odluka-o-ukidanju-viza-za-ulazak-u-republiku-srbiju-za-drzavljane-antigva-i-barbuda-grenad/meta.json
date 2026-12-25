@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-ukidanju-viza-za-ulazak-u-republiku-srbiju-za-drzavljane-antigva-i-barbuda-grenad",
+  "naziv": "Odluka o ukidanju viza za ulazak u Republiku Srbiju za državljane Antigva i Barbuda, Grenada i Komonvelt Dominika",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strancima",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "9. Boravak stranaca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "81/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-10-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "81/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f12c3db4-e244-42a9-b69f-45f9fea886a4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f12c3db4-e244-42a9-b69f-45f9fea886a4?lawActId=426888",
+    "pis_guid": "f12c3db4-e244-42a9-b69f-45f9fea886a4",
+    "pis_id": 426888,
+    "verzija_guid": "C7E27B7F-C6E9-46E1-912A-F2B029471949",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2018/81/5",
+    "glasnici_u_pis": [
+      "81/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dcf0a0f51cce49d441fc76a30a84b3249ded95d9631c4ae6ca26f11dfa811484",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 920 znakova"
+    }
+  ]
+}

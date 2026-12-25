@@ -1,0 +1,56 @@
+{
+  "id": "odluka-o-obrazovanju-saveta-za-implementaciju-strategije-razvoja-sistema-besplatne-pravne",
+  "naziv": "Odluka o obrazovanju Saveta za implementaciju Strategije razvoja sistema besplatne pravne pomoći u Republici Srbiji",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "102/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-12-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "102/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/81be2405-7880-498d-8494-7cf41daa590d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/81be2405-7880-498d-8494-7cf41daa590d?lawActId=410166",
+    "pis_guid": "81be2405-7880-498d-8494-7cf41daa590d",
+    "pis_id": 410166,
+    "verzija_guid": "4A5812EB-2A54-4969-85F9-85332E8AA542",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2011/102/2",
+    "glasnici_u_pis": [
+      "102/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8a7e92ad2cac74bc4da9d76970dd7f89cae87901de24dae09ea320c32a1d3c61",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

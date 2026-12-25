@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-broju-studenata-za-upis-u-prvu-godinu-studijskog-programa-osnovnih-akademskih-stu",
+  "naziv": "Odluka o broju studenata za upis u prvu godinu studijskog programa osnovnih akademskih studija koji se finansiraju iz budžeta Republike Srbije na Akademiji za nacionalnu bezbednost",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-visokom-obrazovanju",
+      "clanovi": [
+        "99"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1d2dc1ff-fe7a-4e68-94fc-0b7964c2b7c2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1d2dc1ff-fe7a-4e68-94fc-0b7964c2b7c2?lawActId=439812",
+    "pis_guid": "1d2dc1ff-fe7a-4e68-94fc-0b7964c2b7c2",
+    "pis_id": 439812,
+    "verzija_guid": "4b18763e-60fe-4d03-953d-fdfdabe64594",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/21/3",
+    "glasnici_u_pis": [
+      "21/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "38f957eb52ff67e4fb6073777c2967e1631cd119923d02acbb939d3d0bc26f4a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

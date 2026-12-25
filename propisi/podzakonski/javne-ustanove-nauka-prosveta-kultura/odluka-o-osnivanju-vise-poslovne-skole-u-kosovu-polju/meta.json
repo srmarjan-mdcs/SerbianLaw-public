@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-osnivanju-vise-poslovne-skole-u-kosovu-polju",
+  "naziv": "Odluka o osnivanju Više poslovne škole u Kosovu Polju",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 9. stav 1. Zakona o višoj školi („Službeni glasnik Republike Srbije”, br. 50/92, 39/93, 53/93, 67/93, 48/94 i 24/96)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "23/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-06-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "23/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0402e0de-9635-4abc-a934-13f1e60c10aa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0402e0de-9635-4abc-a934-13f1e60c10aa?lawActId=417802",
+    "pis_guid": "0402e0de-9635-4abc-a934-13f1e60c10aa",
+    "pis_id": 417802,
+    "verzija_guid": "7F5133AD-826E-4777-861E-67D5576D5053",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1998/23/3",
+    "glasnici_u_pis": [
+      "23/1998"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3487d99e182a7547f0532f5c53c441766ad7fa2b9502d7f460a2767c5dc00974",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

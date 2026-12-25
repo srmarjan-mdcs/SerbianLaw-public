@@ -1,0 +1,82 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-pracenje-realizacije-sporazuma-o-saradnji-izmedju-repu",
+  "naziv": "Odluka o obrazovanju Radne grupe za praćenje realizacije Sporazuma o saradnji između Republike Srbije i UGT Renewables",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "92/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-09-22"
+    },
+    {
+      "broj": "30/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-03-04"
+    },
+    {
+      "broj": "57/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-05-12"
+    },
+    {
+      "broj": "84/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-07-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "84/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b8161ade-d29e-4145-8fa5-55ec26fe1158",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b8161ade-d29e-4145-8fa5-55ec26fe1158?lawActId=434272",
+    "pis_guid": "b8161ade-d29e-4145-8fa5-55ec26fe1158",
+    "pis_id": 434272,
+    "verzija_guid": "635FAA7F-98BB-4BD5-8D09-3C968C61B791",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/92/4",
+    "glasnici_u_pis": [
+      "92/2021",
+      "30/2022",
+      "57/2022",
+      "84/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dc2c482584a368c863146f0120c253c0547bc8cd3431f4482e15e6795e853dad",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "odluka-o-utvrdjivanju-kuce-milana-jokica-u-bajinoj-basti-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju kuće Milana Jokića u Bajinoj Bašti za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kulturnom-nasledju",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2023. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "107/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-12-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "107/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9a350936-287d-4cf6-ba95-dcab127e2092",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9a350936-287d-4cf6-ba95-dcab127e2092?lawActId=436544",
+    "pis_guid": "9a350936-287d-4cf6-ba95-dcab127e2092",
+    "pis_id": 436544,
+    "verzija_guid": "8A591A89-87DA-42FE-8EED-576F8B39A07C",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/107/1",
+    "glasnici_u_pis": [
+      "107/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bbd40e489df46b7fa850477e7fa24452808ffb8c9575582ed151b9c06b54e3e4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

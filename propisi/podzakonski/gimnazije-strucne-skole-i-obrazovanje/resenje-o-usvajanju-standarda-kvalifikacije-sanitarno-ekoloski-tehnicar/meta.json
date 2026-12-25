@@ -1,0 +1,81 @@
+{
+  "id": "resenje-o-usvajanju-standarda-kvalifikacije-sanitarno-ekoloski-tehnicar",
+  "naziv": "Rešenje o usvajanju standarda kvalifikacije „Sanitarno-ekološki tehničar”",
+  "vrsta": "resenje",
+  "donosilac": "Ministar prosvete",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-nacionalnom-okviru-kvalifikacija-republike-srbije",
+      "clanovi": [
+        "29"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "PROPISI IZ OBLASTI PROSVETE",
+    "III GIMNAZIJE, STRUČNE ŠKOLE I OBRAZOVANjE ODRASLIH",
+    "4. Standardi kvalifikacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-05-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2f133f8b-1798-47d1-b0ff-2b5f4bb5e90a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2f133f8b-1798-47d1-b0ff-2b5f4bb5e90a?lawActId=437196",
+    "pis_guid": "2f133f8b-1798-47d1-b0ff-2b5f4bb5e90a",
+    "pis_id": 437196,
+    "verzija_guid": "dfd1d192-cb63-42a0-8fe8-ca1f1ffc9e1a",
+    "eli": "/eli/rep/pg/ministarstva/resenje/2024/4/6",
+    "glasnici_u_pis": [
+      "4/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1ebb8e4001404fe495939f4243fee453223d84fcf88801894d8f12a339ce8873",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 854 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

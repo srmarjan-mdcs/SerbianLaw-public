@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-utvrdjivanju-lokaliteta-crkviste-bogorodice-u-selu-stupelj-za-arheolosko-nalazist",
+  "naziv": "Odluka o utvrđivanju lokaliteta Crkvište Bogorodice u selu Štupelj za arheološko nalazište",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju ostalih kulturnih dobara:"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "32/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "32/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e30c17bf-2d55-45d8-b66b-3d26349e49a1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e30c17bf-2d55-45d8-b66b-3d26349e49a1?lawActId=421231",
+    "pis_guid": "e30c17bf-2d55-45d8-b66b-3d26349e49a1",
+    "pis_id": 421231,
+    "verzija_guid": "68671054-6861-4FEE-985E-72BC37FDFE33",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2001/32/20",
+    "glasnici_u_pis": [
+      "32/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "74eae130e8f2aa31871a8f32414a50e3a3ce924cc7e0941e66ffa238f03d2e44",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[32/2001].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "strategija-naucnog-i-tehnoloskog-razvoja-republike-srbije-za-period-od-2021-do-2025-godine",
+  "naziv": "Strategija naučnog i tehnološkog razvoja Republike Srbije za period od 2021. do 2025. godine „Moć znanja“",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-nauci-i-istrazivanjima",
+      "clanovi": [
+        "10"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-02-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4300c557-b718-47ee-97a9-ec01f9c7ccd5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4300c557-b718-47ee-97a9-ec01f9c7ccd5?lawActId=431673",
+    "pis_guid": "4300c557-b718-47ee-97a9-ec01f9c7ccd5",
+    "pis_id": 431673,
+    "verzija_guid": "7E6C6514-6D3C-45E6-93A3-5AF45F68BEC0",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2021/10/1",
+    "glasnici_u_pis": [
+      "10/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5deb0cddf3c89921086192edee58053f7b069567990ff0d2eb80bdbc5ac4a709",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (5); njihov tekst je u prilogu, bez podele na odredbe"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

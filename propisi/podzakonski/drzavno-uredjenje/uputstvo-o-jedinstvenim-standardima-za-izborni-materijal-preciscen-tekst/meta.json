@@ -1,0 +1,108 @@
+{
+  "id": "uputstvo-o-jedinstvenim-standardima-za-izborni-materijal-preciscen-tekst",
+  "naziv": "Uputstvo o jedinstvenim standardima za izborni materijal (prečišćen tekst) ",
+  "vrsta": "uputstvo",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zipr",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zinp",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "13. Izbori, referendum i narodna inicijativa"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "87/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "91/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "77/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "79/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "79/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7c341aff-68c2-4398-95b9-019b4502baf4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7c341aff-68c2-4398-95b9-019b4502baf4?lawActId=440509",
+    "pis_guid": "7c341aff-68c2-4398-95b9-019b4502baf4",
+    "pis_id": 440509,
+    "verzija_guid": "49aa6ef3-1fe2-4513-97e9-fe0377162279",
+    "eli": "/eli/rep/sgrs/izbornakomisija/uputstvo/2022/19/3",
+    "glasnici_u_pis": [
+      "19/2022",
+      "87/2023",
+      "91/2023",
+      "77/2026",
+      "79/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3ee4a7c452df197a796e0b39c608ddd82eb49f055e343972cafaaf53d74e2040",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[19/2022].datum_objave",
+      "sluzbeni_glasnik[87/2023].datum_objave",
+      "sluzbeni_glasnik[91/2023].datum_objave",
+      "sluzbeni_glasnik[77/2026].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 79/2026; registar: 19/2022, 87/2023, 91/2023, 77/2026, 79/2026"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

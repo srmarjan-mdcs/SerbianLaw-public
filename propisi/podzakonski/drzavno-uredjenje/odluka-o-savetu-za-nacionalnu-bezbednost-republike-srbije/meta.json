@@ -1,0 +1,76 @@
+{
+  "id": "odluka-o-savetu-za-nacionalnu-bezbednost-republike-srbije",
+  "naziv": "Odluka o Savetu za nacionalnu bezbednost Republike Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [
+        "62"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "ustav-rs",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-06-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "50/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e54610fd-f0d5-421d-a8d1-b5f7a75caecf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e54610fd-f0d5-421d-a8d1-b5f7a75caecf?lawActId=407747",
+    "pis_guid": "e54610fd-f0d5-421d-a8d1-b5f7a75caecf",
+    "pis_id": 407747,
+    "verzija_guid": "53B9B87A-EEB1-4280-B57B-1926E28A5E44",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2007/50/2",
+    "glasnici_u_pis": [
+      "50/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cc3c9f60f032bdac5e33f1adf738b052fc7d64874aa0104f6ec059e05e951e16",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

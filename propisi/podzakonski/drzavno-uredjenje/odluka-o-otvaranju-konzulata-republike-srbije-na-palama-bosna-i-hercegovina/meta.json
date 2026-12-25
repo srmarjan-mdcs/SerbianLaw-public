@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-otvaranju-konzulata-republike-srbije-na-palama-bosna-i-hercegovina",
+  "naziv": "Odluka o otvaranju Konzulata Republike Srbije na Palama, Bosna i Hercegovina",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-11-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b437e1ea-dfc9-418c-b106-dd4196f7aabb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b437e1ea-dfc9-418c-b106-dd4196f7aabb?lawActId=436479",
+    "pis_guid": "b437e1ea-dfc9-418c-b106-dd4196f7aabb",
+    "pis_id": 436479,
+    "verzija_guid": "78D720E7-4CA9-499F-9117-1DE74DB70110",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/101/2",
+    "glasnici_u_pis": [
+      "101/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a1780b46006dc44d88aaa7f1eef61c38fbc8875b0603259ffc6710c73ef0a58c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 904 znakova"
+    }
+  ]
+}

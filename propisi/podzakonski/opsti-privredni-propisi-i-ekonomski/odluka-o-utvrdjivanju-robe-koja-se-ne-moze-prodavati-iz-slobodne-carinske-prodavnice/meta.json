@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-utvrdjivanju-robe-koja-se-ne-moze-prodavati-iz-slobodne-carinske-prodavnice",
+  "naziv": "Odluka o utvrđivanju robe koja se ne može prodavati iz slobodne carinske prodavnice",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnotrgovinskom-poslovanju",
+      "clanovi": [
+        "51"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "7. Spoljnotrgovinsko poslovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/1990",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1990-03-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/1990",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d40df3f2-e009-46e5-b61e-9d133e7c39f7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d40df3f2-e009-46e5-b61e-9d133e7c39f7?lawActId=424101",
+    "pis_guid": "d40df3f2-e009-46e5-b61e-9d133e7c39f7",
+    "pis_id": 424101,
+    "verzija_guid": "FBE27DF7-6F81-447E-BF24-CA05363E1B7F",
+    "eli": "/eli/rep/slsfrj/vlada/odluka/1990/11/4",
+    "glasnici_u_pis": [
+      "11/1990"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c966731038aacb670029310584f1668eacac9949b31b8028ca963ac57a071a6d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 997 znakova"
+    }
+  ]
+}

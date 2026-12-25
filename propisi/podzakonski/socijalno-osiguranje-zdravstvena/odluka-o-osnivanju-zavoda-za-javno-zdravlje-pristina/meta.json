@@ -1,0 +1,69 @@
+{
+  "id": "odluka-o-osnivanju-zavoda-za-javno-zdravlje-pristina",
+  "naziv": "Odluka o osnivanju Zavoda za javno zdravlje Priština",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "46",
+        "48"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "3. Osnivački akti zdravstvenih ustanova"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-06-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/99536c8b-8a36-4e0e-a800-2dcfa80fc3e5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/99536c8b-8a36-4e0e-a800-2dcfa80fc3e5?lawActId=425434",
+    "pis_guid": "99536c8b-8a36-4e0e-a800-2dcfa80fc3e5",
+    "pis_id": 425434,
+    "verzija_guid": "01AA882B-6FEC-4BA7-BAB5-616012C234A3",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2006/51/28",
+    "glasnici_u_pis": [
+      "51/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cd54d6594c1befd0396ce7e7712d033b45b74a371ccff1f6bfcc19da4bfdd349",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-utvrdjivanju-kapele-vujin-na-pravoslavnom-groblju-u-crnoj-bari-za-spomenik-kultur",
+  "naziv": "Odluka o utvrđivanju kapele Vujin na pravoslavnom groblju u Crnoj Bari za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2003. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ac65c6a0-9a11-4081-969f-3bdd0374e933",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ac65c6a0-9a11-4081-969f-3bdd0374e933?lawActId=420814",
+    "pis_guid": "ac65c6a0-9a11-4081-969f-3bdd0374e933",
+    "pis_id": 420814,
+    "verzija_guid": "B150C26A-55EE-4E61-BBFF-A1D11AE2496D",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2003/2/5",
+    "glasnici_u_pis": [
+      "2/2003"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e52e6b647fddd1f4025720fe1f56296c23b0939cb89c4530d3b77f420fbe07f3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[2/2003].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 2/2003"
+    }
+  ]
+}

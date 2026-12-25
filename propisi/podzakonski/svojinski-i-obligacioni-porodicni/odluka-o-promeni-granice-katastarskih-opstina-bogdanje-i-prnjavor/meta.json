@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-promeni-granice-katastarskih-opstina-bogdanje-i-prnjavor",
+  "naziv": "Odluka o promeni granice katastarskih opština Bogdanje i Prnjavor",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "45/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-05-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "45/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dc4340ee-8cae-4c6b-afb4-6a3b3616719f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dc4340ee-8cae-4c6b-afb4-6a3b3616719f?lawActId=416906",
+    "pis_guid": "dc4340ee-8cae-4c6b-afb4-6a3b3616719f",
+    "pis_id": 416906,
+    "verzija_guid": "BBE4F525-D38A-4934-A86F-C6121BA17975",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2005/45/1",
+    "glasnici_u_pis": [
+      "45/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "247ad951bd1e48de2ccea4cabac4410b15083176f843a922195bf80efb21f3ae",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-odredjivanju-zabranjenih-zona",
+  "naziv": "Odluka o određivanju zabranjenih zona",
+  "vrsta": "odluka",
+  "donosilac": "Savezni izvršno veće",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 179. stav 3. Zakona o opštenarodnoj odbrani („Službeni list SFRJ“, br. 21/82)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/1985",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1985-09-06"
+    },
+    {
+      "broj": "13/1991",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1991-02-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/1991",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d06dfd94-708e-4375-9dc0-fea37f20bd73",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d06dfd94-708e-4375-9dc0-fea37f20bd73?lawActId=401859",
+    "pis_guid": "d06dfd94-708e-4375-9dc0-fea37f20bd73",
+    "pis_id": 401859,
+    "verzija_guid": "1F63F989-E380-4DC5-89BD-70992B45A464",
+    "eli": "/eli/rep/slsfrj/vlada/odluka/1985/46/2",
+    "glasnici_u_pis": [
+      "46/1985",
+      "13/1991"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d1672eb4b36ef80582d3ad84b54c2e95bf66f7f842656b3522bedbff5690d162",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

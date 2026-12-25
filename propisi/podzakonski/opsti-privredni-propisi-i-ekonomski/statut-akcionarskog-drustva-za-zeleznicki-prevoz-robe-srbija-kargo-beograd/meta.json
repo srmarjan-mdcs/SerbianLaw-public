@@ -1,0 +1,67 @@
+{
+  "id": "statut-akcionarskog-drustva-za-zeleznicki-prevoz-robe-srbija-kargo-beograd",
+  "naziv": "Statut Akcionarskog društva za železnički prevoz robe „Srbija Kargo”, Beograd",
+  "vrsta": "statut",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "11",
+        "246",
+        "247"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "60/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-07-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "60/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7162e388-d6ab-40a9-8d86-5773062c1fe9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7162e388-d6ab-40a9-8d86-5773062c1fe9?lawActId=417971",
+    "pis_guid": "7162e388-d6ab-40a9-8d86-5773062c1fe9",
+    "pis_id": 417971,
+    "verzija_guid": "0E9ADF33-DD68-4176-BCBD-014DF76D0846",
+    "eli": "/eli/rep/sgrs/vlada/ostalo/2015/60/2",
+    "glasnici_u_pis": [
+      "60/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "72ae7b124f4a996fb6758b6fbf6ae29d7aa60c0ccd036b35cde8a8e0eb02c558",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

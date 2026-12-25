@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-otvaranju-generalnog-konzulata-republike-srbije-u-kampali-republika-uganda",
+  "naziv": "Odluka o otvaranju Generalnog konzulata Republike Srbije u Kampali, Republika Uganda",
+  "vrsta": "odluka",
+  "donosilac": "Ha osnovu člana 23. stav 1. Zakona o spoljnim poslovima („Službeni glasnik RS”, br. 116/07, 126/07 – ispravka i 41/09) i člana 43. stav 1. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 7/14 – US i 44/14), Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "98/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "98/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f77ce16f-b754-414d-8cb1-6eeb1b48cb4d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f77ce16f-b754-414d-8cb1-6eeb1b48cb4d?lawActId=418969",
+    "pis_guid": "f77ce16f-b754-414d-8cb1-6eeb1b48cb4d",
+    "pis_id": 418969,
+    "verzija_guid": "1F18EFD8-31D5-43E7-884E-C323B39C8E09",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2016/98/1",
+    "glasnici_u_pis": [
+      "98/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fb0c4b9a2f72e92834b6bcddcb068053a0b36b7d7d47d81f7dd8855587e57709",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 898 znakova"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

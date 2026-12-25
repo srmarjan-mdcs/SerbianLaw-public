@@ -1,0 +1,66 @@
+{
+  "id": "memorandum-o-razumevanju-o-saradnji-u-oblasti-turizma-izmedju-ministarstva-trgovine-turizm-5-2015",
+  "naziv": "Memorandum o razumevanju o saradnji u oblasti turizma između Ministarstva trgovine, turizma i telekomunikacija Republike Srbije i Sekretarijata za turizam i kulturu Abu Dabija",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "2. Turizam i ugostiteljstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7bd1ea4e-3c83-46ab-ba83-3784a53bd70b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7bd1ea4e-3c83-46ab-ba83-3784a53bd70b?lawActId=413317",
+    "pis_guid": "7bd1ea4e-3c83-46ab-ba83-3784a53bd70b",
+    "pis_id": 413317,
+    "verzija_guid": "AE53E1FC-68F4-4116-B2D8-BC984093FCED",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2015/5/1",
+    "glasnici_u_pis": [
+      "5/2015"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "611115a89173aea5d9c06fae227dbc093d539264db32f3d38a161315d5db9cf3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[5/2015].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 15/2014; registar: 5/2015"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

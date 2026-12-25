@@ -1,0 +1,85 @@
+{
+  "id": "odluka-o-osnivanju-pocetku-i-prestanku-rada-carinarnica-carinskih-ispostava-odseka-i-carin",
+  "naziv": "Odluka o osnivanju, početku i prestanku rada carinarnica, carinskih ispostava, odseka i carinskih referata",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-carinskoj-sluzbi",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-05-22"
+    },
+    {
+      "broj": "123/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "123/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/73454ce2-3257-4b41-a878-24f2caf8fd15",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/73454ce2-3257-4b41-a878-24f2caf8fd15?lawActId=440918",
+    "pis_guid": "73454ce2-3257-4b41-a878-24f2caf8fd15",
+    "pis_id": 440918,
+    "verzija_guid": "cfb1b202-c256-4fa1-a7d4-e5a7b61b95e9",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/48/1",
+    "glasnici_u_pis": [
+      "48/2026",
+      "123/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2cab9426559684b48218396cb4613e76225ff01857995c25db9a8e58a9d623e1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[123/2026].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 48/2026; registar: 48/2026, 123/2026"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "poslovnik-o-uredjenju-i-radu-vrhovnog-kasacionog-suda",
+  "naziv": "Poslovnik o uređenju i radu Vrhovnog kasacionog suda",
+  "vrsta": "poslovnik",
+  "donosilac": "Opšta sednica Vrhovnog kasacionog suda održana 14. maja 2010. godine",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-uredjenju-sudova",
+      "clanovi": [
+        "44",
+        "50"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "1. Sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-06-01"
+    },
+    {
+      "broj": "51/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-05-12"
+    },
+    {
+      "broj": "41/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-04-21"
+    },
+    {
+      "broj": "62/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-07-13"
+    },
+    {
+      "broj": "74/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-10-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "74/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a63e67a4-e5ab-4c8a-b67c-c0443d2e8656",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a63e67a4-e5ab-4c8a-b67c-c0443d2e8656?lawActId=426766",
+    "pis_guid": "a63e67a4-e5ab-4c8a-b67c-c0443d2e8656",
+    "pis_id": 426766,
+    "verzija_guid": "947D4129-ED13-4934-BED0-56CEFEE08383",
+    "eli": "/eli/rep/sgrs/pravosudje/odluka/2010/37/1",
+    "glasnici_u_pis": [
+      "37/2010",
+      "51/2014",
+      "41/2016",
+      "62/2016",
+      "74/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4134a2c396f4cb06e123343f0c1c834b0d025a0cd4525c21d4dd060999abfebd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

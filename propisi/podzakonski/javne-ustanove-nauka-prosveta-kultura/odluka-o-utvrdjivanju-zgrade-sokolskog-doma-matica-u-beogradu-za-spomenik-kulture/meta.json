@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-utvrdjivanju-zgrade-sokolskog-doma-matica-u-beogradu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju zgrade Sokolskog doma „Matica“ u Beogradu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2007. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-03-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a1213f6c-344e-4565-8357-4ad76a2e54d4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a1213f6c-344e-4565-8357-4ad76a2e54d4?lawActId=420737",
+    "pis_guid": "a1213f6c-344e-4565-8357-4ad76a2e54d4",
+    "pis_id": 420737,
+    "verzija_guid": "CB1B097A-708D-4354-9D70-23FEC649BBD8",
+    "eli": null,
+    "glasnici_u_pis": [
+      "30/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e48281da1d70441e5e444d3dbbf39e843e390c9569fedcdbe6eab0bcfbf1e009",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

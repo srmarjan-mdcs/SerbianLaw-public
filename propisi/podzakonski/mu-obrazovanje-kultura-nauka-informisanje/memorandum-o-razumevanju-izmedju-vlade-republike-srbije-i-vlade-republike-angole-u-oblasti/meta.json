@@ -1,0 +1,62 @@
+{
+  "id": "memorandum-o-razumevanju-izmedju-vlade-republike-srbije-i-vlade-republike-angole-u-oblasti",
+  "naziv": "Memorandum o razumevanju između Vlade Republike Srbije i Vlade Republike Angole u oblasti sporta",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.2 Akti objavljeni u periodu od 2021. do 2025."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2033afc7-a8da-4491-b170-cc4c42c21f82",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2033afc7-a8da-4491-b170-cc4c42c21f82?lawActId=436670",
+    "pis_guid": "2033afc7-a8da-4491-b170-cc4c42c21f82",
+    "pis_id": 436670,
+    "verzija_guid": "B3105C5E-8FDF-4748-8167-94062F43D6B1",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2023/7/1",
+    "glasnici_u_pis": [
+      "7/2023"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "156eb1064c727867e5914970409bb1e5dad74dc0c1d1fad833f348e8a65b500e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

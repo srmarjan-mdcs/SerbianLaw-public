@@ -1,0 +1,90 @@
+{
+  "id": "odluka-o-obrazovanju-fonda-za-podsticanje-razvoja-poljoprivredne-proizvodnje-u-republici",
+  "naziv": "Odluka o obrazovanju Fonda za podsticanje razvoja poljoprivredne proizvodnje u Republici",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-budzetskom-sistemu",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "115/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-12-27"
+    },
+    {
+      "broj": "98/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-12-24"
+    },
+    {
+      "broj": "33/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-05-17"
+    },
+    {
+      "broj": "118/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-09-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "118/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f795eac4-53f3-4ad6-9273-199d74b92ca2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f795eac4-53f3-4ad6-9273-199d74b92ca2?lawActId=430988",
+    "pis_guid": "f795eac4-53f3-4ad6-9273-199d74b92ca2",
+    "pis_id": 430988,
+    "verzija_guid": "CF7364C3-E808-4381-8989-4DEDC90E2319",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2005/115/1",
+    "glasnici_u_pis": [
+      "115/2005",
+      "98/2010",
+      "33/2011",
+      "118/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "05fe7de08b36fb5ded1532a1fe97efbcb462076d0e6f46b68d20e09412ab8d45",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

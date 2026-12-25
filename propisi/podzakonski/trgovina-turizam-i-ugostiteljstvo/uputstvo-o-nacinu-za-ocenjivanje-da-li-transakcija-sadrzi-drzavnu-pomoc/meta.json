@@ -1,0 +1,77 @@
+{
+  "id": "uputstvo-o-nacinu-za-ocenjivanje-da-li-transakcija-sadrzi-drzavnu-pomoc",
+  "naziv": "Uputstvo o načinu za ocenjivanje da li transakcija sadrži državnu pomoć",
+  "vrsta": "uputstvo",
+  "donosilac": "Savet Komisije za kontrolu državne pomoći",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kontroli-drzavne-pomoci",
+      "clanovi": [
+        "6",
+        "10",
+        "11"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Statut Komisije za kontrolu državne pomoći",
+      "pis_id": 433391,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "3. Zaštita konkurencije i kontrola državne pomoći"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "34/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-04-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "34/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6ef508d2-c3ad-4006-91d2-3a8173744555",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6ef508d2-c3ad-4006-91d2-3a8173744555?lawActId=435431",
+    "pis_guid": "6ef508d2-c3ad-4006-91d2-3a8173744555",
+    "pis_id": 435431,
+    "verzija_guid": "36FFF713-4B05-4AEB-B52E-09CE3870BDE1",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/uputstvo/2023/34/1",
+    "glasnici_u_pis": [
+      "34/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cb108455ed8e779bb21d0e20af8f328c0072d1b03a7887e2852237ad074347c1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

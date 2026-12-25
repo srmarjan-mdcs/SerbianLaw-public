@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-ucestalosti-nacinu-i-standardizovanoj-formi-izvestavanja-kastodi-banke-i-nacinu-u",
+  "naziv": "Odluka o učestalosti, načinu i standardizovanoj formi izveštavanja kastodi banke i načinu usaglašavanja razlika između obračunatih vrednosti, odnosno prinosa dobrovoljnog penzijskog fonda",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-dobrovoljnim-penzijskim-fondovima-i-penzijskim-planovima",
+      "clanovi": [
+        "64"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-03-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "26/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/255af1f3-89e8-4414-9ed6-bc85cd35a51b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/255af1f3-89e8-4414-9ed6-bc85cd35a51b?lawActId=423698",
+    "pis_guid": "255af1f3-89e8-4414-9ed6-bc85cd35a51b",
+    "pis_id": 423698,
+    "verzija_guid": "6983751F-A371-4493-828D-EBFAEBBA4E93",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2006/26/3",
+    "glasnici_u_pis": [
+      "26/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7265ea9be85cfdf89100dbb985bf342d6c44bce10a550cc0a9b3b6d783d915d6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

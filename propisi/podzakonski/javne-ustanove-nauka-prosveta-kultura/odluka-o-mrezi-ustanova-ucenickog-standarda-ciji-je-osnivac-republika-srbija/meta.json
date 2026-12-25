@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-mrezi-ustanova-ucenickog-standarda-ciji-je-osnivac-republika-srbija",
+  "naziv": "Odluka o mreži ustanova učeničkog standarda čiji je osnivač Republika Srbija",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-ucenickom-i-studentskom-standardu",
+      "clanovi": [
+        "25"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "8. Učenički i studentski standard"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-02-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8bd14ba3-4128-4c3a-bff6-8185d2676fd1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8bd14ba3-4128-4c3a-bff6-8185d2676fd1?lawActId=438197",
+    "pis_guid": "8bd14ba3-4128-4c3a-bff6-8185d2676fd1",
+    "pis_id": 438197,
+    "verzija_guid": "cb085d2e-42ae-4383-935d-ae114e348ea9",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2025/12/4",
+    "glasnici_u_pis": [
+      "12/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8621656431f7340cb3da85ef7cf08794ddc8b35d617fd6234e101a47cc667f55",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

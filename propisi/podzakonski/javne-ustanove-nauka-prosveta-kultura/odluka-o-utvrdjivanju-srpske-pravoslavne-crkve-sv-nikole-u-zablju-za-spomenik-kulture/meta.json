@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-utvrdjivanju-srpske-pravoslavne-crkve-sv-nikole-u-zablju-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju srpske pravoslavne crkve Sv. Nikole u Žablju za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2000. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2000",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2000",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a636aa76-6c64-4bb9-8106-fd30fea67b1a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a636aa76-6c64-4bb9-8106-fd30fea67b1a?lawActId=420949",
+    "pis_guid": "a636aa76-6c64-4bb9-8106-fd30fea67b1a",
+    "pis_id": 420949,
+    "verzija_guid": "6C52B869-6E58-4ED6-9D28-65805AE66869",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2000/5/53",
+    "glasnici_u_pis": [
+      "5/2000"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "77b76cd1318926cac9a0d34bf9de09563a3c77d763cac1a37d6c08d091ce4e14",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[5/2000].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

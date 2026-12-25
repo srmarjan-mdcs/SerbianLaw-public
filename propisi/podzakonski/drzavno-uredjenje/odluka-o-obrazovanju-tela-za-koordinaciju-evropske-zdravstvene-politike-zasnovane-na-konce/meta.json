@@ -1,0 +1,56 @@
+{
+  "id": "odluka-o-obrazovanju-tela-za-koordinaciju-evropske-zdravstvene-politike-zasnovane-na-konce",
+  "naziv": "Odluka o obrazovanju Tela za koordinaciju evropske zdravstvene politike zasnovane na konceptu – „Zdravlje u svim politikama”",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "123/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "123/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/91095452-8b71-4a66-a5d2-f6a3b2e43fb6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/91095452-8b71-4a66-a5d2-f6a3b2e43fb6?lawActId=407792",
+    "pis_guid": "91095452-8b71-4a66-a5d2-f6a3b2e43fb6",
+    "pis_id": 407792,
+    "verzija_guid": "9436B830-9738-4083-98C2-F876A105D73E",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2012/123/1",
+    "glasnici_u_pis": [
+      "123/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c7f24e0616344250f5f23f7740e55287048d83c0789406e5dcf90485982ecce1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

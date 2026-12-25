@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-izdavanju-obveznica-republike-srbije-radi-izmirenja-obaveza-prema-narodnoj-banci",
+  "naziv": "Odluka o izdavanju obveznica Republike Srbije radi izmirenja obaveza prema Narodnoj banci Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-izmirivanju-obaveza-republike-srbije-prema-narodnoj-banci-srbije",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "4. Javni zajmovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "139/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "139/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3544a7f4-79e0-415a-a391-177ea6afefd3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3544a7f4-79e0-415a-a391-177ea6afefd3?lawActId=419968",
+    "pis_guid": "3544a7f4-79e0-415a-a391-177ea6afefd3",
+    "pis_id": 419968,
+    "verzija_guid": "F4E51288-BC9E-452A-AD1C-D7AA6812A309",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2004/139/1",
+    "glasnici_u_pis": [
+      "139/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2f59504f595e1130e3fbc8e66ed641011cb7bc167f24b04b7b1346cc2180124a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

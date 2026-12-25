@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-bezbednost-dece-na-internetu",
+  "naziv": "Odluka o obrazovanju Radne grupe za bezbednost dece na internetu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "39/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-05-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "39/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e25ee17d-c527-43d9-a3e5-1b7ecfd79e4a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e25ee17d-c527-43d9-a3e5-1b7ecfd79e4a?lawActId=435502",
+    "pis_guid": "e25ee17d-c527-43d9-a3e5-1b7ecfd79e4a",
+    "pis_id": 435502,
+    "verzija_guid": "60C40F1D-0261-472C-99D1-0FBB50105F99",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/39/5",
+    "glasnici_u_pis": [
+      "39/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3b41c063f1904bc0a6166890ffa83421a0387044a774f4ce63caf8635879ca88",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

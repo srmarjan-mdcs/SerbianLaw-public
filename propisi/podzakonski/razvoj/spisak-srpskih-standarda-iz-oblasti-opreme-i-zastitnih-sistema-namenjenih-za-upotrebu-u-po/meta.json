@@ -1,0 +1,76 @@
+{
+  "id": "spisak-srpskih-standarda-iz-oblasti-opreme-i-zastitnih-sistema-namenjenih-za-upotrebu-u-po",
+  "naziv": "Spisak srpskih standarda iz oblasti opreme i zaštitnih sistema namenjenih za upotrebu u potencijalno eksplozivnim atmosferama",
+  "vrsta": "spisak",
+  "donosilac": "Ministar privrede",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-tehnickim-zahtevima-za-proizvode-i-ocenjivanju-usaglasenosti",
+      "clanovi": [
+        "7"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Pravilnik o opremi i zaštitnim sistemima namenjenim za upotrebu u potencijalno eksplozivnim atmosferama",
+      "pis_id": 430051,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "2. Tehnički zahtevi za proizvode i ocenjivanje usaglašenosti"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-02-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f8372a6f-5ac5-4c5e-90c0-11c926c981d3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f8372a6f-5ac5-4c5e-90c0-11c926c981d3?lawActId=433504",
+    "pis_guid": "f8372a6f-5ac5-4c5e-90c0-11c926c981d3",
+    "pis_id": 433504,
+    "verzija_guid": "743852BE-AB1E-4CA9-9FCF-21C35B2AED32",
+    "eli": "/eli/rep/sgrs/ministarstva/spisak/2022/12/1",
+    "glasnici_u_pis": [
+      "12/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "88fc589411ac5736880e636c09bd822ea004790d925210ea826a1e67d2814058",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

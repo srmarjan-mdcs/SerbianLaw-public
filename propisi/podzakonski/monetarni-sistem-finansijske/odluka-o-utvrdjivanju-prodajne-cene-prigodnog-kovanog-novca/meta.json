@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-utvrdjivanju-prodajne-cene-prigodnog-kovanog-novca",
+  "naziv": "Odluka o utvrđivanju prodajne cene prigodnog kovanog novca",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "21"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "6. Izdavanje, osnovna obeležja i puštanje u opticaj novčanica, kovanog novca i prigodnog kovanog novca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "78/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-07-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "78/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ee1e4a21-a4ee-47db-8811-541c3a6bfd34",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ee1e4a21-a4ee-47db-8811-541c3a6bfd34?lawActId=407984",
+    "pis_guid": "ee1e4a21-a4ee-47db-8811-541c3a6bfd34",
+    "pis_id": 407984,
+    "verzija_guid": "347C79DE-4C9B-47CD-92C6-D9560B91CB5B",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2004/78/2",
+    "glasnici_u_pis": [
+      "78/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4c07d75f643a4fa1d6a335e175d8bcf2cd7676cd684ac85da2c15c656c4cd739",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

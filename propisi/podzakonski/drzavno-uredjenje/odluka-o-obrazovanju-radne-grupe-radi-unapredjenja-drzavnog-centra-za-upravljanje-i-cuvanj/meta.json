@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-radi-unapredjenja-drzavnog-centra-za-upravljanje-i-cuvanj",
+  "naziv": "Odluka o obrazovanju Radne grupe radi unapređenja Državnog centra za upravljanje i čuvanje podataka kroz saradnju sa Oracle",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "106/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-12-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "106/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/745d10c1-4abd-40ed-9411-809b8e1cdbcc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/745d10c1-4abd-40ed-9411-809b8e1cdbcc?lawActId=438070",
+    "pis_guid": "745d10c1-4abd-40ed-9411-809b8e1cdbcc",
+    "pis_id": 438070,
+    "verzija_guid": "ac2e9b08-d817-450f-8162-03e42d26229c",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2024/106/6",
+    "glasnici_u_pis": [
+      "106/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e99cc30844d419472f8b53a70fbecaa5e5b359f4ce8b404bc6f70743526d6ae2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

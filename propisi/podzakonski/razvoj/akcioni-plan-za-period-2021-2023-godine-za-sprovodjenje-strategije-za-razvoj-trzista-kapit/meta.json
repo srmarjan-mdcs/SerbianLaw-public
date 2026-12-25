@@ -1,0 +1,66 @@
+{
+  "id": "akcioni-plan-za-period-2021-2023-godine-za-sprovodjenje-strategije-za-razvoj-trzista-kapit",
+  "naziv": "Akcioni plan za period 2021–2023. godine za sprovođenje Strategije za razvoj tržišta kapitala za period od 2021. do 2026. godine",
+  "vrsta": "akcioni",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "118/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-12-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "118/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dce91806-e339-4788-9d9d-ed6130681973",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dce91806-e339-4788-9d9d-ed6130681973?lawActId=433143",
+    "pis_guid": "dce91806-e339-4788-9d9d-ed6130681973",
+    "pis_id": 433143,
+    "verzija_guid": "EDC0AAFB-D699-4225-B4FC-1FDAAF09804B",
+    "eli": "/eli/rep/sgrs/vlada/drugiakt/2021/118/1",
+    "glasnici_u_pis": [
+      "118/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3043b524fdbf68514bc6fc1a6b18a4c407843fbb2c689bf2287f13c8f9ccb088",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

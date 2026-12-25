@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-primeni-posebnog-kolektivnog-ugovora-za-delatnost-putne-privrede-republike-srbije-2018",
+  "naziv": "Odluka o primeni Posebnog kolektivnog ugovora za delatnost putne privrede Republike Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-radu",
+      "clanovi": [
+        "257"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "6. Kolektivni ugovori"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-06-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "46/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7c96cc6b-a747-4a0a-a556-ef5062cb5e08",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7c96cc6b-a747-4a0a-a556-ef5062cb5e08?lawActId=426133",
+    "pis_guid": "7c96cc6b-a747-4a0a-a556-ef5062cb5e08",
+    "pis_id": 426133,
+    "verzija_guid": "C667021F-8B78-4021-8970-CB3757900F7C",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2018/46/2",
+    "glasnici_u_pis": [
+      "46/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ded95066d8e5f860c339236e244c901ecce97506aaaf27e6cd7b221f4e9935a4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 965 znakova"
+    }
+  ]
+}

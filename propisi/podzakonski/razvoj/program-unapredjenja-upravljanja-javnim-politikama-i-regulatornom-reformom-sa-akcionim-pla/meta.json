@@ -1,0 +1,78 @@
+{
+  "id": "program-unapredjenja-upravljanja-javnim-politikama-i-regulatornom-reformom-sa-akcionim-pla",
+  "naziv": "Program unapređenja upravljanja javnim politikama i regulatornom reformom sa Akcionim planom za period 2021–2025.",
+  "vrsta": "program",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "10",
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "113/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-11-29"
+    },
+    {
+      "broj": "106/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-12-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "106/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/61e7d17e-52f6-4653-a7ff-0f758ab62c62",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/61e7d17e-52f6-4653-a7ff-0f758ab62c62?lawActId=438075",
+    "pis_guid": "61e7d17e-52f6-4653-a7ff-0f758ab62c62",
+    "pis_id": 438075,
+    "verzija_guid": "1e29f94c-d50c-42ae-a897-a4dcdda3450f",
+    "eli": "/eli/rep/sgrs/vlada/drugiakt/2021/113/1",
+    "glasnici_u_pis": [
+      "113/2021",
+      "106/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "35a90c06f8610acd37779dc1c1d58ab27c993c937836012b3004bb943da58f01",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (5); njihov tekst je u prilogu, bez podele na odredbe"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

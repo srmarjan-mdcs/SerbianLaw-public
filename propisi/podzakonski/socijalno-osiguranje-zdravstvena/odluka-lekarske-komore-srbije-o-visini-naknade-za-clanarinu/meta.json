@@ -1,0 +1,65 @@
+{
+  "id": "odluka-lekarske-komore-srbije-o-visini-naknade-za-clanarinu",
+  "naziv": "Odluka Lekarske komore Srbije o visini naknade za članarinu ",
+  "vrsta": "odluka",
+  "donosilac": "Skupština Lekarske komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-komorama-zdravstvenih-radnika",
+      "clanovi": [
+        "7"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "8. Komore zdravstvenih radnika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "29/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-03-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "29/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fdb05cba-9a12-4e61-9194-b6a5e0fa92e2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fdb05cba-9a12-4e61-9194-b6a5e0fa92e2?lawActId=422224",
+    "pis_guid": "fdb05cba-9a12-4e61-9194-b6a5e0fa92e2",
+    "pis_id": 422224,
+    "verzija_guid": "C6F8AB40-44B8-49EC-894F-EAB7783B91BD",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2017/29/1",
+    "glasnici_u_pis": [
+      "29/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "588e3ef60ccc781c539929b605c1fe0e64e781fffe8fd4ae1425e2808cefb9c0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

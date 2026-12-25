@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sporazuma-izmedju-ministarstva-unutrasnjih-poslova",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sporazuma između Ministarstva unutrašnjih poslova Republike Srbije i Ministarstva za zaštitu građana Republike Grčke o uspostavljanju zajedničkih patrola radi zaštite javnog reda u odmaralištima u Republici Srbiji i Republici Grčkoj",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "4. Policijska saradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-09-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/41d69e0e-db89-4229-9ace-777056078829",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/41d69e0e-db89-4229-9ace-777056078829?lawActId=440569",
+    "pis_guid": "41d69e0e-db89-4229-9ace-777056078829",
+    "pis_id": 440569,
+    "verzija_guid": "9888ef26-51d7-47f4-9a9e-c19edc67ec59",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2026/7/4",
+    "glasnici_u_pis": [
+      "7/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bb1cbd9f136e1ba685a271a803ee0023be7473acab9bb8c96d8b602621ad2039",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 665 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

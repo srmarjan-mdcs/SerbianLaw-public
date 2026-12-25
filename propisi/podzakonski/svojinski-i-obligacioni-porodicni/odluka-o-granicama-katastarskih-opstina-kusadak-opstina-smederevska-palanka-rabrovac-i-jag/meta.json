@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-granicama-katastarskih-opstina-kusadak-opstina-smederevska-palanka-rabrovac-i-jag",
+  "naziv": "Odluka o granicama katastarskih opština Kusadak (opština Smederevska Palanka), Rabrovac i Jagnjilo (opština Mladenovac), kao teritorijalnoj granici opština Smederevska Palanka i Mladenovac",
+  "vrsta": "odluka",
+  "donosilac": "Skupština Socijalističke Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 40. stav 2. Zakona o premeru i katastru zemljišta („Službeni glasnik SRS”, br. 11/76, 27/77, 21/78 i 24/84), u vezi sa članom 3. stav 3. Zakona o teritorijalnoj organizaciji opština („Službeni glasnik SR Srbije”, br. 31/77, 16/79 i 25/79), i člana 123. Poslovnika Skupštine Socijalističke Republike Srbije",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/1988",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1988-05-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/1988",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e15e291f-2758-440d-bac6-e4162c2d0dec",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e15e291f-2758-440d-bac6-e4162c2d0dec?lawActId=416972",
+    "pis_guid": "e15e291f-2758-440d-bac6-e4162c2d0dec",
+    "pis_id": 416972,
+    "verzija_guid": "3A037132-D22B-4331-A73A-D8B7C412E947",
+    "eli": "/eli/rep/sgsrs/skupstina/odluka/1988/17/1",
+    "glasnici_u_pis": [
+      "17/1988"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b23f5aeff37b5c89a90488dda3c377de343badcfdee348378910b57b19e12bb6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

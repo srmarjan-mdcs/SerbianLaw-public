@@ -1,0 +1,60 @@
+{
+  "id": "zakljucak-o-usvajanju-protokola-o-primopredaji-duznosti-u-organima-drzavne-uprave",
+  "naziv": "Zaključak (o usvajanju Protokola o primopredaji dužnosti u organima državne uprave)",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "76/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-08-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "76/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/75840411-c651-4539-97d4-1f4ceaef8fc3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/75840411-c651-4539-97d4-1f4ceaef8fc3?lawActId=418686",
+    "pis_guid": "75840411-c651-4539-97d4-1f4ceaef8fc3",
+    "pis_id": 418686,
+    "verzija_guid": "C70289E2-7EAC-44E9-931B-CC85B757E21D",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2012/76/1",
+    "glasnici_u_pis": [
+      "76/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0c77581f673912943ca8095f251ac6b118254cd3bc07ee3cdcd4658ef4b93398",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-jedinstvenom-menicnom-blanketu",
+  "naziv": "Odluka o jedinstvenom meničnom blanketu",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 99. tačka 4. Ustava Savezne Republike Jugoslavije, Savezna vlada donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "29/1994",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1994-04-01"
+    },
+    {
+      "broj": "39/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-04-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "39/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b97e5646-4184-48e2-a583-41f2397ca695",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b97e5646-4184-48e2-a583-41f2397ca695?lawActId=404408",
+    "pis_guid": "b97e5646-4184-48e2-a583-41f2397ca695",
+    "pis_id": 404408,
+    "verzija_guid": "2AD37D1C-6AE3-4095-AE32-755B2312F14A",
+    "eli": "/eli/rep/slsrj/vlada/odluka/1994/29/1",
+    "glasnici_u_pis": [
+      "29/1994",
+      "39/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "23811d5e2836570af2b1a65ae57d6da17501c59af00728e4dc9ef64ba5273cdc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

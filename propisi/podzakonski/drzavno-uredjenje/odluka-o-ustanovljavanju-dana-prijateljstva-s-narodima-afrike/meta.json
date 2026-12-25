@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-ustanovljavanju-dana-prijateljstva-s-narodima-afrike",
+  "naziv": "Odluka o ustanovljavanju Dana prijateljstva s narodima Afrike",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "4. Državni i drugi praznici, godišnjice i dani koji se posebno obeležavaju"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-05-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c2edb3dc-bb28-48c3-bf63-b0cdc8510b6a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c2edb3dc-bb28-48c3-bf63-b0cdc8510b6a?lawActId=422737",
+    "pis_guid": "c2edb3dc-bb28-48c3-bf63-b0cdc8510b6a",
+    "pis_id": 422737,
+    "verzija_guid": "9A8FF84C-1850-4921-8991-DE5A1CCD9803",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2017/44/1",
+    "glasnici_u_pis": [
+      "44/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "54713c0029fc3aaa72b1aad6270b3bc497ee2234e1f39dd97a027d768f7f6304",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 746 znakova"
+    }
+  ]
+}

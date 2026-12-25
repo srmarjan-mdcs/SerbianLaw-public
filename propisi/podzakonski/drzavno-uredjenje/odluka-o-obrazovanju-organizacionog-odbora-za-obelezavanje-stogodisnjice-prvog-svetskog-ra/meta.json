@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-obrazovanju-organizacionog-odbora-za-obelezavanje-stogodisnjice-prvog-svetskog-ra",
+  "naziv": "Odluka o obrazovanju Organizacionog odbora za obeležavanje stogodišnjice Prvog svetskog rata",
+  "vrsta": "odluka",
+  "donosilac": "Ha osnovu člana 43. stav 1. Zakona o Vladi („Službeni glasnik PC”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US i 72/12), Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "35/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-04-17"
+    },
+    {
+      "broj": "70/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-07-09"
+    },
+    {
+      "broj": "72/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-07-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "72/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f6fa20b0-7e93-40e5-8a5f-efd588d4998b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f6fa20b0-7e93-40e5-8a5f-efd588d4998b?lawActId=407740",
+    "pis_guid": "f6fa20b0-7e93-40e5-8a5f-efd588d4998b",
+    "pis_id": 407740,
+    "verzija_guid": "EE77BFDA-6882-441D-AD36-93AAA286686D",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2013/35/1",
+    "glasnici_u_pis": [
+      "35/2013",
+      "70/2014",
+      "72/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5a5a21b74239a733446ffe7f5d1983827b20265070f2bb64f56da5f7db94f1eb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

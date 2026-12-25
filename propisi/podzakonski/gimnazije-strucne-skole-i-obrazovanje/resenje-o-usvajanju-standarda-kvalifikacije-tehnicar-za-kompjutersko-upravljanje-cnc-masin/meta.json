@@ -1,0 +1,81 @@
+{
+  "id": "resenje-o-usvajanju-standarda-kvalifikacije-tehnicar-za-kompjutersko-upravljanje-cnc-masin",
+  "naziv": "Rešenje o usvajanju standarda kvalifikacije „Tehničar za kompjutersko upravljanje (CNC) mašina”",
+  "vrsta": "resenje",
+  "donosilac": "Ministar prosvete",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-nacionalnom-okviru-kvalifikacija-republike-srbije",
+      "clanovi": [
+        "29"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "PROPISI IZ OBLASTI PROSVETE",
+    "III GIMNAZIJE, STRUČNE ŠKOLE I OBRAZOVANjE ODRASLIH",
+    "4. Standardi kvalifikacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-03-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/94d97cb5-b7bb-48cc-9472-98b805ccafe1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/94d97cb5-b7bb-48cc-9472-98b805ccafe1?lawActId=437017",
+    "pis_guid": "94d97cb5-b7bb-48cc-9472-98b805ccafe1",
+    "pis_id": 437017,
+    "verzija_guid": "ff3baed5-b457-4174-9f1e-f2d3d380c8aa",
+    "eli": "/eli/rep/pg/ministarstva/resenje/2024/3/5",
+    "glasnici_u_pis": [
+      "3/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2e7fb1dd85c06bbacbbbfe86d195dc9f85ab483c977e4d5f35816fa940d5b4b2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 895 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "deklaracija-o-prijemu-crnogorskih-drzavljana-s-prebivalistem-u-republici-srbiji-u-drzavlja",
+  "naziv": "Deklaracija o prijemu crnogorskih državljana s prebivalištem u Republici Srbiji u državljanstvo Republike Srbije",
+  "vrsta": "deklaracija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "3. Državljanstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "56/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-06-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "56/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cd737aef-f4a3-4c9b-b774-3a73df00e0ce",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cd737aef-f4a3-4c9b-b774-3a73df00e0ce?lawActId=257595",
+    "pis_guid": "cd737aef-f4a3-4c9b-b774-3a73df00e0ce",
+    "pis_id": 257595,
+    "verzija_guid": "508DE80F-241A-480C-A412-0E98CDA57CCC",
+    "eli": "/eli/rep/sgrs/vlada/deklaracija/2006/56/1",
+    "glasnici_u_pis": [
+      "56/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9c58be83f1c40f3ea6df207229828027a885759ea284fcecbb81719437e4c2b2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

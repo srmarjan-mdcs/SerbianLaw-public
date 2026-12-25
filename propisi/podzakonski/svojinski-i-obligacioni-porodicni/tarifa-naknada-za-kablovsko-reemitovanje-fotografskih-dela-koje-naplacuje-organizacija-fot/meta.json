@@ -1,0 +1,59 @@
+{
+  "id": "tarifa-naknada-za-kablovsko-reemitovanje-fotografskih-dela-koje-naplacuje-organizacija-fot",
+  "naziv": "Tarifa naknada za kablovsko reemitovanje fotografskih dela koje naplaćuje Organizacija fotografskih autora – OFA",
+  "vrsta": "tarifa",
+  "donosilac": "OFA – Organizacija fotografskih autora, Beograd, Milentija Popovića 23/09 shodno Rešenju Zavoda za intelektualnu svojinu, 990 broj 021-2016/3256-05 od 20. juna 2016. godine, kojim je potvrđena zakonitost Predloga tarife naknada za kablovsko reemitovanje fotografskih dela",
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "6. Autorsko i srodna prava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "59/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-06-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "59/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dd618f8d-6198-459c-a15e-6a451b22358f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dd618f8d-6198-459c-a15e-6a451b22358f?lawActId=420503",
+    "pis_guid": "dd618f8d-6198-459c-a15e-6a451b22358f",
+    "pis_id": 420503,
+    "verzija_guid": "26FC2E52-F6E8-4D6C-80CC-42EDE46E71FF",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/tarifa/2016/59/1",
+    "glasnici_u_pis": [
+      "59/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1a485c2d6fda51290671e22d85266ec04490c259db378465348d5016159702b0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

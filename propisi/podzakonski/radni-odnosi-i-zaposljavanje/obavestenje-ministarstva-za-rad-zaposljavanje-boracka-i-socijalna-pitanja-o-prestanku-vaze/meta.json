@@ -1,0 +1,67 @@
+{
+  "id": "obavestenje-ministarstva-za-rad-zaposljavanje-boracka-i-socijalna-pitanja-o-prestanku-vaze",
+  "naziv": "Obaveštenje Ministarstva za rad, zapošljavanje, boračka i socijalna pitanja (o prestanku važenja posebnih kolektivnih ugovora)",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-radu",
+      "clanovi": [
+        "117"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-01-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/13c37639-6d1b-4d0b-8b6f-4c9482786ca6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/13c37639-6d1b-4d0b-8b6f-4c9482786ca6?lawActId=410234",
+    "pis_guid": "13c37639-6d1b-4d0b-8b6f-4c9482786ca6",
+    "pis_id": 410234,
+    "verzija_guid": "B0F765A0-952E-4747-B842-982A462B5C62",
+    "eli": "/eli/rep/sgrs/ministarstva/ostalo/2015/9/1",
+    "glasnici_u_pis": [
+      "9/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4931588d69ec49d11fb30db80b0c6150540a27c6a0d558bbb5333ed4269023e5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

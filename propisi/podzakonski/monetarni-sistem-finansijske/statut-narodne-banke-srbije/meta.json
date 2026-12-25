@@ -1,0 +1,66 @@
+{
+  "id": "statut-narodne-banke-srbije",
+  "naziv": "Statut Narodne banke Srbije",
+  "vrsta": "statut",
+  "donosilac": "Savet guvernera Narodne banke Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "1. Narodna banka"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "47/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-05-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "47/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4f8fc22a-a244-4142-a9b2-53fec1de3794",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4f8fc22a-a244-4142-a9b2-53fec1de3794?lawActId=438671",
+    "pis_guid": "4f8fc22a-a244-4142-a9b2-53fec1de3794",
+    "pis_id": 438671,
+    "verzija_guid": "c3e263d1-2b3f-4bc4-9ca3-9a9a71bed19d",
+    "eli": "/eli/rep/sgrs/narodnabanka/statut/2025/47/1",
+    "glasnici_u_pis": [
+      "47/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "703ed6d102d91d610356a9ba0fd087219da8078d2f750c33c416b42a66118f97",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

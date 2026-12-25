@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-obrazovanju-potkomisije-za-kapitalne-investicije",
+  "naziv": "Odluka o obrazovanju Potkomisije za kapitalne investicije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Uredba o kapitalnim projektima",
+      "pis_id": 436035,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "119/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "119/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6923d2b2-58b3-4236-9b4a-31c8f4e2da1b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6923d2b2-58b3-4236-9b4a-31c8f4e2da1b?lawActId=436708",
+    "pis_guid": "6923d2b2-58b3-4236-9b4a-31c8f4e2da1b",
+    "pis_id": 436708,
+    "verzija_guid": "C88A836C-0CB7-4D33-AFC6-77F1E188B64D",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/119/6",
+    "glasnici_u_pis": [
+      "119/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "69be25a41d67d87cda0c50ca4f7656f2775826a1edf5b1690bde23fde26197e9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-kapitalnim-projektima"
+    ]
+  }
+}

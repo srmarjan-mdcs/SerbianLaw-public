@@ -1,0 +1,67 @@
+{
+  "id": "odluka-broj-2020-2-regionalnog-upravnog-odbora-transportne-zajednice-o-izboru-direktora-st",
+  "naziv": "Odluka broj 2020/2 Regionalnog upravnog odbora Transportne zajednice o izboru direktora Stalnog sekretarijata Transportne zajednice",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Zakon o potvrđivanju Ugovora o osnivanju Transportne zajednice",
+      "pis_id": 424398,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "5. Istraživanje nesreća u saobraćaju, Transportna zajednica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "105/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-08-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "105/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e1405dac-719d-448d-b64c-49278e35d4fe",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e1405dac-719d-448d-b64c-49278e35d4fe?lawActId=430827",
+    "pis_guid": "e1405dac-719d-448d-b64c-49278e35d4fe",
+    "pis_id": 430827,
+    "verzija_guid": "3CADCF04-0103-42EF-AB81-ACC5E20D9BEF",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2020/105/2",
+    "glasnici_u_pis": [
+      "105/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a9948c9d875abdb1f34a02966114f6353a2a4bc3f4ae2f413b1ac780dc786c2f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

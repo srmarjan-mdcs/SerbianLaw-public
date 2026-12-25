@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-osnivanju-zavoda-za-transfuziju-krvi-u-nisu",
+  "naziv": "Odluka o osnivanju Zavoda za transfuziju krvi u Nišu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "3. Osnivački akti zdravstvenih ustanova"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/1993",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1993-05-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/1993",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dc99cfc3-cc61-4450-acb0-9eed46c5adbd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dc99cfc3-cc61-4450-acb0-9eed46c5adbd?lawActId=425518",
+    "pis_guid": "dc99cfc3-cc61-4450-acb0-9eed46c5adbd",
+    "pis_id": 425518,
+    "verzija_guid": "EBD13CC2-AA94-4C2D-B277-DC684191CCDE",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1993/37/1",
+    "glasnici_u_pis": [
+      "37/1993"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1e87eca18abe6d8daca59642322aec63ad765629f5054aa6aff643423a6b87b9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

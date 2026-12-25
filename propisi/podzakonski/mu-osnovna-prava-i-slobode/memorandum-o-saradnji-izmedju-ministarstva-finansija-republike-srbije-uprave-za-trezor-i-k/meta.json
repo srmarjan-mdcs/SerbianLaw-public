@@ -1,0 +1,65 @@
+{
+  "id": "memorandum-o-saradnji-izmedju-ministarstva-finansija-republike-srbije-uprave-za-trezor-i-k",
+  "naziv": "Memorandum o saradnji između Ministarstva finansija Republike Srbije – Uprave za trezor i Komiteta trezora Ministarstva finansija Republike Kazahstan",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "2. Spoljna politika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-05-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9d25bad8-de88-4e46-9fc1-45120aa5af04",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9d25bad8-de88-4e46-9fc1-45120aa5af04?lawActId=438623",
+    "pis_guid": "9d25bad8-de88-4e46-9fc1-45120aa5af04",
+    "pis_id": 438623,
+    "verzija_guid": "201bdbdb-44f7-4b94-9747-9b02016c6aef",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2025/4/4",
+    "glasnici_u_pis": [
+      "4/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "33f0adc2ced6d29e0593d8f14caa8d0d8b4bf2f3405da98ade0dbb026f3bcea6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

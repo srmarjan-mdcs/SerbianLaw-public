@@ -1,0 +1,77 @@
+{
+  "id": "resenje-o-odredjivanju-iznosa-mesecne-novcane-naknade-posebni-dodatak-za-rehabilitovano-li",
+  "naziv": "Rešenje o određivanju iznosa mesečne novčane naknade (posebni dodatak) za rehabilitovano lice (za 2026. godinu)",
+  "vrsta": "resenje",
+  "donosilac": "Direktor Republičkog fonda za penzijsko i invalidsko osiguranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-rehabilitaciji",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "statut-republickog-fonda-za-penzijsko-i-invalidsko-osiguranje",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "10. Rehabilitacija, amnestija i pomilovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/03c65a1d-bc6b-420b-b3e9-9b5ae27607a2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/03c65a1d-bc6b-420b-b3e9-9b5ae27607a2?lawActId=439821",
+    "pis_guid": "03c65a1d-bc6b-420b-b3e9-9b5ae27607a2",
+    "pis_id": 439821,
+    "verzija_guid": "c347b538-21d2-4d39-ab18-8f439b29b966",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/resenje/2026/21/1",
+    "glasnici_u_pis": [
+      "21/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8825a0dfedef6f778280edb8a5aba7553e27af50f9af7957ea5269441419cb5e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 660 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "resenje-o-obracunatom-procentu-ucesca-iznosa-penzija-i-novcanog-iznosa-kao-uvecanja-uz-pen-2025",
+  "naziv": "Rešenje o obračunatom procentu učešća iznosa penzija i novčanog iznosa kao uvećanja uz penziju u bruto domaćem proizvodu",
+  "vrsta": "resenje",
+  "donosilac": "Direktor Republičkog fonda za penzijsko i invalidsko osiguranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "statut-republickog-fonda-za-penzijsko-i-invalidsko-osiguranje",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "clanovi": [
+        "80"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-11-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "99/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3bf529c6-665a-4eef-b443-ea5ba5be176f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3bf529c6-665a-4eef-b443-ea5ba5be176f?lawActId=439229",
+    "pis_guid": "3bf529c6-665a-4eef-b443-ea5ba5be176f",
+    "pis_id": 439229,
+    "verzija_guid": "672c9323-a63c-450c-beaf-4c7ae75c4197",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/resenje/2025/99/1",
+    "glasnici_u_pis": [
+      "99/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9db8ef1020658acb2a1fecaa2fde53faabcdec508371ddd1923a3a3ab9326e7b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

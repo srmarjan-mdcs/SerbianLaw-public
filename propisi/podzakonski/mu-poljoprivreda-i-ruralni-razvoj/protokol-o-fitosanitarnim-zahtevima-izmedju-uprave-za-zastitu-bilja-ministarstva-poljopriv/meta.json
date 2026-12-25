@@ -1,0 +1,61 @@
+{
+  "id": "protokol-o-fitosanitarnim-zahtevima-izmedju-uprave-za-zastitu-bilja-ministarstva-poljopriv",
+  "naziv": "Protokol o fitosanitarnim zahtevima između Uprave za zaštitu bilja Ministarstva poljoprivrede, šumarstva i vodoprivrede Republike Srbije i Nacionalne fitosanitarne službe Ministarstva za poljoprivredne, prehrambene i šumarske politike Republike Italije za izvoz sadnog materijala leske iz Republike Italije u Republiku Srbiju",
+  "vrsta": "protokol",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIII POLjOPRIVREDA I RURALNI RAZVOJ",
+    "2. Seme, sadni materijal i zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-07-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1ea53569-824a-4e7c-a3fe-fd3120024d51",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1ea53569-824a-4e7c-a3fe-fd3120024d51?lawActId=426408",
+    "pis_guid": "1ea53569-824a-4e7c-a3fe-fd3120024d51",
+    "pis_id": 426408,
+    "verzija_guid": "DFFC7256-B3DB-4831-98DA-DF81C67C9AFE",
+    "eli": "/eli/rep/mu/ministarstva/protokol/2018/10/1",
+    "glasnici_u_pis": [
+      "10/2018"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "45543939522f15ce8dfa08345f11f9f138b2d2712d8cf333c96defb54d153462",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

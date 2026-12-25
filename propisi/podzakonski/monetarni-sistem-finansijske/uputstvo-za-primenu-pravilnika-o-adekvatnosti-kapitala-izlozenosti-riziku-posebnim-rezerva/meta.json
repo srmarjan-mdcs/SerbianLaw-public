@@ -1,0 +1,72 @@
+{
+  "id": "uputstvo-za-primenu-pravilnika-o-adekvatnosti-kapitala-izlozenosti-riziku-posebnim-rezerva",
+  "naziv": "Uputstvo za primenu Pravilnika o adekvatnosti kapitala, izloženosti riziku, posebnim rezervama i likvidnosti brokersko-dilerskog društva",
+  "vrsta": "uputstvo",
+  "donosilac": "Komisija za hartije od vrednosti",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu čl. 105–118. Zakona o tržištu hartija od vrednosti i drugih finansijskih instrumenata („Službeni list SRJ”, broj 65/2002 i „Službeni glasnik RS”, broj 57/2003) i člama 36. Pravilnika o adekvatnosti kapitala, izloženosti riziku, posebnim rezervama ilikvidnosti brokersko-dilerskog društva („Službeni glasnik RS”, broj 102/2003)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "59/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-05-29"
+    },
+    {
+      "broj": "2/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-01-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1dd7aa0e-edf4-4b42-b039-607bfdd4ee1a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1dd7aa0e-edf4-4b42-b039-607bfdd4ee1a?lawActId=421872",
+    "pis_guid": "1dd7aa0e-edf4-4b42-b039-607bfdd4ee1a",
+    "pis_id": 421872,
+    "verzija_guid": "691B6978-B78A-4F2E-8195-AAA4F8511C66",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/uputstvo/2004/59/1",
+    "glasnici_u_pis": [
+      "59/2004",
+      "2/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8411773df2634cd38de61d717cda5fd1f583a0504bfcdb00621c0da90a03e32b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "nejasna_numeracija",
+      "opis": "na 1 mesta broj može pripadati i unutrašnjem spisku i tačkama akta"
+    }
+  ]
+}

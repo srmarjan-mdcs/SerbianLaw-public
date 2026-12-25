@@ -1,0 +1,85 @@
+{
+  "id": "odluka-o-obrazovanju-mreze-za-borbu-protiv-prevara-i-upravljanje-nepravilnostima-u-postupa",
+  "naziv": "Odluka o obrazovanju Mreže za borbu protiv prevara i upravljanje nepravilnostima u postupanju sa finansijskim sredstvima Evropske unije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-budzetskom-sistemu",
+      "clanovi": [
+        "68b"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-01-13"
+    },
+    {
+      "broj": "80/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-10-04"
+    },
+    {
+      "broj": "12/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-02-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2dd18dbc-1fe0-4eb3-8d58-a4e0af06c30e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2dd18dbc-1fe0-4eb3-8d58-a4e0af06c30e?lawActId=439709",
+    "pis_guid": "2dd18dbc-1fe0-4eb3-8d58-a4e0af06c30e",
+    "pis_id": 439709,
+    "verzija_guid": "df03ea2e-b7f5-445c-9eca-3f8484159e9f",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/2/1",
+    "glasnici_u_pis": [
+      "2/2023",
+      "80/2024",
+      "12/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "29af1edea9fa71ce07c8df3a978323204f2fe7659286a38108f1545b041410c5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

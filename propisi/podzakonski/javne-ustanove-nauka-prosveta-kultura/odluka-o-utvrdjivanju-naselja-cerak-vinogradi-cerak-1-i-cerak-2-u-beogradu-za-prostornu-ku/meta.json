@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-utvrdjivanju-naselja-cerak-vinogradi-cerak-1-i-cerak-2-u-beogradu-za-prostornu-ku",
+  "naziv": "Odluka o utvrđivanju naselja Cerak – Vinogradi (Cerak 1 i Cerak 2) u Beogradu za prostornu kulturno-istorijsku celinu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2019. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-01-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b2c4714b-1e4c-4377-bdbf-d24dd5280695",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b2c4714b-1e4c-4377-bdbf-d24dd5280695?lawActId=427691",
+    "pis_guid": "b2c4714b-1e4c-4377-bdbf-d24dd5280695",
+    "pis_id": 427691,
+    "verzija_guid": "863541A8-4C4A-4C2E-8E04-67CEC3C607C5",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/4/1",
+    "glasnici_u_pis": [
+      "4/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9de8aae47c34cf984d1dffda3a69a48e774438fc99c72211377fce30d3804f2c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

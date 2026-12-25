@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-analizu-infrastrukture-informacionih-sistema-drzavnih",
+  "naziv": "Odluka o obrazovanju Radne grupe za analizu infrastrukture informacionih sistema državnih organa",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "25/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-03-13"
+    },
+    {
+      "broj": "32/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-04-03"
+    },
+    {
+      "broj": "7/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-01-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1dbe7c12-1a3d-4b37-bfc6-a5b1a7db29d9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1dbe7c12-1a3d-4b37-bfc6-a5b1a7db29d9?lawActId=410114",
+    "pis_guid": "1dbe7c12-1a3d-4b37-bfc6-a5b1a7db29d9",
+    "pis_id": 410114,
+    "verzija_guid": "C8CB6E25-4EE4-4D79-BE2E-3E43DBB6F791",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2015/25/2",
+    "glasnici_u_pis": [
+      "25/2015",
+      "32/2015",
+      "7/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d6de7fd577f6827090194f482680b2f5343b6242d1f154e675e8d2f6c3021e10",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "uputstvo-za-markiranje-derivata-nafte",
+  "naziv": "Uputstvo za markiranje derivata nafte",
+  "vrsta": "uputstvo",
+  "donosilac": "Predstavnik grupe ponuđača („SGS Beograd” d.o.o., Authentix Inc Addison, Texas i Nanoinspekt d.o.o. Beograd) „SGS Beograd” d.o.o.",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "uredba-o-obelezavanju-markiranju-derivata-nafte",
+      "clanovi": [
+        "7"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "98/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-11-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "98/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6425b1d7-c52e-44b6-954d-434d97fbf5e8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6425b1d7-c52e-44b6-954d-434d97fbf5e8?lawActId=436463",
+    "pis_guid": "6425b1d7-c52e-44b6-954d-434d97fbf5e8",
+    "pis_id": 436463,
+    "verzija_guid": "CD341BDC-C08A-40CD-94FA-006968C9A147",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/uputstvo/2023/98/1",
+    "glasnici_u_pis": [
+      "98/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f76cb1cd5490cdd8ed4263d9ee0870a73fa944d0f4ad18e83aa454b254ade78f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "nejasna_numeracija",
+      "opis": "na 2 mesta broj može pripadati i unutrašnjem spisku i tačkama akta"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

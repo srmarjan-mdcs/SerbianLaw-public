@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-promeni-granice-katastarskih-opstina-smederevska-palanka-ii-i-glibovac-i",
+  "naziv": "Odluka o promeni granice katastarskih opština Smederevska Palanka II i Glibovac I",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "28/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-03-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "28/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e2b83801-0ab5-4379-a4fe-6cb8dc54e7ef",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e2b83801-0ab5-4379-a4fe-6cb8dc54e7ef?lawActId=416907",
+    "pis_guid": "e2b83801-0ab5-4379-a4fe-6cb8dc54e7ef",
+    "pis_id": 416907,
+    "verzija_guid": "FC9D87D5-3FC7-477C-8E87-65903FF7DCB0",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2005/28/6",
+    "glasnici_u_pis": [
+      "28/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "aa40a00a2051aa24625a0580a71c2d9edfeaaedbbe5c5064bcb300f20b0a48a8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

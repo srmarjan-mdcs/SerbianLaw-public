@@ -1,0 +1,71 @@
+{
+  "id": "jedinstvena-nomenklatura-zanimanja-u-socijalistickoj-federativnoj-republici-jugoslaviji",
+  "naziv": "Jedinstvena nomenklatura zanimanja u Socijalističkoj Federativnoj Republici Jugoslaviji",
+  "vrsta": "jedinstvena",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 10. stav 2. Društvenog dogovora o jedinstvenim osnovama za klasifikaciju zanimanja i stručne spreme (\"Službeni list SFRJ\", br. 29/80), zainteresovani učesnici Društvenog dogovora usvojili su",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/1990",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1990-06-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/1990",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/748a60de-8953-4f37-bbbb-11feec1e24e1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/748a60de-8953-4f37-bbbb-11feec1e24e1?lawActId=410309",
+    "pis_guid": "748a60de-8953-4f37-bbbb-11feec1e24e1",
+    "pis_id": 410309,
+    "verzija_guid": "A6C374AE-4852-435E-9984-8234D98FE5FE",
+    "eli": "/eli/rep/slsfrj/skupstina/ostalo/1990/31/1",
+    "glasnici_u_pis": [
+      "31/1990"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "524a2dd697d37d3e4088f4919a987d825f588289c3ecc906ef0bd90fd8ed3821",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 25 brojeva tačaka: 7, 8, 11, 12, 17, 23, 29, 30, 37, 38 …"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}
