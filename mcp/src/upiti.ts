@@ -568,10 +568,13 @@ async function ftsPretraga(db: D1Database, upit: string, aktId: string | undefin
   const prednost = aktId ? new Set<string>() : aktiSinonima(upit);
   const { akti } = await aktiIGlasnici(db);
   const run = async (q: string) => {
-    const sql =
-      "SELECT o.*, bm25(odredbe_fts, 1.0, 1.5) AS skor_fts FROM odredbe_fts f JOIN odredbe o ON o.rb = f.rowid WHERE odredbe_fts MATCH ?1" +
-      (aktId ? " AND o.akt_id = ?3" : "") +
-      " ORDER BY skor_fts LIMIT ?2";
+    // Bez filtera akta prvo se rangira i seče u FTS-u, pa se čita samo tih nekoliko odredaba. Spajanje pre
+    // ORDER BY čita svaki pogodak (česte reči: 33.000 redova), što na hladnoj bazi traje duže od 5 s.
+    const sql = aktId
+      ? "SELECT o.*, bm25(odredbe_fts, 1.0, 1.5) AS skor_fts FROM odredbe_fts f JOIN odredbe o ON o.rb = f.rowid " +
+        "WHERE odredbe_fts MATCH ?1 AND o.akt_id = ?3 ORDER BY skor_fts LIMIT ?2"
+      : "SELECT o.*, t.skor_fts FROM (SELECT rowid AS rb, bm25(odredbe_fts, 1.0, 1.5) AS skor_fts FROM odredbe_fts " +
+        "WHERE odredbe_fts MATCH ?1 ORDER BY skor_fts LIMIT ?2) t JOIN odredbe o ON o.rb = t.rb ORDER BY t.skor_fts";
     // boost se računa posle SQL-a, pa se uzima šire: zakon ili akt iz grupe sinonima odmah ispod
     // granice ne sme biti odsečen pre nego što ga boost podigne
     const sqlLimit = aktId ? limit : limit * 3;
