@@ -23,6 +23,7 @@ from __future__ import annotations
 import json
 import re
 import sys
+from collections import Counter
 from pathlib import Path
 
 sys.path[:0] = [str(Path(__file__).resolve().parent / "izvori"), str(Path(__file__).resolve().parent)]
@@ -54,8 +55,8 @@ PODTACKA_RE = re.compile(r"^(?:\(\d+\)|[a-zа-я]\)) +\S")
 NEUNETE_RE = re.compile(r"^ODREDBE KOJE NISU UNETE U .*PREČIŠĆEN TEKST", re.I)
 # „Zakon o izmenama …: „Službeni glasnik RS“, broj 47/2026-3“: početak samostalnih članova jednog zakona
 # (i „Zakona o …“, navodnik “, „Službeni list SFRJ“/„Službeni glasnik SRS“ i bez „broj“, npr. „…: „Službeni glasnik RS”, 62/2023-29“)
-SAMOSTALNI_RE = re.compile(r'^(?P<naziv>(?:Zakono?|Zakona|Zakonik|Ustavni zakon|Akt|Uredba|Pravilni+k|Odluka|Poslovnik|Uputstvo|Naredba|Statut)\b[^:]*):'
-                           r'\s*[„"“]?Službeni (?:glasnik (?:RS|SRS)|list (?:SRJ|SCG|SFRJ|FNRJ))[“”"]?,?\s*(?:(?:broj|br\.)\s*)?(?P<broj>\d+/\d{4})')
+SAMOSTALNI_RE = re.compile(r'^(?P<naziv>(?:Zakono?|Zakona|Zakonik|Ustavni zakon|Akt|Uredba|Pravilni+k|Odluka|Poslovnik|Uputstvo|Naredba|Statut|Izmen[ae] i dopun[ae]|Izmene|Dopune|(?:Poseban )?[Kk]olektivni ugovor|Aneks)\b[^:]*):'
+                           r'\s*[„"“]?Službeni (?:glasnik (?:RS|SRS)|list (?:SRJ|SCG|SFRJ|FNRJ))[“”"]?,?\s*(?:(?:broj|br\.)\s*)?(?P<broj>\d+/\d{4})(?:-\d+)?(?P<jos>(?:(?:,| i) \d+/\d{4}(?:-\d+)?(?: \(?ispravka\)?)?)*)')
 # ostatak linije posle naslova „ODREDBE KOJE NISU UNETE …“ (naslov i prvi zakon ponekad su u istom pasusu)
 NEUNETE_OSTATAK_RE = re.compile(r'^[\s"“”„]*(?:[A-ZČĆŠŽĐ]+[\s"“”„]+)*')
 # zaglavlje prečišćenog teksta: „Službeni glasnik RS“, br. 98 od 10. novembra 2006, 115 od …
@@ -71,7 +72,7 @@ NAPOMENA_IZDAVACA_RE = re.compile(r"^\d*\**\s*NAPOMENA IZDAVAČA\s*:")
 # napomena spojena sa naslovom sledećeg člana: „Brisan je (vidi član 45. Zakona - 24/2018-95)Pravo na …“
 # fusnota PIS-a o izmeni („**Službeni glasnik RS, broj 24/2018“, „*6Službeni …“) na kraju člana; ispred sledećeg
 # člana ne sme postati njegov naslov
-FUSNOTA_GLASNIK_RE = re.compile(r"^\*+\d*\s*[„\"“]?Službeni\b[^*]*$")
+FUSNOTA_GLASNIK_RE = re.compile(r"^(?:\*+\d*\s*|\d{1,2}(?=\S))[„\"“]?Službeni\b[^*]*$")
 NAPOMENA_SPOJENA_RE = re.compile(r"^((?:Brisan[aoei]?|Presta(?:o|la|lo|li|le)) (?:je|su)\b[^()]*\([Vv]idi[^()]*\)\.?)\s*([A-ZČĆŠŽĐ].*)$")
 # oznaka opsega članova ispred napomene („Čl. 153-177đ“, „Čl. 178. do 182.“, „Čl. 28. i 29.“):
 # izdvaja se samo kad odmah iza nje sledi napomena
@@ -130,7 +131,8 @@ def split_glasnik(s: str) -> list[str]:
 
 
 # „Član 1. Predmet“, „ČLAN 2 – TRAJANJE“ (memorandumi, sporazumi): broj i naslov člana u istom redu
-CLAN_SA_NASLOVOM_RE = re.compile(r"^(?:Član|ČLAN) (\d+)(?:\s*[.:–-]+\s*|\s+)([A-ZČĆŠŽĐ].*)$")
+CLAN_SA_NASLOVOM_RE = re.compile(r"^(?:Član|ČLAN) (\d+)(?:\s*[.:–-]+\s*|\s+)([A-ZČĆŠŽĐ(].*)$")
+CLAN_VERZAL_RE = re.compile(r"^ČLAN (\d+[a-zčćđšž]?)\s*\.?$")
 
 
 def odvoji_naslove_clanova(blocks: list[str]) -> list[str]:
@@ -138,6 +140,8 @@ def odvoji_naslove_clanova(blocks: list[str]) -> list[str]:
     Samo ako drugih zaglavlja nema, a brojevi idu redom od 1."""
     if any(CLAN_RE.match(b) for b in blocks):
         return blocks
+    if sum(1 for b in blocks if CLAN_VERZAL_RE.match(b)) > 1:  # „ČLAN 1.“ sam u redu
+        return [f"Član {m.group(1)}." if (m := CLAN_VERZAL_RE.match(b)) else b for b in blocks]
     nadjeni = {i: m for i, b in enumerate(blocks) if (m := CLAN_SA_NASLOVOM_RE.match(b)) and is_heading_candidate(b)}
     if len(nadjeni) < 2 or [int(m.group(1)) for m in nadjeni.values()] != list(range(1, len(nadjeni) + 1)):
         return blocks
@@ -281,7 +285,7 @@ def primeni_naslove(hs: list[str], struktura: dict, spoji: bool = False) -> tupl
 # „2. Vanredni pravni lekovi“, „7.1.1. Sastav“, „a. Osnovne odredbe“, „g1) Utvrđivanje identiteta“ (ne „24) …“)
 OZNAKA_NASLOVA_RE = re.compile(r"^(?:(?:\d+\.)+|[a-zčćžšđ]\d?[.)]) *\S")
 # redakcijski red između članova: „***Službeni glasnik RS, broj 62/2023“, „*vidi Autentično tumačenje …“, „(Vidi Pravilnik …)“
-REDAKCIJSKI_RED_RE = re.compile(r"^\*+\d*\s*(?:[„\"“]?Služb|[Vv]idi\b)|^\((?:[Vv]idi\b[^()]*|[Aa]utentično tumačenje|Odluka US)\)$")
+REDAKCIJSKI_RED_RE = re.compile(r"^\d{1,2}[„\"“]?Službeni (?:glasnik|list)\b|^\*+\d*\s*(?:[„\"“]?Služb|[Vv]idi\b)|^\((?:[Vv]idi\b[^()]*|[Aa]utentično tumačenje|Odluka US)\)$")
 MAX_NIZ_NASLOVA = 6  # deo, glava, odeljak, pododeljak (oznaka i naziv u dva reda) i naslov člana
 
 
@@ -404,7 +408,7 @@ def parse(text: str, podzakonski: bool = False) -> dict:
         m = SAMOSTALNI_RE.match(b)
         if m:
             segments.append((cur_meta, cur))
-            cur_meta = {"naslov": m.group("naziv").strip(), "sluzbeni_glasnik": [m.group("broj")]}
+            cur_meta = {"naslov": m.group("naziv").strip(), "sluzbeni_glasnik": [m.group("broj"), *re.findall(r"\d+/\d{4}", m.group("jos"))]}
             cur = []
             i += 1
             continue
@@ -491,6 +495,8 @@ def parse(text: str, podzakonski: bool = False) -> dict:
             pending_headings = [x for x in trailing if x != NAPOMENA_MESTO]
     clanovi = ukloni_prazne_duplikate(clanovi, napomene)
     clanovi = izdvoj_fusnote_glasnika(clanovi, napomene)
+    if podzakonski:
+        oznaci_ponavljanja(clanovi)
     doc = {"uvod": uvod, "sluzbeni_glasnik": glasnik_osnovni, "clanovi": clanovi,
            "napomene_redakcije": napomene}
     if prilozi:
@@ -501,6 +507,7 @@ def parse(text: str, podzakonski: bool = False) -> dict:
 def parse_bez_clanova(blocks: list[str], napomene: list[dict]) -> dict:
     """Akt čija osnovna jedinica nije član (vidi `bez_clanova.py`)."""
     delovi = bez_clanova.podeli([b for b in blocks if b != NAPOMENA_MESTO], TACKA_RE, PODTACKA_RE, GLASNIK_RE.search)
+    oznaci_ponavljanja(delovi["clanovi"])
     glasnik = next((split_glasnik(m.group(1)) for b in delovi["uvod"] if (m := GLASNIK_RE.search(b))), None)
     doc = {"uvod": delovi["uvod"], "sluzbeni_glasnik": glasnik, "clanovi": delovi["clanovi"],
            "napomene_redakcije": napomene}
@@ -564,14 +571,31 @@ def izdvoj_fusnote_glasnika(clanovi: list[dict], napomene: list[dict]) -> list[d
     return out
 
 
+def oznaci_ponavljanja(clanovi: list[dict]) -> None:
+    """Isti broj člana (tačke) više puta u jednom aktu: odredbe aneksa ili dodatka prepisane iza osnovnog
+    teksta, ili greška u numeraciji samog akta. Drugo i dalja pojavljivanja dobijaju `ponavljanje`
+    (2, 3 …), koje ulazi u id („cl-4-p2“) i u oznaku; prvo zadržava običan id."""
+    vidjeno: Counter = Counter()
+    for c in clanovi:
+        glasnik = tuple(c.get("samostalni_clan", {}).get("sluzbeni_glasnik") or ())[:1]
+        kljuc = ("samostalni_clan" in c, glasnik, c.get("jedinica"), c["broj"])
+        vidjeno[kljuc] += 1
+        if vidjeno[kljuc] > 1:
+            c["ponavljanje"] = vidjeno[kljuc]
+
+
+def sufiks_ponavljanja(c: dict) -> str:
+    return f"-p{c['ponavljanje']}" if "ponavljanje" in c else ""
+
+
 def anchor_id(clan: dict, stav_idx: int) -> str:
     """Jedinstveno HTML sidro za stav (samostalni članovi dobijaju prefiks izm-<glasnik>)."""
     if "samostalni_clan" in clan:
         gl = (clan["samostalni_clan"]["sluzbeni_glasnik"] or ["nepoznat"])[0].replace("/", "-")
-        return f"izm-{gl}-cl{clan['broj']}-st{stav_idx}"
+        return f"izm-{gl}-cl{clan['broj']}{sufiks_ponavljanja(clan)}-st{stav_idx}"
     if "jedinica" in clan:
-        return f"{bez_clanova.id_jedinice('', clan)[1:]}-st{stav_idx}"
-    return f"cl{clan['broj']}-st{stav_idx}"
+        return f"{bez_clanova.id_jedinice('', clan)[1:]}{sufiks_ponavljanja(clan)}-st{stav_idx}"
+    return f"cl{clan['broj']}{sufiks_ponavljanja(clan)}-st{stav_idx}"
 
 
 def to_markdown(doc: dict) -> str:
@@ -619,7 +643,8 @@ def to_markdown(doc: dict) -> str:
 def assign_ids(doc: dict, akt: str) -> None:
     """Stabilni identifikatori: <akt>/cl-<broj>/st-<n>/t-<m>.
 
-    Samostalni članovi zakona o izmenama dobijaju prefiks izm-<broj glasnika>.
+    Samostalni članovi zakona o izmenama dobijaju prefiks izm-<broj glasnika>, a ponovljeni broj
+    člana u podzakonskom aktu sufiks -p<n> (vidi `oznaci_ponavljanja`).
     """
     for c in doc["clanovi"]:
         if "samostalni_clan" in c:
@@ -629,6 +654,7 @@ def assign_ids(doc: dict, akt: str) -> None:
             base = bez_clanova.id_jedinice(akt, c)
         else:
             base = f"{akt}/cl-{c['broj']}"
+        base += sufiks_ponavljanja(c)
         c["id"] = base
         for n, st in enumerate(c["stavovi"], 1):
             st["id"] = f"{base}/st-{n}"

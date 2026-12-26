@@ -68,10 +68,10 @@ def load_corpus() -> dict[str, dict]:
             if "samostalni_clan" in c:
                 gls = c["samostalni_clan"].get("sluzbeni_glasnik") or []
                 for g in gls:
-                    samostalni[(g, c["broj"])] = c
+                    samostalni.setdefault((g, c["broj"]), c)  # ponovljen broj: referenca je na prvi
             else:
                 # tačka i odeljak akta bez članova imaju prefiks u oznaci („tac-3“), da se ne pomešaju sa članom 3
-                osnovni[c["id"].split("/", 1)[1] if "jedinica" in c else c["broj"]] = c
+                osnovni.setdefault(c["id"].split("/", 1)[1] if "jedinica" in c else c["broj"], c)
         corpus[meta["id"]] = {"meta": meta, "clanovi": osnovni, "samostalni": samostalni}
     return corpus
 

@@ -21,8 +21,9 @@ _TACKA_SAMA = re.compile(r"^(\d{1,3}(?:[a-zčćđšž])?)\.$")
 _TACKA_ZAGRADA = re.compile(r"^(\d{1,3})\) *(\S.*)$")
 # umetnuta tačka bez tačke iza broja („5a Tekst“): samo odmah posle tačke 5
 _TACKA_SLOVO = re.compile(r"^(\d{1,3}[a-zčćđšž])\*? ([A-ZČĆŠŽĐ„].*)$")
-# akt čiji je tekst u PIS-u samo PDF: „NAPOMENA IZDAVAČA:“ / „PDF-ovi glasila u kojima su objavljeni …“
-_SAMO_PDF = re.compile(r"^(?:NAPOMENA IZDAVAČA\s*:?\s*)?(?:PDF(?:-ovi)? glasila u koj.*)?$")
+# akt čiji je tekst u PIS-u samo PDF: „NAPOMENA IZDAVAČA:“ / „PDF-ovi glasila u kojima su objavljeni …“, „ADR 2021 Vol I“
+_SAMO_PDF = re.compile(r"^(?:NAPOMENA IZDAVAČA\s*:?\s*)?(?:PDF(?:-ovi)? glasila u koj.*)?$"
+                       r"|^Dokument ne može biti prikazan\.?$|^(?:Pogledati prilog )?(?:AD[RN]|RID)?[-_ ]*(?:20\d\d)?[-_ ]*(?:Vol(?:ume)?|Tom)[-_ ]*[\dIVX]+$")
 _STRANI_CLAN = re.compile(r"^Article \d+\.?$")  # tekst na engleskom: ne deli se na odredbe
 _RIMSKI = re.compile(r"^([IVXLC]+)(?:\.|\b)\s*[-–]?\s*(.*)$")
 _VREDNOST = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}
@@ -216,6 +217,9 @@ def id_jedinice(akt: str, c: dict) -> str:
 def naziv_jedinice(c: dict) -> str:
     """„Član 5“, „Tačka 5“, „Odeljak II, tačka 1“, „Odeljak II“, „Tekst akta“."""
     j, b = c.get("jedinica"), c["broj"]
+    if "ponavljanje" in c:
+        osnovni = naziv_jedinice({k: v for k, v in c.items() if k != "ponavljanje"})
+        return f"{osnovni} ({c['ponavljanje']}. pojavljivanje u tekstu)"
     if j == "tekst":
         return "Tekst akta"
     if j == "odeljak":
@@ -224,6 +228,12 @@ def naziv_jedinice(c: dict) -> str:
         odeljak, _, tacka = b.rpartition("-")
         return f"Odeljak {odeljak}, tačka {tacka}" if odeljak else f"Tačka {b}"
     return f"Član {b}"
+
+
+def ponavljanje_iz_id(odredba_id: str) -> int | None:
+    """Redni broj pojavljivanja iz id-a odredbe („akt/cl-4-p2/st-1“ → 2; None za prvo)."""
+    m = re.search(r"/(?:cl|tac|odl)-[^/]+-p(\d+)(?:/|$)", odredba_id)
+    return int(m.group(1)) if m else None
 
 
 def jedinica_iz_id(odredba_id: str) -> str | None:

@@ -33,6 +33,10 @@ from pathlib import Path
 
 P_RE = re.compile(r"<p\b([^>]*)>|</p\s*>", re.I)
 TAG_RE = re.compile(r"<[^>]+>")
+# oznaka bez „>“: „<span title=""133 од 6. новембра 2020</p>“
+NEZATVORENA_OZNAKA_RE = re.compile(r"<(?:span|font|img|a|b|i|sup|sub)\b[^<>]*(?=<|$)", re.I)
+# prekucan stil iza kog odmah ide tekst: „<p style="…; -webkit-text-stroke-width(1) петља „Трупале” …“
+PREKINUT_STIL_RE = re.compile(r"""(style="[^"<>]*-webkit-text-stroke-width)(?=[^\s:;"'<>])""", re.I)
 SAKRIVENO_RE = re.compile(r'<span[^>]*class="[^"]*hide-change[^"]*"[^>]*>.*?</span>', re.S | re.I)
 # `hide-change` je oznaka napomena o izmeni, ali PIS njome ponegde greškom sakrije i važeću odredbu
 # (Pravilnik o PDV-u, čl. 249): duži sakriven tekst koji ne liči na napomenu ostaje u tekstu
@@ -67,11 +71,21 @@ BLOK_RE = re.compile(r"</?(?:div|li|ul|ol|table|tr|td|th|h[1-6]|br|hr|body)\b[^>
 BLOK_U_PASUSU_RE = re.compile(r"</?(?:div|li|ul|ol|table|tr|td|th|h[1-6]|hr|body)\b[^>]*>", re.I)
 
 
+def _atribut_kao_tekst(m: re.Match) -> str:
+    """Sadržaj nezatvorene oznake koji nije atribut („title=""133 од …“) je tekst stranice."""
+    return re.sub(r"""^<\w+|\s[\w:-]+\s*=\s*(?:"[^"]*"|'[^']*')""", "", m.group(0))
+
+
+def popravi_oznake(telo: str) -> str:
+    """Neispravne oznake u kojima bi se izgubio tekst akta; isto čitaju konvertor i provera potpunosti."""
+    return NEZATVORENA_OZNAKA_RE.sub(_atribut_kao_tekst, PREKINUT_STIL_RE.sub(r'\1">', telo))
+
+
 def _pasusi(telo: str):
     """(atributi, sadržaj) redom kojim stoje u dokumentu: <p> pasusi, a između njih tekst van <p>
     podeljen po blok-elementima (atributi su tada prazni). Nov <p> zatvara prethodni i kad mu fali
     </p>: stariji akti imaju „<p class="clan" /> Члан 3.<p /> …“, pa bi se inače spojili u jedan red."""
-    telo = NEVIDLJIVO_RE.sub("", telo)
+    telo = popravi_oznake(NEVIDLJIVO_RE.sub("", telo))
     kraj, atributi = 0, None
     for m in [*P_RE.finditer(telo), None]:
         deo = telo[kraj:m.start() if m else len(telo)]

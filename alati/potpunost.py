@@ -39,6 +39,8 @@ from ingest import CLAN_RE, GLASNIK_RE, NEUNETE_OSTATAK_RE, NEUNETE_RE, SAMOSTAL
 sys.path.insert(0, str(ROOT / "alati" / "izvori"))
 import pis_tekst  # noqa: E402
 
+NEZATVOREN_NAVODNIK_RE = re.compile(r'(<p\b(?:\s+[\w:-]+="[^"<>]*")*\s+style="[^"<>]*?)\s*>(?=[^"<>]*<)')
+NEZATVOREN_PASUS_RE = re.compile(r'(<p\b(?:\s+[\w:-]+="[^"<>]*")*\s+[\w:-]+="[^"<>]*)(?=<)')  # <p class="a&nbsp;</p>
 ZNAK_RE = re.compile(r"[^\W_]+")
 STRANA_GLASNIKA_RE = re.compile(r"^(?:\s*[-–/]\s*\d+)+(?:,\s*\d+/\d{4}\s*[-–]\s*\d+)*\s*(?:\(ispravka\))?\s*$")  # „…, broj 47/2026-3“
 NEVIDLJIVE = {"style", "script", "head", "title"}
@@ -47,7 +49,7 @@ BEZ_KRAJA = {"br", "hr", "img", "input", "meta", "link", "col", "wbr", "area", "
 DOZVOLJENO_RE = re.compile(
     r"(?:Реда\w{5,9}преч?ћ?ишћентекст|"  # i sa greškom u kucanju („Редакцисјки“, „прећишћен“)
     r"Служб\w{4,40}?\d{5,7}(?!\d)|"  # „*Службени гласник РС, бро 135/2004“
-    r"(?:Службени(?:гласник|лист)?(?:РС|СРС|СРЈ|СЦГ|СФРЈ|ФНРЈ)?|РС|види|Аутентичнотумачење|Међународниуговори|Просветнигласник|број|бр|од|и|исправка|др|закон|"
+    r"(?:С?лужбени(?:гласник|лист)?(?:РС|СРС|СРЈ|СЦГ|СФРЈ|ФНРЈ)?|РС|види|Аутентичнотумачење|Међународниуговори|Просветнигласник|број|борј|бр|од|и|исправка|испр|др|закон|"
     r"УС|одлука|\d+)+)*", re.I)
 
 
@@ -71,6 +73,8 @@ class _Vidljivo(HTMLParser):
     def handle_starttag(self, tag, attrs):
         if tag in BEZ_KRAJA:
             return
+        if tag == "body":  # <head> bez </head>: telo stranice ga zatvara, kao u pregledaču
+            self.stek.clear()
         nev, sak = self.stek[-1][1:] if self.stek else (False, 0)
         klasa = dict(attrs).get("class") or ""
         if not sak and ("hide-change" in klasa or "redakcijskipreciscentekst" in klasa):
@@ -93,7 +97,10 @@ class _Vidljivo(HTMLParser):
 def uporedi(html: str, izvorni: str) -> list[str]:
     """Delovi vidljivog teksta stranice kojih nema u `izvorni.txt`, i redovi kojih nema na stranici."""
     p = _Vidljivo()
-    p.feed(html)
+    # <p style="text-align: right; >У Београду</p>: navodnik koji nije zatvoren progutao bi tekst pasusa
+    html = NEZATVOREN_NAVODNIK_RE.sub(r'\1">', html)
+    html = NEZATVOREN_PASUS_RE.sub(r'\1">', html)
+    p.feed(pis_tekst.popravi_oznake(html))
     p.close()
     delovi = [(znaci(t), sak) for t, sak in p.tekst]
     izvor = "".join(z for z, _ in delovi)
@@ -299,6 +306,10 @@ def izgubljene_reci(izvorni: str, doc: dict) -> Counter:
 # reči kojih opravdano ima manje nego u izvornom tekstu: {id akta: razlog}
 IZUZECI = {
     "zakon-o-stanovanju": "PIS dvaput navodi isti samostalni član 15; ostaje jedan",
+    "pravilnik-o-utvrdjivanju-mera-za-rano-otkrivanje-dijagnostiku-sprecavanje-sirenja-suzbijan-7-2010":
+        "naslovi čl. 6. i 7. imaju isti prvi red („Mere na gazdinstvu …“); u strukturi je jednom, kao pododeljak",
+    "izmene-i-dopune-tehnickih-propisa-koji-su-sastavni-deo-ustava-i-konvencije-medjunarodnog-s":
+        "naslov „MOD“ iznad dva uzastopna člana je u strukturi jednom",
 }
 ZAVRSNA_RE = re.compile(r"stup\w* na snagu|primenj\w+|važi od|objav\w+|potpis\w+", re.I)
 

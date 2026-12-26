@@ -13,8 +13,10 @@ KOREN = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(KOREN / "alati"))
 sys.path.insert(0, str(KOREN / "alati" / "izvori"))
 
+import bez_clanova  # noqa: E402
 import ingest as ing  # noqa: E402
 import pis_tekst  # noqa: E402
+import uvoz_zakona  # noqa: E402
 
 # Izmišljen propis u obliku koji daje pis_tekst.py (ćirilica, pasus po liniji).
 ULAZ = """ЗАКОН
@@ -279,6 +281,43 @@ class OstecenaZaglavlja(unittest.TestCase):
     def test_van_redosleda_ostaje_tekst(self):
         doc = ing.parse("ЗАКОН\nЧлан 7.\nСедми.\nЧлан 3.1\nТекст.\n")
         self.assertEqual([c["broj"] for c in doc["clanovi"]], ["7"])
+
+
+class SamostalniClanoviPodzakonskog(unittest.TestCase):
+    def test_aneks_i_izmene(self):
+        for red, glasnik in (
+                ("Анекс Посебног колективног уговора за полицијске службенике: „Службени гласник РС”, број 62/2020-3", ["62/2020"]),
+                ("Измене и допуне Статута Коморе: “Службени гласник РС”, број 98/2020-109", ["98/2020"]),
+                ("Посебан колективни уговор о допуни уговора: „Службени гласник РС”, број 92/2020-5", ["92/2020"]),
+                ('Правилник о изменама Правилника: "Службени гласник РС", бр. 77/2016-53 и 82/2016-34 (исправка)', ["77/2016", "82/2016"])):
+            doc = ing.parse(f"УГОВОР\nЧлан 1.\nПрви.\nЧлан 2.\nДруги.\nОДРЕДБЕ КОЈЕ НИСУ УНЕТЕ У „ПРЕЧИШЋЕН ТЕКСТ“ УГОВОРА\n"
+                            f"{red}\nЧлан 2.\nОвај анекс ступа на снагу.\n", podzakonski=True)
+            self.assertEqual([c["broj"] for c in doc["clanovi"]], ["1", "2", "2"], red)
+            self.assertEqual(doc["clanovi"][2]["samostalni_clan"]["sluzbeni_glasnik"], glasnik)
+            self.assertNotIn("ponavljanje", doc["clanovi"][2])
+
+
+class PonovljeniBrojevi(unittest.TestCase):
+    """Aneks iza osnovnog teksta podzakonskog akta ponavlja brojeve članova."""
+    TEKST = "УГОВОР\nЧлан 1.\nПрви.\nЧлан 2.\nДруги.\nЧлан 1.\nПрви анекса.\nЧлан 3.\nТрећи.\nЧлан 1.\nПрви другог анекса.\n"
+
+    def test_podzakonski_dobija_poseban_id(self):
+        doc = ing.parse(self.TEKST, podzakonski=True)
+        md = ing.to_markdown(doc)
+        ing.assign_ids(doc, "ugovor")
+        self.assertEqual([c["id"] for c in doc["clanovi"]],
+                         ["ugovor/cl-1", "ugovor/cl-2", "ugovor/cl-1-p2", "ugovor/cl-3", "ugovor/cl-1-p3"])
+        self.assertEqual(doc["clanovi"][2]["stavovi"][0]["id"], "ugovor/cl-1-p2/st-1")
+        self.assertIn('<a id="cl1-p2-st1"></a>', md)
+        self.assertIn("Član 1 (2. pojavljivanje u tekstu)", md)
+        self.assertEqual([bez_clanova.ponavljanje_iz_id(c["id"]) for c in doc["clanovi"]], [None, None, 2, None, 3])
+        self.assertEqual([p["kod"] for p in uvoz_zakona.problemi(doc, "x" * 10000, [])],
+                         ["ponovljena_numeracija", "glasnik_nije_u_zaglavlju"])
+
+    def test_zakon_ostaje_bez_oznake(self):
+        doc = ing.parse(self.TEKST)
+        self.assertFalse(any("ponavljanje" in c for c in doc["clanovi"]))
+        self.assertIn("ponovljeni_brojevi_clanova", [p["kod"] for p in uvoz_zakona.problemi(doc, "x" * 10000, [])])
 
 
 if __name__ == "__main__":
