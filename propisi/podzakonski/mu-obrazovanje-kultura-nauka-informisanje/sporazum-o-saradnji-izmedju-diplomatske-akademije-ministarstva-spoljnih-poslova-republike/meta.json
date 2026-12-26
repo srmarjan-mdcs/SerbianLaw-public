@@ -1,0 +1,61 @@
+{
+  "id": "sporazum-o-saradnji-izmedju-diplomatske-akademije-ministarstva-spoljnih-poslova-republike",
+  "naziv": "Sporazum o saradnji između Diplomatske akademije Ministarstva spoljnih poslova Republike Srbije i Diplomatske akademije Ministarstva vanjskih poslova i evropskih integracija Crne Gore",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "1. Obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-07-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/36a34066-c8a8-4810-b2da-7259f64b114a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/36a34066-c8a8-4810-b2da-7259f64b114a?lawActId=413774",
+    "pis_guid": "36a34066-c8a8-4810-b2da-7259f64b114a",
+    "pis_id": 413774,
+    "verzija_guid": "FE1FD56B-FE0E-46A5-A08F-D892D0FC49FC",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2014/7/3",
+    "glasnici_u_pis": [
+      "7/2014"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a0e8a98ab9ba91ac9277d26a8de5652e65814444ba9953af9ea69df4cb98b152",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

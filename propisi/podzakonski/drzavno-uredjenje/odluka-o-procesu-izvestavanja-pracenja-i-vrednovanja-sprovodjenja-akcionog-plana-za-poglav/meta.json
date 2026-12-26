@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-procesu-izvestavanja-pracenja-i-vrednovanja-sprovodjenja-akcionog-plana-za-poglav",
+  "naziv": "Odluka o procesu izveštavanja, praćenja i vrednovanja sprovođenja Akcionog plana za poglavlje 24 – Pravda, sloboda i bezbednost, u sklopu pristupnog procesa Republike Srbije u Evropsku uniju",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "110/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "110/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/145d94e7-cf4f-49e8-90e6-04beb7a5972f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/145d94e7-cf4f-49e8-90e6-04beb7a5972f?lawActId=420079",
+    "pis_guid": "145d94e7-cf4f-49e8-90e6-04beb7a5972f",
+    "pis_id": 420079,
+    "verzija_guid": "0BD2AB90-2B5B-4774-B0AA-771F0DDC3C6C",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2016/110/13",
+    "glasnici_u_pis": [
+      "110/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "60e8de8718c1995ce1616d3ad70363120d07e53d594e60d7e7f883e768976251",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

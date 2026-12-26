@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-protokola-o-izmenama-i-dopunama-sporazuma-o-slobodn",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Protokola o izmenama i dopunama Sporazuma o slobodnoj trgovini između država EFTA i Republike Srbije",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina",
+    "1.1 Akti objavljeni u periodu od 2005."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-04-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fe82c40e-e6b5-4b56-8ca3-1a6053cf1542",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fe82c40e-e6b5-4b56-8ca3-1a6053cf1542?lawActId=422610",
+    "pis_guid": "fe82c40e-e6b5-4b56-8ca3-1a6053cf1542",
+    "pis_id": 422610,
+    "verzija_guid": "1024CE14-C27E-4D76-B320-00FD72C3E7B1",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2017/2/1",
+    "glasnici_u_pis": [
+      "2/2017"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6ed85fe83b7fe8420994693f91ef0415d81ee456049bd84d7c003e947d870818",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 632 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

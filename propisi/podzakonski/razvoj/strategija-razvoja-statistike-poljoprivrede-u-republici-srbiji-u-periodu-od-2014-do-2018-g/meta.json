@@ -1,0 +1,65 @@
+{
+  "id": "strategija-razvoja-statistike-poljoprivrede-u-republici-srbiji-u-periodu-od-2014-do-2018-g",
+  "naziv": "Strategija razvoja statistike poljoprivrede u Republici Srbiji u periodu od 2014. do 2018. godine",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "2. Statistika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "143/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-12-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "143/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e70c0b6c-4d71-4618-b27f-0346f0856d80",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e70c0b6c-4d71-4618-b27f-0346f0856d80?lawActId=423297",
+    "pis_guid": "e70c0b6c-4d71-4618-b27f-0346f0856d80",
+    "pis_id": 423297,
+    "verzija_guid": "84B3851F-B70D-43D2-AF9B-E329587C0806",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2014/143/1",
+    "glasnici_u_pis": [
+      "143/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "39f4a6f638fbcdc9ebb98467caabc9213c8fbfc9526fb99464c9c02480878f92",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

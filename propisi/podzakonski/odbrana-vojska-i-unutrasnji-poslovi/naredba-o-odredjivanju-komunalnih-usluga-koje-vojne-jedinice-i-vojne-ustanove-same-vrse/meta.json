@@ -1,0 +1,67 @@
+{
+  "id": "naredba-o-odredjivanju-komunalnih-usluga-koje-vojne-jedinice-i-vojne-ustanove-same-vrse",
+  "naziv": "Naredba o određivanju komunalnih usluga koje vojne jedinice i vojne ustanove same vrše",
+  "vrsta": "naredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 83 stav 2 Zakona o sredstvima i finansiranju Jugoslovenske narodne armije („Službeni list SFRJ“, br 56/74), savezni sekretar za narodnu odbranu izdaje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "2. Vojska Srbije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/1980",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1980-04-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/1980",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8dc774e8-49f2-448d-86d2-0b914f0b31db",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8dc774e8-49f2-448d-86d2-0b914f0b31db?lawActId=425846",
+    "pis_guid": "8dc774e8-49f2-448d-86d2-0b914f0b31db",
+    "pis_id": 425846,
+    "verzija_guid": "2ACCBDFF-3739-4692-AF8E-C79A10DF6105",
+    "eli": "/eli/rep/slsfrj/ministarstva/naredba/1980/17/1",
+    "glasnici_u_pis": [
+      "17/1980"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a4cd0516b57224893740cfeca95750dc5b3388a478c55fd5d9c6a2e59fc5ac9f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

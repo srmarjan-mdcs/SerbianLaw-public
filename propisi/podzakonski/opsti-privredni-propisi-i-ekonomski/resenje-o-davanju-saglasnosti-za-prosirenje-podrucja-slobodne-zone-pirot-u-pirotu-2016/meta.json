@@ -1,0 +1,76 @@
+{
+  "id": "resenje-o-davanju-saglasnosti-za-prosirenje-podrucja-slobodne-zone-pirot-u-pirotu-2016",
+  "naziv": "Rešenje o davanju saglasnosti za proširenje područja Slobodne zone „Pirot” u Pirotu",
+  "vrsta": "resenje",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-slobodnim-zonama",
+      "clanovi": [
+        "8",
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "6. Slobodne zone"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "64/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-07-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "64/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/181444d8-04d2-4d2d-8955-eff95eaa9c37",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/181444d8-04d2-4d2d-8955-eff95eaa9c37?lawActId=419281",
+    "pis_guid": "181444d8-04d2-4d2d-8955-eff95eaa9c37",
+    "pis_id": 419281,
+    "verzija_guid": "FDBB2E96-5C62-4186-BBEA-18BB793499AF",
+    "eli": "/eli/rep/sgrs/vlada/resenje/2016/64/1",
+    "glasnici_u_pis": [
+      "64/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1b93443f9282787e7d1daabd15f877d4018e3b80f27098b2ebe1333ae0bfc81e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

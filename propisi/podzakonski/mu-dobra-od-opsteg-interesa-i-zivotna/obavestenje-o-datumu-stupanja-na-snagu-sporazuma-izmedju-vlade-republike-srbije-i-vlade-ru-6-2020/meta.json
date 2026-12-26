@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sporazuma-izmedju-vlade-republike-srbije-i-vlade-ru-6-2020",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sporazuma između Vlade Republike Srbije i Vlade Rumunije o saradnji u oblasti održivog upravljanja prekograničnim vodama",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "1. Vode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-11-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/aa74e7d8-feeb-41d3-aaef-720613403ab1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/aa74e7d8-feeb-41d3-aaef-720613403ab1?lawActId=431198",
+    "pis_guid": "aa74e7d8-feeb-41d3-aaef-720613403ab1",
+    "pis_id": 431198,
+    "verzija_guid": "F3C9BA1C-21F0-4321-8DC3-49BCA41A5F2A",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2020/6/4",
+    "glasnici_u_pis": [
+      "6/2020"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "45b37dc896486522b98b1ec3fa2d2cf37db2338bc043c2ebc1facb0b6369ac97",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 622 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

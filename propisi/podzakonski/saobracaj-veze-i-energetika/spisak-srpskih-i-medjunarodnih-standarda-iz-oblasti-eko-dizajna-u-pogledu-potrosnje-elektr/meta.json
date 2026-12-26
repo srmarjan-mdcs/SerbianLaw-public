@@ -1,0 +1,68 @@
+{
+  "id": "spisak-srpskih-i-medjunarodnih-standarda-iz-oblasti-eko-dizajna-u-pogledu-potrosnje-elektr",
+  "naziv": "Spisak srpskih i međunarodnih standarda iz oblasti eko-dizajna u pogledu potrošnje električne energije u stanju pripravnosti, isključenom stanju i umreženom stanju pripravnosti za električne i elektronske uređaje u domaćinstvu i kancelarijsku opremu",
+  "vrsta": "spisak",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetskoj-efikasnosti-i-racionalnoj-upotrebi-energije",
+      "clanovi": [
+        "67"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "105/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-11-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "105/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/56261ea6-2ea9-4695-9227-c58b42e12dae",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/56261ea6-2ea9-4695-9227-c58b42e12dae?lawActId=439281",
+    "pis_guid": "56261ea6-2ea9-4695-9227-c58b42e12dae",
+    "pis_id": 439281,
+    "verzija_guid": "ef740d73-d8d1-4851-82d1-289291e02c38",
+    "eli": "/eli/rep/sgrs/ministarstva/spisak/2025/105/2",
+    "glasnici_u_pis": [
+      "105/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e3b8011baa04b751bbe0437e33479521202c3fefe86f1a3ec695896ad876828e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

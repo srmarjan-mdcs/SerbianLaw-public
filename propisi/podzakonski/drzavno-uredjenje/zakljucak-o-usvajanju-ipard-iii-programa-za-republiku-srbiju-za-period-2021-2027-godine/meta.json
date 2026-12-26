@@ -1,0 +1,93 @@
+{
+  "id": "zakljucak-o-usvajanju-ipard-iii-programa-za-republiku-srbiju-za-period-2021-2027-godine",
+  "naziv": "Zaključak o usvajanju IPARD III programa za Republiku Srbiju za period 2021-2027. godine",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-potvrdjivanju-sektorskog-sporazuma-izmedju-vlade-republike-srbije-i-evropske-komis",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "118/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-12-28"
+    },
+    {
+      "broj": "34/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-04-16"
+    },
+    {
+      "broj": "86/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-09-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "86/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dcc893bb-c788-46b1-9f34-c8678617e7f6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dcc893bb-c788-46b1-9f34-c8678617e7f6?lawActId=440618",
+    "pis_guid": "dcc893bb-c788-46b1-9f34-c8678617e7f6",
+    "pis_id": 440618,
+    "verzija_guid": "b086e08f-a45c-45e5-9309-d349ec246909",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2023/118/1",
+    "glasnici_u_pis": [
+      "118/2023",
+      "34/2025",
+      "86/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6121c1d8c92cb9423c63ba34bff1f79de6d1a11dc5950ff614fd7fe0b82ef5e9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (7); njihov tekst je u prilogu, bez podele na odredbe"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

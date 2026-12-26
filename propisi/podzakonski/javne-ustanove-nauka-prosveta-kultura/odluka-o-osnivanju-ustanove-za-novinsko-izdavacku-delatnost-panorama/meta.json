@@ -1,0 +1,77 @@
+{
+  "id": "odluka-o-osnivanju-ustanove-za-novinsko-izdavacku-delatnost-panorama",
+  "naziv": "Odluka o osnivanju Ustanove za novinsko-izdavačku delatnost „Panorama”",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnom-informisanju-i-medijima",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-sluzbama",
+      "clanovi": [
+        "4"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "2. Javne službe i javne ustanove"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "53/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-06-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "53/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8cdf49bc-1ddd-4395-9515-8956057992a8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8cdf49bc-1ddd-4395-9515-8956057992a8?lawActId=423854",
+    "pis_guid": "8cdf49bc-1ddd-4395-9515-8956057992a8",
+    "pis_id": 423854,
+    "verzija_guid": "B82BD725-7094-49DA-9414-FDB1A616A19E",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2015/53/1",
+    "glasnici_u_pis": [
+      "53/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8264da28f6ea8a95c45d75956e9fce6272b5b81b88bd3c71930803008a529943",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

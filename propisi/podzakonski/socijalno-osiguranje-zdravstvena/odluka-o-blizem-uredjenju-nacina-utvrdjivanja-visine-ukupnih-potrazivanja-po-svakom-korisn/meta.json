@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-blizem-uredjenju-nacina-utvrdjivanja-visine-ukupnih-potrazivanja-po-svakom-korisn",
+  "naziv": "Odluka o bližem uređenju načina utvrđivanja visine ukupnih potraživanja po svakom korisniku prava kao i način isplate potraživanja 1,5 neisplaćene penzije, odnosno novčane naknade",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor Republičkog fonda za penzijsko i invalidsko osiguranje zaposlenih",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnom-dugu-republike-srbije-po-osnovu-preuzimanja-obaveza-republickog-fonda-za-pe",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "clanovi": [
+        "160"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "94/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-11-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "94/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4fb72a53-cdf6-43ba-9a32-e77e69edbf3e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4fb72a53-cdf6-43ba-9a32-e77e69edbf3e?lawActId=425393",
+    "pis_guid": "4fb72a53-cdf6-43ba-9a32-e77e69edbf3e",
+    "pis_id": 425393,
+    "verzija_guid": "3AB276E8-2C0A-4B96-9614-5D8FB44934B2",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2005/94/1",
+    "glasnici_u_pis": [
+      "94/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "77edfe0bb0f213c97c55e40900b4b62109036208e63ac35ce2207aa8c068a24f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

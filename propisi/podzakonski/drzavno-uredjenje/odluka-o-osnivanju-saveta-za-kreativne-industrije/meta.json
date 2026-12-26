@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-osnivanju-saveta-za-kreativne-industrije",
+  "naziv": "Odluka o osnivanju Saveta za kreativne industrije",
+  "vrsta": "odluka",
+  "donosilac": "Predsednik Vlade",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "28"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "23/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-03-23"
+    },
+    {
+      "broj": "25/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-03-30"
+    },
+    {
+      "broj": "52/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-07-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "52/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1e5da77a-6d9e-43f1-a8ad-c051efdca7b1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1e5da77a-6d9e-43f1-a8ad-c051efdca7b1?lawActId=426282",
+    "pis_guid": "1e5da77a-6d9e-43f1-a8ad-c051efdca7b1",
+    "pis_id": 426282,
+    "verzija_guid": "C053FD64-D4A6-4B32-B284-9D2DE7BF4A62",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2018/23/6",
+    "glasnici_u_pis": [
+      "23/2018",
+      "25/2018",
+      "52/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bff7b14343d310d3f858b8f9db096effdb54d7e8cc3c88f947318a27d35d9a25",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

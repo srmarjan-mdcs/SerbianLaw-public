@@ -1,0 +1,65 @@
+{
+  "id": "uputstvo-o-nacinu-rada-biblioteka-sa-korisnicima",
+  "naziv": "Uputstvo o načinu rada biblioteka sa korisnicima",
+  "vrsta": "uputstvo",
+  "donosilac": "V.d. upravnika Narodne biblioteke Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bibliotecko-informacionoj-delatnosti",
+      "clanovi": [
+        "30"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "13. Biblioteke, muzeji i arhivi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "96/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-10-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "96/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f2ce60c8-9ef5-4707-9f4f-34447cf60d4e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f2ce60c8-9ef5-4707-9f4f-34447cf60d4e?lawActId=424321",
+    "pis_guid": "f2ce60c8-9ef5-4707-9f4f-34447cf60d4e",
+    "pis_id": 424321,
+    "verzija_guid": "3694C79E-8F98-4A65-BDF3-F07188F652A5",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/uputstvo/2012/96/1",
+    "glasnici_u_pis": [
+      "96/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2fc32f2aa90d6c92bf2e19fb23a534a4e82209c32981f7fc8cf5284774fced5c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sporazuma-o-zajednickim-nabavkama-medicinskih-sreds",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sporazuma o zajedničkim nabavkama medicinskih sredstava",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XVI SOCIJALNA POLITIKA I ZAŠTITA ZDRAVLjA",
+    "6. Proizvodnja i promet lekova i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-02-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f80c2d5e-0a01-483b-ab3b-040831efd784",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f80c2d5e-0a01-483b-ab3b-040831efd784?lawActId=431755",
+    "pis_guid": "f80c2d5e-0a01-483b-ab3b-040831efd784",
+    "pis_id": 431755,
+    "verzija_guid": "24A5CCBF-9B4E-4850-900C-D42904B0CB61",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2021/2/2",
+    "glasnici_u_pis": [
+      "2/2021"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "09968674d615975dbc4dbadd6e4f2cdf1a50e746d10b7896a7955f0303d8a406",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 649 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

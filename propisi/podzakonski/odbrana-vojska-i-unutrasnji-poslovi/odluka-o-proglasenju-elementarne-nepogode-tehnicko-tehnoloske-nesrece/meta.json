@@ -1,0 +1,77 @@
+{
+  "id": "odluka-o-proglasenju-elementarne-nepogode-tehnicko-tehnoloske-nesrece",
+  "naziv": "Odluka o proglašenju elementarne nepogode, tehničko-tehnološke nesreće",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-obnovi-nakon-elementarne-i-druge-nepogode",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "12. Vanredne situacije (civilna zaštita, elementarne i druge nepogode)"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "125/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-12-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "125/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/46da8845-e941-43c8-8fc2-726372bf165e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/46da8845-e941-43c8-8fc2-726372bf165e?lawActId=440939",
+    "pis_guid": "46da8845-e941-43c8-8fc2-726372bf165e",
+    "pis_id": 440939,
+    "verzija_guid": "a1073787-fbd3-44b4-80a3-2554dd248c45",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/125/1",
+    "glasnici_u_pis": [
+      "125/2026"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "96bea03c48b69a44a5ae97f63650b1c88ae6b607b3455788f547b45246c43545",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 982 znakova"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "tarifa-naknada-koje-naplacuje-sokoj-organizacija-za-zastitu-autorskih-muzickih-prava",
+  "naziv": "Tarifa naknada koje naplaćuje Sokoj – Organizacija za zaštitu autorskih muzičkih prava",
+  "vrsta": "tarifa",
+  "donosilac": "Upravni odbor Sokoja – Organizacije za zaštitu autorskih muzičkih prava",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 163. Zakona o autorskim i srodnim pravima („Službeni list SCG”, broj 61/04)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "6. Autorsko i srodna prava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "85/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-09-18"
+    },
+    {
+      "broj": "91/2008",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2008-10-07"
+    },
+    {
+      "broj": "96/2008",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2008-10-23"
+    },
+    {
+      "broj": "23/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-04-03"
+    },
+    {
+      "broj": "29/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-04-28"
+    },
+    {
+      "broj": "98/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-23"
+    },
+    {
+      "broj": "45/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-05-22"
+    },
+    {
+      "broj": "117/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-12-30"
+    },
+    {
+      "broj": "55/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-06-25"
+    },
+    {
+      "broj": "78/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-09-11"
+    },
+    {
+      "broj": "3/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-01-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/04f0f215-9e0a-42eb-b3a0-5d1dc6713db4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/04f0f215-9e0a-42eb-b3a0-5d1dc6713db4?lawActId=429755",
+    "pis_guid": "04f0f215-9e0a-42eb-b3a0-5d1dc6713db4",
+    "pis_id": 429755,
+    "verzija_guid": "534AEEB8-EEEC-4D65-A38E-84D004B323C4",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/tarifa/2007/85/1",
+    "glasnici_u_pis": [
+      "85/2007",
+      "91/2008",
+      "96/2008",
+      "23/2009",
+      "29/2009",
+      "98/2011",
+      "45/2013",
+      "117/2013",
+      "55/2015",
+      "78/2015",
+      "3/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1f2633c5e916ad927df9a5b3138f891e64675463d951d262ffab22cb439312b9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

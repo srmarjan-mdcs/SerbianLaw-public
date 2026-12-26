@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-izboru-clanova-i-zamenika-clanova-odbora-narodne-skupstine-republike-srbije",
+  "naziv": "Odluka o izboru članova i zamenika članova odbora Narodne skupštine Republike Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Narodna skupština Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "poslovnik-narodne-skupstine-preciscen-tekst",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-skupstini",
+      "clanovi": [
+        "18",
+        "28"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "6. Narodna skupština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "116/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-11-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "116/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b04a12b6-0a3a-4c2c-89e7-a4d488dce01c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b04a12b6-0a3a-4c2c-89e7-a4d488dce01c?lawActId=440877",
+    "pis_guid": "b04a12b6-0a3a-4c2c-89e7-a4d488dce01c",
+    "pis_id": 440877,
+    "verzija_guid": "3286eb1d-2010-4537-be82-dc0f7a70b34e",
+    "eli": "/eli/rep/sgrs/skupstina/odluka/2026/116/2",
+    "glasnici_u_pis": [
+      "116/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1e5eecbc349bbf92773b397757440f3bd57865d93aac8b867ca9a356b69d8df7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

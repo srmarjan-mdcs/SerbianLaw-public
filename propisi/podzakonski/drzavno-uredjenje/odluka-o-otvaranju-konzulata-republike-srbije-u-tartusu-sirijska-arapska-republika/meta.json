@@ -1,0 +1,77 @@
+{
+  "id": "odluka-o-otvaranju-konzulata-republike-srbije-u-tartusu-sirijska-arapska-republika",
+  "naziv": "Odluka o otvaranju Konzulata Republike Srbije u Tartusu, Sirijska Arapska Republika",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-05-07"
+    },
+    {
+      "broj": "59/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-05-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "59/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/808158e6-8328-4d9a-887e-eb54a38dcdca",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/808158e6-8328-4d9a-887e-eb54a38dcdca?lawActId=434010",
+    "pis_guid": "808158e6-8328-4d9a-887e-eb54a38dcdca",
+    "pis_id": 434010,
+    "verzija_guid": "616D4718-222B-409D-B1EE-5C95B8328CFF",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2010/30/1",
+    "glasnici_u_pis": [
+      "30/2010",
+      "59/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a2f923e658f24b5e2e22f9016c51a75f92ab2d19ffeb5403f46f6b122564b671",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

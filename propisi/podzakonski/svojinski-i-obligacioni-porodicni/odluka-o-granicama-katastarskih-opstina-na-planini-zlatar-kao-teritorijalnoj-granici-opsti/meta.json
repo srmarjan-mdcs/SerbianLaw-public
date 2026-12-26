@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-granicama-katastarskih-opstina-na-planini-zlatar-kao-teritorijalnoj-granici-opsti",
+  "naziv": "Odluka o granicama katastarskih opština na planini Zlatar kao teritorijalnoj granici opština Prijepolje i Nova Varoš",
+  "vrsta": "odluka",
+  "donosilac": "Skupština Socijalističke Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 39. stav 2. Zakona o premeru i katastru zemljišta („Službeni glasnik SRS”, br. 11/76, 27/77, 21/78 i 24/84), u vezi sa članom 3. stav 3. Zakona o teritorijalnoj organizaciji opština („Službeni glasnik SR Srbije”, br. 31/77, 16/79 i 25/79)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/1985",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1985-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/1985",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c6a72081-7fe9-4702-b788-301fbb8398f9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c6a72081-7fe9-4702-b788-301fbb8398f9?lawActId=416973",
+    "pis_guid": "c6a72081-7fe9-4702-b788-301fbb8398f9",
+    "pis_id": 416973,
+    "verzija_guid": "B68B2ECB-F8BE-43D6-A07A-76871E2292B2",
+    "eli": "/eli/rep/sgsrs/skupstina/odluka/1985/51/6",
+    "glasnici_u_pis": [
+      "51/1985"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "16ba0a6445c203521893181ac993dc78f026f6c66b2b79ac7fac343ede922af6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

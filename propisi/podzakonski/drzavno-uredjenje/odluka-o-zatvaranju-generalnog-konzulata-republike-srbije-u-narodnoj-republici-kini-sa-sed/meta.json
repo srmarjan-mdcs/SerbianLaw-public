@@ -1,0 +1,78 @@
+{
+  "id": "odluka-o-zatvaranju-generalnog-konzulata-republike-srbije-u-narodnoj-republici-kini-sa-sed",
+  "naziv": "Odluka o zatvaranju Generalnog konzulata Republike Srbije u Narodnoj Republici Kini, sa sedištem u Šangaju",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 99. tačka 1. Ustava Savezne Republike Jugoslavije, Savezna vlada donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-02-06"
+    },
+    {
+      "broj": "67/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-09-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "67/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8538e3b4-776c-4ca8-b743-cae352ea84d3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8538e3b4-776c-4ca8-b743-cae352ea84d3?lawActId=419010",
+    "pis_guid": "8538e3b4-776c-4ca8-b743-cae352ea84d3",
+    "pis_id": 419010,
+    "verzija_guid": "8AEF3DBA-8BCD-493B-BE67-7B8AD74945F0",
+    "eli": "/eli/rep/slsrj/vlada/odluka/1998/7/8",
+    "glasnici_u_pis": [
+      "7/1998",
+      "67/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cf8ea21b201d09e563ca486db8946e98a358a3519cd0e93a6cd7f35e2899ba7b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva tačaka: 4"
+    },
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 808 znakova"
+    }
+  ]
+}

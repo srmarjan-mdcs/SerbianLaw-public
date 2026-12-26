@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-povlacenju-iz-opticaja-kovanog-novca-apoena-od-50-para",
+  "naziv": "Odluka o povlačenju iz opticaja kovanog novca apoena od 50 para",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "55"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "6. Izdavanje, osnovna obeležja i puštanje u opticaj novčanica, kovanog novca i prigodnog kovanog novca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "90/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-10-01"
+    },
+    {
+      "broj": "122/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-12-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "122/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bb1a84f9-2b8d-45c5-b13b-a8cd5ff6a565",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bb1a84f9-2b8d-45c5-b13b-a8cd5ff6a565?lawActId=407904",
+    "pis_guid": "bb1a84f9-2b8d-45c5-b13b-a8cd5ff6a565",
+    "pis_id": 407904,
+    "verzija_guid": "6F1DE6D8-62B4-41B4-B9D0-AE00B487E816",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2007/90/2",
+    "glasnici_u_pis": [
+      "90/2007",
+      "122/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "14103ae7d6ead752859dc43d9a17a0048a9f697723d871ca6766d8a6a2767329",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

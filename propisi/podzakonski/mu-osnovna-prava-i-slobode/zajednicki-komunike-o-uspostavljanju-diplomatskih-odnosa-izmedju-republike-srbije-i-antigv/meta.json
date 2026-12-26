@@ -1,0 +1,61 @@
+{
+  "id": "zajednicki-komunike-o-uspostavljanju-diplomatskih-odnosa-izmedju-republike-srbije-i-antigv",
+  "naziv": "Zajednički komunike o uspostavljanju diplomatskih odnosa između Republike Srbije i Antigve i Barbude",
+  "vrsta": "zajednicki",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "2. Spoljna politika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-01-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0dad2176-8fad-41c0-86f0-095c6550d7a0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0dad2176-8fad-41c0-86f0-095c6550d7a0?lawActId=427618",
+    "pis_guid": "0dad2176-8fad-41c0-86f0-095c6550d7a0",
+    "pis_id": 427618,
+    "verzija_guid": "A75C8116-F6DA-4233-B447-8E9BC7CC358F",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2019/1/1",
+    "glasnici_u_pis": [
+      "1/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3def32fcf6de6a5fc8ba42ae9d6d6f06624b23c1cc46dbd018c105528dcbae88",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

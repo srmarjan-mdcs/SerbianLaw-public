@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-izdavanju-i-osnovnim-obelezjima-novcanice-od-100-dinara-2003",
+  "naziv": "Odluka o izdavanju i osnovnim obeležjima novčanice od 100 dinara",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 16a stav 2. i člana 50. stav 1. Zakona o Narodnoj banci Jugoslavije („Službeni list SRJ\", br. 32/93, 41/94, 61/95, 29/97, 44/99 i 73/2000)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "6. Izdavanje, osnovna obeležja i puštanje u opticaj novčanica, kovanog novca i prigodnog kovanog novca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-06-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e15bd999-bf6a-4568-a5c0-a4b302ebc46b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e15bd999-bf6a-4568-a5c0-a4b302ebc46b?lawActId=407936",
+    "pis_guid": "e15bd999-bf6a-4568-a5c0-a4b302ebc46b",
+    "pis_id": 407936,
+    "verzija_guid": "A072CD16-814E-4FB2-8B92-AEF3627D225D",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2003/65/1",
+    "glasnici_u_pis": [
+      "65/2003"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "18f028c6d0b870dc80625b966da48128511ccb31f7f6f73ad27101c1e68e65cc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

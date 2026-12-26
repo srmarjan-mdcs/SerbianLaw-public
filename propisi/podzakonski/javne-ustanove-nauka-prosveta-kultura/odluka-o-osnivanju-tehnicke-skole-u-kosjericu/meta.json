@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-osnivanju-tehnicke-skole-u-kosjericu",
+  "naziv": "Odluka o osnivanju Tehničke škole u Kosjeriću",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-srednjoj-skoli",
+      "clanovi": [
+        "11"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "6. Srednje obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "42/1995",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1995-10-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "42/1995",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3dbd75d1-2a7b-4608-8ada-635d7dae2c10",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3dbd75d1-2a7b-4608-8ada-635d7dae2c10?lawActId=424248",
+    "pis_guid": "3dbd75d1-2a7b-4608-8ada-635d7dae2c10",
+    "pis_id": 424248,
+    "verzija_guid": "5CC6EF18-F52E-41E9-BB63-B082E1FD5139",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1995/42/4",
+    "glasnici_u_pis": [
+      "42/1995"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2f63d686d517e16118734b761d302ce74d959b5ef061afc250e405e956e9e5d5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

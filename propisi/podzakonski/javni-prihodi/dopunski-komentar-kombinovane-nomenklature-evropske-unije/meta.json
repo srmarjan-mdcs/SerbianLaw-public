@@ -1,0 +1,72 @@
+{
+  "id": "dopunski-komentar-kombinovane-nomenklature-evropske-unije",
+  "naziv": "Dopunski komentar Kombinovane nomenklature Evropske unije",
+  "vrsta": "dopunski",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu tačke 2. Zaključka Vlade 05 broj 337-904/2019 od 31. januara 2019. godine, objavljuje se",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "8. Propisi Evropske unije",
+    "8.8 Propisi objavljeni u 2019. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ce78d605-90b1-4252-9143-1362329045fb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ce78d605-90b1-4252-9143-1362329045fb?lawActId=427889",
+    "pis_guid": "ce78d605-90b1-4252-9143-1362329045fb",
+    "pis_id": 427889,
+    "verzija_guid": "21DF4129-1439-429B-95AF-CDF51A58A64C",
+    "eli": "/eli/rep/sgrs/ministarstva/eu_sco/2019/11/1",
+    "glasnici_u_pis": [
+      "11/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e4c274f532d15b9015e11aefb51f6ee8c0faaca8855cc04b3fe0c4f092f0715e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "nejasna_numeracija",
+      "opis": "na 61 mesta broj može pripadati i unutrašnjem spisku i tačkama akta"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

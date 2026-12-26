@@ -1,0 +1,76 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-sliva-akumulacije-grliste",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene sliva akumulacije „Grlište”",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/251ceaf2-6adb-42b9-b6ce-68ab3634d7e2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/251ceaf2-6adb-42b9-b6ce-68ab3634d7e2?lawActId=418202",
+    "pis_guid": "251ceaf2-6adb-42b9-b6ce-68ab3634d7e2",
+    "pis_id": 418202,
+    "verzija_guid": "E9649A25-4259-47C2-9388-F5AEA838281A",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2011/44/4",
+    "glasnici_u_pis": [
+      "44/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bada720947db27e2511614e7680c945a99cb2c7a639bbcbc9222163fe772496b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[44/2011].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

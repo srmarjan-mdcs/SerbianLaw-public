@@ -1,0 +1,71 @@
+{
+  "id": "zakljucak-o-proglasenju-odrzavanja-5-evropskih-univerzitetskih-igara-u-beogradu-2020-godin",
+  "naziv": "Zaključak o proglašenju održavanja 5. Evropskih univerzitetskih igara u Beogradu 2020. godine projektom od nacionalnog značaja za Republiku Srbiju",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "80/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-11-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f0cd3c20-a79a-4c95-9ce7-8093603ede5f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f0cd3c20-a79a-4c95-9ce7-8093603ede5f?lawActId=429296",
+    "pis_guid": "f0cd3c20-a79a-4c95-9ce7-8093603ede5f",
+    "pis_id": 429296,
+    "verzija_guid": "F5E45E3D-7C7B-4536-AE6B-D1733536AEA2",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2019/80/1",
+    "glasnici_u_pis": [
+      "80/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b38588695de73ef1aecc82b2fa30365ba1c90679398cfb7f70e6c519b3c98c2b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 610 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-emisiji-dugorocnih-drzavnih-hartija-od-vrednosti-05-broj-424-5782-2017",
+  "naziv": "Odluka o emisiji dugoročnih državnih hartija od vrednosti (05 broj 424-5782/2017)",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnom-dugu",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "5. Emisija državnih zapisa i hartija od vrednosti",
+    "Odluke o emisiji državnih zapisa i hartija od vrednosti objavljene u \"Službenom glasniku Republike Srbije\" u 2017. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-06-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5a939cc2-5a15-402b-90c0-8a8e234a1de2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5a939cc2-5a15-402b-90c0-8a8e234a1de2?lawActId=423310",
+    "pis_guid": "5a939cc2-5a15-402b-90c0-8a8e234a1de2",
+    "pis_id": 423310,
+    "verzija_guid": "7A46C5E2-11C5-4454-9E48-995C02655552",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2017/63/3",
+    "glasnici_u_pis": [
+      "63/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5ca0bec011d7049dc04c4f344d6dc20e3dc8bff63b6247fe198e404731c53260",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

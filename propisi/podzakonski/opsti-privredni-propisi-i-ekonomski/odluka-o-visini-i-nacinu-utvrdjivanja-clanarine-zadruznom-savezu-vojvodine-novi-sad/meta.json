@@ -1,0 +1,63 @@
+{
+  "id": "odluka-o-visini-i-nacinu-utvrdjivanja-clanarine-zadruznom-savezu-vojvodine-novi-sad",
+  "naziv": "Odluka o visini i načinu utvrđivanja članarine Zadružnom savezu Vojvodine, Novi Sad",
+  "vrsta": "odluka",
+  "donosilac": "Sa ciljem terminoloških usklađivanja odluke o članarini sa Pravilima Zadružnog saveza Vojvodine i Zakonom o zadrugama, kao i zbog izmene broja tekućeg računa Saveza, na osnovu čl. 22. i 39. Pravila Zadružnog saveza Vojvodine, Upravni odbor",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zadrugama",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "4. Zadruge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-01-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0671fc87-4f68-4815-8dec-0adc226949e5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0671fc87-4f68-4815-8dec-0adc226949e5?lawActId=429704",
+    "pis_guid": "0671fc87-4f68-4815-8dec-0adc226949e5",
+    "pis_id": 429704,
+    "verzija_guid": "80777CBE-E83D-4BE7-BAA1-1D98E858DEB9",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2020/1/1",
+    "glasnici_u_pis": [
+      "1/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "41508320d425d6c28ce8cd709e6711f182f22ea94420c1d40683e9f5542c1675",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

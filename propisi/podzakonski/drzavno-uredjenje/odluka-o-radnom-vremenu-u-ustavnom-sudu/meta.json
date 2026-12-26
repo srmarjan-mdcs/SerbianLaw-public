@@ -1,0 +1,63 @@
+{
+  "id": "odluka-o-radnom-vremenu-u-ustavnom-sudu",
+  "naziv": "Odluka o radnom vremenu u Ustavnom sudu",
+  "vrsta": "odluka",
+  "donosilac": "Ustavni sud, na osnovu člana 5. stav 2. alineja 1. Poslovnika o radu Ustavnog suda („Službeni glasnik RS”, br. 24/08 i 27/08)",
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "9. Ustavni sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2008-05-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "55/2008",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e88bfe1c-f72e-413b-9230-bd51f9dede4f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e88bfe1c-f72e-413b-9230-bd51f9dede4f?lawActId=305104",
+    "pis_guid": "e88bfe1c-f72e-413b-9230-bd51f9dede4f",
+    "pis_id": 305104,
+    "verzija_guid": "47CA2650-F363-46A0-B27C-5DA5BD667AC8",
+    "eli": null,
+    "glasnici_u_pis": [
+      "55/2008"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "27538ee765d8e4ba4a03188bf04c2f60384dade62878f80c574dd5ec962d5376",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 775 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

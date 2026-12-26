@@ -1,0 +1,99 @@
+{
+  "id": "pravilnik-o-prometu-uvozu-i-uzorkovanju-pesticida",
+  "naziv": "Pravilnik o prometu, uvozu i uzorkovanju pesticida",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 43. stav 6, člana 60. stav 3, člana 61. st. 1. i 3, člana 62, stav 1. i člana 65. stav 1. Zakona o zaštiti bilja („Službeni list SRJ”, br. 24/98), savezni ministar privrede i unutrašnje trgovine donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "59/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-11-02"
+    },
+    {
+      "broj": "104/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-25"
+    },
+    {
+      "broj": "80/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-11-02"
+    },
+    {
+      "broj": "21/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-03-21"
+    },
+    {
+      "broj": "133/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-11-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "133/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a84a69f6-2fcf-4341-a03f-833ce60793c7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a84a69f6-2fcf-4341-a03f-833ce60793c7?lawActId=431104",
+    "pis_guid": "a84a69f6-2fcf-4341-a03f-833ce60793c7",
+    "pis_id": 431104,
+    "verzija_guid": "47DD5146-A128-452E-81D4-A47C1320B061",
+    "eli": "/eli/rep/slsrj/ministarstva/pravilnik/2001/59/2",
+    "glasnici_u_pis": [
+      "59/2001",
+      "104/2005",
+      "80/2010",
+      "21/2012",
+      "133/2020"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cf1e635261693aa33da34d6b671cce45fdeaad130305d6f7fc09716c9539da33",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 19 brojeva članova: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 …"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

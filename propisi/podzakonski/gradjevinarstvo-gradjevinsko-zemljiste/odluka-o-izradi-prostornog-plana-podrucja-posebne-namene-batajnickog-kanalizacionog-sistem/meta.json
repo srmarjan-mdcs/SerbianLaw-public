@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-batajnickog-kanalizacionog-sistem",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene Batajničkog kanalizacionog sistema",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "67/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-07-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "67/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/db8ec3ac-7137-4317-9349-f721b4e95ce7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/db8ec3ac-7137-4317-9349-f721b4e95ce7?lawActId=432460",
+    "pis_guid": "db8ec3ac-7137-4317-9349-f721b4e95ce7",
+    "pis_id": 432460,
+    "verzija_guid": "EAD25A66-EB6D-4D12-9A41-F01FFB83AE2C",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/67/1",
+    "glasnici_u_pis": [
+      "67/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fad23bb8e533b09e668666c812d95c9d4851ce16e462d35de9507992ff1a1b93",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

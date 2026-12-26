@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-manastira-studenica",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene manastira Studenica",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-06-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "50/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7063cb42-377e-46a3-91b4-4672495a52ae",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7063cb42-377e-46a3-91b4-4672495a52ae?lawActId=426234",
+    "pis_guid": "7063cb42-377e-46a3-91b4-4672495a52ae",
+    "pis_id": 426234,
+    "verzija_guid": "409F956E-5FFA-4C4F-BAF8-0A7D59DA03E2",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2018/50/3",
+    "glasnici_u_pis": [
+      "50/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0673772ffab4084d9a809ec47bf26aca7289f8aaf02cfc13b80b5c5b0a742cb2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

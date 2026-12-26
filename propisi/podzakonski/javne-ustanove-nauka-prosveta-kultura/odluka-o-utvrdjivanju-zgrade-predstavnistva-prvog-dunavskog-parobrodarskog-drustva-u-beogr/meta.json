@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-utvrdjivanju-zgrade-predstavnistva-prvog-dunavskog-parobrodarskog-drustva-u-beogr",
+  "naziv": "Odluka o utvrđivanju Zgrade predstavništva Prvog dunavskog parobrodarskog društva u Beogradu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2019. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3093d9d7-e03b-4a6f-bcc3-728c5aceb57e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3093d9d7-e03b-4a6f-bcc3-728c5aceb57e?lawActId=427849",
+    "pis_guid": "3093d9d7-e03b-4a6f-bcc3-728c5aceb57e",
+    "pis_id": 427849,
+    "verzija_guid": "7C1DEE92-91B4-498C-870E-7F47554903F3",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/10/2",
+    "glasnici_u_pis": [
+      "10/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c01e70f798ee2eef8d3ab2349e1f33a45dee48c4d745139cc90f55fa3e28d73b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

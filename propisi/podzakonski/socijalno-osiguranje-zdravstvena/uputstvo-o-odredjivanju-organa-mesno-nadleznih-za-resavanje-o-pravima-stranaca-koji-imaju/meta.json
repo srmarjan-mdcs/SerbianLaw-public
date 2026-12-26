@@ -1,0 +1,67 @@
+{
+  "id": "uputstvo-o-odredjivanju-organa-mesno-nadleznih-za-resavanje-o-pravima-stranaca-koji-imaju",
+  "naziv": "Uputstvo o određivanju organa mesno nadležnih za rešavanje o pravima stranaca koji imaju prebivalište u inostranstvu",
+  "vrsta": "uputstvo",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 104. Zakona o osnovnim pravima boraca, vojnih invalida i porodica palih boraca (“Službeni list SRJ”, br. 24/98 i 29/98), savezni ministar za rad, zdravstvo i socijalnu politiku propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "11. Boračka zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-07-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/88afd884-87a5-4cd7-8728-59391b95226d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/88afd884-87a5-4cd7-8728-59391b95226d?lawActId=423544",
+    "pis_guid": "88afd884-87a5-4cd7-8728-59391b95226d",
+    "pis_id": 423544,
+    "verzija_guid": "EA0E2BBA-2135-4794-B5C1-0030E40CAACE",
+    "eli": "/eli/rep/slsrj/ministarstva/uputstvo/1998/37/1",
+    "glasnici_u_pis": [
+      "37/1998"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dde030eceaa222740a47ccf9a8ee0404100e8094edc075bd1afe72378a362ecd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

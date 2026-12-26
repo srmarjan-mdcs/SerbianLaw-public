@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-otvaranju-konzulata-republike-srbije-u-pertu-australija",
+  "naziv": "Odluka o otvaranju Konzulata Republike Srbije u Pertu, Australija",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "91/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-10-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "91/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cfe40303-fbe9-4a17-8c77-fc3481bfd5cb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cfe40303-fbe9-4a17-8c77-fc3481bfd5cb?lawActId=424077",
+    "pis_guid": "cfe40303-fbe9-4a17-8c77-fc3481bfd5cb",
+    "pis_id": 424077,
+    "verzija_guid": "2AB6D273-0321-43D8-AAE9-9E4E3F8DB926",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2017/91/2",
+    "glasnici_u_pis": [
+      "91/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "999f5487887d0dfe665aa466f96271b9b90ec4f4bf5d7ee85fff41ec91956788",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 862 znakova"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-osnivanju-sektorskog-saveta-za-informaciono-komunikacione-tehnologije",
+  "naziv": "Odluka o osnivanju Sektorskog saveta za informaciono-komunikacione tehnologije",
+  "vrsta": "odluka",
+  "donosilac": "Ministar pravde, predsednik Vrhovnog kasacionog suda i Republički javni tužilac",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-ministarstvima",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-uredjenju-sudova",
+      "clanovi": [
+        "70"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "1. Sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-04-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "33/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e543f770-1e5b-402f-be0a-48d8edac3c57",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e543f770-1e5b-402f-be0a-48d8edac3c57?lawActId=398223",
+    "pis_guid": "e543f770-1e5b-402f-be0a-48d8edac3c57",
+    "pis_id": 398223,
+    "verzija_guid": "0D685A3B-CD27-40E5-8F27-C4B60D6E2428",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2016/33/1",
+    "glasnici_u_pis": [
+      "33/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fb1d5e2fb980d1bb566e1c8d185c7acabf9a812598f529364047c4d139376e68",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

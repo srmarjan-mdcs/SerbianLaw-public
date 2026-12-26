@@ -1,0 +1,76 @@
+{
+  "id": "odluka-o-otvaranju-konzulata-republike-srbije-u-kumanovu-republika-severna-makedonija",
+  "naziv": "Odluka o otvaranju Konzulata Republike Srbije u Kumanovu, Republika Severna Makedonija",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-06-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fab32cdf-abed-4519-a50d-edb7eb1ec46c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fab32cdf-abed-4519-a50d-edb7eb1ec46c?lawActId=435633",
+    "pis_guid": "fab32cdf-abed-4519-a50d-edb7eb1ec46c",
+    "pis_id": 435633,
+    "verzija_guid": "1A4DBAE7-BA79-4070-A86B-6DFF19C3CF3A",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/48/2",
+    "glasnici_u_pis": [
+      "48/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9de0d464331d42aa607398efcba70de9c65080d733e6b56c4b2a9f4e3ba2a4ce",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 898 znakova"
+    }
+  ]
+}

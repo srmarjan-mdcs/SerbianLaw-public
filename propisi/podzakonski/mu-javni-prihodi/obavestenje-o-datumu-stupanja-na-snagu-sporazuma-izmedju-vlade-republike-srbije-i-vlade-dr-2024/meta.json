@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sporazuma-izmedju-vlade-republike-srbije-i-vlade-dr-2024",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sporazuma između Vlade Republike Srbije i Vlade Države Izrael o uzajamnoj pomoći u carinskim pitanjima",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-12-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/636ae8d4-3481-4f91-8924-c80cfa20994b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/636ae8d4-3481-4f91-8924-c80cfa20994b?lawActId=437877",
+    "pis_guid": "636ae8d4-3481-4f91-8924-c80cfa20994b",
+    "pis_id": 437877,
+    "verzija_guid": "f04ee336-12db-4cee-abe7-63c81f23e9ca",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2024/9/2",
+    "glasnici_u_pis": [
+      "9/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e6c7d723807e42b747c2397620a767e7163811b4e3c624f5b9a9bbb1745da2a3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 532 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

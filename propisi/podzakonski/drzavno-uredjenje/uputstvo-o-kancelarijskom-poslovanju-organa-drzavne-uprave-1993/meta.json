@@ -1,0 +1,91 @@
+{
+  "id": "uputstvo-o-kancelarijskom-poslovanju-organa-drzavne-uprave-1993",
+  "naziv": "Uputstvo o kancelarijskom poslovanju organa državne uprave",
+  "vrsta": "uputstvo",
+  "donosilac": "Ministar pravde Republike Srbije",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [
+        "68",
+        "78"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "uredba-o-kancelarijskom-poslovanju-organa-drzavne-uprave",
+      "clanovi": [
+        "21"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/1993",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1993-03-05"
+    },
+    {
+      "broj": "14/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-03-31"
+    },
+    {
+      "broj": "67/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-08-05"
+    },
+    {
+      "broj": "3/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-01-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/13ca057b-7533-4daf-8c65-3ffed6140781",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/13ca057b-7533-4daf-8c65-3ffed6140781?lawActId=433643",
+    "pis_guid": "13ca057b-7533-4daf-8c65-3ffed6140781",
+    "pis_id": 433643,
+    "verzija_guid": "7AD111F2-D68A-4505-8951-276ADB86A12C",
+    "eli": "/eli/rep/sgrs/ministarstva/uputstvo/1993/10/1",
+    "glasnici_u_pis": [
+      "10/1993",
+      "14/1993",
+      "67/2016",
+      "3/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "37093be128040e178ba0a2db51135caf84c35e98a3fa78c515a5e2fd19f6e90e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

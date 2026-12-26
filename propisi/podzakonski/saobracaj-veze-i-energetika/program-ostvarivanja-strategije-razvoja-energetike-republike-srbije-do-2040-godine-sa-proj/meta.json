@@ -1,0 +1,70 @@
+{
+  "id": "program-ostvarivanja-strategije-razvoja-energetike-republike-srbije-do-2040-godine-sa-proj",
+  "naziv": "Program ostvarivanja Strategije razvoja energetike Republike Srbije do 2040. godine sa projekcijama do 2050. godine, za period od 2026. do 2028. godine",
+  "vrsta": "program",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "25/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-03-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "25/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/90566bc6-2a4c-4721-8c80-35b68561f75a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/90566bc6-2a4c-4721-8c80-35b68561f75a?lawActId=439863",
+    "pis_guid": "90566bc6-2a4c-4721-8c80-35b68561f75a",
+    "pis_id": 439863,
+    "verzija_guid": "a00d82ae-f384-449d-9c93-141a0ad8349c",
+    "eli": "/eli/rep/sgrs/vlada/drugiakt/2026/25/1",
+    "glasnici_u_pis": [
+      "25/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "45c91027b02a651f5253a87e2cef599777012ff425074834670ed1b0c85304ac",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "nejasna_numeracija",
+      "opis": "na 1 mesta broj može pripadati i unutrašnjem spisku i tačkama akta"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sporazuma-izmedju-vlade-republike-srbije-i-vlade-re-7-2020",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sporazuma između Vlade Republike Srbije i Vlade Republike Severne Makedonije o uzajamnom priznavanju kvalifikovanih usluga od poverenja koje se pružaju u Republici Srbiji i Republici Severnoj Makedoniji",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VIII RAZVOJ I INFORMACIONE TEHNOLOGIJE",
+    "2. Informacione tehnologije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-11-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3e671f4b-7387-4807-a4a3-36c0935544b8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3e671f4b-7387-4807-a4a3-36c0935544b8?lawActId=431409",
+    "pis_guid": "3e671f4b-7387-4807-a4a3-36c0935544b8",
+    "pis_id": 431409,
+    "verzija_guid": "991DC46A-0609-4567-A67D-67097C5E04D0",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2020/7/1",
+    "glasnici_u_pis": [
+      "7/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "34fd7fbaff37096e85c4a2ab404cd69dad08fd8a30057bcb193143b2c47c8715",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 720 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

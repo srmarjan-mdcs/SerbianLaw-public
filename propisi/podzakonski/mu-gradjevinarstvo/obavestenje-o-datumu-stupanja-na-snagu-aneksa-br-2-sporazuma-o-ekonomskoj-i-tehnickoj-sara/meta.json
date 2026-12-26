@@ -1,0 +1,71 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-aneksa-br-2-sporazuma-o-ekonomskoj-i-tehnickoj-sara",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Aneksa br. 2 Sporazuma o ekonomskoj i tehničkoj saradnji u oblasti infrastrukture između Vlade Republike Srbije i Vlade Narodne Republike Kine",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XII GRAĐEVINARSTVO",
+    "1. Izgradnja objekata"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-04-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e2e563d2-6f22-4a9f-bbd3-61ea6acb8614",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e2e563d2-6f22-4a9f-bbd3-61ea6acb8614?lawActId=413752",
+    "pis_guid": "e2e563d2-6f22-4a9f-bbd3-61ea6acb8614",
+    "pis_id": 413752,
+    "verzija_guid": "84A79AED-91BF-4804-8E8F-6B3B319DF05E",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2014/3/3",
+    "glasnici_u_pis": [
+      "3/2014"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "56ebbb9a18035c340cd3767adab0d480701b9a5f2c5033c9dce32d0966335950",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 660 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

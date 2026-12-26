@@ -1,0 +1,73 @@
+{
+  "id": "strategija-prevencije-i-zastite-od-diskriminacije-za-period-od-2022-do-2030-godine",
+  "naziv": "Strategija prevencije i zaštite od diskriminacije za period od 2022. do 2030. godine",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-02-01"
+    },
+    {
+      "broj": "14/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-02-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/56e3bb97-6a63-43dc-b5e4-4707bfffa6e6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/56e3bb97-6a63-43dc-b5e4-4707bfffa6e6?lawActId=439755",
+    "pis_guid": "56e3bb97-6a63-43dc-b5e4-4707bfffa6e6",
+    "pis_id": 439755,
+    "verzija_guid": "b78e1fbc-b79c-45ff-ac32-f47dd37a2ea4",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2022/12/2",
+    "glasnici_u_pis": [
+      "12/2022",
+      "14/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2ac17ae19f86c8a0311acbf132e4a8f226fc7e0b5b116f9eefdff4aa2e74b141",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

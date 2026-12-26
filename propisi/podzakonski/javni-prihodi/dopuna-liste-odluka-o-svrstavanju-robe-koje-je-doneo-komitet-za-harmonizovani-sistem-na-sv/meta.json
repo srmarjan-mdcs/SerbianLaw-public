@@ -1,0 +1,68 @@
+{
+  "id": "dopuna-liste-odluka-o-svrstavanju-robe-koje-je-doneo-komitet-za-harmonizovani-sistem-na-sv",
+  "naziv": "Dopuna liste odluka o svrstavanju robe koje je doneo Komitet za Harmonizovani sistem na svom 56. zasedanju (septembar 2015. godina)",
+  "vrsta": "dopuna",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "9. Propisi Svetske carinske organizacije",
+    "9.1 Propisi objavljeni u periodu nakon 2010."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-10-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "88/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/21c32c6a-a15a-4e71-951d-557cbe71938d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/21c32c6a-a15a-4e71-951d-557cbe71938d?lawActId=418049",
+    "pis_guid": "21c32c6a-a15a-4e71-951d-557cbe71938d",
+    "pis_id": 418049,
+    "verzija_guid": "EC66BA33-1CFD-48D5-835A-8F3800D65284",
+    "eli": "/eli/rep/sgrs/ministarstva/eu_sco/2016/88/1",
+    "glasnici_u_pis": [
+      "88/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e4f86baef909ab24810c069719ac97701396632c1ee474bb7281848c6b2bf435",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

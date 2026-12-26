@@ -1,0 +1,74 @@
+{
+  "id": "resenje-o-davanju-saglasnosti-za-odredjivanje-podrucja-slobodne-zone-apatin-u-apatinu",
+  "naziv": "Rešenje o davanju saglasnosti za određivanje područja Slobodne zone „Apatin” u Apatinu",
+  "vrsta": "resenje",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-slobodnim-zonama",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "6. Slobodne zone"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-01-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3ff17b06-d57a-451e-a0d9-fdcd12f5d45a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3ff17b06-d57a-451e-a0d9-fdcd12f5d45a?lawActId=419256",
+    "pis_guid": "3ff17b06-d57a-451e-a0d9-fdcd12f5d45a",
+    "pis_id": 419256,
+    "verzija_guid": "4612D34F-2901-47F2-B445-957A1259DFF3",
+    "eli": "/eli/rep/sgrs/vlada/resenje/2014/3/5",
+    "glasnici_u_pis": [
+      "3/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5a6e896a59ae64f4af847e0d6122897d37bec4030d2c623d47430dd48642968a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

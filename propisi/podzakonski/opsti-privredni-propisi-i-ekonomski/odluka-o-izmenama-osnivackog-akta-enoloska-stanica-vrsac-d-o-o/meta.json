@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-izmenama-osnivackog-akta-enoloska-stanica-vrsac-d-o-o",
+  "naziv": "Odluka o izmenama osnivačkog akta „Enološka stanica Vršac” d.o.o.",
+  "vrsta": "odluka",
+  "donosilac": "Skupština „Enološke stanice Vršac” d.o.o., 4. aprila 2012. godine",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "591"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-01-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/263df051-98b3-436f-be45-5789adb76a2b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/263df051-98b3-436f-be45-5789adb76a2b?lawActId=417991",
+    "pis_guid": "263df051-98b3-436f-be45-5789adb76a2b",
+    "pis_id": 417991,
+    "verzija_guid": "9204AACD-0E0D-4C80-8DD8-E4AB9F350990",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2013/9/1",
+    "glasnici_u_pis": [
+      "9/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fc777f53f1e6c6208fa7fe87c84b63b79a98fa771ef3f715801a52eaa49a1017",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

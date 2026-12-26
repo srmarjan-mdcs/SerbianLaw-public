@@ -1,0 +1,70 @@
+{
+  "id": "iznos-najvise-godisnje-osnovice-doprinosa-za-obavezno-socijalno-osiguranje-za-2026-godinu",
+  "naziv": "Iznos najviše godišnje osnovice doprinosa za obavezno socijalno osiguranje za 2026. godinu",
+  "vrsta": "iznos",
+  "donosilac": "Ministar finansija",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-doprinosima-za-obavezno-socijalno-osiguranje",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "9. Doprinosi za obavezno socijalno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "112/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "112/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4315461a-692e-43b4-9369-e056d7c6002a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4315461a-692e-43b4-9369-e056d7c6002a?lawActId=439433",
+    "pis_guid": "4315461a-692e-43b4-9369-e056d7c6002a",
+    "pis_id": 439433,
+    "verzija_guid": "0102db72-4d9c-4513-9bd5-c05269cd99f6",
+    "eli": "/eli/rep/sgrs/ministarstva/iznos/2025/112/3",
+    "glasnici_u_pis": [
+      "112/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b415486cead33f50174c72675205c444950fff3ba713416a333781ba28c84d0c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 730 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

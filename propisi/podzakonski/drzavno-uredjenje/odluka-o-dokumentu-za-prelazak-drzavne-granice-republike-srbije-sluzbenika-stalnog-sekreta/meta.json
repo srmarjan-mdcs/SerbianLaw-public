@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-dokumentu-za-prelazak-drzavne-granice-republike-srbije-sluzbenika-stalnog-sekreta",
+  "naziv": "Odluka o dokumentu za prelazak državne granice Republike Srbije službenika Stalnog sekretarijata Transportne zajednice i članova njihovih porodica",
+  "vrsta": "odluka",
+  "donosilac": "Ha osnovu člana 43. stav 1. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 7/14 – US, 44/14 i 30/18 – dr. zakon), a u vezi sa članom 52. stav 4. Zakona o graničnoj kontroli („Službeni glasnik RS”, broj 24/18), Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-granicnoj-kontroli",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-09-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7b0d7a29-f3f7-4acd-b5b9-92ed2ee4d1a2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7b0d7a29-f3f7-4acd-b5b9-92ed2ee4d1a2?lawActId=429035",
+    "pis_guid": "7b0d7a29-f3f7-4acd-b5b9-92ed2ee4d1a2",
+    "pis_id": 429035,
+    "verzija_guid": "8A95AAE2-4006-4EA6-8384-005B14C3F57A",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/65/2",
+    "glasnici_u_pis": [
+      "65/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "38b2b58e930080304800e4ec92f79488f2bc8fcf291bee5630477b715136592c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

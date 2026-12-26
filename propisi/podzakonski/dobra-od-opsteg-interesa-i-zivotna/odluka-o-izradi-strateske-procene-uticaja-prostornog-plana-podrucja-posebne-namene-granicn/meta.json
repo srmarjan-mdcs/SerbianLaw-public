@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-izradi-strateske-procene-uticaja-prostornog-plana-podrucja-posebne-namene-granicn",
+  "naziv": "Odluka o izradi Strateške procene uticaja Prostornog plana područja posebne namene graničnog prelaza Preševo sa elementima detaljne regulacije na životnu sredinu",
+  "vrsta": "odluka",
+  "donosilac": "Agencija za prostorno planiranje i urbanizam Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o strateškoj proceni uticaja na životnu sredinu",
+      "pis_id": 420418,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "47/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-05-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "47/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/39a9ba32-9b9e-4c9d-9231-946022a2cb82",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/39a9ba32-9b9e-4c9d-9231-946022a2cb82?lawActId=437232",
+    "pis_guid": "39a9ba32-9b9e-4c9d-9231-946022a2cb82",
+    "pis_id": 437232,
+    "verzija_guid": "a67ba589-c8ab-46fc-b2c5-0e5021499845",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2024/47/4",
+    "glasnici_u_pis": [
+      "47/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a15d8658bd0685df79870cb7b6030eab8e3a39107b4eab20351e479bb06f8be6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

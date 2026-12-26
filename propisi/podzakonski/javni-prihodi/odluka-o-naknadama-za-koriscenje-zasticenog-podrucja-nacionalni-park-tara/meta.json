@@ -1,0 +1,144 @@
+{
+  "id": "odluka-o-naknadama-za-koriscenje-zasticenog-podrucja-nacionalni-park-tara",
+  "naziv": "Odluka o naknadama za korišćenje zaštićenog područja Nacionalni park Tara",
+  "vrsta": "odluka",
+  "donosilac": "Nadzorni odbor Javnog preduzeća „Nacionalni park Tara”, Bajina Bašta",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-preduzecima",
+      "clanovi": [
+        "29",
+        "22"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "68"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-naknadama-za-koriscenje-javnih-dobara",
+      "clanovi": [
+        "107"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o naknadama za korišćenje javnih dobara",
+      "pis_id": 440916,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "3. Takse i druge dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "28/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-04-17"
+    },
+    {
+      "broj": "109/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-12-06"
+    },
+    {
+      "broj": "14/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-02-23"
+    },
+    {
+      "broj": "43/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-05-10"
+    },
+    {
+      "broj": "12/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-02-07"
+    },
+    {
+      "broj": "11/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-02-04"
+    },
+    {
+      "broj": "129/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "129/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/74e2be1e-1e0f-4b71-a5f7-10ba070bd363",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/74e2be1e-1e0f-4b71-a5f7-10ba070bd363?lawActId=440952",
+    "pis_guid": "74e2be1e-1e0f-4b71-a5f7-10ba070bd363",
+    "pis_id": 440952,
+    "verzija_guid": "28ec4a08-2c4d-44ed-874e-9358be688bd5",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2019/28/2",
+    "glasnici_u_pis": [
+      "28/2019",
+      "109/2023",
+      "14/2024",
+      "43/2024",
+      "12/2025",
+      "11/2026",
+      "129/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e349f327fa578026f009cb456fdf843ccc300d86b2c29cda1291d8b5bca0b57e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[129/2026].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 28/2019, 109/2023, 14/2024, 43/2024, 12/2025, 11/2026; registar: 28/2019, 109/2023, 14/2024, 43/2024, 12/2025, 11/2026, 129/2026"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

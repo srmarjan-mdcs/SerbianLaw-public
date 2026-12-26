@@ -1,0 +1,70 @@
+{
+  "id": "program-za-kontrolu-malog-i-lakog-oruzja-municije-i-eksplozivnih-materija-u-republici-srbi",
+  "naziv": "Program za kontrolu malog i lakog oružja, municije i eksplozivnih materija u Republici Srbiji za period 2025–2030. godina sa Akcionim planom za period 2025–2027. godina",
+  "vrsta": "program",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "119/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "119/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/85498a2c-14bb-4524-876d-0eb0ce9dd33b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/85498a2c-14bb-4524-876d-0eb0ce9dd33b?lawActId=439572",
+    "pis_guid": "85498a2c-14bb-4524-876d-0eb0ce9dd33b",
+    "pis_id": 439572,
+    "verzija_guid": "2d28d9c0-4b7a-481e-a4d6-1162aea9e415",
+    "eli": "/eli/rep/sgrs/vlada/drugiakt/2025/119/1",
+    "glasnici_u_pis": [
+      "119/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "105fadf816bbd79881e04383646e2ad2fddfffb7f5a6a8b9808c85a98ac82573",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "nejasna_numeracija",
+      "opis": "na 11 mesta broj može pripadati i unutrašnjem spisku i tačkama akta"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

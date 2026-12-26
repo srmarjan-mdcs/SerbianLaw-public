@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-nacinu-izracunavanja-minimalnog-kapitala-i-izvestavanju-o-minimalnom-kapitalu-pru",
+  "naziv": "Odluka o načinu izračunavanja minimalnog kapitala i izveštavanju o minimalnom kapitalu pružaoca usluga povezanih s virtuelnim valutama ",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-digitalnoj-imovini",
+      "clanovi": [
+        "10",
+        "54"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-05-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b2d6a30a-7357-4a35-8e33-5f204e8e75dd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b2d6a30a-7357-4a35-8e33-5f204e8e75dd?lawActId=432200",
+    "pis_guid": "b2d6a30a-7357-4a35-8e33-5f204e8e75dd",
+    "pis_id": 432200,
+    "verzija_guid": "F6DD5F2B-FF70-41DC-9670-EA8B5B9246B8",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2021/49/6",
+    "glasnici_u_pis": [
+      "49/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b4e3c5fff1963dc6b1cd3b66f8c3dbdb1b07730a6e1f86d8edfcb207d0fd1324",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

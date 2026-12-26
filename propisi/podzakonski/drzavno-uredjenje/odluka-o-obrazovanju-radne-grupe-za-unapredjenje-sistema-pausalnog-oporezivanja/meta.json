@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-unapredjenje-sistema-pausalnog-oporezivanja",
+  "naziv": "Odluka o obrazovanju Radne grupe za unapređenje sistema paušalnog oporezivanja",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "74/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-10-05"
+    },
+    {
+      "broj": "86/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-11-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "86/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6609784b-036a-422f-b06e-aaea52473238",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6609784b-036a-422f-b06e-aaea52473238?lawActId=426995",
+    "pis_guid": "6609784b-036a-422f-b06e-aaea52473238",
+    "pis_id": 426995,
+    "verzija_guid": "B00D18CA-6875-4D34-9759-D4E79A6BCA6E",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2018/74/6",
+    "glasnici_u_pis": [
+      "74/2018",
+      "86/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "411a994c10ffedc556ad45733eabaf060ce49b6495d59b43419b80767991d2df",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

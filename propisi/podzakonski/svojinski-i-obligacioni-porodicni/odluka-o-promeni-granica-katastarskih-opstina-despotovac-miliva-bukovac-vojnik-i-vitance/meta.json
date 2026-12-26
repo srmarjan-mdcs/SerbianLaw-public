@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-promeni-granica-katastarskih-opstina-despotovac-miliva-bukovac-vojnik-i-vitance",
+  "naziv": "Odluka o promeni granica katastarskih opština Despotovac, Miliva, Bukovac, Vojnik i Vitance",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "53/1996",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1996-12-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "53/1996",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d0ab29fa-e735-45e6-8e53-0286cadb51f8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d0ab29fa-e735-45e6-8e53-0286cadb51f8?lawActId=416967",
+    "pis_guid": "d0ab29fa-e735-45e6-8e53-0286cadb51f8",
+    "pis_id": 416967,
+    "verzija_guid": "FDB0C4D7-CD31-44FB-8383-D5ADA2E08C49",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1996/53/4",
+    "glasnici_u_pis": [
+      "53/1996"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "42a11c4a7c9ffacef623be2ca41e91de31a6903bd450a70a7f9f491b93c25f33",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -103,6 +103,12 @@ function ucitajIndeksNalaza() {
 
 /** „Član 5“; akti bez članova: „Tačka 5“, „Odeljak II, tačka 1“, „Tekst akta“ (kao alati/bez_clanova.py). */
 function nazivJedinice(c) {
+  // drugo i dalja pojavljivanja istog broja (aneks, dodatak) imaju id „cl-4-p2“; isto kao mcp/src/upiti.ts
+  const p = /\/(?:cl|tac|odl)-[^/]+-p(\d+)(?:\/|$)/.exec(c.id);
+  return osnovniNaziv(c) + (p ? ` (${p[1]}. pojavljivanje u tekstu)` : "");
+}
+
+function osnovniNaziv(c) {
   const deo = c.id.split("/")[1] ?? "";
   if (deo === "tekst") return "Tekst akta";
   if (deo.startsWith("odl-")) return `Odeljak ${c.clan}`;

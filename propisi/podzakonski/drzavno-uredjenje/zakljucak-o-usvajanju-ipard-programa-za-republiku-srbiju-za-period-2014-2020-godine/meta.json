@@ -1,0 +1,121 @@
+{
+  "id": "zakljucak-o-usvajanju-ipard-programa-za-republiku-srbiju-za-period-2014-2020-godine",
+  "naziv": "Zaključak o usvajanju IPARD programa za Republiku Srbiju za period 2014–2020. godine",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-03-23"
+    },
+    {
+      "broj": "84/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-09-20"
+    },
+    {
+      "broj": "20/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-03-22"
+    },
+    {
+      "broj": "55/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-08-02"
+    },
+    {
+      "broj": "38/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-04-16"
+    },
+    {
+      "broj": "27/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-04-07"
+    },
+    {
+      "broj": "97/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-11-03"
+    },
+    {
+      "broj": "97/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-12-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "97/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a784eab4-0cd9-43b3-818d-948e9789b2a9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a784eab4-0cd9-43b3-818d-948e9789b2a9?lawActId=437927",
+    "pis_guid": "a784eab4-0cd9-43b3-818d-948e9789b2a9",
+    "pis_id": 437927,
+    "verzija_guid": "c859314c-79a1-4292-86c1-0623f5414144",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2016/30/1",
+    "glasnici_u_pis": [
+      "30/2016",
+      "84/2017",
+      "20/2019",
+      "55/2019",
+      "38/2021",
+      "27/2023",
+      "97/2023",
+      "97/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "43abfbea9b9e297b8423645b23cd6f48595a445156fc97212bec5181f45071de",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (7); njihov tekst je u prilogu, bez podele na odredbe"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

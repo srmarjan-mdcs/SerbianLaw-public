@@ -1,0 +1,76 @@
+{
+  "id": "zakljucak-o-usvajanju-smernica-za-izradu-godisnjih-planova-poslovanja-za-2027-godinu-javni",
+  "naziv": "Zaključak o usvajanju Smernica za izradu godišnjih planova poslovanja za 2027. godinu javnih preduzeća čiji je osnivač Republika Srbija",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "112/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "112/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9a7f6d97-2ccf-42eb-9c26-3f24357db054",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9a7f6d97-2ccf-42eb-9c26-3f24357db054?lawActId=440851",
+    "pis_guid": "9a7f6d97-2ccf-42eb-9c26-3f24357db054",
+    "pis_id": 440851,
+    "verzija_guid": "5e454d0a-0d49-4af1-8d33-f8fee8ada06c",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2026/112/1",
+    "glasnici_u_pis": [
+      "112/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b43efcbaab55ca3e3d0991ab4801c7b128e8f3b5720f32b62fd51fe4157a13fc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

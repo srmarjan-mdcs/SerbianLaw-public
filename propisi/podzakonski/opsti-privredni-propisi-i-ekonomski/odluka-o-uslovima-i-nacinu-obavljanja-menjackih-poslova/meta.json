@@ -1,0 +1,175 @@
+{
+  "id": "odluka-o-uslovima-i-nacinu-obavljanja-menjackih-poslova",
+  "naziv": "Odluka o uslovima i načinu obavljanja menjačkih poslova",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "14",
+        "15"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-deviznom-poslovanju",
+      "clanovi": [
+        "39"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "8. Devizno poslovanje i strana ulaganja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "84/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-11-02"
+    },
+    {
+      "broj": "86/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-11-09"
+    },
+    {
+      "broj": "53/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-04-09"
+    },
+    {
+      "broj": "32/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-03-10"
+    },
+    {
+      "broj": "67/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-06-17"
+    },
+    {
+      "broj": "39/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-05-12"
+    },
+    {
+      "broj": "21/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-13"
+    },
+    {
+      "broj": "31/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-04-11"
+    },
+    {
+      "broj": "111/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-10"
+    },
+    {
+      "broj": "113/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-17"
+    },
+    {
+      "broj": "2/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-01-09"
+    },
+    {
+      "broj": "12/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-02-06"
+    },
+    {
+      "broj": "24/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-03-13"
+    },
+    {
+      "broj": "103/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-10-28"
+    },
+    {
+      "broj": "112/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "112/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7b9df058-19ab-441d-8430-c8821e96cbcb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7b9df058-19ab-441d-8430-c8821e96cbcb?lawActId=440856",
+    "pis_guid": "7b9df058-19ab-441d-8430-c8821e96cbcb",
+    "pis_id": 440856,
+    "verzija_guid": "97470476-2102-4d1d-a506-8cf3399d6586",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2018/84/1",
+    "glasnici_u_pis": [
+      "84/2018",
+      "86/2018",
+      "53/2020",
+      "32/2022",
+      "67/2022",
+      "39/2023",
+      "21/2025",
+      "31/2025",
+      "111/2025",
+      "113/2025",
+      "2/2026",
+      "12/2026",
+      "24/2026",
+      "103/2026",
+      "112/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "953952ff68dc8b583a67c987fe3bc84bf6aa361dfb38021fec93d9c83adfb56a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva tačaka: 18"
+    }
+  ]
+}

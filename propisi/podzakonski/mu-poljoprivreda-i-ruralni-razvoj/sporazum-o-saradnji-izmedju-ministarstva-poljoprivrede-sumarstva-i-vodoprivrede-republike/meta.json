@@ -1,0 +1,67 @@
+{
+  "id": "sporazum-o-saradnji-izmedju-ministarstva-poljoprivrede-sumarstva-i-vodoprivrede-republike",
+  "naziv": "Sporazum o saradnji između Ministarstva poljoprivrede, šumarstva i vodoprivrede Republike Srbije i Poslovne asocijacije Japana i Jugoistočne Evrope",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu Sporazuma o tehničkoj saradnji između Saveta ministara Srbije i Crne Gore i Vlade Japana (potpisan 30. novembra 2005. godine)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIII POLjOPRIVREDA I RURALNI RAZVOJ",
+    "3. Poljoprivredna služba i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b0a61a30-d736-4355-9742-351c37c62ee9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b0a61a30-d736-4355-9742-351c37c62ee9?lawActId=427887",
+    "pis_guid": "b0a61a30-d736-4355-9742-351c37c62ee9",
+    "pis_id": 427887,
+    "verzija_guid": "103BB2CB-CA73-4D24-BB85-3E6DCD6D51B7",
+    "eli": "/eli/rep/mu/ministarstva/sporazum/2019/2/2",
+    "glasnici_u_pis": [
+      "2/2019"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a7621d4e09d25584fe1e7364f4c8ec2b3063d61fe05bc69de5d379ea4ba48a25",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

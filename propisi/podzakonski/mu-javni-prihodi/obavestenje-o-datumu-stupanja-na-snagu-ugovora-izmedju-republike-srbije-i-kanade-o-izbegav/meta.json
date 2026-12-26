@@ -1,0 +1,71 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-ugovora-izmedju-republike-srbije-i-kanade-o-izbegav",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Ugovora između Republike Srbije i Kanade o izbegavanju dvostrukog oporezivanja u odnosu na poreze na dohodak i na imovinu",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-11-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ea11642d-050f-48b8-8f72-015cad147336",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ea11642d-050f-48b8-8f72-015cad147336?lawActId=409494",
+    "pis_guid": "ea11642d-050f-48b8-8f72-015cad147336",
+    "pis_id": 409494,
+    "verzija_guid": "912BAAD9-C090-4095-B35E-03E3C6D4C94C",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2013/13/3",
+    "glasnici_u_pis": [
+      "13/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1af8fe527722931d5aa716dcefdd677333da36aff3f2c663732e59e125297642",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 638 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

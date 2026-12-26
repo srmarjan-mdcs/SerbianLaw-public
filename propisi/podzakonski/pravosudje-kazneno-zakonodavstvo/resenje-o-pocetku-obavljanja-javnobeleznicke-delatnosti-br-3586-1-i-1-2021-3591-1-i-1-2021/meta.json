@@ -1,0 +1,70 @@
+{
+  "id": "resenje-o-pocetku-obavljanja-javnobeleznicke-delatnosti-br-3586-1-i-1-2021-3591-1-i-1-2021",
+  "naziv": "Rešenje o početku obavljanja javnobeležničke delatnosti (br. 3586-1-I-1/2021, 3591-1-I-1/2021, 3592-1-I-1/2021, 3603-1-I-1/2021, 3614-1-I-1/2021, 3615-1-I-1/2021, 3616-1-I-1/2021, 3620-1-I-1/2021, 3628-1-I-1/2021, 3633-1-I-1/2021, 3721-1-I-1/2021)",
+  "vrsta": "resenje",
+  "donosilac": "Predsednik Javnobeležničke komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnom-beleznistvu",
+      "clanovi": [
+        "22"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "4. Advokatura, javno beležništvo i besplatna pravna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "102/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-10-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "102/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d22809b8-9550-40a4-848a-c1bb7875767f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d22809b8-9550-40a4-848a-c1bb7875767f?lawActId=432944",
+    "pis_guid": "d22809b8-9550-40a4-848a-c1bb7875767f",
+    "pis_id": 432944,
+    "verzija_guid": "2EE5A9CE-EBD3-43D0-AB9D-970E4A42A9C6",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/resenje/2021/102/3",
+    "glasnici_u_pis": [
+      "102/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d288fd13a2f18737330e3310f14060c0684d9be9bd6eeff389665806cc2022c9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (10); njihov tekst je u prilogu, bez podele na odredbe"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

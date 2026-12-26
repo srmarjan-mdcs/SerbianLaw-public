@@ -1,0 +1,79 @@
+{
+  "id": "odluka-predsednika-vlade-broj-035-00-22-2026-01-kojom-se-ovlascuje-clan-vlade-da-preuzme-o",
+  "naziv": "Odluka predsednika Vlade broj 035-00-22/2026-01 (kojom se ovlašćuje član Vlade da preuzme ovlašćenja ministra kulture)",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "12",
+        "17",
+        "24",
+        "25"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "poslovnik-vlade",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "118/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-11-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "118/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1e155f1c-2df9-4607-9d22-17abb3bce7d6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1e155f1c-2df9-4607-9d22-17abb3bce7d6?lawActId=440884",
+    "pis_guid": "1e155f1c-2df9-4607-9d22-17abb3bce7d6",
+    "pis_id": 440884,
+    "verzija_guid": "fc73732c-43b0-4b0a-8291-add0fa104151",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/118/1",
+    "glasnici_u_pis": [
+      "118/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0d48a5c27755e995d606b49b997147016aeb22de1d86ce0eed271d924ca4291f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 685 znakova"
+    }
+  ]
+}

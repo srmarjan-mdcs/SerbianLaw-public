@@ -1,0 +1,71 @@
+{
+  "id": "odluka-broj-2020-05-regionalnog-upravnog-odbora-transportne-zajednice-o-pravilima-nadoknad",
+  "naziv": "Odluka broj 2020/05 Regionalnog upravnog odbora Transportne zajednice o pravilima nadoknade troškova licima izvan Stalnog sekretarijata Transportne zajednice koja su pozvana da prisustvuju sastancima u svojstvu stručnjaka",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Zakon o potvrđivanju Ugovora o osnivanju Transportne zajednice",
+      "pis_id": 424398,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "5. Istraživanje nesreća u saobraćaju, Transportna zajednica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-08-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a84ca6f1-0882-4c7b-9568-d5646d57637c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a84ca6f1-0882-4c7b-9568-d5646d57637c?lawActId=430860",
+    "pis_guid": "a84ca6f1-0882-4c7b-9568-d5646d57637c",
+    "pis_id": 430860,
+    "verzija_guid": "9CD114C3-79F6-44DF-8957-5B2915D237AE",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2020/109/2",
+    "glasnici_u_pis": [
+      "109/2020"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b741902a0a9c0ef91cd461dcfebb29a005312c88462a94220b5f1862b123b60a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "ponovljena_numeracija",
+      "opis": "isti broj više puta u tekstu (aneks, dodatak ili greška u aktu), 2 odredaba: 1, 2"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

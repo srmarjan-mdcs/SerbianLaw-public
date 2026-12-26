@@ -1,0 +1,89 @@
+{
+  "id": "uputstvo-za-objavljivanje-dokumenata-i-nacin-njihovog-dostavljanja-republickoj-izbornoj-ko",
+  "naziv": "Uputstvo za objavljivanje dokumenata i način njihovog dostavljanja Republičkoj izbornoj komisiji",
+  "vrsta": "uputstvo",
+  "donosilac": "Republička izborna komisija",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zipr",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zli",
+      "clanovi": [
+        "18",
+        "26",
+        "69"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zinp",
+      "clanovi": [
+        "24",
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "13. Izbori, referendum i narodna inicijativa"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "91/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "91/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/15c9d2e7-7d93-45ba-93ea-450ffb0b8f5d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/15c9d2e7-7d93-45ba-93ea-450ffb0b8f5d?lawActId=436236",
+    "pis_guid": "15c9d2e7-7d93-45ba-93ea-450ffb0b8f5d",
+    "pis_id": 436236,
+    "verzija_guid": "47849BD6-D62E-4266-872C-6B161DDB3E1A",
+    "eli": "/eli/rep/sgrs/izbornakomisija/uputstvo/2023/91/11",
+    "glasnici_u_pis": [
+      "91/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e2a72a92c39e6cd3924df118443a0ac23286e3f120fd86c26038b4852c90f447",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "odluka-o-obrazovanju-koordinacionog-tela-za-uspostavljanje-api-i-pnr-sistema-u-republici-s",
+  "naziv": "Odluka o obrazovanju Koordinacionog tela za uspostavljanje API i PNR sistema u Republici Srbiji",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-evidencijama-i-obradi-podataka-u-oblasti-unutrasnjih-poslova",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [
+        "62"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "84/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-06-12"
+    },
+    {
+      "broj": "67/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-07-02"
+    },
+    {
+      "broj": "30/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-03-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0ee5808b-1109-48f1-81bb-796b006f2feb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0ee5808b-1109-48f1-81bb-796b006f2feb?lawActId=433706",
+    "pis_guid": "0ee5808b-1109-48f1-81bb-796b006f2feb",
+    "pis_id": 433706,
+    "verzija_guid": "2513F792-7530-44B9-9273-2BF6F09C1AE5",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2020/84/5",
+    "glasnici_u_pis": [
+      "84/2020",
+      "67/2021",
+      "30/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2502ab3b4ea0ffa35ec8559caaf58589b95fc141628c2f5888e0eaf6d3d8e25a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-nacelima-za-unutrasnje-uredjenje-i-sistematizaciju-radnih-mesta-u-ministarstvima"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "nejasna_numeracija",
+      "opis": "na 1 mesta broj može pripadati i unutrašnjem spisku i tačkama akta"
+    }
+  ]
+}

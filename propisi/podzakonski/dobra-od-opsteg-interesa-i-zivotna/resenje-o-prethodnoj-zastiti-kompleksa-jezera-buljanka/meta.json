@@ -1,0 +1,65 @@
+{
+  "id": "resenje-o-prethodnoj-zastiti-kompleksa-jezera-buljanka",
+  "naziv": "Rešenje o prethodnoj zaštiti kompleksa jezera „Buljanka”",
+  "vrsta": "resenje",
+  "donosilac": "Zavod za zaštitu prirode Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-zivotne-sredine",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1997-12-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "55/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/aafb5717-6bc5-4032-b284-ae6379c9f808",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/aafb5717-6bc5-4032-b284-ae6379c9f808?lawActId=425232",
+    "pis_guid": "aafb5717-6bc5-4032-b284-ae6379c9f808",
+    "pis_id": 425232,
+    "verzija_guid": "31241A4E-DAB1-4473-89A3-3BACE202CCEF",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/resenje/1997/55/1",
+    "glasnici_u_pis": [
+      "55/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "810f5273c5aa97569b1546426dd2e5d4c8faa67d2aef99695f85efa413871bb6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -115,6 +115,11 @@ def kljuc_glasnika(broj: str) -> tuple[int, int]:
     return (int(m.group(2)), int(m.group(1))) if m else (0, 0)
 
 
+def oznaka_ponavljanja(odredba_id: str) -> str:
+    n = bez_clanova.ponavljanje_iz_id(odredba_id)
+    return f" ({n}. pojavljivanje u tekstu)" if n else ""
+
+
 def oznaka(akt: dict, o: dict) -> str:
     """Ista oznaka kao u API-ju (mcp/src/upiti.ts, oznakaOdredbe)."""
     if o.get("samostalni_glasnik"):
@@ -123,6 +128,7 @@ def oznaka(akt: dict, o: dict) -> str:
         jedinica = bez_clanova.jedinica_iz_id(o["id"])
         naziv = bez_clanova.naziv_jedinice({"jedinica": jedinica, "broj": o["clan"]})
         s = f"{akt['naziv']}, {naziv[0].lower()}{naziv[1:]}" + ("" if jedinica == "tekst" else ".")
+    s += oznaka_ponavljanja(o["id"])
     if o.get("stav"):
         s += f" stav {o['stav']}."
     if o.get("tacka"):
@@ -153,6 +159,9 @@ def znacka(status: str) -> str:
 # --------------------------------------------------------------------------- podaci
 
 
+PONOVLJENA_POLJA = ("akt_id", "clan_id", "nivo", "clan", "naslov", "glava", "samostalni_glasnik")
+
+
 class Korpus:
     def __init__(self, baza: Path):
         db = sqlite3.connect(baza)
@@ -163,14 +172,23 @@ class Korpus:
         self.glasnici: dict[str, list[dict]] = defaultdict(list)
         for g in q("SELECT * FROM glasnici ORDER BY akt_id, redosled"):
             self.glasnici[g["akt_id"]].append(g)
-        self.odredbe = {o["id"]: o for o in q(
-            # rb daje redosled samo unutar akta; akti idu redom kojim su upisani
-            "SELECT o.* FROM akti a CROSS JOIN odredbe o ON o.akt_id = a.id ORDER BY a.rowid, o.rb")}
+        # rb daje redosled samo unutar akta; akti idu redom kojim su upisani
+        self.odredbe = {}
+        for r in db.execute("SELECT o.* FROM akti a CROSS JOIN odredbe o ON o.akt_id = a.id ORDER BY a.rowid, o.rb"):
+            o = dict(r)
+            for polje in PONOVLJENA_POLJA:  # ista vrednost u hiljadama redova: jedan objekat u memoriji
+                if o[polje] is not None:
+                    o[polje] = sys.intern(o[polje])
+            self.odredbe[o["id"]] = o
         self.verzije: dict[str, list[dict]] = defaultdict(list)
         # verzije.tekst je NULL kad je isti kao važeći tekst odredbe (ne čuva se dvaput)
-        for v in q("SELECT v.odredba_id, v.verzija, v.vazi_od, v.vazi_od_tacno, v.vazi_do, v.tekst_hash, "
-                   "COALESCE(v.tekst, o.tekst) AS tekst FROM verzije v JOIN odredbe o ON o.id = v.odredba_id "
-                   "ORDER BY v.odredba_id, v.vazi_od"):
+        for r in db.execute("SELECT odredba_id, verzija, vazi_od, vazi_od_tacno, vazi_do, tekst_hash, tekst "
+                            "FROM verzije ORDER BY odredba_id, vazi_od"):
+            if r["odredba_id"] not in self.odredbe:
+                continue
+            v = dict(r)
+            if v["tekst"] is None:
+                v["tekst"] = self.odredbe[v["odredba_id"]]["tekst"]
             self.verzije[v["odredba_id"]].append(v)
         # stavovi sa ranijim tekstom ili tačnim datumom, po aktu (strana akta ne sme da prolazi kroz ceo korpus)
         self.verzije_akta: dict[str, dict[str, list[dict]]] = defaultdict(dict)
@@ -215,10 +233,10 @@ class Korpus:
                 self.broj_clanova[o["akt_id"]] += 1
             elif o["nivo"] == "stav":
                 self.broj_stavova[o["akt_id"]] += 1
-        self.clanovi = {
-            a["id"]: json.loads((ROOT / a["putanja"] / "clanovi.json").read_text(encoding="utf-8"))
-            for a in self.akti.values()
-        }
+
+    def clanovi(self, akt_id: str) -> dict:
+        """Struktura akta; čita se tek za njegovu stranicu (ceo korpus u memoriji je više GB)."""
+        return json.loads((ROOT / self.akti[akt_id]["putanja"] / "clanovi.json").read_text(encoding="utf-8"))
 
     def clan_od(self, odredba_id: str) -> str:
         o = self.odredbe.get(odredba_id)
@@ -546,7 +564,7 @@ def tekst_tacke(t) -> str:
 
 def strana_akta(k: Korpus, akt_id: str) -> str:
     a = k.akti[akt_id]
-    cl = k.clanovi[akt_id]
+    cl = k.clanovi(akt_id)
     gl = k.glasnici[akt_id]
     sadrzaj, tok = [], []
     tren = {"deo": None, "glava": None, "odeljak": None, "pododeljak": None}
@@ -672,7 +690,7 @@ def osnov_akta(k: Korpus, akt_id: str) -> str:
             stavke.append(f'<li>{e(o["naziv"])} <span class="sivo">(van korpusa)</span></li>')
     if stavke:
         delovi.append(f'<details class="hijerarhija" open><summary>Doneto na osnovu</summary><ul>{"".join(stavke)}</ul></details>')
-    izvedeni = sorted((i for i in set(k.na_osnovu.get(akt_id, [])) if i in k.akti),
+    izvedeni = sorted((i for i in sorted(set(k.na_osnovu.get(akt_id, []))) if i in k.akti),
                       key=lambda i: (k.akti[i]["polozaj"], k.akti[i]["naziv"]))
     if izvedeni:
         lista = "".join(f'<li><a href="/propisi/{e(i)}/">{e(k.akti[i]["naziv"])}</a></li>' for i in izvedeni)
@@ -1123,9 +1141,11 @@ def main() -> int:
         "otisak_korpusa": k.meta.get("otisak_korpusa"), "otisak_ulaza": k.meta.get("otisak_ulaza"),
     }, ensure_ascii=False, indent=1))
     upisi("nalazi-indeks.json", json.dumps(nalazi_indeks(k), ensure_ascii=False, separators=(",", ":")))
-    pj = json.dumps(pretraga_json(k), ensure_ascii=False, separators=(",", ":"))
-    if len(pj.encode()) <= PRETRAGA_JSON_MAX:
-        upisi("pretraga.json", pj)
+    # ceo korpus daleko premašuje granicu: ne pravi se JSON od više GB samo da bi se izmerio
+    if sum(len(o["tekst"]) for o in k.odredbe.values() if o["nivo"] == "stav") <= PRETRAGA_JSON_MAX:
+        pj = json.dumps(pretraga_json(k), ensure_ascii=False, separators=(",", ":"))
+        if len(pj.encode()) <= PRETRAGA_JSON_MAX:
+            upisi("pretraga.json", pj)
 
     fajlova = sum(1 for p in DIST.rglob("*") if p.is_file())
     preveliki = [(p, p.stat().st_size) for p in DIST.rglob("*") if p.is_file() and p.stat().st_size > PAGES_MAX_BAJTOVA]

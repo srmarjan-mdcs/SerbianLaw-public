@@ -1,0 +1,72 @@
+{
+  "id": "odluka-o-osnivanju-javnog-preduzeca-za-upravljanje-aerodromom-u-beogradu-i-obavljanje-aero",
+  "naziv": "Odluka o osnivanju Javnog preduzeća za upravljanje aerodromom u Beogradu i obavljanje aerodromskih usluga",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-preduzecima",
+      "clanovi": [
+        "31"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "129/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-11-30"
+    },
+    {
+      "broj": "73/2006",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2006-09-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "73/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6fda9620-cb63-4530-868e-2614db3952a5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6fda9620-cb63-4530-868e-2614db3952a5?lawActId=418032",
+    "pis_guid": "6fda9620-cb63-4530-868e-2614db3952a5",
+    "pis_id": 418032,
+    "verzija_guid": "657344DF-37E8-4C8A-84A6-BEBA714AA570",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2004/129/1",
+    "glasnici_u_pis": [
+      "129/2004",
+      "73/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "db6997986a8ab9326dff725b51057cebab2ef34c4d9080f32aeb405aec43d578",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 21"
+    }
+  ]
+}

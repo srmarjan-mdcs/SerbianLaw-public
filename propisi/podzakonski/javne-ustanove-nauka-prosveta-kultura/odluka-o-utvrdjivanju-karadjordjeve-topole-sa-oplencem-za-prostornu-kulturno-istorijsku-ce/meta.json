@@ -1,0 +1,77 @@
+{
+  "id": "odluka-o-utvrdjivanju-karadjordjeve-topole-sa-oplencem-za-prostornu-kulturno-istorijsku-ce",
+  "naziv": "Odluka o utvrđivanju Karađorđeve Topole sa Oplencem za prostornu kulturno-istorijsku celinu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju ostalih kulturnih dobara:"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "88/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9a52f917-749d-473c-ab65-c5748a2333a5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9a52f917-749d-473c-ab65-c5748a2333a5?lawActId=421215",
+    "pis_guid": "9a52f917-749d-473c-ab65-c5748a2333a5",
+    "pis_id": 421215,
+    "verzija_guid": "7E3C75DD-AAF2-4867-B0D1-68CF397C9811",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2006/88/1",
+    "glasnici_u_pis": [
+      "88/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f36a5a2281d18dfa0964012d7e4e61d9d9189c91312e9c3f8c96d21770fbae04",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[88/2006].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 88/2006"
+    }
+  ]
+}

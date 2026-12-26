@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-izradi-strateske-procene-uticaja-akcionog-plana-za-period-od-2026-do-2029-godine",
+  "naziv": "Odluka o izradi Strateške procene uticaja Akcionog plana za period od 2026. do 2029. godine za ostvarivanje Strategije upravljanja mineralnim i drugim geološkim resursima Republike Srbije do 2040. godine, sa projekcijama do 2050. godine na životnu sredinu",
+  "vrsta": "odluka",
+  "donosilac": "Ministarstvo rudarstva i energetike",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "5",
+        "9"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1b2494bb-9bec-407c-be36-8dd5c5047ec4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1b2494bb-9bec-407c-be36-8dd5c5047ec4?lawActId=440016",
+    "pis_guid": "1b2494bb-9bec-407c-be36-8dd5c5047ec4",
+    "pis_id": 440016,
+    "verzija_guid": "47666da7-53c7-4169-8df2-0060cd629c9e",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2026/37/1",
+    "glasnici_u_pis": [
+      "37/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7f221af2f669c014c972058740e029d0026bf6498fe7c4923331f3f99b17ab6e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

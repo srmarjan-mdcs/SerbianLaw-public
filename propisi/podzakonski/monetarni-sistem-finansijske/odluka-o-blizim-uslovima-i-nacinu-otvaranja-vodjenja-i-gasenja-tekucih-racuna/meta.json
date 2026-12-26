@@ -1,0 +1,83 @@
+{
+  "id": "odluka-o-blizim-uslovima-i-nacinu-otvaranja-vodjenja-i-gasenja-tekucih-racuna",
+  "naziv": "Odluka o bližim uslovima i načinu otvaranja, vođenja i gašenja tekućih računa",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-platnim-uslugama",
+      "clanovi": [
+        "68",
+        "71"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Platni sistem i platne usluge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-06-25"
+    },
+    {
+      "broj": "82/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-09-08"
+    },
+    {
+      "broj": "69/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-09-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "69/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ac8970f2-16f4-4e71-8fec-96879fa53b52",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ac8970f2-16f4-4e71-8fec-96879fa53b52?lawActId=426657",
+    "pis_guid": "ac8970f2-16f4-4e71-8fec-96879fa53b52",
+    "pis_id": 426657,
+    "verzija_guid": "1C03A678-9CD6-4BB4-99A2-631547B6D5BE",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2015/55/13",
+    "glasnici_u_pis": [
+      "55/2015",
+      "82/2017",
+      "69/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9cf7321cf1f2129783b5f542bef7b12fa5ac0f97ceac78436c8a10518316563a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

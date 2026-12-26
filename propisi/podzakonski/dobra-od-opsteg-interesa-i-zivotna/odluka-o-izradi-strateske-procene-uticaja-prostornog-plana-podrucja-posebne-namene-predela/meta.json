@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-izradi-strateske-procene-uticaja-prostornog-plana-podrucja-posebne-namene-predela",
+  "naziv": "Odluka o izradi Strateške procene uticaja Prostornog plana područja posebne namene Predela izuzetnih odlika „Planina Rudnik” na životnu sredinu",
+  "vrsta": "odluka",
+  "donosilac": "Agencija za prostorno planiranje i urbanizam Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "69/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-07-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "69/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6b3df2d1-7f9d-46f0-a5e6-55d8b0c307f3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6b3df2d1-7f9d-46f0-a5e6-55d8b0c307f3?lawActId=440415",
+    "pis_guid": "6b3df2d1-7f9d-46f0-a5e6-55d8b0c307f3",
+    "pis_id": 440415,
+    "verzija_guid": "52997185-565a-43aa-ae33-260598dd11c8",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2026/69/1",
+    "glasnici_u_pis": [
+      "69/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "28915d362d22770eadbda88ec3f27e5a07be52cb94249a2c7eee688ac1d06c23",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

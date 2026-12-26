@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-utvrdjivanju-mera-za-rano-otkrivanje-dijagnostiku-sprecavanje-sirenja-suzbijan-7-2010",
+  "naziv": "Pravilnik o utvrđivanju mera za rano otkrivanje, dijagnostiku, sprečavanje širenja, suzbijanje i iskorenjivanje zarazne bolesti avijarna influenca, kao i načinu njihovog sprovođenja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-veterinarstvu",
+      "clanovi": [
+        "60",
+        "63"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "2. Zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-02-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dd6002dd-3d9a-46c3-871d-1d5885c78b39",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dd6002dd-3d9a-46c3-871d-1d5885c78b39?lawActId=422494",
+    "pis_guid": "dd6002dd-3d9a-46c3-871d-1d5885c78b39",
+    "pis_id": 422494,
+    "verzija_guid": "88BA8FAC-BA79-4248-9207-4E0A07294C83",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/7/6",
+    "glasnici_u_pis": [
+      "7/2010"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c7c529d58c37acc2b822a0599849419b745e5de07af7ddd4632e47f9b0c72629",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "ponovljena_numeracija",
+      "opis": "isti broj više puta u tekstu (aneks, dodatak ili greška u aktu), 1 odredaba: 67"
+    }
+  ]
+}

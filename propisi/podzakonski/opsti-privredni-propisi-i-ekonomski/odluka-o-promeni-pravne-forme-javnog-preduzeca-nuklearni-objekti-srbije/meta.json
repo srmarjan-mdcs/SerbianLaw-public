@@ -1,0 +1,79 @@
+{
+  "id": "odluka-o-promeni-pravne-forme-javnog-preduzeca-nuklearni-objekti-srbije",
+  "naziv": "Odluka o promeni pravne forme Javnog preduzeća „Nuklearni objekti Srbijeˮ",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-upravljanju-privrednim-drustvima-koja-su-u-vlasnistvu-republike-srbije",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "478",
+        "481"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "121/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "121/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/831dfd39-ccc4-4f56-84a3-5e65208b041e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/831dfd39-ccc4-4f56-84a3-5e65208b041e?lawActId=439598",
+    "pis_guid": "831dfd39-ccc4-4f56-84a3-5e65208b041e",
+    "pis_id": 439598,
+    "verzija_guid": "2f19fe8d-7a6e-452e-8690-5754632b3c0c",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2025/121/1",
+    "glasnici_u_pis": [
+      "121/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "be432d2156a81f3915464fe2b595d45747a9a012f5ba021d484d46d3f2b8e1e5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

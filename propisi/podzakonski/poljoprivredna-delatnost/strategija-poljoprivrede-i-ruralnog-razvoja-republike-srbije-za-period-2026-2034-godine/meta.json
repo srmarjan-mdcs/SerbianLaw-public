@@ -1,0 +1,80 @@
+{
+  "id": "strategija-poljoprivrede-i-ruralnog-razvoja-republike-srbije-za-period-2026-2034-godine",
+  "naziv": "Strategija poljoprivrede i ruralnog razvoja Republike Srbije za period 2026 – 2034. godine",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-poljoprivredi-i-ruralnom-razvoju",
+      "clanovi": [
+        "4"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "7. Poljoprivreda i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "74/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-08-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "74/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/db7a1aec-6a59-4aeb-a806-fd0757a6973d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/db7a1aec-6a59-4aeb-a806-fd0757a6973d?lawActId=440479",
+    "pis_guid": "db7a1aec-6a59-4aeb-a806-fd0757a6973d",
+    "pis_id": 440479,
+    "verzija_guid": "8564e9b0-019a-458d-ba37-525eb0393d06",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2026/74/1",
+    "glasnici_u_pis": [
+      "74/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "41dcd76d9e8ea047cc7a40337e14f34aab9bfdedcb7b77162baaf436b6631443",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva tačaka: 6"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

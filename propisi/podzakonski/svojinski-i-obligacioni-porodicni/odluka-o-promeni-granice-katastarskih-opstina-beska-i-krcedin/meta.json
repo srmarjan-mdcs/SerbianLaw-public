@@ -1,0 +1,72 @@
+{
+  "id": "odluka-o-promeni-granice-katastarskih-opstina-beska-i-krcedin",
+  "naziv": "Odluka o promeni granice katastarskih opština Beška i Krčedin",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "116/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-12-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "116/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5703db38-8e0f-4928-bf46-54e8f89ae005",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5703db38-8e0f-4928-bf46-54e8f89ae005?lawActId=436632",
+    "pis_guid": "5703db38-8e0f-4928-bf46-54e8f89ae005",
+    "pis_id": 436632,
+    "verzija_guid": "2DE962F0-865F-41E3-B311-EA60E27E722B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/116/4",
+    "glasnici_u_pis": [
+      "116/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "be5575db2d61e5de7f5f3ed5703922bd2c1f5f061bea1c17e9fcb4ef711fc37a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

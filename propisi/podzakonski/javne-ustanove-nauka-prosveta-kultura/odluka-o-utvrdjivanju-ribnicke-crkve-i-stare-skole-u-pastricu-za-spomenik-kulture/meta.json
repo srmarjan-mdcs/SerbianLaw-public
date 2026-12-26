@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-utvrdjivanju-ribnicke-crkve-i-stare-skole-u-pastricu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju Ribničke crkve i Stare škole u Paštriću za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2000. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2000",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "10/2000",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2000",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/70ba7179-25a5-4e74-939e-a35136c60adc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/70ba7179-25a5-4e74-939e-a35136c60adc?lawActId=420963",
+    "pis_guid": "70ba7179-25a5-4e74-939e-a35136c60adc",
+    "pis_id": 420963,
+    "verzija_guid": "44FEC86C-8E4D-4F68-AE9E-A0F3B3BFFE86",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2000/5/39",
+    "glasnici_u_pis": [
+      "5/2000",
+      "10/2000"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0a3fac0ce810a8e203dc3bdfacfe5713a26bafd7ea7a6828f4a191fa949e106c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[5/2000].datum_objave",
+      "sluzbeni_glasnik[10/2000].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

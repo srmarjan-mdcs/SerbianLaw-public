@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-utvrdjivanju-crkve-sv-arhangela-mihaila-i-gavrila-u-banatskom-arandjelovu-za-spom",
+  "naziv": "Odluka o utvrđivanju crkve Sv. Arhangela Mihaila i Gavrila u Banatskom Aranđelovu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2002. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "73/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-11-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "73/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ad1fe449-43f9-4cf5-a73e-d4f75d36af13",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ad1fe449-43f9-4cf5-a73e-d4f75d36af13?lawActId=420832",
+    "pis_guid": "ad1fe449-43f9-4cf5-a73e-d4f75d36af13",
+    "pis_id": 420832,
+    "verzija_guid": "E8BD692C-A5DE-46DE-A27A-EBA9282D4895",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2002/73/16",
+    "glasnici_u_pis": [
+      "73/2002"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f27ec0ee353aa32a9d94c9fe27defe9f20d42af4bd2217238ec15705a5900a85",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

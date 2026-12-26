@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-nacinu-izmirivanja-obaveza-savezne-republike-jugoslavije-prema-medjunarodnoj-udru",
+  "naziv": "Odluka o načinu izmirivanja obaveza Savezne Republike Jugoslavije prema Međunarodnoj udruženju za razvoj",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 99. tačka 4. Ustava Savezne Republike Jugoslavije, Savezna vlada donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "16/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-03-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3e57d4bc-fe4c-4469-9680-20172178c4db",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3e57d4bc-fe4c-4469-9680-20172178c4db?lawActId=423051",
+    "pis_guid": "3e57d4bc-fe4c-4469-9680-20172178c4db",
+    "pis_id": 423051,
+    "verzija_guid": "3E64621E-5620-4FD4-B12C-13422334C0AC",
+    "eli": "/eli/rep/slsrj/vlada/odluka/2002/16/3",
+    "glasnici_u_pis": [
+      "16/2002"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6db86b2ad86958f67e380c41f410e2052f05dfa01244da8a29b9da821a823a51",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

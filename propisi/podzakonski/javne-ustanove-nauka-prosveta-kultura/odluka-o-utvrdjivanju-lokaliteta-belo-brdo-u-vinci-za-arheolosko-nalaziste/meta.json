@@ -1,0 +1,69 @@
+{
+  "id": "odluka-o-utvrdjivanju-lokaliteta-belo-brdo-u-vinci-za-arheolosko-nalaziste",
+  "naziv": "Odluka o utvrđivanju lokaliteta Belo brdo u Vinči za arheološko nalazište",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju ostalih kulturnih dobara:"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "71/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "71/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5e60f7de-1734-43db-abb2-1f38d8785e71",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5e60f7de-1734-43db-abb2-1f38d8785e71?lawActId=421209",
+    "pis_guid": "5e60f7de-1734-43db-abb2-1f38d8785e71",
+    "pis_id": 421209,
+    "verzija_guid": "DF785591-A4BC-4932-AA6B-CE37CA1FA473",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2009/71/4",
+    "glasnici_u_pis": [
+      "71/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8e2c26475158aa1a9a6934582e46bdbdb9fa3a6df4ad67365c5db52de8d6f7fa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

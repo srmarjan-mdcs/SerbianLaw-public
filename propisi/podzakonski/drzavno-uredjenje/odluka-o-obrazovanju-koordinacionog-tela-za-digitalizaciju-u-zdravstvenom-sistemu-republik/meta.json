@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-obrazovanju-koordinacionog-tela-za-digitalizaciju-u-zdravstvenom-sistemu-republik",
+  "naziv": "Odluka o obrazovanju Koordinacionog tela za digitalizaciju u zdravstvenom sistemu Republike Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [
+        "62"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "20/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-03-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "20/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/39df8cd3-e3ba-49ec-bca7-638e7aab8c7d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/39df8cd3-e3ba-49ec-bca7-638e7aab8c7d?lawActId=435225",
+    "pis_guid": "39df8cd3-e3ba-49ec-bca7-638e7aab8c7d",
+    "pis_id": 435225,
+    "verzija_guid": "98ADDC3B-114E-4BFA-9EA4-4E562C4E8C86",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/20/3",
+    "glasnici_u_pis": [
+      "20/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "925660cac06f1895c7d42b7042f249876ec7395aaa9dcb53112f03f8d9888cf9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-nacelima-za-unutrasnje-uredjenje-i-sistematizaciju-radnih-mesta-u-ministarstvima"
+    ]
+  }
+}

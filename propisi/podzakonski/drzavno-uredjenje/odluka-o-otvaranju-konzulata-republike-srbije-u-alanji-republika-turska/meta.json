@@ -1,0 +1,76 @@
+{
+  "id": "odluka-o-otvaranju-konzulata-republike-srbije-u-alanji-republika-turska",
+  "naziv": "Odluka o otvaranju Konzulata Republike Srbije u Alanji, Republika Turska",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-02-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2a53f815-54ae-4f3b-8b78-f87c95377ffe",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2a53f815-54ae-4f3b-8b78-f87c95377ffe?lawActId=431711",
+    "pis_guid": "2a53f815-54ae-4f3b-8b78-f87c95377ffe",
+    "pis_id": 431711,
+    "verzija_guid": "C05DD0D9-B5AF-44B9-97A8-C7F6EA8AD51A",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/11/3",
+    "glasnici_u_pis": [
+      "11/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f226b4f859adf8cb61df81bb4eda368e23673e79201e70712c8e3908a06e7936",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 878 znakova"
+    }
+  ]
+}

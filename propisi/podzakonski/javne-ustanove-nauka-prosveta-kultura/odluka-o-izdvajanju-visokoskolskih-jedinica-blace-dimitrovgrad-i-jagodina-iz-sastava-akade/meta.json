@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-izdvajanju-visokoskolskih-jedinica-blace-dimitrovgrad-i-jagodina-iz-sastava-akade",
+  "naziv": "Odluka o izdvajanju visokoškolskih jedinica Blace, Dimitrovgrad i Jagodina iz sastava Akademije poslovnih strukovnih studija Beograd i njihovom pripajanju Akademiji strukovnih studija Južna Srbija",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-visokom-obrazovanju",
+      "clanovi": [
+        "54"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "82/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-11-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "82/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/012c9bbb-8baa-45f6-8d9e-8549ea8c1986",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/012c9bbb-8baa-45f6-8d9e-8549ea8c1986?lawActId=429333",
+    "pis_guid": "012c9bbb-8baa-45f6-8d9e-8549ea8c1986",
+    "pis_id": 429333,
+    "verzija_guid": "C0FACE37-1C20-4FF2-8F5D-2D5A583941B6",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/82/4",
+    "glasnici_u_pis": [
+      "82/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "93d89cc69e76800c9ca20fef6db550501e0a5b50245f587a8df70b78318e57bd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

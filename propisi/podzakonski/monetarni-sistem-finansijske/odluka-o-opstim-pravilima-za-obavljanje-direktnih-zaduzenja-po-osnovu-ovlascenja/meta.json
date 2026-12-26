@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-opstim-pravilima-za-obavljanje-direktnih-zaduzenja-po-osnovu-ovlascenja",
+  "naziv": "Odluka o opštim pravilima za obavljanje direktnih zaduženja po osnovu ovlašćenja",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-platnom-prometu",
+      "clanovi": [
+        "39",
+        "4"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Platni sistem i platne usluge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-02-12"
+    },
+    {
+      "broj": "12/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-03-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/69d81058-3c9e-42a1-8aa2-72d160cd7dbe",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/69d81058-3c9e-42a1-8aa2-72d160cd7dbe?lawActId=426043",
+    "pis_guid": "69d81058-3c9e-42a1-8aa2-72d160cd7dbe",
+    "pis_id": 426043,
+    "verzija_guid": "15C5FB23-E8DA-4A59-801F-3A88CE20C385",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2010/6/2",
+    "glasnici_u_pis": [
+      "6/2010",
+      "12/2010"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2291ded81b9bc62d66d2960972cfc625a7bf04617a2f12ff572fcc124deb2858",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

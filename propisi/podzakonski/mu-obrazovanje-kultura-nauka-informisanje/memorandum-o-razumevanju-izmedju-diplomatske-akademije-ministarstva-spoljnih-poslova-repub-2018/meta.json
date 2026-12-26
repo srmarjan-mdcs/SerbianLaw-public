@@ -1,0 +1,61 @@
+{
+  "id": "memorandum-o-razumevanju-izmedju-diplomatske-akademije-ministarstva-spoljnih-poslova-repub-2018",
+  "naziv": "Memorandum o razumevanju između Diplomatske akademije Ministarstva spoljnih poslova Republike Srbije i Instituta za diplomatske studije Ministarstva spoljnih poslova Arapske Republike Egipat o međusobnoj saradnji",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "1. Obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f4958c40-4364-4d62-ac64-7727e94f2768",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f4958c40-4364-4d62-ac64-7727e94f2768?lawActId=427339",
+    "pis_guid": "f4958c40-4364-4d62-ac64-7727e94f2768",
+    "pis_id": 427339,
+    "verzija_guid": "8EBC2787-5806-458D-9450-25C484320C1E",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2018/15/3",
+    "glasnici_u_pis": [
+      "15/2018"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5e43010ceecf9e5f0147f4034a285af48ed4adfa31b385e48039372ed3d8cbbd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

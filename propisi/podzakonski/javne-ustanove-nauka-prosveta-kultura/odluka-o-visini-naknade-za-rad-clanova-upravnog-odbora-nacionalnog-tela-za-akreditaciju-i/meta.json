@@ -1,0 +1,78 @@
+{
+  "id": "odluka-o-visini-naknade-za-rad-clanova-upravnog-odbora-nacionalnog-tela-za-akreditaciju-i",
+  "naziv": "Odluka o visini naknade za rad članova Upravnog odbora Nacionalnog tela za akreditaciju i obezbeđenje kvaliteta u visokom obrazovanju",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-visokom-obrazovanju",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "45/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "45/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fdd67ea5-0c41-42e3-bd61-b417fceeca11",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fdd67ea5-0c41-42e3-bd61-b417fceeca11?lawActId=440109",
+    "pis_guid": "fdd67ea5-0c41-42e3-bd61-b417fceeca11",
+    "pis_id": 440109,
+    "verzija_guid": "6ed6a409-aca9-4b7a-ad61-72555bad0bd3",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/45/4",
+    "glasnici_u_pis": [
+      "45/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "349061de43dc0979dcddbfd3f6d1fa00b6b8332b597964c9b347fe99dfc92393",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[45/2026].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

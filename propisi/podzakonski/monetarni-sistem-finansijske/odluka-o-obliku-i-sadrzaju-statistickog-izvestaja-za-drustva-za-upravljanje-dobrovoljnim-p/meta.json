@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-obliku-i-sadrzaju-statistickog-izvestaja-za-drustva-za-upravljanje-dobrovoljnim-p",
+  "naziv": "Odluka o obliku i sadržaju statističkog izveštaja za društva za upravljanje dobrovoljnim penzijskim fondovima i dobrovoljne penzijske fondove",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-racunovodstvu",
+      "clanovi": [
+        "30"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "4. Računovodstvo i revizija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-07-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "93/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d9827ea7-7fe4-4640-85d3-9f78b90187b9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d9827ea7-7fe4-4640-85d3-9f78b90187b9?lawActId=430675",
+    "pis_guid": "d9827ea7-7fe4-4640-85d3-9f78b90187b9",
+    "pis_id": 430675,
+    "verzija_guid": "9726083F-7263-4D62-B21F-E3AE09EDFF9E",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2020/93/17",
+    "glasnici_u_pis": [
+      "93/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9c43546551e86caab2fd01f79dbb4f664ed032eb6afbe2e6b7e779b555cfee68",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "sporazum-izmedju-vlade-republike-srbije-i-vlade-narodne-demokratske-republike-laos-o-sarad",
+  "naziv": "Sporazum između Vlade Republike Srbije i Vlade Narodne Demokratske Republike Laos o saradnji u oblasti kulture i obrazovanja",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.4 Akti objavljeni u periodu od 2005. do 2014."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-10-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8465fdea-912e-43bc-a9a8-1d5f116ea9b9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8465fdea-912e-43bc-a9a8-1d5f116ea9b9?lawActId=414583",
+    "pis_guid": "8465fdea-912e-43bc-a9a8-1d5f116ea9b9",
+    "pis_id": 414583,
+    "verzija_guid": "D06D2ECF-FDFA-4EAA-99CD-4E22C1F3BDF1",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2013/12/2",
+    "glasnici_u_pis": [
+      "12/2013"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a355f00f887ec9dc89d239b7831616278f74445800133e292e9173410ccdda9d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

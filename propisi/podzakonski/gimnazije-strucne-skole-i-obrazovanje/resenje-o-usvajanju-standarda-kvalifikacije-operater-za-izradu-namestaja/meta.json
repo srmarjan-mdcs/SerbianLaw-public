@@ -1,0 +1,76 @@
+{
+  "id": "resenje-o-usvajanju-standarda-kvalifikacije-operater-za-izradu-namestaja",
+  "naziv": "Rešenje o usvajanju standarda kvalifikacije „Operater za izradu nameštaja”",
+  "vrsta": "resenje",
+  "donosilac": "Ministar prosvete",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-nacionalnom-okviru-kvalifikacija-republike-srbije",
+      "clanovi": [
+        "29"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "PROPISI IZ OBLASTI PROSVETE",
+    "III GIMNAZIJE, STRUČNE ŠKOLE I OBRAZOVANjE ODRASLIH",
+    "4. Standardi kvalifikacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a5b76368-fd9e-4f52-97d6-3cf8643b88b4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a5b76368-fd9e-4f52-97d6-3cf8643b88b4?lawActId=435139",
+    "pis_guid": "a5b76368-fd9e-4f52-97d6-3cf8643b88b4",
+    "pis_id": 435139,
+    "verzija_guid": "332B3007-038B-4401-BF31-4528E02FBEE6",
+    "eli": "/eli/rep/pg/ministarstva/resenje/2023/1/4",
+    "glasnici_u_pis": [
+      "1/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "527654687b8472c0166c2ae256465a8233847e404e63112899b72170b036dab9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[1/2023].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    },
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 634 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

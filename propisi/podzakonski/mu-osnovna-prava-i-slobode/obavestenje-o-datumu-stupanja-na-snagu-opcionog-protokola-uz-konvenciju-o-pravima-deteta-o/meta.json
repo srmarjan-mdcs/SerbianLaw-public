@@ -1,0 +1,73 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-opcionog-protokola-uz-konvenciju-o-pravima-deteta-o",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Opcionog protokola uz Konvenciju o pravima deteta o postupku za pritužbe",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "1. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina",
+    "1.6 Pravo poštovanja privatnog i porodičnog života i prava deteta"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-11-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/48bd53bc-8e3c-4272-9eee-499d5c1cb9e8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/48bd53bc-8e3c-4272-9eee-499d5c1cb9e8?lawActId=440810",
+    "pis_guid": "48bd53bc-8e3c-4272-9eee-499d5c1cb9e8",
+    "pis_id": 440810,
+    "verzija_guid": "0467d116-ff80-4049-984e-5a756d58e687",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2026/8/14",
+    "glasnici_u_pis": [
+      "8/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "540c36783f1425b2ac8c520bea3fa47982145ce049d1d38448423523aa9d7b07",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 517 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

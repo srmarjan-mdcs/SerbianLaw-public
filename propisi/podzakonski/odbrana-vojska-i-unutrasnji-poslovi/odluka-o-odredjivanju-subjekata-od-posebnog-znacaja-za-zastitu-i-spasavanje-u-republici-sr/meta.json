@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-odredjivanju-subjekata-od-posebnog-znacaja-za-zastitu-i-spasavanje-u-republici-sr",
+  "naziv": "Odluka o određivanju subjekata od posebnog značaja za zaštitu i spasavanje u Republici Srbiji",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-smanjenju-rizika-od-katastrofa-i-upravljanju-vanrednim-situacijama",
+      "clanovi": [
+        "31"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "12. Vanredne situacije (civilna zaštita, elementarne i druge nepogode)"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-10-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f08273b9-3625-4488-83f9-2ee22cdde27b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f08273b9-3625-4488-83f9-2ee22cdde27b?lawActId=440737",
+    "pis_guid": "f08273b9-3625-4488-83f9-2ee22cdde27b",
+    "pis_id": 440737,
+    "verzija_guid": "b4d6cc37-ad3a-488a-b52f-055cb32ecb5f",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/101/2",
+    "glasnici_u_pis": [
+      "101/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "76c7038e8cc232ba3c1761cbc5e576f23f656e904d9fd08f2e2a3c86f71ed533",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

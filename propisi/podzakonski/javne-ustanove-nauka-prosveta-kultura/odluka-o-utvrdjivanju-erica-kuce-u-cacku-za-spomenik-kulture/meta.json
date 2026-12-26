@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-utvrdjivanju-erica-kuce-u-cacku-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju Erića kuće u Čačku za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2001. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-07-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "46/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4d20d4bc-78d1-4227-bef1-8fa4fd6c1630",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4d20d4bc-78d1-4227-bef1-8fa4fd6c1630?lawActId=420875",
+    "pis_guid": "4d20d4bc-78d1-4227-bef1-8fa4fd6c1630",
+    "pis_id": 420875,
+    "verzija_guid": "E9F4B6A1-2186-4B04-B362-04FBFB8C8B1E",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2001/46/24",
+    "glasnici_u_pis": [
+      "46/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2a54d4f766829b8cdb30882529cf384a3f1a7247cafaa9c291fae09bcf5966a5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

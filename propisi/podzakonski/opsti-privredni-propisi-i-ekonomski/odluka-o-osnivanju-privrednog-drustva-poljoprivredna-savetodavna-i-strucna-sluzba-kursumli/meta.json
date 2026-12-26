@@ -1,0 +1,72 @@
+{
+  "id": "odluka-o-osnivanju-privrednog-drustva-poljoprivredna-savetodavna-i-strucna-sluzba-kursumli",
+  "naziv": "Odluka o osnivanju privrednog društva „Poljoprivredna savetodavna i stručna služba Kuršumlija” d.o.o. Kuršumlija",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "11",
+        "141"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-01-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/101b413b-5a78-409c-b074-dad54253de42",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/101b413b-5a78-409c-b074-dad54253de42?lawActId=436755",
+    "pis_guid": "101b413b-5a78-409c-b074-dad54253de42",
+    "pis_id": 436755,
+    "verzija_guid": "1A85DFAF-BC78-4170-B31D-4F99570912C0",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2024/3/7",
+    "glasnici_u_pis": [
+      "3/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c85dd052540c5f3024f7ac3a9e186f68b274007a1a5b7c74c20a0bbbfbe2321c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

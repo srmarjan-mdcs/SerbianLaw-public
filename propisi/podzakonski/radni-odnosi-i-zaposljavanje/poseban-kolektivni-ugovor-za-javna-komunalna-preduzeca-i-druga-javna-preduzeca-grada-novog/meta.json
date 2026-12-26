@@ -1,0 +1,79 @@
+{
+  "id": "poseban-kolektivni-ugovor-za-javna-komunalna-preduzeca-i-druga-javna-preduzeca-grada-novog",
+  "naziv": "Poseban  kolektivni ugovor za javna komunalna preduzeća i druga javna preduzeća grada Novog Sada",
+  "vrsta": "poseban",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-radu",
+      "clanovi": [
+        "246"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "6. Kolektivni ugovori"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "42/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-04-01"
+    },
+    {
+      "broj": "113/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "113/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/571f1ed8-e7c3-4c9d-b72a-42d43c5610ee",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/571f1ed8-e7c3-4c9d-b72a-42d43c5610ee?lawActId=439448",
+    "pis_guid": "571f1ed8-e7c3-4c9d-b72a-42d43c5610ee",
+    "pis_id": 439448,
+    "verzija_guid": "b0b10ffe-5a50-4f59-afcb-511ff8c9aace",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/kolektivniugovor/2022/42/1",
+    "glasnici_u_pis": [
+      "42/2022",
+      "113/2025"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6e9ba5f26bcd04058b25a3801e74c101e0b8f3b50b7bbd5db5e6a58ad8b21eb7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "ponovljena_numeracija",
+      "opis": "isti broj više puta u tekstu (aneks, dodatak ili greška u aktu), 1 odredaba: 2"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

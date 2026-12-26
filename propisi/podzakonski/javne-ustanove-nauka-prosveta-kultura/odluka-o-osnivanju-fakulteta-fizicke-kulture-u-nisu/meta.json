@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-osnivanju-fakulteta-fizicke-kulture-u-nisu",
+  "naziv": "Odluka o osnivanju Fakulteta fizičke kulture u Nišu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 14. stav 1. i člana 17. Zakona o univerzitetu („Službeni glasnik RS”, broj 20/98)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "40/1999",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1999-09-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "40/1999",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0ddb87f9-fb52-4390-b6ec-7e72670e0412",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0ddb87f9-fb52-4390-b6ec-7e72670e0412?lawActId=417798",
+    "pis_guid": "0ddb87f9-fb52-4390-b6ec-7e72670e0412",
+    "pis_id": 417798,
+    "verzija_guid": "EEE73D0F-6DEA-4AC2-8986-5885B48AE7FC",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1999/40/3",
+    "glasnici_u_pis": [
+      "40/1999"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "474f4e64546af0974f19d78bfafc44d3301497de35ffaa391efe71f810ac4fea",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

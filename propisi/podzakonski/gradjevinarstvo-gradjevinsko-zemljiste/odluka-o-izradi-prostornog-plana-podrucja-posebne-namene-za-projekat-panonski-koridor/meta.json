@@ -1,0 +1,83 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-za-projekat-panonski-koridor",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene za projekat „Panonski koridor”",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-02-07"
+    },
+    {
+      "broj": "14/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-02-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ce1028de-e8bd-4cca-b0c5-9117003c370d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ce1028de-e8bd-4cca-b0c5-9117003c370d?lawActId=439739",
+    "pis_guid": "ce1028de-e8bd-4cca-b0c5-9117003c370d",
+    "pis_id": 439739,
+    "verzija_guid": "fde3e46e-d45f-4161-bd30-124ad03a4f40",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2025/12/6",
+    "glasnici_u_pis": [
+      "12/2025",
+      "14/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3f6150e234e59678b9873d2c7c5b62ef9190593dd2a25c65517201b5dd931a68",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva tačaka: 13"
+    }
+  ]
+}

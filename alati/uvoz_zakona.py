@@ -106,10 +106,21 @@ def broj_kljuc(b: str) -> tuple[int, str]:
     return int(m.group(1)), m.group(2)
 
 
+def problem_ponavljanja(doc: dict) -> list[dict]:
+    """Ponovljeni brojevi koje je `ingest.oznaci_ponavljanja` razdvojio posebnim id-em: beleži se, ne izostavlja."""
+    pon = [c["broj"] for c in doc["clanovi"] if "ponavljanje" in c]
+    if not pon:
+        return []
+    return [{"kod": "ponovljena_numeracija",
+             "opis": f"isti broj više puta u tekstu (aneks, dodatak ili greška u aktu), {len(pon)} odredaba: "
+                     f"{', '.join(pon[:10])}{' …' if len(pon) > 10 else ''}"}]
+
+
 def problemi_jedinica(doc: dict) -> list[dict]:
     """Numeracija akta bez članova (tačke ili odeljci, vidi `alati/bez_clanova.py`)."""
     out = []
-    brojevi = [c["broj"] for c in doc["clanovi"] if c["jedinica"] != "tekst"]
+    out += problem_ponavljanja(doc)
+    brojevi = [c["broj"] for c in doc["clanovi"] if c["jedinica"] != "tekst" and "ponavljanje" not in c]
     if len(brojevi) != len(set(brojevi)):
         dup = sorted({b for b in brojevi if brojevi.count(b) > 1})
         out.append({"kod": "ponovljeni_brojevi_clanova",
@@ -138,15 +149,15 @@ def problemi_jedinica(doc: dict) -> list[dict]:
 def problemi(doc: dict, tekst: str, reg_gl: list[str]) -> list[dict]:
     if any("jedinica" in c for c in doc["clanovi"]):
         return problemi_jedinica(doc) + problemi_glasnika(doc, tekst, reg_gl)
-    out = []
-    osn = [c["broj"] for c in doc["clanovi"] if "samostalni_clan" not in c]
+    out = problem_ponavljanja(doc)
+    osn = [c["broj"] for c in doc["clanovi"] if "samostalni_clan" not in c and "ponavljanje" not in c]
     brojevi = [broj_kljuc(b)[0] for b in osn]
     if len(osn) != len(set(osn)):
         dup = sorted({b for b in osn if osn.count(b) > 1}, key=broj_kljuc)
         out.append({"kod": "ponovljeni_brojevi_clanova",
                     "opis": f"ponovljeni brojevi članova: {', '.join(dup[:10])}{' …' if len(dup) > 10 else ''}"})
     elif len(sam := [(c["samostalni_clan"]["sluzbeni_glasnik"][0], c["broj"]) for c in doc["clanovi"]
-                     if "samostalni_clan" in c]) != len(set(sam)):
+                     if "samostalni_clan" in c and "ponavljanje" not in c]) != len(set(sam)):
         dup = sorted({f"{b} ({g})" for g, b in sam if sam.count((g, b)) > 1})
         out.append({"kod": "ponovljeni_brojevi_clanova",
                     "opis": f"ponovljeni samostalni članovi iz istog glasnika: {', '.join(dup[:10])}"})

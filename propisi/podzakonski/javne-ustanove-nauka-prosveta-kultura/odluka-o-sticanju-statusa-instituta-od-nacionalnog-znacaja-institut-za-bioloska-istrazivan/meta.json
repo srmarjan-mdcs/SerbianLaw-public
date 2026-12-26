@@ -1,0 +1,76 @@
+{
+  "id": "odluka-o-sticanju-statusa-instituta-od-nacionalnog-znacaja-institut-za-bioloska-istrazivan",
+  "naziv": "Odluka o sticanju statusa instituta od nacionalnog značaja (Institut za biološka istraživanja „Siniša Stanković” u Beogradu)",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-nauci-i-istrazivanjima",
+      "clanovi": [
+        "51"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "4. Naučnoistraživačka delatnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "132/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "132/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/90ed95d0-9366-4eac-b3d4-46886ec5260f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/90ed95d0-9366-4eac-b3d4-46886ec5260f?lawActId=433355",
+    "pis_guid": "90ed95d0-9366-4eac-b3d4-46886ec5260f",
+    "pis_id": 433355,
+    "verzija_guid": "4D88CB05-5DC9-411F-9542-ABF90EFFFD3B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/132/8",
+    "glasnici_u_pis": [
+      "132/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "67c725604cf1f871613cb05ce217da0c9dae662398e9556563c7a792ce458b91",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 946 znakova"
+    }
+  ]
+}

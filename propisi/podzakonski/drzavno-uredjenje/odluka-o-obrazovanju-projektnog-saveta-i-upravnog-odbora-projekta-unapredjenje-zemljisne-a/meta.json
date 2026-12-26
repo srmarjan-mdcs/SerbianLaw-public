@@ -1,0 +1,75 @@
+{
+  "id": "odluka-o-obrazovanju-projektnog-saveta-i-upravnog-odbora-projekta-unapredjenje-zemljisne-a",
+  "naziv": "Odluka o obrazovanju Projektnog saveta i Upravnog odbora Projekta unapređenje zemljišne administracije u Srbiji u cilju realizacije obaveze iz Sporazuma o zajmu između Republike Srbije i Međunarodne banke za obnovu i razvoj",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-11-30"
+    },
+    {
+      "broj": "79/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-08-06"
+    },
+    {
+      "broj": "18/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-03-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9e8dbe2a-6997-407a-bb30-3f435f263a96",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9e8dbe2a-6997-407a-bb30-3f435f263a96?lawActId=435196",
+    "pis_guid": "9e8dbe2a-6997-407a-bb30-3f435f263a96",
+    "pis_id": 435196,
+    "verzija_guid": "BF74CC49-8F37-46D4-B94F-EE603830A1CB",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2018/93/3",
+    "glasnici_u_pis": [
+      "93/2018",
+      "79/2021",
+      "18/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b259714a60091ab5cfbb3dcbc4949514f2344bc2e771eb62ecb0c07825e386f8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

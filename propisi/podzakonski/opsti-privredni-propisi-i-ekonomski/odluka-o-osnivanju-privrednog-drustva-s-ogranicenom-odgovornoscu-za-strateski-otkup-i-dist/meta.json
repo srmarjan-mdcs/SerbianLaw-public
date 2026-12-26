@@ -1,0 +1,76 @@
+{
+  "id": "odluka-o-osnivanju-privrednog-drustva-s-ogranicenom-odgovornoscu-za-strateski-otkup-i-dist",
+  "naziv": "Odluka o osnivanju Privrednog društva s ograničenom odgovornošću za strateški otkup i distribuciju poljoprivrednih proizvoda „Metohija” Kosovska Mitrovica",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "11",
+        "141"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-03-22"
+    },
+    {
+      "broj": "38/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-04-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "38/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d411d29a-59a8-496b-a004-4a23ed6c8b9e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d411d29a-59a8-496b-a004-4a23ed6c8b9e?lawActId=417986",
+    "pis_guid": "d411d29a-59a8-496b-a004-4a23ed6c8b9e",
+    "pis_id": 417986,
+    "verzija_guid": "391B596E-437B-4080-A211-D75B5C691A85",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2013/27/4",
+    "glasnici_u_pis": [
+      "27/2013",
+      "38/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eb429f8f2eda53ee6bb72cea67f22f8f70810979cf5baec8eb44ac25e70aba14",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

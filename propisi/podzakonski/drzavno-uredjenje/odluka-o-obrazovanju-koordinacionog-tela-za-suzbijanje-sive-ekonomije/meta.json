@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-obrazovanju-koordinacionog-tela-za-suzbijanje-sive-ekonomije",
+  "naziv": "Odluka o obrazovanju Koordinacionog tela za suzbijanje sive ekonomije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-11-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6150d78e-7b9a-478d-aa1d-1ae188623935",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6150d78e-7b9a-478d-aa1d-1ae188623935?lawActId=439242",
+    "pis_guid": "6150d78e-7b9a-478d-aa1d-1ae188623935",
+    "pis_id": 439242,
+    "verzija_guid": "04b0163c-00eb-4996-a2f4-ead9b4c41ece",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2025/101/3",
+    "glasnici_u_pis": [
+      "101/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b7d37903041a5769dc5ad224c5886761a73fe82a23ac83151086b88cb378bf60",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-nacelima-za-unutrasnje-uredjenje-i-sistematizaciju-radnih-mesta-u-ministarstvima"
+    ]
+  }
+}

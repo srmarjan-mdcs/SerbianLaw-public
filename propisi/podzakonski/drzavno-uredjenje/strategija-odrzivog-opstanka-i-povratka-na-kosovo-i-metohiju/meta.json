@@ -1,0 +1,70 @@
+{
+  "id": "strategija-odrzivog-opstanka-i-povratka-na-kosovo-i-metohiju",
+  "naziv": "Strategija održivog opstanka i povratka na Kosovo i Metohiju",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "32/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-05-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "32/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1bcfaa71-d37c-407e-b0d0-d500a1c6b41c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1bcfaa71-d37c-407e-b0d0-d500a1c6b41c?lawActId=416722",
+    "pis_guid": "1bcfaa71-d37c-407e-b0d0-d500a1c6b41c",
+    "pis_id": 416722,
+    "verzija_guid": "EB659A3B-2662-46B9-BE76-3E4A79F68E9E",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2010/32/1",
+    "glasnici_u_pis": [
+      "32/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b90e43e17e3527d08f6a399867c96e18f19a6cad4967eb3cd1993361143c40e5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva tačaka: IV-3"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "odluka-o-obrazovanju-saveta-za-odrzivi-razvoj",
+  "naziv": "Odluka o obrazovanju Saveta za održivi razvoj",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "26"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "103/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-10-24"
+    },
+    {
+      "broj": "12/2006",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2006-02-10"
+    },
+    {
+      "broj": "71/2008",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2008-07-25"
+    },
+    {
+      "broj": "94/2008",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2008-10-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "94/2008",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7c66e29e-bdd6-4441-ab08-b598ad2bfefb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7c66e29e-bdd6-4441-ab08-b598ad2bfefb?lawActId=410216",
+    "pis_guid": "7c66e29e-bdd6-4441-ab08-b598ad2bfefb",
+    "pis_id": 410216,
+    "verzija_guid": "89E9F23F-E6CA-451F-9D57-534A497DCDF0",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2003/103/1",
+    "glasnici_u_pis": [
+      "103/2003",
+      "12/2006",
+      "71/2008",
+      "94/2008"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "97e4122bc1e6d90fd8222afc2a53436380f1ffe49dd90df4e23e46434ba7c91f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

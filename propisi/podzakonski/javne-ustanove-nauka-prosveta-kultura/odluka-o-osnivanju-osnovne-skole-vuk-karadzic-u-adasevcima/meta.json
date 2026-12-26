@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-osnivanju-osnovne-skole-vuk-karadzic-u-adasevcima",
+  "naziv": "Odluka o osnivanju Osnovne škole „Vuk Karadžić” u Adaševcima",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 9. Zakona o osnovnoj školi (\"Službeni glasnik RS\", broj 50/92)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "7. Osnovno i predškolsko obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/1995",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1995-11-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/1995",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/809570bd-3289-4920-b8d8-aa41be0eabdf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/809570bd-3289-4920-b8d8-aa41be0eabdf?lawActId=422397",
+    "pis_guid": "809570bd-3289-4920-b8d8-aa41be0eabdf",
+    "pis_id": 422397,
+    "verzija_guid": "A3C316A7-FABC-4E3A-AA7B-59A93C825240",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1995/49/4",
+    "glasnici_u_pis": [
+      "49/1995"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0ad0d17cda03c8783499dc475da6939b9021b3d9169ec22bb827d1789f3707c8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

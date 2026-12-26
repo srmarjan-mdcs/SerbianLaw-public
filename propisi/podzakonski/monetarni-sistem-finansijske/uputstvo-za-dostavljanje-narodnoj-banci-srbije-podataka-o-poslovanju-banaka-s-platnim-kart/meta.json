@@ -1,0 +1,60 @@
+{
+  "id": "uputstvo-za-dostavljanje-narodnoj-banci-srbije-podataka-o-poslovanju-banaka-s-platnim-kart",
+  "naziv": "Uputstvo za dostavljanje Narodnoj banci Srbije podataka o poslovanju banaka s platnim karticama",
+  "vrsta": "uputstvo",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "21",
+        "68"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "1. Narodna banka"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "43/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-05-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "43/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3fbfb65f-3f55-47bc-8e99-6549051f1309",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3fbfb65f-3f55-47bc-8e99-6549051f1309?lawActId=408024",
+    "pis_guid": "3fbfb65f-3f55-47bc-8e99-6549051f1309",
+    "pis_id": 408024,
+    "verzija_guid": "A4E9E1B6-7E8A-436C-85C0-483C9F6D8B0C",
+    "eli": "/eli/rep/sgrs/narodnabanka/uputstvo/2005/43/2",
+    "glasnici_u_pis": [
+      "43/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fabf71c9523cdc5e644d22c69a4eccd636b47f4e1209f723ddcf9257ab7af272",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

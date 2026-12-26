@@ -1,0 +1,29 @@
+Na osnovu člana 18. stav 1. tačka 3, a u vezi s članom 55. stav 3, Zakona o Narodnoj banci Srbije („Službeni glasnik RS”, br. 72/03, 55/04, 85/05 – dr. zakon, 44/10, 76/12 i 106/12),
+
+Guverner Narodne banke Srbije donosi
+
+ODLUKU
+
+o puštanju u opticaj novčanice od 1000 dinara
+
+"Službeni glasnik RS", broj 76 od 22. jula 2014.
+
+###### Tačka 1
+
+<a id="tac-1-st1"></a>Narodna banka Srbije pustiće u opticaj 25. jula 2014. godine novčanicu od 1000 dinara sa obeležjima utvrđenim Odlukom o izdavanju i osnovnim obeležjima novčanice od 1000 dinara („Službeni glasnik RS”, broj 76/14).
+
+###### Tačka 2
+
+<a id="tac-2-st1"></a>Ova odluka objavljuje se u „Službenom glasniku Republike Srbije” i stupa na snagu 25. jula 2014. godine.
+
+## Potpis i prilozi
+
+O. broj 12
+
+U Beogradu, 21. jula 2014. godine
+
+Guverner
+
+Narodne banke Srbije,
+
+dr Jorgovanka Tabaković, s.r.

@@ -1,0 +1,63 @@
+{
+  "id": "odluka-o-stopi-kontraciklicnog-zastitnog-sloja-kapitala-za-republiku-srbiju",
+  "naziv": "Odluka o stopi kontracikličnog zaštitnog sloja kapitala za Republiku Srbiju",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "14"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "2. Banke i druge finansijske organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "112/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "112/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4e41a700-58a8-41b0-9f84-2443a645ff07",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4e41a700-58a8-41b0-9f84-2443a645ff07?lawActId=439435",
+    "pis_guid": "4e41a700-58a8-41b0-9f84-2443a645ff07",
+    "pis_id": 439435,
+    "verzija_guid": "bbb45084-bd26-435e-8f55-990049f58b5f",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2025/112/2",
+    "glasnici_u_pis": [
+      "112/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "790914781283eafbd6226ced7e32ef6f241d1cef85c59f25c78b9925e4a04272",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "odluka-o-adekvatnosti-kapitala-banke"
+    ]
+  }
+}

@@ -1539,9 +1539,8 @@ o veterinarsko-sanitarnim uslovima, odnosno opštim i posebnim uslovima za higij
 - 1) zdravstvene uslove za proizvodnju sirovog mleka i kolostruma;
 - 2) higijenu na gazdinstvima za proizvodnju mleka i kolostruma;
 - 3) higijenske zahteve za sirovo mleko i kolostrum;1
-- 4) druge uslove za sirovo mleko i kolostrum.1
 
-##### 1Službeni glasnik RS, broj 27/2014
+##### 4) druge uslove za sirovo mleko i kolostrum.1
 
 ###### Član 133 – Zdravstveni uslovi za proizvodnju sirovog mleka i kolostruma
 
@@ -1615,9 +1614,7 @@ o veterinarsko-sanitarnim uslovima, odnosno opštim i posebnim uslovima za higij
 
 <a id="cl137-st3"></a>U blizini mesta muže mora da postoji odgovarajuća oprema za pranje ruku.
 
-##### Higijenski zahtevi za sirovo mleko i kolostrum1
-
-###### Član 138 – 1Službeni glasnik RS, broj 27/2014
+###### Član 138 – Higijenski zahtevi za sirovo mleko i kolostrum1
 
 <a id="cl138-st1"></a>Higijenski zahtevi u poslovanju hranom, u zavisnosti od ukupnog broja bakterija i broja somatskih ćelija, a koji se odnose na sirovo kravlje mleko prve kategorije su:1
 
@@ -1675,13 +1672,9 @@ o veterinarsko-sanitarnim uslovima, odnosno opštim i posebnim uslovima za higij
 
 <a id="cl138-st28"></a>≤ 500 000 (*)1
 
-<a id="cl138-st29"></a>(*) Promenljiva geometrijska sredina tokom dvomesečnog perioda, s najmanje dva uzorka mesečno.1
+##### (*) Promenljiva geometrijska sredina tokom dvomesečnog perioda, s najmanje dva uzorka mesečno.1
 
-<a id="cl138-st30"></a>1Službeni glasnik RS, broj 27/2014
-
-##### Drugi uslovi za sirovo mleko i kolostrum1
-
-###### Član 139 – 1Službeni glasnik RS, broj 27/2014
+###### Član 139 – Drugi uslovi za sirovo mleko i kolostrum1
 
 <a id="cl139-st1"></a>U poslovanju hranom koje se odnosi na sirovo mleko to mleko ne stavlja se u promet, ako su se prema Programu praćenja rezidua kod živih životinja i proizvoda životinjskog porekla stekli sledeći uslovi:
 

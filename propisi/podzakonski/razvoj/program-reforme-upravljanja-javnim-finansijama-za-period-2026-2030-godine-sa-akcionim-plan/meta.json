@@ -1,0 +1,66 @@
+{
+  "id": "program-reforme-upravljanja-javnim-finansijama-za-period-2026-2030-godine-sa-akcionim-plan",
+  "naziv": "Program reforme upravljanja javnim finansijama za period 2026–2030. godine sa Akcionim planom za sprovođenje Programa reforme upravljanja javnim finansijama za period 2026–2030. godine, za period 2026–2028. godine",
+  "vrsta": "program",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "47/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-05-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "47/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5a4d6e3f-caf4-46a8-a6b2-3e4e2ac48364",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5a4d6e3f-caf4-46a8-a6b2-3e4e2ac48364?lawActId=440121",
+    "pis_guid": "5a4d6e3f-caf4-46a8-a6b2-3e4e2ac48364",
+    "pis_id": 440121,
+    "verzija_guid": "405e75db-90be-4192-aa49-95f22887d8eb",
+    "eli": "/eli/rep/sgrs/vlada/drugiakt/2026/47/1",
+    "glasnici_u_pis": [
+      "47/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f7d492d9397b87b2f5b4a61c01392c26fd9ba572f186d1fe6146cc222be70710",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

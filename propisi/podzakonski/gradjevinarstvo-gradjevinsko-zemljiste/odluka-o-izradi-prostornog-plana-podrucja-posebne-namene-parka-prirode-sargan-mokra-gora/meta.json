@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-parka-prirode-sargan-mokra-gora",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene Parka prirode „Šargan – Mokra Gora”",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/38796917-3fb0-4eb6-a329-2352e0018bb7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/38796917-3fb0-4eb6-a329-2352e0018bb7?lawActId=427924",
+    "pis_guid": "38796917-3fb0-4eb6-a329-2352e0018bb7",
+    "pis_id": 427924,
+    "verzija_guid": "A84784FE-1466-4E0E-B1A2-06AC52C5D889",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/13/2",
+    "glasnici_u_pis": [
+      "13/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "45b280cc1c4a57b1aefc54b8eb93a517ce92309c0b8ea0c92c6112260124d3da",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

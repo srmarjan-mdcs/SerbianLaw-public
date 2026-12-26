@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-prenosu-drustvenog-kapitala-akcionarskog-drustva-za-osiguranje-triglav-osiguranje",
+  "naziv": "Odluka o prenosu društvenog kapitala Akcionarskog društva za osiguranje Triglav osiguranje a.d.o. Beograd",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-osiguranju",
+      "clanovi": [
+        "280b"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "86/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-09-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "86/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1b34ef5e-6a72-4001-8732-3d6f5ecd5a9a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1b34ef5e-6a72-4001-8732-3d6f5ecd5a9a?lawActId=432695",
+    "pis_guid": "1b34ef5e-6a72-4001-8732-3d6f5ecd5a9a",
+    "pis_id": 432695,
+    "verzija_guid": "E281CF4D-C26B-4801-A2D9-CF34853E87D3",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/86/3",
+    "glasnici_u_pis": [
+      "86/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "76c9a9cab88355d9f7960338e24a719b6e306b7f3ae9c712a49088eb89338884",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

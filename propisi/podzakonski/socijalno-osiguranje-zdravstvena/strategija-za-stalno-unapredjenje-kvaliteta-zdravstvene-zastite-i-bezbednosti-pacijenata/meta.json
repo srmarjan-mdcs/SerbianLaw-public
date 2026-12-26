@@ -1,0 +1,78 @@
+{
+  "id": "strategija-za-stalno-unapredjenje-kvaliteta-zdravstvene-zastite-i-bezbednosti-pacijenata",
+  "naziv": "Strategija za stalno unapređenje kvaliteta zdravstvene zaštite i bezbednosti pacijenata",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "2. Zdravstvena zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-02-27"
+    },
+    {
+      "broj": "112/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "112/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/67e37211-034f-4ab4-ae67-35f8ea760de2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/67e37211-034f-4ab4-ae67-35f8ea760de2?lawActId=426477",
+    "pis_guid": "67e37211-034f-4ab4-ae67-35f8ea760de2",
+    "pis_id": 426477,
+    "verzija_guid": "5F15FE71-A95D-4A86-9C11-F288BD6C4484",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2009/15/2",
+    "glasnici_u_pis": [
+      "15/2009",
+      "112/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d12abc0bdec2d8820690a67ad048e83d7c84c0bf556103b285e7b8d625ddd292",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[112/2009].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 15/2009; registar: 15/2009, 112/2009"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

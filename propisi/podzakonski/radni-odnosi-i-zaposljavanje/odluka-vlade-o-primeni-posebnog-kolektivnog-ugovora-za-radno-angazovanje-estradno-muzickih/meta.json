@@ -1,0 +1,76 @@
+{
+  "id": "odluka-vlade-o-primeni-posebnog-kolektivnog-ugovora-za-radno-angazovanje-estradno-muzickih",
+  "naziv": "Odluka Vlade (o primeni Posebnog kolektivnog ugovora za radno angažovanje estradno-muzičkih umetnika i izvođača u ugostiteljstvu) ",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-radu",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "6. Kolektivni ugovori"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "38/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "38/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d612ebbe-442a-4594-a4bf-f56576dc4ad4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d612ebbe-442a-4594-a4bf-f56576dc4ad4?lawActId=437181",
+    "pis_guid": "d612ebbe-442a-4594-a4bf-f56576dc4ad4",
+    "pis_id": 437181,
+    "verzija_guid": "def86ec5-3d0b-4884-bcb7-7f766f80d4f5",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2024/38/1",
+    "glasnici_u_pis": [
+      "38/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "205107fe71defba155e8e26662ce5a3ac972df1f0a62730b33929018cba5a11e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[38/2024].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 37/2024; registar: 38/2024"
+    },
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 881 znakova"
+    }
+  ]
+}

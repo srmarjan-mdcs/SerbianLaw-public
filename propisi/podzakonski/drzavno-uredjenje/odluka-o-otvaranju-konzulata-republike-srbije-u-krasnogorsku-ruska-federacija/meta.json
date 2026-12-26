@@ -1,0 +1,76 @@
+{
+  "id": "odluka-o-otvaranju-konzulata-republike-srbije-u-krasnogorsku-ruska-federacija",
+  "naziv": "Odluka o otvaranju Konzulata Republike Srbije u Krasnogorsku, Ruska Federacija",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-10-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "99/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2300f606-8d41-40d1-9558-66202808db8f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2300f606-8d41-40d1-9558-66202808db8f?lawActId=432877",
+    "pis_guid": "2300f606-8d41-40d1-9558-66202808db8f",
+    "pis_id": 432877,
+    "verzija_guid": "3E496BDC-FC7D-42ED-83AD-D1646B4310A7",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/99/1",
+    "glasnici_u_pis": [
+      "99/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6201458450e065ce6a6d5e15246d5ca5ea622e10e64dd87f15a6ab61c1b01a1d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 894 znakova"
+    }
+  ]
+}

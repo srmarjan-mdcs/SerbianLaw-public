@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-izdavanju-i-osnovnim-obelezjima-novcanice-od-1000-dinara",
+  "naziv": "Odluka o izdavanju i osnovnim obeležjima novčanice od 1000 dinara",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "6. Izdavanje, osnovna obeležja i puštanje u opticaj novčanica, kovanog novca i prigodnog kovanog novca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "76/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-07-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "76/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b78f44ac-c91c-4d8b-ba04-127dd108344a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b78f44ac-c91c-4d8b-ba04-127dd108344a?lawActId=407862",
+    "pis_guid": "b78f44ac-c91c-4d8b-ba04-127dd108344a",
+    "pis_id": 407862,
+    "verzija_guid": "8F50D40A-1FA9-41DC-90AD-0E51DB37A0E2",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2014/76/1",
+    "glasnici_u_pis": [
+      "76/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e6b8c5a61293c6fd99b8b290d148b5029ecf6960f04b206d16062f119a62021b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

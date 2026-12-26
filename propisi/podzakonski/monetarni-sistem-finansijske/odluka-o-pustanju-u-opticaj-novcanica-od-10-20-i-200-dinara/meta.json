@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-pustanju-u-opticaj-novcanica-od-10-20-i-200-dinara",
+  "naziv": "Odluka o puštanju u opticaj novčanica od 10, 20 i 200 dinara",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "6. Izdavanje, osnovna obeležja i puštanje u opticaj novčanica, kovanog novca i prigodnog kovanog novca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-09-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "72/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7197ffe6-7773-4bff-bc9a-d9e8987d3dce",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7197ffe6-7773-4bff-bc9a-d9e8987d3dce?lawActId=407884",
+    "pis_guid": "7197ffe6-7773-4bff-bc9a-d9e8987d3dce",
+    "pis_id": 407884,
+    "verzija_guid": "F530590D-ECD5-481F-8E3E-DE538072DF87",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2011/72/4",
+    "glasnici_u_pis": [
+      "72/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5f76bf7827301811addda265b3d77c030d06612a067fbe2241f3ec48b636b38f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 921 znakova"
+    }
+  ]
+}

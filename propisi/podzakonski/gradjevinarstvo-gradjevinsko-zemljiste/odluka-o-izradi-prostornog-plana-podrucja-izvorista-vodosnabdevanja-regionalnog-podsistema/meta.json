@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-izvorista-vodosnabdevanja-regionalnog-podsistema",
+  "naziv": "Odluka o izradi Prostornog plana područja izvorišta vodosnabdevanja regionalnog podsistema „Rzav”",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 27. stav 1. i člana 35. stav 2. Zakona o planiranju i uređenju prostora i naselja („Službeni glasnik RS”, br. 44/95, 23/96, 16/97 i 46/98)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "42/1999",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1999-10-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "42/1999",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9f472e7f-d9a9-4ead-b67e-4a8f383bc526",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9f472e7f-d9a9-4ead-b67e-4a8f383bc526?lawActId=418224",
+    "pis_guid": "9f472e7f-d9a9-4ead-b67e-4a8f383bc526",
+    "pis_id": 418224,
+    "verzija_guid": "55E590F4-37DE-4BA9-A946-F34AAC6DDBC0",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1999/42/3",
+    "glasnici_u_pis": [
+      "42/1999"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "78f345e4036a1a831051798f9daa2f908da87f19fc908e9b3bfa61331ed9c339",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

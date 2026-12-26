@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-utvrdjivanju-pokretnih-i-nepokretnih-kulturnih-dobara-od-posebnog-znacaja-za-bosn",
+  "naziv": "Odluka o utvrđivanju pokretnih i nepokretnih kulturnih dobara od posebnog značaja za bošnjačku nacionalnu zajednicu",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-nacionalnim-savetima-nacionalnih-manjina",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "97/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-11-06"
+    },
+    {
+      "broj": "82/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-10-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "82/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/86203879-b349-4358-8e02-d8ef61e63369",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/86203879-b349-4358-8e02-d8ef61e63369?lawActId=416636",
+    "pis_guid": "86203879-b349-4358-8e02-d8ef61e63369",
+    "pis_id": 416636,
+    "verzija_guid": "4C6142BB-2A88-4E5A-89B8-B82C6E519CC6",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/ostalo/2013/97/1",
+    "glasnici_u_pis": [
+      "97/2013",
+      "82/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "565c8ab9a8575d4fcd22cd1c7ea0af04278a9343f3f9b9d24957ede58bff011d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "rezolucija-o-kosovu-i-metohiji",
+  "naziv": "Rezolucija o Kosovu i Metohiji",
+  "vrsta": "rezolucija",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 19. stav 1. Ustavne povelje državne zajednice Srbija i Crna Gora, Skupština Srbije i Crne Gore, na sednici od 4. septembra 2003. godine, donela je",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "6. Narodna skupština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "39/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-09-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "39/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/93189971-847a-4da6-9cef-b317fcf3a86f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/93189971-847a-4da6-9cef-b317fcf3a86f?lawActId=422164",
+    "pis_guid": "93189971-847a-4da6-9cef-b317fcf3a86f",
+    "pis_id": 422164,
+    "verzija_guid": "E748401C-E34F-458B-AD44-052E53E3B798",
+    "eli": "/eli/rep/slscg/skupstina/rezolucija/2003/39/1",
+    "glasnici_u_pis": [
+      "39/2003"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0723a0eabe655d5a2699bfc9c12d37141fea8d8c1ce20cec84107ec44c8798a3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-bezbednosnog-sporazuma-izmedju-vlade-republike-srbi",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Bezbednosnog sporazuma između Vlade Republike Srbije i Saveta ministara Bosne i Hercegovine",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-10-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7643456a-fa5e-4c49-b677-833a0eb87052",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7643456a-fa5e-4c49-b677-833a0eb87052?lawActId=408867",
+    "pis_guid": "7643456a-fa5e-4c49-b677-833a0eb87052",
+    "pis_id": 408867,
+    "verzija_guid": "E55D8F82-1DC2-4A62-A16A-BC2AEC054292",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2014/14/6",
+    "glasnici_u_pis": [
+      "14/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "031bcc9b646b0532d8539f58c7264a66090a223ee8d959e509323c04be330a11",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 516 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

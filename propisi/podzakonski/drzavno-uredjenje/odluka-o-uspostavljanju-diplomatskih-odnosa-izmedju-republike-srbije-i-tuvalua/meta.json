@@ -1,0 +1,85 @@
+{
+  "id": "odluka-o-uspostavljanju-diplomatskih-odnosa-izmedju-republike-srbije-i-tuvalua",
+  "naziv": "Odluka o uspostavljanju diplomatskih odnosa između Republike Srbije i Tuvalua",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "97"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/045f2506-0cec-45a2-9cd6-316d9cba7a65",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/045f2506-0cec-45a2-9cd6-316d9cba7a65?lawActId=427848",
+    "pis_guid": "045f2506-0cec-45a2-9cd6-316d9cba7a65",
+    "pis_id": 427848,
+    "verzija_guid": "1A2CED54-D8C2-4EE9-8152-9FD414B163AC",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/10/1",
+    "glasnici_u_pis": [
+      "10/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e8e6b3e82de4c5f8b700ebcad36c64be694db321011802f6ede70522edf48975",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 835 znakova"
+    }
+  ]
+}

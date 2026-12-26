@@ -1,0 +1,86 @@
+{
+  "id": "odluka-o-privremenoj-meri-koja-se-odnosi-na-izracunavanje-kapitala-banke",
+  "naziv": "Odluka o privremenoj meri koja se odnosi na izračunavanje kapitala banke",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "4",
+        "14"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-bankama",
+      "clanovi": [
+        "21",
+        "28"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "2. Banke i druge finansijske organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-06-29"
+    },
+    {
+      "broj": "124/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-11-10"
+    },
+    {
+      "broj": "110/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-12-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "110/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/468b202b-9277-4246-9e7c-36039e68c0a0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/468b202b-9277-4246-9e7c-36039e68c0a0?lawActId=436565",
+    "pis_guid": "468b202b-9277-4246-9e7c-36039e68c0a0",
+    "pis_id": 436565,
+    "verzija_guid": "065A2BB2-62E3-4F0F-957A-A2404AD150A7",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2022/72/1",
+    "glasnici_u_pis": [
+      "72/2022",
+      "124/2022",
+      "110/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e71317743060c2726cfc503df2605d6cc09dfc8b9af7936924f93b78a4bed2c7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

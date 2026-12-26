@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-za-realizaciju-projekta-srpsko-ki",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene za realizaciju projekta „Srpsko-kineski industrijski park Mihajlo Pupin”",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-02-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2db539af-53b7-461b-9890-7f54cbe642e8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2db539af-53b7-461b-9890-7f54cbe642e8?lawActId=431659",
+    "pis_guid": "2db539af-53b7-461b-9890-7f54cbe642e8",
+    "pis_id": 431659,
+    "verzija_guid": "CAC1A42B-AAF7-47D9-B0DB-921D2CF5A782",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/9/1",
+    "glasnici_u_pis": [
+      "9/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d5690c9da544986ee11049f5dcd6ee12f35fce05e5e47d34e12bb032be7a4600",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

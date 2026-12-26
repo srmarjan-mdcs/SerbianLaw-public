@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-izdavanju-i-osnovnim-obelezjima-numizmatickog-novca-s-likom-nikole-tesle-2024",
+  "naziv": "Odluka o izdavanju i osnovnim obeležjima numizmatičkog novca s likom Nikole Tesle",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18",
+        "57a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "6. Izdavanje, osnovna obeležja i puštanje u opticaj novčanica, kovanog novca i prigodnog kovanog novca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "92/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-11-22"
+    },
+    {
+      "broj": "25/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "25/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9f2aedc6-3120-4800-8728-12fa6c7dfb54",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9f2aedc6-3120-4800-8728-12fa6c7dfb54?lawActId=438426",
+    "pis_guid": "9f2aedc6-3120-4800-8728-12fa6c7dfb54",
+    "pis_id": 438426,
+    "verzija_guid": "b314f159-0672-4885-9dc7-513b3e4094a3",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2024/92/1",
+    "glasnici_u_pis": [
+      "92/2024",
+      "25/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "aafef56fa05757fdbfdd615cffa734e79d67ad4f35fc9721d681f0602f6c00fc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

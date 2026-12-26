@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-utvrdjivanju-vile-steric-u-beogradu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju vile Šterić u Beogradu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2019. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "54/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-07-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "54/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/00935584-f2e9-4768-8703-cf97dc0f9197",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/00935584-f2e9-4768-8703-cf97dc0f9197?lawActId=428817",
+    "pis_guid": "00935584-f2e9-4768-8703-cf97dc0f9197",
+    "pis_id": 428817,
+    "verzija_guid": "DF1B908B-38EC-439E-85EC-FAA9C863F844",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/54/1",
+    "glasnici_u_pis": [
+      "54/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "32fc7e36693a822165ce5438e6ec98f32b49b4e5c37a03dec03384e011b9b7eb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

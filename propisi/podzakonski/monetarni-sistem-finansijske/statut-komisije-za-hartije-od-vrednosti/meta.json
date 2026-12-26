@@ -1,0 +1,68 @@
+{
+  "id": "statut-komisije-za-hartije-od-vrednosti",
+  "naziv": "Statut Komisije za hartije od vrednosti",
+  "vrsta": "statut",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-trzistu-kapitala",
+      "clanovi": [
+        "343"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "116/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "116/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c7daa2c2-0187-477b-910d-9eb6f3428b20",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c7daa2c2-0187-477b-910d-9eb6f3428b20?lawActId=439491",
+    "pis_guid": "c7daa2c2-0187-477b-910d-9eb6f3428b20",
+    "pis_id": 439491,
+    "verzija_guid": "eb1eb7be-24ad-4dd8-a1a1-b17888c4dbee",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/statut/2025/116/1",
+    "glasnici_u_pis": [
+      "116/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "528cbdb21686132d7d56fc1c4da1ca7f1e8124291e1f572d05eaa64ec3c47216",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "odluka-advokatske-komore-beograda-broj-2830-2017-o-oglasavanjem-nevazecih-pecata-i-izradi",
+  "naziv": "Odluka advokatske komore Beograda broj 2830/2017 (o oglašavanjem nevažećih pečata i izradi novog pečata Advokatske komore Beograda)",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor Advokatske komore Beograda",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-advokaturi",
+      "clanovi": [
+        "69"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "4. Advokatura, javno beležništvo i besplatna pravna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "94/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-10-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "94/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5f5bec7d-8fe7-4ba2-bc92-4be1fffe3ceb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5f5bec7d-8fe7-4ba2-bc92-4be1fffe3ceb?lawActId=424164",
+    "pis_guid": "5f5bec7d-8fe7-4ba2-bc92-4be1fffe3ceb",
+    "pis_id": 424164,
+    "verzija_guid": "EF136FFA-A5E9-45FF-9CDE-F20638362D54",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2017/94/1",
+    "glasnici_u_pis": [
+      "94/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "acf87c2ac045620dd06a6b444c664e44690a1acb79cf693a122e7c05942a3c78",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

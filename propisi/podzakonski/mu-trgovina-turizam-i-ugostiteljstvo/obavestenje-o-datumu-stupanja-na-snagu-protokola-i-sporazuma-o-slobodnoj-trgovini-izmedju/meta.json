@@ -1,0 +1,73 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-protokola-i-sporazuma-o-slobodnoj-trgovini-izmedju",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Protokola I Sporazuma o slobodnoj trgovini između Republike Srbije i Republike Turske, Odluke broj 1/2017 Zajedničkog komiteta i Protokola III o trgovini uslugama Sporazuma o slobodnoj trgovini između Republike Srbije i Republike Turske",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina",
+    "1.1 Akti objavljeni u periodu od 2005."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-04-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3ac838a1-7315-4434-be77-d10a4df0fc30",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3ac838a1-7315-4434-be77-d10a4df0fc30?lawActId=428316",
+    "pis_guid": "3ac838a1-7315-4434-be77-d10a4df0fc30",
+    "pis_id": 428316,
+    "verzija_guid": "FE22630D-74AD-4CDF-B621-C8747DD2F45F",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2019/5/18",
+    "glasnici_u_pis": [
+      "5/2019"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "114f266ab7d5d78d6d1334cac435e7e45ba31d32f925278dba935b125c53c66b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 610 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

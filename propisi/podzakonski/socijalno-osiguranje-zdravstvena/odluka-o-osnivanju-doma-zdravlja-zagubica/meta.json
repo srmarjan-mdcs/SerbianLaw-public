@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-osnivanju-doma-zdravlja-zagubica",
+  "naziv": "Odluka o osnivanju Doma zdravlja Žagubica",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "3. Osnivački akti zdravstvenih ustanova"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "60/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1997-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "60/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bd72e1f8-335f-4142-99e1-1d50c0a8dd37",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bd72e1f8-335f-4142-99e1-1d50c0a8dd37?lawActId=425506",
+    "pis_guid": "bd72e1f8-335f-4142-99e1-1d50c0a8dd37",
+    "pis_id": 425506,
+    "verzija_guid": "2FFD0BBA-E156-4CFB-A0E3-B1EA98365D9B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1997/60/2",
+    "glasnici_u_pis": [
+      "60/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "db5d15e3d21a8f22f6cd087356aff6a9ce8573214316722cfae90440521a289a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-planu-mreze-zdravstvenih-ustanova"
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "odluka-o-osnivanju-zdravstvenog-centra-gnjilane",
+  "naziv": "Odluka o osnivanju Zdravstvenog centra Gnjilane",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "96",
+        "268"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "3. Osnivački akti zdravstvenih ustanova"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-02-12"
+    },
+    {
+      "broj": "66/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-06-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "66/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1977b775-e272-4fb6-9332-e5ac93983154",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1977b775-e272-4fb6-9332-e5ac93983154?lawActId=434056",
+    "pis_guid": "1977b775-e272-4fb6-9332-e5ac93983154",
+    "pis_id": 434056,
+    "verzija_guid": "06FDE813-6E38-45BD-859B-6D701FD9A269",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/11/14",
+    "glasnici_u_pis": [
+      "11/2021",
+      "66/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "094e922e4aba13139fc508a3718f90421fceb72478e5720ae184ec96109c56c6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

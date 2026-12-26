@@ -1,0 +1,70 @@
+{
+  "id": "zakljucak-o-proglasenju-projekta-novi-sad-2021-evropska-prestonica-kulture-kulturnim-proje",
+  "naziv": "Zaključak o proglašenju Projekta „Novi Sad 2021 – Evropska prestonica kulture”, kulturnim projektom od nacionalnog značaja za Republiku Srbiju",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/20a54581-d30f-4d17-834b-0fc0b8c7e31d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/20a54581-d30f-4d17-834b-0fc0b8c7e31d?lawActId=420139",
+    "pis_guid": "20a54581-d30f-4d17-834b-0fc0b8c7e31d",
+    "pis_id": 420139,
+    "verzija_guid": "1F4C04B4-3C53-4C76-8FF2-BDCE20A16957",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2016/109/1",
+    "glasnici_u_pis": [
+      "109/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a90c5a151db3008530724f724b47ab72913fc125462c088fb2be534cfa9ebefa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 585 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

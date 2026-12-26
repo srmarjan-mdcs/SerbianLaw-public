@@ -1,0 +1,65 @@
+{
+  "id": "sporazum-izmedju-vlade-republike-srbije-i-vlade-republike-azerbejdzana-o-saradnji-u-oblast",
+  "naziv": "Sporazum između Vlade Republike Srbije i Vlade Republike Azerbejdžana o saradnji u oblasti bezbednosti hrane",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIII POLjOPRIVREDA I RURALNI RAZVOJ",
+    "3. Poljoprivredna služba i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-03-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0678d6f3-248d-4c21-b5b1-9c61f0775518",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0678d6f3-248d-4c21-b5b1-9c61f0775518?lawActId=439852",
+    "pis_guid": "0678d6f3-248d-4c21-b5b1-9c61f0775518",
+    "pis_id": 439852,
+    "verzija_guid": "69bfec0c-2e6d-4a4d-84fe-338b790ddc05",
+    "eli": "/eli/rep/mu/ministarstva/sporazum/2026/2/2",
+    "glasnici_u_pis": [
+      "2/2026"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "01f075ddf1e87466622c0838633f4579be066a14603e0a3427176b566126b3bd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

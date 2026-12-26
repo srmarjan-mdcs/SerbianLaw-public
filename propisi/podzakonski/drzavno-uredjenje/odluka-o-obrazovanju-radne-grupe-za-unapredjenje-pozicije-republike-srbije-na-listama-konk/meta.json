@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-unapredjenje-pozicije-republike-srbije-na-listama-konk",
+  "naziv": "Odluka o obrazovanju Radne grupe za unapređenje pozicije Republike Srbije na listama konkurentnosti u oblasti razvoja elektronske uprave",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-01-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9d6c0516-7a55-40fe-a710-f9f5fc45e30a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9d6c0516-7a55-40fe-a710-f9f5fc45e30a?lawActId=429698",
+    "pis_guid": "9d6c0516-7a55-40fe-a710-f9f5fc45e30a",
+    "pis_id": 429698,
+    "verzija_guid": "E5DF1292-6FF1-4FBC-82F2-9559B25DBFB8",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2020/1/4",
+    "glasnici_u_pis": [
+      "1/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d19d00f812d0141c88c42e153cf9d6eb079867a619aa03c0b63a231d5e13dcc2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

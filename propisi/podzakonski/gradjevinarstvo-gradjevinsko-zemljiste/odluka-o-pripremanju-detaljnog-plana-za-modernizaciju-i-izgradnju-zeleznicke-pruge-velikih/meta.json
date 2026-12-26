@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-pripremanju-detaljnog-plana-za-modernizaciju-i-izgradnju-zeleznicke-pruge-velikih",
+  "naziv": "Odluka o pripremanju detaljnog plana za modernizaciju i izgradnju železničke pruge velikih brzina Subotica-Beograd-Niš-Dimitrovgrad",
+  "vrsta": "odluka",
+  "donosilac": "Narodna skupština Republike Srbije na prvoj sednci Drugog redovnog zasedanja 16. oktobra 1991. godine",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu čl. 22, 36. i 67. Zakona o planiranju i uređenju prostora i Prostornom planu Socijalističke Republike Jugoslavije („Službeni glasnik SRS”, broj 44/89)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/1991",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1991-10-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/1991",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cfb374b4-4f09-4b3c-91f2-bd0a60e3fcf3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cfb374b4-4f09-4b3c-91f2-bd0a60e3fcf3?lawActId=418245",
+    "pis_guid": "cfb374b4-4f09-4b3c-91f2-bd0a60e3fcf3",
+    "pis_id": 418245,
+    "verzija_guid": "00B01739-6601-41D4-9B68-1AB2B69D4718",
+    "eli": "/eli/rep/sgrs/skupstina/odluka/1991/63/3",
+    "glasnici_u_pis": [
+      "63/1991"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4170574bdad7f367173bc264226188a78c9887e3523961fd3d05fc2bac1a85a7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

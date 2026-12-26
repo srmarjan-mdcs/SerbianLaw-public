@@ -1,0 +1,153 @@
+{
+  "id": "odluka-o-donosenju-metodologije-za-odredjivanje-cene-pristupa-sistemu-za-distribuciju-elek",
+  "naziv": "Odluka (o donošenju Metodologije za određivanje cene pristupa sistemu za distribuciju električne energije)",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "46",
+        "67"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "105/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-11-02"
+    },
+    {
+      "broj": "84/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-09-24"
+    },
+    {
+      "broj": "87/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-10-04"
+    },
+    {
+      "broj": "143/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-12-26"
+    },
+    {
+      "broj": "65/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-07-24"
+    },
+    {
+      "broj": "109/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-12-25"
+    },
+    {
+      "broj": "98/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-12-08"
+    },
+    {
+      "broj": "99/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-18"
+    },
+    {
+      "broj": "158/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-12-29"
+    },
+    {
+      "broj": "71/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-07-15"
+    },
+    {
+      "broj": "141/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-12-23"
+    },
+    {
+      "broj": "101/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-12-20"
+    },
+    {
+      "broj": "74/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-08-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "74/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f7c4c5de-2b69-42d8-b643-2a905184ed29",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f7c4c5de-2b69-42d8-b643-2a905184ed29?lawActId=438953",
+    "pis_guid": "f7c4c5de-2b69-42d8-b643-2a905184ed29",
+    "pis_id": 438953,
+    "verzija_guid": "bad72f98-0be3-48b7-8a68-e7a80a203e5d",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2012/105/1",
+    "glasnici_u_pis": [
+      "105/2012",
+      "84/2013",
+      "87/2013",
+      "143/2014",
+      "65/2015",
+      "109/2015",
+      "98/2016",
+      "99/2018",
+      "158/2020",
+      "71/2021",
+      "141/2022",
+      "101/2024",
+      "74/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a8dfd3a45f51e7e3e51bb5ae4fb3ad88237417f648a5b07df3ad27583cba1ee0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

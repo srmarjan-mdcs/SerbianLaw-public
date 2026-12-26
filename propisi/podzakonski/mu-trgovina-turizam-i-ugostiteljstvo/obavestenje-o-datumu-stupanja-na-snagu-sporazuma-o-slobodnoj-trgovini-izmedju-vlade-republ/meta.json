@@ -1,0 +1,73 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sporazuma-o-slobodnoj-trgovini-izmedju-vlade-republ",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sporazuma o slobodnoj trgovini između Vlade Republike Srbije i Vlade Arapske Republike Egipta",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina",
+    "1.1 Akti objavljeni u periodu od 2005."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cebba397-b497-456e-84d4-aa6355acb124",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cebba397-b497-456e-84d4-aa6355acb124?lawActId=439146",
+    "pis_guid": "cebba397-b497-456e-84d4-aa6355acb124",
+    "pis_id": 439146,
+    "verzija_guid": "4a42087c-2af5-44c9-bc0e-698ab81a11ce",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2025/10/4",
+    "glasnici_u_pis": [
+      "10/2025"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3f42aeaa7b91549d0e1edf65f1d279ad8a30c680b8b81269fb28fc73b08ad457",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 517 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

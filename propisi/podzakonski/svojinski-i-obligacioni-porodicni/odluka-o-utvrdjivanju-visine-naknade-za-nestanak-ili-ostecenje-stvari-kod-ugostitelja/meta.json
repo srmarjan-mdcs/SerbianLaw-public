@@ -1,0 +1,72 @@
+{
+  "id": "odluka-o-utvrdjivanju-visine-naknade-za-nestanak-ili-ostecenje-stvari-kod-ugostitelja",
+  "naziv": "Odluka o utvrđivanju visine naknade za nestanak ili oštećenje stvari kod ugostitelja",
+  "vrsta": "odluka",
+  "donosilac": "Savezno izvršno veće",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-obligacionim-odnosima",
+      "clanovi": [
+        "724"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "11. Opšti obligacioni odnosi, finansijski lizing i faktoring"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/1987",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1987-02-20"
+    },
+    {
+      "broj": "35/1988",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1988-05-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/1988",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/650c8276-53ef-462c-8ad4-0bae6fb5e2c4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/650c8276-53ef-462c-8ad4-0bae6fb5e2c4?lawActId=278827",
+    "pis_guid": "650c8276-53ef-462c-8ad4-0bae6fb5e2c4",
+    "pis_id": 278827,
+    "verzija_guid": "014EC829-0F64-4A63-8EB7-67B15CE3DA3D",
+    "eli": "/eli/rep/slsfrj/vlada/odluka/1987/10/3",
+    "glasnici_u_pis": [
+      "10/1987",
+      "35/1988"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "db99310067033436430101434f63c186d2835160de6c07c8853ba444763469bd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 697 znakova"
+    }
+  ]
+}

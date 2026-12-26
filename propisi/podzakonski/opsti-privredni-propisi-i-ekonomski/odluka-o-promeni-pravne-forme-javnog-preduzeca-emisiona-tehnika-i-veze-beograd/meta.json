@@ -1,0 +1,79 @@
+{
+  "id": "odluka-o-promeni-pravne-forme-javnog-preduzeca-emisiona-tehnika-i-veze-beograd",
+  "naziv": "Odluka o promeni pravne forme Javnog preduzeća „Emisiona tehnika i vezeˮ Beograd",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-upravljanju-privrednim-drustvima-koja-su-u-vlasnistvu-republike-srbije",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "478",
+        "481"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "115/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "115/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/358d8dd6-146f-4920-8dee-326b5fb28811",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/358d8dd6-146f-4920-8dee-326b5fb28811?lawActId=439468",
+    "pis_guid": "358d8dd6-146f-4920-8dee-326b5fb28811",
+    "pis_id": 439468,
+    "verzija_guid": "4efba7a3-6406-449d-bfe2-94dde445edea",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2025/115/6",
+    "glasnici_u_pis": [
+      "115/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1c7a880358ebf2b3be63a5b83b0a98e42571c56398359093c2c6121e9fc5ce0a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

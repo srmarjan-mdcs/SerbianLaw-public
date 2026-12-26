@@ -1,0 +1,71 @@
+{
+  "id": "resenje-o-ustanovljenju-regiona-provenijencije-hrasta-kitnjaka-zapadna-i-jugozapadna-srbij",
+  "naziv": "Rešenje o  ustanovljenju regiona provenijencije hrasta kitnjaka  zapadna i jugozapadna Srbija",
+  "vrsta": "resenje",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-reproduktivnom-materijalu-sumskog-drveca",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "3. Seme i sadni materijal"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "91/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "91/2008",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c173886e-c7c7-40ed-a314-46a272a5de22",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c173886e-c7c7-40ed-a314-46a272a5de22?lawActId=229408",
+    "pis_guid": "c173886e-c7c7-40ed-a314-46a272a5de22",
+    "pis_id": 229408,
+    "verzija_guid": "5C468C20-ABEA-428E-8742-0B0E90EB0234",
+    "eli": "/eli/rep/sgrs/ministarstva/resenje/2008/91/3",
+    "glasnici_u_pis": [
+      "91/2008"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ec92c6026b80a33a1fa4d510cfae722f99477a16818632d98e2208fbd099aa3b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[91/2008].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 91/2008"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

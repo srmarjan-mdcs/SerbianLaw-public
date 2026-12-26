@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-izradu-nacrta-zakona-o-kontroli-drzavne-pomoci",
+  "naziv": "Odluka o obrazovanju Radne grupe za izradu Nacrta zakona o kontroli državne pomoći",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-02-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fd0ca50a-5e92-4efc-a30d-3ea4ca38e049",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fd0ca50a-5e92-4efc-a30d-3ea4ca38e049?lawActId=439743",
+    "pis_guid": "fd0ca50a-5e92-4efc-a30d-3ea4ca38e049",
+    "pis_id": 439743,
+    "verzija_guid": "7743c743-3805-4c21-81d1-3f531ea29fef",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/14/4",
+    "glasnici_u_pis": [
+      "14/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "291885fa58b82bd294d94823ae44ae5b3cedabebf76344b2db69d4fa2ccd6fc6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "pravilnik-o-radu-budzetske-komisije-visokog-saveta-sudstva",
+  "naziv": "Pravilnik o radu Budžetske komisije Visokog saveta sudstva",
+  "vrsta": "pravilnik",
+  "donosilac": "Visoki savet sudstva",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-visokom-savetu-sudstva",
+      "clanovi": [
+        "19"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "1. Sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "110/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-12-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "110/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6aead207-93ed-4596-9fff-8ae76466024c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6aead207-93ed-4596-9fff-8ae76466024c?lawActId=436573",
+    "pis_guid": "6aead207-93ed-4596-9fff-8ae76466024c",
+    "pis_id": 436573,
+    "verzija_guid": "80184EFD-41AC-4FF6-9ABC-4D9B7CF41127",
+    "eli": "/eli/rep/sgrs/pravosudje/pravilnik/2023/110/1",
+    "glasnici_u_pis": [
+      "110/2023"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d2dbfeac407b5754eb3d512a5e5731154111be18c29f8b69b809bf6b4ea4bfce",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "ponovljena_numeracija",
+      "opis": "isti broj više puta u tekstu (aneks, dodatak ili greška u aktu), 1 odredaba: 3"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-prodaji-u-2007-godini-prigodnog-kovanog-novca-povodom-200-godisnjice-dolaska-dosi",
+  "naziv": "Odluka o prodaji u 2007. godini prigodnog kovanog novca povodom 200 - godišnjice dolaska Dositeja Obradovića u Srbiju",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "21"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "6. Izdavanje, osnovna obeležja i puštanje u opticaj novčanica, kovanog novca i prigodnog kovanog novca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-07-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "72/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/57a0c762-3741-4ed3-a87f-2e77b24b0830",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/57a0c762-3741-4ed3-a87f-2e77b24b0830?lawActId=407978",
+    "pis_guid": "57a0c762-3741-4ed3-a87f-2e77b24b0830",
+    "pis_id": 407978,
+    "verzija_guid": "DFE65C46-3781-4B0E-B68B-E8E2FE6E434F",
+    "eli": null,
+    "glasnici_u_pis": [
+      "72/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "11d96511566d546b17c94dbac1ec5f2893503754724f8c124ec2ba4a80fdbe6a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

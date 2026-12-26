@@ -1,0 +1,91 @@
+{
+  "id": "odluka-o-uslovima-za-smanjenje-carinskih-dazbina-na-uvoz-odredjene-robe",
+  "naziv": "Odluka o uslovima za smanjenje carinskih dažbina na uvoz određene robe",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "carinski-zakon",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "71/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-08-25"
+    },
+    {
+      "broj": "112/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-12-15"
+    },
+    {
+      "broj": "104/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-12-25"
+    },
+    {
+      "broj": "118/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "118/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/55a99c84-c5bb-4d8e-8c71-ade1a1b1765d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/55a99c84-c5bb-4d8e-8c71-ade1a1b1765d?lawActId=439535",
+    "pis_guid": "55a99c84-c5bb-4d8e-8c71-ade1a1b1765d",
+    "pis_id": 439535,
+    "verzija_guid": "bbfa4054-9e06-45e4-b40f-28ebe085eb6e",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/71/4",
+    "glasnici_u_pis": [
+      "71/2023",
+      "112/2023",
+      "104/2024",
+      "118/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4778fe1ece24aa915130e7406618caa9d12a4d0d2e9fa8fd28f655747ff45b80",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

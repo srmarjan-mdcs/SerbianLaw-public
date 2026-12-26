@@ -1,0 +1,61 @@
+{
+  "id": "memorandum-o-razumevanju-izmedju-kabineta-ministra-zaduzenog-za-inovacije-i-tehnoloski-raz",
+  "naziv": "Memorandum o razumevanju između Kabineta ministra zaduženog za inovacije i tehnološki razvoj u Vladi Republike Srbije i Ministarstva industrije i trgovine Češke Republike o saradnji u oblasti inovacija, veštačke inteligencije i robotike",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VIII RAZVOJ I INFORMACIONE TEHNOLOGIJE",
+    "2. Informacione tehnologije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-11-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f09103c1-51b7-4317-b450-afb9778bc4a5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f09103c1-51b7-4317-b450-afb9778bc4a5?lawActId=429273",
+    "pis_guid": "f09103c1-51b7-4317-b450-afb9778bc4a5",
+    "pis_id": 429273,
+    "verzija_guid": "C4BA8CFD-ACB1-472E-BBCA-D3743BD5072F",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2019/12/4",
+    "glasnici_u_pis": [
+      "12/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bd1f264f9fc7413c059dcb006b6633a5828cb75ab65faca430b56b3375c6d4ee",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-emisiji-dugorocnih-drzavnih-hartija-od-vrednosti-na-medjunarodnom-finansijskom-tr-2019",
+  "naziv": "Odluka o emisiji dugoročnih državnih hartija od vrednosti na međunarodnom finansijskom tržištu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnom-dugu",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "5. Emisija državnih zapisa i hartija od vrednosti",
+    "Odluke o emisiji državnih zapisa i hartija od vrednosti objavljene u \"Službenom glasniku Republike Srbije\" u 2019. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "79/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-11-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "79/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/230a1ca4-42cf-46a7-873b-38a71df2464d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/230a1ca4-42cf-46a7-873b-38a71df2464d?lawActId=429283",
+    "pis_guid": "230a1ca4-42cf-46a7-873b-38a71df2464d",
+    "pis_id": 429283,
+    "verzija_guid": "5665F8DC-02A4-4007-B6AD-2DD97C69BB8F",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/79/1",
+    "glasnici_u_pis": [
+      "79/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1ddc11c5d931db8fb074ba0f9f67135ab6c7f0c1b289cb00e6bbd4df9395e4fe",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-opstim-uslovima-za-emisiju-i-prodaju-dugorocnih-drzavnih-hartija-od-vrednosti-na"
+    ]
+  }
+}

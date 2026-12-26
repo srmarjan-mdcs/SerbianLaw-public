@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-izradi-strateske-procene-uticaja-prostornog-plana-podrucja-posebne-namene-vodnog",
+  "naziv": "Odluka o izradi Strateške procene uticaja Prostornog plana područja posebne namene vodnog puta hidroenergetskog sistema kanala Dunav – Morava na životnu sredinu",
+  "vrsta": "odluka",
+  "donosilac": "Republička agencija za prostorno planiranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "45/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-05-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "45/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/802fe215-6147-47d2-aec3-d76b8062ccc2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/802fe215-6147-47d2-aec3-d76b8062ccc2?lawActId=417045",
+    "pis_guid": "802fe215-6147-47d2-aec3-d76b8062ccc2",
+    "pis_id": 417045,
+    "verzija_guid": "8B9A3738-6475-4AAF-BE40-65C372923817",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2013/45/1",
+    "glasnici_u_pis": [
+      "45/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "01fe625f419a27697cbdcf87dffb0ca724faa54d6cadb63892b7a12754fc1817",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

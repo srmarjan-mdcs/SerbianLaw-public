@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-izradi-strateske-procene-uticaja-prostornog-plana-podrucja-posebne-namene-tehnolo",
+  "naziv": "Odluka o izradi Strateške procene uticaja Prostornog plana područja posebne namene tehnološkog kompleksa za proizvodnju cementa i elemenata na bazi cementa Ratari-Jazovnik na životnu sredinu",
+  "vrsta": "odluka",
+  "donosilac": "Agencija za prostorno planiranje i urbanizam Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "23/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "23/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1fb00c14-681e-4b7e-8c6c-c20ff55547f5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1fb00c14-681e-4b7e-8c6c-c20ff55547f5?lawActId=438383",
+    "pis_guid": "1fb00c14-681e-4b7e-8c6c-c20ff55547f5",
+    "pis_id": 438383,
+    "verzija_guid": "246c8e17-19af-4eee-827c-89a0cd263e9e",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2025/23/2",
+    "glasnici_u_pis": [
+      "23/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0a3bb491b3bf479c1410ed4ae34c60e9767d454deb3710777dad48ddbebb7acd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

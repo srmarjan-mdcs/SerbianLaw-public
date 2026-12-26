@@ -1,0 +1,72 @@
+{
+  "id": "odluka-o-utvrdjivanju-crkve-svetog-arhangela-gavrila-u-cvetanovcu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju Crkve Svetog Arhangela Gavrila u Cvetanovcu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2022. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "59/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-05-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "59/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7d89f38d-3c1b-4957-a917-f39d55ea0a15",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7d89f38d-3c1b-4957-a917-f39d55ea0a15?lawActId=433994",
+    "pis_guid": "7d89f38d-3c1b-4957-a917-f39d55ea0a15",
+    "pis_id": 433994,
+    "verzija_guid": "BEC98D12-18E3-4736-B755-B10E9720E6AA",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/59/6",
+    "glasnici_u_pis": [
+      "59/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b3511f7ae07de13b5e592cfc8b67b6aa829a92718ae2479d171a77ea3be4ebac",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

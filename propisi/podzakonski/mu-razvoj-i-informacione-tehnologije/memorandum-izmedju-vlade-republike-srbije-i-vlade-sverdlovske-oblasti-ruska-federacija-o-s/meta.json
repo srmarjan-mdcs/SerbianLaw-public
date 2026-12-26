@@ -1,0 +1,65 @@
+{
+  "id": "memorandum-izmedju-vlade-republike-srbije-i-vlade-sverdlovske-oblasti-ruska-federacija-o-s",
+  "naziv": "Memorandum između Vlade Republike Srbije i Vlade Sverdlovske oblasti (Ruska Federacija) o saradnji u oblasti razvoja tehnologija i inovacija",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VIII RAZVOJ I INFORMACIONE TEHNOLOGIJE",
+    "2. Informacione tehnologije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-07-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/55746b38-ce66-4568-b3ff-4ba6ac618b10",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/55746b38-ce66-4568-b3ff-4ba6ac618b10?lawActId=432542",
+    "pis_guid": "55746b38-ce66-4568-b3ff-4ba6ac618b10",
+    "pis_id": 432542,
+    "verzija_guid": "CC788EDF-D1EA-4F84-A7A2-0BBE0A20C773",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2021/14/1",
+    "glasnici_u_pis": [
+      "14/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f8738e3c900978be6b7c1ae2b71b3c26659624f3674da62c74b6207d34796762",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

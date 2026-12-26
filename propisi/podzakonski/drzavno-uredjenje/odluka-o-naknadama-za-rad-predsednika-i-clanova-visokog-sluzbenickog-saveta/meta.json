@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-naknadama-za-rad-predsednika-i-clanova-visokog-sluzbenickog-saveta",
+  "naziv": "Odluka o naknadama za rad predsednika i članova Visokog službeničkog saveta",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnim-sluzbenicima",
+      "clanovi": [
+        "167"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-07-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7e9cd257-2ca0-40c7-a443-6a82a4f3118d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7e9cd257-2ca0-40c7-a443-6a82a4f3118d?lawActId=424131",
+    "pis_guid": "7e9cd257-2ca0-40c7-a443-6a82a4f3118d",
+    "pis_id": 424131,
+    "verzija_guid": "6AB44CE2-EAF0-43C6-B032-020A024C9182",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2006/65/1",
+    "glasnici_u_pis": [
+      "65/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "54f1173ea08cb213d81cc69b8abd7620e4bb6264587be58f29d83f865c4bff83",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 990 znakova"
+    }
+  ]
+}

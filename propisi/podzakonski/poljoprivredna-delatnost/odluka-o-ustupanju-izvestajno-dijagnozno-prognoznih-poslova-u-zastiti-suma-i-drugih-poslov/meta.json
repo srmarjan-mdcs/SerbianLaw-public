@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-ustupanju-izvestajno-dijagnozno-prognoznih-poslova-u-zastiti-suma-i-drugih-poslov",
+  "naziv": "Odluka o ustupanju izveštajno-dijagnozno prognoznih poslova u zaštiti šuma i drugih poslova od javnog interesa u oblasti zdravlja šumskog bilja",
+  "vrsta": "odluka",
+  "donosilac": "Državni sekretar Željko Radošević, po Rešenju o ovlašćenju ministra poljoprivrede, šumarstva i vodoprivrede broj 119-01-5/19/2017-09 od 25. jula 2017. godine",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-sumama",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zdravlju-bilja",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-02-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a0090038-b10e-4e1a-bf1b-7c7b667921d2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a0090038-b10e-4e1a-bf1b-7c7b667921d2?lawActId=429907",
+    "pis_guid": "a0090038-b10e-4e1a-bf1b-7c7b667921d2",
+    "pis_id": 429907,
+    "verzija_guid": "A2814563-3627-4627-B7A7-BDE9CA9B6E6D",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2020/13/1",
+    "glasnici_u_pis": [
+      "13/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "764eca42f61d8cf23976326bd6bed87ce3d704456fc61deebce7a0727662a953",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

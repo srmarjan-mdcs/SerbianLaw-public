@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-ulasku-bez-viza-u-republiku-srbiju-nosioca-stranih-putnih-isprava-koji-poseduju-v",
+  "naziv": "Odluka o ulasku bez viza u Republiku Srbiju nosioca stranih putnih isprava, koji poseduju važeću Šengen vizu, vizu Velike Britanije i ostalih država članica Evropske unije ili vizu Sjedinjenih Američkih Država i nosioca stranih putnih isprava koji imaju regulisan boravak u državama Šengen zone, državama članicama Evropske unije ili Sjedinjenim Američkim Državama",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strancima",
+      "clanovi": [
+        "12"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "9. Boravak stranaca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "119/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-10-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "119/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9b69a777-8caa-4032-b9e1-aaecb2c2e4ea",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9b69a777-8caa-4032-b9e1-aaecb2c2e4ea?lawActId=416572",
+    "pis_guid": "9b69a777-8caa-4032-b9e1-aaecb2c2e4ea",
+    "pis_id": 416572,
+    "verzija_guid": "D3CD93A7-239E-4595-9B52-07DB1C4BEE46",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2014/119/1",
+    "glasnici_u_pis": [
+      "119/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9d1d5cdc26267539c3dcbd73e158ac0109e3ae36cddfe64085e947df826103d5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "deklaracija-narodne-skupstine-republike-srbije-o-neophodnosti-okoncanja-sankcija-i-izolaci",
+  "naziv": "Deklaracija Narodne skupštine Republike Srbije o neophodnosti okončanja sankcija i izolacije Republike Kube",
+  "vrsta": "deklaracija",
+  "donosilac": "Narodna skupština Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "99"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "6. Narodna skupština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "100/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-11-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "100/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a39bab81-4e65-46b9-a699-8878896ce4c5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a39bab81-4e65-46b9-a699-8878896ce4c5?lawActId=422137",
+    "pis_guid": "a39bab81-4e65-46b9-a699-8878896ce4c5",
+    "pis_id": 422137,
+    "verzija_guid": "0C88092C-4A02-40FD-862A-1167C35CBC0F",
+    "eli": "/eli/rep/sgrs/skupstina/deklaracija/2007/100/1",
+    "glasnici_u_pis": [
+      "100/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "598e949c849922d39ba37d28fb6c9f859cc5e213157bc4b81a1f3d1add73ade2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

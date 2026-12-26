@@ -1,0 +1,59 @@
+{
+  "id": "tarifa-naknada-koje-naplacuje-sokoj-po-osnovu-emitovanja-muzickih-dela-na-radijskim-i-tele-2015",
+  "naziv": "Tarifa naknada koje naplaćuje Sokoj po osnovu emitovanja muzičkih dela na radijskim i televizijskim programima RTS-a",
+  "vrsta": "tarifa",
+  "donosilac": "Sokoj",
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "6. Autorsko i srodna prava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "23/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-03-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "23/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a08ff251-48af-429a-bdca-3218aa203356",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a08ff251-48af-429a-bdca-3218aa203356?lawActId=420509",
+    "pis_guid": "a08ff251-48af-429a-bdca-3218aa203356",
+    "pis_id": 420509,
+    "verzija_guid": "340EB53C-2078-4110-AEC1-691DBCDD5EA7",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/tarifa/2015/23/1",
+    "glasnici_u_pis": [
+      "23/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c294cbaa8d79e7b3d6e5b17dbbd5753bd583659c852d3cca6a2844a7380df802",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

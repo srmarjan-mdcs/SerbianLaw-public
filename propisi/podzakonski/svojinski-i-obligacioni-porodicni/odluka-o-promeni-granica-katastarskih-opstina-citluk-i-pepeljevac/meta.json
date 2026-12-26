@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-promeni-granica-katastarskih-opstina-citluk-i-pepeljevac",
+  "naziv": "Odluka o promeni granica katastarskih opština Čitluk i Pepeljevac",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-01-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/07196e3c-7a45-46cd-ab59-4fb223ec7cff",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/07196e3c-7a45-46cd-ab59-4fb223ec7cff?lawActId=416925",
+    "pis_guid": "07196e3c-7a45-46cd-ab59-4fb223ec7cff",
+    "pis_id": 416925,
+    "verzija_guid": "B648FF8F-5998-4A96-A36E-3D03E30ABD2C",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2003/5/2",
+    "glasnici_u_pis": [
+      "5/2003"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a59e36c6b07b6d941179b2b1e3dcbab504dcbbb313d5b9c10b2b8bcd69ff7768",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

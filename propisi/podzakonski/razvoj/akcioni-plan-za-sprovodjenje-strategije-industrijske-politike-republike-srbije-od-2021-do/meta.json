@@ -1,0 +1,70 @@
+{
+  "id": "akcioni-plan-za-sprovodjenje-strategije-industrijske-politike-republike-srbije-od-2021-do",
+  "naziv": "Akcioni plan za sprovođenje Strategije industrijske politike Republike Srbije od 2021. do 2030. godine, za period od 2026. do 2027. godine",
+  "vrsta": "akcioni",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "55/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f1f99da7-539b-4c44-9aae-bbd7082e7efe",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f1f99da7-539b-4c44-9aae-bbd7082e7efe?lawActId=440253",
+    "pis_guid": "f1f99da7-539b-4c44-9aae-bbd7082e7efe",
+    "pis_id": 440253,
+    "verzija_guid": "bc05ba55-03f2-48b5-81fd-b6f3c192f24a",
+    "eli": "/eli/rep/sgrs/vlada/drugiakt/2026/55/1",
+    "glasnici_u_pis": [
+      "55/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2a52b8df051de12d21253eed93eda66aeff998813285a18800445fc135e3d88e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva tačaka: 5"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "odluka-direktora-direktorata-civilnog-vazduhoplovstva-broj-5-1-01-0008-2023-0001",
+  "naziv": "Odluka direktora Direktorata civilnog vazduhoplovstva (broj 5/1-01-0008/2023-0001)",
+  "vrsta": "odluka",
+  "donosilac": "Direktor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "pravilnik-o-pruzanju-usluga-zemaljskog-opsluzivanja-na-aerodromima",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "239"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "56/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-07-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "56/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/54221d91-e285-4252-b66b-618e4d2a365e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/54221d91-e285-4252-b66b-618e4d2a365e?lawActId=435728",
+    "pis_guid": "54221d91-e285-4252-b66b-618e4d2a365e",
+    "pis_id": 435728,
+    "verzija_guid": "16424898-686B-46E7-A482-85D31C7C6F0A",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2023/56/1",
+    "glasnici_u_pis": [
+      "56/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8d81c167cd63886b7ee7390b58a0e00ea2924e2b616e9447bf7815402e33795a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

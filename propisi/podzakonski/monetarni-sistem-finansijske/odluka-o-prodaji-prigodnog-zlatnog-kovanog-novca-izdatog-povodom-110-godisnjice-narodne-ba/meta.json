@@ -1,0 +1,81 @@
+{
+  "id": "odluka-o-prodaji-prigodnog-zlatnog-kovanog-novca-izdatog-povodom-110-godisnjice-narodne-ba",
+  "naziv": "Odluka o prodaji prigodnog zlatnog kovanog novca izdatog povodom 110-godišnjice Narodne banke Jugoslavije",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 8. stav 4. Zakona o prigodnom kovanom novcu (“Službeni list SFRJ”, br. 35/80 i 4/85)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "6. Izdavanje, osnovna obeležja i puštanje u opticaj novčanica, kovanog novca i prigodnog kovanog novca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "54/1994",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1994-07-08"
+    },
+    {
+      "broj": "61/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-08-05"
+    },
+    {
+      "broj": "19/1996",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1996-05-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/1996",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b3898764-251e-48e8-b7b9-63073da77873",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b3898764-251e-48e8-b7b9-63073da77873?lawActId=407994",
+    "pis_guid": "b3898764-251e-48e8-b7b9-63073da77873",
+    "pis_id": 407994,
+    "verzija_guid": "115C92D3-EB51-4B1E-8582-8E8E36BBDACD",
+    "eli": null,
+    "glasnici_u_pis": [
+      "54/1994",
+      "61/1994",
+      "19/1996"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7d4a0ee259d4485cafe94ea19f01fc28473d7dca7f9f28a9f831b05f474362b4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

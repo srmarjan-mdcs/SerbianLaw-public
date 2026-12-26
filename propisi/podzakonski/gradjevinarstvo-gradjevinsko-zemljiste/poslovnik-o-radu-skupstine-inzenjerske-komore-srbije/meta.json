@@ -1,0 +1,65 @@
+{
+  "id": "poslovnik-o-radu-skupstine-inzenjerske-komore-srbije",
+  "naziv": "Poslovnik o radu Skupštine Inženjerske komore Srbije",
+  "vrsta": "poslovnik",
+  "donosilac": "Skupština Inženjerske komore Srbije Petog saziva",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Statut Inženjerske komore Srbije",
+      "pis_id": 428452,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "1. Planiranje i izgradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "90/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-12-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "90/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dfbfee57-dca3-4765-9384-6cebb08c1892",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dfbfee57-dca3-4765-9384-6cebb08c1892?lawActId=429518",
+    "pis_guid": "dfbfee57-dca3-4765-9384-6cebb08c1892",
+    "pis_id": 429518,
+    "verzija_guid": "A594177B-27A3-470B-80A7-2BDBDF3C944A",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/poslovnik/2019/90/1",
+    "glasnici_u_pis": [
+      "90/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "505f1c02605ba88d392c61851868bbea495f39015a9c49d76918c23458529653",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

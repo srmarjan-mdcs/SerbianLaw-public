@@ -1,0 +1,100 @@
+{
+  "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje",
+  "naziv": "Odluka o sistemu upravljanja u društvu za osiguranje/reosiguranje",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osiguranju",
+      "clanovi": [
+        "147",
+        "150",
+        "151"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-06-12"
+    },
+    {
+      "broj": "29/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-04-13"
+    },
+    {
+      "broj": "84/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-06-12"
+    },
+    {
+      "broj": "94/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-08-05"
+    },
+    {
+      "broj": "82/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-10-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "82/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/064e7115-a147-4530-b746-45ec775e6c52",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/064e7115-a147-4530-b746-45ec775e6c52?lawActId=437674",
+    "pis_guid": "064e7115-a147-4530-b746-45ec775e6c52",
+    "pis_id": 437674,
+    "verzija_guid": "c6ef3a6f-54d2-4667-af52-a1235ef473da",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2015/51/10",
+    "glasnici_u_pis": [
+      "51/2015",
+      "29/2018",
+      "84/2020",
+      "94/2022",
+      "82/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4f8cae387a1914ff9c825eeb9b96388f7d0ee9c09b61da3a03475d69f6d9c130",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

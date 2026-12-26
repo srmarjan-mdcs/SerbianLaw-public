@@ -1,0 +1,62 @@
+{
+  "id": "odluka-broj-1-2022-zajednickog-komiteta-eu-i-zemalja-zajednickog-tranzita-osnovanog-konven",
+  "naziv": "Odluka broj 1/2022 Zajedničkog komiteta EU i zemalja zajedničkog tranzita osnovanog Konvencijom o pojednostavljenju formalnosti u trgovini robom od 20. maja 1987. godine od 25. avgusta 2022. u vezi sa pozivom upućenim Ukrajini da pristupi toj konvenciji",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina",
+    "1.1 Akti objavljeni u periodu od 2005."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-08-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9abf326d-3d08-429e-9153-074c113b9ca6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9abf326d-3d08-429e-9153-074c113b9ca6?lawActId=435855",
+    "pis_guid": "9abf326d-3d08-429e-9153-074c113b9ca6",
+    "pis_id": 435855,
+    "verzija_guid": "577B0BF5-3BA4-4F29-AF37-6DAAA6C7F0AD",
+    "eli": "/eli/rep/mu/ministarstva/odluka/2023/4/2",
+    "glasnici_u_pis": [
+      "4/2023"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ac31bd62b037b0db7bcb00e381a028b04851ddcdd05d4076fea1166fd722ec0f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

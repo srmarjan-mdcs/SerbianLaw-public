@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-utvrdjivanju-provijant-magacina-u-pancevu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju Provijant magacina u Pančevu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 1997. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "70/2001",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "70/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b3a481cb-e392-42a0-af42-754d42de16d8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b3a481cb-e392-42a0-af42-754d42de16d8?lawActId=421113",
+    "pis_guid": "b3a481cb-e392-42a0-af42-754d42de16d8",
+    "pis_id": 421113,
+    "verzija_guid": "C7F9306F-21DC-41FF-B629-8665A0D7D6AC",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1997/37/17",
+    "glasnici_u_pis": [
+      "37/1997",
+      "70/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "23a8ab72af4b9721f0e544b4948c6902d1e9705e37f8f2dc3e550828d2242dbd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[37/1997].datum_objave",
+      "sluzbeni_glasnik[70/2001].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

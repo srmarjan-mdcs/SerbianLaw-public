@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-izradi-strateske-procene-uticaja-prostornog-plana-podrucja-posebne-namene-drzavno-2018",
+  "naziv": "Odluka o izradi Strateške procene uticaja Prostornog plana područja posebne namene državnog puta IB reda, deonica Borča–Zrenjanin sa elementima detaljne regulacije na životnu sredinu",
+  "vrsta": "odluka",
+  "donosilac": "Ministarstvo građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-01-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2b98b0a7-dfe8-4ceb-baba-6471bf568306",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2b98b0a7-dfe8-4ceb-baba-6471bf568306?lawActId=424769",
+    "pis_guid": "2b98b0a7-dfe8-4ceb-baba-6471bf568306",
+    "pis_id": 424769,
+    "verzija_guid": "52CA0FB7-ED25-4BF8-81EE-C72345DABE56",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2018/7/1",
+    "glasnici_u_pis": [
+      "7/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fccdfe83d3e2df11d152f4e22eb4557d9b929b1d26ff96bc9f215e18b6ae6de5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

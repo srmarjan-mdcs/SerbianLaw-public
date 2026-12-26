@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-izmeni-osnivackog-akta-javnog-preduzeca-aerodrom-rosulje-sa-po-krusevac",
+  "naziv": "Odluka o izmeni osnivačkog akta Javnog preduzeća „Aerodrom Rosulje” sa po Kruševac",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-preduzecima",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-03-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fa1a7674-f56b-47d3-8409-4709a2f66861",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fa1a7674-f56b-47d3-8409-4709a2f66861?lawActId=430112",
+    "pis_guid": "fa1a7674-f56b-47d3-8409-4709a2f66861",
+    "pis_id": 430112,
+    "verzija_guid": "ECE71F18-186B-4D34-9000-E95D98A7AAFB",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2020/27/5",
+    "glasnici_u_pis": [
+      "27/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c7c40cae4abe389f3773e980dae50cf0a315b4e4900e7cbaafb9a0e46bcb146a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "odluka-br-1-2018-esaa-zajednickog-komiteta-od-3-maja-2018-godine",
+  "naziv": "Odluka br. 1/2018 ESAA Zajedničkog komiteta od 3. maja 2018. godine",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-09-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0113c6b6-10a5-47af-9923-c56108ec9f32",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0113c6b6-10a5-47af-9923-c56108ec9f32?lawActId=430931",
+    "pis_guid": "0113c6b6-10a5-47af-9923-c56108ec9f32",
+    "pis_id": 430931,
+    "verzija_guid": "8EC170E3-1FE2-4D60-ABCE-0F75E59739D3",
+    "eli": "/eli/rep/mu/ministarstva/odluka/2020/5/1",
+    "glasnici_u_pis": [
+      "5/2020"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "32778ea3a6336a86399ef3adafc6bf0fc89a26ee2f4684953bc8bc323248bbe8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

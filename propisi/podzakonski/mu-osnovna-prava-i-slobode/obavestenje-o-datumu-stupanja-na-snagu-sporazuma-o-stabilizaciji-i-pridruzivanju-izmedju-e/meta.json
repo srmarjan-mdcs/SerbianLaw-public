@@ -1,0 +1,71 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sporazuma-o-stabilizaciji-i-pridruzivanju-izmedju-e",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sporazuma o stabilizaciji i pridruživanju između Evropskih zajednica i njihovih država članica i Republike Srbije",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "2. Spoljna politika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-09-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/13af8bc2-9aac-4f24-a72c-78fbc03ebfba",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/13af8bc2-9aac-4f24-a72c-78fbc03ebfba?lawActId=408494",
+    "pis_guid": "13af8bc2-9aac-4f24-a72c-78fbc03ebfba",
+    "pis_id": 408494,
+    "verzija_guid": "F25D969F-555B-4A04-9267-F6AF8C1BAD05",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2013/11/5",
+    "glasnici_u_pis": [
+      "11/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "89a59bcc3c8a891b373cd4c8ed3a95c8890f2a9a082b8414cda771479b69dc4a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 665 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

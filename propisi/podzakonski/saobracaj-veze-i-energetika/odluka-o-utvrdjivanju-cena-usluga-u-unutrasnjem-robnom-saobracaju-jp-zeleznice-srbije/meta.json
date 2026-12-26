@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-utvrdjivanju-cena-usluga-u-unutrasnjem-robnom-saobracaju-jp-zeleznice-srbije",
+  "naziv": "Odluka o utvrđivanju cena usluga u unutrašnjem robnom saobraćaju JP „Železnice Srbije“",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor Javnog preduzeća „Železnice Srbije”",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-preduzecima",
+      "clanovi": [
+        "20"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2008-01-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2008",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0e73ecc9-4374-4a76-af5c-f56f8b1b4297",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0e73ecc9-4374-4a76-af5c-f56f8b1b4297?lawActId=422550",
+    "pis_guid": "0e73ecc9-4374-4a76-af5c-f56f8b1b4297",
+    "pis_id": 422550,
+    "verzija_guid": "F4E6C6E4-17F5-49DF-87EE-D5BFF90B1840",
+    "eli": null,
+    "glasnici_u_pis": [
+      "9/2008"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "29cf59e29fc884a86ce55f5923e74d28254973a550e3898b303addecb520f4e3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

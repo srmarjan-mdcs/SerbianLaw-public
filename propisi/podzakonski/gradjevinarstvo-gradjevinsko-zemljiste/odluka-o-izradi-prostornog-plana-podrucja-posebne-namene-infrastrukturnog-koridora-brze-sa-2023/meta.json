@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-infrastrukturnog-koridora-brze-sa-2023",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene infrastrukturnog koridora brze saobraćajnice IB reda Kraljevo – Raška – Novi Pazar",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "45/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-06-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "45/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/560e0f37-fda3-4fda-abfd-d6817cdd18fd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/560e0f37-fda3-4fda-abfd-d6817cdd18fd?lawActId=435586",
+    "pis_guid": "560e0f37-fda3-4fda-abfd-d6817cdd18fd",
+    "pis_id": 435586,
+    "verzija_guid": "872E1B04-7F9B-4CD6-A617-8478FDB05417",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/45/2",
+    "glasnici_u_pis": [
+      "45/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "32879fe443f715ed33415d81edb2f0cdcaf8752b4ab708c6edd4ef25347c8742",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

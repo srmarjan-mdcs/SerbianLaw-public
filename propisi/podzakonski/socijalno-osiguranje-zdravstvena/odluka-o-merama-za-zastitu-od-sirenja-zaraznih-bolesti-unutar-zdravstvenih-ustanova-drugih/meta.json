@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-merama-za-zastitu-od-sirenja-zaraznih-bolesti-unutar-zdravstvenih-ustanova-drugih",
+  "naziv": "Odluka o merama za zaštitu od širenja zaraznih bolesti unutar zdravstvenih ustanova, drugih pravnih lica i preduzetnika koji vrše zdravstvenu delatnost",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti",
+      "clanovi": [
+        "99"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "2. Zdravstvena zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1997-06-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bbfc9824-76a1-4a5d-a982-3b925dc94bb8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bbfc9824-76a1-4a5d-a982-3b925dc94bb8?lawActId=418405",
+    "pis_guid": "bbfc9824-76a1-4a5d-a982-3b925dc94bb8",
+    "pis_id": 418405,
+    "verzija_guid": "D8FB9C0C-9A96-4F35-AB59-378DD7F99C9B",
+    "eli": "/eli/rep/slsrj/vlada/odluka/1997/27/4",
+    "glasnici_u_pis": [
+      "27/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "19e2bda78f101ee5049eac89ade649e97274f5ac7ad2dd13fd764198f5624778",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

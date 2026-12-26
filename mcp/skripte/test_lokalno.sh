@@ -34,6 +34,10 @@ DEV=$!
 trap 'kill $DEV 2>/dev/null || true; pkill -f "workerd serve" 2>/dev/null || true' EXIT
 for _ in $(seq 60); do curl -sf "http://localhost:$PORT/" > /dev/null && break; sleep 1; done
 
+# Testovi proveravaju tačnost, ne brzinu diska: baza (4,7 GB) se prvo pročita u keš, jer prvi upiti sa hladnog
+# diska na CI mašini prelaze vremensko ograničenje od 5 s.
+find .wrangler/state -name '*.sqlite' -exec cat {} + > /dev/null
+
 SERBIANLAW_URL="http://localhost:$PORT" npx vitest run
 
 # Kvota ključa ne sme da troši globalni plafon: test-mali je poslao 4 zahteva

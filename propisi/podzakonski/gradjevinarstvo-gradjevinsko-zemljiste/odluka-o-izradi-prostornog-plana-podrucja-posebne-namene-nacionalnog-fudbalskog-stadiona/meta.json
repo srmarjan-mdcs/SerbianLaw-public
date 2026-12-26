@@ -1,0 +1,77 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-nacionalnog-fudbalskog-stadiona",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene Nacionalnog fudbalskog stadiona",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "86/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-11-09"
+    },
+    {
+      "broj": "18/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-02-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b693af66-6f57-4dd1-b783-37438c03e8e1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b693af66-6f57-4dd1-b783-37438c03e8e1?lawActId=433576",
+    "pis_guid": "b693af66-6f57-4dd1-b783-37438c03e8e1",
+    "pis_id": 433576,
+    "verzija_guid": "2FAFE516-320A-4AE4-9BC7-4AB2E7556A2B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2018/86/1",
+    "glasnici_u_pis": [
+      "86/2018",
+      "18/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ab8347a8e661fb2431e2d5437a095c9f0df5df414b43397c8b521505a9f4fa63",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

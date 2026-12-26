@@ -1,0 +1,61 @@
+{
+  "id": "sporazum-o-saradnji-u-oblasti-poljoprivrede-izmedju-ministarstva-poljoprivrede-sumarstva-i",
+  "naziv": "Sporazum o saradnji u oblasti poljoprivrede između Ministarstva poljoprivrede, šumarstva i vodoprivrede Republike Srbije i Ministarstva poljoprivrede i prehrambene sigurnosti Kraljevine Lesoto",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIII POLjOPRIVREDA I RURALNI RAZVOJ",
+    "3. Poljoprivredna služba i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-01-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7929f4cf-d98c-4641-90f5-cd0fafe50c3f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7929f4cf-d98c-4641-90f5-cd0fafe50c3f?lawActId=427606",
+    "pis_guid": "7929f4cf-d98c-4641-90f5-cd0fafe50c3f",
+    "pis_id": 427606,
+    "verzija_guid": "03EE488E-7C47-47B0-BC4D-629CF669D703",
+    "eli": "/eli/rep/mu/ministarstva/sporazum/2019/1/1",
+    "glasnici_u_pis": [
+      "1/2019"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fd19e5321bd678cffc56d75c41158a49090fa7fcffff909aee8d7160c629e6fe",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

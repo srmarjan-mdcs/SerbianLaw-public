@@ -1,0 +1,82 @@
+{
+  "id": "resenje-o-davanju-saglasnosti-za-prosirenje-podrucja-slobodne-zone-subotica-u-subotici",
+  "naziv": "Rešenje o davanju saglasnosti za proširenje područja Slobodne zone „Subotica” u Subotici",
+  "vrsta": "resenje",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-slobodnim-zonama",
+      "clanovi": [
+        "8",
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "6. Slobodne zone"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "79/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-08-25"
+    },
+    {
+      "broj": "90/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-10-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "90/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c7829a74-3e75-425d-939a-ca15a41e2bfb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c7829a74-3e75-425d-939a-ca15a41e2bfb?lawActId=424019",
+    "pis_guid": "c7829a74-3e75-425d-939a-ca15a41e2bfb",
+    "pis_id": 424019,
+    "verzija_guid": "4EF6F2FA-D1AA-4965-B63D-0211CD91CB23",
+    "eli": "/eli/rep/sgrs/vlada/resenje/2017/79/18",
+    "glasnici_u_pis": [
+      "79/2017",
+      "90/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "784f1d0ddcc19257f5d71b48b8274ddb58aa7bbaf4d21b7c77d60aa15b403368",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

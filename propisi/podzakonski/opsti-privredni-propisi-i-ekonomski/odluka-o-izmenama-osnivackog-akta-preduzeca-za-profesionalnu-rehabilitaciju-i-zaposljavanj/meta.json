@@ -1,0 +1,75 @@
+{
+  "id": "odluka-o-izmenama-osnivackog-akta-preduzeca-za-profesionalnu-rehabilitaciju-i-zaposljavanj",
+  "naziv": "Odluka o izmenama osnivačkog akta Preduzeća za profesionalnu rehabilitaciju i zapošljavanje osoba sa invaliditetom „Šumadija” d.o.o. Kragujevac – u restrukturiranju",
+  "vrsta": "odluka",
+  "donosilac": "Skupština Preduzeća",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "11",
+        "591"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-profesionalnoj-rehabilitaciji-i-zaposljavanju-osoba-sa-invaliditetom",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "42/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-04-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "42/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c551a69c-6335-44d1-9f0b-95b39b0a5dc0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c551a69c-6335-44d1-9f0b-95b39b0a5dc0?lawActId=417977",
+    "pis_guid": "c551a69c-6335-44d1-9f0b-95b39b0a5dc0",
+    "pis_id": 417977,
+    "verzija_guid": "023020B0-177A-4C01-B8A5-C27337DD688F",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2014/42/1",
+    "glasnici_u_pis": [
+      "42/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7f4b97e5dd6fc91a4fe4d0ebf5aaab32f0da84b38197aeae5e353e44dab60d62",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

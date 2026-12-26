@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-visini-mesecne-zakupnine-za-stanove-i-garaze-koji-se-koriste-za-potrebe-ministars",
+  "naziv": "Odluka o visini mesečne zakupnine za stanove i garaže koji se koriste za potrebe ministarstva nadležnog za poslove odbrane i Vojske Srbije, kao i objekata za privremeni smeštaj profesionalnih pripadnika Vojske Srbije i zaposlenih u ministarstvu nadležnom za poslove odbrane",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnoj-svojini",
+      "clanovi": [
+        "54"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "1. Oblici svojine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "40/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-06-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "40/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ad6bbdb7-cc9a-488c-a3a1-fedbc2c663f5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ad6bbdb7-cc9a-488c-a3a1-fedbc2c663f5?lawActId=428533",
+    "pis_guid": "ad6bbdb7-cc9a-488c-a3a1-fedbc2c663f5",
+    "pis_id": 428533,
+    "verzija_guid": "89BF473A-38FB-478E-BE6C-C5A0811231B7",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/40/3",
+    "glasnici_u_pis": [
+      "40/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "15bf918ab36659b3c39de39b033fa5f17c13d036355e4a5ed89cc26465aa30c5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

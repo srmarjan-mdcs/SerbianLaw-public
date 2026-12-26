@@ -1,0 +1,65 @@
+{
+  "id": "memorandum-o-razumevanju-izmedju-ministarstva-poljoprivrede-sumarstva-i-vodoprivrede-repub-3-2026",
+  "naziv": "Memorandum o razumevanju između Ministarstva poljoprivrede, šumarstva i vodoprivrede Republike Srbije i Ministarstva poljoprivrede Republike Kazahstan o saradnji u oblasti veterine",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIII POLjOPRIVREDA I RURALNI RAZVOJ",
+    "1. Veterinarstvo i zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/49288837-eb28-43d0-809e-f36d40678041",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/49288837-eb28-43d0-809e-f36d40678041?lawActId=440038",
+    "pis_guid": "49288837-eb28-43d0-809e-f36d40678041",
+    "pis_id": 440038,
+    "verzija_guid": "8c8807c3-d55d-4071-921f-759648e790e4",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2026/3/2",
+    "glasnici_u_pis": [
+      "3/2026"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7d5f512457b0a6479a98a122315f4dc4bf230f748a6cbb7f80ef94a233bae4e5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

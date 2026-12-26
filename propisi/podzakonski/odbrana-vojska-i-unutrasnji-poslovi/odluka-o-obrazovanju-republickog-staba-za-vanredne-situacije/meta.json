@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-obrazovanju-republickog-staba-za-vanredne-situacije",
+  "naziv": "Odluka o obrazovanju Republičkog štaba za vanredne situacije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-smanjenju-rizika-od-katastrofa-i-upravljanju-vanrednim-situacijama",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "12. Vanredne situacije (civilna zaštita, elementarne i druge nepogode)"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "42/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-05-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "42/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/45d9b25e-8fd2-4129-8da5-ad018c3a033b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/45d9b25e-8fd2-4129-8da5-ad018c3a033b?lawActId=440075",
+    "pis_guid": "45d9b25e-8fd2-4129-8da5-ad018c3a033b",
+    "pis_id": 440075,
+    "verzija_guid": "55dc3507-9a97-4807-bf1c-88ccab5e8080",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/42/1",
+    "glasnici_u_pis": [
+      "42/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b64b71061788f134c86138627bd15401f4f51d3e5d2c69f0a3f97e038d575c3d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-sastavu-nacinu-i-organizaciji-rada-stabova-za-vanredne-situacije"
+    ]
+  }
+}

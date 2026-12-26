@@ -1,0 +1,65 @@
+{
+  "id": "resenje-o-prethodnoj-zastiti-prirodnog-dobra-jezero-rusanda",
+  "naziv": "Rešenje o prethodnoj zaštiti prirodnog dobra „Jezero Rusanda”",
+  "vrsta": "resenje",
+  "donosilac": "Zavod za zaštitu prirode Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-zivotne-sredine",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2000",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2000-04-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2000",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ad9a665f-fd82-4b75-aa58-8ecbc67d7fc9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ad9a665f-fd82-4b75-aa58-8ecbc67d7fc9?lawActId=425229",
+    "pis_guid": "ad9a665f-fd82-4b75-aa58-8ecbc67d7fc9",
+    "pis_id": 425229,
+    "verzija_guid": "70060201-9E46-4FFB-AEC3-5EFEF759CF31",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/resenje/2000/13/1",
+    "glasnici_u_pis": [
+      "13/2000"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4397613006322ee6fb2292bfbfb18ff3d7e538f72402ae3d8b05b0c5644bc821",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

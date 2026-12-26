@@ -1,0 +1,72 @@
+{
+  "id": "odluka-o-obrazovanju-koordinacionog-tela-za-pripremu-i-pracenje-realizacije-akcionog-plana",
+  "naziv": "Odluka o obrazovanju Koordinacionog tela za pripremu i praćenje realizacije Akcionog plana za sprovođenje Programa Vlade",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [
+        "62"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-09-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "88/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cc55ee9b-5a35-439e-8479-5ec11407d32a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cc55ee9b-5a35-439e-8479-5ec11407d32a?lawActId=423959",
+    "pis_guid": "cc55ee9b-5a35-439e-8479-5ec11407d32a",
+    "pis_id": 423959,
+    "verzija_guid": "8FC43990-E33A-4991-88D4-A30E916A89A1",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2017/88/4",
+    "glasnici_u_pis": [
+      "88/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6ec81148f0db76514d214ad67c0c1f9c470d2f038e43a4c1e53bb8cb0e785383",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-nacelima-za-unutrasnje-uredjenje-i-sistematizaciju-radnih-mesta-u-ministarstvima"
+    ]
+  }
+}

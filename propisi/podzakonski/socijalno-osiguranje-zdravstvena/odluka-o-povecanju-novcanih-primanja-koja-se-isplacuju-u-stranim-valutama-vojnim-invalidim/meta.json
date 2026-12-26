@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-povecanju-novcanih-primanja-koja-se-isplacuju-u-stranim-valutama-vojnim-invalidim",
+  "naziv": "Odluka o povećanju novčanih primanja koja se isplaćuju u stranim valutama vojnim invalidima i korisnicima porodične invalidnine sa prebivalištem u inostranstvu",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 50. stav 2. Zakona o osnovnim pravima vojnih invalida i porodica palih boraca („Službeni list SFRJ“, br. 68/81, 41/83, 75/85 i 44/89), Savezno izvršno veće donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "11. Boračka zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/1990",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1990-02-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/1990",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6bbdac45-ef93-4312-9bbb-e072cc97d281",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6bbdac45-ef93-4312-9bbb-e072cc97d281?lawActId=423545",
+    "pis_guid": "6bbdac45-ef93-4312-9bbb-e072cc97d281",
+    "pis_id": 423545,
+    "verzija_guid": "61BDDD3A-19D2-4BA3-98D8-70865161FFF4",
+    "eli": "/eli/rep/slsfrj/vlada/odluka/1990/10/3",
+    "glasnici_u_pis": [
+      "10/1990"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "826acc277b20ba82121234ec47ed68c974b71135e1998ea9a4ac51570216e6ac",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

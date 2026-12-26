@@ -1,0 +1,80 @@
+{
+  "id": "odluka-o-visini-minimalne-cene-rada",
+  "naziv": "Odluka o visini minimalne cene rada",
+  "vrsta": "odluka",
+  "donosilac": "Socijalno-ekonomski savet Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-socijalno-ekonomskom-savetu",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-radu",
+      "clanovi": [
+        "112"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "67/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-07-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "67/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/56cb6fba-8596-46b5-9702-572b1820df4f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/56cb6fba-8596-46b5-9702-572b1820df4f?lawActId=438892",
+    "pis_guid": "56cb6fba-8596-46b5-9702-572b1820df4f",
+    "pis_id": 438892,
+    "verzija_guid": "772f59ef-d986-48d7-946d-061432bda85a",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2025/67/1",
+    "glasnici_u_pis": [
+      "67/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fe8dabd5fc2afd08a99def7168f9c176f3426c3f04f8442226bd9394060381fb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 725 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

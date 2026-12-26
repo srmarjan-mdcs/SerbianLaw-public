@@ -1,0 +1,73 @@
+{
+  "id": "pravilnik-o-opstim-merama-zastite-na-radu-od-opasnog-dejstva-elektricne-struje-u-objektima",
+  "naziv": "Pravilnik o opštim merama zaštite na radu od opasnog dejstva električne struje u objektima namenjenim za rad, radnim prostorijama i na radilištima",
+  "vrsta": "pravilnik",
+  "donosilac": "Republički komitet za rad",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 9. Zakona o zaštiti na radu (\"Službeni glasnik SR Srbije\", br. 21/78, 23/78, 22/79 i 10/85), a po pribavljenom mišljenju Saveza sindikata Srbije i nadležnih republičkih organa",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/1989",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1989-05-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/1989",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b2cfef3d-96ad-4257-a66c-14458a675fa1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b2cfef3d-96ad-4257-a66c-14458a675fa1?lawActId=410273",
+    "pis_guid": "b2cfef3d-96ad-4257-a66c-14458a675fa1",
+    "pis_id": 410273,
+    "verzija_guid": "AB547971-5731-4522-A1BB-0BA8C410BCE0",
+    "eli": "/eli/rep/sgsrs/drugidrzavniorganiorganizacije/pravilnik/1989/21/2",
+    "glasnici_u_pis": [
+      "21/1989"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "648764c8c75b565dcd2a1e2cb401a146f28795327517f73db81f25dfe61c5a81",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "ponovljena_numeracija",
+      "opis": "isti broj više puta u tekstu (aneks, dodatak ili greška u aktu), 1 odredaba: 123"
+    },
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 122"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

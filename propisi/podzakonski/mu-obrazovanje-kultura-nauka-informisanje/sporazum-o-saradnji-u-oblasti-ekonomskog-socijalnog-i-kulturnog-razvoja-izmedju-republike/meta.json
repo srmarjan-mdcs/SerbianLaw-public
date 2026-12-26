@@ -1,0 +1,66 @@
+{
+  "id": "sporazum-o-saradnji-u-oblasti-ekonomskog-socijalnog-i-kulturnog-razvoja-izmedju-republike",
+  "naziv": "Sporazum o saradnji u oblasti ekonomskog, socijalnog i kulturnog razvoja između Republike Srbije i Regije Veneto",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.3 Akti objavljeni u periodu od 2015. do 2020."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-02-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/04e3719b-7f6b-44c8-8f8c-c72acf3ddcc5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/04e3719b-7f6b-44c8-8f8c-c72acf3ddcc5?lawActId=429949",
+    "pis_guid": "04e3719b-7f6b-44c8-8f8c-c72acf3ddcc5",
+    "pis_id": 429949,
+    "verzija_guid": "A94213C9-969F-4359-BA31-1B14B0BCB35C",
+    "eli": "/eli/rep/mu/ministarstva/sporazum/2020/3/1",
+    "glasnici_u_pis": [
+      "3/2020"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2604e6e68ff470084829107d92072387748656599e422f8408a5d3276d2b447c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "memorandum-o-saradnji-izmedju-ministarstva-trgovine-turizma-i-telekomunikacija-republike-s",
+  "naziv": "Memorandum o saradnji između Ministarstva trgovine, turizma i telekomunikacija Republike Srbije i Ministarstva saobraćaja, informacionih tehnologija i komunikacija Republike Bugarske",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "5. Elektronske komunikacije i poštanski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/adffe39a-00e8-43a5-99b4-0ddae2c5a1f0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/adffe39a-00e8-43a5-99b4-0ddae2c5a1f0?lawActId=424571",
+    "pis_guid": "adffe39a-00e8-43a5-99b4-0ddae2c5a1f0",
+    "pis_id": 424571,
+    "verzija_guid": "C08F2409-506C-49F4-8986-3C3F74117437",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2017/12/2",
+    "glasnici_u_pis": [
+      "12/2017"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "088909dfb60b54fe1cb5630abab107e05a18ddf67b4fddc17482c81f0b258214",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[12/2017].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 12/2017"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

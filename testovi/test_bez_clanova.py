@@ -91,8 +91,13 @@ class BezClanova(unittest.TestCase):
                 ingest.parse(zaglavlje + "НАПОМЕНА ИЗДАВАЧА:\nPDF-ови гласила у којима су објављени основни текст "
                              "прописа и текстови измена и допуна налазе се са десне стране\n", podzakonski=True)
 
+        for red in ("Документ не може бити приказан.", "ADR 2021 Vol I", "Volume 1", "Погледати прилог RID_Tom_1"):
+            with self.assertRaises(StopIteration):
+                razlozi(red + "\n", potpis="")
+
     def test_naslov_u_redu_sa_brojem_clana(self):
-        for a, b in (("Члан 1. Предмет", "Члан 2. Трајање"), ("ЧЛАН 1 – ПРЕДМЕТ", "ЧЛАН 2 – ТРАЈАЊЕ")):
+        for a, b in (("Члан 1. Предмет", "Члан 2. Трајање"), ("ЧЛАН 1 – ПРЕДМЕТ", "ЧЛАН 2 – ТРАЈАЊЕ"),
+                     ("Предмет\nЧЛАН 1.", "Трајање\nЧЛАН 2.")):
             doc = razlozi(f"{a}\nТекст.\n{b}\nДруги.\n")
             self.assertEqual(id_jevi(doc), ["akt/cl-1", "akt/cl-2"])
             self.assertEqual([(c["naslov"] or c["odeljak"]).lower() for c in doc["clanovi"]], ["predmet", "trajanje"])

@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-usvajanju-zavrsnog-racuna-republickog-fonda-za-penzijsko-i-invalidsko-osiguranje",
+  "naziv": "Odluka o usvajanju Završnog računa Republičkog fonda za penzijsko i invalidsko osiguranje za period 1. januara – 31. decembra 2019. godine",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor Republičkog fonda za penzijsko i invalidsko osiguranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "clanovi": [
+        "160"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "98/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-07-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "98/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4cc4760d-b77e-423b-86cc-afe51cf79891",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4cc4760d-b77e-423b-86cc-afe51cf79891?lawActId=430719",
+    "pis_guid": "4cc4760d-b77e-423b-86cc-afe51cf79891",
+    "pis_id": 430719,
+    "verzija_guid": "EF838832-98CA-41F3-8487-A80D1B7CD6B8",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2020/98/1",
+    "glasnici_u_pis": [
+      "98/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "89ddb1de495fbf26e3e19726e969b92bb1892fb3b5ba8d68b4ac8f2004a49de9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

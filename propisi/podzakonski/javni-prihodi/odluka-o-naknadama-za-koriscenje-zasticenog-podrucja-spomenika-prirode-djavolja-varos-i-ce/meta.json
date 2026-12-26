@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-naknadama-za-koriscenje-zasticenog-podrucja-spomenika-prirode-djavolja-varos-i-ce",
+  "naziv": "Odluka o naknadama za korišćenje zaštićenog područja Spomenika prirode „Đavolja varoš” i ceni usluga Upravljača",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-naknadama-za-koriscenje-javnih-dobara",
+      "clanovi": [
+        "107"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "3. Takse i druge dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "94/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-09-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "94/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/50ce51b4-4cf2-4944-b94e-0da4d63d5f7d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/50ce51b4-4cf2-4944-b94e-0da4d63d5f7d?lawActId=432793",
+    "pis_guid": "50ce51b4-4cf2-4944-b94e-0da4d63d5f7d",
+    "pis_id": 432793,
+    "verzija_guid": "3D7CADD7-8B21-4539-8137-D03486EFC414",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2021/94/1",
+    "glasnici_u_pis": [
+      "94/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cae46a333527416d5f17183777ac5f4dc99f92a7015db04eb9bec41f43567810",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

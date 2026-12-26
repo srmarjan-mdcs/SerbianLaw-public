@@ -1,0 +1,65 @@
+{
+  "id": "strategija-razvoja-strucnog-obrazovanja-u-republici-srbiji",
+  "naziv": "Strategija razvoja stručnog obrazovanja u Republici Srbiji",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "1. Osnovi obrazovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-01-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0855e2e1-6267-4c92-b1da-05c9cda9d25c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0855e2e1-6267-4c92-b1da-05c9cda9d25c?lawActId=422313",
+    "pis_guid": "0855e2e1-6267-4c92-b1da-05c9cda9d25c",
+    "pis_id": 422313,
+    "verzija_guid": "D210A2E3-9F17-4A7B-ABDB-68EABAF5AB80",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2007/1/2",
+    "glasnici_u_pis": [
+      "1/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2937cf31f3c856a6a1191741a8b38958a2150c9979cd98715ccc3ae9de5dffed",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

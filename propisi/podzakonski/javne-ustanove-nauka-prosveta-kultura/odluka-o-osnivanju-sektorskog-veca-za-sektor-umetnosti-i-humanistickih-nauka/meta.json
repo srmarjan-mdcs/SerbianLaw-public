@@ -1,0 +1,112 @@
+{
+  "id": "odluka-o-osnivanju-sektorskog-veca-za-sektor-umetnosti-i-humanistickih-nauka",
+  "naziv": "Odluka o osnivanju sektorskog veća za sektor umetnosti i humanističkih nauka",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-nacionalnom-okviru-kvalifikacija-republike-srbije",
+      "clanovi": [
+        "21"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "1. Osnovi obrazovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-28"
+    },
+    {
+      "broj": "57/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-08-09"
+    },
+    {
+      "broj": "51/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-04-29"
+    },
+    {
+      "broj": "84/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-07-29"
+    },
+    {
+      "broj": "3/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-01-12"
+    },
+    {
+      "broj": "78/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-09-27"
+    },
+    {
+      "broj": "118/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "118/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/65c97820-af4c-4aaa-b9da-8b14f395fb4e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/65c97820-af4c-4aaa-b9da-8b14f395fb4e?lawActId=439515",
+    "pis_guid": "65c97820-af4c-4aaa-b9da-8b14f395fb4e",
+    "pis_id": 439515,
+    "verzija_guid": "4194c6ca-d933-4323-a9f6-53da6a41b53d",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2018/104/15",
+    "glasnici_u_pis": [
+      "104/2018",
+      "57/2019",
+      "51/2022",
+      "84/2022",
+      "3/2024",
+      "78/2024",
+      "118/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eb4db0a5c585feed47a56f552e40301cb7158d1db588b515ae5b974da76f54e8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

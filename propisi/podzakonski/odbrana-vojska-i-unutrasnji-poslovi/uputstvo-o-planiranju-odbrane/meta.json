@@ -1,0 +1,65 @@
+{
+  "id": "uputstvo-o-planiranju-odbrane",
+  "naziv": "Uputstvo o planiranju odbrane",
+  "vrsta": "uputstvo",
+  "donosilac": "Ministar odbrane Republike Srbije",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-odbrani",
+      "clanovi": [
+        "111"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/1992",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1992-03-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/1992",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a73efc9e-4e1f-4e4a-bfee-641909b6efe5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a73efc9e-4e1f-4e4a-bfee-641909b6efe5?lawActId=401846",
+    "pis_guid": "a73efc9e-4e1f-4e4a-bfee-641909b6efe5",
+    "pis_id": 401846,
+    "verzija_guid": "D1A45B4C-BBC2-4B31-87F6-602B3C5F072F",
+    "eli": "/eli/rep/sgrs/ministarstva/uputstvo/1992/10/1",
+    "glasnici_u_pis": [
+      "10/1992"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1f3d958e8440ae1cd6ff160daf4d4012a9924eea3c456e5e08289458f8f10301",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 115 brojeva tačaka: II-1, II-2, II-3, II-4, II-5, II-6, III-1, III-2, III-3, III-4 …"
+    }
+  ]
+}

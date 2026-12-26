@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-izdavanju-i-osnovnim-obelezjima-kovanog-novca-apoena-od-2-dinara",
+  "naziv": "Odluka o izdavanju i osnovnim obeležjima kovanog novca apoena od 2 dinara",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "55"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "6. Izdavanje, osnovna obeležja i puštanje u opticaj novčanica, kovanog novca i prigodnog kovanog novca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "114/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-12-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "114/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/75c05192-b2c1-4e7b-afee-900d96ef9e6d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/75c05192-b2c1-4e7b-afee-900d96ef9e6d?lawActId=407907",
+    "pis_guid": "75c05192-b2c1-4e7b-afee-900d96ef9e6d",
+    "pis_id": 407907,
+    "verzija_guid": "E40508C2-9F2E-45D4-866B-E876250801D4",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2006/114/2",
+    "glasnici_u_pis": [
+      "114/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f6d6674576c6171f693caa4dd68619a98ad40ca77974fff5cbaf0e4a66001ac1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

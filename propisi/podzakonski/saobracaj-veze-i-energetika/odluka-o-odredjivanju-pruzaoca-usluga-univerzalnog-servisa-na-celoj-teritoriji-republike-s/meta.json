@@ -1,0 +1,72 @@
+{
+  "id": "odluka-o-odredjivanju-pruzaoca-usluga-univerzalnog-servisa-na-celoj-teritoriji-republike-s",
+  "naziv": "Odluka o određivanju pružaoca usluga univerzalnog servisa na celoj teritoriji Republike Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Savet Regulatornog tela za elektronske komunikacije i poštanske usluge",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-elektronskim-komunikacijama",
+      "clanovi": [
+        "9",
+        "12",
+        "61"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "statut-regulatornog-tela-za-elektronske-komunikacije-i-postanske-usluge",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "112/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "112/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a94b11fa-c7dd-48d4-b48a-efeb7c20e940",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a94b11fa-c7dd-48d4-b48a-efeb7c20e940?lawActId=440870",
+    "pis_guid": "a94b11fa-c7dd-48d4-b48a-efeb7c20e940",
+    "pis_id": 440870,
+    "verzija_guid": "47b642f0-b356-454e-b2ab-7ab498cbf620",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2026/112/1",
+    "glasnici_u_pis": [
+      "112/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7afe685766a361cf43ccd6494b7f803773329cb35344d68635db87c227c09860",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "pravilnik-o-nacinu-odredjivanja-obaveze-pruzanja-usluga-univerzalnog-servisa-nivou-detaljn"
+    ]
+  }
+}

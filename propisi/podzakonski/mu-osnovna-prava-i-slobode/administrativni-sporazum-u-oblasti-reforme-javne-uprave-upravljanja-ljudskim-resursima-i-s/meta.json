@@ -1,0 +1,66 @@
+{
+  "id": "administrativni-sporazum-u-oblasti-reforme-javne-uprave-upravljanja-ljudskim-resursima-i-s",
+  "naziv": "Administrativni sporazum u oblasti reforme javne uprave, upravljanja ljudskim resursima i stručnog usavršavanja u javnoj upravi između ministra državne uprave i lokalne samouprave Republike Srbije i ministra za poslove javne uprave i javne račune Republike Francuske",
+  "vrsta": "administrativni",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "1. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina",
+    "1.9 Pravo na lokalnu samoupravu"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-09-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/68a8d793-a741-4215-a117-f7756ce97936",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/68a8d793-a741-4215-a117-f7756ce97936?lawActId=429009",
+    "pis_guid": "68a8d793-a741-4215-a117-f7756ce97936",
+    "pis_id": 429009,
+    "verzija_guid": "6253E8D5-7C5A-46C5-9DC7-ACC781FB13FB",
+    "eli": "/eli/rep/mu/ministarstva/sporazum/2019/10/1",
+    "glasnici_u_pis": [
+      "10/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5759809118fbdd49f90404058bdda139d82e5b9779c78c5b17e10bbb463829f5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-visini-naknade-za-izvrseni-zdravstveni-pregled-posiljaka-bilja-i-kontrolu-pestici",
+  "naziv": "Odluka o visini naknade za izvršeni zdravstveni pregled pošiljaka bilja i kontrolu pesticida i đubriva u prometu preko državne granice",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "81",
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "57/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2008-06-03"
+    },
+    {
+      "broj": "113/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-12-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "113/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cfb28af5-16dc-4fff-a444-4cae2da2cc43",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cfb28af5-16dc-4fff-a444-4cae2da2cc43?lawActId=425704",
+    "pis_guid": "cfb28af5-16dc-4fff-a444-4cae2da2cc43",
+    "pis_id": 425704,
+    "verzija_guid": "9862071F-8FCE-4E84-A814-30C0F33347C3",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2008/57/1",
+    "glasnici_u_pis": [
+      "57/2008",
+      "113/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "46504e55345e22d8f687edddfe75da49bbcaf61fd5db2a69f5161877e1ec0d0e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

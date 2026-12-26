@@ -1,0 +1,59 @@
+{
+  "id": "statut-nacionalnog-saveta-albanske-nacionalne-manjine",
+  "naziv": "Statut Nacionalnog saveta albanske nacionalne manjine",
+  "vrsta": "statut",
+  "donosilac": "Nacionalni savet albanske nacionalne manjine na osnovu člana 6. Zakona o nacionalnim savetima nacionalnih manjina („Službeni glasnik RS”, broj 72/09)",
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "118/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-12-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "118/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7cd41aa6-fdc2-4107-8551-fe9641c1c481",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7cd41aa6-fdc2-4107-8551-fe9641c1c481?lawActId=426394",
+    "pis_guid": "7cd41aa6-fdc2-4107-8551-fe9641c1c481",
+    "pis_id": 426394,
+    "verzija_guid": "98895455-2319-4EEF-8DFA-F3D1597F7893",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/ostalo/2012/118/1",
+    "glasnici_u_pis": [
+      "118/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e8d5f6ef21c3adff585a9a8716379fcec18dc9b54ae8c1f0f190ab65e5ea39c8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

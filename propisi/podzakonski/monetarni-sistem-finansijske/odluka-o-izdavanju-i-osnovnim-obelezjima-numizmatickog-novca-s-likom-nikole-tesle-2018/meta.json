@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-izdavanju-i-osnovnim-obelezjima-numizmatickog-novca-s-likom-nikole-tesle-2018",
+  "naziv": "Odluka o izdavanju i osnovnim obeležjima numizmatičkog novca s likom Nikole Tesle",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18",
+        "57a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "6. Izdavanje, osnovna obeležja i puštanje u opticaj novčanica, kovanog novca i prigodnog kovanog novca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-02-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/34e420b8-81fc-40ce-84a8-944e3c14550b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/34e420b8-81fc-40ce-84a8-944e3c14550b?lawActId=424826",
+    "pis_guid": "34e420b8-81fc-40ce-84a8-944e3c14550b",
+    "pis_id": 424826,
+    "verzija_guid": "8A3BABFE-0B86-4A28-9345-BC830762D3EF",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2018/10/1",
+    "glasnici_u_pis": [
+      "10/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4087500008b835574c6ce2d57370776c778cf044d6e2547eb44ae4505cb844b9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

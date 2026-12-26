@@ -1,0 +1,67 @@
+{
+  "id": "uputstvo-o-postupanju-sa-oduzetim-inostranim-stampanim-stvarima-i-drugim-sredstvima-javnog",
+  "naziv": "Uputstvo o postupanju sa oduzetim inostranim štampanim stvarima i drugim sredstvima javnog informisanja i masovnog komuniciranja",
+  "vrsta": "uputstvo",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-unosenju-i-rasturanju-inostranih-sredstava-masovnog-komuniciranja-i-o-inostranoj-i",
+      "clanovi": [
+        "62"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "9. Informisanje i oglašavanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/1976",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1976-01-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/1976",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a3204b88-7f3f-41d8-b95d-e59aa17b18bf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a3204b88-7f3f-41d8-b95d-e59aa17b18bf?lawActId=400762",
+    "pis_guid": "a3204b88-7f3f-41d8-b95d-e59aa17b18bf",
+    "pis_id": 400762,
+    "verzija_guid": "3E527207-919C-483C-9A30-8AB3BC3576D4",
+    "eli": "/eli/rep/slsfrj/ministarstva/uputstvo/1976/3/1",
+    "glasnici_u_pis": [
+      "3/1976"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c99cdfbed405c5236e1ccb557f9dc05a615e0b9f62723073713daa95ca767b8e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

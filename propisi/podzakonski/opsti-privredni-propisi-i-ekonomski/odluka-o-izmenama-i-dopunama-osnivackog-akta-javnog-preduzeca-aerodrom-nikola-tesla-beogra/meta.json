@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-izmenama-i-dopunama-osnivackog-akta-javnog-preduzeca-aerodrom-nikola-tesla-beogra",
+  "naziv": "Odluka o izmenama i dopunama osnivačkog akta Javnog preduzeća Aerodrom „Nikola Tesla” Beograd",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "173"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "43/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-06-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "43/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/278d178b-abc7-4c0a-be18-605de8e94161",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/278d178b-abc7-4c0a-be18-605de8e94161?lawActId=418015",
+    "pis_guid": "278d178b-abc7-4c0a-be18-605de8e94161",
+    "pis_id": 418015,
+    "verzija_guid": "7618FEB6-B963-491F-9B7A-61310650C8E6",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2010/43/8",
+    "glasnici_u_pis": [
+      "43/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c3ffb61c03d9dcca0a9015b1876c79e0889223f7d8a45dffc57940bbe7bbf266",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

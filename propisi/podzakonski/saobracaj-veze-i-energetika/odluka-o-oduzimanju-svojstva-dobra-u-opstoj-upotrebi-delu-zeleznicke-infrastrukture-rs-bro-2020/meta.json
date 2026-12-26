@@ -1,0 +1,76 @@
+{
+  "id": "odluka-o-oduzimanju-svojstva-dobra-u-opstoj-upotrebi-delu-zeleznicke-infrastrukture-rs-bro-2020",
+  "naziv": "Odluka o oduzimanju svojstva dobra u opštoj upotrebi delu železničke infrastrukture, RS broj 1",
+  "vrsta": "odluka",
+  "donosilac": "Narodna skupština Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-skupstini",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zeleznici",
+      "clanovi": [
+        "11"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-02-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/56da3738-6175-43fe-9499-53293a64c3be",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/56da3738-6175-43fe-9499-53293a64c3be?lawActId=429825",
+    "pis_guid": "56da3738-6175-43fe-9499-53293a64c3be",
+    "pis_id": 429825,
+    "verzija_guid": "3DC6E38D-E9B4-4E72-9254-2A50728A5F0F",
+    "eli": "/eli/rep/sgrs/skupstina/odluka/2020/9/1",
+    "glasnici_u_pis": [
+      "9/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4009713c535c00558aa4e7a3ba42f6c135d373852830404e773e8da367d33a18",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

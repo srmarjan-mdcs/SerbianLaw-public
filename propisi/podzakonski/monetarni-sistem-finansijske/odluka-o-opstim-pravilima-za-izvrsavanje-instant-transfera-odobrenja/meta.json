@@ -1,0 +1,89 @@
+{
+  "id": "odluka-o-opstim-pravilima-za-izvrsavanje-instant-transfera-odobrenja",
+  "naziv": "Odluka o opštim pravilima za izvršavanje instant transfera odobrenja",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-platnim-uslugama",
+      "clanovi": [
+        "173"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Platni sistem i platne usluge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-08-24"
+    },
+    {
+      "broj": "78/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-10-19"
+    },
+    {
+      "broj": "20/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-03-22"
+    },
+    {
+      "broj": "125/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-10-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "125/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/96d80960-31a7-404e-9b0a-21eab79c754e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/96d80960-31a7-404e-9b0a-21eab79c754e?lawActId=431049",
+    "pis_guid": "96d80960-31a7-404e-9b0a-21eab79c754e",
+    "pis_id": 431049,
+    "verzija_guid": "AA2048B9-EFCF-4033-9569-753D033ECBFA",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2018/65/1",
+    "glasnici_u_pis": [
+      "65/2018",
+      "78/2018",
+      "20/2019",
+      "125/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a409eb6ffebd33e7884551e3ced298860cc4fe6b95b4d9e62819450fca993a97",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

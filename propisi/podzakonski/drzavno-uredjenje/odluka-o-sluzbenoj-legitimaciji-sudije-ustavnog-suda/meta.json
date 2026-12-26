@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-sluzbenoj-legitimaciji-sudije-ustavnog-suda",
+  "naziv": "Odluka o službenoj legitimaciji sudije Ustavnog suda",
+  "vrsta": "odluka",
+  "donosilac": "Ustavni sud, na osnovu člana 5. stav 2. alineja 1. i člana 10. stav 2. Poslovnika o radu Ustavnog suda („Službeni glasnik RS”, br. 24/08 i 27/08)",
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "9. Ustavni sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "43/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2008-04-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "43/2008",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a78a8704-398b-417d-8093-cbb5b37c4eb3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a78a8704-398b-417d-8093-cbb5b37c4eb3?lawActId=305105",
+    "pis_guid": "a78a8704-398b-417d-8093-cbb5b37c4eb3",
+    "pis_id": 305105,
+    "verzija_guid": "3A29959A-88E3-4D66-A6CB-14072D885B5B",
+    "eli": "/eli/rep/sgrs/ustavnisud/odluka/2008/43/1",
+    "glasnici_u_pis": [
+      "43/2008"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "497f6dcbe6f1dae9a6a32869639889926ae540cb61587bd49947d05d367020ef",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

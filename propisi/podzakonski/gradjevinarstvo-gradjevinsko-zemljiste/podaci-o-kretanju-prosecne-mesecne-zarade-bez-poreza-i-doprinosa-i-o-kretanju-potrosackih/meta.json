@@ -1,0 +1,74 @@
+{
+  "id": "podaci-o-kretanju-prosecne-mesecne-zarade-bez-poreza-i-doprinosa-i-o-kretanju-potrosackih",
+  "naziv": "Podaci o kretanju prosečne mesečne zarade bez poreza i doprinosa i o kretanju potrošačkih cena u Republici Srbiji od 1. januara do 30. juna 2026. godine",
+  "vrsta": "podaci",
+  "donosilac": "Republički zavod za statistiku",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-stanovanju",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-stanovanju-i-odrzavanju-zgrada",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "3. Stanovanje i održavanje stambenih zgrada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "78/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-08-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "78/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dada1f73-517e-4c37-98cf-9e8de48af655",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dada1f73-517e-4c37-98cf-9e8de48af655?lawActId=440499",
+    "pis_guid": "dada1f73-517e-4c37-98cf-9e8de48af655",
+    "pis_id": 440499,
+    "verzija_guid": "de966b41-d2ea-4d6e-bad0-44ef5932ee96",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/podatak/2026/78/2",
+    "glasnici_u_pis": [
+      "78/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "80af117d2277027d006936bf22fcf4cf60426e6fb6e285444e944f3fa9923ba2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 870 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

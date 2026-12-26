@@ -1,0 +1,71 @@
+{
+  "id": "obavestnje-o-datumu-stupanja-na-snagu-protokola-o-privilegijama-i-imunitetima-centra-za-sp",
+  "naziv": "Obaveštnje o datumu stupanja na snagu Protokola o privilegijama i imunitetima Centra za sprovođenje zakona u Jugoistočnoj Evropi (SELEC)",
+  "vrsta": "obavestnje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "4. Policijska saradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-08-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8d7bccb5-e091-4105-87f8-fb595ac17fa8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8d7bccb5-e091-4105-87f8-fb595ac17fa8?lawActId=408997",
+    "pis_guid": "8d7bccb5-e091-4105-87f8-fb595ac17fa8",
+    "pis_id": 408997,
+    "verzija_guid": "084F9929-5223-4171-A695-42141E7EB63C",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2014/8/7",
+    "glasnici_u_pis": [
+      "8/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3819c24af97d193d2c682c17d4566223953b274611d1e061f67435d3d8392a9b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 588 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

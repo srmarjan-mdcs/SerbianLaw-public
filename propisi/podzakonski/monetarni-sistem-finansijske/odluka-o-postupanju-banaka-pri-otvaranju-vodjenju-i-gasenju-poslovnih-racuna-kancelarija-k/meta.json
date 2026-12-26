@@ -1,0 +1,91 @@
+{
+  "id": "odluka-o-postupanju-banaka-pri-otvaranju-vodjenju-i-gasenju-poslovnih-racuna-kancelarija-k",
+  "naziv": "Odluka o postupanju banaka pri otvaranju, vođenju i gašenju poslovnih računa Kancelarija Komesara sekcije",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-platnim-uslugama",
+      "clanovi": [
+        "68"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "14",
+        "15"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-deviznom-poslovanju",
+      "clanovi": [
+        "35"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-sprecavanju-pranja-novca-i-finansiranja-terorizma",
+      "clanovi": [
+        "21"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Platni sistem i platne usluge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-11-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/12ac23d1-baca-4d48-aa98-fbd607a1e78b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/12ac23d1-baca-4d48-aa98-fbd607a1e78b?lawActId=439245",
+    "pis_guid": "12ac23d1-baca-4d48-aa98-fbd607a1e78b",
+    "pis_id": 439245,
+    "verzija_guid": "3d0afb35-e90d-4add-b4c4-1c4da74452e3",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2025/101/2",
+    "glasnici_u_pis": [
+      "101/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d96969e14571f0d268fe8fa7814e22d943c62a212538d497ee0b6654b4f8e171",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

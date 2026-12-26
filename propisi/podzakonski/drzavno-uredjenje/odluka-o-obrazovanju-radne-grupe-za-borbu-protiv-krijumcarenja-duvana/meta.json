@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-borbu-protiv-krijumcarenja-duvana",
+  "naziv": "Odluka o obrazovanju Radne grupe za borbu protiv krijumčarenja duvana",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "47/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-05-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "47/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/74157479-a949-41c0-90a3-6060fa988830",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/74157479-a949-41c0-90a3-6060fa988830?lawActId=410084",
+    "pis_guid": "74157479-a949-41c0-90a3-6060fa988830",
+    "pis_id": 410084,
+    "verzija_guid": "1FE5841A-DBCC-4825-A3FB-F286910195FA",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2016/47/3",
+    "glasnici_u_pis": [
+      "47/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cf0746ad1120191d447238b17143af77987f77471863aba2a069a6fb4ca795d6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

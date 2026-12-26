@@ -1,0 +1,76 @@
+{
+  "id": "strucno-uputstvo-za-katalogizaciju-u-publikaciji-cip",
+  "naziv": "Stručno uputstvo za katalogizaciju u publikaciji (CIP)",
+  "vrsta": "strucno",
+  "donosilac": "V. d. upravnika Narodne biblioteke Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-obaveznom-primerku-publikacija",
+      "clanovi": [
+        "32",
+        "39",
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-izdavanju-publikacija",
+      "clanovi": [
+        "7"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "13. Biblioteke, muzeji i arhivi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "86/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-09-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "86/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/11cc7c43-8d96-43f7-8f13-f926349c58cb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/11cc7c43-8d96-43f7-8f13-f926349c58cb?lawActId=424322",
+    "pis_guid": "11cc7c43-8d96-43f7-8f13-f926349c58cb",
+    "pis_id": 424322,
+    "verzija_guid": "E7817FD5-C3FC-4F8A-85AA-D8EA36605E0A",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/uputstvo/2012/86/1",
+    "glasnici_u_pis": [
+      "86/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ce3bd95713328a67f6cc105cf235beafc7669a7bcd495c482d4a32f27a307bb8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

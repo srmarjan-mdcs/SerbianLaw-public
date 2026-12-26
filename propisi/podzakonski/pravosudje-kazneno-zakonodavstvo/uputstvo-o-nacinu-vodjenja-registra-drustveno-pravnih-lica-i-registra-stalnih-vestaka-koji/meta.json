@@ -1,0 +1,65 @@
+{
+  "id": "uputstvo-o-nacinu-vodjenja-registra-drustveno-pravnih-lica-i-registra-stalnih-vestaka-koji",
+  "naziv": "Uputstvo o načinu vođenja registra društveno-pravnih lica i registra stalnih veštaka koji vrše poslove veštačenja",
+  "vrsta": "uputstvo",
+  "donosilac": "Republički sekretar za pravosuđe i upravu",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 5. Zakona o uslovima za obavljanje poslova veštačenja (\"Službeni glasnik Socijalističke Republike Srbije\", broj 16/87)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "5. Veštačenje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/1987",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1987-06-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/1987",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d46ce483-5a97-4270-b9cd-035bfc0853cc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d46ce483-5a97-4270-b9cd-035bfc0853cc?lawActId=239144",
+    "pis_guid": "d46ce483-5a97-4270-b9cd-035bfc0853cc",
+    "pis_id": 239144,
+    "verzija_guid": "E2787A7B-345A-457E-8C85-150B74E9C210",
+    "eli": "/eli/rep/sgsrs/ministarstva/uputstvo/1987/24/1",
+    "glasnici_u_pis": [
+      "24/1987"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d276ed33ec4562a03ee3d495c005490348649295236f1e490834fb91bbd55a35",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

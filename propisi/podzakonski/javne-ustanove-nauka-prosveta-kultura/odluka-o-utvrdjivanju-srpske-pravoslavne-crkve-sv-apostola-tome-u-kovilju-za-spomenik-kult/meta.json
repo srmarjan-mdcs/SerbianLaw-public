@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-utvrdjivanju-srpske-pravoslavne-crkve-sv-apostola-tome-u-kovilju-za-spomenik-kult",
+  "naziv": "Odluka o utvrđivanju Srpske pravoslavne crkve Sv. apostola Tome u Kovilju za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2005. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "108/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-12-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "108/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/da45a213-b9ff-4583-b113-d5a0b38b2efb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/da45a213-b9ff-4583-b113-d5a0b38b2efb?lawActId=420780",
+    "pis_guid": "da45a213-b9ff-4583-b113-d5a0b38b2efb",
+    "pis_id": 420780,
+    "verzija_guid": "E555063A-AB20-4B72-B057-61AB7D8CB583",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2005/108/18",
+    "glasnici_u_pis": [
+      "108/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eaf3d2273bb2956fff59fef9975539ac67c81ea93b107caf4615d6913c30b95a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

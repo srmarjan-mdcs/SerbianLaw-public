@@ -1,0 +1,76 @@
+{
+  "id": "odluka-o-izmenama-i-dopunama-osnivackog-akta-vodoprivrednog-preduzeca-dp-sibnica-po-beogra",
+  "naziv": "Odluka o izmenama i dopunama osnivačkog akta Vodoprivrednog preduzeća DP „Sibnica” PO, Beograd",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "11",
+        "141"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-preduzecima",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "74/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-08-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "74/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/835603c3-69e4-4bc0-b3c3-12c3477b8794",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/835603c3-69e4-4bc0-b3c3-12c3477b8794?lawActId=417966",
+    "pis_guid": "835603c3-69e4-4bc0-b3c3-12c3477b8794",
+    "pis_id": 417966,
+    "verzija_guid": "42A8EE41-3089-4762-A4E7-CF8D046FE471",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2015/74/2",
+    "glasnici_u_pis": [
+      "74/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "64a87194322a8c63d344464dad920e0bfb7830fc597a0fbfc197a4b9493e7012",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

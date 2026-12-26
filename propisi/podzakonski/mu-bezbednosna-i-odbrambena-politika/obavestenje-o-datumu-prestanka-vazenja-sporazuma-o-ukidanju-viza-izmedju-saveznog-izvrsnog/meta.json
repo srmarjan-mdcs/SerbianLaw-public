@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-datumu-prestanka-vazenja-sporazuma-o-ukidanju-viza-izmedju-saveznog-izvrsnog",
+  "naziv": "Obaveštenje o datumu prestanka važenja Sporazuma o ukidanju viza između Saveznog izvršnog veća Skupštine SFRJ i Vlade Republike Bolivije",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "28"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "7. Putne isprave"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-02-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e4538f74-557c-4d9f-b0b6-06419a03c244",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e4538f74-557c-4d9f-b0b6-06419a03c244?lawActId=435116",
+    "pis_guid": "e4538f74-557c-4d9f-b0b6-06419a03c244",
+    "pis_id": 435116,
+    "verzija_guid": "CEFE27A8-6056-46B3-ABE0-96FA889898B5",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2023/1/7",
+    "glasnici_u_pis": [
+      "1/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "79ed6d85dd6eeb9765124feb12bfef60f9f7c49407eb07374fb452726e5c0c39",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 530 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

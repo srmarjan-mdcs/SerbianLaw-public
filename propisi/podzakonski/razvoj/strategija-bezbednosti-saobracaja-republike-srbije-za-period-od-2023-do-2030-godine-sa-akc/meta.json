@@ -1,0 +1,70 @@
+{
+  "id": "strategija-bezbednosti-saobracaja-republike-srbije-za-period-od-2023-do-2030-godine-sa-akc",
+  "naziv": "Strategija bezbednosti saobraćaja Republike Srbije za period od 2023. do 2030. godine sa Akcionim planom za period od 2023. do 2025. godine",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "84/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "84/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f3e17353-be17-4359-94e0-2ce913a2ab1c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f3e17353-be17-4359-94e0-2ce913a2ab1c?lawActId=436114",
+    "pis_guid": "f3e17353-be17-4359-94e0-2ce913a2ab1c",
+    "pis_id": 436114,
+    "verzija_guid": "53B9D384-789C-4050-B95F-44B6EB89567E",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2023/84/1",
+    "glasnici_u_pis": [
+      "84/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dabd1ceadf67206f84926e8c25f9513b10c16f2cb3f2d122b85dfaad7212b018",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "nejasna_numeracija",
+      "opis": "na 1 mesta broj može pripadati i unutrašnjem spisku i tačkama akta"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

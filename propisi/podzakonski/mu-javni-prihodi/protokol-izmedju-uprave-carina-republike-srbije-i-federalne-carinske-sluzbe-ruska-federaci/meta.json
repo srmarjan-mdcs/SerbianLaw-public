@@ -1,0 +1,61 @@
+{
+  "id": "protokol-izmedju-uprave-carina-republike-srbije-i-federalne-carinske-sluzbe-ruska-federaci",
+  "naziv": "Protokol između Uprave carina Republike Srbije i Federalne Carinske službe (Ruska Federacija) o razmeni podatka o carinskoj vrednosti robe koja se kreće između Republike Srbije i Ruske Federacije",
+  "vrsta": "protokol",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-10-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0736c598-3bae-4647-8dcc-9431b8e415a1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0736c598-3bae-4647-8dcc-9431b8e415a1?lawActId=409406",
+    "pis_guid": "0736c598-3bae-4647-8dcc-9431b8e415a1",
+    "pis_id": 409406,
+    "verzija_guid": "3D27FD06-9A1A-4494-BA07-F16C0A9674F7",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2014/14/1",
+    "glasnici_u_pis": [
+      "14/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9e6ea0afd4707ce4afa73d96ee795c5a6fbcd7c14cbbcda60f9142d203c4c62a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

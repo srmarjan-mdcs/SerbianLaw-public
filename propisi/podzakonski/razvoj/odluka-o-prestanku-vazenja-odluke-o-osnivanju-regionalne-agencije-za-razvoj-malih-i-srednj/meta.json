@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-prestanku-vazenja-odluke-o-osnivanju-regionalne-agencije-za-razvoj-malih-i-srednj",
+  "naziv": "Odluka o prestanku važenja Odluke o osnivanju Regionalne agencije za razvoj malih i srednjih preduzeća i preduzetništva „Sombor”",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "100/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "100/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0c1c0729-6402-4e35-ba8a-89ecee380dce",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0c1c0729-6402-4e35-ba8a-89ecee380dce?lawActId=420407",
+    "pis_guid": "0c1c0729-6402-4e35-ba8a-89ecee380dce",
+    "pis_id": 420407,
+    "verzija_guid": "DF46295D-ED5A-4EEE-9697-69CE6886F341",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2010/100/5",
+    "glasnici_u_pis": [
+      "100/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ceac8f9e6c49f92743062fd91096d1092fcf24a8f52d81174435a9bffe148f60",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

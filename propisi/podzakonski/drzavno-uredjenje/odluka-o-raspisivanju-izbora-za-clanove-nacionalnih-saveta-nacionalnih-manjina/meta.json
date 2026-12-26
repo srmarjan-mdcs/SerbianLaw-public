@@ -1,0 +1,79 @@
+{
+  "id": "odluka-o-raspisivanju-izbora-za-clanove-nacionalnih-saveta-nacionalnih-manjina",
+  "naziv": "Odluka o raspisivanju izbora za članove nacionalnih saveta nacionalnih manjina",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-nacionalnim-savetima-nacionalnih-manjina",
+      "clanovi": [
+        "35"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "90/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-09-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "90/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/252c287b-f3e8-4917-9449-edbfc9e29704",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/252c287b-f3e8-4917-9449-edbfc9e29704?lawActId=440639",
+    "pis_guid": "252c287b-f3e8-4917-9449-edbfc9e29704",
+    "pis_id": 440639,
+    "verzija_guid": "27525700-2d21-4ee6-84f1-72d70eff5f2a",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2026/90/1",
+    "glasnici_u_pis": [
+      "90/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2c3a7559c88299abd6f968ca053e52b107d9e5f39ca7a6f605ea7f6533a64051",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

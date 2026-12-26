@@ -1,0 +1,71 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-protokola-izmedju-vlade-republike-srbije-i-vlade-re",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Protokola između Vlade Republike Srbije i Vlade Republike Estonije o sprovođenju Sporazuma između Republike Srbije i Evropske zajednice o readmisiji lica koja nezakonito borave",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "8. Migraciona politika, izbeglice i raseljena lica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-09-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c40aac89-fc3d-4637-abef-8ea96aba4e6d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c40aac89-fc3d-4637-abef-8ea96aba4e6d?lawActId=409169",
+    "pis_guid": "c40aac89-fc3d-4637-abef-8ea96aba4e6d",
+    "pis_id": 409169,
+    "verzija_guid": "719D4F0B-CAD9-4B38-8E7D-0AE1D668E47C",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2013/11/8",
+    "glasnici_u_pis": [
+      "11/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0e8f8e7cb3e6cfbb439815ff33c8f0555bbabe000a88862ebf6003d732708d6f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 614 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

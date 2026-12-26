@@ -1,0 +1,83 @@
+{
+  "id": "odluka-o-uspostavljanju-diplomatskih-odnosa-izmedju-republike-srbije-i-sultanata-bruneji",
+  "naziv": "Odluka o uspostavljanju diplomatskih odnosa između Republike Srbije i Sultanata Bruneji",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "97"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "81/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-11-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "81/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cf7b2171-0ab3-49a1-a49d-f2ed559d7a91",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cf7b2171-0ab3-49a1-a49d-f2ed559d7a91?lawActId=423944",
+    "pis_guid": "cf7b2171-0ab3-49a1-a49d-f2ed559d7a91",
+    "pis_id": 423944,
+    "verzija_guid": "F4BACD09-9140-419B-8101-6E983EC24308",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2011/81/3",
+    "glasnici_u_pis": [
+      "81/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9715dccdc0a362c03fc0c6e2b90b647af1e50a11401fba16ba72d4f07625148c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 910 znakova"
+    }
+  ]
+}

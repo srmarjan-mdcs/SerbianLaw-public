@@ -1,0 +1,72 @@
+{
+  "id": "uputstvo-o-nacinu-izdavanja-uverenja-privredne-komore-srbije-i-overavanja-isprava",
+  "naziv": "Uputstvo o načinu izdavanja uverenja Privredne komore Srbije i overavanja isprava",
+  "vrsta": "uputstvo",
+  "donosilac": "Upravni odbor Privredne komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Statut Privredne komore Srbije",
+      "pis_id": 419411,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "5. Privredne komore"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "96/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-11"
+    },
+    {
+      "broj": "150/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-12-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "150/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0fb5000f-19bd-49a3-8b8a-344e682927a8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0fb5000f-19bd-49a3-8b8a-344e682927a8?lawActId=431262",
+    "pis_guid": "0fb5000f-19bd-49a3-8b8a-344e682927a8",
+    "pis_id": 431262,
+    "verzija_guid": "5DCF4043-A161-457E-8853-3E770FBD8150",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/uputstvo/2018/96/1",
+    "glasnici_u_pis": [
+      "96/2018",
+      "150/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "05fb9f71a98e40f9080aade589c3b6ed1bb9201fa9a4756a7f0e41591b250e21",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

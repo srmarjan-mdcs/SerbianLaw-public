@@ -1,0 +1,66 @@
+{
+  "id": "tarifa-naknada-koju-naplacuje-asocijacija-autora-za-kablovsko-reemitovanje-dela-likovne-i",
+  "naziv": "Tarifa naknada koju naplaćuje asocijacija autora za kablovsko reemitovanje dela likovne i primenjene umetnosti",
+  "vrsta": "tarifa",
+  "donosilac": "Zavod za intelektualnu svojinu",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-autorskom-i-srodnim-pravima",
+      "clanovi": [
+        "201g"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "6. Autorsko i srodna prava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "110/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "110/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/305a8d44-6f7d-45dd-9076-75e55b0c7e92",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/305a8d44-6f7d-45dd-9076-75e55b0c7e92?lawActId=439385",
+    "pis_guid": "305a8d44-6f7d-45dd-9076-75e55b0c7e92",
+    "pis_id": 439385,
+    "verzija_guid": "2bc88e9d-d390-47d5-a029-2bfedf5c11d5",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/tarifa/2025/110/1",
+    "glasnici_u_pis": [
+      "110/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8697b4fa4b359e0da26823a2012c124de39d9f2b7673d4031a7f67ff003c7c53",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

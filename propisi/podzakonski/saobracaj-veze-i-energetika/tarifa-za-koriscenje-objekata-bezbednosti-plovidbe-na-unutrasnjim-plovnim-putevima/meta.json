@@ -1,0 +1,72 @@
+{
+  "id": "tarifa-za-koriscenje-objekata-bezbednosti-plovidbe-na-unutrasnjim-plovnim-putevima",
+  "naziv": "Tarifa za korišćenje objekata bezbednosti plovidbe na unutrašnjim plovnim putevima",
+  "vrsta": "tarifa",
+  "donosilac": "Savezni ministar za saobraćaj i veze",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 9 stav 3 Zakona o Ustanovi za održavanje unutrašnjih plovnih puteva („Službeni list SFRJ“, br 50/74, 17/81 i 24/88), u saglasnosti sa saveznim ministrom za finansije",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "42/1992",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1992-10-30"
+    },
+    {
+      "broj": "32/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-06-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "32/1993",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e82208e7-9efb-4519-b003-0b910e0ede6c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e82208e7-9efb-4519-b003-0b910e0ede6c?lawActId=416393",
+    "pis_guid": "e82208e7-9efb-4519-b003-0b910e0ede6c",
+    "pis_id": 416393,
+    "verzija_guid": "12A292DF-26AB-41E2-9AD1-4BC32E64330D",
+    "eli": "/eli/rep/slsrj/ministarstva/tarifa/1992/42/1",
+    "glasnici_u_pis": [
+      "42/1992",
+      "32/1993"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ad4a40dcac418935d544f037ba68dffdf3a8f41a230a9cbdb7c77fd97b752b8e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

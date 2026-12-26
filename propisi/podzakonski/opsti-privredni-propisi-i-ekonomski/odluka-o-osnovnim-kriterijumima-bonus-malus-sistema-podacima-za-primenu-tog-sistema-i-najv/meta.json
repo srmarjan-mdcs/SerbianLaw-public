@@ -1,0 +1,81 @@
+{
+  "id": "odluka-o-osnovnim-kriterijumima-bonus-malus-sistema-podacima-za-primenu-tog-sistema-i-najv",
+  "naziv": "Odluka o osnovnim kriterijumima bonus-malus sistema, podacima za primenu tog sistema i najvišem bonusu",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-obaveznom-osiguranju-u-saobracaju",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-04-16"
+    },
+    {
+      "broj": "60/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-08-16"
+    },
+    {
+      "broj": "84/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-06-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "84/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/50f2ccd6-9041-41ad-96cd-e16014a7ec94",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/50f2ccd6-9041-41ad-96cd-e16014a7ec94?lawActId=430518",
+    "pis_guid": "50f2ccd6-9041-41ad-96cd-e16014a7ec94",
+    "pis_id": 430518,
+    "verzija_guid": "659D0169-4B27-4981-A4EC-EA889D96D8C1",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2010/24/1",
+    "glasnici_u_pis": [
+      "24/2010",
+      "60/2011",
+      "84/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6a5cb880f26b52d6c0810909998b73520454dcfde724380dde491b299dd79a5d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

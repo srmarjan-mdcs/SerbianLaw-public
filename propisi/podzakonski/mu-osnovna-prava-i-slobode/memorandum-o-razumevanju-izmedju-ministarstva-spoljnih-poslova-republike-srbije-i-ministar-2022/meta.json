@@ -1,0 +1,61 @@
+{
+  "id": "memorandum-o-razumevanju-izmedju-ministarstva-spoljnih-poslova-republike-srbije-i-ministar-2022",
+  "naziv": "Memorandum o razumevanju između Ministarstva spoljnih poslova Republike Srbije i Ministarstva spoljnih poslova Republike Indonezije o političkim konsultacijama",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "2. Spoljna politika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-07-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/15f0dab6-711c-46b6-b37d-285887999528",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/15f0dab6-711c-46b6-b37d-285887999528?lawActId=434169",
+    "pis_guid": "15f0dab6-711c-46b6-b37d-285887999528",
+    "pis_id": 434169,
+    "verzija_guid": "9AD03BC2-15AB-452B-857A-FBAC17060724",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2022/3/5",
+    "glasnici_u_pis": [
+      "3/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "104964a3e437a20d274017dc0f17c879ac85b72e2af6e82ca41d15b7ea1511d3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

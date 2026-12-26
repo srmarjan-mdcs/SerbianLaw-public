@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-osnivanju-osnovne-muzicke-skole-kornelije-stankovic-u-trsteniku",
+  "naziv": "Odluka o osnivanju Osnovne muzičke škole „Kornelije Stanković” u Trsteniku",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 9. Zakona o osnovnoj školi („Službeni glasnik RS”, br. 50/92, 53/93, 67/93, 48/94 i 66/94)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "7. Osnovno i predškolsko obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-02-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2b84d4af-6d07-4081-a4e7-443efdcbc926",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2b84d4af-6d07-4081-a4e7-443efdcbc926?lawActId=422366",
+    "pis_guid": "2b84d4af-6d07-4081-a4e7-443efdcbc926",
+    "pis_id": 422366,
+    "verzija_guid": "6E41B3AD-5789-4AA3-8463-14115F65656A",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2002/7/2",
+    "glasnici_u_pis": [
+      "7/2002"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ca354737cd0f766d30e63651c2971adda78e02eef8c92c80c76033609e1a007f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "odluka-o-upotrebi-vojske-srbije-i-drugih-snaga-odbrane-u-multinacionalnim-operacijama-van",
+  "naziv": "Odluka o upotrebi Vojske Srbije i drugih snaga odbrane u multinacionalnim operacijama van granica Republike Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Narodna skupština Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-upotrebi-vojske-srbije-i-drugih-snaga-odbrane-u-multinacionalinim-operacijama-van",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "140"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "94/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-12-27"
+    },
+    {
+      "broj": "16/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-02-27"
+    },
+    {
+      "broj": "35/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-04-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c7db9c2b-25e3-4922-b097-162f7ec819a4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c7db9c2b-25e3-4922-b097-162f7ec819a4?lawActId=439986",
+    "pis_guid": "c7db9c2b-25e3-4922-b097-162f7ec819a4",
+    "pis_id": 439986,
+    "verzija_guid": "a2d9dafc-bf2c-47c7-9275-5ea4da161cef",
+    "eli": "/eli/rep/sgrs/skupstina/odluka/2019/94/1",
+    "glasnici_u_pis": [
+      "94/2019",
+      "16/2023",
+      "35/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a0d1c09a9efac9fffaf6b889046333651750d039a8ba91000f35c7743565878a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

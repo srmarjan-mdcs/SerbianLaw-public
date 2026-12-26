@@ -1,0 +1,72 @@
+{
+  "id": "odluka-o-obrazovanju-saveta-za-koordinaciju-aktivnosti-i-mera-za-rast-bruto-domaceg-proizv",
+  "naziv": "Odluka o obrazovanju Saveta za koordinaciju aktivnosti i mera za rast bruto domaćeg proizvoda",
+  "vrsta": "odluka",
+  "donosilac": "Ha osnovu člana 43. stav 1. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 7/14 – US, 44/14 i 30/18 – dr. zakon), Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-05-09"
+    },
+    {
+      "broj": "57/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-06-26"
+    },
+    {
+      "broj": "68/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-07-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "68/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/af46135a-0f6b-4a0e-ac7f-ecf5e5e85252",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/af46135a-0f6b-4a0e-ac7f-ecf5e5e85252?lawActId=440399",
+    "pis_guid": "af46135a-0f6b-4a0e-ac7f-ecf5e5e85252",
+    "pis_id": 440399,
+    "verzija_guid": "d2dfec79-c8fc-4578-b268-cba93b81745d",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2025/41/1",
+    "glasnici_u_pis": [
+      "41/2025",
+      "57/2026",
+      "68/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "441877e56fc3352253476a39f152bb77dca3291e55af35593bbd411ed8cda42c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

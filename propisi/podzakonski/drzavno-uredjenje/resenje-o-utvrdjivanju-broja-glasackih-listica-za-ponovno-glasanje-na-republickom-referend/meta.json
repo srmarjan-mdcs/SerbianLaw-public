@@ -1,0 +1,92 @@
+{
+  "id": "resenje-o-utvrdjivanju-broja-glasackih-listica-za-ponovno-glasanje-na-republickom-referend",
+  "naziv": "Rešenje o utvrđivanju broja glasačkih listića za ponovno glasanje na republičkom referendumu radi potvrđivanja Akta o promeni Ustava Republike Srbije",
+  "vrsta": "resenje",
+  "donosilac": "Republička izborna komisija",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-referendumu-i-narodnoj-inicijativi",
+      "clanovi": [
+        "21",
+        "79"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "resenje-o-sprovodjenju-ponovnog-glasanja-na-glasackom-mestu-na-kojem-je-ponisteno-glasanje",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zinp",
+      "clanovi": [
+        "60"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o izboru narodnih poslanika",
+      "pis_id": 430385,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "13. Izbori, referendum i narodna inicijativa"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-01-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c41c27a8-d0c6-4ac9-a545-706813d04eac",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c41c27a8-d0c6-4ac9-a545-706813d04eac?lawActId=433483",
+    "pis_guid": "c41c27a8-d0c6-4ac9-a545-706813d04eac",
+    "pis_id": 433483,
+    "verzija_guid": "82B11E58-89CA-4284-8D4A-EC8320567AA9",
+    "eli": "/eli/rep/sgrs/izbornakomisija/resenje/2022/11/2",
+    "glasnici_u_pis": [
+      "11/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9b3655eeb49bd8b542b16c732274b5e5b16fca9a52ca40068530fadf6732d11c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

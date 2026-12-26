@@ -1,0 +1,61 @@
+{
+  "id": "memorandum-o-razumevanju-o-saradnji-u-oblasti-zastite-zivotne-sredine-izmedju-ministarstva",
+  "naziv": "Memorandum o razumevanju o saradnji u oblasti zaštite životne sredine između Ministarstva zaštite životne sredine Republike Srbije i Ministarstva životne sredine Republike Koreje",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "3. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-10-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c6d26479-e2d3-4a2c-aefe-5b9bb2c25741",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c6d26479-e2d3-4a2c-aefe-5b9bb2c25741?lawActId=426786",
+    "pis_guid": "c6d26479-e2d3-4a2c-aefe-5b9bb2c25741",
+    "pis_id": 426786,
+    "verzija_guid": "24825A4B-A987-4595-8A38-F882F8286EC5",
+    "eli": null,
+    "glasnici_u_pis": [
+      "13/2018"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cd50c7f19399f56a7af6304b5fb44d3215c155a53a2f06598aa79d7903bb6e82",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "zakljucak-o-usvajanju-nacionalne-politike-upravljanja-vazdusnim-prostorom",
+  "naziv": "Zaključak  (o usvajanju Nacionalne politike upravljanja vazdušnim prostorom)",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "32"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "69/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-06-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "69/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d669ae81-20ac-417c-9c6c-8a85f7919927",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d669ae81-20ac-417c-9c6c-8a85f7919927?lawActId=434137",
+    "pis_guid": "d669ae81-20ac-417c-9c6c-8a85f7919927",
+    "pis_id": 434137,
+    "verzija_guid": "18C3DA37-8B15-45C8-9589-C76DD2CC107C",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2022/69/1",
+    "glasnici_u_pis": [
+      "69/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "93f3c89cd0d534e9ce7950a8a21d0c8d80143574ab5f36814d6328dc87a96ca8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

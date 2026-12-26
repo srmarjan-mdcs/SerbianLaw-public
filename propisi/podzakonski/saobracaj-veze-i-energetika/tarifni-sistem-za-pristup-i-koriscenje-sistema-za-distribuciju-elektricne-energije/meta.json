@@ -1,0 +1,74 @@
+{
+  "id": "tarifni-sistem-za-pristup-i-koriscenje-sistema-za-distribuciju-elektricne-energije",
+  "naziv": "Tarifni sistem za pristup i korišćenje sistema za distribuciju električne energije",
+  "vrsta": "tarifni",
+  "donosilac": "Savet Agencije za energetiku Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "15",
+        "67",
+        "68"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-01-05"
+    },
+    {
+      "broj": "31/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-03-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9735722e-8b7e-454f-9d3d-ae1901d3de10",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9735722e-8b7e-454f-9d3d-ae1901d3de10?lawActId=419836",
+    "pis_guid": "9735722e-8b7e-454f-9d3d-ae1901d3de10",
+    "pis_id": 419836,
+    "verzija_guid": "ED3C9476-BADF-4E84-875E-3A2855038C1B",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/tarifa/2007/1/2",
+    "glasnici_u_pis": [
+      "1/2007",
+      "31/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1c95f8d1ae7effaa0cbb65683df88bee250f045a9a694b172cf26ddf7c715c08",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-promeni-granice-katastarskih-opstina-brezovica-i-zavlaka",
+  "naziv": "Odluka o promeni granice katastarskih opština Brezovica i Zavlaka",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "84/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-10-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "84/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/13f35a42-ed06-4a82-a7fe-0ece3828ab7a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/13f35a42-ed06-4a82-a7fe-0ece3828ab7a?lawActId=416901",
+    "pis_guid": "13f35a42-ed06-4a82-a7fe-0ece3828ab7a",
+    "pis_id": 416901,
+    "verzija_guid": "7BB424F1-B199-47EF-9A98-72F4CB00D3BB",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2005/84/2",
+    "glasnici_u_pis": [
+      "84/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4e6743c9a2b1a7ae4e118fd5245b52fb9f70cc8d1fc5091818b16fcc95190bb7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

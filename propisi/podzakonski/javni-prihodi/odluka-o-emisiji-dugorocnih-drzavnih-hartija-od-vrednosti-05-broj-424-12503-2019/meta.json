@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-emisiji-dugorocnih-drzavnih-hartija-od-vrednosti-05-broj-424-12503-2019",
+  "naziv": "Odluka o emisiji dugoročnih državnih hartija od vrednosti (05 broj 424-12503/2019)",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnom-dugu",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "5. Emisija državnih zapisa i hartija od vrednosti",
+    "Odluke o emisiji državnih zapisa i hartija od vrednosti objavljene u \"Službenom glasniku Republike Srbije\" u 2019. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-12-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "88/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2ad0ebb9-dc06-4434-8923-1f9121d65b19",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2ad0ebb9-dc06-4434-8923-1f9121d65b19?lawActId=429465",
+    "pis_guid": "2ad0ebb9-dc06-4434-8923-1f9121d65b19",
+    "pis_id": 429465,
+    "verzija_guid": "8BE283C3-F7E1-4053-A88F-039AA166DE2E",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/88/2",
+    "glasnici_u_pis": [
+      "88/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ff6c8ceca28cfe9768b5871d2c095976407f273759f39446c92db9ae94475393",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

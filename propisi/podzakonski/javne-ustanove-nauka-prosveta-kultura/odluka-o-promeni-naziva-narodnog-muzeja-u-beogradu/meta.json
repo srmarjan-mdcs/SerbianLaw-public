@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-promeni-naziva-narodnog-muzeja-u-beogradu",
+  "naziv": "Odluka o promeni naziva Narodnog muzeja u Beogradu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-muzejskoj-delatnosti",
+      "clanovi": [
+        "90"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "13. Biblioteke, muzeji i arhivi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-04-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d38bb97e-05fc-47f0-9a38-85a6e532b99e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d38bb97e-05fc-47f0-9a38-85a6e532b99e?lawActId=433828",
+    "pis_guid": "d38bb97e-05fc-47f0-9a38-85a6e532b99e",
+    "pis_id": 433828,
+    "verzija_guid": "201A4EC3-A46D-4C24-9204-9DC818B75EF0",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/44/1",
+    "glasnici_u_pis": [
+      "44/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2cd358e600771a1b49dfc20f967e746094fe8d7fcd07de18786d141e43663467",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

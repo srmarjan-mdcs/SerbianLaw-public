@@ -1,0 +1,71 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-memoranduma-o-razumevanju-izmedju-vlade-republike-s-2013",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Memoranduma o razumevanju između Vlade Republike Srbije koju predstavlja Ministarstvo odbrane i Vlade Države Kuvajt koju predstavlja Ministarstvo odbrane o zajedničkoj saradnji u oblasti odbrane",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-08-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b699f08e-e517-4291-bb40-2ac09fb2fdc3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b699f08e-e517-4291-bb40-2ac09fb2fdc3?lawActId=408902",
+    "pis_guid": "b699f08e-e517-4291-bb40-2ac09fb2fdc3",
+    "pis_id": 408902,
+    "verzija_guid": "480B0D11-9F07-42AB-A96A-14224F1CFD3F",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2013/10/8",
+    "glasnici_u_pis": [
+      "10/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d3db2295d94328c6f31e2f1740f925d137137fffa48cc738867c880c752d8fb3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 708 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

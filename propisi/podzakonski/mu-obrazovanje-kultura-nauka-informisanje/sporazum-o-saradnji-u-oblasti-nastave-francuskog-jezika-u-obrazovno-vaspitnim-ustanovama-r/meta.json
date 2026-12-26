@@ -1,0 +1,65 @@
+{
+  "id": "sporazum-o-saradnji-u-oblasti-nastave-francuskog-jezika-u-obrazovno-vaspitnim-ustanovama-r",
+  "naziv": "Sporazum o saradnji u oblasti nastave francuskog jezika u obrazovno-vaspitnim ustanovama Republike Srbije",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "1. Obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-09-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6b0fec92-748b-4fc3-878c-83ddc5eafe9b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6b0fec92-748b-4fc3-878c-83ddc5eafe9b?lawActId=429008",
+    "pis_guid": "6b0fec92-748b-4fc3-878c-83ddc5eafe9b",
+    "pis_id": 429008,
+    "verzija_guid": "BB745E49-72F1-4A82-8E4D-151DA959AF66",
+    "eli": "/eli/rep/mu/ministarstva/sporazum/2019/10/4",
+    "glasnici_u_pis": [
+      "10/2019"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9fb84b240ce04ca456ae3f0e87e48de726c4768d165f2a9bcdbe43d645d1f9a6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

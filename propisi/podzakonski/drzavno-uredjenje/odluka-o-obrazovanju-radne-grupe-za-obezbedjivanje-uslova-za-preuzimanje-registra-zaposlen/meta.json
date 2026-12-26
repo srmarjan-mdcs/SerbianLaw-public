@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-obezbedjivanje-uslova-za-preuzimanje-registra-zaposlen",
+  "naziv": "Odluka o obrazovanju Radne grupe za obezbeđivanje uslova za preuzimanje Registra zaposlenih, izabranih, imenovanih, postavljenih i angažovanih lica kod korisnika javnih sredstava od strane Centralnog registra obaveznog socijalnog osiguranja",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-10-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "88/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/26f86c21-bcb4-4150-b272-4782d5ad4f5a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/26f86c21-bcb4-4150-b272-4782d5ad4f5a?lawActId=417888",
+    "pis_guid": "26f86c21-bcb4-4150-b272-4782d5ad4f5a",
+    "pis_id": 417888,
+    "verzija_guid": "787469C7-D5C4-4D7B-A918-E59D1165133C",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2016/88/4",
+    "glasnici_u_pis": [
+      "88/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9b10a1746cc9e1a9f51b8c919e37d1020016975d25e2b01b3de7529db00c2c36",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

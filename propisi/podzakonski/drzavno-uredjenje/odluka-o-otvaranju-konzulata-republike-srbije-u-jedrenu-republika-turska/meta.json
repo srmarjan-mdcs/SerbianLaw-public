@@ -1,0 +1,76 @@
+{
+  "id": "odluka-o-otvaranju-konzulata-republike-srbije-u-jedrenu-republika-turska",
+  "naziv": "Odluka o otvaranju Konzulata Republike Srbije u Jedrenu, Republika Turska",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-07-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "50/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7f7dfb2c-ded3-43fd-a10a-ff73e43820b9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7f7dfb2c-ded3-43fd-a10a-ff73e43820b9?lawActId=428736",
+    "pis_guid": "7f7dfb2c-ded3-43fd-a10a-ff73e43820b9",
+    "pis_id": 428736,
+    "verzija_guid": "15F62CAA-AACE-42E9-8B91-80B49D11FB5E",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/50/1",
+    "glasnici_u_pis": [
+      "50/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "90769acdecca4de5d11b862e24bfae4d18a9b1a5a52d00fff33486f12a669daa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 876 znakova"
+    }
+  ]
+}

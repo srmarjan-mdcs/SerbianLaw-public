@@ -1,0 +1,76 @@
+{
+  "id": "odluka-o-osnivanju-muzeja-jugoslavije-kao-ustanove-u-oblasti-kulture",
+  "naziv": "Odluka o osnivanju Muzeja Jugoslavije kao ustanove u oblasti kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-sluzbama",
+      "clanovi": [
+        "4",
+        "13"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "2. Javne službe i javne ustanove"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "106/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-11-16"
+    },
+    {
+      "broj": "39/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-04-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "39/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/55540c47-f7fc-4898-b706-1cc507bcde84",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/55540c47-f7fc-4898-b706-1cc507bcde84?lawActId=423859",
+    "pis_guid": "55540c47-f7fc-4898-b706-1cc507bcde84",
+    "pis_id": 423859,
+    "verzija_guid": "2F3BA547-3A62-4DAB-A5B6-CEB1210874B3",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2007/106/2",
+    "glasnici_u_pis": [
+      "106/2007",
+      "39/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "57e5da4b596c12b35f93ceb2d5876123d7471a20203f373c95cb73b69875fbe7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

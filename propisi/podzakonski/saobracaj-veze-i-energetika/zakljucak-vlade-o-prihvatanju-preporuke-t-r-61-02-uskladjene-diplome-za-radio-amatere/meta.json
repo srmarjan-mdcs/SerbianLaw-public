@@ -1,0 +1,65 @@
+{
+  "id": "zakljucak-vlade-o-prihvatanju-preporuke-t-r-61-02-uskladjene-diplome-za-radio-amatere",
+  "naziv": "Zaključak Vlade (o prihvatanju Preporuke T/R 61/02 \"Usklađene diplome za radio-amatere\")",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-02-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/05ec7398-0b8b-4245-a058-2e6edc493ad3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/05ec7398-0b8b-4245-a058-2e6edc493ad3?lawActId=419453",
+    "pis_guid": "05ec7398-0b8b-4245-a058-2e6edc493ad3",
+    "pis_id": 419453,
+    "verzija_guid": "86D6FEC7-186D-44BA-BFB0-5B5FF740929A",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2011/7/2",
+    "glasnici_u_pis": [
+      "7/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "21b960d057564b3eaf04a83c6b9b779b74c1f0da7b8a03769e10bfa78465e436",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

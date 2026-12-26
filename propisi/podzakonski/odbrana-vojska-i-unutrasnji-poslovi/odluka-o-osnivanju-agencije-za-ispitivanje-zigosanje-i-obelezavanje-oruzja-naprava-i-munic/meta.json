@@ -1,0 +1,80 @@
+{
+  "id": "odluka-o-osnivanju-agencije-za-ispitivanje-zigosanje-i-obelezavanje-oruzja-naprava-i-munic",
+  "naziv": "Odluka o osnivanju Agencije za ispitivanje, žigosanje i obeležavanje oružja, naprava i municije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-agencijama",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-ispitivanju-zigosanju-i-obelezavanju-oruzja-naprava-i-municije",
+      "clanovi": [
+        "7"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "5. Oružje, municija, opasne i eksplozivne materije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-02-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e3e80e62-8c33-4a1b-9339-8be2e47975d4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e3e80e62-8c33-4a1b-9339-8be2e47975d4?lawActId=429972",
+    "pis_guid": "e3e80e62-8c33-4a1b-9339-8be2e47975d4",
+    "pis_id": 429972,
+    "verzija_guid": "D025586E-DA34-4550-B67A-808659724432",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2020/17/1",
+    "glasnici_u_pis": [
+      "17/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "50e70560c5e380c40738f29646dc9df488ae40f4cc1a0c8ed30250f0c899f74f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "odluka-o-obrazovanju-koordinacione-komisije",
+  "naziv": "Odluka o obrazovanju Koordinacione komisije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [
+        "62"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-inspekcijskom-nadzoru",
+      "clanovi": [
+        "12"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.2 Upravna inspekcija i inspekcijski nadzor"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-06-13"
+    },
+    {
+      "broj": "115/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-19"
+    },
+    {
+      "broj": "40/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-04-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "40/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b6944e1a-288d-43cb-8bf0-dab1b2306091",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b6944e1a-288d-43cb-8bf0-dab1b2306091?lawActId=440059",
+    "pis_guid": "b6944e1a-288d-43cb-8bf0-dab1b2306091",
+    "pis_id": 440059,
+    "verzija_guid": "ccecd661-29a7-459d-9dc5-871aa8a65efd",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2025/49/7",
+    "glasnici_u_pis": [
+      "49/2025",
+      "115/2025",
+      "40/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "31c58b169b84fcc8d6800fe210fc047cc35e9f7a402d8cbe3b8d7364a1e012d7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

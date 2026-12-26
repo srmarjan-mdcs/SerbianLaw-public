@@ -1,0 +1,97 @@
+{
+  "id": "odluka-o-rokovima-za-uskladjivanje-unutrasnjih-akata-banke-o-upravljanju-rizicima-banke-i",
+  "naziv": "Odluka o rokovima za usklađivanje unutrašnjih akata banke o upravljanju rizicima banke i za dostavljanje izveštaja banaka",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "4",
+        "14"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-bankama",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "2. Banke i druge finansijske organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "67/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-05-08"
+    },
+    {
+      "broj": "137/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-11-13"
+    },
+    {
+      "broj": "59/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-06-11"
+    },
+    {
+      "broj": "60/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-06-16"
+    },
+    {
+      "broj": "67/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-06-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "67/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5f98b906-e265-43a7-a101-2e3d7e808069",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5f98b906-e265-43a7-a101-2e3d7e808069?lawActId=434108",
+    "pis_guid": "5f98b906-e265-43a7-a101-2e3d7e808069",
+    "pis_id": 434108,
+    "verzija_guid": "F5FA750B-C5FC-43CA-BFC6-DB6071A68069",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2020/67/4",
+    "glasnici_u_pis": [
+      "67/2020",
+      "137/2020",
+      "59/2021",
+      "60/2021",
+      "67/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "460a844e1f488fbb2ebee7d9cdde76b603a4e0a0411ef7c180934e9f9fe155b1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -395,153 +395,153 @@ o najmanjem broju članova posade za bezbednu plovidbu koje moraju imati brodovi
 
 <a id="cl14-st129"></a>Tegljač koji tegli druga plovila pored posade iz stava 1. ovog člana treba da ima u svim modelima plovidbe još jednog vođu palube.1
 
-<a id="cl14-st130"></a>1Službeni glasnik RS, broj 8/2019
+<a id="cl14-st130"></a>Član 15. 1
 
-<a id="cl14-st131"></a>Član 15. 1
+<a id="cl14-st131"></a>Najmanji broj članova posade za bezbednu plovidbu za brod koji pokreće čvrsto povezani sastav je:1
 
-<a id="cl14-st132"></a>Najmanji broj članova posade za bezbednu plovidbu za brod koji pokreće čvrsto povezani sastav je:1
+<a id="cl14-st132"></a>Vrsta sastava1
 
-<a id="cl14-st133"></a>Vrsta sastava1
+<a id="cl14-st133"></a>Članovi posade1
 
-<a id="cl14-st134"></a>Članovi posade1
+<a id="cl14-st134"></a>Broj članova posade za modele plovidbe A1, A2 i B i za standarde S1 i S21
 
-<a id="cl14-st135"></a>Broj članova posade za modele plovidbe A1, A2 i B i za standarde S1 i S21
+<a id="cl14-st135"></a>A11
 
-<a id="cl14-st136"></a>A11
+<a id="cl14-st136"></a>A21
 
-<a id="cl14-st137"></a>A21
+<a id="cl14-st137"></a>B1
 
-<a id="cl14-st138"></a>B1
+<a id="cl14-st138"></a>S11
 
-<a id="cl14-st139"></a>S11
+<a id="cl14-st139"></a>S21
 
-<a id="cl14-st140"></a>S21
+<a id="cl14-st140"></a>S11
 
-<a id="cl14-st141"></a>S11
+<a id="cl14-st141"></a>S21
 
-<a id="cl14-st142"></a>S21
+<a id="cl14-st142"></a>S11
 
-<a id="cl14-st143"></a>S11
+<a id="cl14-st143"></a>S21
 
-<a id="cl14-st144"></a>S21
+<a id="cl14-st144"></a>1.1
 
-<a id="cl14-st145"></a>1.1
+<a id="cl14-st145"></a>Potiskivač + 1 potisnica1
 
-<a id="cl14-st146"></a>Potiskivač + 1 potisnica1
+<a id="cl14-st146"></a>ili1
 
-<a id="cl14-st147"></a>ili1
+<a id="cl14-st147"></a>sastav dimenzija: L ≤ 116,5 m B ≤ 15 m 1
 
-<a id="cl14-st148"></a>sastav dimenzija: L ≤ 116,5 m B ≤ 15 m 1
+<a id="cl14-st148"></a>Zapovednik1
 
-<a id="cl14-st149"></a>Zapovednik1
+<a id="cl14-st149"></a>1 ili 11
 
-<a id="cl14-st150"></a>1 ili 11
+<a id="cl14-st150"></a>11
 
 <a id="cl14-st151"></a>11
 
 <a id="cl14-st152"></a>11
 
-<a id="cl14-st153"></a>11
+<a id="cl14-st153"></a>1 ili 11
 
-<a id="cl14-st154"></a>1 ili 11
+<a id="cl14-st154"></a>11
 
-<a id="cl14-st155"></a>11
+<a id="cl14-st155"></a>Oficir palube1
 
-<a id="cl14-st156"></a>Oficir palube1
+<a id="cl14-st156"></a>– –1
 
-<a id="cl14-st157"></a>– –1
+<a id="cl14-st157"></a>–1
 
-<a id="cl14-st158"></a>–1
+<a id="cl14-st158"></a>11
 
 <a id="cl14-st159"></a>11
 
-<a id="cl14-st160"></a>11
+<a id="cl14-st160"></a>1 11
 
-<a id="cl14-st161"></a>1 11
+<a id="cl14-st161"></a>11
 
-<a id="cl14-st162"></a>11
+<a id="cl14-st162"></a>Krmar1
 
-<a id="cl14-st163"></a>Krmar1
+<a id="cl14-st163"></a>1 11
 
-<a id="cl14-st164"></a>1 11
+<a id="cl14-st164"></a>11
 
-<a id="cl14-st165"></a>11
+<a id="cl14-st165"></a>–1
 
 <a id="cl14-st166"></a>–1
 
-<a id="cl14-st167"></a>–1
+<a id="cl14-st167"></a>1 1*1
 
-<a id="cl14-st168"></a>1 1*1
+<a id="cl14-st168"></a>11
 
-<a id="cl14-st169"></a>11
+<a id="cl14-st169"></a>Vođa palube1
 
-<a id="cl14-st170"></a>Vođa palube1
+<a id="cl14-st170"></a>– –1
 
-<a id="cl14-st171"></a>– –1
+<a id="cl14-st171"></a>–1
 
 <a id="cl14-st172"></a>–1
 
 <a id="cl14-st173"></a>–1
 
-<a id="cl14-st174"></a>–1
+<a id="cl14-st174"></a>– –1
 
-<a id="cl14-st175"></a>– –1
+<a id="cl14-st175"></a>–1
 
-<a id="cl14-st176"></a>–1
+<a id="cl14-st176"></a>Mornar1
 
-<a id="cl14-st177"></a>Mornar1
+<a id="cl14-st177"></a>1 –1
 
-<a id="cl14-st178"></a>1 –1
+<a id="cl14-st178"></a>–1
 
-<a id="cl14-st179"></a>–1
+<a id="cl14-st179"></a>11
 
-<a id="cl14-st180"></a>11
+<a id="cl14-st180"></a>–1
 
-<a id="cl14-st181"></a>–1
+<a id="cl14-st181"></a>2 11
 
-<a id="cl14-st182"></a>2 11
+<a id="cl14-st182"></a>11
 
-<a id="cl14-st183"></a>11
+<a id="cl14-st183"></a>Pripravnik za mornara1
 
-<a id="cl14-st184"></a>Pripravnik za mornara1
+<a id="cl14-st184"></a>– 21
 
-<a id="cl14-st185"></a>– 21
+<a id="cl14-st185"></a>11
 
 <a id="cl14-st186"></a>11
 
-<a id="cl14-st187"></a>11
+<a id="cl14-st187"></a>21
 
-<a id="cl14-st188"></a>21
+<a id="cl14-st188"></a>– –1
 
-<a id="cl14-st189"></a>– –1
+<a id="cl14-st189"></a>11
 
-<a id="cl14-st190"></a>11
+<a id="cl14-st190"></a>Mašinista ili mašinovođa1
 
-<a id="cl14-st191"></a>Mašinista ili mašinovođa1
+<a id="cl14-st191"></a>– –1
 
-<a id="cl14-st192"></a>– –1
+<a id="cl14-st192"></a>–1
 
 <a id="cl14-st193"></a>–1
 
 <a id="cl14-st194"></a>–1
 
-<a id="cl14-st195"></a>–1
+<a id="cl14-st195"></a>– –1
 
-<a id="cl14-st196"></a>– –1
+<a id="cl14-st196"></a>–1
 
-<a id="cl14-st197"></a>–1
+<a id="cl14-st197"></a>2.1
 
-<a id="cl14-st198"></a>2.1
+<a id="cl14-st198"></a>Potiskivač + 2 potisnice 1
 
-<a id="cl14-st199"></a>Potiskivač + 2 potisnice 1
+<a id="cl14-st199"></a>ili1
 
-<a id="cl14-st200"></a>ili1
+<a id="cl14-st200"></a>plovilo sa sopstvenim pogonom 1
 
-<a id="cl14-st201"></a>plovilo sa sopstvenim pogonom 1
+<a id="cl14-st201"></a>+ 1 potisnica 1
 
-<a id="cl14-st202"></a>+ 1 potisnica 1
+<a id="cl14-st202"></a>Zapovednik1
 
-<a id="cl14-st203"></a>Zapovednik1
+<a id="cl14-st203"></a>11
 
 <a id="cl14-st204"></a>11
 
@@ -549,305 +549,301 @@ o najmanjem broju članova posade za bezbednu plovidbu koje moraju imati brodovi
 
 <a id="cl14-st206"></a>11
 
-<a id="cl14-st207"></a>11
+<a id="cl14-st207"></a>1 ili 11
 
 <a id="cl14-st208"></a>1 ili 11
 
-<a id="cl14-st209"></a>1 ili 11
+<a id="cl14-st209"></a>Oficir palube1
 
-<a id="cl14-st210"></a>Oficir palube1
+<a id="cl14-st210"></a>–1
 
 <a id="cl14-st211"></a>–1
 
-<a id="cl14-st212"></a>–1
+<a id="cl14-st212"></a>11
 
 <a id="cl14-st213"></a>11
 
-<a id="cl14-st214"></a>11
+<a id="cl14-st214"></a>1 11
 
 <a id="cl14-st215"></a>1 11
 
-<a id="cl14-st216"></a>1 11
+<a id="cl14-st216"></a>Krmar1
 
-<a id="cl14-st217"></a>Krmar1
+<a id="cl14-st217"></a>11
 
 <a id="cl14-st218"></a>11
 
-<a id="cl14-st219"></a>11
+<a id="cl14-st219"></a>–1
 
 <a id="cl14-st220"></a>–1
 
-<a id="cl14-st221"></a>–1
+<a id="cl14-st221"></a>1 1*1
 
 <a id="cl14-st222"></a>1 1*1
 
-<a id="cl14-st223"></a>1 1*1
+<a id="cl14-st223"></a>Vođa palube1
 
-<a id="cl14-st224"></a>Vođa palube1
+<a id="cl14-st224"></a>–1
 
 <a id="cl14-st225"></a>–1
 
 <a id="cl14-st226"></a>–1
 
-<a id="cl14-st227"></a>–1
+<a id="cl14-st227"></a>11
 
-<a id="cl14-st228"></a>11
+<a id="cl14-st228"></a>– –1
 
-<a id="cl14-st229"></a>– –1
+<a id="cl14-st229"></a>1 11
 
-<a id="cl14-st230"></a>1 11
+<a id="cl14-st230"></a>Mornar1
 
-<a id="cl14-st231"></a>Mornar1
+<a id="cl14-st231"></a>11
 
-<a id="cl14-st232"></a>11
+<a id="cl14-st232"></a>–1
 
-<a id="cl14-st233"></a>–1
+<a id="cl14-st233"></a>21
 
-<a id="cl14-st234"></a>21
+<a id="cl14-st234"></a>–1
 
-<a id="cl14-st235"></a>–1
+<a id="cl14-st235"></a>2 21
 
-<a id="cl14-st236"></a>2 21
+<a id="cl14-st236"></a>– –1
 
-<a id="cl14-st237"></a>– –1
+<a id="cl14-st237"></a>Pripravnik za mornara1
 
-<a id="cl14-st238"></a>Pripravnik za mornara1
+<a id="cl14-st238"></a>11
 
-<a id="cl14-st239"></a>11
+<a id="cl14-st239"></a>21
 
-<a id="cl14-st240"></a>21
+<a id="cl14-st240"></a>11
 
-<a id="cl14-st241"></a>11
+<a id="cl14-st241"></a>21
 
-<a id="cl14-st242"></a>21
+<a id="cl14-st242"></a>– –1
 
-<a id="cl14-st243"></a>– –1
+<a id="cl14-st243"></a>1 11
 
-<a id="cl14-st244"></a>1 11
+<a id="cl14-st244"></a>Mašinista ili mašinovođa1
 
-<a id="cl14-st245"></a>Mašinista ili mašinovođa1
+<a id="cl14-st245"></a>–1
 
 <a id="cl14-st246"></a>–1
 
 <a id="cl14-st247"></a>–1
 
-<a id="cl14-st248"></a>–1
+<a id="cl14-st248"></a>1 –1
 
 <a id="cl14-st249"></a>1 –1
 
-<a id="cl14-st250"></a>1 –1
+<a id="cl14-st250"></a>3.1
 
-<a id="cl14-st251"></a>3.1
+<a id="cl14-st251"></a>Potiskivač + 3 ili 4 potisnice1
 
-<a id="cl14-st252"></a>Potiskivač + 3 ili 4 potisnice1
+<a id="cl14-st252"></a>ili plovilo sa sopstvenim pogonom 1
 
-<a id="cl14-st253"></a>ili plovilo sa sopstvenim pogonom 1
+<a id="cl14-st253"></a>+ 2 ili 3 potisnice 1
 
-<a id="cl14-st254"></a>+ 2 ili 3 potisnice 1
+<a id="cl14-st254"></a>Zapovednik 1
 
-<a id="cl14-st255"></a>Zapovednik 1
+<a id="cl14-st255"></a>1 ili 11
 
-<a id="cl14-st256"></a>1 ili 11
+<a id="cl14-st256"></a>11
 
 <a id="cl14-st257"></a>11
 
 <a id="cl14-st258"></a>11
 
-<a id="cl14-st259"></a>11
+<a id="cl14-st259"></a>1 ili 11
 
 <a id="cl14-st260"></a>1 ili 11
 
-<a id="cl14-st261"></a>1 ili 11
+<a id="cl14-st261"></a>Oficir palube1
 
-<a id="cl14-st262"></a>Oficir palube1
+<a id="cl14-st262"></a>– –1
 
-<a id="cl14-st263"></a>– –1
+<a id="cl14-st263"></a>–1
 
-<a id="cl14-st264"></a>–1
+<a id="cl14-st264"></a>11
 
 <a id="cl14-st265"></a>11
 
-<a id="cl14-st266"></a>11
+<a id="cl14-st266"></a>1 11
 
 <a id="cl14-st267"></a>1 11
 
-<a id="cl14-st268"></a>1 11
+<a id="cl14-st268"></a>Krmar1
 
-<a id="cl14-st269"></a>Krmar1
+<a id="cl14-st269"></a>1 11
 
-<a id="cl14-st270"></a>1 11
+<a id="cl14-st270"></a>11
 
-<a id="cl14-st271"></a>11
+<a id="cl14-st271"></a>–1
 
 <a id="cl14-st272"></a>–1
 
-<a id="cl14-st273"></a>–1
+<a id="cl14-st273"></a>1 1*1
 
 <a id="cl14-st274"></a>1 1*1
 
-<a id="cl14-st275"></a>1 1*1
+<a id="cl14-st275"></a>Vođa palube1
 
-<a id="cl14-st276"></a>Vođa palube1
+<a id="cl14-st276"></a>– –1
 
-<a id="cl14-st277"></a>– –1
+<a id="cl14-st277"></a>–1
 
 <a id="cl14-st278"></a>–1
 
-<a id="cl14-st279"></a>–1
+<a id="cl14-st279"></a>11
 
-<a id="cl14-st280"></a>11
+<a id="cl14-st280"></a>– –1
 
-<a id="cl14-st281"></a>– –1
+<a id="cl14-st281"></a>1 11
 
-<a id="cl14-st282"></a>1 11
+<a id="cl14-st282"></a>Mornar1
 
-<a id="cl14-st283"></a>Mornar1
+<a id="cl14-st283"></a>2 11
 
-<a id="cl14-st284"></a>2 11
+<a id="cl14-st284"></a>11
 
-<a id="cl14-st285"></a>11
+<a id="cl14-st285"></a>21
 
-<a id="cl14-st286"></a>21
+<a id="cl14-st286"></a>–1
 
-<a id="cl14-st287"></a>–1
+<a id="cl14-st287"></a>2 21
 
-<a id="cl14-st288"></a>2 21
+<a id="cl14-st288"></a>– –1
 
-<a id="cl14-st289"></a>– –1
+<a id="cl14-st289"></a>Pripravnik za mornara1
 
-<a id="cl14-st290"></a>Pripravnik za mornara1
+<a id="cl14-st290"></a>– 21
 
-<a id="cl14-st291"></a>– 21
+<a id="cl14-st291"></a>11
 
 <a id="cl14-st292"></a>11
 
-<a id="cl14-st293"></a>11
+<a id="cl14-st293"></a>21
 
-<a id="cl14-st294"></a>21
+<a id="cl14-st294"></a>1 –1
 
-<a id="cl14-st295"></a>1 –1
+<a id="cl14-st295"></a>2 11
 
-<a id="cl14-st296"></a>2 11
+<a id="cl14-st296"></a>Mašinista ili mašinovođa1
 
-<a id="cl14-st297"></a>Mašinista ili mašinovođa1
+<a id="cl14-st297"></a>1 11
 
-<a id="cl14-st298"></a>1 11
+<a id="cl14-st298"></a>11
 
 <a id="cl14-st299"></a>11
 
 <a id="cl14-st300"></a>11
 
-<a id="cl14-st301"></a>11
+<a id="cl14-st301"></a>1 11
 
 <a id="cl14-st302"></a>1 11
 
-<a id="cl14-st303"></a>1 11
+<a id="cl14-st303"></a>4.1
 
-<a id="cl14-st304"></a>4.1
+<a id="cl14-st304"></a>Potiskivač + više od 4 potisnice1
 
-<a id="cl14-st305"></a>Potiskivač + više od 4 potisnice1
+<a id="cl14-st305"></a>Zapovednik 1
 
-<a id="cl14-st306"></a>Zapovednik 1
+<a id="cl14-st306"></a>1 ili 11
 
-<a id="cl14-st307"></a>1 ili 11
+<a id="cl14-st307"></a>11
 
 <a id="cl14-st308"></a>11
 
 <a id="cl14-st309"></a>11
 
-<a id="cl14-st310"></a>11
+<a id="cl14-st310"></a>1 ili 11
 
 <a id="cl14-st311"></a>1 ili 11
 
-<a id="cl14-st312"></a>1 ili 11
+<a id="cl14-st312"></a>Oficir palube1
 
-<a id="cl14-st313"></a>Oficir palube1
+<a id="cl14-st313"></a>– –1
 
-<a id="cl14-st314"></a>– –1
+<a id="cl14-st314"></a>–1
 
-<a id="cl14-st315"></a>–1
+<a id="cl14-st315"></a>11
 
 <a id="cl14-st316"></a>11
 
-<a id="cl14-st317"></a>11
+<a id="cl14-st317"></a>1 11
 
 <a id="cl14-st318"></a>1 11
 
-<a id="cl14-st319"></a>1 11
+<a id="cl14-st319"></a>Krmar1
 
-<a id="cl14-st320"></a>Krmar1
+<a id="cl14-st320"></a>1 11
 
-<a id="cl14-st321"></a>1 11
+<a id="cl14-st321"></a>11
 
-<a id="cl14-st322"></a>11
+<a id="cl14-st322"></a>–1
 
 <a id="cl14-st323"></a>–1
 
-<a id="cl14-st324"></a>–1
+<a id="cl14-st324"></a>1 1*1
 
 <a id="cl14-st325"></a>1 1*1
 
-<a id="cl14-st326"></a>1 1*1
+<a id="cl14-st326"></a>Vođa palube1
 
-<a id="cl14-st327"></a>Vođa palube1
+<a id="cl14-st327"></a>– –1
 
-<a id="cl14-st328"></a>– –1
+<a id="cl14-st328"></a>11
 
-<a id="cl14-st329"></a>11
+<a id="cl14-st329"></a>–1
 
-<a id="cl14-st330"></a>–1
+<a id="cl14-st330"></a>11
 
-<a id="cl14-st331"></a>11
+<a id="cl14-st331"></a>– –1
 
-<a id="cl14-st332"></a>– –1
+<a id="cl14-st332"></a>1 11
 
-<a id="cl14-st333"></a>1 11
+<a id="cl14-st333"></a>Mornar1
 
-<a id="cl14-st334"></a>Mornar1
+<a id="cl14-st334"></a>3 21
 
-<a id="cl14-st335"></a>3 21
+<a id="cl14-st335"></a>11
 
-<a id="cl14-st336"></a>11
+<a id="cl14-st336"></a>31
 
-<a id="cl14-st337"></a>31
+<a id="cl14-st337"></a>11
 
-<a id="cl14-st338"></a>11
+<a id="cl14-st338"></a>3 31
 
-<a id="cl14-st339"></a>3 31
+<a id="cl14-st339"></a>1 11
 
-<a id="cl14-st340"></a>1 11
+<a id="cl14-st340"></a>Pripravnik za mornara1
 
-<a id="cl14-st341"></a>Pripravnik za mornara1
+<a id="cl14-st341"></a>– 21
 
-<a id="cl14-st342"></a>– 21
+<a id="cl14-st342"></a>11
 
 <a id="cl14-st343"></a>11
 
-<a id="cl14-st344"></a>11
+<a id="cl14-st344"></a>21
 
-<a id="cl14-st345"></a>21
+<a id="cl14-st345"></a>1 –1
 
-<a id="cl14-st346"></a>1 –1
+<a id="cl14-st346"></a>2 11
 
-<a id="cl14-st347"></a>2 11
+<a id="cl14-st347"></a>Mašinista ili mašinovođa1
 
-<a id="cl14-st348"></a>Mašinista ili mašinovođa1
+<a id="cl14-st348"></a>1 11
 
-<a id="cl14-st349"></a>1 11
+<a id="cl14-st349"></a>11
 
 <a id="cl14-st350"></a>11
 
 <a id="cl14-st351"></a>11
 
-<a id="cl14-st352"></a>11
+<a id="cl14-st352"></a>1 11
 
 <a id="cl14-st353"></a>1 11
 
-<a id="cl14-st354"></a>1 11
-
-#### Za brodove u modelu plovidbe B sa standardima S1 i S2 krmar ima ovlašćenje zapovednika.1
-
-###### Član 16 – 1Službeni glasnik RS, broj 8/2019
+###### Član 16 – Za brodove u modelu plovidbe B sa standardima S1 i S2 krmar ima ovlašćenje zapovednika.1
 
 <a id="cl16-st1"></a>Najmanji broj članova posade za bezbednu plovidbu za putnički brod bez kabina za jednodnevne izlete je:
 

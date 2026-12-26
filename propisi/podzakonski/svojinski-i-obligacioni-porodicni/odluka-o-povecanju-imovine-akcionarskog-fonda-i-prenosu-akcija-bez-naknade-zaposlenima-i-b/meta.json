@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-povecanju-imovine-akcionarskog-fonda-i-prenosu-akcija-bez-naknade-zaposlenima-i-b",
+  "naziv": "Odluka o povećanju imovine Akcionarskog fonda i prenosu akcija bez naknade zaposlenima i bivšim zaposlenima „Galenika” a.d. Beograd",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-pravu-na-besplatne-akcije-i-novcanu-naknadu-koju-gradjani-ostvaruju-u-postupku-pri",
+      "clanovi": [
+        "10v"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "2. Privatizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "95/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-12-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2c761fd7-eec8-4a17-9193-36d6661cfd9a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2c761fd7-eec8-4a17-9193-36d6661cfd9a?lawActId=422280",
+    "pis_guid": "2c761fd7-eec8-4a17-9193-36d6661cfd9a",
+    "pis_id": 422280,
+    "verzija_guid": "7F689A11-A2E7-47AA-A28B-E707F947134D",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2010/95/1",
+    "glasnici_u_pis": [
+      "95/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cf02d5649f2f71d66ff18d7841d9a29b54aad838a0581b9cb33958a5dbd56e05",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

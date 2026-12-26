@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-kontnom-okviru-i-sadrzini-racuna-u-kontnom-okviru-za-dobrovoljne-penzijske-fondov",
+  "naziv": "Odluka o Kontnom okviru i sadržini računa u Kontnom okviru za dobrovoljne penzijske fondove",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-racunovodstvu",
+      "clanovi": [
+        "14"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "4. Računovodstvo i revizija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-07-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "93/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/05a7c0d1-c344-4655-a058-58f2c446cd24",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/05a7c0d1-c344-4655-a058-58f2c446cd24?lawActId=430672",
+    "pis_guid": "05a7c0d1-c344-4655-a058-58f2c446cd24",
+    "pis_id": 430672,
+    "verzija_guid": "99DDDEBD-10B9-4E63-A21D-89C91F78627B",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2020/93/14",
+    "glasnici_u_pis": [
+      "93/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5ac3a5a7d6d40acce153c16e08497a16466ddf5dc62af490cc769b0494bf3aa5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

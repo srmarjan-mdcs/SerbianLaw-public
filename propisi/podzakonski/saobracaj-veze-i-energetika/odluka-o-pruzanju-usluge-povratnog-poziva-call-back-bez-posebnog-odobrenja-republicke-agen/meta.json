@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-pruzanju-usluge-povratnog-poziva-call-back-bez-posebnog-odobrenja-republicke-agen",
+  "naziv": "Odluka (o pružanju usluge povratnog poziva (call back) bez posebnog odobrenja Republičke agencije za telekomunikacije)",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor Republičke agencije za telekomunikacije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 9. Zakona o telekomunikacijama („Službeni glasnik RS”, br. 44/03 i 36/06), člana 18. tačka (7) i člana 20. stav 3. tačka (4) Statuta Republičke agencije za telekomunikacije („Službeni glasnik RS”, broj 78/05)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-04-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ebf8c9ea-566a-4a4b-8807-d69558d85dc3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ebf8c9ea-566a-4a4b-8807-d69558d85dc3?lawActId=419479",
+    "pis_guid": "ebf8c9ea-566a-4a4b-8807-d69558d85dc3",
+    "pis_id": 419479,
+    "verzija_guid": "CFB87289-3C63-416B-93A8-21EBB0F2CAEB",
+    "eli": null,
+    "glasnici_u_pis": [
+      "27/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "847db974ccb92231d2c02afe28d7dda0188995f38f8d5939af685b66d939daf2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

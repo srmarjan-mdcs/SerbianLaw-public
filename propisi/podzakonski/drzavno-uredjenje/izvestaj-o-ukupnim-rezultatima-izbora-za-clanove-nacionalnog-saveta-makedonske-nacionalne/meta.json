@@ -1,0 +1,68 @@
+{
+  "id": "izvestaj-o-ukupnim-rezultatima-izbora-za-clanove-nacionalnog-saveta-makedonske-nacionalne",
+  "naziv": "Izveštaj o ukupnim rezultatima izbora za članove Nacionalnog saveta makedonske nacionalne manjine",
+  "vrsta": "izvestaj",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-nacionalnim-savetima-nacionalnih-manjina",
+      "clanovi": [
+        "97a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "111/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-11-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "111/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/92f34f63-a5e5-4db6-bd06-691d2cb99271",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/92f34f63-a5e5-4db6-bd06-691d2cb99271?lawActId=440836",
+    "pis_guid": "92f34f63-a5e5-4db6-bd06-691d2cb99271",
+    "pis_id": 440836,
+    "verzija_guid": "1ec91fa7-8a2a-48e4-8605-5210a765ae68",
+    "eli": "/eli/rep/sgrs/izbornakomisija/izvestaj/2026/111/7",
+    "glasnici_u_pis": [
+      "111/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2a23e9aaffb538e52d088b142428e17ae9a9d3059bb974589b310e53bd413f68",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

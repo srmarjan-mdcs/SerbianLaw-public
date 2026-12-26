@@ -1,0 +1,93 @@
+{
+  "id": "odluka-drzavnog-veca-tuzilaca-a-broj-217-20-o-imenovanju-disciplinskog-tuzioca-i-njegovih",
+  "naziv": "Odluka Državnog veća tužilaca A broj 217/20 (o imenovanju Disciplinskog tužioca i njegovih zamenika i članova Disciplinske komisije i njihovih zamenika)",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "pravilnik-o-disciplinskom-postupku-i-disciplinskoj-odgovornosti-javnih-tuzilaca-i-zamenika",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnom-tuzilastvu",
+      "clanovi": [
+        "13",
+        "106"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o javnom tužilaštvu",
+      "pis_id": 416559,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o Državnom veću tužilaca",
+      "pis_id": 422061,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "2. Tužilaštvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "100/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-07-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "100/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8c7bf49c-01f1-4db7-89a7-338c028c3e63",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8c7bf49c-01f1-4db7-89a7-338c028c3e63?lawActId=430739",
+    "pis_guid": "8c7bf49c-01f1-4db7-89a7-338c028c3e63",
+    "pis_id": 430739,
+    "verzija_guid": "BD7E1A87-EFC0-4EC3-95BB-1CC18FB6F56E",
+    "eli": "/eli/rep/sgrs/pravosudje/odluka/2020/100/1",
+    "glasnici_u_pis": [
+      "100/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "24de7287048f37487db1e99630fda31284aa065ef6720e604a0b99958dd8dc04",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

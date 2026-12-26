@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-raspodeli-sredstava",
+  "naziv": "Odluka o raspodeli sredstava",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "pravilnik-o-nacinu-i-kriterijumima-raspodele-sredstava-za-finansiranje-programa-podrske-ra",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "7. Igre na sreću"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "34/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "34/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a7e6bb1e-c0cd-4724-9868-ff3bf742aba0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a7e6bb1e-c0cd-4724-9868-ff3bf742aba0?lawActId=439967",
+    "pis_guid": "a7e6bb1e-c0cd-4724-9868-ff3bf742aba0",
+    "pis_id": 439967,
+    "verzija_guid": "0c3c52b9-13c7-4c6a-8cc0-05ffb2ff6e78",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2026/34/2",
+    "glasnici_u_pis": [
+      "34/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2a69be6bbfbd0c5f1e9c2eb085c42ee473676c2173d7df9c12690ef0c95f6271",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

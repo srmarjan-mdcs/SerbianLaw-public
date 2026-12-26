@@ -1,0 +1,66 @@
+{
+  "id": "uskladjeni-iznosi-finansijske-garancije-za-obavljanje-delatnosti-upravljanja-otpadom",
+  "naziv": "Usklađeni iznosi finansijske garancije za obavljanje delatnosti upravljanja otpadom",
+  "vrsta": "uskladjeni",
+  "donosilac": "Ministar zaštite životne sredine",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "uredba-o-vrsti-finansijskih-garancija-i-ekvivalentnog-osiguranja-kojim-se-obezbedjuje-obav",
+      "clanovi": [
+        "7"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "15. Upravljanje otpadom"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "28/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "28/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b7e973e4-c85b-4ca7-b023-78e9becf2b58",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b7e973e4-c85b-4ca7-b023-78e9becf2b58?lawActId=438458",
+    "pis_guid": "b7e973e4-c85b-4ca7-b023-78e9becf2b58",
+    "pis_id": 438458,
+    "verzija_guid": "1dcb9c36-909a-4ff4-9bfb-d71d1efa916b",
+    "eli": "/eli/rep/sgrs/ministarstva/iznos/2025/28/1",
+    "glasnici_u_pis": [
+      "28/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "87501c92e01fa89fd0c927d0fb56233bf66f19c1be1da54f7534e694e62d628f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "odluka-o-osnivanju-poljoprivrednog-fakulteta-u-krusevcu-univerziteta-u-nisu",
+  "naziv": "Odluka o osnivanju Poljoprivrednog fakulteta u Kruševcu Univerziteta u Nišu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-visokom-obrazovanju",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-05-12"
+    },
+    {
+      "broj": "53/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-05-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "53/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/31c5597a-0041-4df1-9ed7-7d2e91eb33bf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/31c5597a-0041-4df1-9ed7-7d2e91eb33bf?lawActId=422742",
+    "pis_guid": "31c5597a-0041-4df1-9ed7-7d2e91eb33bf",
+    "pis_id": 422742,
+    "verzija_guid": "C91B6230-AF05-4691-B48D-9C9A067493E0",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2017/46/1",
+    "glasnici_u_pis": [
+      "46/2017",
+      "53/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "24856fc450d984ed073966ae2c60ef0abd1f21976e49481f77157821f1657a83",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

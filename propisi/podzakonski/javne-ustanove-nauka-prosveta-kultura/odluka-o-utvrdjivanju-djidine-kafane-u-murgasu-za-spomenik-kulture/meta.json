@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-utvrdjivanju-djidine-kafane-u-murgasu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju \"Đidine kafane\" u Murgašu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2001. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "32/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "32/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e414693a-9958-4ea2-aeee-58bf8822626a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e414693a-9958-4ea2-aeee-58bf8822626a?lawActId=420923",
+    "pis_guid": "e414693a-9958-4ea2-aeee-58bf8822626a",
+    "pis_id": 420923,
+    "verzija_guid": "08A7F97B-E6D5-4382-8062-1322A2BD0D6F",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2001/32/31",
+    "glasnici_u_pis": [
+      "32/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9c13b7fbb7745b06b3333914b58b7d5c1bc7e32a357d10f2732f88fb5ed5fdeb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[32/2001].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

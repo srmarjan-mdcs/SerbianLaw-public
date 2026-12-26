@@ -1,0 +1,66 @@
+{
+  "id": "uskladjeni-dinarski-neoporezivi-iznosi-poreza-na-dohodak-gradjana-iz-clana-9-stav-1-tac-9",
+  "naziv": "Usklađeni dinarski neoporezivi iznosi poreza na dohodak građana iz člana 9. stav 1. tač. 9), 12), 13), 29), 30) i 31), člana 12b st. 1. i 2, člana 18. stav 1. tač. 1), 2), 5), 7), 8), 9) i 9a), člana 21a stav 2, člana 83. stav 4. tačka 1) i člana 85. stav 1. tačka 11) Zakona o porezu na dohodak građana godišnjim indeksom potrošačkih cena u 2025. godini",
+  "vrsta": "uskladjeni",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-porezu-na-dohodak-gradjana",
+      "clanovi": [
+        "12a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-01-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f607b3de-a17b-458d-a1ca-43fa7c19436a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f607b3de-a17b-458d-a1ca-43fa7c19436a?lawActId=439649",
+    "pis_guid": "f607b3de-a17b-458d-a1ca-43fa7c19436a",
+    "pis_id": 439649,
+    "verzija_guid": "52e3d41f-c4db-45db-8ff1-4573ca5e600a",
+    "eli": "/eli/rep/sgrs/vlada/iznos/2026/6/1",
+    "glasnici_u_pis": [
+      "6/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fb4e02ada921833a8b15f139f06093b2a793b6cfdf2857aae9014e4f5397b35d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "memorandum-o-saradnji-u-oblasti-postanskog-i-telekomunikacionog-saobracaja-izmedju-minista",
+  "naziv": "Memorandum o saradnji u oblasti poštanskog i telekomunikacionog saobraćaja između Ministarstva trgovine, turizma i telekomunikacija Republike Srbije i Ministarstva saobraćaja i veza Republike Srpske",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "5. Elektronske komunikacije i poštanski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-11-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9caf8beb-72f8-4f5a-83b6-d1aaead7c4a7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9caf8beb-72f8-4f5a-83b6-d1aaead7c4a7?lawActId=424395",
+    "pis_guid": "9caf8beb-72f8-4f5a-83b6-d1aaead7c4a7",
+    "pis_id": 424395,
+    "verzija_guid": "6C203AD6-C146-4085-857E-CECB41FD0D23",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2017/11/1",
+    "glasnici_u_pis": [
+      "11/2017"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "56ce890196d733caad7d2d4963d8cec51d3d035bc2b4e0407ac62483b9440c62",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

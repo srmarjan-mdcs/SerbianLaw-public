@@ -1,0 +1,1568 @@
+{
+ "akt": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje",
+ "verzija": "82/2024",
+ "uvod": [
+  "Na osnovu člana 147. stav 3, člana 150. stav 3. i člana 151. stav 4. Zakona o osiguranju („Službeni glasnik RS”, br. 139/14) i člana 15. stav 1. Zakona o Narodnoj banci Srbije („Službeni glasnik RS”, br. 72/03, 55/04, 85/05 – dr. zakon, 44/10, 76/12, 106/12, 14/15 i 40/15 – odluka US),",
+  "Izvršni odbor Narodne banke Srbije donosi",
+  "ODLUKU",
+  "o sistemu upravljanja u društvu za osiguranje/reosiguranje",
+  "\"Službeni glasnik RS\", br. 51 od 12. juna 2015, 29 od 13. aprila 2018, 84 od 12. juna 2020, 94 od 5. avgusta 2022, 82 od 11. oktobra 2024."
+ ],
+ "sluzbeni_glasnik": [
+  "51/2015",
+  "29/2018",
+  "84/2020",
+  "94/2022",
+  "82/2024"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Uvodne odredbe",
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Ovom odlukom propisuju se način uređivanja sistema upravljanja u društvu za osiguranje/reosiguranje (u daljem tekstu: društvo), vrste rizika u obavljanju delatnosti osiguranja, bliži uslovi i način identifikacije, merenja i praćenja ovih rizika i upravljanja tim rizicima, bliži uslovi i način uređivanja i sprovođenja sistema internih kontrola društva i uslovi za poveravanje pojedinih poslova društva trećim licima.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-1/st-1"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Sistem upravljanja u društvu (u daljem tekstu: sistem upravljanja), u skladu sa Zakonom o osiguranju (u daljem tekstu: Zakon) i ovom odlukom, obuhvata sledeće funkcije:",
+     "tacke": [
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-2/st-1/t-1",
+       "tekst": "1) upravljanje rizicima;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-2/st-1/t-2",
+       "tekst": "2) sistem internih kontrola;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-2/st-1/t-3",
+       "tekst": "3) internu reviziju;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-2/st-1/t-4",
+       "tekst": "4) aktuarstvo."
+      }
+     ],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-2/st-1"
+    },
+    {
+     "tekst": "Društvo je dužno da obezbedi jasnu podelu funkcija iz stava 1. ove tačke i spreči sukob interesa u njihovom obavljanju.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-2/st-2"
+    },
+    {
+     "tekst": "Ovlašćenja i odgovornosti u vezi sa sistemom upravljanja utvrđuju se tako da zaposleni koji su na operativnom nivou odgovorni za preuzimanje rizika ili upravljanje njima ne mogu istovremeno obavljati poslove nadzora, odnosno kontrole.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-2/st-3"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Nadzorni odbor društva odgovoran je za uspostavljanje efikasnog sistema upravljanja kojim se obezbeđuje upravljanje poslovima društva u skladu s načelom opreznog i savesnog postupanja, kao i za nadzor nad tim sistemom, koji naročito obuhvata praćenje i procenu njegove adekvatnosti, kao i unapređenje tog sistema.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-3/st-1"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Sistem upravljanja treba da bude proporcionalan prirodi, opsegu i složenosti poslova koji se obavljaju u društvu, kao i veličini i organizacionoj strukturi društva, obimu aktivnosti i vrstama osiguranja koje društvo obavlja (načelo proporcionalnosti).",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-4/st-1"
+    },
+    {
+     "tekst": "Načelom proporcionalnosti iz stava 1. ove tačke društvo se rukovodi u primeni pojedinačnih metoda i tehnika upravljanja rizicima i u određivanju učestalosti i detaljnosti pojedinačnih analiza poslovanja radi preduzimanja neophodnih mera kako bi obezbedilo kontinuitet i zakonitost u svom poslovanju.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-4/st-2"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Vrste rizika u obavljanju delatnosti osiguranja",
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Društvo je u svom poslovanju izloženo ili može biti izloženo naročito sledećim rizicima:",
+     "tacke": [
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-5/st-1/t-1",
+       "tekst": "1) riziku osiguranja;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-5/st-1/t-2",
+       "tekst": "2) tržišnom riziku;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-5/st-1/t-3",
+       "tekst": "3) riziku neispunjenja obaveza druge ugovorne strane;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-5/st-1/t-4",
+       "tekst": "4) riziku likvidnosti;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-5/st-1/t-5",
+       "tekst": "5) operativnom riziku;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-5/st-1/t-6",
+       "tekst": "6) pravnom riziku;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-5/st-1/t-7",
+       "tekst": "7) drugim značajnim rizicima."
+      }
+     ],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-5/st-1"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Rizik osiguranja je rizik gubitka ili nepovoljne promene vrednosti obaveza iz osiguranja usled nemogućnosti društva da apsorbuje preuzete rizike svojstvene delatnosti osiguranja.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-6/st-1"
+    },
+    {
+     "tekst": "Rizik iz stava 1. ove tačke naročito obuhvata:",
+     "tacke": [
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-6/st-2/t-1",
+       "tekst": "1) rizik neadekvatno određene premije;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-6/st-2/t-2",
+       "tekst": "2) rizik neadekvatnog obrazovanja tehničkih rezervi društva;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-6/st-2/t-3",
+       "tekst": "3) rizik osiguranja koji proizlazi iz katastrofalnih događaja;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-6/st-2/t-4",
+       "tekst": "4) posebne rizike životnog i neživotnog osiguranja koji proizlaze iz sledećih promena:"
+      }
+     ],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-6/st-2"
+    },
+    {
+     "tekst": "– promene visine, trenda (tendencije) i volatilnosti (odstupanja od očekivanog) stopa smrtnosti (rizik smrtnosti i rizik dugovečnosti),",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-6/st-3"
+    },
+    {
+     "tekst": "– promene visine, trenda i volatilnosti stopa isteka, raskida, obnove i otkupa ugovora o osiguranju (rizik isteka osiguranja),",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-6/st-4"
+    },
+    {
+     "tekst": "– promene visine, trenda i volatilnosti stopa invalidnosti i bolesti (rizik oboljevanja),",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-6/st-5"
+    },
+    {
+     "tekst": "– promene momenta nastanka i učestalosti osiguranih slučajeva, kao i visine isplate pri nastanku tih slučajeva;",
+     "tacke": [
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-6/st-6/t-1",
+       "tekst": "5) rizik neadekvatne procene rizika koji se preuzima u osiguranje;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-6/st-6/t-2",
+       "tekst": "6) rizik neadekvatnog određivanja nivoa samopridržaja društva ili preuzimanje rizika većih od iznosa samopridržaja društva, odnosno neprenošenje viška rizika iznad samopridržaja društva u saosiguranje, reosiguranje odnosno retrocesiju;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-6/st-6/t-3",
+       "tekst": "7) ostale rizike osiguranja (profesionalne i tehničke) koji zavise od prirode, obima i složenosti poslovanja društva."
+      }
+     ],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-6/st-6"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Tržišni rizik je rizik gubitka ili nepovoljne promene u finansijskom stanju društva koji direktno ili indirektno proističu iz nepovoljnih promena na tržištu, i to pre svega na tržištu osiguranja i finansijskom tržištu.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-7/st-1"
+    },
+    {
+     "tekst": "Rizik iz stava 1. ove tačke naročito obuhvata:",
+     "tacke": [
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-7/st-2/t-1",
+       "tekst": "1) rizik promene kamatnih stopa;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-7/st-2/t-2",
+       "tekst": "2) rizik promene cena hartija od vrednosti;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-7/st-2/t-3",
+       "tekst": "3) rizik promene cena nepokretnosti;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-7/st-2/t-4",
+       "tekst": "4) rizik promene vrednosti investicionih jedinica otvorenih alternativnih investicionih fondova;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-7/st-2/t-5",
+       "tekst": "5) rizik prinosa;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-7/st-2/t-6",
+       "tekst": "6) devizni rizik;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-7/st-2/t-7",
+       "tekst": "7) rizik konkurencije;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-7/st-2/t-8",
+       "tekst": "8) rizik neadekvatnog prilagođavanja zahtevima korisnika usluge osiguranja;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-7/st-2/t-9",
+       "tekst": "9) ostale tržišne rizike koji zavise od prirode, obima i složenosti poslovanja društva."
+      }
+     ],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-7/st-2"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Rizik neispunjenja obaveza druge ugovorne strane jeste rizik nemogućnosti društva da u celini ili delimično naplati potraživanja po raznim osnovima, naročito usled promene kreditnog položaja izdavaoca hartija od vrednosti, odnosno drugih ugovornih strana.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-8/st-1"
+    },
+    {
+     "tekst": "Rizik iz stava 1. ove tačke proizlazi naročito iz koncentracije izloženosti drugoj ugovornoj strani, kad je potencijalni gubitak toliko veliki da ugrožava solventnost ili finansijski položaj društva – rizik koncentracije.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-8/st-2"
+    },
+    {
+     "tekst": "Rizik iz stava 1. ove tačke naročito obuhvata:",
+     "tacke": [
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-8/st-3/t-1",
+       "tekst": "1) rizik nemogućnosti naplate investiranih sredstava društva;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-8/st-3/t-2",
+       "tekst": "2) rizik nemogućnosti naplate prinosa od investiranih sredstava društva, odnosno po osnovu zakupa;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-8/st-3/t-3",
+       "tekst": "3) rizik nemogućnosti naplate potraživanja od druge ugovorne strane po osnovu osiguranja, saosiguranja, reosiguranja i retrocesije;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-8/st-3/t-4",
+       "tekst": "4) ostale rizike neispunjenja obaveza druge ugovorne strane koji zavise od prirode, obima i složenosti poslovanja društva."
+      }
+     ],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-8/st-3"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Rizik likvidnosti je rizik nemogućnosti društva da unovči svoja ulaganja i drugu imovinu kako bi u celini i blagovremeno podmirilo svoje dospele i buduće finansijske obaveze.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-9/st-1"
+    },
+    {
+     "tekst": "Rizik iz stava 1. ove tačke naročito obuhvata:",
+     "tacke": [
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-9/st-2/t-1",
+       "tekst": "1) rizik neadekvatnog upravljanja imovinom i obavezama (Asset Liability Management – ALM);"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-9/st-2/t-2",
+       "tekst": "2) rizik pogrešne procene, evidentiranja, prezentovanja i obelodanjivanja vrednosti imovine i izvora sredstava društva, kao i njihovih prihoda, rashoda i rezultata poslovanja;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-9/st-2/t-3",
+       "tekst": "3) rizik nemogućnosti prodaje imovine društva po knjigovodstvenoj vrednosti, kao i nemogućnosti naplate od izvršene prodaje te imovine;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-9/st-2/t-4",
+       "tekst": "4) rizik ročne neusklađenosti sredstava i njihovih izvora, a posebno u delu neusklađenosti sredstava tehničkih rezervi i tehničkih rezervi;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-9/st-2/t-5",
+       "tekst": "5) rizik nemogućnosti izmirivanja obaveza po osnovu osiguranja i po drugim osnovima;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-9/st-2/t-6",
+       "tekst": "6) ostale rizike likvidnosti koji zavise od prirode, obima i složenosti poslovanja društva."
+      }
+     ],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-9/st-2"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Operativni rizik je mogućnost nastanka negativnih efekata na poslovanje društva zbog propusta (nenamernih i namernih) u radu zaposlenih i organa društva, neodgovarajućih internih procedura i procesa u društvu, neadekvatnog upravljanja informacionim, odnosno drugim sistemima, kao i usled nepredvidljivih spoljnih događaja.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-10/st-1"
+    },
+    {
+     "tekst": "Rizik iz stava 1. ove tačke naročito obuhvata:",
+     "tacke": [
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-10/st-2/t-1",
+       "tekst": "1) rizik pogrešnog, odnosno neodgovarajućeg izbora članova izvršnog, odnosno nadzornog odbora, kao i lica kojima je povereno rukovođenje pojedinim poslovima društva;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-10/st-2/t-2",
+       "tekst": "2) rizik pogrešnog, odnosno neadekvatnog izbora, rasporeda i postavljanja zaposlenih u društvu (kvalifikaciono i brojno);"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-10/st-2/t-3",
+       "tekst": "3) rizik neadekvatne organizacije poslovanja društva;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-10/st-2/t-4",
+       "tekst": "4) rizik pogrešnog i ekonomski štetnog ugovaranja poslova;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-10/st-2/t-5",
+       "tekst": "5) rizik prevara, zloupotreba i drugih nezakonitih aktivnosti lica iz odredbe pod 1) ovog stava i zaposlenih u društvu;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-10/st-2/t-6",
+       "tekst": "6) rizik ugovaranja, organizovanja i obavljanja poslova osiguranja suprotno pravilima struke osiguranja;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-10/st-2/t-7",
+       "tekst": "7) rizik odsustva odgovarajućeg sistema internih kontrola, procedura i postupaka rada;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-10/st-2/t-8",
+       "tekst": "8) ostale operativne rizike koji zavise od prirode, obima i složenosti poslovanja društva."
+      }
+     ],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-10/st-2"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Pravni rizik je mogućnost nastanka negativnih efekata na finansijski rezultat i kapital društva usled propuštanja usklađivanja poslovanja i akata društva s propisima.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-11/st-1"
+    },
+    {
+     "tekst": "Ovaj rizik naročito obuhvata:",
+     "tacke": [
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-11/st-2/t-1",
+       "tekst": "1) rizik nalaganja mera, odnosno izricanja kazne od strane Narodne banke Srbije, odnosno sankcija drugog nadležnog organa;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-11/st-2/t-2",
+       "tekst": "2) rizik koji potiče od ugovora koji se ne mogu u celini ili delimično izvršiti (npr. ništavi ugovori);"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-11/st-2/t-3",
+       "tekst": "3) rizik mogućih gubitaka iz sporova;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-11/st-2/t-4",
+       "tekst": "4) rizik od pranja novca i finansiranja terorizma;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-11/st-2/t-5",
+       "tekst": "5) ostale pravne rizike koji zavise od prirode, obima i složenosti poslovanja društva."
+      }
+     ],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-11/st-2"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-11"
+  },
+  {
+   "broj": "11a",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Rizik od pranja novca i finansiranja terorizma je rizik mogućeg nastanka negativnih efekata na finansijski rezultat, kapital ili reputaciju društva usled korišćenja društva (neposrednog ili posrednog korišćenja poslovnog odnosa, transakcije, usluge ili proizvoda društva) u svrhu pranja novca i/ili finansiranje terorizma.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-11a/st-1"
+    },
+    {
+     "tekst": "Rizik od pranja novca i finansiranja terorizma nastaje naročito kao posledica propuštanja usklađivanja poslovanja društva sa zakonom, propisima i unutrašnjim aktima društva kojima se uređuje sprečavanje pranja novca i finansiranja terorizma, odnosno kao posledica međusobne neusklađenosti njegovih unutrašnjih akata kojima se uređuje postupanje društva i njegovih zaposlenih u vezi sa sprečavanjem pranja novca i finansiranja terorizma.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-11a/st-2"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-11a"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Drugi značajni rizici su ostali rizici koji zavise od prirode, obima i složenosti poslovanja društva, a koji naročito obuhvataju:",
+     "tacke": [
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-12/st-1/t-1",
+       "tekst": "1) reputacioni rizik, koji proističe iz umanjenog poverenja javnosti u poslovanje društva;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-12/st-1/t-2",
+       "tekst": "2) strateški rizik, koji predstavlja mogućnost nastanka negativnih efekata na finansijski rezultat ili kapital društva usled nepostojanja odgovarajućih politika i strategija društva, te njihovog neadekvatnog sprovođenja, kao i usled promena u okruženju u kome društvo posluje, odnosno izostanka odgovarajućeg reagovanja društva na te promene;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-12/st-1/t-3",
+       "tekst": "3) rizike koji nastaju pri uvođenju novih proizvoda osiguranja, uključujući i nove aktivnosti u vezi s procesima i sistemima u društvu;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-12/st-1/t-4",
+       "tekst": "4) rizike koji nastaju po osnovu poslova koje je društvo poverilo trećim licima;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-12/st-1/t-5",
+       "tekst": "5) ostale značajne rizike koji zavise od prirode, obima i složenosti poslovanja društva."
+      }
+     ],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-12/st-1"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Upravljanje rizicima",
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Društvo je dužno da uspostavi sveobuhvatno, pouzdano i efikasno upravljanje rizicima, koje je uključeno u sve njegove poslovne aktivnosti, na način koji mu omogućava da upravlja rizicima iz tačke 5. ove odluke, i to tako da obezbedi trajno održavanje stepena izloženosti rizicima na nivou koji neće ugroziti imovinu i poslovanje društva, odnosno koji će obezbediti zaštitu prava i interesa korisnika usluge osiguranja.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-13/st-1"
+    },
+    {
+     "tekst": "Društvo je dužno da uspostavi, dokumentuje i primenjuje strategije, politike, procese i procedure za upravljanje rizicima i obezbedi njihovo sprovođenje, kao i da redovno preispituje politike, procese i procedure za upravljanje rizicima, u skladu s promenama stepena izloženosti rizicima.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-13/st-2"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Nadzorni odbor društva donosi strategiju upravljanja rizicima, kao deo poslovne strategije društva, kojom se jasno definišu upravljanje rizicima, spremnost društva za preuzimanje rizika i politike upravljanja rizicima, a koja naročito sadrži:",
+     "tacke": [
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-14/st-1/t-1",
+       "tekst": "1) opis rizika kojima je društvo izloženo ili kojima može biti izloženo, prihvatljive limite izloženosti rizicima s procenom sposobnosti društva da podnese rizik (rizični profil);"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-14/st-1/t-2",
+       "tekst": "2) ciljeve i načela politika upravljanja rizicima;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-14/st-1/t-3",
+       "tekst": "3) opis sistema izveštavanja o rizicima i njihovoj međuzavisnosti;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-14/st-1/t-4",
+       "tekst": "4) unutrašnju organizaciju upravljanja rizicima sa opisom obaveza i odgovornosti zaposlenih i drugih lica;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-14/st-1/t-5",
+       "tekst": "5) vezu između procene ukupno potrebne solventnosti i rizičnog profila društva."
+      }
+     ],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-14/st-1"
+    },
+    {
+     "tekst": "Nadzorni odbor društva dužan je da redovno prati realizaciju strategije upravljanja rizicima, da najmanje jednom godišnje preispituje tu strategiju, njenu usklađenost s rizičnim profilom društva, ostalim elementima poslovne strategije društva i drugim relevantnim parametrima, kao i da izmeni, odnosno dopuni strategiju upravljanja rizicima u slučaju značajnih promena rizičnog profila društva.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-14/st-2"
+    },
+    {
+     "tekst": "Strategija upravljanja rizicima sastavni je deo poslovnog plana društva.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-14/st-3"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Politike upravljanja rizicima obuhvataju barem aktivnosti navedene u članu 148. stav 2. Zakona, u skladu s rizičnim profilom društva.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15/st-1"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15"
+  },
+  {
+   "broj": "15a",
+   "naslov": "Način identifikovanja, procene i upravljanja rizikom od pranja novca i finansiranja terorizma",
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Društvo je dužno da uspostavljenim sistemom za upravljanje rizicima naročito obuhvati:",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15a/st-1"
+    },
+    {
+     "tekst": "– uslove i proces imenovanja lica zaduženih za izvršavanje obaveza iz zakona i drugih propisa kojima se uređuje sprečavanje pranja novca i finansiranja terorizma, a koji su odgovorni i za podnošenje izveštaja izvršnom odboru društva, kao i iniciranje i predlaganje odgovarajućih mera za unapređenje sistema za sprečavanje i otkrivanje pranja novca i/ili finansiranja terorizma;",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15a/st-2"
+    },
+    {
+     "tekst": "– obavezu svih organizacionih jedinica u društvu da licima iz alineje prve ovog stava obezbede pomoć i podršku pri vršenju poslova iz te alineje;",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15a/st-3"
+    },
+    {
+     "tekst": "– proces izrade analize rizika od pranja novca i finansiranja terorizma, koja obuhvata i način na koji se ta analiza uzima u obzir pri odlučivanju o preuzimanju drugih rizika, odnosno o uvođenju novih proizvoda društva;",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15a/st-4"
+    },
+    {
+     "tekst": "– postupke i mehanizme za otkrivanje sumnjivih transakcija i/ili klijenata i postupke za dostavljanje informacija, podataka i dokumentacije nadležnom organu;",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15a/st-5"
+    },
+    {
+     "tekst": "– vođenje evidencija o klijentima, poslovnim odnosima i transakcijama, zaštitu i čuvanje podataka iz tih evidencija;",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15a/st-6"
+    },
+    {
+     "tekst": "– zaštitu od neovlašćenog odavanja podataka o licima iz alineje prve ovog stava i drugih postupaka koji mogu uticati na neometano vršenje njihovih dužnosti.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15a/st-7"
+    },
+    {
+     "tekst": "Društvo je dužno da, za potrebe identifikovanja, merenja i procene rizika od pranja novca i finansiranja terorizma, izradi analizu rizika za svaku grupu ili vrstu klijenta, poslovnog odnosa, usluge koju pruža, odnosno transakcije.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15a/st-8"
+    },
+    {
+     "tekst": "Društvo je dužno da obezbedi da proces identifikovanja, merenja i procene rizika od pranja novca i finansiranja terorizma obuhvati najmanje sledeće aktivnosti:",
+     "tacke": [
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15a/st-9/t-1",
+       "tekst": "1) utvrđivanje prihvatljivosti klijenta prema stepenu rizika od pranja novca i finansiranja terorizma pri uspostavljanju poslovnog odnosa i u toku njegovog trajanja;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15a/st-9/t-2",
+       "tekst": "2) utvrđivanje kategorije rizika klijenata, usluga, proizvoda i transakcija prema faktorima rizika u odnosu na rizik od pranja novca i finansiranja terorizma;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15a/st-9/t-3",
+       "tekst": "3) poznavanje klijenta i redovno praćenje njegovog poslovanja, uključujući proveru usklađenosti aktivnosti klijenta s prirodom poslovnog odnosa i uobičajenim obimom i vrstom njegovog poslovanja, kao i eventualnu promenu njegove kategorije rizika;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15a/st-9/t-4",
+       "tekst": "4) određivanje proizvoda ili usluga koje društvo neće pružati klijentima određene kategorije rizika."
+      }
+     ],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15a/st-9"
+    },
+    {
+     "tekst": "Društvo je dužno da pri proceni izloženosti riziku od pranja novca i finansiranja terorizma naročito uzme u obzir složenost organizacione strukture društva, broj zaposlenih neposredno zaduženih za obavljanje poslova u vezi sa sprečavanjem pranja novca i finansiranja terorizma u odnosu na ukupan broj zaposlenih, broj zaposlenih koji su u neposrednom kontaktu s klijentima, način organizacije poslova i odgovornosti, kao i dinamiku zapošljavanja novih kadrova i kvalitet obuke.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15a/st-10"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15a"
+  },
+  {
+   "broj": "15b",
+   "naslov": "Upravljanje rizicima koji nastaju po osnovu uvođenja novih proizvoda",
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Društvo je dužno da upravljanjem rizicima blagovremeno obuhvati i sve rizike koji nastaju po osnovu uvođenja novih proizvoda životnih osiguranja i aktivnosti u vezi s procesima i sistemima u društvu, uključujući i rizik od pranja novca i finansiranja terorizma.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15b/st-1"
+    },
+    {
+     "tekst": "Pod novim proizvodom podrazumevaju se i značajno izmenjeni proizvodi i aktivnosti iz stava 1. ove tačke.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15b/st-2"
+    },
+    {
+     "tekst": "Društvo odgovarajućim unutrašnjim aktima utvrđuje šta se smatra novim proizvodima (uključujući i značajno izmenjene proizvode) i uređuje proces donošenja odluke o uvođenju tih proizvoda.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15b/st-3"
+    },
+    {
+     "tekst": "Društvo je dužno da, pre uvođenja novog proizvoda, izvrši analizu:",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15b/st-4"
+    },
+    {
+     "tekst": "– svih rizika koji mogu nastati kao posledica tog uvođenja;",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15b/st-5"
+    },
+    {
+     "tekst": "– uticaja tog uvođenja na rizični profil društva;",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15b/st-6"
+    },
+    {
+     "tekst": "– uticaja tog uvođenja na mogućnost adekvatnog upravljanja rizicima koji nastaju po tom osnovu.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15b/st-7"
+    },
+    {
+     "tekst": "Pri donošenju odluke iz stava 3. ove tačke, društvo uzima u obzir i rezultate analize iz stava 4. te tačke.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15b/st-8"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15b"
+  },
+  {
+   "broj": "15v",
+   "naslov": "Politika naknada, zarada i drugih primanja",
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Društvo je dužno da utvrdi i sprovodi adekvatnu i transparentnu politiku naknada, zarada i drugih primanja zaposlenih u društvu.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15v/st-1"
+    },
+    {
+     "tekst": "Smatra se da je politika iz stava 1. ove tačke adekvatna ako ispunjava sledeće uslove:",
+     "tacke": [
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15v/st-2/t-1",
+       "tekst": "1) zasnovana je na sprovođenju akata poslovne politike i poslovne strategije društva, kao i strategije i politika za upravljanje rizicima;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15v/st-2/t-2",
+       "tekst": "2) podstiče razumno i oprezno preuzimanje rizika;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15v/st-2/t-3",
+       "tekst": "3) usklađena je s dugoročnim interesima i rezultatima društva u celini;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15v/st-2/t-4",
+       "tekst": "4) obuhvata mere za izbegavanje sukoba interesa."
+      }
+     ],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15v/st-2"
+    },
+    {
+     "tekst": "Društvo politikom naknada, zarada i drugih primanja iz stava 1. ove tačke podstiče razumno i oprezno preuzimanje rizika ako uzima u obzir unutrašnju organizaciju ovog društva, kao i prirodu, obim i složenost svih vrsta rizika kojima je izloženo ili može biti izloženo po osnovu pojedinih aktivnosti.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15v/st-3"
+    },
+    {
+     "tekst": "Društvo je dužno da obezbedi da sistem naknada, zarada i drugih primanja, uključujući i nagrade i bonuse zaposlenih ispunjava sledeće uslove:",
+     "tacke": [
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15v/st-4/t-1",
+       "tekst": "1) da je zasnovan na ostvarenju poslovnih ciljeva i proporcionalan, što podrazumeva da su naknade, zarade i druga primanja, uključujući i nagrade i bonuse zaposlenih, usklađeni sa utvrđenim odgovornostima, dužnostima i poslovima lica kome se isplaćuju u Republici Srbiji, kao i da se najveći iznos sredstava namenjenih za isplatu bonusa i nagrada određuje u skladu sa stepenom ostvarenja poslovnih ciljeva društva (uključujući i znatno smanjenje ili ukidanje tih sredstava, odnosno njihovog dela koji se odnosi na određene zaposlene – u slučaju da poslovni ciljevi nisu ostvareni kako je planirano);"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15v/st-4/t-2",
+       "tekst": "2) da je usklađen s periodom na koji se rizik odnosi, odnosno da dinamika nagrađivanja odgovara tom periodu."
+      }
+     ],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15v/st-4"
+    },
+    {
+     "tekst": "Društvo je dužno da obezbedi da politika iz stava 1. ove tačke bude u skladu sa odredbama zakona i statuta, kao i poslovnom etikom, a da naknade, zarade i druga primanja koja se isplaćuju u skladu s tom politikom, naročito ako se isplaćuju članovima uprave društva, nosiocima funkcija sistema upravljanja i drugim zaposlenima čije aktivnosti mogu imati značajan uticaj na rizični profil društva, ne ugrožavaju sposobnost društva da obezbedi adekvatnost kapitala i ispunjava obaveze društva, naročito prema korisnicima usluge osiguranja.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15v/st-5"
+    },
+    {
+     "tekst": "Društvo je dužno da politikom naknada, zarada i drugih primanja odredi lica čije poslovne aktivnosti mogu imati značajan uticaj na rizični profil društva, kao i kriterijume na osnovu kojih se određuju ta lica.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15v/st-6"
+    },
+    {
+     "tekst": "Ako se naknada, zarada ili drugo primanje sastoje iz fiksnog i varijabilnog dela, društvo je dužno da obezbedi da ovi delovi budu u odgovarajućoj srazmeri tako da udeo varijabilnog dela u ukupnoj naknadi, zaradi ili drugom primanju ne podstiče zaposlenog da izlaže društvo prekomernom riziku.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15v/st-7"
+    },
+    {
+     "tekst": "Organ društva nadležan za uspostavljanje politike naknada, zarada i drugih primanja odgovoran je i za nadzor nad sprovođenjem te politike.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15v/st-8"
+    },
+    {
+     "tekst": "Odredbe ove tačke shodno se primenjuju na određivanje naknada, zarada i drugih primanja članovima izvršnog i nadzornog odbora društva i drugim licima čije aktivnosti mogu imati značajan uticaj na rizični profil društva.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15v/st-9"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15v"
+  },
+  {
+   "broj": "15g",
+   "naslov": "Uslovi osiguranja i tarifa premija obaveznog osiguranja",
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Društvo je dužno da unutrašnjim aktima posebno uredi proces promene opštih i posebnih uslova osiguranja i tarife premija obaveznog osiguranja (u daljem tekstu: uslovi i tarifa), a naročito sledeće:",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15g/st-1"
+    },
+    {
+     "tekst": "– proces donošenja odluke o promeni uslova i tarife, kao i uređivanje svih činilaca koje društvo uzima u obzir pre donošenja te odluke;",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15g/st-2"
+    },
+    {
+     "tekst": "– način (metodologiju) na koji se sprovodi analiza opravdanosti planirane promene uslova i tarife;",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15g/st-3"
+    },
+    {
+     "tekst": "– način na koji se proverava usklađenost planirane promene uslova i tarife s relevantnim propisima, unutrašnjim aktima društva, pravilima o upravljanju rizikom, pravilima struke osiguranja i aktuarske struke, dobrim poslovnim običajima i poslovnom etikom.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15g/st-4"
+    },
+    {
+     "tekst": "Pod promenom uslova i tarife, u smislu ove odluke, smatraju se donošenje novih uslova i/ili tarife društva kojim ranije važeći uslovi i/ili tarifa prestaju da važe ili izmena/dopuna važećih uslova i/ili tarife tog društva.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15g/st-5"
+    },
+    {
+     "tekst": "Društvo je dužno da pre promene uslova i tarife, u skladu sa aktima iz stava 1. ove tačke, preduzme sledeće aktivnosti i radnje:",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15g/st-6"
+    },
+    {
+     "tekst": "– da sačini detaljnu analizu planirane promene uslova i tarife, koja naročito sadrži: uporedni pregled uslova i tarife pre i posle te promene, procenu opravdanosti planirane promene uslova i tarife s jasnim i detaljnim razlozima za promenu pojedinačnih odredaba i iznosa, korišćene mehanizme formiranja promenjenih iznosa u tarifi, iskazanu detaljnu strukturu troškova iz osiguranja i uračunate promene tih troškova zbog kojih društvo planira promenu tarife imajući u vidu da premija osiguranja treba da bude srazmerna preuzetom riziku, kao i procenu uticaja promene tarife na poslovanje društva i način obaveštenja osiguranika o nameravanoj promeni uslova i tarife;",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15g/st-7"
+    },
+    {
+     "tekst": "– da sačini sopstvenu analizu obrazloženog mišljenja ovlašćenog aktuara o dovoljnosti premije osiguranja za trajno izmirenje svih obaveza iz ugovora o obaveznom osiguranju i drugih relevantnih elemenata tog mišljenja pre planirane promene tarife, kao i da s tim u vezi analizira opravdanost planirane promene tarife;",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15g/st-8"
+    },
+    {
+     "tekst": "– da pribavi obrazloženo mišljenje organizacione jedinice u čijem je delokrugu kontrola usklađenosti poslovanja društva o usklađenosti promene uslova i tarife s relevantnim propisima i unutrašnjim aktima društva.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15g/st-9"
+    },
+    {
+     "tekst": "Pri donošenju odluke o promeni uslova i tarife, društvo uzima u obzir rezultate analize, odnosno mišljenja iz stava 3. ove tačke.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15g/st-10"
+    },
+    {
+     "tekst": "Društvo je dužno da Narodnoj banci Srbije dostavi unutrašnja akta iz stava 1. ove tačke, uključujući i izmene i dopune tih akata, najkasnije 60 dana pre njihovog stupanja na snagu.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15g/st-11"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15g"
+  },
+  {
+   "broj": "15d",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Društvo je dužno da obavesti Narodnu banku Srbije o planiranoj promeni tarife premija i premijskog sistema sa tehničkim osnovama premije obaveznog osiguranja vlasnika motornih vozila od odgovornosti za štetu pričinjenu trećim licima (u daljem tekstu: tarifa premija), najkasnije 60 dana pre planirane promene tarife premija, i da joj uz to obaveštenje dostavi planirani nacrt tarife premija, kao i analize, podatke i mišljenja iz tačke 15g. stav 3. alineje od prve do treće ove odluke.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15d/st-1"
+    },
+    {
+     "tekst": "Pored dokumentacije iz stava 1. ove tačke, društvo je dužno da dostavi i druge akte, odnosno dokumenta kojim je utvrdilo opravdanost promene tarife premija, posebno uzimajući u obzir sledeće:",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15d/st-2"
+    },
+    {
+     "tekst": "– srazmeru uzajamnih davanja u zaključenim ugovorima o obaveznom osiguranju iz stava 1. ove tačke (npr. imajući u vidu podatke iz prethodnih perioda o odnosu premije i šteta, odnosu poslovno-funkcionalnih prihoda i rashoda i dr.);",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15d/st-3"
+    },
+    {
+     "tekst": "‒ uticaj na zaštitu prava i interesa osiguranika i drugih korisnika obaveznog osiguranja iz stava 1. ove tačke;",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15d/st-4"
+    },
+    {
+     "tekst": "– solventnost i finansijski položaj društva;",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15d/st-5"
+    },
+    {
+     "tekst": "– pravila o upravljanju rizikom, pravila struke osiguranja i aktuarske struke, dobrih poslovnih običaja i poslovne etike;",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15d/st-6"
+    },
+    {
+     "tekst": "‒ druge relevatne podatke i informacije.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15d/st-7"
+    },
+    {
+     "tekst": "Ako je po obaveštenju iz stava 1. ove tačke zatražila dopunu dokumentacije iz st. 1. i 2. ove tačke, Narodna banka Srbije može odrediti odgovarajući rok pre čijeg isteka društvo ne može dostaviti dopunu te dokumentacije.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15d/st-8"
+    },
+    {
+     "tekst": "Rok iz stava 3. ove tačke ne može biti duži od šest meseci.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15d/st-9"
+    },
+    {
+     "tekst": "Rok iz stava 1. ove tačke počinje da teče od dana dostavljanja uredne dokumentacije iz st. 1. i 2. ove tačke.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15d/st-10"
+    },
+    {
+     "tekst": "Smatra se da član izvršnog odbora društva nema dobru poslovnu reputaciju u smislu zakona kojim se uređuje osiguranje u slučaju da je glasao za promenu tarife premije suprotno odredbama ove odluke.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15d/st-11"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-15d"
+  },
+  {
+   "broj": "16",
+   "naslov": "Sopstvena procena rizika i solventnosti",
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Društvo je, u okviru upravljanja rizicima, dužno da vrši sopstvenu procenu rizika i solventnosti (Own Risk and Solvency Assessment – ORSA), koja je sastavni deo poslovne strategije i koja se uzima u obzir pri donošenju strateških odluka i pri upravljanju adekvatnošću kapitala društva.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-16/st-1"
+    },
+    {
+     "tekst": "Radi vršenja sopstvene procene rizika i solventnosti, društvo je dužno da uspostavi adekvatne procese za identifikaciju, procenu, merenje i praćenje rizika kojima je društvo izloženo ili može biti izloženo, kao i za utvrđivanje ukupno potrebne solventnosti.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-16/st-2"
+    },
+    {
+     "tekst": "Društvo treba da obezbedi uključenost rezultata sopstvene procene rizika i solventnosti u proces odlučivanja i planiranja poslovnih aktivnosti društva.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-16/st-3"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Sopstvena procena rizika i solventnosti naročito obuhvata procenu sledećih parametara:",
+     "tacke": [
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-17/st-1/t-1",
+       "tekst": "1) ukupno potrebne solventnosti, uzimajući u obzir rizični profil i poslovnu strategiju društva;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-17/st-1/t-2",
+       "tekst": "2) obezbeđenja kontinuirane ispunjenosti uslova koji se odnose na adekvatnost kapitala i tehničke rezerve u skladu s propisima;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-17/st-1/t-3",
+       "tekst": "3) odstupanja rizičnog profila društva od uslova koji se odnose na adekvatnost kapitala a utvrđeni su propisima."
+      }
+     ],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-17/st-1"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Procena ukupno potrebne solventnosti društva odražava procenu sopstvenog rizičnog profila, adekvatnosti kapitala i relevantnih mera za upravljanje rizicima, i ona naročito obuhvata:",
+     "tacke": [
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-18/st-1/t-1",
+       "tekst": "1) značajne rizike koji proizlaze iz aktive i pasive društva, uključujući i vanbilansne stavke;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-18/st-1/t-2",
+       "tekst": "2) adekvatnost i funkcionisanje sistema upravljanja, uključujući i mere za smanjenje rizika;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-18/st-1/t-3",
+       "tekst": "3) sistem internih kontrola, kao i rizike koji proizlaze iz neadekvatnosti tog sistema i načina njegovog funkcionisanja;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-18/st-1/t-4",
+       "tekst": "4) vezu između poslovnog planiranja i potrebne solventnosti društva;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-18/st-1/t-5",
+       "tekst": "5) identifikovanje potencijalnih budućih događaja i negativnih spoljnih okolnosti."
+      }
+     ],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-18/st-1"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Procena obezbeđenja kontinuirane ispunjenosti uslova koji se odnose na adekvatnost kapitala i tehničke rezerve u skladu s propisima naročito obuhvata:",
+     "tacke": [
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-19/st-1/t-1",
+       "tekst": "1) potencijalne buduće značajne promene rizičnog profila društva i njihov uticaj na adekvatnost kapitala, zahtevanu marginu solventnosti, te iznos, kvalitet i strukturu garantne rezerve i garantnog kapitala tokom perioda poslovnog planiranja;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-19/st-1/t-2",
+       "tekst": "2) procese i procedure kojima se kontinuirano i adekvatno obezbeđuju praćenje obračuna tehničkih rezervi, usklađenost tog obračuna s propisima i identifikovanje rizika u vezi s neizvesnošću pri obračunu tehničkih rezervi."
+      }
+     ],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-19/st-1"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Procena odstupanja rizičnog profila društva od uslova koji se odnose na adekvatnost kapitala a utvrđeni su propisima – obuhvata sprovođenje kvalitativne i kvantitativne analize značaja utvrđenog odstupanja od zahtevane margine solventnosti.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-20/st-1"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Pri vršenju sopstvene procene rizika i solventnosti, društvo identifikuje sve rizike kojima je izloženo ili bi moglo biti izloženo u poslovanju – kratkoročno i dugoročno.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-21/st-1"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Društvo dokumentuje svaku sopstvenu procenu rizika i solventnosti, o čemu se članovima uprave društva dostavlja izveštaj.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-22/st-1"
+    },
+    {
+     "tekst": "Društvo je dužno da o sopstvenoj proceni rizika i solventnosti sačini izveštaj koji sadrži barem kvalitativne i kvantitativne rezultate procene iz tačke 17. ove odluke, sa zaključcima koji su izvedeni iz tih rezultata i sa opisom primenjenih metoda i pretpostavki.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-22/st-2"
+    },
+    {
+     "tekst": "Izveštaj iz stava 2. ove tačke se ne objavljuje i sastavni je deo godišnjeg izveštaja o poslovanju društva.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-22/st-3"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-22"
+  },
+  {
+   "broj": "23",
+   "naslov": "Sistem internih kontrola",
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Društvo je dužno da uspostavi sistem internih kontrola koji obuhvata barem upravljačke, računovodstvene, administrativne i druge procedure, postupke i radnje radi sprečavanja prekomerne izloženosti društva rizicima, kao i nezakonitosti i nepravilnosti u njegovom poslovanju, okvir unutrašnje kontrole, primerenu strukturu izveštavanja na svim nivoima društva, kao i praćenje i kontrolu usklađenosti poslovanja društva.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-23/st-1"
+    },
+    {
+     "tekst": "Društvo je dužno da uspostavljeni sistem internih kontrola preispituje i prilagođava promenama u svom poslovanju, kao i da blagovremeno izmeni sve procedure i aktivnosti društva za koje se oceni da su neadekvatne i prilagodi ih promenama u organizaciji i poslovnom okruženju.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-23/st-2"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Sistem internih kontrola obuhvata kontrolu aktivnosti iz poslovanja društva, a naročito:",
+     "tacke": [
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-24/st-1/t-1",
+       "tekst": "1) praćenje usklađenosti poslovanja društva s procedurama, usvojenim strategijama, aktima poslovne politike i drugim aktima;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-24/st-1/t-2",
+       "tekst": "2) procenu ostvarenih poslovnih rezultata u odnosu na planove, kao i analizu poslovnih rezultata po vrstama osiguranja;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-24/st-1/t-3",
+       "tekst": "3) kontrolu novčanih tokova, poslovnih dokumenata i sistema obrade podataka o poslovnim promenama;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-24/st-1/t-4",
+       "tekst": "4) kontrolu postupaka preuzimanja rizika i zaključivanja ugovora o osiguranju;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-24/st-1/t-5",
+       "tekst": "5) kontrolu postupaka rešavanja šteta i odlučivanja po prigovorima upućenim društvu;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-24/st-1/t-6",
+       "tekst": "6) preduzimanje mera za sprečavanje pranja novca;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-24/st-1/t-7",
+       "tekst": "7) otkrivanje i sprečavanje prevara u osiguranju;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-24/st-1/t-8",
+       "tekst": "8) praćenje naplate potraživanja, posebno potraživanja po osnovu hartija od vrednosti, kao i praćenje boniteta pravnih lica u portfelju društva;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-24/st-1/t-9",
+       "tekst": "9) kontrolu upravljanja imovinom i obavezama, a posebno u delu usklađenosti sredstava tehničkih rezervi i tehničkih rezervi, imajući u vidu rizike zbog kojih može doći do promene vrednosti sredstava tehničkih rezervi i/ili tehničkih rezervi;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-24/st-1/t-10",
+       "tekst": "10) redovnu proveru zastupničke i posredničke mreže;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-24/st-1/t-11",
+       "tekst": "11) preispitivanje adekvatnosti opštih akata i akata poslovne politike društva;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-24/st-1/t-12",
+       "tekst": "12) kontrolu sistema odlučivanja o pojedinim pitanjima i prenošenja ovlašćenja za ovo odlučivanje, sprovođenja odluka, sprovođenja pravila o nespojivosti određenih poslova, sprečavanja sukoba interesa i sukoba delokruga organizacionih jedinica društva;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-24/st-1/t-13",
+       "tekst": "13) kontrolu pouzdanosti informacionog sistema i zaštitu pristupa podacima koji se nalaze u informacionom sistemu."
+      }
+     ],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-24/st-1"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Izvršni odbor društva najmanje jednom godišnje izveštava nadzorni odbor društva o funkcionisanju sistema internih kontrola i, po potrebi, predlaže njegove izmene.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-25/st-1"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-25"
+  },
+  {
+   "broj": "26",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Za sprovođenje sistema internih kontrola odgovorni su svi zaposleni u društvu, koji su dužni da se, pri obavljanju svojih zadataka, pridržavaju utvrđenih procedura, postupaka i radnji, kao i uspostavljenih etičkih i profesionalnih standarda obavljanja delatnosti osiguranja.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-26/st-1"
+    },
+    {
+     "tekst": "Zaposleni u društvu dužan je da sve nepravilnosti koje uoči u organizaciji i sistemu internih kontrola blagovremeno prijavi članovima uprave društva i rukovodiocima, radi njihovog otklanjanja.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-26/st-2"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-26"
+  },
+  {
+   "broj": "27",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Kontrola usklađenosti poslovanja društva iz tačke 23. stav 1. ove odluke obuhvata kontrolu poslovanja društva u skladu s propisima i izveštavanje o tome, procenu mogućeg uticaja promene u pravnom okruženju na poslovanje društva, kao i identifikovanje i procenu pravnog rizika.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-27/st-1"
+    },
+    {
+     "tekst": "Zaposleni koji obavljaju poslove kontrole usklađenosti poslovanja društva dužni su da poznaju i prate izmene u propisima i internim aktima društva.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-27/st-2"
+    },
+    {
+     "tekst": "Društvo, na nivou svih organizacionih jedinica, uspostavlja odgovarajuće procedure koje omogućavaju kontinuirano praćenje i merenje pravnog rizika i koje su usklađene s propisima i internim aktima društva, kao i s pravilima struke, dobrim poslovnim običajima i poslovnom etikom društva.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-27/st-3"
+    },
+    {
+     "tekst": "Lice zaduženo za kontrolu usklađenosti poslovanja društva najmanje jednom godišnje izveštava članove uprave društva o proceni mogućeg uticaja promene propisa na poslovanje društva, kao i o identifikovanim pravnim rizicima.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-27/st-4"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-27"
+  },
+  {
+   "broj": "28",
+   "naslov": "Interna revizija",
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Društvo je dužno da organizuje internu reviziju koja je samostalna i nezavisna u obavljanju svojih poslova, u skladu sa Zakonom, ovom odlukom, načelima struke i praksom, međunarodno priznatim standardima i etičkim principima interne revizije.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-28/st-1"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-28"
+  },
+  {
+   "broj": "29",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Interna revizija dužna je da, pored tekućih provera, vrši i povremene detaljne provere upravljanja rizicima, sistema internih kontrola i aktuarske funkcije.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-29/st-1"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-29"
+  },
+  {
+   "broj": "30",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Zaposleni u internoj reviziji imaju pravo uvida u sve dokumente društva i bez ograničenja vrše nadzor nad njegovim poslovanjem.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-30/st-1"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-30"
+  },
+  {
+   "broj": "31",
+   "naslov": "Aktuarstvo",
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Društvo je dužno da uspostavi efikasnu aktuarsku funkciju koja, pored poslova utvrđenih propisima, doprinosi i efikasnom sprovođenju upravljanja rizicima, naročito kad su u pitanju obračun zahtevane margine solventnosti i sopstvena procena rizika i solventnosti.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-31/st-1"
+    },
+    {
+     "tekst": "Smatra se da društvo nije obezbedilo adekvatnu aktuarsku funkciju u društvu ako ovlašćeni aktuar postupa suprotno propisima, pravilima struke osiguranja i aktuarske struke, dobrim poslovnim običajima i poslovnom etikom.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-31/st-2"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-31"
+  },
+  {
+   "broj": "32",
+   "naslov": "Poveravanje poslova trećim licima",
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Društvo može obavljanje pojedinih poslova potrebnih za obavljanje svoje delatnosti ugovorom poveriti trećem licu (u daljem tekstu: pružalac usluga), ako bi se time smanjili troškovi poslovanja društva, odnosno ako bi se povećao kvalitet obavljanja tih poslova, a uzimajući u obzir načelo proporcionalnosti iz tačke 4. ove odluke.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-32/st-1"
+    },
+    {
+     "tekst": "Društvu mora biti omogućeno da u svakom trenutku pružaocu usluge daje uputstva u vezi s poverenim poslovima, odnosno da raskine ugovor o poveravanju poslova kada je to u njegovom interesu.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-32/st-2"
+    },
+    {
+     "tekst": "Društvo je odgovorno za poverene poslove, za sve postupke pružaoca usluge i za svaki njegov propust.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-32/st-3"
+    },
+    {
+     "tekst": "Pružalac usluga može biti pravno ili fizičko lice za koje je društvo procenilo da ima odgovarajuće kvalifikacije, kao i organizacionu, kadrovsku i tehničku osposobljenost potrebnu za obavljanje poverenih poslova.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-32/st-4"
+    },
+    {
+     "tekst": "Poslovi iz ove tačke mogu se poveravati između društva za osiguranje i društva za reosiguranje pod uslovom da su blisko povezani u smislu Zakona.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-32/st-5"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-32"
+  },
+  {
+   "broj": "33",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Društvo može poveriti poslove ako to ne bi dovelo do sledećih posledica:",
+     "tacke": [
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-33/st-1/t-1",
+       "tekst": "1) neispunjavanja obaveza prema korisnicima usluge osiguranja ili ugrožavanja njihovih prava i interesa;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-33/st-1/t-2",
+       "tekst": "2) ugrožavanja poslovanja društva;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-33/st-1/t-3",
+       "tekst": "3) značajnog pogoršanja kvaliteta sistema upravljanja;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-33/st-1/t-4",
+       "tekst": "4) neopravdanog povećanja operativnog rizika;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-33/st-1/t-5",
+       "tekst": "5) onemogućavanja ili otežavanja vršenja nadzora nad poslovanjem društva;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-33/st-1/t-6",
+       "tekst": "6) sukoba interesa društva i pružaoca usluga."
+      }
+     ],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-33/st-1"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-33"
+  },
+  {
+   "broj": "34",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Društvo je dužno da, pre poveravanja poslova, proceni i dokumentuje uticaj koji će to poveravanje imati na njega, a naročito uzimajući u obzir sledeće:",
+     "tacke": [
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-34/st-1/t-1",
+       "tekst": "1) kvalitet pružanja usluga korisnicima usluge osiguranja;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-34/st-1/t-2",
+       "tekst": "2) finansijske rezultate, kontinuitet poslovanja i ugled društva;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-34/st-1/t-3",
+       "tekst": "3) rizični profil društva;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-34/st-1/t-4",
+       "tekst": "4) troškove, solventnost i likvidnost društva;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-34/st-1/t-5",
+       "tekst": "5) radnje koje je neophodno preduzeti u slučaju prekida ili prestanka poveravanja poslova, uključujući i trajanje tih radnji i njihove troškove."
+      }
+     ],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-34/st-1"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-34"
+  },
+  {
+   "broj": "35",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Društvo je dužno da pri sklapanju ugovora o poveravanju poslova s pružaocem usluga uzme u obzir rizike povezane s poveravanjem poslova, kao i obim i složenost tih poslova.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-35/st-1"
+    },
+    {
+     "tekst": "Ugovor iz stava 1. ove tačke mora biti sastavljen u pismenoj formi.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-35/st-2"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-35"
+  },
+  {
+   "broj": "36",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Društvo je dužno da postupak u vezi s poveravanjem poslova uredi internim aktom, koji sadrži barem sledeće elemente:",
+     "tacke": [
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-36/st-1/t-1",
+       "tekst": "1) razloge i kriterijume za poveravanje poslova;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-36/st-1/t-2",
+       "tekst": "2) postupak donošenja odluke o poveravanju poslova;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-36/st-1/t-3",
+       "tekst": "3) način procene rizika povezanih s poveravanjem poslova;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-36/st-1/t-4",
+       "tekst": "4) postupak detaljne analize i način izbora pružaoca usluga;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-36/st-1/t-5",
+       "tekst": "5) način upravljanja ugovornim odnosom s pružaocem usluga;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-36/st-1/t-6",
+       "tekst": "6) način praćenja izloženosti rizicima povezanim s poveravanjem poslova i način izveštavanja članova uprave društva o tome;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-36/st-1/t-7",
+       "tekst": "7) zadatke i odgovornosti organizacionih jedinica ili lica zaduženih za nadzor nad poverenim poslovima i za upravljanje njima, a koja moraju imati odgovarajući nivo znanja i iskustva;"
+      },
+      {
+       "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-36/st-1/t-8",
+       "tekst": "8) postupanje društva u slučaju prevremenog prestanka ugovornog odnosa, odnosno nemogućnosti ispunjenja ugovornih obaveza."
+      }
+     ],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-36/st-1"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-36"
+  },
+  {
+   "broj": "37",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Društvo je dužno da Narodnu banku Srbije obavesti o poslovima koje namerava da poveri pružaocu usluga, i to 30 dana pre zaključenja ugovora o njihovom poveravanju.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-37/st-1"
+    },
+    {
+     "tekst": "Obaveštenje iz stava 1. ove tačke sadrži rezultate procene iz tačke 34. ove odluke.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-37/st-2"
+    },
+    {
+     "tekst": "Društvo je dužno da obavesti Narodnu banku Srbije o svakoj promeni poslova iz stava 1. ove tačke, i to petnaest dana pre te promene, shodnom primenom stava 2. ove tačke.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-37/st-3"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-37"
+  },
+  {
+   "broj": "38",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Pružalac usluga kome je društvo poverilo određene aktivnosti može te aktivnosti poveriti drugom licu samo uz prethodnu saglasnost društva, koju ono daje u svakom pojedinačnom slučaju na način utvrđen tač. 34. i 37. ove odluke.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-38/st-1"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-38"
+  },
+  {
+   "broj": "39",
+   "naslov": "Prelazna odredba i završne odredbe",
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Društvo je dužno da najkasnije 26. decembra 2015. godine uspostavi efikasan sistem upravljanja, izvrši sopstvenu procenu rizika i solventnosti i uskladi ugovore o poveravanju poslova sa odredbama ove odluke, kao i da o tome obavesti Narodnu banku Srbije.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-39/st-1"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-39"
+  },
+  {
+   "broj": "40",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ove odluke prestaje da važi Odluka o sistemu internih kontrola i upravljanju rizicima u poslovanju društava za osiguranje („Službeni glasnik RS”, broj 12/07).",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-40/st-1"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-40"
+  },
+  {
+   "broj": "41",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Ova odluka objavljuje se u „Službenom glasniku Republike Srbije” i stupa na snagu 27. juna 2015. godine.",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-41/st-1"
+    },
+    {
+     "tekst": "IO NBS broj 48",
+     "tacke": [],
+     "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-41/st-2"
+    }
+   ],
+   "id": "odluka-o-sistemu-upravljanja-u-drustvu-za-osiguranje-reosiguranje/tac-41"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "41",
+   "tekst": [
+    "U Beogradu, 11. juna 2015. godine",
+    "Predsedavajuća",
+    "Izvršnog odbora Narodne banke Srbije",
+    "guverner",
+    "Narodne banke Srbije,",
+    "dr Jorgovanka Tabaković, s.r.",
+    "ODREDBE KOJE NISU UNETE U „PREČIŠĆEN TEKST“ ODLUKE",
+    "Odluka o dopuni Odluke o sistemu upravljanja u društvu za osiguranje/reosiguranje: „Službeni glasnik RS“, broj 84/2020-50",
+    "2. Društvo je dužno da politiku naknada, zarada i drugih primanja zaposlenih u društvu iz tačke 1. ove odluke uskladi sa odredbama ove odluke u roku od 60 dana od dana stupanja na snagu ove odluke.",
+    "3. Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+    "Odluka o dopunama Odluke o sistemu upravljanja u društvu za osiguranje/reosiguranje: „Službeni glasnik RS“, broj 94/2020-337",
+    "3. Narodna banka Srbije može tražiti od društva da joj dostavi obrazloženo mišljenje ovlašćenog aktuara o tome da li su tarife premija od autoodgovornosti, koje su društva za osiguranje usvojila do dana stupanja na snagu ove odluke, obezbeđivale trajno ispunjenje obaveza društva iz ugovora o osiguranju pre njihovog usvajanja, kao i druge relevantne podatke u vezi s tom tarifom.",
+    "4. Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”."
+   ]
+  }
+ ]
+}

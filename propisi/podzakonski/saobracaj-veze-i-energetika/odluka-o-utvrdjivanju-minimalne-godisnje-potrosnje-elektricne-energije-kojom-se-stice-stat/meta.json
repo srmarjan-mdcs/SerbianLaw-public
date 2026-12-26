@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-utvrdjivanju-minimalne-godisnje-potrosnje-elektricne-energije-kojom-se-stice-stat",
+  "naziv": "Odluka o utvrđivanju minimalne godišnje potrošnje električne energije kojom se stiče status kvalifikovanog kupca",
+  "vrsta": "odluka",
+  "donosilac": "Savet Agencije za energetiku Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "20"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2008-02-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2008",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/06ebe6d9-ebd8-4d6f-badd-2ba00d0bb98b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/06ebe6d9-ebd8-4d6f-badd-2ba00d0bb98b?lawActId=419821",
+    "pis_guid": "06ebe6d9-ebd8-4d6f-badd-2ba00d0bb98b",
+    "pis_id": 419821,
+    "verzija_guid": "9C62FDFC-D4A0-4D7F-95AF-15ACE2E8A9F3",
+    "eli": null,
+    "glasnici_u_pis": [
+      "21/2008"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2f8b41b0d2450a532671ddf371a959a0e3e84990e616a05c2607d4fedb3e0f21",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

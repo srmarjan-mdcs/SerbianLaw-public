@@ -1,0 +1,65 @@
+{
+  "id": "sporazum-o-saradnji-izmedju-vlade-republike-srbije-i-vlade-republike-hrvatske-o-odrzavanju",
+  "naziv": "Sporazum o saradnji između Vlade Republike Srbije i Vlade Republike Hrvatske o održavanju i rekonstrukciji drumskih mostova na državnoj granici",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-03-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/17a7e5a0-9ac3-4a1e-89e9-5399aadd07f8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/17a7e5a0-9ac3-4a1e-89e9-5399aadd07f8?lawActId=439851",
+    "pis_guid": "17a7e5a0-9ac3-4a1e-89e9-5399aadd07f8",
+    "pis_id": 439851,
+    "verzija_guid": "e14ffef6-8a37-4413-a7a1-bbba15ce3450",
+    "eli": "/eli/rep/mu/ministarstva/sporazum/2026/2/1",
+    "glasnici_u_pis": [
+      "2/2026"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c204df3e41249b2d95c01790e2eab562fb683bbddbfd7d2568935bed3f6d8ea9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

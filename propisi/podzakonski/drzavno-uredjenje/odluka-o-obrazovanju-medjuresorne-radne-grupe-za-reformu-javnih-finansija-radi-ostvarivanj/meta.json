@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-obrazovanju-medjuresorne-radne-grupe-za-reformu-javnih-finansija-radi-ostvarivanj",
+  "naziv": "Odluka o obrazovanju Međuresorne radne grupe za reformu javnih finansija radi ostvarivanja ciljeva „Zelene agendeˮ",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-03-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ed198ba7-dafd-4ed8-b8ef-4502648ad963",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ed198ba7-dafd-4ed8-b8ef-4502648ad963?lawActId=439895",
+    "pis_guid": "ed198ba7-dafd-4ed8-b8ef-4502648ad963",
+    "pis_id": 439895,
+    "verzija_guid": "b60cfb46-6398-4d0d-ae6f-a886d6bec976",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/27/3",
+    "glasnici_u_pis": [
+      "27/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e2c561161580a8096dc1cdea3d6915d849f44be9b62f229da57a323663bb908f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

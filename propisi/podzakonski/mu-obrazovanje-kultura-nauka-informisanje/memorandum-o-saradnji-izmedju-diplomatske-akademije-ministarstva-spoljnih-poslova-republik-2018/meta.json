@@ -1,0 +1,66 @@
+{
+  "id": "memorandum-o-saradnji-izmedju-diplomatske-akademije-ministarstva-spoljnih-poslova-republik-2018",
+  "naziv": "Memorandum o saradnji između Diplomatske akademije Ministarstva spoljnih poslova Republike Srbije i Surinamskog Diplomatskog Instituta",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "1. Obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5e3e82aa-d9f7-4c45-898d-9bc4fdfc39de",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5e3e82aa-d9f7-4c45-898d-9bc4fdfc39de?lawActId=426413",
+    "pis_guid": "5e3e82aa-d9f7-4c45-898d-9bc4fdfc39de",
+    "pis_id": 426413,
+    "verzija_guid": "49DDE7EE-21A7-41E4-AEF3-52CDBBBBC237",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2018/10/3",
+    "glasnici_u_pis": [
+      "10/2018"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d897ecfb6fa2aba7400bd02e50eb00adda97d8063e9dc5ddaa8190765fd08657",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[10/2018].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

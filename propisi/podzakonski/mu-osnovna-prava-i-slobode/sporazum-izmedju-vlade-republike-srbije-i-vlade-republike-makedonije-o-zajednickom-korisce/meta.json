@@ -1,0 +1,61 @@
+{
+  "id": "sporazum-izmedju-vlade-republike-srbije-i-vlade-republike-makedonije-o-zajednickom-korisce",
+  "naziv": "Sporazum između Vlade Republike Srbije i Vlade Republike Makedonije o zajedničkom korišćenju prostorija diplomatsko-konzularnih predstavništava dve države",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "2. Spoljna politika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-10-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8573f7f2-8612-49c8-bda8-cf2ec9b8baf2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8573f7f2-8612-49c8-bda8-cf2ec9b8baf2?lawActId=408476",
+    "pis_guid": "8573f7f2-8612-49c8-bda8-cf2ec9b8baf2",
+    "pis_id": 408476,
+    "verzija_guid": "CCF609D6-F073-4F2A-BF4E-36C54E6B6CAE",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2014/11/2",
+    "glasnici_u_pis": [
+      "11/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "06b57d25c2692a73195d0a1016506195c7219270a66acfe1906b969201810951",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

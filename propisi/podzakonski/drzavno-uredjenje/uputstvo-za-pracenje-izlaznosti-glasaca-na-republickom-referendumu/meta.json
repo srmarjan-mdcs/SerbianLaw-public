@@ -1,0 +1,66 @@
+{
+  "id": "uputstvo-za-pracenje-izlaznosti-glasaca-na-republickom-referendumu",
+  "naziv": "Uputstvo za praćenje izlaznosti glasača na republičkom referendumu",
+  "vrsta": "uputstvo",
+  "donosilac": "Republička izborna komisija",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-referendumu-i-narodnoj-inicijativi",
+      "clanovi": [
+        "21"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "13. Izbori, referendum i narodna inicijativa"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "113/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-11-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "113/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5692b998-f73f-4af9-b5c0-8a7bdf24bbab",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5692b998-f73f-4af9-b5c0-8a7bdf24bbab?lawActId=433089",
+    "pis_guid": "5692b998-f73f-4af9-b5c0-8a7bdf24bbab",
+    "pis_id": 433089,
+    "verzija_guid": "86D2645B-548A-47FF-8FE8-BD7FD0DB4E75",
+    "eli": "/eli/rep/sgrs/izbornakomisija/uputstvo/2021/113/10",
+    "glasnici_u_pis": [
+      "113/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a8612824652818964675185b22ac4aa8cc76464d3ce6c50cede6bb3bd4d233b8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

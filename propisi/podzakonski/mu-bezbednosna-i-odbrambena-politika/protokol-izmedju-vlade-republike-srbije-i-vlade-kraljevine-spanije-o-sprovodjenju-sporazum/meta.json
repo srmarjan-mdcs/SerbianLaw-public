@@ -1,0 +1,61 @@
+{
+  "id": "protokol-izmedju-vlade-republike-srbije-i-vlade-kraljevine-spanije-o-sprovodjenju-sporazum",
+  "naziv": "Protokol između Vlade Republike Srbije i Vlade Kraljevine Španije o sprovođenju Sporazuma između Republike Srbije i Evropske zajednice o readmisiji lica koja nezakonito borave (Protokol o sprovođenju)",
+  "vrsta": "protokol",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "8. Migraciona politika, izbeglice i raseljena lica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-01-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2eae4270-5354-4038-a397-8adf382bc57c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2eae4270-5354-4038-a397-8adf382bc57c?lawActId=409178",
+    "pis_guid": "2eae4270-5354-4038-a397-8adf382bc57c",
+    "pis_id": 409178,
+    "verzija_guid": "909D14EF-AB24-4F86-839D-016FBA8848A9",
+    "eli": "/eli/rep/mu/ministarstva/protokol/2016/1/1",
+    "glasnici_u_pis": [
+      "1/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7fb70c646a6c1aee4cf1f19f0ac747bf9284fa8dbef11d1fff75d2a2f08f8020",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

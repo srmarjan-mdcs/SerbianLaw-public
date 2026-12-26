@@ -1,0 +1,69 @@
+{
+  "id": "odluka-o-utvrdjivanju-letnjikovca-obrenovica-na-plavincu-kod-smedereva-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju letnjikovca Obrenovića na Plavincu kod Smedereva za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2009. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "71/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "71/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ac497610-f7e3-46da-a0ec-4f4dfea231c9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ac497610-f7e3-46da-a0ec-4f4dfea231c9?lawActId=420698",
+    "pis_guid": "ac497610-f7e3-46da-a0ec-4f4dfea231c9",
+    "pis_id": 420698,
+    "verzija_guid": "B2EF418F-54A3-4FA7-ACA5-AA20333ED34D",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2009/71/3",
+    "glasnici_u_pis": [
+      "71/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1b0dfb37c0fe1626178ddbf2264a31d3899b76cfdd4a12a6891f0550d89c2dd3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

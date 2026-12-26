@@ -1069,8 +1069,6 @@ o kvalitetu hrane za životinje
 
 <a id="cl14-st14"></a>(3) U deklaraciju obavezno uneti procenat sirovog proteina kada je vlaga ispod 75%.
 
-##### 1Službeni glasnik RS, broj 25/2015
-
 ###### Član 15 – 1.5. Proizvodi industrije šećera i sporedni proizvodi industrije šećera i proizvodnje askorbinske kiseline
 
 <a id="cl15-st1"></a>Proizvodi industrije šećera i sporedni proizvodi industrije šećera i proizvodnje askorbinske kiseline moraju da uslove za kvalitet date u Tabeli 7 – Uslovi za kvalitet proizvoda industrije šećera i sporednih proizvoda industrije šećera i proizvodnje askorbinske kiseline po vrstama proizvoda.

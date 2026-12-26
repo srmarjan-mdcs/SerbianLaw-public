@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-utvrdjivanju-sava-centra-u-beogradu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju „Sava centra” u Beogradu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2021. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-04-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ac2a870f-763e-43a8-9b48-e9ea4c61787d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ac2a870f-763e-43a8-9b48-e9ea4c61787d?lawActId=432004",
+    "pis_guid": "ac2a870f-763e-43a8-9b48-e9ea4c61787d",
+    "pis_id": 432004,
+    "verzija_guid": "993CBF13-293D-4155-80F0-1621836E26CD",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/36/2",
+    "glasnici_u_pis": [
+      "36/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cd886d5667a15b075c984bc2e00766e89c655c4108a7d2046494348e934f5ccc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

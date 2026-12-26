@@ -1,0 +1,97 @@
+{
+  "id": "odluka-o-naknadama-za-koriscenje-zasticenog-podrucja-park-prirode-golija",
+  "naziv": "Odluka o naknadama za korišćenje zaštićenog područja Park prirode „Golija”",
+  "vrsta": "odluka",
+  "donosilac": "Nadzorni odbor Javnog preduzeća za gazdovanje šumama „Srbijašume”",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-preduzecima",
+      "clanovi": [
+        "22"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "68"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "uredba-o-proglasenju-parka-prirode-golija",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-naknadama-za-koriscenje-javnih-dobara",
+      "clanovi": [
+        "107",
+        "109"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "3. Takse i druge dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "29/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-04-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "29/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dfa3bee4-50d2-49ae-9d31-801aad7c2df2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dfa3bee4-50d2-49ae-9d31-801aad7c2df2?lawActId=438473",
+    "pis_guid": "dfa3bee4-50d2-49ae-9d31-801aad7c2df2",
+    "pis_id": 438473,
+    "verzija_guid": "b4b82eaf-13bb-4271-913d-e54e9186701d",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2025/29/2",
+    "glasnici_u_pis": [
+      "29/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "de4baff52723c02ad863f830e68e51f9d075372af3c68052ce95d0d7b7efae43",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

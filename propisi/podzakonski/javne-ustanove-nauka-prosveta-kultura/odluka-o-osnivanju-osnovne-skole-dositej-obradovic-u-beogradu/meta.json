@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-osnivanju-osnovne-skole-dositej-obradovic-u-beogradu",
+  "naziv": "Odluka o osnivanju Osnovne škole „Dositej Obradović” u Beogradu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 9. stav 1. Zakona o osnovnoj školi („Službeni glasnik RS”, br. 50/92, 53/93, 67/93, 48/94, 66/94 i 22/2002)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "7. Osnovno i predškolsko obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-06-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a7e4c94e-207d-4305-b29b-0bc6babb3b24",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a7e4c94e-207d-4305-b29b-0bc6babb3b24?lawActId=422365",
+    "pis_guid": "a7e4c94e-207d-4305-b29b-0bc6babb3b24",
+    "pis_id": 422365,
+    "verzija_guid": "FF8BFF51-D4AB-4018-B5AA-61766B763CF8",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2002/37/5",
+    "glasnici_u_pis": [
+      "37/2002"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d074f44a0f3be759165066f81c9d5596880c7dc913d5dfb5b78df0875448eeb1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

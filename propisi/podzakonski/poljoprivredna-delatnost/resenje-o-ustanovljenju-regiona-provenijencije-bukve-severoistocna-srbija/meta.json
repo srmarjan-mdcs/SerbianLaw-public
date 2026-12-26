@@ -1,0 +1,65 @@
+{
+  "id": "resenje-o-ustanovljenju-regiona-provenijencije-bukve-severoistocna-srbija",
+  "naziv": "Rešenje o ustanovljenju regiona provenijencije bukve severoistočna Srbija",
+  "vrsta": "resenje",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-reproduktivnom-materijalu-sumskog-drveca",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "3. Seme i sadni materijal"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-03-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/56954551-535a-4ac6-9e72-234689435ba8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/56954551-535a-4ac6-9e72-234689435ba8?lawActId=229395",
+    "pis_guid": "56954551-535a-4ac6-9e72-234689435ba8",
+    "pis_id": 229395,
+    "verzija_guid": "8D37D003-F351-4A9B-8BDD-A23DB8A1592D",
+    "eli": "/eli/rep/sgrs/ministarstva/resenje/2010/15/3",
+    "glasnici_u_pis": [
+      "15/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "30dc27e0899b8223ab15e7f66d4488c20001ce6804d9498fecf270ca21ba4ee8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

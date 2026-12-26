@@ -1,0 +1,74 @@
+{
+  "id": "spisak-ovlascenih-kontrolnih-organizacija-za-obavljanje-poslova-kontrole-i-sertifikacije-u",
+  "naziv": "Spisak ovlašćenih kontrolnih organizacija za obavljanje poslova kontrole i sertifikacije u organskoj proizvodnji za 2026. godinu",
+  "vrsta": "spisak",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-organskoj-proizvodnji",
+      "clanovi": [
+        "11"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o organskoj proizvodnji",
+      "pis_id": 428005,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "7. Poljoprivreda i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-02-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5faf7f6d-3761-4b2a-957d-34384bc4325b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5faf7f6d-3761-4b2a-957d-34384bc4325b?lawActId=439714",
+    "pis_guid": "5faf7f6d-3761-4b2a-957d-34384bc4325b",
+    "pis_id": 439714,
+    "verzija_guid": "8f41b0d4-a6cd-4b32-8e18-377491fe6501",
+    "eli": "/eli/rep/sgrs/ministarstva/spisak/2026/12/1",
+    "glasnici_u_pis": [
+      "12/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1a3cfbdb67b87b4dc048d8d8a6248018d419b7fba8f5be7be9923cb7bdd53379",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

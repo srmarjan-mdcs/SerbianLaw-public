@@ -1,0 +1,97 @@
+{
+  "id": "odluka-o-obrazovanju-konsultativne-grupe-za-pracenje-i-realizaciju-projekta-inkluzivnog-pr",
+  "naziv": "Odluka o obrazovanju Konsultativne grupe za praćenje i realizaciju projekta inkluzivnog predškolskog obrazovanja i vaspitanja",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-potvrdjivanju-sporazuma-o-zajmu-projekat-inkluzivnog-predskolskog-obrazovanja-i-va",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "98/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-14"
+    },
+    {
+      "broj": "20/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-03-22"
+    },
+    {
+      "broj": "78/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-11-01"
+    },
+    {
+      "broj": "14/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-02-21"
+    },
+    {
+      "broj": "93/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-07-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "93/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d05986e4-fb28-445a-8f35-be082cb2211d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d05986e4-fb28-445a-8f35-be082cb2211d?lawActId=430646",
+    "pis_guid": "d05986e4-fb28-445a-8f35-be082cb2211d",
+    "pis_id": 430646,
+    "verzija_guid": "75F9CC89-860C-433A-91D4-FB90DAFF4D5B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2018/98/11",
+    "glasnici_u_pis": [
+      "98/2018",
+      "20/2019",
+      "78/2019",
+      "14/2020",
+      "93/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "65b6ef24b1b4df2260cdfb3d980830ea72800bb92e4126d018a55e6cd93e4b67",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

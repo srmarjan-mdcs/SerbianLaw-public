@@ -1,0 +1,1284 @@
+{
+ "akt": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa",
+ "verzija": "70/2024",
+ "uvod": [
+  "Na osnovu člana 46. stav 1. tačka 1) podtačka (7) i stav 2. tačka 3) istog člana, člana 67. stav 2, a u vezi sa članom 37. stav 1. Zakona o energetici („Službeni glasnik RS”, br. 57/11, 80/11 – ispravka, 93/12 i 124/12),",
+  "Savet Agencije za energetiku Republike Srbije, na 284. sednici od 25. decembra 2014. godine, doneo je",
+  "METODOLOGIJU",
+  "za određivanje cene pristupa skladištu prirodnog gasa",
+  "\"Službeni glasnik RS\", broj 143 od 26. decembra 2014, 4 od 22. januara 2016, 4 od 25. januara 2019, 108 od 22. septembra 2022, 130 od 25. novembra 2022, 70 od 14. avgusta 2024."
+ ],
+ "sluzbeni_glasnik": [
+  "143/2014",
+  "4/2016",
+  "4/2019",
+  "108/2022",
+  "130/2022",
+  "70/2024"
+ ],
+ "clanovi": [
+  {
+   "broj": "tekst",
+   "naslov": null,
+   "jedinica": "tekst",
+   "stavovi": [
+    {
+     "tekst": "Ovom metodologijom se određuje metod regulacije cene pristupa skladištu prirodnog gasa, koji je zasnovan na opravdanim troškovima poslovanja i odgovarajućem prinosu na sredstva uložena u efikasno obavljanje energetske delatnosti, elementi za koje se utvrđuju tarife (u daljem tekstu: tarifni elementi) i način izračunavanja regulisanih cena, odnosno tarifa, način obračuna usluge skladištenja i upravljanja skladištem prirodnog gasa, dužina regulatornog perioda kao vremenskog perioda za koji se izračunava cena pristupa sistemu za skladištenje prirodnog gasa, način utvrđivanja opravdanosti troškova, kao i način, postupak i rokovi za dostavljanje dokumentacije i vrsta dokumentacije koju operator skladišta prirodnog gasa dostavlja Agenciji za energetiku Republike Srbije (u daljem tekstu: Agencija).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-1"
+    },
+    {
+     "tekst": "Metodologija se zasniva na metodu regulacije „troškovi plus”, kojom se operatoru skladišta određuje maksimalna visina prihoda za regulatorni period, odnosno cena pristupa skladištu prirodnog gasa kojom se obezbeđuje:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-2/t-1",
+       "tekst": "1) pokrivanje opravdanih troškova poslovanja, i odgovarajućeg prinosa na efikasno uložena sredstva u obavljanje delatnosti skladištenja i upravljanja skladištem prirodnog gasa kojima se obezbeđuje kratkoročna i dugoročna sigurnost snabdevanja, odnosno održivi razvoj sistema;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-2/t-2",
+       "tekst": "2) bezbednost rada sistema;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-2/t-3",
+       "tekst": "3) podsticanje ekonomske i energetske efikasnosti;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-2/t-4",
+       "tekst": "4) nediskriminacija, odnosno jednak položaj za sve korisnike skladišta i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-2/t-5",
+       "tekst": "5) sprečavanje međusobnog subvencionisanja između pojedinih delatnosti koje obavlja operator skladišta i između pojedinih korisnika sistema."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-2"
+    },
+    {
+     "tekst": "Pojmovi upotrebljeni u ovoj metodologiji imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-3/t-1",
+       "tekst": "1) Gasni dan – vremenski period koji počinje od 5:00 UTC do 5:00 UTC sledećeg dana kod zimskog računanja vremena, odnosno od 4:00 UTC do 4:00 UTC sledećeg dana kod letnjeg računanja vremena;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-3/t-2",
+       "tekst": "2) Gasni mesec – vremenski period koji odgovara kalendarskom mesecu čiji je početak prvi gasni dan u tom mesecu;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-3/t-3",
+       "tekst": "3) Info-pravila – skup energetskih i ekonomskih podataka sistematizovanih u tabelama koji se dostavljaju Agenciji u cilju njenog redovnog izveštavanja i prilikom podnošenja odluke o ceni pristupa skladištu prirodnog gasa na saglasnost;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-3/t-4",
+       "tekst": "4) kWh – označava isporučenu energiju prirodnog gasa koja se obračunava u skladu sa uredbom koja bliže uređuje uslove isporuke i snabdevanja prirodnim gasom;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-3/t-5",
+       "tekst": "5) Maksimalno odobreni prihod – maksimalan iznos prihoda operatora skladišta u regulatornom periodu kojim se nadoknađuju svi opravdani troškovi koji nastaju obavljanjem delatnosti skladištenja i upravljanja skladištem prirodnog gasa i odgovarajući prinos na efikasno uložena sredstva;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-3/t-6",
+       "tekst": "6) Regulatorni period – vremenski period u trajanju od jedne kalendarske godine – u daljem tekstu u formulama i objašnjenjima formula označen sa t;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-3/t-7",
+       "tekst": "7) Skladištna godina – vremenski period koji počinje u 4.00 časova UTC 1. aprila jedne godine i završava se u 4.00 časova UTC 1. aprila sledeće godine kod letnjeg računanja vremena;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-3/t-8",
+       "tekst": "8) Standardni paket usluge skladištenja – usluga skladištenja koja se sastoji od kapaciteta utiskivanja, radne zapremine prirodnog gasa i kapaciteta istiskivanja, koji su određeni tako da iznose isti procenat u ukupnom kapacitetu utiskivanja, u ukupnoj radnoj zapremini prirodnog gasa i u ukupnom kapacitetu istiskivanja skladišta, koje operator skladišta utvrđuje sa ciljem optimalnog iskorišćenja skladišta. Broj standardnih paketa skladištenja ne može biti manji od 100;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-3/t-9",
+       "tekst": "9) Tarifni elementi – obračunske veličine na koje se raspoređuje maksimalno odobreni prihod operatora skladišta koji je određen za regulatorni period u skladu sa ovom metodologijom;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-3/t-10",
+       "tekst": "10) Kapacitet istiskivanja – maksimalna količina prirodnog gasa koja se fizički može istisnuti iz skladišta u jedinici vremena, i izražava se u kWh/dan;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-3/t-11",
+       "tekst": "11) Kapacitet utiskivanja – maksimalna količina prirodnog gasa koja se fizički može utisnuti u skladište u jedinici vremena, i izražava se u kWh/dan i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-3/t-12",
+       "tekst": "12) Radna zapremina skladišta – je maksimalna količina prirodnog gasa koja se može uskladištiti, i izražava se u kWh."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-3"
+    },
+    {
+     "tekst": "Ostali pojmovi upotrebljeni u ovoj metodologiji imaju isto značenje kao u zakonu kojim se uređuje oblast energetike.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-4"
+    },
+    {
+     "tekst": "Pri izračunavanju prema formulama u ovoj metodologiji, sve vrednosti koje se izražavaju u procentima se dele sa 100.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-5"
+    },
+    {
+     "tekst": "Maksimalno odobreni prihod operatora skladišta se obračunava na osnovu opravdanih troškova poslovanja i odgovarajućeg prinosa na efikasno uložena sredstva u obavljanju delatnosti skladištenja i upravljanja skladištem prirodnog gasa.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-6"
+    },
+    {
+     "tekst": "Opravdanost troškova se ocenjuje prema prirodi konkretnog troška sagledavanjem njegove svrsishodnosti, proverom količina i cene kojom je izazvan konkretan trošak, uporednom analizom troškova operatora skladišta zasnovanom na podacima o troškovima u prethodnom periodu i troškovima drugih operatora skladišta u zemlji i okruženju (benchmarking).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-7"
+    },
+    {
+     "tekst": "IV. 1. Zajednički operativni troškovi, sredstva, troškovi amortizacije i ostali prihodi",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-8"
+    },
+    {
+     "tekst": "Zajedničkim operativnim troškovima se smatraju operativni troškovi nastali radi omogućavanja funkcionisanja operatora skladišta koji pored delatnosti skladištenja i upravljanja skladištem prirodnog gasa obavlja drugu energetsku delatnost čija je cena regulisana ili koji pored tih energetskih delatnosti obavlja i druge energetske, odnosno druge delatnosti koje se ne smatraju energetskim delatnostima, a koji se ne mogu direktno alocirati na pojedine delatnosti.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-9"
+    },
+    {
+     "tekst": "Zajedničkim sredstvima se smatraju sredstva (nematerijalna ulaganja osim goodwill-a, nekretnine, postrojenja i oprema) koja su neophodna za funkcionisanje operatora skladišta koji, pored delatnosti skladištenja i upravljanja skladištem prirodnog gasa, obavlja drugu energetsku delatnost čija je cena regulisana ili koji pored tih energetskih delatnosti obavlja i druge energetske, odnosno druge delatnosti koje se ne smatraju energetskim delatnostima, a koja se ne mogu direktno alocirati na pojedine delatnosti.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-10"
+    },
+    {
+     "tekst": "Zajedničkim troškovima amortizacije se smatraju troškovi amortizacije zajedničkih sredstava nastali radi omogućavanja funkcionisanja operatora skladišta koji, pored delatnosti skladištenja i upravljanja skladištem prirodnog gasa, obavlja drugu energetsku delatnost čija je cena regulisana ili koji pored tih energetskih delatnosti obavlja i druge energetske, odnosno druge delatnosti koje se ne smatraju energetskih delatnostima, a koji se ne mogu direktno alocirati na pojedine delatnosti.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-11"
+    },
+    {
+     "tekst": "Zajedničkim ostalim prihodima se smatraju ostali prihodi ostvareni angažovanjem zajedničkih resursa operatora skladišta koji se ne mogu direktno alocirati na pojedine delatnosti.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-12"
+    },
+    {
+     "tekst": "Zajednički operativni troškovi, sredstva, troškovi amortizacije i ostali prihodi se raspoređuju na delatnost skladištenja i upravljanja skladištem prirodnog gasa za koju se utvrđuje maksimalno odobreni prihod i na druge energetske, odnosno druge delatnosti koje se ne smatraju energetskim delatnostima, na osnovu transparentnih pravila (ključeva) utvrđenih u skladu sa opštim aktom o računovodstvu i računovodstvenim politikama energetskog subjekta i objektivnim kriterijumima.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-13"
+    },
+    {
+     "tekst": "IV. 2. Obračun maksimalno odobrenog prihoda",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-14"
+    },
+    {
+     "tekst": "Obračun maksimalno odobrenog prihoda operatora skladišta po osnovu obavljanja delatnosti skladištenja i upravljanja skladištem prirodnog gasa vrši se primenom sledeće formule:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-15"
+    },
+    {
+     "tekst": "MOPt = OTt + At + PPCKt * RSt – OPt + KEt",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-16"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-17"
+    },
+    {
+     "tekst": "MOPt – maksimalno odobreni prihod po osnovu obavljanja delatnosti skladištenja i upravljanja skladištem prirodnog gasa u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-18"
+    },
+    {
+     "tekst": "OTt – operativni troškovi u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-19"
+    },
+    {
+     "tekst": "At – troškovi amortizacije u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-20"
+    },
+    {
+     "tekst": "PPCKt – stopa prinosa na regulisana sredstva u periodu t (u %);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-21"
+    },
+    {
+     "tekst": "RSt – regulisana sredstva u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-22"
+    },
+    {
+     "tekst": "OPt – ostali prihodi u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-23"
+    },
+    {
+     "tekst": "KEt – korekcioni element u periodu t (u dinarima).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-24"
+    },
+    {
+     "tekst": "IV.2.1. Operativni troškovi",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-25"
+    },
+    {
+     "tekst": "Operativni troškovi predstavljaju opravdane troškove nastale po osnovu obavljanja delatnosti skladištenja i upravljanja skladištem prirodnog gasa i čine ih:1",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst/st-26"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tekst"
+  },
+  {
+   "broj": "1",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": "I. PREDMET METODOLOGIJE – II. METODOLOŠKI PRISTUP – III. POJMOVI I DEFINICIJE – IV. ODREĐIVANJE MAKSIMALNO ODOBRENOG PRIHODA",
+   "stavovi": [
+    {
+     "tekst": "troškovi materijala;1",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-1/st-1"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": "I. PREDMET METODOLOGIJE – II. METODOLOŠKI PRISTUP – III. POJMOVI I DEFINICIJE – IV. ODREĐIVANJE MAKSIMALNO ODOBRENOG PRIHODA",
+   "stavovi": [
+    {
+     "tekst": "troškovi zarada, naknada zarada i ostali lični rashodi;1",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-2/st-1"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": "I. PREDMET METODOLOGIJE – II. METODOLOŠKI PRISTUP – III. POJMOVI I DEFINICIJE – IV. ODREĐIVANJE MAKSIMALNO ODOBRENOG PRIHODA",
+   "stavovi": [
+    {
+     "tekst": "troškovi proizvodnih usluga;",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-3/st-1"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": "I. PREDMET METODOLOGIJE – II. METODOLOŠKI PRISTUP – III. POJMOVI I DEFINICIJE – IV. ODREĐIVANJE MAKSIMALNO ODOBRENOG PRIHODA",
+   "stavovi": [
+    {
+     "tekst": "nematerijalni troškovi i1",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-4/st-1"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "deo rezervisanja za naknade i druge beneficije zaposlenih, a koji se isplaćuju u regulatornom periodu.1",
+   "jedinica": "tacka",
+   "glava": "I. PREDMET METODOLOGIJE – II. METODOLOŠKI PRISTUP – III. POJMOVI I DEFINICIJE – IV. ODREĐIVANJE MAKSIMALNO ODOBRENOG PRIHODA",
+   "stavovi": [
+    {
+     "tekst": "U ovim operativnim troškovima sadržani su i:1",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-1"
+    },
+    {
+     "tekst": "– operativni troškovi sredstava pribavljenih bez naknade1",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-2"
+    },
+    {
+     "tekst": "– regulatorna naknada koja čini deo cene za pristup skladištu i1",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-3"
+    },
+    {
+     "tekst": "– troškovi nabavke prirodnog gasa za sopstvenu potrošnju skladišta.1",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-4"
+    },
+    {
+     "tekst": "Regulatorna naknada se utvrđuje na osnovu formule:1",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-5"
+    },
+    {
+     "tekst": "RNt = 1,50% * (UOTt + At + PPCKt * RSt)1",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-6"
+    },
+    {
+     "tekst": "gde je:1",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-7"
+    },
+    {
+     "tekst": "RNt – regulatorna naknada u periodu t (u dinarima);1",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-8"
+    },
+    {
+     "tekst": "UOTt – operativni troškovi utvrđeni pre uključivanja troškova nabavke prirodnog gasa za sopstvenu potrošnju skladišta i troška regulatorne naknade u periodu t (u dinarima);1",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-9"
+    },
+    {
+     "tekst": "At – troškovi amortizacije u periodu t (u dinarima);1",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-10"
+    },
+    {
+     "tekst": "PPCKt – stopa prinosa na regulisana sredstva u periodu t (u %) i1",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-11"
+    },
+    {
+     "tekst": "RSt – regulisana sredstva u periodu t (u dinarima).1",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-12"
+    },
+    {
+     "tekst": "Trošak nabavke prirodnog gasa za sopstvenu potrošnju skladišta se utvrđuje na osnovu formule:1",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-13"
+    },
+    {
+     "tekst": "TGSt = GSt * Ct1",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-14"
+    },
+    {
+     "tekst": "gde su:1",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-15"
+    },
+    {
+     "tekst": "TGSt – troškovi nabavke prirodnog gasa za sopstvenu potrošnju skladišta u periodu t (u dinarima);1",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-16"
+    },
+    {
+     "tekst": "GSt – količina prirodnog gasa neophodna za sopstvenu potrošnju skladišta je zbir količina prirodnog gasa: za pogon kompresora tokom utiskivanja prirodnog gasa, za predgrevanje prirodnog gasa tokom istiskivanja prirodnog gasa i za druge sopstvene potrebe operatora skladišta u periodu t (u kWh) i1",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-17"
+    },
+    {
+     "tekst": "Ct – opravdana ponderisana prosečna nabavna cena prirodnog gasa za sopstvenu potrošnju skladišta uključujući i sve opravdane zavisne troškove nabavke prirodnog gasa u periodu t (u dinarima/kWh).1",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-18"
+    },
+    {
+     "tekst": "IV. 2.2. Troškovi amortizacije",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-19"
+    },
+    {
+     "tekst": "Troškovi amortizacije predstavljaju opravdane troškove amortizacije sredstava koja su u funkciji obavljanja delatnosti skladištenja i upravljanja skladištem prirodnog gasa, pri čemu se u troškove amortizacije uključuju i troškovi amortizacije sredstava pribavljenih bez naknade.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-20"
+    },
+    {
+     "tekst": "Troškovi amortizacije obuhvataju troškove amortizacije postojećih sredstava na početku regulatornog perioda i troškove amortizacije sredstava koja će biti aktivirana u regulatornom periodu.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-21"
+    },
+    {
+     "tekst": "Troškovi amortizacije postojećih i sredstava koja će biti aktivirana u regulatornom periodu obračunavaju se proporcionalnom metodom u procenjenom korisnom veku trajanja sredstava.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-22"
+    },
+    {
+     "tekst": "Troškovi amortizacije sredstava koja će biti aktivirana u regulatornom periodu obračunavaju se na osnovicu koju čini 50% vrednosti aktiviranih nematerijalnih ulaganja, nekretnina, postrojenja i opreme u pripremi i avansa datih za nabavku istih.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-23"
+    },
+    {
+     "tekst": "Troškovi amortizacije se računaju prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-24"
+    },
+    {
+     "tekst": "At = APSt + AASt",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-25"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-26"
+    },
+    {
+     "tekst": "At – troškovi amortizacije u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-27"
+    },
+    {
+     "tekst": "APSt – troškovi amortizacije postojećih sredstava u periodu t (u dinarima) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-28"
+    },
+    {
+     "tekst": "AASt – troškovi amortizacije sredstava koja će biti aktivirana u periodu t (u dinarima).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-29"
+    },
+    {
+     "tekst": "IV. 2.3. Regulisana sredstva",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-30"
+    },
+    {
+     "tekst": "Regulisana sredstva predstavljaju neto vrednost nematerijalnih ulaganja (osim goodwill-a), nekretnina, postrojenja i opreme koja su angažovana na obavljanju delatnosti skladištenja i upravljanja skladištem prirodnog gasa, izuzimajući:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-31"
+    },
+    {
+     "tekst": "– neto vrednost sredstava pribavljenih bez naknade, kao što su donacije, učešće trećih lica u izgradnji skladišta prirodnog gasa i slično i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-32"
+    },
+    {
+     "tekst": "– neto vrednost nematerijalnih ulaganja, nekretnina, postrojenja i opreme u pripremi i avansa datih za njihovu nabavku, koja se ne aktiviraju u regulatornom periodu ili koja nisu opravdana i/ili efikasna.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-33"
+    },
+    {
+     "tekst": "Opravdanost i efikasnost investicija radi potrebe razvoja skladišta prirodnog gasa, u cilju zadovoljavanja porasta potražnje za prirodnim gasom, kao i povećanja sigurnosti i kvaliteta isporuke, se utvrđuje na osnovu:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-34"
+    },
+    {
+     "tekst": "– tehničko-tehnoloških, ekonomskih i drugih parametara i pokazatelja opravdanosti i efikasnosti ulaganja i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-35"
+    },
+    {
+     "tekst": "– usklađenosti ulaganja sa godišnjim programom, odnosno planom poslovanja i planom razvoja skladišta.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-36"
+    },
+    {
+     "tekst": "Regulisana sredstva su osnovica za obračun prinosa na efikasno uložena sredstva koji operator skladišta može da ostvari u regulatornom periodu.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-37"
+    },
+    {
+     "tekst": "Vrednost regulisanih sredstava obračunava se kao aritmetička sredina vrednosti regulisanih sredstava na početku regulatornog perioda i vrednosti regulisanih sredstava na kraju regulatornog perioda prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-38"
+    },
+    {
+     "tekst": "RSt = (PRSt + KRSt)/2",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-39"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-40"
+    },
+    {
+     "tekst": "RSt – regulisana sredstva u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-41"
+    },
+    {
+     "tekst": "PRSt – vrednost regulisanih sredstava na početku perioda t (u dinarima) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-42"
+    },
+    {
+     "tekst": "KRSt – vrednost regulisanih sredstava na kraju perioda t (u dinarima).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-43"
+    },
+    {
+     "tekst": "Vrednost regulisanih sredstava na početku regulatornog perioda obračunava se prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-44"
+    },
+    {
+     "tekst": "PRSt = PNVSt – PSBNt – PNSUPt",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-45"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-46"
+    },
+    {
+     "tekst": "PNVSt – neto vrednost nematerijalnih ulaganja (osim goodwill-a), nekretnina postrojenja i opreme na početku regulatornog perioda (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-47"
+    },
+    {
+     "tekst": "PSBNt – neto vrednost sredstava pribavljenih bez naknade na početku regulatornog perioda (u dinarima) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-48"
+    },
+    {
+     "tekst": "PNSUPt – neto vrednost nematerijalnih ulaganja (osim goodwill-a), nekretnina, postrojenja i opreme u pripremi i avansa datih za nabavku istih na početku regulatornog perioda, a koja neće biti aktivirana u regulatornom periodu ili koja nisu opravdana i/ili efikasna (u dinarima).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-49"
+    },
+    {
+     "tekst": "Vrednost regulisanih sredstava na kraju regulatornog perioda obračunava se prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-50"
+    },
+    {
+     "tekst": "KRSt = PRSt – ARSt + ΔSUPt – NOPSt – ΔSBNt – ΔNSUPt",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-51"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-52"
+    },
+    {
+     "tekst": "ARSt – troškovi amortizacije regulisanih sredstava koji ne uključuju troškove amortizacije sredstava pribavljenih bez naknade u periodu t koji se obračunavaju na način definisan ovom metodologijom (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-53"
+    },
+    {
+     "tekst": "ΔSUPt – promena vrednosti nematerijalnih ulaganja (osim goodwill-a), nekretnina, postrojenja i opreme u pripremi i avansa datih za nabavku istih u periodu t, uvećana za neto vrednost nematerijalnih ulaganja (osim goodwill-a), nekretnina, postrojenja i opreme u pripremi i avansa datih za nabavku istih na početku regulatornog perioda, a koja će biti aktivirana u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-54"
+    },
+    {
+     "tekst": "NOPSt – neto vrednost sredstava koja su otuđena i/ili trajno povučena iz upotrebe u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-55"
+    },
+    {
+     "tekst": "ΔSBNt – promena vrednosti sredstava pribavljenih bez naknade u periodu t (u dinarima) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-56"
+    },
+    {
+     "tekst": "ΔNSUPt –promena vrednosti nematerijalnih ulaganja (osim goodwill-a), nekretnina, postrojenja i opreme u pripremi i avansa datih za nabavku istih koja neće biti aktivirana u periodu t ili koja nisu opravdana i/ili efikasna (u dinarima).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-57"
+    },
+    {
+     "tekst": "IV. 2.4. Stopa prinosa na regulisana sredstva",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-58"
+    },
+    {
+     "tekst": "Stopa prinosa na regulisana sredstva utvrđuje se kao ponderisana prosečna cena kapitala operatora skladišta.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-59"
+    },
+    {
+     "tekst": "Ponderisana prosečna cena kapitala je ponderisani prosek stope prinosa na sopstveni kapital i ponderisane prosečne stope prinosa na pozajmljeni kapital, prema ponderima od 0,4 za sopstveni kapital i 0,6 za pozajmljeni kapital i obračunava se pre oporezivanja prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-60"
+    },
+    {
+     "tekst": "PPCKt = (0,4 * CSKt) / (1 – SPt) + 0,6 * CPKt",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-61"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-62"
+    },
+    {
+     "tekst": "PPCKt – stopa prinosa na regulisana sredstva u periodu t (u %);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-63"
+    },
+    {
+     "tekst": "CSKt – cena sopstvenog kapitala posle oporezivanja u periodu t (u %);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-64"
+    },
+    {
+     "tekst": "SPt – stopa poreza na dobit prema važećim zakonskim propisima u periodu t (u %) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-65"
+    },
+    {
+     "tekst": "CPKt – ponderisana prosečna cena pozajmljenog kapitala u periodu t (u %).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-66"
+    },
+    {
+     "tekst": "Cena sopstvenog kapitala posle oporezivanja treba da odražava specifični rizik operatora skladišta, rizik zemlje i preovlađujuće uslove pribavljanja kapitala na finansijskom tržištu u regulatornom periodu.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-67"
+    },
+    {
+     "tekst": "Pozajmljeni kapital u smislu ovog pododeljka predstavlja zbir dugoročnih obaveza i kratkoročnih finansijskih obaveza kojima se finansiraju regulisana sredstva.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-68"
+    },
+    {
+     "tekst": "Cena pozajmljenog kapitala se računa kao ponderisana prosečna kamatna stopa na ukupno pozajmljena sredstva, pri čemu se kao ponderi uzimaju učešća pozajmljenih sredstava u ukupno pozajmljenim sredstvima. Cena pozajmljenog kapitala se priznaje do nivoa cene obazrivo i racionalno pozajmljenih sredstava.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-69"
+    },
+    {
+     "tekst": "IV. 2.5. Ostali prihodi",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-70"
+    },
+    {
+     "tekst": "Ostali prihodi su prihodi ostvareni angažovanjem resursa namenjenih obavljanju delatnosti skladištenja i upravljanja skladištem prirodnog gasa, kao što su: prihodi po osnovu ugovorenih mesečnih neprekidnih i prekidnih kapaciteta, prihodi po osnovu ugovorenih dnevnih neprekidnih i prekidnih kapaciteta, prihodi od aktiviranja učinaka i robe, dobici od prodaje regulisanih sredstava, prihodi po osnovu naknađenih šteta i drugi prihodi.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-71"
+    },
+    {
+     "tekst": "IV. 2.6. Korekcioni element",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-72"
+    },
+    {
+     "tekst": "Korekcioni element je vrednosni izraz (novčani iznos) kojim se umanjuje ili uvećava maksimalno odobreni prihod za regulatornom period (t) za iznos odstupanja ostvarenog prihoda po osnovu realizovanih tarifnih elemenata i regulisanih cena na koje je data saglasnost za t-2 regulatorni period od opravdanog prihoda za t-2 regulatorni period obračunatog na način utvrđen ovom metodologijom a na osnovu ostvarenih energetskih veličina i vrednosti opravdanih troškova i ostalih prihoda ostvarenih u t-2 regulatornom periodu, odnosno u prethodnim regulatornim periodima za koje korekcija nije izvršena.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-73"
+    },
+    {
+     "tekst": "Korekcioni element se obračunava prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-74"
+    },
+    {
+     "tekst": "KEt = (OPPRt-2 – OPRt-2) * (1 + I t-2)",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-75"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-76"
+    },
+    {
+     "tekst": "KEt – korekcioni element u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-77"
+    },
+    {
+     "tekst": "OPPRt-2 – opravdani prihod po osnovu obavljanja delatnosti skladištenja i upravljanja skladištem prirodnog gasa u periodu t-2, obračunat u skladu sa ovom metodologijom na osnovu ostvarenih energetskih veličina i vrednosti opravdanih troškova i ostalih prihoda (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-78"
+    },
+    {
+     "tekst": "OPRt-2 – ostvareni prihod po osnovu realizovanih tarifnih elemenata i regulisanih cena na koje je data saglasnost za period t-2 (u dinarima) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-79"
+    },
+    {
+     "tekst": "It-2 – indeks potrošačkih cena u Republici Srbiji u periodu t-2, prema objavljenom podatku organa nadležnog za poslove statistike (u %).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-80"
+    },
+    {
+     "tekst": "U slučaju iz st. 1. i 2. ovog pododeljka, korekcioni element se ne primenjuje prilikom obračuna maksimalno odobrenog prihoda za prva dva regulatorna perioda.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-81"
+    },
+    {
+     "tekst": "Ako operator skladišta prilikom podnošenja odluke o ceni pristupa skladištu prirodnog gasa na saglasnost Agenciji, raspolaže podacima o ostvarenim energetskim veličinama i finansijskim izveštajima za t-1 regulatorni period, korekcioni element se izračunava na osnovu podataka iz t-1 regulatornog perioda, odnosno prethodnih regulatornih perioda za koje korekcija nije izvršena. U ovom slučaju korekcioni element se ne primenjuje prilikom obračuna maksimalno odobrenog prihoda za prvi regulatorni period.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-82"
+    },
+    {
+     "tekst": "U slučaju da se regulisane cene nisu primenjivale od početka regulatornog perioda, korekcioni element se obračunava samo za deo regulatornog perioda u kome su se regulisane cene primenjivale, pod uslovom da operator skladišta raspolaže finansijskim izveštajima za deo regulatornog perioda u kome su se regulisane cene primenjivale. Kada operator skladišta ne raspolaže finansijskim izveštajima za deo regulatornog perioda u kome su se regulisane cene primenjivale, ostvareni prihod se obračunava za deo regulatornog perioda u kome se nisu primenjivale regulisane cene, primenom regulisanih cena.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-83"
+    },
+    {
+     "tekst": "Prvi regulatorni period u smislu ovog pododeljka je kalendarska godina u kojoj su primenjene regulisane cene pristupa skladištu prirodnog gasa, obrazovane u skladu sa zakonom kojim se uređuje oblast energetike.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-84"
+    },
+    {
+     "tekst": "V. TARIFNI ELEMENTI",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-85"
+    },
+    {
+     "tekst": "Tarifni elementi su obračunske veličine na koje se raspoređuje maksimalno odobreni prihod operatora skladišta koji je određen za regulatorni period.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-86"
+    },
+    {
+     "tekst": "Utvrđuju se tarifni elementi: „standardni paket usluge skladištenja”, „kapacitet utiskivanja”, „kapacitet istiskivanja” „radna zapremina skladišta” i „prirodni gas za rad skladišta”.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-87"
+    },
+    {
+     "tekst": "Tarifni element „standardni paket usluge skladištenja” se utvrđuje kao broj standardnih paketa usluge skladištenja ugovorenih u toku regulatornog perioda i izražava se kao ceo broj.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-88"
+    },
+    {
+     "tekst": "Tarifni element „kapacitet utiskivanja” se utvrđuje na osnovu ugovorenih godišnjih neprekidnih kapaciteta utiskivanja u toku regulatornog perioda, i izražava se u u kWh/dan.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-89"
+    },
+    {
+     "tekst": "Tarifni element „kapacitet istiskivanja” se utvrđuje na osnovu ugovorenih godišnjih neprekidnih kapaciteta istiskivanja u toku regulatornog perioda, i izražava se u u kWh/dan.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-90"
+    },
+    {
+     "tekst": "Tarifni element „radna zapremina skladišta” se utvrđuje na osnovu ugovorenih zapremina skladišta u toku regulatornog perioda, i izražava se u kWh.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-91"
+    },
+    {
+     "tekst": "Tarifni element „prirodni gas za rad skladišta” se utvrđuje na osnovu količina prirodnog gasa koje su planirane da se utisnu u skladište u toku regulatornog perioda, i izražava se u kWh.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-92"
+    },
+    {
+     "tekst": "VI. RASPODELA MAKSIMALNO ODOBRENOG PRIHODA NA TARIFNE ELEMENTE",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-93"
+    },
+    {
+     "tekst": "Deo maksimalno odobrenog prihoda koji se raspoređuje na tarifni element „standardni paket usluge skladištenja” se izračunava prema formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-94"
+    },
+    {
+     "tekst": "MOPsp = k * (MOPt – TGSt)",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-95"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-96"
+    },
+    {
+     "tekst": "MOPt – maksimalno odobreni prihod u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-97"
+    },
+    {
+     "tekst": "MOPsp – deo maksimalno odobrenog prihoda raspoređen na tarifni element „standardni paket usluge skladištenja” (u dinarima) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-98"
+    },
+    {
+     "tekst": "k – koeficijent, 0,5 < k ≤ 0,9, jednak je procentualnom učešću kapaciteta utiskivanja, radne zapremine skladišta i kapaciteta istiskivanja koji će biti ponuđeni korisnicima skladišta preko standardnih paketa usluge skladištenja u ukupnim kapacitetima utiskivanja, u ukupnoj radnoj zapremini skladišta i u ukupnim kapacitetima istiskivanja skladišta, koji utvrđuje operator skladišta.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-99"
+    },
+    {
+     "tekst": "Deo maksimalno odobrenog prihoda koji nije raspoređen na tarifni element „standardni paket usluge skladištenja” se raspoređuje na tarifne elemente: „kapacitet utiskivanja”, „kapacitet istiskivanja”, „radna zapremina skladišta” i „prirodni gas za rad skladišta” prema formulama:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-100"
+    },
+    {
+     "tekst": "MOPku = (1–k) * 0,35 * (MOPt – TGSt)",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-101"
+    },
+    {
+     "tekst": "MOPki = (1–k) * 0,35 * (MOPt – TGSt)",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-102"
+    },
+    {
+     "tekst": "MOPrzs = (1–k) * 0,3 * (MOPt – TGSt)",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-103"
+    },
+    {
+     "tekst": "MOPgs = TGSt",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-104"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-105"
+    },
+    {
+     "tekst": "MOPku – deo maksimalno odobrenog prihoda raspoređen na tarifni element „kapacitet utiskivanja” (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-106"
+    },
+    {
+     "tekst": "MOPki – deo maksimalno odobrenog prihoda raspoređen na tarifni element „kapacitet istiskivanja” (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-107"
+    },
+    {
+     "tekst": "MOPrzs – deo maksimalno odobrenog prihoda raspoređen na tarifni element „radna zapremina skladišta” (u dinarima) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-108"
+    },
+    {
+     "tekst": "MOPgs – deo maksimalno odobrenog prihoda raspoređen na tarifni element „prirodni gas za rad skladišta” (u dinarima).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-109"
+    },
+    {
+     "tekst": "VII. TARIFE",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-110"
+    },
+    {
+     "tekst": "Tarife se utvrđuju za svaki od tarifnih elemenata: „standardni paket usluge skladištenja”, „kapacitet utiskivanja”, „kapacitet istiskivanja” „radna zapremina skladišta” i „prirodni gas za rad skladišta”.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-111"
+    },
+    {
+     "tekst": "U zavisnosti od vrste ugovorenog kapaciteta (neprekidni kapacitet ili prekidni kapacitet) za tarifne elemente „kapacitet utiskivanja” i „kapacitet istiskivanja”, utvrđuju se tarife za neprekidni kapacitet i tarife za prekidni kapacitet.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-112"
+    },
+    {
+     "tekst": "U zavisnosti od vremenskog perioda za koji se kapacitet ugovara (godina, mesec, dan), tarife se utvrđuju kao godišnje tarife, mesečne tarife i dnevne tarife.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-113"
+    },
+    {
+     "tekst": "VII. 1. Godišnja tarifa za neprekidni kapacitet",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-114"
+    },
+    {
+     "tekst": "Godišnja tarifa „standardni paket usluge skladištenja” se izračunava kao količnik maksimalno odobrenog prihoda raspoređenog na tarifni element „standardni paket usluge skladištenja” u skladu sa poglavljem VI. ove metodologije i tarifnog elementa „standardni paket usluge skladištenja” utvrđenog u skladu sa poglavljem V. ove metodologije, prema formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-115"
+    },
+    {
+     "tekst": "Tsp = MOPsp / Bsp",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-116"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-117"
+    },
+    {
+     "tekst": "Tsp – godišnja tarifa „standardni paket usluge skladištenja” (u dinarima/standardni paket usluge skladištenja);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-118"
+    },
+    {
+     "tekst": "MOPsp – deo maksimalno odobrenog prihoda raspoređen na tarifni element „standardni paket usluge skladištenja” (u dinarima) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-119"
+    },
+    {
+     "tekst": "Bsp – tarifni element „standardni paket usluge skladištenja”.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-120"
+    },
+    {
+     "tekst": "Godišnja tarifa za neprekidni „kapacitet utiskivanja” se izračunava kao količnik maksimalno odobrenog prihoda raspoređenog na tarifni element „kapacitet utiskivanja” u skladu sa poglavljem VI. ove metodologije i tarifnog elementa „kapacitet utiskivanja” utvrđenog u skladu sa poglavljem V. ove metodologije, prema formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-121"
+    },
+    {
+     "tekst": "Tku = MOPku / TEku",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-122"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-123"
+    },
+    {
+     "tekst": "Tku – godišnja tarifa za neprekidni „kapacitet utiskivanja” (u dinarima/kWh/dan);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-124"
+    },
+    {
+     "tekst": "MOPku – deo maksimalno odobrenog prihoda raspoređen na tarifni element „kapacitet utiskivanja” (u dinarima) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-125"
+    },
+    {
+     "tekst": "TEku – tarifni element „kapacitet utiskivanja” (u kWh/dan).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-126"
+    },
+    {
+     "tekst": "Godišnja tarifa za neprekidni „kapacitet istiskivanja” se izračunava kao količnik maksimalno odobrenog prihoda raspoređenog na tarifni element „kapacitet istiskivanja” u skladu sa poglavljem VI. ove metodologije i tarifnog elementa „kapacitet istiskivanja” utvrđenog u skladu sa poglavljem V. ove metodologije, prema formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-127"
+    },
+    {
+     "tekst": "Tki = MOPki / TEki",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-128"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-129"
+    },
+    {
+     "tekst": "Tki – godišnja tarifa za neprekidni „kapacitet istiskivanja” (u dinarima/kWh/dan);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-130"
+    },
+    {
+     "tekst": "MOPki – deo maksimalno odobrenog prihoda raspoređen na tarifni element „kapacitet istiskivanja” (u dinarima) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-131"
+    },
+    {
+     "tekst": "TEki – tarifni element „kapacitet istiskivanja”, (u kWh/dan).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-132"
+    },
+    {
+     "tekst": "Godišnja tarifa „radna zapremina skladišta” se izračunava kao količnik maksimalno odobrenog prihoda raspoređenog na tarifni element „radna zapremina skladišta” u skladu sa poglavljem VI. ove metodologije i tarifnog elementa „radna zapremina skladišta” utvrđenog u skladu sa poglavljem V. ove metodologije, prema formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-133"
+    },
+    {
+     "tekst": "Trzs = MOPrzs / TErzs",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-134"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-135"
+    },
+    {
+     "tekst": "TKrzs – godišnja tarifa „radna zapremina skladišta” (u dinarima/kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-136"
+    },
+    {
+     "tekst": "MOPrzs – deo maksimalno odobrenog prihoda raspoređen na tarifni element „radna zapremina skladišta” (u dinarima) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-137"
+    },
+    {
+     "tekst": "TErzs – tarifni element „radna zapremina skladišta” (u kWh).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-138"
+    },
+    {
+     "tekst": "VII. 2. Mesečna tarifa za neprekidni kapacitet",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-139"
+    },
+    {
+     "tekst": "Mesečna tarifa za neprekidni „kapacitet utiskivanja” se utvrđuje za mesece tokom kojih operator skladišta utiskuje prirodni gas u skladište (Tkumn).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-140"
+    },
+    {
+     "tekst": "Mesečna tarifa za neprekidni „kapacitet istiskivanja” se utvrđuje za mesece tokom kojih operator skladišta istiskuje prirodni gas iz skladišta (Tkimn).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-141"
+    },
+    {
+     "tekst": "Mesečne tarife za neprekidni „kapacitet utiskivanja” i „kapacitet istiskivanja” se izračunavaju kao proizvod odgovarajuće godišnje tarife iz odeljka VII.1. ove metodologije i koeficijenta 0,25.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-142"
+    },
+    {
+     "tekst": "VII. 3. Mesečna tarifa za prekidni kapacitet",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-143"
+    },
+    {
+     "tekst": "Mesečna tarifa za prekidni „kapacitet utiskivanja” se utvrđuje za mesece tokom kojih operator skladišta fizički utiskuje prirodni gas u skladište (Tkump).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-144"
+    },
+    {
+     "tekst": "Mesečna tarifa za prekidni „kapacitet istiskivanja” se utvrđuje za mesece tokom kojih operator skladišta fizički istiskuje prirodni gas iz skladišta (Tkimp).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-145"
+    },
+    {
+     "tekst": "Mesečne tarife za prekidni „kapacitet utiskivanja” i „kapacitet istiskivanja” se izračunavaju kao proizvod odgovarajuće godišnje tarife iz odeljka VII.1. ove metodologije i koeficijenta 0,2.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-146"
+    },
+    {
+     "tekst": "VII. 4. Dnevna tarifa za neprekidni kapacitet",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-147"
+    },
+    {
+     "tekst": "Dnevna tarifa za neprekidni „kapacitet utiskivanja” se utvrđuje za dane u periodu kada operator skladišta utiskuje prirodni gas u skladište (Tkudn).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-148"
+    },
+    {
+     "tekst": "Dnevna tarifa za neprekidni „kapacitet istiskivanja” se utvrđuje za dane u periodu kada operator skladišta istiskuje prirodni gas iz skladišta (Tkudn).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-149"
+    },
+    {
+     "tekst": "Dnevne tarife za neprekidni „kapacitet utiskivanja” i „kapacitet istiskivanja” se izračunavaju kao proizvod odgovarajuće godišnje tarife iz odeljka VII.1. ove metodologije i koeficijenta 0,01.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-150"
+    },
+    {
+     "tekst": "VII. 5. Dnevna tarifa za prekidni kapacitet",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-151"
+    },
+    {
+     "tekst": "Dnevni prekidni kapaciteti se mogu realizovati kada je suma najavljenih kapaciteta utiskivanja/istiskivanja za naredni gasni dan manja od kapaciteta utiskivanja/istiskivanja skladišta.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-152"
+    },
+    {
+     "tekst": "Dnevna tarifa za prekidni „kapacitet utiskivanja” se utvrđuje u mesecima tokom kojih operator skladišta utiskuje prirodni gas u skladište (Tkudp).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-153"
+    },
+    {
+     "tekst": "Dnevna tarifa za prekidni „kapacitet istiskivanja” se utvrđuje u mesecima tokom kojih operator skladišta istiskuje prirodni gas iz skladišta (Tkidp).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-154"
+    },
+    {
+     "tekst": "Dnevne tarife za prekidni „kapacitet utiskivanja” i „kapacitet istiskivanja” se izračunavaju kao proizvod odgovarajuće godišnje tarife za neprekidni kapacitet iz odeljka VII.1. ove metodologije i koeficijenta 0,005.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-155"
+    },
+    {
+     "tekst": "VII. 6. Tarifa za prirodni gas za rad skladišta",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-156"
+    },
+    {
+     "tekst": "Tarifa „prirodni gas za rad skladišta” se izračunava kao količnik maksimalno odobrenog prihoda raspoređenog na tarifni element „prirodni gas za rad skladišta” u skladu sa poglavljem VI. ove metodologije i tarifnog elementa „prirodni gas za rad skladišta” utvrđenog u skladu sa poglavljem V. ove metodologije, prema formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-157"
+    },
+    {
+     "tekst": "Tgs = MOPgs / TEgs",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-158"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-159"
+    },
+    {
+     "tekst": "Tgs – tarifa „prirodni gas za rad skladišta” (u dinarima/kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-160"
+    },
+    {
+     "tekst": "MOPgs – deo maksimalno odobrenog prihoda raspoređen na tarifni element „prirodni gas za rad skladišta” (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-161"
+    },
+    {
+     "tekst": "TEgs – tarifni element „prirodni gas za rad skladišta” (u kWh).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-162"
+    },
+    {
+     "tekst": "VIII. NAČIN OBRAČUNA USLUGE SKLADIŠTENJA PRIRODNOG GASA",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-163"
+    },
+    {
+     "tekst": "Godišnja tarifa „standardni paket usluge skladištenja” se primenjuje na broj standardnih paketa usluge skladištenja koji su korisnik skladišta i operator skladišta ugovorili u toku jedne skladišne godine. Obračun se vrši tako što se iznos utvrđen primenom tarife raspoređuje prema broju obračunskih perioda u skladišnoj godini.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-164"
+    },
+    {
+     "tekst": "Za korisnika skladišta godišnja tarifa za neprekidni „kapacitet utiskivanja” se primenjuje na kapacitet utiskivanja koji su korisnik i operator skladišta ugovorili, s tim što se usluga utiskivanja ugovorena za period od jedne skladišne godine obračunava tako što se iznos utvrđen primenom godišnje tarife raspoređuje prema broju obračunskih perioda u skladišnoj godini.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-165"
+    },
+    {
+     "tekst": "Godišnja tarifa za neprekidni „kapacitet istiskivanja” se primenjuje na kapacitet istiskivanja koji su korisnik skladišta i operator skladišta ugovorili, s tim što se usluga istiskivanja ugovorena za period od jedne skladišne godine obračunava tako što se iznos utvrđen primenom godišnje tarife raspoređuje prema broju obračunskih perioda u skladišnoj godini.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-166"
+    },
+    {
+     "tekst": "Za korisnika skladišta mesečne i dnevne tarife za neprekidni i prekidni „kapacitet utiskivanja” i „kapacitet istiskivanja” se primenjuju na kapacitet utiskivanja/istiskivanja koji su korisnik i operator skladišta ugovorili.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-167"
+    },
+    {
+     "tekst": "Godišnja tarifa „radna zapremina skladišta” se primenjuje na količine prirodnog gasa koja koji su korisnik skladišta i operator skladišta ugovorili, s tim što se usluga radna zapremina skladišta ugovorena za period od jedne skladišne godine obračunava tako što se iznos utvrđen primenom godišnje tarife raspoređuje prema broju obračunskih perioda u skladišnoj godini.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-168"
+    },
+    {
+     "tekst": "Za korisnika skladišta tarifa „prirodni gas za rad skladišta” se primenjuje na utisnute količine prirodnog gasa, utvrđene merenjem, u obračunskom periodu.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-169"
+    },
+    {
+     "tekst": "Tarifa „prirodni gas za rad skladišta” se ne obračunava za korisnika skladišta koji koristi uslugu mesečnog prekidnog kapaciteta utiskivanja.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-170"
+    },
+    {
+     "tekst": "Za korisnika skladišta, koji po isteku skladišne godine nije istisnuo sve količine prirodnog gasa utisnute u toj skladišnoj godini, u narednoj skladišnoj godini primenjuje se godišnja tarifa „standardni paket usluge skladištenja” na broj standardnih paketa određenih kao količnik razlike količina prirodnog gasa koje je korisnik utisnuo i istisnuo u prethodnoj skladišnoj godini i radne zapremine prirodnog gasa definisane u okviru standardnog paketa usluge skladištenja.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-171"
+    },
+    {
+     "tekst": "IX. NAČIN, POSTUPAK I ROKOVI DOSTAVLJANJA PODATAKA I DOKUMENTACIJE I PROMENA CENE PRISTUPA SKLADIŠTU PRIRODNOG GASA",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-172"
+    },
+    {
+     "tekst": "IX.1. Dokumentacija i rokovi za dostavljanje",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-173"
+    },
+    {
+     "tekst": "Operator skladišta Agenciji dostavlja:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-174/t-1",
+       "tekst": "1) podatke i dokumentaciju u skladu sa propisom kojim se utvrđuje način, postupak i rokovi vođenja knjigovodstvenih evidencija, sprovođenje razdvajanja računa po delatnostima i dostava podataka i dokumentacije za potrebe regulacije;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-174/t-2",
+       "tekst": "2) plan razvoja skladišta;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-174/t-3",
+       "tekst": "3) popunjene tabele info pravila za izračunavanje cene pristupa skladištu prirodnog gasa koje se objavljuju na sajtu Agencije (www.aers.rs) (uz zahtev za davanje saglasnosti na odluku o ceni pristupa skladištu prirodnog gasa i na zahtev Agencije);"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-174/t-4",
+       "tekst": "4) popunjene tabele info pravila za redovno izveštavanje koje se objavljuju na sajtu Agencije u skladu sa dinamikom definisanom u tabelama i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-174/t-5",
+       "tekst": "5) druge podatke i dokumentaciju na zahtev Agencije, u skladu sa Zakonom."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-174"
+    },
+    {
+     "tekst": "IX. 2. Način dostavljanja",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-175"
+    },
+    {
+     "tekst": "Podatke i dokumentaciju iz odeljka IX.1. ove metodologije operator skladišta dostavlja u pismenoj formi, potpisane od strane ovlašćenog lica, a popunjene tabele info pravila i u elektronskoj formi na e-mail adresu Agencije.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-176"
+    },
+    {
+     "tekst": "IX. 3. Izmena cene pristupa skladištu prirodnog gasa na zahtev Agencije",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-177"
+    },
+    {
+     "tekst": "Ako na osnovu dostavljenih podataka i dokumentacije iz odeljka IX.1. ove metodologije, Agencija u obavljanju poslova iz svoje nadležnosti utvrđene Zakonom, utvrdi da operator skladišta primenom regulisanih cena ostvaruje prihode koji su veći od opravdanog prihoda koji se dobija primenom ove metodologije, na zahtev Agencije operator skladišta podnosi novi zahtev za davanje saglasnosti na odluku o ceni pristupa skladištu prirodnog gasa sa odlukom o ceni, u roku od 30 dana od dana prijema tog zahteva.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-178"
+    },
+    {
+     "tekst": "IX. 4. Neurednost zahteva",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-179"
+    },
+    {
+     "tekst": "Smatra se da zahtev za davanje saglasnosti na odluku o ceni pristupa skladištu prirodnog gasa sa odlukom o ceni nije podnet Agenciji, ukoliko dokumentacija iz odeljka IX.1. ove metodologije nije dostavljena u rokovima i na način utvrđen ovom metodologijom.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-180"
+    },
+    {
+     "tekst": "X. PRIMENA METODOLOGIJE",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-181"
+    },
+    {
+     "tekst": "Prilikom prvog obrazovanja cene pristupa skladištu prirodnog gasa u skladu sa odredbama ove metodologije:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-182/t-1",
+       "tekst": "1) tarifni element „standardni paket usluge skladištenja” je jednak broju 100 standardnih paketa usluge skladištenja;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-182/t-2",
+       "tekst": "2) tarifni element „kapacitet utiskivanja” je jednak kapacitetu utiskivanja skladišta, umanjen za kapacitet utiskivanja u okviru standardnog paketa usluge skladištenja, koji utvrđuje i objavljuje operator skladišta;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-182/t-3",
+       "tekst": "3) tarifni element „kapacitet istiskivanja” je jednak kapacitetu istiskivanja skladišta, umanjen za kapacitet istiskivanja u okviru standardnog paketa usluge skladištenja, koji utvrđuje i objavljuje operator skladišta;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-182/t-4",
+       "tekst": "4) tarifni element „radna zapremina skladišta” je radna zapremina skladišta, umanjena za radnu zapreminu skladišta u okviru standardnog paketa usluge skladištenja, koju utvrđuje i objavljuje operator skladišta i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-182/t-5",
+       "tekst": "5) tarifni element „prirodni gas za rad skladišta” je jednak količini prirodnog gasa koja se može utisnuti u skladište u toku skladišne godine koju utvrđuje i objavljuje operator skladišta."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-182"
+    },
+    {
+     "tekst": "XI. ZAVRŠNE ODREDBE",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-183"
+    },
+    {
+     "tekst": "Ovu metodologiju objaviti u „Službenom glasniku Republike Srbije” i ona stupa na snagu osmog dana od dana objavljivanja.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5/st-184"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-pristupa-skladistu-prirodnog-gasa/tac-5"
+  }
+ ],
+ "napomene_redakcije": [
+  {
+   "posle_clana": null,
+   "tekst": "NAPOMENA IZDAVAČA: Odluka o izmeni Metodologije za određivanje cene pristupa skladištu prirodnog gasa („Službeni glasnik RS”, broj 130/2022) osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 3. decembra 2022. godine, a primenjuje se od 1. januara 2023. godine (vidi tačku 2. Odluke - 130/2022-42). (tekst Odluke pre izmene iz broja 130/2022 možete pogledati sa desne strane u delu \"Verzije prečišćenog teksta\")."
+  }
+ ],
+ "prilozi": [
+  {
+   "posle_clana": "5",
+   "tekst": [
+    "Broj 800/2014-D-I/4",
+    "U Beogradu, 25. decembra 2014. godine",
+    "Savet Agencije za energetiku Republike Srbije",
+    "Predsednik,",
+    "Ljubo Maćić, s.r.",
+    "ODREDBE KOJE NISU UNETE U \"PREČIŠĆEN TEKST\" METODOLOGIJE",
+    "Odluka o izmenama Metodologije za određivanje cene pristupa skladištu prirodnog gasa: \"Službeni glasnik RS\", broj 4/2019-67",
+    "2. Ovu odluku objaviti u „Službenom glasniku Republike Srbije” i ona stupa na snagu i primenjuje se od 1. februara 2019. godine.",
+    "Odluka o izmenama Metodologije za određivanje cene pristupa skladištu prirodnog gasa: \"Službeni glasnik RS\", broj 108/2022-6",
+    "7. Agencija na svojoj internet stranici (www.aers.rs) objavljuje info tabele iz poglavlja IX.1. Metodologije usklađene sa ovom odlukom.",
+    "8. Ova odluka objavljuje se u „Službenom glasniku Republike Srbije” i stupa na snagu od 1. oktobra 2022. godine.",
+    "Odluka o izmeni Metodologije za određivanje cene pristupa skladištu prirodnog gasa: \"Službeni glasnik RS\", broj 130/2022-42",
+    "2. Ova odluka objavljuje se u „Službenom glasniku Republike Srbije” i stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije” , a primenjuje se od 1. januara 2023. godine.",
+    "Odluka o izmenama Metodologije za određivanje cene pristupa skladištu prirodnog gasa: \"Službeni glasnik RS\", broj 70/2024-338:",
+    "2. Ova odluka objavljuje se u „Službenom glasniku Republike Srbije” i stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. septembra 2024. godine."
+   ]
+  }
+ ]
+}

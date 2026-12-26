@@ -1,0 +1,76 @@
+{
+  "id": "indeksi-potrosackih-cena-za-jul-2026-godine",
+  "naziv": "Indeksi potrošačkih cena za jul 2026. godine",
+  "vrsta": "indeksi",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-stanovanju",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-stanovanju-i-odrzavanju-zgrada",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "3. Stanovanje i održavanje stambenih zgrada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "73/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-08-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "73/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0372b297-fe1a-49b4-82d0-8b6058f21d6c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0372b297-fe1a-49b4-82d0-8b6058f21d6c?lawActId=440473",
+    "pis_guid": "0372b297-fe1a-49b4-82d0-8b6058f21d6c",
+    "pis_id": 440473,
+    "verzija_guid": "7b6dba1b-916a-419e-a23d-b7eead92fc7b",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/indeks/2026/73/1",
+    "glasnici_u_pis": [
+      "73/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "834a8c1f351d545bae76456fa229c905afd2c20ed77c92381424ec3a9720fed3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 944 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

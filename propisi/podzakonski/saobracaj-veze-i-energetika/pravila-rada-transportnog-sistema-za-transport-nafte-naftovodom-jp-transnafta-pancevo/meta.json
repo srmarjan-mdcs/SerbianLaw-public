@@ -1,0 +1,69 @@
+{
+  "id": "pravila-rada-transportnog-sistema-za-transport-nafte-naftovodom-jp-transnafta-pancevo",
+  "naziv": "Pravila rada transportnog sistema za transport nafte naftovodom (JP „Transnafta” Pančevo)",
+  "vrsta": "pravila",
+  "donosilac": "Upravni odbor JP „Transnafta” Pančevo",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "111"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-06-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9bc7bfed-2c3d-4fde-89b2-ee0b192208f8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9bc7bfed-2c3d-4fde-89b2-ee0b192208f8?lawActId=419824",
+    "pis_guid": "9bc7bfed-2c3d-4fde-89b2-ee0b192208f8",
+    "pis_id": 419824,
+    "verzija_guid": "241EA0A5-908A-47EF-BF07-311F2E0E8D95",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravila/2010/44/1",
+    "glasnici_u_pis": [
+      "44/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d85545fc215bffa5569a0b3421127675d83edca5109dfc2b3bb84c5e7c82d866",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "nejasna_numeracija",
+      "opis": "na 2 mesta broj može pripadati i unutrašnjem spisku i tačkama akta"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

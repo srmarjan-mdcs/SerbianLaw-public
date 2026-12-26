@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-upravljanju-tokovima-gotovine-preko-agenta-banke",
+  "naziv": "Odluka o upravljanju tokovima gotovine preko agenta banke",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18",
+        "58a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "1. Narodna banka"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "82/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-09-28"
+    },
+    {
+      "broj": "76/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-09-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "76/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1a21d358-c474-48c0-95e4-651c17cacc93",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1a21d358-c474-48c0-95e4-651c17cacc93?lawActId=407998",
+    "pis_guid": "1a21d358-c474-48c0-95e4-651c17cacc93",
+    "pis_id": 407998,
+    "verzija_guid": "CA13000A-5252-479D-A091-44EA7C2F0686",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2015/82/1",
+    "glasnici_u_pis": [
+      "82/2015",
+      "76/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "adc907626eb61e56e3a92fb0f3bdb294452f3e06ea739c49aee395f173ac0f56",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

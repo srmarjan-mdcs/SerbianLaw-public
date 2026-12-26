@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-obrazovanju-medjuresorne-radne-grupe-za-uredjenje-i-razvoj-ovcarsko-kablarske-kli",
+  "naziv": "Odluka o obrazovanju Međuresorne radne grupe za uređenje i razvoj Ovčarsko-kablarske klisure",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-02-19"
+    },
+    {
+      "broj": "51/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-05-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/aa523114-f374-481f-8381-ddaa798708a1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/aa523114-f374-481f-8381-ddaa798708a1?lawActId=432226",
+    "pis_guid": "aa523114-f374-481f-8381-ddaa798708a1",
+    "pis_id": 432226,
+    "verzija_guid": "8CBC1626-E3A8-4013-93B0-7F12ACCFEE63",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/15/3",
+    "glasnici_u_pis": [
+      "15/2021",
+      "51/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a53bd29a20c0f254f678de8fe6f971399f258014868bb3ec458cc9ec0707607a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva tačaka: 4"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "izvod-iz-odluke-prosirene-komisije-evrokontrola-broj-25-185-od-27-novembra-2025-godine",
+  "naziv": "Izvod iz Odluke Proširene komisije Evrokontrola broj 25/185 od 27. novembra 2025. godine",
+  "vrsta": "izvod",
+  "donosilac": "Direktor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "pravilnik-o-merilima-za-obracun-i-odredjivanje-visine-naknada-za-pruzanje-usluga-u-vazdusn",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "239"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "111/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "111/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/30450718-6b59-46b1-80bb-3e9607f6bd0d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/30450718-6b59-46b1-80bb-3e9607f6bd0d?lawActId=439419",
+    "pis_guid": "30450718-6b59-46b1-80bb-3e9607f6bd0d",
+    "pis_id": 439419,
+    "verzija_guid": "59899ab5-4c77-4d8c-aa9b-4f8020289a94",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2025/111/1",
+    "glasnici_u_pis": [
+      "111/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d862c7cee7e5668a462f691d8947d456b35fa1277269b9306f1616eb5a479847",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

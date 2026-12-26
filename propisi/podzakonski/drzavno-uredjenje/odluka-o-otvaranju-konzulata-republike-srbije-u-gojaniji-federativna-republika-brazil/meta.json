@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-otvaranju-konzulata-republike-srbije-u-gojaniji-federativna-republika-brazil",
+  "naziv": "Odluka o otvaranju Konzulata Republike Srbije u Gojaniji, Federativna Republika Brazil",
+  "vrsta": "odluka",
+  "donosilac": "Ha osnovu člana 23. stav 1. Zakona o spoljnim poslovima („Službeni glasnik PC”, br. 116/07, 126/07 – ispravka i 41 /09) i člana 43. stav 1. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 7/14 – US, 44/14 i 30/18 – dr. zakon), Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "82/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-09-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "82/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9db52e88-6daa-4722-b44a-66619d48dd4a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9db52e88-6daa-4722-b44a-66619d48dd4a?lawActId=440582",
+    "pis_guid": "9db52e88-6daa-4722-b44a-66619d48dd4a",
+    "pis_id": 440582,
+    "verzija_guid": "41f13ba3-3da6-4d4a-9fcf-ad70b27e4c64",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/82/3",
+    "glasnici_u_pis": [
+      "82/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1da99e83c29a87f609670ff5d78bfb79955e5da311070267758d8be6a19e4f05",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 913 znakova"
+    }
+  ]
+}

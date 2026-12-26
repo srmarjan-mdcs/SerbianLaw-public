@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-sadrzini-misljenja-ovlascenog-aktuara",
+  "naziv": "Odluka o sadržini mišljenja ovlašćenog aktuara",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osiguranju",
+      "clanovi": [
+        "163"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "38/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-04-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "38/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dfd0c954-322c-4547-9192-bd4c859778df",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dfd0c954-322c-4547-9192-bd4c859778df?lawActId=422454",
+    "pis_guid": "dfd0c954-322c-4547-9192-bd4c859778df",
+    "pis_id": 422454,
+    "verzija_guid": "3F794891-183C-4731-AA6A-1BB3DFE523A4",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2015/38/1",
+    "glasnici_u_pis": [
+      "38/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "71e3fb2cd43e9f90153d5edcd196321191d94e25a4b094f9011a71d45ee9baa4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

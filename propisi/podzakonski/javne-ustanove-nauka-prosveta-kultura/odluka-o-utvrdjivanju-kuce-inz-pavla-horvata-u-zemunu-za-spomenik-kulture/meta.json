@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-utvrdjivanju-kuce-inz-pavla-horvata-u-zemunu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju kuće inž. Pavla Horvata u Zemunu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 1997. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7d9155ca-9f35-466e-9437-de4018354cf7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7d9155ca-9f35-466e-9437-de4018354cf7?lawActId=421051",
+    "pis_guid": "7d9155ca-9f35-466e-9437-de4018354cf7",
+    "pis_id": 421051,
+    "verzija_guid": "1D480269-FC9F-4B69-BD71-D7EDA590FED0",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1997/51/27",
+    "glasnici_u_pis": [
+      "51/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "aaa4b8960fb72c04d60283fa9fcd22834fde057c4b6b3c7928f4cf022bc4475e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[51/1997].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

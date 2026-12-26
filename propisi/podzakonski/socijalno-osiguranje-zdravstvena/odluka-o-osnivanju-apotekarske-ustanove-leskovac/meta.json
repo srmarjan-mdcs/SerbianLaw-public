@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-osnivanju-apotekarske-ustanove-leskovac",
+  "naziv": "Odluka o osnivanju Apotekarske ustanove Leskovac",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "3. Osnivački akti zdravstvenih ustanova"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-04-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/291c7640-fd46-4ea5-aa26-45c7040bc0c6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/291c7640-fd46-4ea5-aa26-45c7040bc0c6?lawActId=425479",
+    "pis_guid": "291c7640-fd46-4ea5-aa26-45c7040bc0c6",
+    "pis_id": 425479,
+    "verzija_guid": "4FFC45D9-940A-4F58-A33B-6EBD0EBE1F17",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1998/15/2",
+    "glasnici_u_pis": [
+      "15/1998"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a7f05efe1941bfbb82507ec9d374dc4f1cfb8dd307057a082fc7de92d2fef41f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-planu-mreze-zdravstvenih-ustanova"
+    ]
+  }
+}

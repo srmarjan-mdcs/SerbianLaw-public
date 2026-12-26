@@ -1,0 +1,61 @@
+{
+  "id": "okvirni-sporazum-o-saradnji-izmedju-republike-srbije-i-knezevine-monako",
+  "naziv": "Okvirni sporazum o saradnji između Republike Srbije i Kneževine Monako",
+  "vrsta": "okvirni",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "2. Spoljna politika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-07-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/84f05bda-b7ec-437a-8c82-990492aea228",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/84f05bda-b7ec-437a-8c82-990492aea228?lawActId=434167",
+    "pis_guid": "84f05bda-b7ec-437a-8c82-990492aea228",
+    "pis_id": 434167,
+    "verzija_guid": "40643C50-D8E7-4545-813A-90EDB7875043",
+    "eli": "/eli/rep/mu/ministarstva/sporazum/2022/3/1",
+    "glasnici_u_pis": [
+      "3/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e578e94b03fabfde5cbd5110322994ab3233c984cf491f91154f434d67a7a2c6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

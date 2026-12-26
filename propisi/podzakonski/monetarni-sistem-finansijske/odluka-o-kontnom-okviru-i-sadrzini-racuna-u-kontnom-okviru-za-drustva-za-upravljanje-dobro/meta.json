@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-kontnom-okviru-i-sadrzini-racuna-u-kontnom-okviru-za-drustva-za-upravljanje-dobro",
+  "naziv": "Odluka o Kontnom okviru i sadržini računa u Kontnom okviru za društva za upravljanje dobrovoljnim penzijskim fondovima",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-racunovodstvu",
+      "clanovi": [
+        "14"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "4. Računovodstvo i revizija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-07-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "93/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ebac3708-d1da-46c4-b663-a9132053c287",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ebac3708-d1da-46c4-b663-a9132053c287?lawActId=430671",
+    "pis_guid": "ebac3708-d1da-46c4-b663-a9132053c287",
+    "pis_id": 430671,
+    "verzija_guid": "42BB8525-BF5D-4BC7-9FDD-C900C733F956",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2020/93/13",
+    "glasnici_u_pis": [
+      "93/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1347abcd58fdc4ed2528b1b37d3e0c2590121a2122fea7d9a454d80c83e051b6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-zajednicku-kreditno-finansijsku-i-investicionu-saradnj",
+  "naziv": "Odluka o obrazovanju Radne grupe za zajedničku kreditno-finansijsku i investicionu saradnju između Republike Srbije i Ruske Federacije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-01-18"
+    },
+    {
+      "broj": "14/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-02-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/84b285f1-6f4f-45f3-843e-31d13a02a1bd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/84b285f1-6f4f-45f3-843e-31d13a02a1bd?lawActId=410170",
+    "pis_guid": "84b285f1-6f4f-45f3-843e-31d13a02a1bd",
+    "pis_id": 410170,
+    "verzija_guid": "47D896BE-764F-474B-A4CF-58ADFF16BF20",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2011/2/1",
+    "glasnici_u_pis": [
+      "2/2011",
+      "14/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1a0e046336b0ff4232139b2d062ea814228e806d902a5e8fc6343fa51d28aaa0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

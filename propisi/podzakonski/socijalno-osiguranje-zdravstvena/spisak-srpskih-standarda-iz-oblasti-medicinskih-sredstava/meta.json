@@ -1,0 +1,66 @@
+{
+  "id": "spisak-srpskih-standarda-iz-oblasti-medicinskih-sredstava",
+  "naziv": "Spisak srpskih standarda iz oblasti medicinskih sredstava",
+  "vrsta": "spisak",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-medicinskim-sredstvima",
+      "clanovi": [
+        "13"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "28/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-04-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "28/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c019bcbb-a4b9-493b-a225-c1a07eaa4ceb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c019bcbb-a4b9-493b-a225-c1a07eaa4ceb?lawActId=428247",
+    "pis_guid": "c019bcbb-a4b9-493b-a225-c1a07eaa4ceb",
+    "pis_id": 428247,
+    "verzija_guid": "68043844-41A6-4668-A5B1-C2ADE466CC50",
+    "eli": "/eli/rep/sgrs/ministarstva/spisak/2019/28/1",
+    "glasnici_u_pis": [
+      "28/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c0ef05b33f50aaaa2ea1cda41412f0f3bfe63fd04c45b501c081fd4df1aaae82",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

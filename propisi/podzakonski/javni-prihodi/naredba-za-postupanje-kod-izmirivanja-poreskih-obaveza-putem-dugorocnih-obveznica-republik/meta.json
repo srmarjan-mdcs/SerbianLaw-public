@@ -1,0 +1,60 @@
+{
+  "id": "naredba-za-postupanje-kod-izmirivanja-poreskih-obaveza-putem-dugorocnih-obveznica-republik",
+  "naziv": "Naredba za postupanje kod izmirivanja poreskih obaveza putem dugoročnih obveznica Republike Srbije",
+  "vrsta": "naredba",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 89. Zakona o javnim prihodima i javnim rashodima („Službeni glasnik RS”, br. 76/91, 41/92, 18/93, 22/93, 37/93, 67/93, 45/94, 42/98 i 54/99)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2000",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2000-09-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2000",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/899c03ac-6aa4-4250-adcd-d45f30b01acd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/899c03ac-6aa4-4250-adcd-d45f30b01acd?lawActId=418473",
+    "pis_guid": "899c03ac-6aa4-4250-adcd-d45f30b01acd",
+    "pis_id": 418473,
+    "verzija_guid": "5B39AE53-C973-4B7E-A012-C2FC674D410B",
+    "eli": "/eli/rep/sgrs/ministarstva/naredba/2000/31/1",
+    "glasnici_u_pis": [
+      "31/2000"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "17d67a91cf7aeae4593a0b188c403fd632ae99eb20bb9dc62ec6510bef7403bb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

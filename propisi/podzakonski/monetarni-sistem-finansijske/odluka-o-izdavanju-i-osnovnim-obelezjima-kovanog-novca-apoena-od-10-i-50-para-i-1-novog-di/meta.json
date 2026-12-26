@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-izdavanju-i-osnovnim-obelezjima-kovanog-novca-apoena-od-10-i-50-para-i-1-novog-di",
+  "naziv": "Odluka o izdavanju i osnovnim obeležjima kovanog novca apoena od 10 i 50 para i 1 novog dinara",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 17. i člana 50. stav 1. Zakona o Narodnoj banci Jugoslavije (“Službeni list SRJ”, br. 32/93, 41/94 i 61/95), a u vezi s članom 1. Uredbe o novom dinaru (“Službeni list SRJ”, br. 6/94, 12/94 i 57/94), zamenik guvernera Narodne banke Jugoslavije donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "6. Izdavanje, osnovna obeležja i puštanje u opticaj novčanica, kovanog novca i prigodnog kovanog novca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/1996",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1996-05-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/1996",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6f560361-6f95-4a40-bb34-ab87c8731b29",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6f560361-6f95-4a40-bb34-ab87c8731b29?lawActId=407959",
+    "pis_guid": "6f560361-6f95-4a40-bb34-ab87c8731b29",
+    "pis_id": 407959,
+    "verzija_guid": "1E8C5C7E-DB0D-4B6F-A4BC-C96042C3C5C7",
+    "eli": "/eli/rep/slsrj/narodnabanka/odluka/1996/24/1",
+    "glasnici_u_pis": [
+      "24/1996"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "814a038aa24c293c172f52e89fe97fa186ac051e2cd9ad83831a2e9e2d86d3ae",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

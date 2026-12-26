@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-eksploatacije-zlata-na-istraznom",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene eksploatacije zlata na istražnom prostoru „Potaj Čuka – Tisnica”",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "64/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-06-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "64/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/13bbde23-ee8c-4e52-b64f-eb9857569a00",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/13bbde23-ee8c-4e52-b64f-eb9857569a00?lawActId=432406",
+    "pis_guid": "13bbde23-ee8c-4e52-b64f-eb9857569a00",
+    "pis_id": 432406,
+    "verzija_guid": "FBD56AE5-AF0F-4664-850C-BD9DF2AC7E9E",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/64/2",
+    "glasnici_u_pis": [
+      "64/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0f2fa87fcfdc625a4db2bf6ae601199749eef5ee7c66970eafa3fc0d9e93cac0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

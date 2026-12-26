@@ -1,0 +1,98 @@
+{
+  "id": "pravilnik-o-unutrasnjem-redu-i-cuvarskoj-sluzbi-strogog-rezervata-prirode-jaresnik",
+  "naziv": "Pravilnik o unutrašnjem redu i čuvarskoj službi Strogog rezervata prirode „Jarešnik”",
+  "vrsta": "pravilnik",
+  "donosilac": "Nadzorni odbor Javnog preduzeća za gazdovanje šumama „Srbijašume”",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "uredba-o-proglasenju-strogog-rezervata-prirode-jaresnik",
+      "clanovi": [
+        "4",
+        "5",
+        "8"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-preduzecima",
+      "clanovi": [
+        "22"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "56"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-07-15"
+    },
+    {
+      "broj": "19/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-03-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3f232927-df0f-4f8f-b72d-964cf95ed98a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3f232927-df0f-4f8f-b72d-964cf95ed98a?lawActId=431828",
+    "pis_guid": "3f232927-df0f-4f8f-b72d-964cf95ed98a",
+    "pis_id": 431828,
+    "verzija_guid": "ACC81554-3FE0-4C46-B65D-35BF758F3BA9",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2020/99/1",
+    "glasnici_u_pis": [
+      "99/2020",
+      "19/2021"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5f59d2126bad52899d80fb22cc3f2876af31f4c461b2d6a7b215bf0774d00fc7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "ponovljena_numeracija",
+      "opis": "isti broj više puta u tekstu (aneks, dodatak ili greška u aktu), 1 odredaba: 8"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "odluka-o-potvrdjivanju-praznika-goranske-nacionalne-manjine-u-republici-srbiji",
+  "naziv": "Odluka o potvrđivanju praznika goranske nacionalne manjine u Republici Srbiji",
+  "vrsta": "odluka",
+  "donosilac": "Savet za nacionalne manjine",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-prava-i-sloboda-nacionalnih-manjina",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "odluka-o-obrazovanju-saveta-za-nacionalne-manjine",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "73/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-08-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "73/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1b36c504-068c-4073-a924-27da49f30cc7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1b36c504-068c-4073-a924-27da49f30cc7?lawActId=437520",
+    "pis_guid": "1b36c504-068c-4073-a924-27da49f30cc7",
+    "pis_id": 437520,
+    "verzija_guid": "7ec69042-49c2-4602-b220-930972ca65f0",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2024/73/2",
+    "glasnici_u_pis": [
+      "73/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eaa3368c6f988395e032288bd56f9a238bed22f45ff3bbfff97650ea711d9569",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 871 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

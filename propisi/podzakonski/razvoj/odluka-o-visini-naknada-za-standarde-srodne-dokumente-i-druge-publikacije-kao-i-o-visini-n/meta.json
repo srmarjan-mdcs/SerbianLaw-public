@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-visini-naknada-za-standarde-srodne-dokumente-i-druge-publikacije-kao-i-o-visini-n",
+  "naziv": "Odluka o visini naknada za standarde, srodne dokumente i druge publikacije, kao i o visini naknada za usluge koje vrši Institut za standardizaciju Srbije u obavljanju poslova u oblasti standardizacije",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor Instituta za standardizaciju Srbije (u daljem tekstu: Institut)",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "statut-instituta-za-standardizaciju-srbije",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "16/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-02-20"
+    },
+    {
+      "broj": "96/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-10-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "96/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/83c54633-d9fa-4a43-b04d-215298094821",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/83c54633-d9fa-4a43-b04d-215298094821?lawActId=440703",
+    "pis_guid": "83c54633-d9fa-4a43-b04d-215298094821",
+    "pis_id": 440703,
+    "verzija_guid": "23e44fd2-f3df-482c-9b7b-201d7b6b4789",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2026/16/1",
+    "glasnici_u_pis": [
+      "16/2026",
+      "96/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9775356c79da3bc55b6d3f39826096a46b4cdc9d326cf1ea7e72f1de4d04d371",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

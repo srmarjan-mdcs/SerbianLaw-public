@@ -222,10 +222,17 @@ export function jedinicaOdredbe(o: Pick<OdredbaRed, "id" | "clan">): string {
   return crta < 0 ? `tačka ${o.clan}.` : `odeljak ${o.clan.slice(0, crta)}, tačka ${o.clan.slice(crta + 1)}.`;
 }
 
+/** Drugo i dalja pojavljivanja istog broja u aktu (aneks, dodatak) imaju id „cl-4-p2“; vidi alati/ingest.py. */
+export function oznakaPonavljanja(id: string): string {
+  const m = /\/(?:cl|tac|odl)-[^/]+-p(\d+)(?:\/|$)/.exec(id);
+  return m ? ` (${m[1]}. pojavljivanje u tekstu)` : "";
+}
+
 function oznakaOdredbe(akt: AktRed, o: Pick<OdredbaRed, "id" | "clan" | "stav" | "tacka" | "samostalni_glasnik">): string {
   let s = o.samostalni_glasnik
     ? `${akt.naziv}, samostalni član ${o.clan}. zakona o izmenama („Sl. glasnik RS“, br. ${o.samostalni_glasnik})`
     : `${akt.naziv}, ${jedinicaOdredbe(o)}`;
+  s += oznakaPonavljanja(o.id);
   if (o.stav) s += ` stav ${o.stav}.`;
   if (o.tacka) s += ` tačka ${o.tacka})`;
   return s;
@@ -548,24 +555,35 @@ interface Pogodak {
 }
 
 const BOOST_SINONIMA = 1.2;
+/** Ustav i zakoni (polozaj ≤ 3) ispred podzakonskog akta sa sličnim bm25 skorom: podzakonskih akata je
+ * deset puta više, a često samo ponavljaju zakon. Na zlatnom skupu MRR teksta raste sa 0,30 na 0,39
+ * (1,1 do 1,5 daje isto), a odgovor koji je samo u podzakonskom aktu i dalje pobeđuje. */
+const BOOST_ZAKONA = 1.2;
+const POLOZAJ_ZAKONA = 3;
 
 async function ftsPretraga(db: D1Database, upit: string, aktId: string | undefined, limit: number): Promise<OdredbaRed[]> {
   // Grupa sinonima vezana za akte (npr. „potpis“ → „izjave birača“ u izbornim zakonima): pogodak iz tih
   // akata dobija BOOST_SINONIMA u bm25, da slučajno poklapanje reči u drugom propisu (kojih je sve više
   // kako korpus raste) ne potisne odgovor sa skoro istim skorom.
   const prednost = aktId ? new Set<string>() : aktiSinonima(upit);
+  const { akti } = await aktiIGlasnici(db);
   const run = async (q: string) => {
-    const sql =
-      "SELECT o.*, bm25(odredbe_fts, 1.0, 1.5) AS skor_fts FROM odredbe_fts f JOIN odredbe o ON o.rb = f.rowid WHERE odredbe_fts MATCH ?1" +
-      (aktId ? " AND o.akt_id = ?3" : "") +
-      " ORDER BY skor_fts LIMIT ?2";
-    // boost se računa posle SQL-a, pa se uzima šire: pogodak iz akata grupe sinonima odmah ispod
+    // Bez filtera akta prvo se rangira i seče u FTS-u, pa se čita samo tih nekoliko odredaba. Spajanje pre
+    // ORDER BY čita svaki pogodak (česte reči: 33.000 redova), što na hladnoj bazi traje duže od 5 s.
+    const sql = aktId
+      ? "SELECT o.*, bm25(odredbe_fts, 1.0, 1.5) AS skor_fts FROM odredbe_fts f JOIN odredbe o ON o.rb = f.rowid " +
+        "WHERE odredbe_fts MATCH ?1 AND o.akt_id = ?3 ORDER BY skor_fts LIMIT ?2"
+      : "SELECT o.*, t.skor_fts FROM (SELECT rowid AS rb, bm25(odredbe_fts, 1.0, 1.5) AS skor_fts FROM odredbe_fts " +
+        "WHERE odredbe_fts MATCH ?1 ORDER BY skor_fts LIMIT ?2) t JOIN odredbe o ON o.rb = t.rb ORDER BY t.skor_fts";
+    // boost se računa posle SQL-a, pa se uzima šire: zakon ili akt iz grupe sinonima odmah ispod
     // granice ne sme biti odsečen pre nego što ga boost podigne
-    const sqlLimit = prednost.size ? limit * 3 : limit;
+    const sqlLimit = aktId ? limit : limit * 3;
     const st = aktId ? db.prepare(sql).bind(q, sqlLimit, aktId) : db.prepare(sql).bind(q, sqlLimit);
     const redovi = (await sPonavljanjem(() => st.all<OdredbaRed & { skor_fts: number }>())).results;
     // bm25 je negativan: manji je bolji
-    const skor = (r: OdredbaRed & { skor_fts: number }) => r.skor_fts * (prednost.has(r.akt_id) ? BOOST_SINONIMA : 1);
+    const skor = (r: OdredbaRed & { skor_fts: number }) => r.skor_fts
+      * (prednost.has(r.akt_id) ? BOOST_SINONIMA : 1)
+      * (!aktId && (akti.get(r.akt_id)?.polozaj ?? 9) <= POLOZAJ_ZAKONA ? BOOST_ZAKONA : 1);
     return redovi
       .map((r, i) => ({ r, i, s: skor(r) }))
       .sort((a, b) => a.s - b.s || a.i - b.i)
@@ -1023,6 +1041,7 @@ export interface IzvodiUlaz extends AdresaOdredbe {
 
 function kratkaOznaka(o: Pick<OdredbaRed, "id" | "clan" | "stav" | "tacka" | "samostalni_glasnik">): string {
   let s = o.samostalni_glasnik ? `sam. čl. ${o.clan} (izm. ${o.samostalni_glasnik})` : jedinicaOdredbe(o).replace("član ", "čl. ").replace(/\.$/, "");
+  s += oznakaPonavljanja(o.id);
   if (o.stav) s += ` st. ${o.stav}`;
   if (o.tacka) s += ` tač. ${o.tacka}`;
   return s;

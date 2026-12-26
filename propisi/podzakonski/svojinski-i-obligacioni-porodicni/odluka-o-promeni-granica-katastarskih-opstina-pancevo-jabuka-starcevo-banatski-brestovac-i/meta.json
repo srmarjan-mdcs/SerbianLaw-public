@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-promeni-granica-katastarskih-opstina-pancevo-jabuka-starcevo-banatski-brestovac-i",
+  "naziv": "Odluka o promeni granica katastarskih opština Pančevo, Jabuka, Starčevo, Banatski Brestovac i Ivanovo",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "16/2000",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2000-05-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2000",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ecbfa082-6d47-4b0e-8143-b73e1769fc40",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ecbfa082-6d47-4b0e-8143-b73e1769fc40?lawActId=416955",
+    "pis_guid": "ecbfa082-6d47-4b0e-8143-b73e1769fc40",
+    "pis_id": 416955,
+    "verzija_guid": "5264F388-8FB2-4131-BC86-8B7AD95F8577",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2000/16/2",
+    "glasnici_u_pis": [
+      "16/2000"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "996427979e356b919e1ea8b716a1c823fa09f40e18fddc160c4f48a3b9e20e7d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

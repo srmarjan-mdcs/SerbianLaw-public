@@ -1,0 +1,99 @@
+{
+  "id": "odluka-o-broju-posebnih-savetnika-ministara-i-merilima-za-naknadu-za-njihov-rad",
+  "naziv": "Odluka o broju posebnih savetnika ministara i merilima za naknadu za njihov rad",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [
+        "27"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "107/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-11-09"
+    },
+    {
+      "broj": "93/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-10-25"
+    },
+    {
+      "broj": "71/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-07-11"
+    },
+    {
+      "broj": "18/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-03-15"
+    },
+    {
+      "broj": "9/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-02-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e34517d5-409a-4a2e-a8f5-0c85e020f871",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e34517d5-409a-4a2e-a8f5-0c85e020f871?lawActId=431661",
+    "pis_guid": "e34517d5-409a-4a2e-a8f5-0c85e020f871",
+    "pis_id": 431661,
+    "verzija_guid": "6467E7D3-2AC1-471E-B8B3-E19137B87BF8",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2012/107/2",
+    "glasnici_u_pis": [
+      "107/2012",
+      "93/2013",
+      "71/2014",
+      "18/2019",
+      "9/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "36b1d6d570f8d2f458c52f4c4c45ffe6b38d4431b35447c1862c9dcebd5ff5fb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

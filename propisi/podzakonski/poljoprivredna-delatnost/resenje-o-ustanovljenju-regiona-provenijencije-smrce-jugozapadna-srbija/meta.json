@@ -1,0 +1,65 @@
+{
+  "id": "resenje-o-ustanovljenju-regiona-provenijencije-smrce-jugozapadna-srbija",
+  "naziv": "Rešenje o ustanovljenju regiona provenijencije smrče jugozapadna Srbija",
+  "vrsta": "resenje",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-reproduktivnom-materijalu-sumskog-drveca",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "3. Seme i sadni materijal"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "79/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-09-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "79/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cc697462-7f11-40ba-8656-9b50bde92047",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cc697462-7f11-40ba-8656-9b50bde92047?lawActId=229403",
+    "pis_guid": "cc697462-7f11-40ba-8656-9b50bde92047",
+    "pis_id": 229403,
+    "verzija_guid": "21BFDB98-EB40-4FBB-A770-8761393D3594",
+    "eli": "/eli/rep/sgrs/vlada/resenje/2009/79/17",
+    "glasnici_u_pis": [
+      "79/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3471277b98a32833941754b82740ff038858e4798567e8152402b99e1285a006",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

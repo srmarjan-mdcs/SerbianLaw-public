@@ -1,0 +1,71 @@
+{
+  "id": "odluka-stomatoloske-komore-srbije-o-nadoknadi-za-polaganje-licencnog-ispita-za-licencnu-go",
+  "naziv": "Odluka Stomatološke komore Srbije o nadoknadi za polaganje Licencnog ispita za licencnu godinu",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-komorama-zdravstvenih-radnika",
+      "clanovi": [
+        "19"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "8. Komore zdravstvenih radnika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "57/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-06-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "57/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4ab176d4-6e86-498e-8aa9-70dd24a7a4a0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4ab176d4-6e86-498e-8aa9-70dd24a7a4a0?lawActId=413746",
+    "pis_guid": "4ab176d4-6e86-498e-8aa9-70dd24a7a4a0",
+    "pis_id": 413746,
+    "verzija_guid": "040FD85C-0B44-430D-B606-6C6A4C0E6E0A",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2016/57/2",
+    "glasnici_u_pis": [
+      "57/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8994ee817bfecab0ac996539fd4ed4c18a753b2a27b646f9d4209e7f5b6cff24",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 972 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

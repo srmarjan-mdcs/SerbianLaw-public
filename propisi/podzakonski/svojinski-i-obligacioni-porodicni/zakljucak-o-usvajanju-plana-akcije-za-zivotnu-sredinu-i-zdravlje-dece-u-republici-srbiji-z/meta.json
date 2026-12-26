@@ -1,0 +1,65 @@
+{
+  "id": "zakljucak-o-usvajanju-plana-akcije-za-zivotnu-sredinu-i-zdravlje-dece-u-republici-srbiji-z",
+  "naziv": "Zaključak (o usvajanju Plana akcije za životnu sredinu i zdravlje dece u Republici Srbiji za period od 2009. do 2015. godine)",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "15. Brak, porodica i sprečavanje nasilja u porodici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "83/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-10-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "83/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c4d1fc9a-5e23-4678-8e89-d65a7eff131a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c4d1fc9a-5e23-4678-8e89-d65a7eff131a?lawActId=418713",
+    "pis_guid": "c4d1fc9a-5e23-4678-8e89-d65a7eff131a",
+    "pis_id": 418713,
+    "verzija_guid": "068E964B-0A5C-4A91-8A4D-84447A593E86",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2009/83/1",
+    "glasnici_u_pis": [
+      "83/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "60bde4feaddc24b66bb91faecf6a3e2d25052fbec55b1da9b8d386269cf72e1d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

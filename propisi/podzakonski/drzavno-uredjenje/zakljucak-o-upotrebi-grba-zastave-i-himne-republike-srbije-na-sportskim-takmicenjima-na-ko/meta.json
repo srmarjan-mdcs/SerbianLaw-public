@@ -1,0 +1,65 @@
+{
+  "id": "zakljucak-o-upotrebi-grba-zastave-i-himne-republike-srbije-na-sportskim-takmicenjima-na-ko",
+  "naziv": "Zaključak o upotrebi grba, zastave i himne Republike Srbije na sportskim takmičenjima na kojima učestvuju reprezentativci, odnosno reprezentacije Republike Srbije",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "2. Grb, zastava, himna i pečat"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2008-01-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2008",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/98c39f14-c80c-4594-ad06-51092c710f67",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/98c39f14-c80c-4594-ad06-51092c710f67?lawActId=268964",
+    "pis_guid": "98c39f14-c80c-4594-ad06-51092c710f67",
+    "pis_id": 268964,
+    "verzija_guid": "6AA3C7AA-2BF2-4C84-9DAE-B868D2549153",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2008/3/1",
+    "glasnici_u_pis": [
+      "3/2008"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "89b64272ee6d1b9a591e2f0b734f0a610533d60eebbf3f16148562ab0d1d0bc4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

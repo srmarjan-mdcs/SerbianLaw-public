@@ -1,0 +1,88 @@
+{
+  "id": "statut-komore-socijalne-zastite",
+  "naziv": "Statut Komore socijalne zaštite",
+  "vrsta": "statut",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-socijalnoj-zastiti",
+      "clanovi": [
+        "155"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "10. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "118/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-12-14"
+    },
+    {
+      "broj": "27/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-03-22"
+    },
+    {
+      "broj": "13/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-02-05"
+    },
+    {
+      "broj": "25/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-03-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "25/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/21450617-ad43-4f5f-904d-9cc434503235",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/21450617-ad43-4f5f-904d-9cc434503235?lawActId=416773",
+    "pis_guid": "21450617-ad43-4f5f-904d-9cc434503235",
+    "pis_id": 416773,
+    "verzija_guid": "1A58BEF9-F16C-4D43-8017-1AD7D868C9D4",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/statut/2012/118/1",
+    "glasnici_u_pis": [
+      "118/2012",
+      "27/2013",
+      "13/2014",
+      "25/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f99fdda1bf0fc25a64744650b0cf467adca7715d83deb754dd1736fff26e8dbc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

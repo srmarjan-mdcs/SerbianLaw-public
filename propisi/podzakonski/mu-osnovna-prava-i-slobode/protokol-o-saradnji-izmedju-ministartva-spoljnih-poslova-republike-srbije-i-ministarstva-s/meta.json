@@ -1,0 +1,65 @@
+{
+  "id": "protokol-o-saradnji-izmedju-ministartva-spoljnih-poslova-republike-srbije-i-ministarstva-s",
+  "naziv": "Protokol o saradnji između Ministartva spoljnih poslova Republike Srbije i Ministarstva spoljnih poslova Republike Uzbekistan u oblasti obuke diplomata",
+  "vrsta": "protokol",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "2. Spoljna politika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2b984535-2380-4015-8f21-03feb021d8a1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2b984535-2380-4015-8f21-03feb021d8a1?lawActId=439401",
+    "pis_guid": "2b984535-2380-4015-8f21-03feb021d8a1",
+    "pis_id": 439401,
+    "verzija_guid": "e4af322a-8ac2-440b-bfde-3dc4589c97c9",
+    "eli": "/eli/rep/mu/ministarstva/protokol/2025/12/1",
+    "glasnici_u_pis": [
+      "12/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e621cef64f759b417febfd917c7be3c820cb61098939e95be056e191efa6e89d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

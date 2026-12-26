@@ -1,0 +1,67 @@
+{
+  "id": "uputstvo-o-nacinu-vrsenja-kontrole-koriscenja-sredstava-za-realizaciju-investicionih-progr",
+  "naziv": "Uputstvo o načinu vršenja kontrole korišćenja sredstava za realizaciju investicionih programa za proizvodnju naoružanja i vojne opreme",
+  "vrsta": "uputstvo",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 91. tačka 6. Zakona o proizvodnji naoružanja i vojne opreme („Službeni list SFRJ“, br. 30/79), savezni sekretar za narodnu odbranu propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "3. Vojna oprema, naoružanje i roba dvostruke namene"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/1981",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1981-02-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/1981",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a7fc3fcb-dc8f-4124-ae96-184f2e3d1288",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a7fc3fcb-dc8f-4124-ae96-184f2e3d1288?lawActId=425880",
+    "pis_guid": "a7fc3fcb-dc8f-4124-ae96-184f2e3d1288",
+    "pis_id": 425880,
+    "verzija_guid": "2CE517E3-C69A-4690-9963-109D42142EF4",
+    "eli": "/eli/rep/slsfrj/ministarstva/uputstvo/1981/9/1",
+    "glasnici_u_pis": [
+      "9/1981"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "25d978a7e7b5de32ad7537f245cb6a910032b168745764ec626d357be0b70b35",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

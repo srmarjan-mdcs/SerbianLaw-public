@@ -1407,8 +1407,6 @@ o podeli motornih i priključnih vozila i tehničkim uslovima za vozila u saobra
 
 <a id="cl41-st188"></a>Službeni glasnik RS, broj 53/20254
 
-<a id="cl41-st189"></a>4Službeni 54/2026
-
 #### 3. Svetlosno i svetlosno signalni uređaji
 
 ###### Član 42

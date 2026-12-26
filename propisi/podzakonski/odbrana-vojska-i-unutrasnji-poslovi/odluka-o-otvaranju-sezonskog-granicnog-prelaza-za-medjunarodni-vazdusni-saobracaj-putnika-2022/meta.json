@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-otvaranju-sezonskog-granicnog-prelaza-za-medjunarodni-vazdusni-saobracaj-putnika-2022",
+  "naziv": "Odluka o otvaranju sezonskog graničnog prelaza za međunarodni vazdušni saobraćaj putnika „Ponikve”",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-granicnoj-kontroli",
+      "clanovi": [
+        "17"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "7. Državna granica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "67/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-06-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "67/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/87158783-a8b6-4a34-80d0-bc563f9b38f5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/87158783-a8b6-4a34-80d0-bc563f9b38f5?lawActId=434099",
+    "pis_guid": "87158783-a8b6-4a34-80d0-bc563f9b38f5",
+    "pis_id": 434099,
+    "verzija_guid": "297890D1-D552-4BBD-9B9D-20FED7A6A6EA",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/67/7",
+    "glasnici_u_pis": [
+      "67/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4bbba6943bc753f18ace8a6d5ca9ba60fa14b71aae950ad1bbaf760b893512d8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-utvrdjivanju-kuce-porodice-milovanovic-u-beogradu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju kuće porodice Milovanović u Beogradu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 1997. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1997-11-13"
+    },
+    {
+      "broj": "120/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-11-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "120/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d61c43a0-32d3-4123-8838-9fef4df5a6b7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d61c43a0-32d3-4123-8838-9fef4df5a6b7?lawActId=421055",
+    "pis_guid": "d61c43a0-32d3-4123-8838-9fef4df5a6b7",
+    "pis_id": 421055,
+    "verzija_guid": "44B63236-59A9-4FCD-BAD1-290D74FAC1D9",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1997/51/23",
+    "glasnici_u_pis": [
+      "51/1997",
+      "120/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "17646804447c169a7045b891cef2ebe1d8cdb0c00bffbdd7ae88f0e621333775",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

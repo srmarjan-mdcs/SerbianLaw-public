@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-broju-glasackih-listica-koji-se-stampaju-za-glasanje-na-izborima-za-narodne-posla",
+  "naziv": "Odluka o broju glasačkih listića koji se štampaju za glasanje na izborima za narodne poslanike Narodne skupštine, raspisanim za 25. oktobar 2026. godine",
+  "vrsta": "odluka",
+  "donosilac": "Republička izborna komisija",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zinp",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "13. Izbori, referendum i narodna inicijativa"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "97/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-10-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "97/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bb73590d-8a90-439f-bea9-febeb6eed4ad",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bb73590d-8a90-439f-bea9-febeb6eed4ad?lawActId=440690",
+    "pis_guid": "bb73590d-8a90-439f-bea9-febeb6eed4ad",
+    "pis_id": 440690,
+    "verzija_guid": "6ea99d92-b3ad-4a8d-84b9-9c9f755f0a3b",
+    "eli": "/eli/rep/sgrs/izbornakomisija/odluka/2026/97/2",
+    "glasnici_u_pis": [
+      "97/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "affe36fbd286f10ded3a69b0acd2a18d559bb12df8330212b41e951b76f9ec28",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 921 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

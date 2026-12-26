@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-ugovora-izmedju-vlade-republike-srbije-i-vlade-repu",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Ugovora između Vlade Republike Srbije i Vlade Republike Singapur o otklanjanju dvostrukog oporezivanja u odnosu na poreze na dohodak i sprečavanju poreske evazije i izbegavanja",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-09-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/77db831a-9ca3-4175-8c7a-d492aceda156",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/77db831a-9ca3-4175-8c7a-d492aceda156?lawActId=432740",
+    "pis_guid": "77db831a-9ca3-4175-8c7a-d492aceda156",
+    "pis_id": 432740,
+    "verzija_guid": "6D42876C-87AE-490A-BFA9-6754066BFD3D",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2021/17/2",
+    "glasnici_u_pis": [
+      "17/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c9f76f0899d9027af2a052ebb86e4e174622b61947a550e50b8c3b0ed953ba92",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 652 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

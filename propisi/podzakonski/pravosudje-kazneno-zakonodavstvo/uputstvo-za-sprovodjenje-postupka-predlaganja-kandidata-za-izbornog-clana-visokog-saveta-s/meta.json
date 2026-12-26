@@ -1,0 +1,65 @@
+{
+  "id": "uputstvo-za-sprovodjenje-postupka-predlaganja-kandidata-za-izbornog-clana-visokog-saveta-s",
+  "naziv": "Uputstvo za sprovođenje postupka predlaganja kandidata za izbornog člana Visokog saveta sudstva iz reda sudija apelacionih sudova",
+  "vrsta": "uputstvo",
+  "donosilac": "Izborna komisija Visokog saveta sudstva",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Pravilnik o radu Izborne komisije Visokog saveta sudstva",
+      "pis_id": 408040,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "1. Sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "86/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-09-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "86/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5682cf26-bc0c-4576-b470-addb15858db6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5682cf26-bc0c-4576-b470-addb15858db6?lawActId=432702",
+    "pis_guid": "5682cf26-bc0c-4576-b470-addb15858db6",
+    "pis_id": 432702,
+    "verzija_guid": "1DBFE9E6-1805-4179-BAF7-B2229CAFB7B3",
+    "eli": "/eli/rep/sgrs/pravosudje/uputstvo/2021/86/1",
+    "glasnici_u_pis": [
+      "86/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "23cec015ef542e78df89afebc0dd90e3094ab90ab0099594254a3206d558b819",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

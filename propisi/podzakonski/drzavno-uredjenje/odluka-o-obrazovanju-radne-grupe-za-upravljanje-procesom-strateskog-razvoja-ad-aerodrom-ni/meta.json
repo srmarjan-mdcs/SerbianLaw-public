@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-upravljanje-procesom-strateskog-razvoja-ad-aerodrom-ni",
+  "naziv": "Odluka o obrazovanju Radne grupe za upravljanje procesom strateškog razvoja AD Aerodrom „Nikola Tesla” Beograd",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-03-27"
+    },
+    {
+      "broj": "12/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-02-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/59e6dc40-4548-4ca2-8d15-22e350ca2a49",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/59e6dc40-4548-4ca2-8d15-22e350ca2a49?lawActId=410113",
+    "pis_guid": "59e6dc40-4548-4ca2-8d15-22e350ca2a49",
+    "pis_id": 410113,
+    "verzija_guid": "1E99B5AF-2987-4D96-B7B0-8676B54547DC",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2015/30/2",
+    "glasnici_u_pis": [
+      "30/2015",
+      "12/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7b77c28f0e8327dcaa31b86f5d4577602e6d01098ac343b4aa8089d7d1e3b6bf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

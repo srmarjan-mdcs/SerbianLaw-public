@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-infrastrukturnog-koridora-drzavno-2009",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene infrastrukturnog koridora državnog puta I reda br. 21 Novi Sad–Ruma–Šabac i državnog puta I reda br. 19 Šabac–Loznica",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "24"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "45/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-06-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "45/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/996c3ef5-76c8-4905-92ad-b84ce6a22b7d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/996c3ef5-76c8-4905-92ad-b84ce6a22b7d?lawActId=418167",
+    "pis_guid": "996c3ef5-76c8-4905-92ad-b84ce6a22b7d",
+    "pis_id": 418167,
+    "verzija_guid": "036C5F88-6F89-4810-89BA-09CAD7C95AE2",
+    "eli": null,
+    "glasnici_u_pis": [
+      "45/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fe74dab58cccf76a00614101ecc49f281e008fbb26860d51a56e8f202dcf86a1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (3); njihov tekst je u prilogu, bez podele na odredbe"
+    }
+  ]
+}

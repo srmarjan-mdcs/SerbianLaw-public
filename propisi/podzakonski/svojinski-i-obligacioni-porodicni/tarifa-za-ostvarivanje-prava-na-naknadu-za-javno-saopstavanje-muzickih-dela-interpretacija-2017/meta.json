@@ -1,0 +1,68 @@
+{
+  "id": "tarifa-za-ostvarivanje-prava-na-naknadu-za-javno-saopstavanje-muzickih-dela-interpretacija-2017",
+  "naziv": "Tarifa za ostvarivanje prava na naknadu za javno saopštavanje muzičkih dela, interpretacija i fonograma u ugostiteljskim objektima i objektima za priređivanje igara na sreću (restorani, kafei, kafići, internet kafei, bašte, kiosci brze hrane koji poseduju prostor za smeštaj gostiju, kladionice, kockarnice, splavovi, diskoteke, klubovi i drugi slični objekti)",
+  "vrsta": "tarifa",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-autorskom-i-srodnim-pravima",
+      "clanovi": [
+        "12",
+        "176"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "6. Autorsko i srodna prava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "114/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-12-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "114/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/527b59bb-7c24-4c57-a4de-d4aa6296b391",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/527b59bb-7c24-4c57-a4de-d4aa6296b391?lawActId=424589",
+    "pis_guid": "527b59bb-7c24-4c57-a4de-d4aa6296b391",
+    "pis_id": 424589,
+    "verzija_guid": "07C8F47C-47A9-4216-A8AF-F592651C7C34",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/tarifa/2017/114/1",
+    "glasnici_u_pis": [
+      "114/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f264d16f873d2513edd654c36288a51b2a949f79cb5e728eb25395efdbfc4618",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

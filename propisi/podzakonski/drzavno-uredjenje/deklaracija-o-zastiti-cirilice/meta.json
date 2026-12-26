@@ -1,0 +1,67 @@
+{
+  "id": "deklaracija-o-zastiti-cirilice",
+  "naziv": "Deklaracija o zaštiti ćirilice",
+  "vrsta": "deklaracija",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 78. tačka 4) Ustava Savezne Republike Jugoslavije, Savezna skupština, na sednici Veća građana od 14. novembra 2002. godine i na sednici Veća republika od 13. novembra 2002. godine, donela je",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "6. Narodna skupština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "61/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-11-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "61/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fa8d99ab-8c4b-449b-8ba5-8eb0fa5f7876",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fa8d99ab-8c4b-449b-8ba5-8eb0fa5f7876?lawActId=422161",
+    "pis_guid": "fa8d99ab-8c4b-449b-8ba5-8eb0fa5f7876",
+    "pis_id": 422161,
+    "verzija_guid": "443034F1-1756-4D56-9771-7A12962FEDA3",
+    "eli": "/eli/rep/slsrj/skupstina/deklaracija/2002/61/1",
+    "glasnici_u_pis": [
+      "61/2002"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3d93b4f6f110ea2e0932eb58fa14d4c8be6fe12b490c4be5d62c8fee9e6e99d0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

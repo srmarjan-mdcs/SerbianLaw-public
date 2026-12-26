@@ -1,0 +1,84 @@
+{
+  "id": "odluka-o-osnivanju-agencije-za-kvalifikacije",
+  "naziv": "Odluka o osnivanju Agencije za kvalifikacije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-nacionalnom-okviru-kvalifikacija-republike-srbije",
+      "clanovi": [
+        "14"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-agencijama",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "1. Osnovi obrazovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "68/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-09-07"
+    },
+    {
+      "broj": "66/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-05-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "66/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1763b733-e136-462a-9b1c-96b7dd97a1e0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1763b733-e136-462a-9b1c-96b7dd97a1e0?lawActId=430376",
+    "pis_guid": "1763b733-e136-462a-9b1c-96b7dd97a1e0",
+    "pis_id": 430376,
+    "verzija_guid": "94A9A72A-FB1A-4F68-855E-52FE8EC3678F",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2018/68/1",
+    "glasnici_u_pis": [
+      "68/2018",
+      "66/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5c2f44e47b738e6151a409215ede18dc794db3ad0a8c55f1e40f9337c24b094c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

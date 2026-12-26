@@ -1,0 +1,33 @@
+Na osnovu člana 43. stav 1. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 7/14 – US, 44/14 i 30/18 – dr. zakon), a u vezi sa članom 32. stav 1. tačka 2), članom 80. stav 1. i stav 2. tačka 3) i članom 264. Zakona o zdravstvenoj zaštiti („Službeni glasnik RS”, broj 25/19) i Uredbom o Planu mreže zdravstvenih ustanova („Službeni glasnik RS”, br. 5/20, 11/20, 52/20 i 88/20),
+
+Vlada donosi
+
+ODLUKU
+
+o promeni naziva Zavoda za hitnu medicinsku pomoć Niš
+
+"Službeni glasnik RS", broj 5 od 22. januara 2021.
+
+###### Tačka 1
+
+<a id="tac-1-st1"></a>Naziv Zavoda za hitnu medicinsku pomoć Niš, Vojislava Ilića b.b., Niš, čiji je osnivač Republika Srbija, menja se i glasi: ,,Zavod za urgentnu medicinu Niš”.
+
+###### Tačka 2
+
+<a id="tac-2-st1"></a>Zavod iz tačke 1. ove odluke uskladiće Statut i druge opšte akte sa ovom odlukom u roku od 30 dana od dana stupanja na snagu ove odluke.
+
+###### Tačka 3
+
+<a id="tac-3-st1"></a>Ova odluka stupa na snagu osmog dana od dana objavljivanja u ,,Službenom glasniku Republike Srbije”.
+
+## Potpis i prilozi
+
+05 broj 022-307/2021
+
+U Beogradu, 21. januara 2021. godine
+
+Vlada
+
+Predsednik,
+
+Ana Brnabić, s.r.

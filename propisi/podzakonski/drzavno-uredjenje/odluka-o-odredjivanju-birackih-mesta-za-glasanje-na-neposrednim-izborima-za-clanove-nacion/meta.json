@@ -1,0 +1,87 @@
+{
+  "id": "odluka-o-odredjivanju-birackih-mesta-za-glasanje-na-neposrednim-izborima-za-clanove-nacion",
+  "naziv": "Odluka o određivanju biračkih mesta za glasanje na neposrednim izborima za članove nacionalnih saveta nacionalnih manjina, raspisanim za 8. novembar 2026. godine",
+  "vrsta": "odluka",
+  "donosilac": "Republička izborna komisija",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-nacionalnim-savetima-nacionalnih-manjina",
+      "clanovi": [
+        "62",
+        "67"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "uputstvo-za-sprovodjenje-neposrednih-izbora-za-clanove-nacionalnih-saveta-nacionalnih-manj",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "101/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-10-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bdadd8cb-de75-4f1e-b644-c66336945e13",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bdadd8cb-de75-4f1e-b644-c66336945e13?lawActId=440743",
+    "pis_guid": "bdadd8cb-de75-4f1e-b644-c66336945e13",
+    "pis_id": 440743,
+    "verzija_guid": "1591fb68-8356-4380-8ab7-773109fdc3d4",
+    "eli": "/eli/rep/sgrs/izbornakomisija/odluka/2026/99/1",
+    "glasnici_u_pis": [
+      "99/2026",
+      "101/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5ae054dc262212a1b58b4316757fdcf34073c9883cbb64dbdd19d3f2aa0e7c38",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[99/2026].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 101/2026; registar: 99/2026, 101/2026"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

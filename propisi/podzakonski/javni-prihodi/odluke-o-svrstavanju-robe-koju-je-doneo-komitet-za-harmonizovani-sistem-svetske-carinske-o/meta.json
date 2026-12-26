@@ -1,0 +1,70 @@
+{
+  "id": "odluke-o-svrstavanju-robe-koju-je-doneo-komitet-za-harmonizovani-sistem-svetske-carinske-o",
+  "naziv": "Odluke o svrstavanju robe koju je doneo Komitet za Harmonizovani sistem Svetske carinske organizacije na 50. zasedanju septembra 2012. godine",
+  "vrsta": "odluke",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "9. Propisi Svetske carinske organizacije",
+    "9.1 Propisi objavljeni u periodu nakon 2010."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "45/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-05-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "45/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2cccbf0f-ee8f-41a2-9e0f-e309ddf10e20",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2cccbf0f-ee8f-41a2-9e0f-e309ddf10e20?lawActId=417727",
+    "pis_guid": "2cccbf0f-ee8f-41a2-9e0f-e309ddf10e20",
+    "pis_id": 417727,
+    "verzija_guid": "F5140477-2986-4BC1-8917-FD157065E20E",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2013/45/1",
+    "glasnici_u_pis": [
+      "45/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "80d55c305690cab777c6aa0abd3230e9412fb6599000fbc0cead9a19d29d5ca8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva tačaka: 16"
+    },
+    {
+      "kod": "nejasna_numeracija",
+      "opis": "na 1 mesta broj može pripadati i unutrašnjem spisku i tačkama akta"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

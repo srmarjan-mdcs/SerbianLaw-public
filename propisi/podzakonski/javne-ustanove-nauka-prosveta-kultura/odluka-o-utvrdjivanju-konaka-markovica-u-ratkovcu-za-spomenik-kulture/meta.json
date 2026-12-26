@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-utvrdjivanju-konaka-markovica-u-ratkovcu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju Konaka Markovića u Ratkovcu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 1997. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cbfdcb13-ad8c-4905-b3f2-c601bb4f4ec3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cbfdcb13-ad8c-4905-b3f2-c601bb4f4ec3?lawActId=421165",
+    "pis_guid": "cbfdcb13-ad8c-4905-b3f2-c601bb4f4ec3",
+    "pis_id": 421165,
+    "verzija_guid": "E63BE2E4-B4B1-49D8-8BBA-74E097402F20",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1997/17/7",
+    "glasnici_u_pis": [
+      "17/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3e5b5c7cb5ee213d8ea89d27e1f29677a8b30e1c13f8db3ba266fc171030dcb9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[17/1997].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

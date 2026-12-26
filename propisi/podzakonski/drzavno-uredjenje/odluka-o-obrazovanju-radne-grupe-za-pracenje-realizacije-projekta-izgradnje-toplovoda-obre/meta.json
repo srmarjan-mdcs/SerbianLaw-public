@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-pracenje-realizacije-projekta-izgradnje-toplovoda-obre",
+  "naziv": "Odluka o obrazovanju Radne grupe za praćenje realizacije projekta izgradnje toplovoda Obrenovac – Novi Beograd",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "159/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-30"
+    },
+    {
+      "broj": "83/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-08-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "83/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/86d60e43-2ca8-4e50-b469-33acfb7c530c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/86d60e43-2ca8-4e50-b469-33acfb7c530c?lawActId=432657",
+    "pis_guid": "86d60e43-2ca8-4e50-b469-33acfb7c530c",
+    "pis_id": 432657,
+    "verzija_guid": "244A86F4-7201-4B6F-B585-8DD23ECA9733",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2020/159/5",
+    "glasnici_u_pis": [
+      "159/2020",
+      "83/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "22bb5ee782f989cd1717f7d90690d49b8334b32439a0c1d7212be54c0e2bd4f9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-osnivanju-gerontoloskog-centra-valjevo",
+  "naziv": "Odluka o osnivanju Gerontološkog centra Valjevo",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-socijalnoj-zastiti",
+      "clanovi": [
+        "10",
+        "113"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "10. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-01-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7927e952-626a-446d-9848-a4af649884ed",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7927e952-626a-446d-9848-a4af649884ed?lawActId=435021",
+    "pis_guid": "7927e952-626a-446d-9848-a4af649884ed",
+    "pis_id": 435021,
+    "verzija_guid": "1BAACA3D-9839-4844-92B3-2DB8F65106A5",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/6/4",
+    "glasnici_u_pis": [
+      "6/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5f35a3de69afaa2fb5a92d8c2824e8694f0b0ee8a355c492a870d8ff0d68f775",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

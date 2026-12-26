@@ -1,0 +1,83 @@
+{
+  "id": "odluka-o-izmenama-i-dopunama-osnivackog-akta-drustvenog-vodoprivrednog-preduzeca-erozija-k",
+  "naziv": "Odluka o izmenama i dopunama osnivačkog akta Društvenog vodoprivrednog preduzeća „Erozija”, Knjaževac",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "11",
+        "141"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-preduzecima",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "74/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-08-26"
+    },
+    {
+      "broj": "105/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-12-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "105/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/78aefa06-e532-41d4-b5be-252934801fda",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/78aefa06-e532-41d4-b5be-252934801fda?lawActId=417947",
+    "pis_guid": "78aefa06-e532-41d4-b5be-252934801fda",
+    "pis_id": 417947,
+    "verzija_guid": "918E948F-0A4A-4544-81B0-BA3E42C00F98",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2015/74/21",
+    "glasnici_u_pis": [
+      "74/2015",
+      "105/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "78963a8e97f4641340e620a2711f3ff7f13d662166e3062e335c4002267cbebc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

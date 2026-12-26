@@ -1,6 +1,6 @@
 {
  "generisano_alatom": "alati/oceni_kandidate.py",
- "azurirano": "2026-12-23",
+ "azurirano": "2026-12-25",
  "ocene": [
   {
    "id": "H-002e0d2f",
@@ -99,6 +99,22 @@
    }
   },
   {
+   "id": "H-010cb0d6",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 8 st. 1 Pravilnika o izborima organa i tela Privredne komore Srbije uređuje po kom području članovi Privredne komore biraju njen parlament privrednika, a čl. 84 st. 3 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje ko bira i može biti biran za delegata Skupštine te komore. To su organi dve različite komore, sa različitim članstvom.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "pravilnik-o-izborima-organa-i-tela-privredne-komore-srbije/cl-8/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-3"
+   ],
+   "tekst_hash": {
+    "pravilnik-o-izborima-organa-i-tela-privredne-komore-srbije/cl-8/st-1": "4371569efbd5a130",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-3": "44731842f9b9a6e5"
+   }
+  },
+  {
    "id": "H-0139f826",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -160,6 +176,22 @@
    "tekst_hash": {
     "zakon-o-bankama/cl-132/st-4": "689556ba6c3ddac1",
     "zakon-o-osiguranju/cl-66/st-3": "35d17cb70b19187b"
+   }
+  },
+  {
+   "id": "H-027784ef",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 52 st. 1 Ustava uređuje opšte biračko pravo punoletnih državljana za organe javne vlasti, a čl. 84 st. 3 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje ko bira i može biti biran za delegata Skupštine te komore. Članstvo i izbori u strukovnoj komori ne menjaju biračko pravo građana.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "ustav-rs/cl-52/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-3"
+   ],
+   "tekst_hash": {
+    "ustav-rs/cl-52/st-1": "418c5ded64605e6e",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-3": "44731842f9b9a6e5"
    }
   },
   {
@@ -355,6 +387,22 @@
    }
   },
   {
+   "id": "H-06c3d1cf",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 54 st. 1 Statuta Advokatske komore Srbije uređuje pravo advokata upisanih u Imenik na izbor organa i funkcionera Advokatske komore Srbije, a čl. 6 st. 18 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje to da dobrovoljni članovi i pripravnici u toj komori biraju, ali ne mogu biti birani. To su organi dve različite komore, sa različitim članstvom.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "statut-advokatske-komore-srbije/cl-54/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-18"
+   ],
+   "tekst_hash": {
+    "statut-advokatske-komore-srbije/cl-54/st-1": "cabeda34c52be28d",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-18": "269699a3c6b53db9"
+   }
+  },
+  {
    "id": "H-06c7d61a",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -435,6 +483,22 @@
    }
   },
   {
+   "id": "H-0abe0aba",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 84 st. 4 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje ko bira i može biti biran u ostale organe i ogranke te komore, a tačka 2 st. 71 Strategije unapređenja položaja osoba sa invaliditetom daje samo prikaz sadržine Konvencije o pravima osoba sa invaliditetom, bez pravila o izborima; strategija ne propisuje uslov koji bi se sa tim sudario.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-4",
+    "strategija-unapredjenja-polozaja-osoba-sa-invaliditetom-u-republici-srbiji-za-period-2025/tac-2/st-71"
+   ],
+   "tekst_hash": {
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-4": "54a6ca7a7d2fd1f8",
+    "strategija-unapredjenja-polozaja-osoba-sa-invaliditetom-u-republici-srbiji-za-period-2025/tac-2/st-71": "c5d20aba4b7599e9"
+   }
+  },
+  {
    "id": "H-0afc0110",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -480,6 +544,22 @@
    "tekst_hash": {
     "zakon-o-bankama/cl-26/st-5": "3c1b73324e8a93e0",
     "zakon-o-osiguranju/cl-81/st-3": "d63c179e606d7f0f"
+   }
+  },
+  {
+   "id": "H-0d14866f",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 8 st. 1 Pravilnika o izborima organa i tela Privredne komore Srbije uređuje po kom području članovi Privredne komore biraju njen parlament privrednika, a čl. 84 st. 4 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje ko bira i može biti biran u ostale organe i ogranke te komore. To su organi dve različite komore, sa različitim članstvom.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "pravilnik-o-izborima-organa-i-tela-privredne-komore-srbije/cl-8/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-4"
+   ],
+   "tekst_hash": {
+    "pravilnik-o-izborima-organa-i-tela-privredne-komore-srbije/cl-8/st-1": "4371569efbd5a130",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-4": "54a6ca7a7d2fd1f8"
    }
   },
   {
@@ -931,6 +1011,22 @@
    }
   },
   {
+   "id": "H-17471dce",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 8 st. 1 Pravilnika o izborima organa i tela Privredne komore Srbije uređuje po kom području članovi Privredne komore biraju njen parlament privrednika, a čl. 54 st. 1 Statuta Advokatske komore Srbije uređuje pravo advokata upisanih u Imenik na izbor organa i funkcionera Advokatske komore Srbije. To su organi dve različite komore, sa različitim članstvom.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "pravilnik-o-izborima-organa-i-tela-privredne-komore-srbije/cl-8/st-1",
+    "statut-advokatske-komore-srbije/cl-54/st-1"
+   ],
+   "tekst_hash": {
+    "pravilnik-o-izborima-organa-i-tela-privredne-komore-srbije/cl-8/st-1": "4371569efbd5a130",
+    "statut-advokatske-komore-srbije/cl-54/st-1": "cabeda34c52be28d"
+   }
+  },
+  {
    "id": "H-176729ad",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -995,6 +1091,22 @@
    }
   },
   {
+   "id": "H-18c1be5a",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 52 st. 1 Ustava uređuje opšte biračko pravo punoletnih državljana za organe javne vlasti, a tačka 2 st. 71 Strategije unapređenja položaja osoba sa invaliditetom daje samo prikaz sadržine Konvencije o pravima osoba sa invaliditetom, bez pravila o izborima; strategija ne propisuje uslov koji bi se sa tim sudario.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "ustav-rs/cl-52/st-1",
+    "strategija-unapredjenja-polozaja-osoba-sa-invaliditetom-u-republici-srbiji-za-period-2025/tac-2/st-71"
+   ],
+   "tekst_hash": {
+    "ustav-rs/cl-52/st-1": "418c5ded64605e6e",
+    "strategija-unapredjenja-polozaja-osoba-sa-invaliditetom-u-republici-srbiji-za-period-2025/tac-2/st-71": "c5d20aba4b7599e9"
+   }
+  },
+  {
    "id": "H-193eb928",
    "ocena": "razlika-dopustena",
    "pravilo": "izuzetak",
@@ -1040,6 +1152,22 @@
    "tekst_hash": {
     "zakon-o-bankama/cl-132/st-4": "689556ba6c3ddac1",
     "zakon-o-osiguranju/cl-81/st-3": "d63c179e606d7f0f"
+   }
+  },
+  {
+   "id": "H-1a973bbb",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 3 st. 1 Zakona o lokalnim izborima uređuje biračko pravo građana za odbornike, uz prebivalište u jedinici, a tačka 2 st. 71 Strategije unapređenja položaja osoba sa invaliditetom daje samo prikaz sadržine Konvencije o pravima osoba sa invaliditetom, bez pravila o izborima; strategija ne propisuje uslov koji bi se sa tim sudario.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "zli/cl-3/st-1",
+    "strategija-unapredjenja-polozaja-osoba-sa-invaliditetom-u-republici-srbiji-za-period-2025/tac-2/st-71"
+   ],
+   "tekst_hash": {
+    "zli/cl-3/st-1": "d69f376986ba4d23",
+    "strategija-unapredjenja-polozaja-osoba-sa-invaliditetom-u-republici-srbiji-za-period-2025/tac-2/st-71": "c5d20aba4b7599e9"
    }
   },
   {
@@ -1619,6 +1747,22 @@
    }
   },
   {
+   "id": "H-2b1b2dee",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 3 st. 1 Zakona o izboru predsednika Republike uređuje biračko pravo građana za predsednika Republike, a čl. 84 st. 3 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje ko bira i može biti biran za delegata Skupštine te komore. Članstvo i izbori u strukovnoj komori ne menjaju biračko pravo građana.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "zipr/cl-3/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-3"
+   ],
+   "tekst_hash": {
+    "zipr/cl-3/st-1": "8a64caf3b5e8134f",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-3": "44731842f9b9a6e5"
+   }
+  },
+  {
    "id": "H-2c1b38aa",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -1760,6 +1904,22 @@
    "tekst_hash": {
     "zakon-o-divljaci-i-lovstvu/cl-100/st-2": "87e51fe11daacb7e",
     "zakon-o-drzavnoj-pripadnosti-i-upisu-plovila/cl-168/st-1": "1420880c92a1aa01"
+   }
+  },
+  {
+   "id": "H-30de468c",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 3 st. 1 Zakona o izboru predsednika Republike uređuje biračko pravo građana za predsednika Republike, a čl. 84 st. 4 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje ko bira i može biti biran u ostale organe i ogranke te komore. Članstvo i izbori u strukovnoj komori ne menjaju biračko pravo građana.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "zipr/cl-3/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-4"
+   ],
+   "tekst_hash": {
+    "zipr/cl-3/st-1": "8a64caf3b5e8134f",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-4": "54a6ca7a7d2fd1f8"
    }
   },
   {
@@ -1971,6 +2131,22 @@
    }
   },
   {
+   "id": "H-35eb13f8",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 3 st. 1 Zakona o lokalnim izborima uređuje biračko pravo građana za odbornike, uz prebivalište u jedinici, a čl. 84 st. 3 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje ko bira i može biti biran za delegata Skupštine te komore. Članstvo i izbori u strukovnoj komori ne menjaju biračko pravo građana.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "zli/cl-3/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-3"
+   ],
+   "tekst_hash": {
+    "zli/cl-3/st-1": "d69f376986ba4d23",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-3": "44731842f9b9a6e5"
+   }
+  },
+  {
    "id": "H-365f782a",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -2067,6 +2243,22 @@
    }
   },
   {
+   "id": "H-37cb53df",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 260 st. 1 Statuta Advokatske komore Srbije uređuje pravo advokata da bira i bude biran u organe komore čiji je član, a čl. 6 st. 16 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje isključenje počasnih članova iz izbora za organe te komore. To su organi dve različite komore, sa različitim članstvom.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "statut-advokatske-komore-srbije/cl-260/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-16"
+   ],
+   "tekst_hash": {
+    "statut-advokatske-komore-srbije/cl-260/st-1": "c361b4e261355147",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-16": "a51997c9f6e483fb"
+   }
+  },
+  {
    "id": "H-37e5192b",
    "ocena": "razlika-dopustena",
    "pravilo": "lex specialis",
@@ -2144,6 +2336,22 @@
    "tekst_hash": {
     "zakon-o-duvanu/cl-62/st-1": "82f6da818481d9cc",
     "zakon-o-javnim-skladistima-za-poljoprivredne-proizvode/cl-8/st-1": "efc4ccf197868436"
+   }
+  },
+  {
+   "id": "H-39350918",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 3 st. 1 Zakona o izboru narodnih poslanika uređuje biračko pravo građana za Narodnu skupštinu, a čl. 260 st. 1 Statuta Advokatske komore Srbije uređuje pravo advokata da bira i bude biran u organe komore čiji je član. Članstvo i izbori u strukovnoj komori ne menjaju biračko pravo građana.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "zinp/cl-3/st-1",
+    "statut-advokatske-komore-srbije/cl-260/st-1"
+   ],
+   "tekst_hash": {
+    "zinp/cl-3/st-1": "6eb7be364b399c60",
+    "statut-advokatske-komore-srbije/cl-260/st-1": "c361b4e261355147"
    }
   },
   {
@@ -2291,6 +2499,22 @@
    }
   },
   {
+   "id": "H-3c30b893",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 3 st. 1 Zakona o lokalnim izborima uređuje biračko pravo građana za odbornike, uz prebivalište u jedinici, a čl. 6 st. 18 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje to da dobrovoljni članovi i pripravnici u toj komori biraju, ali ne mogu biti birani. Članstvo i izbori u strukovnoj komori ne menjaju biračko pravo građana.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "zli/cl-3/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-18"
+   ],
+   "tekst_hash": {
+    "zli/cl-3/st-1": "d69f376986ba4d23",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-18": "269699a3c6b53db9"
+   }
+  },
+  {
    "id": "H-3c3e426f",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -2432,6 +2656,22 @@
    "tekst_hash": {
     "zakon-o-naknadama-za-koriscenje-javnih-dobara/cl-194/st-2": "f8900324f79a9a7d",
     "zakon-o-prebivalistu-i-boravistu-gradjana/cl-11/st-3": "d43e069bb2a7ff53"
+   }
+  },
+  {
+   "id": "H-3fe0f586",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 3 st. 1 Zakona o izboru predsednika Republike uređuje biračko pravo građana za predsednika Republike, a čl. 6 st. 18 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje to da dobrovoljni članovi i pripravnici u toj komori biraju, ali ne mogu biti birani. Članstvo i izbori u strukovnoj komori ne menjaju biračko pravo građana.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "zipr/cl-3/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-18"
+   ],
+   "tekst_hash": {
+    "zipr/cl-3/st-1": "8a64caf3b5e8134f",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-18": "269699a3c6b53db9"
    }
   },
   {
@@ -2611,6 +2851,22 @@
    }
   },
   {
+   "id": "H-43f16d30",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 54 st. 1 Statuta Advokatske komore Srbije uređuje pravo advokata upisanih u Imenik na izbor organa i funkcionera Advokatske komore Srbije, a čl. 84 st. 4 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje ko bira i može biti biran u ostale organe i ogranke te komore. To su organi dve različite komore, sa različitim članstvom.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "statut-advokatske-komore-srbije/cl-54/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-4"
+   ],
+   "tekst_hash": {
+    "statut-advokatske-komore-srbije/cl-54/st-1": "cabeda34c52be28d",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-4": "54a6ca7a7d2fd1f8"
+   }
+  },
+  {
    "id": "H-44ec8564",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -2704,6 +2960,22 @@
    "tekst_hash": {
     "zakon-o-duvanu/cl-25đ/st-1": "bf61ef6ed759d6ae",
     "zakon-o-javnim-skladistima-za-poljoprivredne-proizvode/cl-8/st-1": "efc4ccf197868436"
+   }
+  },
+  {
+   "id": "H-47d0c40e",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 3 st. 1 Zakona o lokalnim izborima uređuje biračko pravo građana za odbornike, uz prebivalište u jedinici, a čl. 6 st. 16 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje isključenje počasnih članova iz izbora za organe te komore. Članstvo i izbori u strukovnoj komori ne menjaju biračko pravo građana.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "zli/cl-3/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-16"
+   ],
+   "tekst_hash": {
+    "zli/cl-3/st-1": "d69f376986ba4d23",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-16": "a51997c9f6e483fb"
    }
   },
   {
@@ -3091,6 +3363,38 @@
    }
   },
   {
+   "id": "H-517704ba",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 3 st. 1 Zakona o izboru narodnih poslanika uređuje biračko pravo građana za Narodnu skupštinu, a čl. 6 st. 18 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje to da dobrovoljni članovi i pripravnici u toj komori biraju, ali ne mogu biti birani. Članstvo i izbori u strukovnoj komori ne menjaju biračko pravo građana.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "zinp/cl-3/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-18"
+   ],
+   "tekst_hash": {
+    "zinp/cl-3/st-1": "6eb7be364b399c60",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-18": "269699a3c6b53db9"
+   }
+  },
+  {
+   "id": "H-518808da",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 54 st. 1 Statuta Advokatske komore Srbije uređuje pravo advokata upisanih u Imenik na izbor organa i funkcionera Advokatske komore Srbije, a tačka 2 st. 71 Strategije unapređenja položaja osoba sa invaliditetom daje samo prikaz sadržine Konvencije o pravima osoba sa invaliditetom, bez pravila o izborima; strategija ne propisuje uslov koji bi se sa tim sudario.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "statut-advokatske-komore-srbije/cl-54/st-1",
+    "strategija-unapredjenja-polozaja-osoba-sa-invaliditetom-u-republici-srbiji-za-period-2025/tac-2/st-71"
+   ],
+   "tekst_hash": {
+    "statut-advokatske-komore-srbije/cl-54/st-1": "cabeda34c52be28d",
+    "strategija-unapredjenja-polozaja-osoba-sa-invaliditetom-u-republici-srbiji-za-period-2025/tac-2/st-71": "c5d20aba4b7599e9"
+   }
+  },
+  {
    "id": "H-51d15cb6",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -3216,6 +3520,22 @@
    "tekst_hash": {
     "zakon-o-bankama/cl-94/st-2": "3a6e133b4d076cc6",
     "zakon-o-digitalnoj-imovini/cl-66/st-2": "9faaa46fd8670dbc"
+   }
+  },
+  {
+   "id": "H-54d01854",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 84 st. 3 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje ko bira i može biti biran za delegata Skupštine te komore, a tačka 2 st. 71 Strategije unapređenja položaja osoba sa invaliditetom daje samo prikaz sadržine Konvencije o pravima osoba sa invaliditetom, bez pravila o izborima; strategija ne propisuje uslov koji bi se sa tim sudario.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-3",
+    "strategija-unapredjenja-polozaja-osoba-sa-invaliditetom-u-republici-srbiji-za-period-2025/tac-2/st-71"
+   ],
+   "tekst_hash": {
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-3": "44731842f9b9a6e5",
+    "strategija-unapredjenja-polozaja-osoba-sa-invaliditetom-u-republici-srbiji-za-period-2025/tac-2/st-71": "c5d20aba4b7599e9"
    }
   },
   {
@@ -3443,6 +3763,22 @@
    }
   },
   {
+   "id": "H-5a2092a1",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 52 st. 1 Ustava uređuje opšte biračko pravo punoletnih državljana za organe javne vlasti, a čl. 6 st. 16 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje isključenje počasnih članova iz izbora za organe te komore. Članstvo i izbori u strukovnoj komori ne menjaju biračko pravo građana.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "ustav-rs/cl-52/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-16"
+   ],
+   "tekst_hash": {
+    "ustav-rs/cl-52/st-1": "418c5ded64605e6e",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-16": "a51997c9f6e483fb"
+   }
+  },
+  {
    "id": "H-5abf0b0e",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -3523,6 +3859,22 @@
    }
   },
   {
+   "id": "H-5c6778a9",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 6 st. 18 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje to da dobrovoljni članovi i pripravnici u toj komori biraju, ali ne mogu biti birani, a tačka 2 st. 71 Strategije unapređenja položaja osoba sa invaliditetom daje samo prikaz sadržine Konvencije o pravima osoba sa invaliditetom, bez pravila o izborima; strategija ne propisuje uslov koji bi se sa tim sudario.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-18",
+    "strategija-unapredjenja-polozaja-osoba-sa-invaliditetom-u-republici-srbiji-za-period-2025/tac-2/st-71"
+   ],
+   "tekst_hash": {
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-18": "269699a3c6b53db9",
+    "strategija-unapredjenja-polozaja-osoba-sa-invaliditetom-u-republici-srbiji-za-period-2025/tac-2/st-71": "c5d20aba4b7599e9"
+   }
+  },
+  {
    "id": "H-5da2ee92",
    "ocena": "razlika-dopustena",
    "pravilo": "lex superior",
@@ -3600,6 +3952,38 @@
    "tekst_hash": {
     "zakon-o-bankama/cl-26/st-5": "3c1b73324e8a93e0",
     "zakon-o-osiguranju/cl-33/st-1": "23fc45163c85099a"
+   }
+  },
+  {
+   "id": "H-60339f78",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 52 st. 1 Ustava uređuje opšte biračko pravo punoletnih državljana za organe javne vlasti, a čl. 54 st. 1 Statuta Advokatske komore Srbije uređuje pravo advokata upisanih u Imenik na izbor organa i funkcionera Advokatske komore Srbije. Članstvo i izbori u strukovnoj komori ne menjaju biračko pravo građana.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "ustav-rs/cl-52/st-1",
+    "statut-advokatske-komore-srbije/cl-54/st-1"
+   ],
+   "tekst_hash": {
+    "ustav-rs/cl-52/st-1": "418c5ded64605e6e",
+    "statut-advokatske-komore-srbije/cl-54/st-1": "cabeda34c52be28d"
+   }
+  },
+  {
+   "id": "H-604c48df",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 8 st. 1 Pravilnika o izborima organa i tela Privredne komore Srbije uređuje po kom području članovi Privredne komore biraju njen parlament privrednika, a čl. 260 st. 1 Statuta Advokatske komore Srbije uređuje pravo advokata da bira i bude biran u organe komore čiji je član. To su organi dve različite komore, sa različitim članstvom.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "pravilnik-o-izborima-organa-i-tela-privredne-komore-srbije/cl-8/st-1",
+    "statut-advokatske-komore-srbije/cl-260/st-1"
+   ],
+   "tekst_hash": {
+    "pravilnik-o-izborima-organa-i-tela-privredne-komore-srbije/cl-8/st-1": "4371569efbd5a130",
+    "statut-advokatske-komore-srbije/cl-260/st-1": "c361b4e261355147"
    }
   },
   {
@@ -3763,6 +4147,22 @@
    }
   },
   {
+   "id": "H-662a6084",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 3 st. 1 Zakona o lokalnim izborima uređuje biračko pravo građana za odbornike, uz prebivalište u jedinici, a čl. 260 st. 1 Statuta Advokatske komore Srbije uređuje pravo advokata da bira i bude biran u organe komore čiji je član. Članstvo i izbori u strukovnoj komori ne menjaju biračko pravo građana.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "zli/cl-3/st-1",
+    "statut-advokatske-komore-srbije/cl-260/st-1"
+   ],
+   "tekst_hash": {
+    "zli/cl-3/st-1": "d69f376986ba4d23",
+    "statut-advokatske-komore-srbije/cl-260/st-1": "c361b4e261355147"
+   }
+  },
+  {
    "id": "H-66499a1f",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -3792,6 +4192,22 @@
    "tekst_hash": {
     "zakon-o-ugostiteljstvu/cl-88/st-1": "935f7e6e9f5d3564",
     "zakon-o-vodama/cl-205/st-3": "1f8619aef3df5b9a"
+   }
+  },
+  {
+   "id": "H-67938985",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 3 st. 1 Zakona o izboru narodnih poslanika uređuje biračko pravo građana za Narodnu skupštinu, a čl. 6 st. 16 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje isključenje počasnih članova iz izbora za organe te komore. Članstvo i izbori u strukovnoj komori ne menjaju biračko pravo građana.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "zinp/cl-3/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-16"
+   ],
+   "tekst_hash": {
+    "zinp/cl-3/st-1": "6eb7be364b399c60",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-16": "a51997c9f6e483fb"
    }
   },
   {
@@ -3923,6 +4339,22 @@
    }
   },
   {
+   "id": "H-6d55e711",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 3 st. 1 Zakona o izboru narodnih poslanika uređuje biračko pravo građana za Narodnu skupštinu, a čl. 84 st. 4 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje ko bira i može biti biran u ostale organe i ogranke te komore. Članstvo i izbori u strukovnoj komori ne menjaju biračko pravo građana.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "zinp/cl-3/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-4"
+   ],
+   "tekst_hash": {
+    "zinp/cl-3/st-1": "6eb7be364b399c60",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-4": "54a6ca7a7d2fd1f8"
+   }
+  },
+  {
    "id": "H-6dc32715",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -3936,6 +4368,22 @@
    "tekst_hash": {
     "zakon-o-bankama/cl-127v/st-2": "62560b044912aace",
     "zakon-o-platnim-uslugama/cl-127/st-2": "07d85c29ef1255a7"
+   }
+  },
+  {
+   "id": "H-6de6a41c",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 3 st. 1 Zakona o izboru predsednika Republike uređuje biračko pravo građana za predsednika Republike, a čl. 54 st. 1 Statuta Advokatske komore Srbije uređuje pravo advokata upisanih u Imenik na izbor organa i funkcionera Advokatske komore Srbije. Članstvo i izbori u strukovnoj komori ne menjaju biračko pravo građana.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "zipr/cl-3/st-1",
+    "statut-advokatske-komore-srbije/cl-54/st-1"
+   ],
+   "tekst_hash": {
+    "zipr/cl-3/st-1": "8a64caf3b5e8134f",
+    "statut-advokatske-komore-srbije/cl-54/st-1": "cabeda34c52be28d"
    }
   },
   {
@@ -4048,6 +4496,22 @@
    "tekst_hash": {
     "zakon-o-metrologiji/cl-23/st-3": "15f2d33f696b4055",
     "zakon-o-zastiti-i-odrzivom-koriscenju-ribljeg-fonda/cl-56/st-4": "6a21047a2177fbf7"
+   }
+  },
+  {
+   "id": "H-71ec2299",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 6 st. 16 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje isključenje počasnih članova iz izbora za organe te komore, a tačka 2 st. 71 Strategije unapređenja položaja osoba sa invaliditetom daje samo prikaz sadržine Konvencije o pravima osoba sa invaliditetom, bez pravila o izborima; strategija ne propisuje uslov koji bi se sa tim sudario.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-16",
+    "strategija-unapredjenja-polozaja-osoba-sa-invaliditetom-u-republici-srbiji-za-period-2025/tac-2/st-71"
+   ],
+   "tekst_hash": {
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-16": "a51997c9f6e483fb",
+    "strategija-unapredjenja-polozaja-osoba-sa-invaliditetom-u-republici-srbiji-za-period-2025/tac-2/st-71": "c5d20aba4b7599e9"
    }
   },
   {
@@ -4400,6 +4864,22 @@
    "tekst_hash": {
     "zakon-o-drzavnim-sluzbenicima/cl-36/st-2": "1dd4b98a55415a33",
     "zakon-o-komunalnim-delatnostima/cl-32/st-5": "c89dce61202578b6"
+   }
+  },
+  {
+   "id": "H-7a97eda8",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 3 st. 1 Zakona o izboru narodnih poslanika uređuje biračko pravo građana za Narodnu skupštinu, a čl. 84 st. 3 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje ko bira i može biti biran za delegata Skupštine te komore. Članstvo i izbori u strukovnoj komori ne menjaju biračko pravo građana.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "zinp/cl-3/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-3"
+   ],
+   "tekst_hash": {
+    "zinp/cl-3/st-1": "6eb7be364b399c60",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-3": "44731842f9b9a6e5"
    }
   },
   {
@@ -4819,6 +5299,22 @@
    }
   },
   {
+   "id": "H-89f3d3c4",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 260 st. 1 Statuta Advokatske komore Srbije uređuje pravo advokata da bira i bude biran u organe komore čiji je član, a čl. 84 st. 3 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje ko bira i može biti biran za delegata Skupštine te komore. To su organi dve različite komore, sa različitim članstvom.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "statut-advokatske-komore-srbije/cl-260/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-3"
+   ],
+   "tekst_hash": {
+    "statut-advokatske-komore-srbije/cl-260/st-1": "c361b4e261355147",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-3": "44731842f9b9a6e5"
+   }
+  },
+  {
    "id": "H-8a4f0a66",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -4912,6 +5408,22 @@
    "tekst_hash": {
     "zakon-o-divljaci-i-lovstvu/cl-100/st-2": "87e51fe11daacb7e",
     "zakonik-o-krivicnom-postupku/cl-466/st-2": "d1da5f220a22ba79"
+   }
+  },
+  {
+   "id": "H-8cc1075b",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 3 st. 1 Zakona o izboru predsednika Republike uređuje biračko pravo građana za predsednika Republike, a tačka 2 st. 71 Strategije unapređenja položaja osoba sa invaliditetom daje samo prikaz sadržine Konvencije o pravima osoba sa invaliditetom, bez pravila o izborima; strategija ne propisuje uslov koji bi se sa tim sudario.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "zipr/cl-3/st-1",
+    "strategija-unapredjenja-polozaja-osoba-sa-invaliditetom-u-republici-srbiji-za-period-2025/tac-2/st-71"
+   ],
+   "tekst_hash": {
+    "zipr/cl-3/st-1": "8a64caf3b5e8134f",
+    "strategija-unapredjenja-polozaja-osoba-sa-invaliditetom-u-republici-srbiji-za-period-2025/tac-2/st-71": "c5d20aba4b7599e9"
    }
   },
   {
@@ -5059,6 +5571,22 @@
    }
   },
   {
+   "id": "H-9084d714",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 8 st. 1 Pravilnika o izborima organa i tela Privredne komore Srbije uređuje po kom području članovi Privredne komore biraju njen parlament privrednika, a čl. 6 st. 16 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje isključenje počasnih članova iz izbora za organe te komore. To su organi dve različite komore, sa različitim članstvom.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "pravilnik-o-izborima-organa-i-tela-privredne-komore-srbije/cl-8/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-16"
+   ],
+   "tekst_hash": {
+    "pravilnik-o-izborima-organa-i-tela-privredne-komore-srbije/cl-8/st-1": "4371569efbd5a130",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-16": "a51997c9f6e483fb"
+   }
+  },
+  {
    "id": "H-91603b29",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -5187,6 +5715,38 @@
    }
   },
   {
+   "id": "H-977aed3c",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 3 st. 1 Zakona o izboru predsednika Republike uređuje biračko pravo građana za predsednika Republike, a čl. 6 st. 16 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje isključenje počasnih članova iz izbora za organe te komore. Članstvo i izbori u strukovnoj komori ne menjaju biračko pravo građana.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "zipr/cl-3/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-16"
+   ],
+   "tekst_hash": {
+    "zipr/cl-3/st-1": "8a64caf3b5e8134f",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-16": "a51997c9f6e483fb"
+   }
+  },
+  {
+   "id": "H-980d6300",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 3 st. 1 Zakona o lokalnim izborima uređuje biračko pravo građana za odbornike, uz prebivalište u jedinici, a čl. 54 st. 1 Statuta Advokatske komore Srbije uređuje pravo advokata upisanih u Imenik na izbor organa i funkcionera Advokatske komore Srbije. Članstvo i izbori u strukovnoj komori ne menjaju biračko pravo građana.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "zli/cl-3/st-1",
+    "statut-advokatske-komore-srbije/cl-54/st-1"
+   ],
+   "tekst_hash": {
+    "zli/cl-3/st-1": "d69f376986ba4d23",
+    "statut-advokatske-komore-srbije/cl-54/st-1": "cabeda34c52be28d"
+   }
+  },
+  {
    "id": "H-981793fd",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -5248,6 +5808,22 @@
    "tekst_hash": {
     "zakon-o-bankama/cl-12/st-3": "077ece139f4a55f2",
     "zakon-o-finansijskom-lizingu/cl-10a/st-4": "d930ce6ce8657b40"
+   }
+  },
+  {
+   "id": "H-99935345",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 3 st. 1 Zakona o izboru narodnih poslanika uređuje biračko pravo građana za Narodnu skupštinu, a čl. 54 st. 1 Statuta Advokatske komore Srbije uređuje pravo advokata upisanih u Imenik na izbor organa i funkcionera Advokatske komore Srbije. Članstvo i izbori u strukovnoj komori ne menjaju biračko pravo građana.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "zinp/cl-3/st-1",
+    "statut-advokatske-komore-srbije/cl-54/st-1"
+   ],
+   "tekst_hash": {
+    "zinp/cl-3/st-1": "6eb7be364b399c60",
+    "statut-advokatske-komore-srbije/cl-54/st-1": "cabeda34c52be28d"
    }
   },
   {
@@ -5443,6 +6019,22 @@
    }
   },
   {
+   "id": "H-9d629bac",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 54 st. 1 Statuta Advokatske komore Srbije uređuje pravo advokata upisanih u Imenik na izbor organa i funkcionera Advokatske komore Srbije, a čl. 6 st. 16 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje isključenje počasnih članova iz izbora za organe te komore. To su organi dve različite komore, sa različitim članstvom.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "statut-advokatske-komore-srbije/cl-54/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-16"
+   ],
+   "tekst_hash": {
+    "statut-advokatske-komore-srbije/cl-54/st-1": "cabeda34c52be28d",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-16": "a51997c9f6e483fb"
+   }
+  },
+  {
    "id": "H-9da20965",
    "ocena": "razlika-dopustena",
    "pravilo": "izuzetak",
@@ -5568,6 +6160,22 @@
    "tekst_hash": {
     "zakon-o-drzavnim-sluzbenicima/cl-37/st-2": "970572928429f3c8",
     "zakon-o-zaposlenima-u-autonomnim-pokrajinama-i-jedinicama-lokalne-samouprave/cl-50/st-4": "8db36b8eba5993fe"
+   }
+  },
+  {
+   "id": "H-9f8fd280",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 52 st. 1 Ustava uređuje opšte biračko pravo punoletnih državljana za organe javne vlasti, a čl. 6 st. 18 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje to da dobrovoljni članovi i pripravnici u toj komori biraju, ali ne mogu biti birani. Članstvo i izbori u strukovnoj komori ne menjaju biračko pravo građana.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "ustav-rs/cl-52/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-18"
+   ],
+   "tekst_hash": {
+    "ustav-rs/cl-52/st-1": "418c5ded64605e6e",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-18": "269699a3c6b53db9"
    }
   },
   {
@@ -5840,6 +6448,38 @@
    "tekst_hash": {
     "zakon-o-sudijama/cl-73/st-1": "5793e81babc412e2",
     "zakon-o-visokom-savetu-tuzilastva/cl-57/st-1": "5ce116d99544b2f0"
+   }
+  },
+  {
+   "id": "H-a8084372",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 260 st. 1 Statuta Advokatske komore Srbije uređuje pravo advokata da bira i bude biran u organe komore čiji je član, a čl. 6 st. 18 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje to da dobrovoljni članovi i pripravnici u toj komori biraju, ali ne mogu biti birani. To su organi dve različite komore, sa različitim članstvom.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "statut-advokatske-komore-srbije/cl-260/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-18"
+   ],
+   "tekst_hash": {
+    "statut-advokatske-komore-srbije/cl-260/st-1": "c361b4e261355147",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-18": "269699a3c6b53db9"
+   }
+  },
+  {
+   "id": "H-a8ddd43d",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 54 st. 1 Statuta Advokatske komore Srbije uređuje pravo advokata upisanih u Imenik na izbor organa i funkcionera Advokatske komore Srbije, a čl. 84 st. 3 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje ko bira i može biti biran za delegata Skupštine te komore. To su organi dve različite komore, sa različitim članstvom.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "statut-advokatske-komore-srbije/cl-54/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-3"
+   ],
+   "tekst_hash": {
+    "statut-advokatske-komore-srbije/cl-54/st-1": "cabeda34c52be28d",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-3": "44731842f9b9a6e5"
    }
   },
   {
@@ -6339,6 +6979,22 @@
    }
   },
   {
+   "id": "H-b7bfb424",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 8 st. 1 Pravilnika o izborima organa i tela Privredne komore Srbije uređuje po kom području članovi Privredne komore biraju njen parlament privrednika, a tačka 2 st. 71 Strategije unapređenja položaja osoba sa invaliditetom daje samo prikaz sadržine Konvencije o pravima osoba sa invaliditetom, bez pravila o izborima; strategija ne propisuje uslov koji bi se sa tim sudario.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "pravilnik-o-izborima-organa-i-tela-privredne-komore-srbije/cl-8/st-1",
+    "strategija-unapredjenja-polozaja-osoba-sa-invaliditetom-u-republici-srbiji-za-period-2025/tac-2/st-71"
+   ],
+   "tekst_hash": {
+    "pravilnik-o-izborima-organa-i-tela-privredne-komore-srbije/cl-8/st-1": "4371569efbd5a130",
+    "strategija-unapredjenja-polozaja-osoba-sa-invaliditetom-u-republici-srbiji-za-period-2025/tac-2/st-71": "c5d20aba4b7599e9"
+   }
+  },
+  {
    "id": "H-b7ece280",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -6547,6 +7203,22 @@
    }
   },
   {
+   "id": "H-bdd424cd",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 260 st. 1 Statuta Advokatske komore Srbije uređuje pravo advokata da bira i bude biran u organe komore čiji je član, a tačka 2 st. 71 Strategije unapređenja položaja osoba sa invaliditetom daje samo prikaz sadržine Konvencije o pravima osoba sa invaliditetom, bez pravila o izborima; strategija ne propisuje uslov koji bi se sa tim sudario.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "statut-advokatske-komore-srbije/cl-260/st-1",
+    "strategija-unapredjenja-polozaja-osoba-sa-invaliditetom-u-republici-srbiji-za-period-2025/tac-2/st-71"
+   ],
+   "tekst_hash": {
+    "statut-advokatske-komore-srbije/cl-260/st-1": "c361b4e261355147",
+    "strategija-unapredjenja-polozaja-osoba-sa-invaliditetom-u-republici-srbiji-za-period-2025/tac-2/st-71": "c5d20aba4b7599e9"
+   }
+  },
+  {
    "id": "H-be1cec3d",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -6752,6 +7424,22 @@
    "tekst_hash": {
     "zakon-o-pomorskoj-plovidbi/cl-179/st-3": "910836fbb0867f80",
     "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-privrednog-drustva-za-pro/cl-2/st-9": "0dfcccbd9f4f9124"
+   }
+  },
+  {
+   "id": "H-c601ac05",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 3 st. 1 Zakona o izboru predsednika Republike uređuje biračko pravo građana za predsednika Republike, a čl. 260 st. 1 Statuta Advokatske komore Srbije uređuje pravo advokata da bira i bude biran u organe komore čiji je član. Članstvo i izbori u strukovnoj komori ne menjaju biračko pravo građana.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "zipr/cl-3/st-1",
+    "statut-advokatske-komore-srbije/cl-260/st-1"
+   ],
+   "tekst_hash": {
+    "zipr/cl-3/st-1": "8a64caf3b5e8134f",
+    "statut-advokatske-komore-srbije/cl-260/st-1": "c361b4e261355147"
    }
   },
   {
@@ -7024,6 +7712,22 @@
    "tekst_hash": {
     "zakon-o-bankama/cl-131/st-4": "23a7259176fcb9aa",
     "zakon-o-osiguranju/cl-44/st-2": "4bd6194d5aae3398"
+   }
+  },
+  {
+   "id": "H-cb8b65e9",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 3 st. 1 Zakona o lokalnim izborima uređuje biračko pravo građana za odbornike, uz prebivalište u jedinici, a čl. 84 st. 4 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje ko bira i može biti biran u ostale organe i ogranke te komore. Članstvo i izbori u strukovnoj komori ne menjaju biračko pravo građana.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "zli/cl-3/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-4"
+   ],
+   "tekst_hash": {
+    "zli/cl-3/st-1": "d69f376986ba4d23",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-4": "54a6ca7a7d2fd1f8"
    }
   },
   {
@@ -7763,6 +8467,22 @@
    }
   },
   {
+   "id": "H-e3928100",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 52 st. 1 Ustava uređuje opšte biračko pravo punoletnih državljana za organe javne vlasti, a čl. 84 st. 4 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje ko bira i može biti biran u ostale organe i ogranke te komore. Članstvo i izbori u strukovnoj komori ne menjaju biračko pravo građana.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "ustav-rs/cl-52/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-4"
+   ],
+   "tekst_hash": {
+    "ustav-rs/cl-52/st-1": "418c5ded64605e6e",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-4": "54a6ca7a7d2fd1f8"
+   }
+  },
+  {
    "id": "H-e39bc9a3",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -7955,6 +8675,22 @@
    }
   },
   {
+   "id": "H-ebe41d29",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 260 st. 1 Statuta Advokatske komore Srbije uređuje pravo advokata da bira i bude biran u organe komore čiji je član, a čl. 84 st. 4 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje ko bira i može biti biran u ostale organe i ogranke te komore. To su organi dve različite komore, sa različitim članstvom.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "statut-advokatske-komore-srbije/cl-260/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-4"
+   ],
+   "tekst_hash": {
+    "statut-advokatske-komore-srbije/cl-260/st-1": "c361b4e261355147",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-4": "54a6ca7a7d2fd1f8"
+   }
+  },
+  {
    "id": "H-ec0e7fe6",
    "ocena": "razlika-dopustena",
    "pravilo": "lex specialis",
@@ -8096,6 +8832,22 @@
    "tekst_hash": {
     "zakon-o-akcizama/cl-39g/st-6": "42a4d599559124a8",
     "zakon-o-planiranju-i-izgradnji/cl-67/st-3": "1775c421013702fd"
+   }
+  },
+  {
+   "id": "H-f004c7a0",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 52 st. 1 Ustava uređuje opšte biračko pravo punoletnih državljana za organe javne vlasti, a čl. 260 st. 1 Statuta Advokatske komore Srbije uređuje pravo advokata da bira i bude biran u organe komore čiji je član. Članstvo i izbori u strukovnoj komori ne menjaju biračko pravo građana.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "ustav-rs/cl-52/st-1",
+    "statut-advokatske-komore-srbije/cl-260/st-1"
+   ],
+   "tekst_hash": {
+    "ustav-rs/cl-52/st-1": "418c5ded64605e6e",
+    "statut-advokatske-komore-srbije/cl-260/st-1": "c361b4e261355147"
    }
   },
   {
@@ -8288,6 +9040,22 @@
    "tekst_hash": {
     "zakon-o-komunalnim-delatnostima/cl-32/st-6": "9d5210bd376112e1",
     "zakon-o-zaposlenima-u-autonomnim-pokrajinama-i-jedinicama-lokalne-samouprave/cl-60/st-2": "93da4666d6c2718a"
+   }
+  },
+  {
+   "id": "H-f7901a1f",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 3 st. 1 Zakona o izboru narodnih poslanika uređuje biračko pravo građana za Narodnu skupštinu, a tačka 2 st. 71 Strategije unapređenja položaja osoba sa invaliditetom daje samo prikaz sadržine Konvencije o pravima osoba sa invaliditetom, bez pravila o izborima; strategija ne propisuje uslov koji bi se sa tim sudario.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "zinp/cl-3/st-1",
+    "strategija-unapredjenja-polozaja-osoba-sa-invaliditetom-u-republici-srbiji-za-period-2025/tac-2/st-71"
+   ],
+   "tekst_hash": {
+    "zinp/cl-3/st-1": "6eb7be364b399c60",
+    "strategija-unapredjenja-polozaja-osoba-sa-invaliditetom-u-republici-srbiji-za-period-2025/tac-2/st-71": "c5d20aba4b7599e9"
    }
   },
   {
@@ -8512,6 +9280,22 @@
    "tekst_hash": {
     "zakon-o-drzavnim-sluzbenicima/cl-38/st-2": "c4780969ce601a1e",
     "zakon-o-zaposlenima-u-autonomnim-pokrajinama-i-jedinicama-lokalne-samouprave/cl-50/st-1": "494d8d88ac55c636"
+   }
+  },
+  {
+   "id": "H-fca4025f",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 8 st. 1 Pravilnika o izborima organa i tela Privredne komore Srbije uređuje po kom području članovi Privredne komore biraju njen parlament privrednika, a čl. 6 st. 18 Statuta Komore medicinskih sestara i zdravstvenih tehničara uređuje to da dobrovoljni članovi i pripravnici u toj komori biraju, ali ne mogu biti birani. To su organi dve različite komore, sa različitim članstvom.",
+   "formalizabilno": false,
+   "model": "claude (lokalna sesija)",
+   "odredbe": [
+    "pravilnik-o-izborima-organa-i-tela-privredne-komore-srbije/cl-8/st-1",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-18"
+   ],
+   "tekst_hash": {
+    "pravilnik-o-izborima-organa-i-tela-privredne-komore-srbije/cl-8/st-1": "4371569efbd5a130",
+    "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-6/st-18": "269699a3c6b53db9"
    }
   },
   {

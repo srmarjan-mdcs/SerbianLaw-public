@@ -1,0 +1,62 @@
+{
+  "id": "memorandum-izmedju-ministarstva-omladine-i-sporta-republike-srbije-i-ministarstva-za-naucn",
+  "naziv": "Memorandum između Ministarstva omladine i sporta Republike Srbije i Ministarstva za naučnotehnološki razvoj, visoko obrazovanje i informaciono društvo Republike Srpske o saradnji u oblasti stipendiranja mladih talenata",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.3 Akti objavljeni u periodu od 2015. do 2020."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-04-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/810788e8-c788-4bee-9cc2-6e7b68e2e876",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/810788e8-c788-4bee-9cc2-6e7b68e2e876?lawActId=428146",
+    "pis_guid": "810788e8-c788-4bee-9cc2-6e7b68e2e876",
+    "pis_id": 428146,
+    "verzija_guid": "DEEE43F8-8354-4759-AC19-932EC7F6FF62",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2019/4/3",
+    "glasnici_u_pis": [
+      "4/2019"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "883a5cfc6bb2cdda121900fb2bc450e562f587b20bb2e2127453636e6c63ddea",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

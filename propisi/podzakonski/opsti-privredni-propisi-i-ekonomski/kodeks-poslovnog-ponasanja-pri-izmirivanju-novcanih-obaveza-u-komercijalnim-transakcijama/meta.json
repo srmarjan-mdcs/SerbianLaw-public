@@ -1,0 +1,63 @@
+{
+  "id": "kodeks-poslovnog-ponasanja-pri-izmirivanju-novcanih-obaveza-u-komercijalnim-transakcijama",
+  "naziv": "Kodeks poslovnog ponašanja pri izmirivanju novčanih obaveza u komercijalnim transakcijama",
+  "vrsta": "kodeks",
+  "donosilac": "Skupština Privredne komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "statut-privredne-komore-srbije",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "5. Privredne komore"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "54/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "54/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/25d4eeee-d2f9-48ba-af0f-eb909cdb2bcd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/25d4eeee-d2f9-48ba-af0f-eb909cdb2bcd?lawActId=440247",
+    "pis_guid": "25d4eeee-d2f9-48ba-af0f-eb909cdb2bcd",
+    "pis_id": 440247,
+    "verzija_guid": "5cac3ab5-9915-4f57-bfe0-56459e878677",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/kodeks/2026/54/1",
+    "glasnici_u_pis": [
+      "54/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cd29a2d681ed14a19283d7721f6203dc4e51b14a810184b3a28b644f74b54363",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

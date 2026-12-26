@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-uslovima-i-nacinu-izdavanja-i-prodaje-kratkorocnih-hartija-od-vrednosti",
+  "naziv": "Odluka o uslovima i načinu izdavanja i prodaje kratkoročnih hartija od vrednosti",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "14"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "1. Narodna banka"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "45/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-06-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "45/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/50efeac3-605f-4cfe-a97a-135a9f3233c0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/50efeac3-605f-4cfe-a97a-135a9f3233c0?lawActId=419174",
+    "pis_guid": "50efeac3-605f-4cfe-a97a-135a9f3233c0",
+    "pis_id": 419174,
+    "verzija_guid": "D27DE2C2-5E33-47FB-8FA1-49A8A64DB55C",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2011/45/6",
+    "glasnici_u_pis": [
+      "45/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b946c78bbc0d1218e19be68aba38acc4b0ab9eb2293f80c9039a08ecd00366c4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

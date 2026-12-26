@@ -1,0 +1,67 @@
+{
+  "id": "naredba-o-preduzimanju-mera-za-sprecavanje-sirenja-i-iskorenjivanja-bakterijske-plamenjace",
+  "naziv": "Naredba o preduzimanju mera za sprečavanje širenja i iskorenjivanja bakterijske plamenjače voćaka",
+  "vrsta": "naredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 59. tač. 3, 4. i 7, a u vezi sa članom 12. stav 1. Zakona o zaštiti bilja od bolesti i štetočina koje ugrožavaju celu zemlju (“Službeni list SFRJ”, br. 74/89), savezni sekretar za poljoprivredu izdaje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/1991",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1991-02-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/1991",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/165c18c0-2581-440b-8dfe-67e4aa46d1fa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/165c18c0-2581-440b-8dfe-67e4aa46d1fa?lawActId=425762",
+    "pis_guid": "165c18c0-2581-440b-8dfe-67e4aa46d1fa",
+    "pis_id": 425762,
+    "verzija_guid": "2862B976-EC6D-4F2E-8AB0-B262DD474376",
+    "eli": "/eli/rep/slsfrj/ministarstva/naredba/1991/13/3",
+    "glasnici_u_pis": [
+      "13/1991"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a586c440bf333e08a2087e62dbac0ccad4c015ca1e7a09dca433feb7b4294575",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

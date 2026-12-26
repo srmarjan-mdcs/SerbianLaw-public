@@ -1,0 +1,67 @@
+{
+  "id": "resenje-o-prethodnoj-zastiti-prirodnog-dobra-bara-kraljevac-sa-vasaristem-i-obzovikom",
+  "naziv": "Rešenje o prethodnoj zaštiti prirodnog dobra bara „Kraljevac“ sa „Vašarištem“ i „Obzovikom“",
+  "vrsta": "resenje",
+  "donosilac": "Zavod za zaštitu prirode Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-zivotne-sredine",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "112/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "112/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c0f1dd4a-d9c0-4720-a5c2-699c6bd6fc9e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c0f1dd4a-d9c0-4720-a5c2-699c6bd6fc9e?lawActId=425222",
+    "pis_guid": "c0f1dd4a-d9c0-4720-a5c2-699c6bd6fc9e",
+    "pis_id": 425222,
+    "verzija_guid": "A99731B6-0302-4B16-A4E6-282CF0605952",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/resenje/2003/112/29",
+    "glasnici_u_pis": [
+      "112/2003"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0fefaf9392ae30ca8f21f239c414f588f75943789173f162a1dccb25c8b4cc90",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[112/2003].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

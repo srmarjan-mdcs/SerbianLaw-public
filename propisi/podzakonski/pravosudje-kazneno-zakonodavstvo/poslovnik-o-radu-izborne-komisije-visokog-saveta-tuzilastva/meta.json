@@ -1,0 +1,66 @@
+{
+  "id": "poslovnik-o-radu-izborne-komisije-visokog-saveta-tuzilastva",
+  "naziv": "Poslovnik o radu Izborne komisije Visokog saveta tužilaštva",
+  "vrsta": "poslovnik",
+  "donosilac": "Visoki savet tužilaštva",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-visokom-savetu-tuzilastva",
+      "clanovi": [
+        "19"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "2. Tužilaštvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-04-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "33/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4a962ce2-d820-4253-80c7-d3e503e09f20",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4a962ce2-d820-4253-80c7-d3e503e09f20?lawActId=437130",
+    "pis_guid": "4a962ce2-d820-4253-80c7-d3e503e09f20",
+    "pis_id": 437130,
+    "verzija_guid": "57aef7f0-a9cf-496b-9a31-6042f12b09b5",
+    "eli": "/eli/rep/sgrs/pravosudje/poslovnik/2024/33/1",
+    "glasnici_u_pis": [
+      "33/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "74aedf078656867c566e88da26c138863a740444b4ba95e584dfd552a0a910b1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

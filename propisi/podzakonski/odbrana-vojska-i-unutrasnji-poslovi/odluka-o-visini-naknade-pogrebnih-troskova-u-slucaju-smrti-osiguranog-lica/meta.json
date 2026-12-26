@@ -1,0 +1,95 @@
+{
+  "id": "odluka-o-visini-naknade-pogrebnih-troskova-u-slucaju-smrti-osiguranog-lica",
+  "naziv": "Odluka o visini naknade pogrebnih troškova u slučaju smrti osiguranog lica",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenom-osiguranju",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "2. Vojska Srbije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "35/1982",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1982-06-25"
+    },
+    {
+      "broj": "15/1984",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1984-03-30"
+    },
+    {
+      "broj": "31/1985",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1985-06-28"
+    },
+    {
+      "broj": "30/1986",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1986-05-30"
+    },
+    {
+      "broj": "49/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-08-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/1993",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dcbef83a-7511-4a33-b09c-af16d5634357",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dcbef83a-7511-4a33-b09c-af16d5634357?lawActId=425854",
+    "pis_guid": "dcbef83a-7511-4a33-b09c-af16d5634357",
+    "pis_id": 425854,
+    "verzija_guid": "81A853B9-7FC8-4D7A-9567-88160E7A6270",
+    "eli": "/eli/rep/slsfrj/drugeorganizacije/odluka/1982/35/2",
+    "glasnici_u_pis": [
+      "35/1982",
+      "15/1984",
+      "31/1985",
+      "30/1986",
+      "49/1993"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bdbdc7c4b4b64303a8f7430ed212da6fb8f04292b55c7455826572aff441cbdd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

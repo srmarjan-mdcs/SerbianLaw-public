@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-izradi-strateske-procene-uticaja-prostornog-plana-podrucja-posebne-namene-turisti",
+  "naziv": "Odluka o izradi Strateške procene uticaja Prostornog plana područja posebne namene turističke destinacije Kučajske planine na životnu sredinu",
+  "vrsta": "odluka",
+  "donosilac": "Ministarstvo građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o strateškoj proceni uticaja na životnu sredinu",
+      "pis_id": 420418,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "84/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-06-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "84/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/78079848-f092-40a1-9e5b-1f9e556f219b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/78079848-f092-40a1-9e5b-1f9e556f219b?lawActId=430531",
+    "pis_guid": "78079848-f092-40a1-9e5b-1f9e556f219b",
+    "pis_id": 430531,
+    "verzija_guid": "1B46E5C8-6A7B-40B6-84AF-7022DC52B678",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2020/84/1",
+    "glasnici_u_pis": [
+      "84/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9d971f8fc5fd34d9a9ecbee624877a15d96ca33ad3853c5e6c9585a95d05e35d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

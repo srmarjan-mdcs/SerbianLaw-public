@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-prenosu-svojine-nad-akcijama-savezne-republike-jugoslavije-republici-srbiji",
+  "naziv": "Odluka o prenosu svojine nad akcijama Savezne Republike Jugoslavije Republici Srbiji",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-regulisanju-odnosa-izmedju-savezne-republike-jugoslavije-i-pravnih-lica-i-banaka-s",
+      "clanovi": [
+        "99"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-08-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "46/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/902b08ba-b9a6-47a0-ad96-d447d7a068db",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/902b08ba-b9a6-47a0-ad96-d447d7a068db?lawActId=423035",
+    "pis_guid": "902b08ba-b9a6-47a0-ad96-d447d7a068db",
+    "pis_id": 423035,
+    "verzija_guid": "119AB1EA-F09E-492A-A4F0-A6CF9BDF0CDE",
+    "eli": "/eli/rep/slsrj/vlada/odluka/2002/46/2",
+    "glasnici_u_pis": [
+      "46/2002"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8567711cd8060b46310387a020dcba0e64406777fe2719b3de685227af46cdf5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

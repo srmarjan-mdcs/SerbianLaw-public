@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-osnivanju-nacionalne-konferencije-za-vode",
+  "naziv": "Odluka o osnivanju Nacionalne konferencije za vode",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vodama",
+      "clanovi": [
+        "142"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "2. Vode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-07-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "55/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7ab7b548-dc6d-4b5a-be63-cee1f4046369",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7ab7b548-dc6d-4b5a-be63-cee1f4046369?lawActId=421898",
+    "pis_guid": "7ab7b548-dc6d-4b5a-be63-cee1f4046369",
+    "pis_id": 421898,
+    "verzija_guid": "A151DAEC-0AB0-42F6-ADD0-53E29E70B492",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2011/55/2",
+    "glasnici_u_pis": [
+      "55/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ccc0a412a1acb6da34914d6830c95e5013723a744d3d0759868e605af359fea5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

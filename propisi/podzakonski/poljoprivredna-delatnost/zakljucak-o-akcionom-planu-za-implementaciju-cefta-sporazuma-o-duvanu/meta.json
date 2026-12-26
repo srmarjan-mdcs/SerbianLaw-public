@@ -1,0 +1,66 @@
+{
+  "id": "zakljucak-o-akcionom-planu-za-implementaciju-cefta-sporazuma-o-duvanu",
+  "naziv": "Zaključak (o Akcionom planu za implementaciju CEFTA sporazuma o duvanu)",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "6. Duvan"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "29/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-03-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "29/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f474a6d3-daa1-4a81-89a3-c0570a852454",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f474a6d3-daa1-4a81-89a3-c0570a852454?lawActId=425661",
+    "pis_guid": "f474a6d3-daa1-4a81-89a3-c0570a852454",
+    "pis_id": 425661,
+    "verzija_guid": "7C635E92-E48B-4915-8480-265B829A82BC",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2007/29/1",
+    "glasnici_u_pis": [
+      "29/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cb4a28eb996fc8a77e0f00a36917782384e47b73047ac74f3d0fe8b44c8f2ff2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

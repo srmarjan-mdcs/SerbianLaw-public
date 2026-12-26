@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-utvrdjivanju-hidroelektrane-gamzigrad-u-gamzigradskoj-banji-kod-zajecara-za-spome",
+  "naziv": "Odluka o utvrđivanju Hidroelektrane „Gamzigrad” u Gamzigradskoj Banji kod Zaječara za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2018. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "104/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5ae1809a-f546-4ab9-ac12-347a8b4be1f7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5ae1809a-f546-4ab9-ac12-347a8b4be1f7?lawActId=427577",
+    "pis_guid": "5ae1809a-f546-4ab9-ac12-347a8b4be1f7",
+    "pis_id": 427577,
+    "verzija_guid": "5751764D-0E32-4DEE-A35D-D1FAFCA36C8C",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2018/104/5",
+    "glasnici_u_pis": [
+      "104/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1655e088e7b4a46a8689c78b60b9d80b344934dada0c6a278aa50405474fc29e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

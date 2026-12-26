@@ -1,0 +1,72 @@
+{
+  "id": "odluka-o-utvrdjivanju-crkve-pokrova-presvete-bogorodice-u-radljevu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju Crkve Pokrova Presvete Bogorodice u Radljevu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2022. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "59/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-05-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "59/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/51e61798-d055-44bf-b624-6e8b4d896150",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/51e61798-d055-44bf-b624-6e8b4d896150?lawActId=433993",
+    "pis_guid": "51e61798-d055-44bf-b624-6e8b4d896150",
+    "pis_id": 433993,
+    "verzija_guid": "C707F16A-6D29-42CF-A94C-6C4B8475A5FD",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/59/9",
+    "glasnici_u_pis": [
+      "59/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4ad778e32a9e42c1d8cb7f56840c7d936fe243a2a59c358bc76dc31b6ea3a8b9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

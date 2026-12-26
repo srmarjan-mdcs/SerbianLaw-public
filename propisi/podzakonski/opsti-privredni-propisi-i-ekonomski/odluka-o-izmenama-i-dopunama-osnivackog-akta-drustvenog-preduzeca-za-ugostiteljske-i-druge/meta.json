@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-izmenama-i-dopunama-osnivackog-akta-drustvenog-preduzeca-za-ugostiteljske-i-druge",
+  "naziv": "Odluka o izmenama i dopunama osnivačkog akta Društvenog preduzeća za ugostiteljske i druge usluge „Jezero” Beograd",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "104"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-01-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dabb50ae-1e1a-4b5a-add9-88b9bc900169",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dabb50ae-1e1a-4b5a-add9-88b9bc900169?lawActId=418007",
+    "pis_guid": "dabb50ae-1e1a-4b5a-add9-88b9bc900169",
+    "pis_id": 418007,
+    "verzija_guid": "7B56A13A-FEC4-4908-B3D4-E017501A024F",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2011/4/5",
+    "glasnici_u_pis": [
+      "4/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1cab9fe3a495337e8ec23c95316de5a9f69d5a399a663feb31f1544a7b70a343",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

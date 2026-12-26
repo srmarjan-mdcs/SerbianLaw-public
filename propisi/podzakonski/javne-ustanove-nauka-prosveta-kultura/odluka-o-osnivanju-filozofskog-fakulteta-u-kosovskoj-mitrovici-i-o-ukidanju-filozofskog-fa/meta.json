@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-osnivanju-filozofskog-fakulteta-u-kosovskoj-mitrovici-i-o-ukidanju-filozofskog-fa",
+  "naziv": "Odluka o osnivanju Filozofskog fakulteta u Kosovskoj Mitrovici i o ukidanju Filozofskog fakulteta u Prištini i Filološkog fakulteta u Prištini",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-sluzbama",
+      "clanovi": [
+        "14",
+        "18",
+        "27"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "60/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-10-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "60/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/364a4935-2315-4a6a-b1d1-5a6888b05d46",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/364a4935-2315-4a6a-b1d1-5a6888b05d46?lawActId=417794",
+    "pis_guid": "364a4935-2315-4a6a-b1d1-5a6888b05d46",
+    "pis_id": 417794,
+    "verzija_guid": "E34FA937-44FA-4D68-A83A-8C64F763BAAA",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2001/60/9",
+    "glasnici_u_pis": [
+      "60/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "06cd76a70e1ab0babb7f6b228a1e3948e726f4a339cade567cc7f4396d13396d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

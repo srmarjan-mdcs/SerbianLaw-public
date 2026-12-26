@@ -1,0 +1,78 @@
+{
+  "id": "odluka-o-odredjivanju-proizvoda-i-usluga-od-posebnog-znacaja-za-odbranu-republike-srbije",
+  "naziv": "Odluka o određivanju proizvoda i usluga od posebnog značaja za odbranu Republike Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-odbrani",
+      "clanovi": [
+        "12"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "58/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2008-06-06"
+    },
+    {
+      "broj": "26/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-04-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "26/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/15d4c8a4-a014-46f5-959f-e320bed22aca",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/15d4c8a4-a014-46f5-959f-e320bed22aca?lawActId=428163",
+    "pis_guid": "15d4c8a4-a014-46f5-959f-e320bed22aca",
+    "pis_id": 428163,
+    "verzija_guid": "C81167E6-3825-4800-9113-F61316C7E5F9",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2008/58/2",
+    "glasnici_u_pis": [
+      "58/2008",
+      "26/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "83ecc5a40928103fa5506a8985f998f71e45e271d0e448d7745f3d345c721476",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

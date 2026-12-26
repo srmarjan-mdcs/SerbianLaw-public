@@ -1,0 +1,61 @@
+{
+  "id": "bilateralni-sporazum-izmedju-srbije-i-crne-gore-za-program-prekogranicne-saradnje-srbija-c",
+  "naziv": "Bilateralni sporazum između Srbije i Crne Gore za Program prekogranične saradnje „ Srbija – Crna Gora” u oklviru komponente IPA II za periog 2014 – 2020. godine",
+  "vrsta": "bilateralni",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "2. Spoljna politika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-06-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e72a2e1a-e613-4b38-8e4b-1a96bb96e1bb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e72a2e1a-e613-4b38-8e4b-1a96bb96e1bb?lawActId=408467",
+    "pis_guid": "e72a2e1a-e613-4b38-8e4b-1a96bb96e1bb",
+    "pis_id": 408467,
+    "verzija_guid": "34305783-0326-41D1-9122-6226E05B25E8",
+    "eli": "/eli/rep/mu/ministarstva/sporazum/2016/7/1",
+    "glasnici_u_pis": [
+      "7/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fbe35c17be278b7bbd96abfffce3c83b6b10a600bdbf3fe1654a712f778f80c9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

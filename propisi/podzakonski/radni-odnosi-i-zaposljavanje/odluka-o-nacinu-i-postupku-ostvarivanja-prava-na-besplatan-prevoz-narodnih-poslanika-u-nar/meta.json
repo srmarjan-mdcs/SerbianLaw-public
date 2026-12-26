@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-besplatan-prevoz-narodnih-poslanika-u-nar",
+  "naziv": "Odluka o načinu i postupku ostvarivanja prava na besplatan prevoz narodnih poslanika u Narodnoj skupštini Republike Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Odbor za administrativna i mandatno-imunitetna pitanja Narodne skupštine Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 64. stav 1. Poslovnika Narodne skupštine („Službeni glasnik Republike Srbije“, broj 11/91)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "4. Zarade, plate, naknade i druga primanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/1992",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1992-02-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/1992",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d5f01539-bc53-48fe-9b0a-a450aa02b62f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d5f01539-bc53-48fe-9b0a-a450aa02b62f?lawActId=424532",
+    "pis_guid": "d5f01539-bc53-48fe-9b0a-a450aa02b62f",
+    "pis_id": 424532,
+    "verzija_guid": "C4B504B2-8563-4362-AE51-6E090D8EDD9E",
+    "eli": "/eli/rep/sgrs/skupstina/odluka/1992/7/1",
+    "glasnici_u_pis": [
+      "7/1992"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3e17aa9e2d67d6fa68ebcd64f31b3f84c46e6eb32430f15ae559853f11a7af91",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

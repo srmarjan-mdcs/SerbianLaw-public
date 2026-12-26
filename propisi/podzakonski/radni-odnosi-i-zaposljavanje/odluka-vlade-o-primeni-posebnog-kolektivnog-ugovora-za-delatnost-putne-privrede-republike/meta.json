@@ -1,0 +1,70 @@
+{
+  "id": "odluka-vlade-o-primeni-posebnog-kolektivnog-ugovora-za-delatnost-putne-privrede-republike",
+  "naziv": "Odluka Vlade (o primeni Posebnog kolektivnog ugovora za delatnost putne privrede Republike Srbije)",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-radu",
+      "clanovi": [
+        "257"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "6. Kolektivni ugovori"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "56/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-06-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "56/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c34b0c3a-92db-4195-9248-123427b81c99",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c34b0c3a-92db-4195-9248-123427b81c99?lawActId=432308",
+    "pis_guid": "c34b0c3a-92db-4195-9248-123427b81c99",
+    "pis_id": 432308,
+    "verzija_guid": "F22C2AFE-D99A-49C2-9CCA-E878E968D6CB",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/56/3",
+    "glasnici_u_pis": [
+      "56/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f3a75ca5d549f4174d50346e9228f660af14d78ad8fc2d7ab0f13a2ff77ba88c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

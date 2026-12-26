@@ -1,0 +1,1127 @@
+{
+ "akt": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje",
+ "verzija": "57/2023",
+ "uvod": [
+  "Na osnovu člana 46. stav 1. tačka 1) podtačka (2) i stav 2. tačka 3) istog člana, člana 67. stav 2, a u vezi sa članom 37. stav 1. Zakona o energetici („Službeni glasnik RS”, br. 57/11, 80/11 – ispravka, 93/12 i 124/12),",
+  "Savet Agencije za energetiku Republike Srbije, na 269. sednici od 18. jula 2014. godine, doneo je",
+  "METODOLOGIJU",
+  "za određivanje cene prirodnog gasa za javno snabdevanje",
+  "\"Službeni glasnik RS\", br. 75 od 21. jula 2014, 105 od 26. decembra 2016, 108 od 29. decembra 2016 - ispravka, 29 od 24. marta 2017, 78 od 13. jula 2022, 57 od 11. jula 2023."
+ ],
+ "sluzbeni_glasnik": [
+  "75/2014",
+  "105/2016",
+  "108/2016",
+  "29/2017",
+  "78/2022",
+  "57/2023"
+ ],
+ "clanovi": [
+  {
+   "broj": "I",
+   "naslov": "PREDMET METODOLOGIJE",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Ovom metodologijom se određuje metod regulacije cene prirodnog gasa za javno snabdevanje koji je zasnovan na opravdanim troškovima poslovanja i odgovarajućoj poslovnoj dobiti za efikasno obavljanje energetske delatnosti, elementi za koje se utvrđuju tarife (u daljem tekstu: tarifni elementi) i način izračunavanja regulisanih cena, odnosno tarifa, način obračuna prirodnog gasa za javno snabdevanje, kategorije i grupe kupaca, dužina regulatornog perioda kao vremenskog perioda za koji se izračunava cena javnog snabdevanja, način utvrđivanja opravdanosti troškova, kao i način, postupak i rokovi za dostavljanje dokumentacije i vrsta dokumentacije koju javni snabdevač dostavlja Agenciji za energetiku Republike Srbije (u daljem tekstu: Agencija).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-I/st-1"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-I"
+  },
+  {
+   "broj": "II",
+   "naslov": "METODOLOŠKI PRISTUP",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Metodologija se zasniva na metodi regulacije „troškovi plus”, kojom se javnom snabdevaču određuje maksimalna visina prihoda za regulatorni period, odnosno cena prirodnog gasa za javno snabdevanje kojom se obezbeđuje:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-II/st-1/t-1",
+       "tekst": "1) pokrivanje opravdanih troškova poslovanja;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-II/st-1/t-2",
+       "tekst": "2) podsticanje ekonomske i energetske efikasnosti;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-II/st-1/t-3",
+       "tekst": "3) nediskriminacija, odnosno jednak položaj za kupce i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-II/st-1/t-4",
+       "tekst": "4) sprečavanje međusobnog subvencionisanja između pojedinih delatnosti koje obavlja javni snabdevač i između pojedinih kategorija i grupa kupaca."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-II/st-1"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-II"
+  },
+  {
+   "broj": "III",
+   "naslov": "POJMOVI I DEFINICIJE",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Pojmovi upotrebljeni u ovoj metodologiji imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-III/st-1/t-1",
+       "tekst": "1) Info-pravila – skup energetskih i ekonomskih podataka sistematizovanih u tabelama koji se dostavljaju Agenciji u cilju njenog redovnog izveštavanja i prilikom podnošenja odluke o ceni prirodnog gasa za javno snabdevanje na saglasnost;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-III/st-1/t-2",
+       "tekst": "2) kWh – označava isporučenu energiju prirodnog gasa koja je obračunata u skladu sa uredbom koja bliže uređuje uslove isporuke i snabdevanja prirodnim gasom;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-III/st-1/t-3",
+       "tekst": "3) Maksimalno odobreni prihod – maksimalan iznos prihoda javnog snabdevača kojim se u regulatornom periodu nadoknađuju svi opravdani troškovi koji nastaju obavljanjem delatnosti javnog snabdevanja prirodnim gasom;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-III/st-1/t-4",
+       "tekst": "4) Regulatorni period – vremenski period u trajanju od jedne kalendarske godine – u daljem tekstu u formulama i objašnjenjima formula označen sa t, i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-III/st-1/t-5",
+       "tekst": "5) Tarifni elementi – obračunske veličine na koje se raspoređuje maksimalno odobreni prihod javnog snabdevača koji je određen za regulatorni period u skladu sa ovom metodologijom."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-III/st-1"
+    },
+    {
+     "tekst": "Ostali pojmovi upotrebljeni u ovoj metodologiji imaju isto značenje kao u zakonu kojim se uređuje oblast energetike.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-III/st-2"
+    },
+    {
+     "tekst": "Pri izračunavanju prema formulama u ovoj metodologiji, sve vrednosti koje se izražavaju u procentima se dele sa 100.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-III/st-3"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-III"
+  },
+  {
+   "broj": "IV",
+   "naslov": "ODREĐIVANJE MAKSIMALNO ODOBRENOG PRIHODA",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Maksimalno odobreni prihod javnog snabdevača se obračunava na osnovu opravdanih troškova poslovanja u obavljanju delatnosti javnog snabdevanja prirodnim gasom, i odgovarajuće poslovne dobiti za efikasno obavljanje energetske delatnosti.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-1"
+    },
+    {
+     "tekst": "Opravdanost troškova se ocenjuje prema prirodi konkretnog troška sagledavanjem njegove svrsishodnosti, proverom količina i cene kojom je izazvan konkretan trošak, uporednom analizom troškova javnog snabdevača zasnovanom na podacima o troškovima u prethodnom periodu i troškovima drugih javnih snabdevača u zemlji i okruženju (benchmarking).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-2"
+    },
+    {
+     "tekst": "IV.1. Zajednički operativni troškovi, sredstva, troškovi amortizacije i ostali prihodi",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-3"
+    },
+    {
+     "tekst": "Zajedničkim operativnim troškovima se smatraju operativni troškovi nastali radi omogućavanja funkcionisanja javnog snabdevača koji pored delatnosti javnog snabdevanja prirodnim gasom obavlja drugu energetsku delatnost čija je cena regulisana ili koji pored tih energetskih delatnosti obavlja i druge energetske, odnosno druge delatnosti koje se ne smatraju energetskim delatnostima, a koji se ne mogu direktno alocirati na pojedine delatnosti.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-4"
+    },
+    {
+     "tekst": "Zajedničkim sredstvima se smatraju sredstva (nematerijalna ulaganja osim goodwill-a, nekretnine, postrojenja i oprema) koja su neophodna za funkcionisanje javnog snabdevača, koji pored delatnosti javnog snabdevanja prirodnim gasom obavlja drugu energetsku delatnost čija je cena regulisana ili koji pored tih energetskih delatnosti obavlja i druge energetske, odnosno druge delatnosti koje se ne smatraju energetskim delatnostima, a koja se ne mogu direktno alocirati na pojedine delatnosti.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-5"
+    },
+    {
+     "tekst": "Zajedničkim troškovima amortizacije se smatraju troškovi amortizacije zajedničkih sredstava nastali radi omogućavanja funkcionisanja javnog snabdevača, koji pored delatnosti javnog snabdevanja prirodnim gasom obavlja drugu energetsku delatnost čija je cena regulisana ili koji pored tih energetskih delatnosti obavlja i druge energetske, odnosno druge delatnosti koje se ne smatraju energetskim delatnostima, a koji se ne mogu direktno alocirati na pojedine delatnosti.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-6"
+    },
+    {
+     "tekst": "Zajedničkim ostalim prihodima se smatraju ostali prihodi ostvareni angažovanjem zajedničkih resursa javnog snabdevača koji se ne mogu direktno alocirati na pojedine delatnosti.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-7"
+    },
+    {
+     "tekst": "Zajednički operativni troškovi, sredstva, troškovi amortizacije i ostali prihodi se raspoređuju na delatnost javnog snabdevanja prirodnim gasom za koju se utvrđuje maksimalno odobreni prihod i na druge energetske, odnosno druge delatnosti koje se ne smatraju energetskim delatnostima, na osnovu transparentnih pravila (ključeva) utvrđenih u skladu sa opštim aktom o računovodstvu i računovodstvenim politikama energetskog subjekta i objektivnim kriterijumima.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-8"
+    },
+    {
+     "tekst": "IV.2. Obračun maksimalno odobrenog prihoda",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-9"
+    },
+    {
+     "tekst": "Obračun maksimalno odobrenog prihoda javnog snabdevača po osnovu obavljanja delatnosti javnog snabdevanja prirodnim gasom vrši se primenom sledeće formule:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-10"
+    },
+    {
+     "tekst": "MOPt = OTt + At + NPGt + TDt + PDt – OPt + KEt",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-11"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-12"
+    },
+    {
+     "tekst": "MOPt – maksimalno odobreni prihod po osnovu obavljanja delatnosti javnog snabdevanja prirodnim gasom u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-13"
+    },
+    {
+     "tekst": "OTt – operativni troškovi u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-14"
+    },
+    {
+     "tekst": "At – troškovi amortizacije u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-15"
+    },
+    {
+     "tekst": "NPGt – troškovi nabavke prirodnog gasa uključujući i sve zavisne troškove nabavke prirodnog gasa u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-16"
+    },
+    {
+     "tekst": "TDt – troškovi korišćenja distributivnog sistema prirodnog gasa u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-17"
+    },
+    {
+     "tekst": "PDt – poslovna dobit javnog snabdevača u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-18"
+    },
+    {
+     "tekst": "OPt – ostali prihodi u periodu t (u dinarima) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-19"
+    },
+    {
+     "tekst": "KEt – korekcioni element u periodu t (u dinarima).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-20"
+    },
+    {
+     "tekst": "IV.2.1. Operativni troškovi",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-21"
+    },
+    {
+     "tekst": "Operativni troškovi predstavljaju opravdane troškove nastale po osnovu obavljanja delatnosti javnog snabdevanja prirodnim gasom i čine ih:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-22/t-1",
+       "tekst": "1) troškovi materijala;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-22/t-2",
+       "tekst": "2) troškovi zarada, naknada zarada i ostali lični rashodi;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-22/t-3",
+       "tekst": "3) troškovi proizvodnih usluga;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-22/t-4",
+       "tekst": "4) nematerijalni troškovi i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-22/t-5",
+       "tekst": "5) deo rezervisanja za naknade i druge beneficije zaposlenih, a koji se isplaćuju u regulatornom periodu."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-22"
+    },
+    {
+     "tekst": "IV.2.2. Troškovi amortizacije",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-23"
+    },
+    {
+     "tekst": "Troškovi amortizacije predstavljaju opravdane troškove amortizacije sredstava koja su u funkciji obavljanja delatnosti javnog snabdevanja prirodnim gasom.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-24"
+    },
+    {
+     "tekst": "Troškovi amortizacije obuhvataju troškove amortizacije postojećih sredstava na početku regulatornog perioda i troškove amortizacije sredstava koja će biti aktivirana u regulatornom periodu.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-25"
+    },
+    {
+     "tekst": "Troškovi amortizacije postojećih i sredstava koja će biti aktivirana u regulatornom periodu obračunavaju se proporcionalnom metodom u procenjenom korisnom veku trajanja sredstava.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-26"
+    },
+    {
+     "tekst": "Troškovi amortizacije sredstava koja će biti aktivirana u regulatornom periodu obračunavaju se na osnovicu koju čini 50% vrednosti aktiviranih nematerijalnih ulaganja, nekretnina, postrojenja i opreme u pripremi i avansa datih za nabavku istih.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-27"
+    },
+    {
+     "tekst": "Troškovi amortizacije se računaju prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-28"
+    },
+    {
+     "tekst": "At = APSt + AASt",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-29"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-30"
+    },
+    {
+     "tekst": "At – troškovi amortizacije u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-31"
+    },
+    {
+     "tekst": "APSt – troškovi amortizacije postojećih sredstava u periodu t (u dinarima) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-32"
+    },
+    {
+     "tekst": "AASt – troškovi amortizacije sredstava koja će biti aktivirana u periodu t (u dinarima).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-33"
+    },
+    {
+     "tekst": "IV.2.3. Troškovi nabavke prirodnog gasa",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-34"
+    },
+    {
+     "tekst": "Troškovi nabavke prirodnog gasa za javno snabdevanje predstavljaju opravdane troškove koje javni snabdevač ima po osnovu nabavke prirodnog gasa za javno snabdevanje.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-35"
+    },
+    {
+     "tekst": "Troškovi nabavke prirodnog gasa obuhvataju i sve zavisne troškove nabavke prirodnog gasa iskazane u skladu sa međunarodnim računovodstvenim standardima.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-36"
+    },
+    {
+     "tekst": "IV.2.4. Troškovi korišćenja distributivnog sistema prirodnog gasa",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-37"
+    },
+    {
+     "tekst": "Troškovi korišćenja distributivnog sistema prirodnog gasa (u daljem tekstu: distributivni sistem) obuhvataju troškove korišćenja distributivnog sistema na koji su priključeni kupci koje snabdeva javni snabdevač, kao i troškove korišćenja drugog distributivnog sistema, ukoliko je njegovo korišćenje neophodno za isporuku prirodnog gasa kupcima koje snabdeva javni snabdevač (u daljem tekstu: drugi distributivni sistem).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-38"
+    },
+    {
+     "tekst": "IV.2.5. Poslovna dobit javnog snabdevača",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-39"
+    },
+    {
+     "tekst": "Poslovna dobit javnog snabdevača, u smislu ove metodologije, obračunava se prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-40"
+    },
+    {
+     "tekst": "PDt = n * (OTt + At + NPGt + TDt + KEt– OPt) /(1-n)",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-41"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-42"
+    },
+    {
+     "tekst": "PDt – poslovna dobit javnog snabdevača u periodu t (u dinarima) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-43"
+    },
+    {
+     "tekst": "n – procenat poslovne dobiti u periodu t (u %).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-44"
+    },
+    {
+     "tekst": "Procenat poslovne dobiti javnog snabdevača može biti najviše 2%.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-45"
+    },
+    {
+     "tekst": "IV.2.6. Ostali prihodi",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-46"
+    },
+    {
+     "tekst": "Ostali prihodi su prihodi ostvareni angažovanjem resursa namenjenih obavljanju delatnosti javnog snabdevanja prirodnim gasom, kao što su: dobici od prodaje sredstava, prihodi po osnovu naknađenih šteta, prihodi po osnovu naplaćenih troškova sudskih sporova i drugi prihodi.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-47"
+    },
+    {
+     "tekst": "IV.2.7. Korekcioni element",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-48"
+    },
+    {
+     "tekst": "Korekcioni element je vrednosni izraz (novčani iznos) kojim se umanjuje ili uvećava maksimalno odobreni prihod za regulatorni period (t) za iznos odstupanja ostvarenog prihoda po osnovu realizovanih tarifnih elemenata i regulisanih cena na koje je data saglasnost za t-2 regulatorni period od opravdanog prihoda za t-2 regulatorni period obračunatog na način utvrđen ovom metodologijom, a na osnovu ostvarenih energetskih veličina i vrednosti opravdanih troškova ostvarenih u t-2 regulatornom periodu, odnosno u prethodnim regulatornim periodima za koje korekcija nije izvršena.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-49"
+    },
+    {
+     "tekst": "Korekcioni element se obračunava prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-50"
+    },
+    {
+     "tekst": "KEt = (OPPRt-2 - OPRt-2) * (1 + I t-2)",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-51"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-52"
+    },
+    {
+     "tekst": "KEt – korekcioni element u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-53"
+    },
+    {
+     "tekst": "OPPRt-2 – opravdani prihod po osnovu obavljanja delatnosti javnog snabdevanja prirodnim gasom u periodu t-2, obračunat u skladu sa ovom metodologijom na osnovu ostvarenih energetskih veličina i vrednosti opravdanih troškova i ostalih prihoda (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-54"
+    },
+    {
+     "tekst": "OPRt-2 – ostvareni prihod po osnovu realizovanih tarifnih elemenata i regulisanih cena na koje je data saglasnost u periodu t-2 (u dinarima) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-55"
+    },
+    {
+     "tekst": "It-2 – indeks potrošačkih cena u Republici Srbiji u periodu t-2, prema objavljenom podatku organa nadležnog za poslove statistike (u %).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-56"
+    },
+    {
+     "tekst": "U slučaju iz st. 1. i 2. ovog pododeljka, korekcioni element se ne primenjuje prilikom obračuna maksimalno odobrenog prihoda za prva dva regulatorna perioda.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-57"
+    },
+    {
+     "tekst": "Ako javni snabdevač prilikom podnošenja odluke o ceni prirodnog gasa za javno snabdevanje na saglasnost Agenciji, raspolaže podacima o ostvarenim energetskim veličinama i finansijskim izveštajima za t-1 regulatorni period, korekcioni element se izračunava na osnovu podataka iz t-1 regulatornog perioda, odnosno prethodnih regulatornih perioda za koje korekcija nije izvršena. U ovom slučaju se korekcioni element ne primenjuje prilikom obračuna maksimalno odobrenog prihoda za prvi regulatorni period.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-58"
+    },
+    {
+     "tekst": "U slučaju da se regulisane cene nisu primenjivale od početka regulatornog perioda, korekcioni element se obračunava samo za deo regulatornog perioda u kome su se regulisane cene primenjivale, pod uslovom da javni snabdevač raspolaže finansijskim izveštajima za deo regulatornog perioda u kome su se regulisane cene primenjivale. Kada javni snabdevač ne raspolaže finansijskim izveštajima za deo regulatornog perioda u kome su se regulisane cene primenjivale, ostvareni prihod se obračunava, u delu regulatornog perioda u kome se nisu primenjivale regulisane cene, primenom regulisanih cena.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-59"
+    },
+    {
+     "tekst": "Prvi regulatorni period u smislu ovog pododeljka je kalendarska godina u kojoj su primenjene regulisane cene tog energetskog subjekta za javno snabdevanje, obrazovane u skladu sa zakonom kojim se uređuje oblast energetike.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV/st-60"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IV"
+  },
+  {
+   "broj": "V",
+   "naslov": "KATEGORIJE I GRUPE KRAJNJIH KUPACA",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Krajnji kupci (u daljem tekstu: kupci) se razvrstavaju u kategorije i grupe za svako mesto isporuke kupca na distributivnom sistemu (u daljem tekstu: mesto isporuke) prema:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-1/t-1",
+       "tekst": "1) radnom pritisku gasovoda na mestu isporuke, maksimalnom kapacitetu mernog uređaja utvrđenim aktom kojim se odobrava priključenje objekta na distributivni sistem i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-1/t-2",
+       "tekst": "2) godišnjoj ravnomernosti potrošnje prirodnog gasa."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-1"
+    },
+    {
+     "tekst": "Godišnja ravnomernost potrošnje prirodnog gasa utvrđuje se na osnovu podataka o potrošnji prirodnog gasa na mestu isporuke i predstavlja količnik zbira ostvarene potrošnje prirodnog gasa u januaru, februaru i decembru prethodne kalendarske godine i ukupne potrošnje prirodnog gasa ostvarene u toj godini, na tom mestu isporuke (u daljem tekstu: koeficijent ravnomernosti KR).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-2"
+    },
+    {
+     "tekst": "Podaci o godišnjoj ravnomernosti potrošnje za novo mesto isporuke, kao i za mesto isporuke koje tokom prethodne kalendarske godine nije ostvarilo potrošnju prirodnog gasa, utvrđuju se prema ugovorenim količinama prirodnog gasa za mesto isporuke.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-3"
+    },
+    {
+     "tekst": "Podaci o godišnjoj ravnomernosti potrošnje za postojeće mesto isporuke koje je aktivirano u toku prethodne kalendarske godine i koje nije imalo potrošnju prirodnog gasa u toku 12 uzastopnih meseci, utvrđuju se prema ugovorenim količinama prirodnog gasa za mesto isporuke.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-4"
+    },
+    {
+     "tekst": "V.1. Kategorije kupaca",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-5"
+    },
+    {
+     "tekst": "Kategorije kupaca su:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-6/t-1",
+       "tekst": "1) kupci sa mestom isporuke na distributivnom sistemu radnog pritiska p<6 bar (u daljem tekstu: „Kategorija 1”) i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-6/t-2",
+       "tekst": "2) kupci sa mestom isporuke na distributivnom sistemu radnog pritiska 6≤p≤16bar (u daljem tekstu „Kategorija 2”)"
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-6"
+    },
+    {
+     "tekst": "V.2. Grupe kupaca",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-7"
+    },
+    {
+     "tekst": "V.2.1. Grupe kupaca u okviru „Kategorije 1”",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-8"
+    },
+    {
+     "tekst": "U okviru „Kategorije 1” utvrđuju se četiri grupe kupaca:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-9/t-1",
+       "tekst": "1) „Mala potrošnja”, u koju se razvrstavaju mesta isporuke sa mernim uređajima maksimalnog kapaciteta manjeg ili jednakog 10 m³/čas i to:"
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-9"
+    },
+    {
+     "tekst": "– mesta isporuke fizičkih lica koja prirodni gas koriste za potrebe grejanja stanova, odnosno stambenih objekata, uključujući i grejanje pomoćnih objekata, zagrevanje vode i pripremu hrane, kao i druge potrebe u domaćinstvima („Mala potrošnja – domaćinstva”) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-10"
+    },
+    {
+     "tekst": "– mesta isporuke pravnih i fizičkih lica, osim mesta isporuke za domaćinstva („Mala potrošnja – ostali”);",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-11/t-1",
+       "tekst": "2) „Vanvršna potrošnja K1”, u koju se razvrstavaju mesta isporuke kod kojih je merni uređaj maksimalnog kapaciteta većeg od 10 m³/čas, koeficijent ravnomernosti Kr je manji ili jednak 0,20 (Kr≤0,20), a količnik maksimalne dnevne potrošnje u svakom od navedena tri meseca – januar, februar i decembar i maksimalne dnevne potrošnje prirodnog gasa, ostvarenih u godini na osnovu koje se razvrstava mesto isporuke, je manji ili jednak 0,6 (≤0,6);"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-11/t-2",
+       "tekst": "3) „Ravnomerna potrošnja K1” u koju se razvrstavaju mesta isporuke kod kojih je merni uređaj maksimalnog kapaciteta većeg od 10 m³/čas i to:"
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-11"
+    },
+    {
+     "tekst": "– mesta isporuke kod kojih je koeficijent ravnomernosti Kr manji ili jednak 0,33 (Kr≤0,33) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-12"
+    },
+    {
+     "tekst": "– mesta isporuke kod kojih je koeficijent ravnomernosti Kr manji ili jednak 0,20 (Kr≤0,20), a količnik maksimalne dnevne potrošnje u bilo kom od navedena tri meseca – januar, februar i decembar i maksimalne dnevne potrošnje prirodnog gasa, ostvarenih u godini na osnovu koje se razvrstava mesto isporuke, je veći od 0,6 (>0,6);",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-13/t-1",
+       "tekst": "4) „Neravnomerna potrošnja K1”, u koju se razvrstavaju mesta isporuke kod kojih je merni uređaj maksimalnog kapaciteta većeg od 10 m³/čas, a koeficijent ravnomernosti Kr je veći od 0,33 (Kr >0,33)."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-13"
+    },
+    {
+     "tekst": "V.2.2. Grupe kupaca u okviru „Kategorije 2”",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-14"
+    },
+    {
+     "tekst": "U okviru „Kategorije 2” utvrđuju se tri grupe kupaca:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-15/t-1",
+       "tekst": "1) „Vanvršna potrošnja K2”, u koju se razvrstavaju mesta isporuke kod kojih je koeficijent ravnomernosti KR manji ili jednak 0,20 (KR≤0,20), a količnik maksimalne dnevne potrošnje u svakom od navedena tri meseca – januar, februar i decembar i maksimalne dnevne potrošnje prirodnog gasa, ostvarenih u godini na osnovu koje se razvrstava to mesto isporuke, je manji ili jednak 0,6 (≤ 0,6);"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-15/t-2",
+       "tekst": "2) „Ravnomerna potrošnja K2” u koju se razvrstavaju:"
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-15"
+    },
+    {
+     "tekst": "– mesta isporuke kod kojih je koeficijent ravnomernosti Kr manji ili jednak 0,33 (Kr≤ 0,33) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-16"
+    },
+    {
+     "tekst": "– mesta isporuke kod kojih je koeficijent ravnomernosti Kr manji ili jednak 0,20 (Kr≤ 0,20), a količnik maksimalne dnevne potrošnje u bilo kom od navedena tri meseca _ januar, februar i decembar i maksimalne dnevne potrošnje prirodnog gasa, ostvarenih u godini na osnovu koje se razvrstava mesto isporuke, je veći od 0,6 (Kr>0,6);",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-17/t-1",
+       "tekst": "3) „Neravnomerna potrošnja K2” u koju se razvrstavaju mesta isporuke kod kojih je koeficijent ravnomernosti KR veći od 0,33 (Kr>0,33)."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V/st-17"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-V"
+  },
+  {
+   "broj": "VI",
+   "naslov": "TARIFNI ELEMENTI",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Tarifni elementi su obračunske veličine na koje se raspoređuje maksimalno odobreni prihod javnog snabdevača utvrđen za regulatorni period.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-1"
+    },
+    {
+     "tekst": "Tarifni elementi su:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-2/t-1",
+       "tekst": "1) „kapacitet”;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-2/t-2",
+       "tekst": "2) „energent”;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-2/t-3",
+       "tekst": "3) „mesto isporuke”."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-2"
+    },
+    {
+     "tekst": "Tarifni elementi „kapacitet”, „energent” i „mesto isporuke”, kao obračunske veličine ove metodologije se utvrđuju za svaku od kategorija i grupa kupaca za regulatorni period, ako ovom metodologijom nije drugačije određeno.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-3"
+    },
+    {
+     "tekst": "Tarifni elementi se iskazuju kao celobrojne vrednosti.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-4"
+    },
+    {
+     "tekst": "VI.1. Tarifni element „kapacitet”",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-5"
+    },
+    {
+     "tekst": "Tarifni element „kapacitet” se utvrđuje, na osnovu maksimalnih dnevnih potrošnji kupaca koje snabdeva javni snabdevač.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-6"
+    },
+    {
+     "tekst": "Tarifni element „kapacitet” izražava se u kWh/dan/godina.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-7"
+    },
+    {
+     "tekst": "VI.1.1. Određivanje maksimalne dnevne potrošnje",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-8"
+    },
+    {
+     "tekst": "Maksimalna dnevna potrošnja za mesto isporuke sa automatskim beleženjem isporučenih dnevnih količina prirodnog gasa na mernom uređaju se utvrđuje na osnovu ostvarenih dnevnih potrošnji iz prethodne kalendarske godine.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-9"
+    },
+    {
+     "tekst": "Za mesto isporuke kod kojeg ne postoji mogućnost automatskog beleženja isporučenih dnevnih količina prirodnog gasa na mernom uređaju, maksimalna dnevna potrošnja se izračunava tako što se najveći količnik isporučenih mesečnih količina u prethodnoj kalendarskoj godini i broja dana u tom mesecu, pomnoži sa odgovarajućim koeficijentom mesečne neravnomernosti Km.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-10"
+    },
+    {
+     "tekst": "Vrednosti koeficijenta mesečne neravnomernosti Km su:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-11/t-1",
+       "tekst": "1) Km1=1,35 za mesto isporuke iz grupe „Neravnomerna potrošnja K1” i „Neravnomerna potrošnja K2”;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-11/t-2",
+       "tekst": "2) Km2=1,20 za mesto isporuke iz grupe „Ravnomerna potrošnja K1”, „Ravnomerna potrošnja K2”, „Vanvršna potrošnja K1” i „Vanvršna potrošnja K2”."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-11"
+    },
+    {
+     "tekst": "Maksimalna dnevna potrošnja za novo mesto isporuke, kao i za mesto isporuke koje tokom prethodne kalendarske godine nije imalo potrošnju prirodnog gasa, utvrđuje se prema ugovorenoj maksimalnoj dnevnoj potrošnji prirodnog gasa.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-12"
+    },
+    {
+     "tekst": "Maksimalna dnevna potrošnja za postojeće mesto isporuke, koje je aktivirano u toku prethodne kalendarske godine i koje nije imalo potrošnju prirodnog gasa u toku 12 uzastopnih meseci, utvrđuje se prema ugovorenoj maksimalnoj dnevnoj potrošnji prirodnog gasa.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-13"
+    },
+    {
+     "tekst": "Maksimalna dnevna potrošnja za grupu kupaca „Mala potrošnja” se izračunava tako što se najveći količnik zbira ukupnih mesečnih količina isporučenih za mesta isporuke u grupi mala potrošnja u prethodnoj kalendarskoj godini i planiranih mesečnih količina za nova mesta isporuke koja će biti aktivirana u regulatornom periodu, uzimajući u obzir zahteve za prekid isporuke u regulatornom periodu i broja dana u tom mesecu, pomnoži sa koeficijentom Km1=1,35.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-14"
+    },
+    {
+     "tekst": "Maksimalna dnevna potrošnja se iskazuje se u kWh/dan/godina i zaokružuje se na ceo broj.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-15"
+    },
+    {
+     "tekst": "VI.1.2. Određivanje tarifnog elementa kapacitet",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-16"
+    },
+    {
+     "tekst": "Tarifni element „kapacitet” za grupu kupaca „Mala potrošnja” jednak je maksimalnoj dnevnoj potrošnji ove grupe kupaca.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-17"
+    },
+    {
+     "tekst": "Tarifni element „kapacitet” za grupu mesta isporuke „Neravnomerna potrošnja K1”, „Ravnomerna potrošnja K1”, „Vanvršna potrošnja K1”, „Neravnomerna potrošnja K2”, „Ravnomerna potrošnja K2” i „Vanvršna potrošnja K2”, izračunava se kao aritmetička sredina mesečnih kapaciteta grupe u regulatornom periodu. Mesečni kapacitet grupe je zbir maksimalnih dnevnih potrošnji svih postojećih mesta isporuke, uzimajući u obzir zahteve za prekid isporuke i mesta isporuke koja će biti aktivirana u toj grupi u tom mesecu.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-18"
+    },
+    {
+     "tekst": "VI.2. Tarifni element „energent”",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-19"
+    },
+    {
+     "tekst": "Tarifni element „energent” predstavlja ukupnu godišnju količinu prirodnog gasa koju javni snabdevač planira da prodaje kupcima uključujući i količine prirodnog gasa za nova mesta isporuke planirana za aktiviranje u regulatornom periodu i izražava se u m³.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-20"
+    },
+    {
+     "tekst": "VI.3. Tarifni element „mesto isporuke”",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-21"
+    },
+    {
+     "tekst": "Tarifni element „mesto isporuke” se utvrđuje kao broj mesta isporuke na kojima javni snabdevač prodaje prirodni gas u regulatornom periodu.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-22"
+    },
+    {
+     "tekst": "Tarifni element „mesto isporuke” se utvrđuje kao aritmetički prosek broja mesta isporuke na početku i na kraju regulatornog perioda.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI/st-23"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VI"
+  },
+  {
+   "broj": "VII",
+   "naslov": "TARIFE",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Tarife se utvrđuju po grupama kupaca za svaki od tarifnih elemenata – „energent”, „kapacitet” i „mesto isporuke”, osim za kupce iz grupe „Mala potrošnja”, kojima se tarife utvrđuju za tarifne elemente „energent” i „mesto isporuke”, u skladu sa ovom metodologijom.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VII/st-1"
+    },
+    {
+     "tekst": "Za tarifni element „kapacitet” utvrđuje se tarifa „kapacitet”.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VII/st-2"
+    },
+    {
+     "tekst": "Za tarifni element „energent” utvrđuje se tarifa „energent”.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VII/st-3"
+    },
+    {
+     "tekst": "Za tarifni element „mesto isporuke” utvrđuje se tarifa „naknada po mestu isporuke”.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VII/st-4"
+    },
+    {
+     "tekst": "Tarife u okviru iste grupe kupaca jednake su za sve kupce istog javnog snabdevača.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VII/st-5"
+    },
+    {
+     "tekst": "Tarifa „kapacitet” se izražava u dinarima/kWh/dan/godina, zaokruženo na dva decimalna mesta.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VII/st-6"
+    },
+    {
+     "tekst": "Tarifa „energent” se izražava u dinarima/kWh, zaokruženo na dva decimalna mesta.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VII/st-7"
+    },
+    {
+     "tekst": "Tarifa „naknada po mestu isporuke” izražava se u dinarima/mesto isporuke/godina, zaokruženo na dva decimalna mesta.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VII/st-8"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VII"
+  },
+  {
+   "broj": "VIII",
+   "naslov": "RASPODELA MAKSIMALNO ODOBRENOG PRIHODA I NAČIN IZRAČUNAVANJA TARIFA",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "VIII.1. Raspodela dela maksimalno odobrenog prihoda javnog snabdevača na tarifni element „kapacitet”",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII/st-1"
+    },
+    {
+     "tekst": "Na tarifni element „kapacitet” se raspoređuje deo maksimalno odobrenog prihoda javnog snabdevača koji čine troškovi nabavke prirodnog gasa koji se ne iskazuju po m³ i troškovi korišćenja drugog distributivnog sistema po tarifnom elementu „kapacitet”.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII/st-2"
+    },
+    {
+     "tekst": "Korigovana maksimalna potrošnja prirodnog gasa za svaku od grupa kupaca koje snabdeva javni snabdevač izračunava se kao proizvod maksimalne dnevne potrošnje prirodnog gasa odgovarajuće grupe kupaca na način utvrđen pododeljkom VI.1.1. ove metodologije i koeficijenta efikasnosti iskorišćenja sistema.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII/st-3"
+    },
+    {
+     "tekst": "U zavisnosti od grupe kupaca, vrednost koeficijenta efikasnosti iskorišćenja sistema iznosi:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII/st-4/t-1",
+       "tekst": "1) ke1=1 – za kupce iz grupe „Mala potrošnja”, „Neravnomerna potrošnja K1” i „Neravnomerna potrošnja K2”;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII/st-4/t-2",
+       "tekst": "2) ke2=0,85 – za kupce iz grupe „Ravnomerna potrošnja K1” i „Ravnomerna potrošnja K2” i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII/st-4/t-3",
+       "tekst": "3) ke3=0,40 – za kupce iz grupe „Vanvršna potrošnja K1” i „Vanvršna potrošnja K2”."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII/st-4"
+    },
+    {
+     "tekst": "Korigovana maksimalna potrošnja prirodnog gasa svih kupaca koje snabdeva javni snabdevač izražava se u kWh/dan/godina.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII/st-5"
+    },
+    {
+     "tekst": "Na tarifni element „kapacitet” za odgovarajuću grupu kupaca, raspoređuje se i deo maksimalno odobrenog prihoda koji čine troškovi korišćenja distributivnog sistema na koji su priključeni kupci koje snabdeva javni snabdevač, koji su utvrđeni po tarifnom elementu „kapacitet”, za tu grupu kupaca.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII/st-6"
+    },
+    {
+     "tekst": "VIII.2. Raspodela dela maksimalno odobrenog prihoda javnog snabdevača na tarifni element „energent”",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII/st-7"
+    },
+    {
+     "tekst": "Na tarifni element „energent” se raspoređuje deo maksimalno odobrenog prihoda javnog snabdevača koji čine troškovi nabavke prirodnog gasa koji se iskazuju po kWh, troškovi korišćenja drugog distributivnog sistema po tarifnom elementu „energent”, poslovna dobit javnog snabdevača, ostali prihodi i korekcioni element.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII/st-8"
+    },
+    {
+     "tekst": "Na tarifni element „energent” za odgovarajuću grupu kupaca, raspoređuje se i deo maksimalno odobrenog prihoda koji čine troškovi korišćenja distributivnog sistema na koji su priključeni kupci koje snabdeva javni snabdevač, koji su utvrđeni po tarifnom elementu „energent”, za tu grupu kupaca.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII/st-9"
+    },
+    {
+     "tekst": "Na tarifni element „energent” za grupu kupaca „Mala potrošnja”, raspoređuje se i deo maksimalno odobrenog prihoda raspoređenog na tarifni element „kapacitet” za ovu grupu kupaca.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII/st-10"
+    },
+    {
+     "tekst": "VIII.3. Raspodela dela maksimalno odobrenog prihoda javnog snabdevača na tarifni element „mesto isporuke”",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII/st-11"
+    },
+    {
+     "tekst": "Na tarifni element „mesto isporuke” se raspoređuje deo maksimalno odobrenog prihoda javnog snabdevača koji čine operativni troškovi i amortizacija. Deo maksimalno odobrenog prihoda javnog snabdevača koji je raspoređen na tarifni element „mesto isporuke”, raspoređuje se na osnovu jediničnog prihoda na deo maksimalno odobrenog prihoda za „Kategoriju 1” i deo maksimalno odobrenog prihoda za „Kategoriju 2”.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII/st-12"
+    },
+    {
+     "tekst": "Jedinični prihod se izračunava kao količnik dela maksimalno odobrenog prihoda javnog snabdevača raspoređenog na tarifni element „mesto isporuke” i zbira broja mesta isporuke krajnjih kupaca iz „Kategorije 1” i desetostrukog zbira broja mesta isporuke krajnjih kupaca iz „Kategorije 2”.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII/st-13"
+    },
+    {
+     "tekst": "Deo maksimalno odobrenog prihoda za „Kategoriju 1” se obračunava kao proizvod jediničnog prihoda i broja mesta isporuke svih krajnjih kupaca iz „Kategorije 1”, a deo maksimalno odobrenog prihoda za „Kategoriju 2” kao proizvod jediničnog prihoda i desetostrukog broja mesta isporuke svih krajnjih kupaca iz „Kategorije 2”.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII/st-14"
+    },
+    {
+     "tekst": "VIII.4. Način izračunavanja tarifa",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII/st-15"
+    },
+    {
+     "tekst": "Tarifa „kapacitet” se izračunava kao količnik dela maksimalno odobrenog prihoda raspoređenog na tarifni element „kapacitet” za svaku od grupa kupaca, u skladu sa odeljcima VIII.1. i VIII.2. ove metodologije i tarifnog elementa „kapacitet” za odgovarajuću grupu kupaca.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII/st-16"
+    },
+    {
+     "tekst": "Tarifa „energent” se izračunava kao količnik dela maksimalno odobrenog prihoda raspoređenog na tarifni element „energent” za svaku od grupa kupaca, u skladu sa odeljcima VIII.1. i VIII.2. ove metodologije i tarifnog elementa „energent” za odgovarajuću grupu kupaca.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII/st-17"
+    },
+    {
+     "tekst": "Tarifa „naknada po mestu isporuke” izračunava se kao količnik dela maksimalno odobrenog prihoda raspoređenog na tarifni element „mesto isporuke” za svaku od kategorija krajnjih kupaca, u skladu sa odeljkom VIII.3. ove metodologije i broja mesta isporuke u okviru „Kategorije 1”, odnosno „Kategorije 2” zbirno.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII/st-18"
+    },
+    {
+     "tekst": "Tarifa „energent” za grupu kupaca utvrđenu ovom metodologijom koja u postupku davanja saglasnosti na odluku o ceni prirodnog gasa za javno snabdevanje, odnosno izračunavanja tarifa nema ni jednog kupca razvrstanog u toj grupi, se određuje tako što je za kupce u „Kategoriji 1”, jednaka tarifi „energent” utvrđenoj za bilo koju od grupa kupaca „Vanvršna potrošnja K1”, „Ravnomerna potrošnja K1”, ili „Neravnomerna potrošnja K1”, a u „Kategoriji 2”, tarifa „energent” je jednaka tarifi „energent” utvrđenoj za bilo koju od grupa kupaca u toj kategoriji.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII/st-19"
+    },
+    {
+     "tekst": "Tarifa „kapacitet” za grupu kupaca utvrđenu ovom metodologijom koja u postupku davanja saglasnosti na odluku o ceni prirodnog gasa za javno snabdevanje, odnosno izračunavanja tarifa nema ni jednog kupca razvrstanog u toj grupi, se izračunava na osnovu tarife „kapacitet” za bilo koju od grupa kupaca iz te kategorije i vrednosti koeficijenata efikasnosti iskorišćenja sistema iz tačke VIII.1 ove metodologije.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII/st-20"
+    },
+    {
+     "tekst": "Tarifa „naknada po mestu isporuke” za grupu kupaca utvrđenu ovom metodologijom koja u postupku davanja saglasnosti na odluku o ceni prirodnog gasa za javno snabdevanje, odnosno izračunavanja tarifa nema ni jednog kupca razvrstanog u toj grupi, je jednaka tarifi „naknada po mestu isporuke” za bilo koju od grupa kupaca iz te kategorije.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII/st-21"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-VIII"
+  },
+  {
+   "broj": "IX",
+   "naslov": "NAČIN OBRAČUNA PRIRODNOG GASA ZA KRAJNJE KUPCE",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Prirodni gas se obračunava na osnovu tarifa „kapacitet”, „energent” i „naknada po mestu isporuke” za obračunski period.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IX/st-1"
+    },
+    {
+     "tekst": "Ako se u toku obračunskog perioda promene tarife, prirodni gas se obračunava primenom novih i do tada važećih tarifa, srazmerno broju dana njihovog važenja u obračunskom periodu za kapacitet i mesto isporuke, a prema stvarno isporučenim količinama za energent.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IX/st-2"
+    },
+    {
+     "tekst": "Za jednog kupca, na svakom mestu isporuke, tarifa „kapacitet” se primenjuje na maksimalnu dnevnu potrošnju prirodnog gasa tog mesta isporuke utvrđenu na način određen ovom metodologijom, s tim što se iznos utvrđen primenom ove tarife raspoređuje prema broju obračunskih perioda u kalendarskoj godini.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IX/st-3"
+    },
+    {
+     "tekst": "Za jednog kupca, tarifa za „energent” se primenjuje na prodatu količinu prirodnog gasa utvrđenu na osnovu merenja za svako mesto isporuke u obračunskom periodu, zaokruženu na ceo broj.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IX/st-4"
+    },
+    {
+     "tekst": "Tarifa „naknada po mestu isporuke” primenjuje se za svako mesto isporuke s tim što se iznos utvrđen primenom ove tarife raspoređuje prema broju obračunskih perioda u kalendarskoj godini.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IX/st-5"
+    },
+    {
+     "tekst": "Kada kupac u toku obračunskog perioda promeni snabdevača, javni snabdevač će obračunati kupcu deo iznosa za kapacitet i naknade po mestu isporuke za obračunski period srazmerno broju dana u obračunskom periodu u kojima je javni snabdevač snabdevao tog kupca.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IX/st-6"
+    },
+    {
+     "tekst": "Za novo mesto isporuke, iznos obračunat za „kapacitet” i „mesto isporuke” utvrđuje se tako što se iznos obračunat na način opisan u st. 3. i 5. ovog poglavlja podeli sa ukupnim brojem obračunskih perioda u kalendarskoj godini i pomnoži preostalim brojem obračunskih perioda do kraja te kalendarske godine.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IX/st-7"
+    },
+    {
+     "tekst": "Krajnjem kupcu kome je, u skladu sa zakonom i propisom o uslovima isporuke i snabdevanja prirodnim gasom, obustavljena isporuka prirodnog gasa, prirodni gas se obračunava prema tarifama „kapacitet” i „naknada po mestu isporuke” za sve vreme trajanja obustave, osim u slučaju kada je na njegov zahtev obustavljena isporuka koja traje najkraće jednu, a najduže dve godine.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IX/st-8"
+    },
+    {
+     "tekst": "Način merenja, obračunski period, kao i način obračuna prirodnog gasa uređuju javni snabdevač i krajnji kupac, u skladu sa zakonom, propisom kojim se uređuju uslovi isporuke i snabdevanja prirodnog gasa, pravilima o radu sistema za distribuciju prirodnog gasa, izdatim odobrenjem za priključenje na sistem za distribuciju prirodnog gasa i ovom metodologijom.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IX/st-9"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-IX"
+  },
+  {
+   "broj": "X",
+   "naslov": "NAČIN, POSTUPAK I ROKOVI DOSTAVLJANJA PODATAKA I DOKUMENTACIJE I PROMENA CENE",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "X.1. Dokumentacija i rokovi za dostavljanje",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-X/st-1"
+    },
+    {
+     "tekst": "Javni snabdevač Agenciji dostavlja:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-X/st-2/t-1",
+       "tekst": "1) podatke i dokumentaciju u skladu sa propisom kojim se utvrđuje način, postupak i rokovi vođenja knjigovodstvenih evidencija, sprovođenje razdvajanja računa po delatnostima i dostava podataka i dokumentacije za potrebe regulacije;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-X/st-2/t-2",
+       "tekst": "2) popunjene tabele info pravila za izračunavanje cena prirodnog gasa za javno snabdevanje koje se objavljuju na sajtu Agencije (www.aers.rs) (uz zahtev za davanje saglasnosti na odluku o ceni prirodnog gasa za javno snabdevanje i na zahtev Agencije);"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-X/st-2/t-3",
+       "tekst": "3) popunjene tabele info pravila za redovno izveštavanje koje se objavljuju na sajtu Agencije u skladu sa dinamikom definisanom u tabelama i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-X/st-2/t-4",
+       "tekst": "4) druge podatke i dokumentaciju na zahtev Agencije, u skladu sa Zakonom."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-X/st-2"
+    },
+    {
+     "tekst": "X.2. Način dostavljanja",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-X/st-3"
+    },
+    {
+     "tekst": "Podatke i dokumentaciju iz odeljka X.1. ove metodologije javni snabdevač dostavlja u pismenoj formi, potpisane od strane ovlašćenog lica, a popunjene tabele info pravila i u elektronskoj formi na e-mail adresu Agencije.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-X/st-4"
+    },
+    {
+     "tekst": "X.3. Izmena cene za javno snabdevanje",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-X/st-5"
+    },
+    {
+     "tekst": "Ako na osnovu dostavljenih podataka i dokumentacije iz odeljka X.1. ove metodologije, Agencija u obavljanju poslova iz svoje nadležnosti utvrđene Zakonom utvrdi da javni snabdevač primenom regulisanih cena ostvaruje prihode koji su veći od opravdanog prihoda koji se dobija primenom ove metodologije, na zahtev Agencije javni snabdevač podnosi novi zahtev za davanje saglasnosti na odluku o ceni prirodnog gasa za javno snabdevanje sa odlukom o ceni, u roku od 30 dana od dana prijema tog zahteva.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-X/st-6"
+    },
+    {
+     "tekst": "Ako suma razlika između planirane nabavne cene prirodnog gasa za javno snabdevanje i nabavne cene prirodnog gasa za javno snabdevanje na osnovu koje je obračunat maksimalno odobreni prihod javnog snabdevača odstupa za više od 3% od nabavne cene prirodnog gasa za javno snabdevanje na osnovu koje je obračunat maksimalno odobreni prihod javnog snabdevača, javni snabdevač Agenciji podnosi novi zahtev za davanje saglasnosti na odluku o ceni prirodnog gasa za javno snabdevanje sa odlukom o ceni, koja će se obrazovati na osnovu poslednjeg odobrenog i primenjenog maksimalno odobrenog prihoda koji se koriguje po osnovu troškova nabavke prirodnog gasa, poslovne dobiti i obračunatog korekcionog elementa i postojećih i odobrenih tarifnih elemenata.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-X/st-7"
+    },
+    {
+     "tekst": "Ako se izmene cene pristupa sistemu za distribuciju prirodnog gasa operatora sistema u odnosu na cene pristupa sistemu za distribuciju prirodnog gasa na osnovu kojih je obračunat maksimalno odobreni prihod javnog snabdevača, javni snabdevač podnosi Agenciji novi zahtev za davanje saglasnosti na odluku o ceni prirodnog gasa za javno snabdevanje sa odlukom o ceni, koja će se obrazovati na osnovu poslednjeg odobrenog i primenjenog maksimalno odobrenog prihoda koji se koriguje po osnovu troškova korišćenja distributivnog sistema, poslovne dobiti i obračunatog korekcionog elementa.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-X/st-8"
+    },
+    {
+     "tekst": "Cena prirodnog gasa za javno snabdevanje može se obrazovati i na osnovu poslednjeg primenjenog maksimalno odobrenog prihoda javnog snabdevača za odgovarajuću regulatornu godinu korigovanog po osnovu troškova za nabavku prirodnog gasa, troškova korišćenja distributivnog sistema, poslovne dobiti i obračunatog korekcionog elemenata, s tim što se taj prihod, kao osnov za obrazovanje nove cene prirodnog gasa za javno snabdevanje primenjuje najduže 36 meseci od dana njegove prve primene.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-X/st-9"
+    },
+    {
+     "tekst": "X.4. Neurednost zahteva",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-X/st-10"
+    },
+    {
+     "tekst": "Smatra se da zahtev za davanje saglasnosti na odluku o ceni prirodnog gasa za javno snabdevanje sa odlukom o ceni nije podnet, ukoliko dokumentacija iz odeljka X.1. ove metodologije nije dostavljena Agenciji u rokovima i na način utvrđen propisom kojim se utvrđuje način, postupak i rokovi vođenja knjigovodstvenih evidencija, sprovođenje razdvajanja računa po delatnostima i dostava podataka i dokumentacije za potrebe regulacije i ovom metodologijom.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-X/st-11"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-X"
+  },
+  {
+   "broj": "XI",
+   "naslov": "PRIMENA METODOLOGIJE",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Javni snabdevač podnosi zahtev za davanje saglasnosti na odluku o ceni prirodnog gasa za javno snabdevanje sa odlukom o ceni, u skladu sa odredbama ove metodologije, najkasnije do 1. oktobra 2017. godine.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-XI/st-1"
+    },
+    {
+     "tekst": "Osnov za prvo obrazovanje cena prirodnog gasa za javno snabdevanje u skladu sa odredbama ove metodologije je maksimalno odobren prihod javnog snabdevača koji je postojao i bio primenjen na dan stupanja na snagu ove metodologije, korigovan po osnovu troškova za nabavku prirodnog gasa, troškova korišćenja distributivnog sistema, poslovne dobiti i obračunatog korekcionog elementa.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-XI/st-2"
+    },
+    {
+     "tekst": "Do prvog obrazovanja cene prirodnog gasa za javno snabdevanje u skladu sa odredbama ove metodologije, primenjivaće se cena energetskog subjekta – javnog snabdevača koja je, u skladu sa zakonom, obrazovana i bila primenjena za tarife „kapacitet”, „energent” i „naknada po mestu isporuke” za odgovarajuću kategoriju, odnosno grupu kupaca, na dan stupanja na snagu ove metodologije.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-XI/st-3"
+    },
+    {
+     "tekst": "Za jednog kupca, do prvog obrazovanja cena prirodnog gasa za javno snabdevanje u skladu sa odredbama ove metodologije, isporučeni prirodni gas, obračunavaće se za obračunski period na osnovu tarifa „kapacitet”, „energent” i „naknada po mestu isporuke” za odgovarajuću kategoriju, odnosno grupu kupaca, u skladu sa Metodologijom za određivanje cene prirodnog gasa za javno snabdevanje („Službeni glasnik RS”, br. 93/12 i 76/13).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-XI/st-4"
+    },
+    {
+     "tekst": "U slučaju da javni snabdevač prirodnim gasom u odluci o ceni prirodnog gasa za javno snabdevanje na koju je Agencija dala saglasnost nema cene utvrđene za grupe kupaca u „Kategoriji 2” a stekne kupca u ovoj kategoriji, javni snabdevač prirodnim gasom će do prvog utvrđivanja cena za sve kategorije i grupe kupaca u skladu sa metodologijom, dopuniti odluku tako što će za grupe kupaca u „Kategoriji 2” odrediti cene na način da za istu grupu kupaca iz „Kategorije 1” iznos tarife „energent” pomnoži brojem 0,95, iznos tarife „kapacitet” pomnoži brojem 0,6 i iznos tarife „naknada po mestu isporuke” pomnoži brojem 10.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-XI/st-5"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-XI"
+  },
+  {
+   "broj": "XII",
+   "naslov": "ZAVRŠNE ODREDBE",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ove metodologije prestaje da važi Metodologija za određivanje cene prirodnog gasa za javno snabdevanje („Službeni glasnik RS”, br. 93/12 i 76/13 ).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-XII/st-1"
+    },
+    {
+     "tekst": "Ovu metodologiju objaviti u „Službenom glasniku Republike Srbije” i ona stupa na snagu osmog dana od dana objavljivanja.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-XII/st-2"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje/odl-XII"
+  }
+ ],
+ "napomene_redakcije": [
+  {
+   "posle_clana": null,
+   "tekst": "NAPOMENA IZDAVAČA: Izmenu iz tačke 1. Odluke o izmeni Metodologije za određivanje cene prirodnog gasa za javno snabdevanje (\"Službeni glasnik RS\", broj 29/2017), kojom je izmenjeno poglavlje XI Metodologije, Redakcija je izvršila u stavu 1, pošto u ovom poglavlju Metodologije stav 5. ne postoji (vidi tačku 1. Odluke - 29/2017-112)."
+  }
+ ],
+ "prilozi": [
+  {
+   "posle_clana": "XII",
+   "tekst": [
+    "Broj 444/2014-D-I/11",
+    "U Beogradu, 18. jula 2014. godine",
+    "Savet Agencije za energetiku Republike Srbije",
+    "Predsednik,",
+    "Ljubo Maćić, s.r.",
+    "ODREDBE KOJE NISU UNETE U \"PREČIŠĆEN TEKST\" METODOLOGIJE",
+    "Odluka o izmenama i dopunama Metodologije za određivanje cene prirodnog gasa za javno snabdevanje: \"Službeni glasnik RS\", broj 105/2016-49",
+    "8. Javni snabdevač podnosi zahtev za davanje saglasnosti na odluku o ceni prirodnog gasa za javno snabdevanje sa odlukom o ceni, u skladu sa odredbama ove metodologije, najkasnije do 1. aprila 2017. godine.",
+    "Osnov za prvo obrazovanje cena prirodnog gasa za javno snabdevanje u skladu sa odredbama ove metodologije je maksimalno odobreni prihod javnog snabdevača i tarifni elementi koji su postojali i bili primenjeni na dan stupanja na snagu ove metodologije.",
+    "Do prvog obrazovanja cene prirodnog gasa za javno snabdevanje u skladu sa odredbama ove metodologije, primenjivaće se cena energetskog subjekta – javnog snabdevača koja je, obrazovana i bila primenjena za tarife „kapacitet”, „energent” i „naknada po mestu isporuke” za odgovarajuću kategoriju, odnosno grupu kupaca, na dan stupanja na snagu ove metodologije.",
+    "9. Ovu odluku objaviti u „Službenom glasniku Republike Srbije” i ona stupa na snagu i primenjuje se od 1. januara 2017. godine.",
+    "Odluka o izmenama i dopunama Metodologije za određivanje cene prirodnog gasa za javno snabdevanje: \"Službeni glasnik RS\", broj 78/2022-43",
+    "7. Agencija objavljuje na svojoj internet stranici (www.aers.rs) info pravila iz poglavlja X.1. Metodologije koja su usklađena sa ovom odlukom.",
+    "Javni snabdevač prirodnim gasom podnosi Agenciji najkasnije do 1. avgusta 2022. godine zahtev za davanje saglasnosti na odluku o ceni prirodnog gasa za javno snabdevanje koju primenjuje od 1. oktobra 2022. godine.",
+    "U odluci iz stava 2. ove tačke, javni snabdevač prirodnim gasom određuje propisane tarife tako što tarife „energent” i „kapacitet”, koje je obrazovao u skladu sa Metodologijom i koje primenjuje počev od 1. avgusta 2022. godine, podeli brojem 10,26.",
+    "Javni snabdevač u odluci iz stava 2. ove tačke, propisane tarife za „kapacitet” iskazuje u „dinarima/kWh/dan/godinu”, a tarife za „energent” u „dinarima/kWh”, u skladu sa uredbom koja bliže uređuje uslove isporuke i snabdevanja prirodnim gasom i ovom odlukom.",
+    "Javni snabdevač koji prvi put podnosi zahtev za izmenu cene u skladu sa poglavljem X.3. stav 2. Metodologije, određuje tarifne elemente u „kWh” i „kWh/dan/godina” tako što postojeće i odobrene tarifne elemente iskazane u „m³” i „m³/dan/godina” množi brojem 10,26.",
+    "8. Ova odluka se objavljuje u „Službenom glasniku Republike Srbije” i stupa na snagu 1. oktobra 2022. godine, osim tačke 7. ove odluke koja se primenjuje osmog dana od dana objavljivanja ove odluke."
+   ]
+  }
+ ]
+}

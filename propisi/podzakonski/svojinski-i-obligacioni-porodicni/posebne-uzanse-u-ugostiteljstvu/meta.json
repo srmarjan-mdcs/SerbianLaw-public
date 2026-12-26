@@ -1,0 +1,71 @@
+{
+  "id": "posebne-uzanse-u-ugostiteljstvu",
+  "naziv": "Posebne uzanse u ugostiteljstvu",
+  "vrsta": "posebne",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 17. stav 2. Zakona o udruživanju organizacija rada u opšta udruženja i Privrednu komoru Jugoslavije („Službeni list SFRJ“, br. 54/76) i člana 72. stav 1. tačka 10. Statuta Opšteg udruženja turističke privrede Jugoslavije, Skupština Opšteg udruženja turističke privrede Jugoslavije dana 28. decembra 1982. godine, uz saglasnost Privredne komore Jugoslavije donela je",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "11. Opšti obligacioni odnosi, finansijski lizing i faktoring"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "69/1983",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1983-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "69/1983",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3a4be572-3a8f-44fd-8931-afd371c45e05",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3a4be572-3a8f-44fd-8931-afd371c45e05?lawActId=276954",
+    "pis_guid": "3a4be572-3a8f-44fd-8931-afd371c45e05",
+    "pis_id": 276954,
+    "verzija_guid": "E367055E-6497-43B1-8009-24B910FEA55F",
+    "eli": "/eli/rep/slsfrj/drugeorganizacije/ostalo/1983/69/1",
+    "glasnici_u_pis": [
+      "69/1983"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "310bded52521984785ba743b4823a366469cf1b27ef40d2ca5f193e3a2ec4058",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 10 brojeva članova: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

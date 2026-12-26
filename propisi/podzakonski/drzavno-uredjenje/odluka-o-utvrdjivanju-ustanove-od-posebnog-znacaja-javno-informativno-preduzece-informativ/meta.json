@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-utvrdjivanju-ustanove-od-posebnog-znacaja-javno-informativno-preduzece-informativ",
+  "naziv": "Odluka o utvrđivanju ustanove od posebnog značaja Javno informativno preduzeće Informativni centar, Tutin",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-nacionalnim-savetima-nacionalnih-manjina",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-02-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6f0fa1f7-a510-4c4b-bff3-041e6ee1f52a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6f0fa1f7-a510-4c4b-bff3-041e6ee1f52a?lawActId=416997",
+    "pis_guid": "6f0fa1f7-a510-4c4b-bff3-041e6ee1f52a",
+    "pis_id": 416997,
+    "verzija_guid": "510E7B14-AFDC-4953-95A8-143827526347",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/ostalo/2014/21/1",
+    "glasnici_u_pis": [
+      "21/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3aa1d0ef21a22efc9ce3bf8a748f3ac94f0920a5935dcb86c54e729490975d3e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

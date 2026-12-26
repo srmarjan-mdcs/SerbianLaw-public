@@ -1,0 +1,82 @@
+{
+  "id": "uputstvo-o-nacinu-sprovodjenja-postupka-usaglasavanja-predloga-redova-voznje-sa-registrova",
+  "naziv": "Uputstvo o načinu sprovođenja postupka usaglašavanja predloga redova vožnje sa registrovanim redovima vožnje u međumesnom prevozu",
+  "vrsta": "uputstvo",
+  "donosilac": "Upravni odbor Privredne komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-prevozu-putnika-u-drumskom-saobracaju",
+      "clanovi": [
+        "48"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Statut Privredne komore Srbije",
+      "pis_id": 419411,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "16/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-03-05"
+    },
+    {
+      "broj": "23/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "23/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5fc7e3db-a28c-41a3-aded-493b755ca740",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5fc7e3db-a28c-41a3-aded-493b755ca740?lawActId=438390",
+    "pis_guid": "5fc7e3db-a28c-41a3-aded-493b755ca740",
+    "pis_id": 438390,
+    "verzija_guid": "b899186a-d67d-4487-95d5-b86a180e1978",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/uputstvo/2018/16/1",
+    "glasnici_u_pis": [
+      "16/2018",
+      "23/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "776809422ffdb1a185d00457ce147357467e328631738daafa904b3b9dcf7a70",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

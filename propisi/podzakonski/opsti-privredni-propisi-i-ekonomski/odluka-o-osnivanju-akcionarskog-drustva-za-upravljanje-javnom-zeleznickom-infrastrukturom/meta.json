@@ -1,0 +1,86 @@
+{
+  "id": "odluka-o-osnivanju-akcionarskog-drustva-za-upravljanje-javnom-zeleznickom-infrastrukturom",
+  "naziv": "Odluka o osnivanju Akcionarskog društva za upravljanje javnom železničkom infrastrukturom",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "11",
+        "264",
+        "265"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-preduzecima",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "60/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-07-08"
+    },
+    {
+      "broj": "73/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-08-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "73/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/44bdfa56-45a8-4cbe-a51f-018ee6d2a52a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/44bdfa56-45a8-4cbe-a51f-018ee6d2a52a?lawActId=417968",
+    "pis_guid": "44bdfa56-45a8-4cbe-a51f-018ee6d2a52a",
+    "pis_id": 417968,
+    "verzija_guid": "63CF16E0-CE3F-428E-9828-8C5D4D75AF9E",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2015/60/3",
+    "glasnici_u_pis": [
+      "60/2015",
+      "73/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6e093042d3c34030850136c5caa0715e34bfa324231639ecf963a06adc2d5e4e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

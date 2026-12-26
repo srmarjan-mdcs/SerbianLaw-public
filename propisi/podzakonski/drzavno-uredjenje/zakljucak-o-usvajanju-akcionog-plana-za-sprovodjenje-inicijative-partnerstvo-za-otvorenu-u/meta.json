@@ -1,0 +1,75 @@
+{
+  "id": "zakljucak-o-usvajanju-akcionog-plana-za-sprovodjenje-inicijative-partnerstvo-za-otvorenu-u",
+  "naziv": "Zaključak o usvajanju Akcionog plana za sprovođenje inicijative Partnerstvo za otvorenu upravu u Republici Srbiji za period 2023–2027. godine",
+  "vrsta": "zakljucak",
+  "donosilac": "Ha osnovu člana 17. stav 1. i člana 43. stav 3. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 7/14 – US, 44/14 i 30/18 – dr. zakon), na predlog Ministarstva državne uprave i lokalne samouprave, Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "119/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-12-29"
+    },
+    {
+      "broj": "61/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-07-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "61/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/db36b6bd-28cb-4a69-b0d7-c4fe275cca66",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/db36b6bd-28cb-4a69-b0d7-c4fe275cca66?lawActId=440328",
+    "pis_guid": "db36b6bd-28cb-4a69-b0d7-c4fe275cca66",
+    "pis_id": 440328,
+    "verzija_guid": "24926ec5-a6f7-4678-88f7-926e7f85ce7e",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2023/119/1",
+    "glasnici_u_pis": [
+      "119/2023",
+      "61/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1fb8db42a8ab04b5f185d4e18dd21abe89af01f16e1d5630b8f8ce34a96625a3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (3); njihov tekst je u prilogu, bez podele na odredbe"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

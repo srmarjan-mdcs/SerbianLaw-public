@@ -1,0 +1,87 @@
+{
+  "id": "odluka-o-obrazovanju-i-radu-strucne-sluzbe-zastitnika-gradjana",
+  "naziv": "Odluka o obrazovanju i radu Stručne službe Zaštitnika građana",
+  "vrsta": "odluka",
+  "donosilac": "Zaštitnik građana",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastitniku-gradjana",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "10. Zaštitnik građana"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "126/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-12-23"
+    },
+    {
+      "broj": "109/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-12-06"
+    },
+    {
+      "broj": "116/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-12-26"
+    },
+    {
+      "broj": "19/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-02-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b309f752-f916-4d96-b4ce-c867f7837c56",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b309f752-f916-4d96-b4ce-c867f7837c56?lawActId=439798",
+    "pis_guid": "b309f752-f916-4d96-b4ce-c867f7837c56",
+    "pis_id": 439798,
+    "verzija_guid": "c4b9325b-ceb3-4d4d-97a0-e3ee35ada0d8",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2021/126/1",
+    "glasnici_u_pis": [
+      "126/2021",
+      "109/2023",
+      "116/2023",
+      "19/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5db9d28ab7385be02d36dc7670381d2d9e789f11b65c0ee2961a5ef3cde41796",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

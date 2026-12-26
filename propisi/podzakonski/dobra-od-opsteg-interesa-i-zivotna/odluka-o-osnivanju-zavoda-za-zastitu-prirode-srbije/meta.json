@@ -1,0 +1,84 @@
+{
+  "id": "odluka-o-osnivanju-zavoda-za-zastitu-prirode-srbije",
+  "naziv": "Odluka o osnivanju Zavoda za zaštitu prirode Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "133"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "12. Zaštita prirode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-03-26"
+    },
+    {
+      "broj": "9/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-02-10"
+    },
+    {
+      "broj": "65/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-06-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/298dcce6-29b0-4a4d-a549-f3114027db5e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/298dcce6-29b0-4a4d-a549-f3114027db5e?lawActId=434038",
+    "pis_guid": "298dcce6-29b0-4a4d-a549-f3114027db5e",
+    "pis_id": 434038,
+    "verzija_guid": "0EE1E6A8-1335-4D8B-9D04-7E6EE188DD63",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2010/18/2",
+    "glasnici_u_pis": [
+      "18/2010",
+      "9/2017",
+      "65/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "92caf45a02ac947d15cb0d14e01a2bab6b7ad550f34a204a8bfcb706ef52f4fe",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

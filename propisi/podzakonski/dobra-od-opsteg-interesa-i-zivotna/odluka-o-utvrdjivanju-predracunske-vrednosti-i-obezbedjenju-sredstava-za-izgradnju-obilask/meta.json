@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-utvrdjivanju-predracunske-vrednosti-i-obezbedjenju-sredstava-za-izgradnju-obilask",
+  "naziv": "Odluka o utvrđivanju predračunske vrednosti i obezbeđenju sredstava za izgradnju obilaska Ovčar Banje",
+  "vrsta": "odluka",
+  "donosilac": "Savet Republičke direkcije za puteve, po prethodno pribavljenom mišljenju Ministarstva za kapitalne investicije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-putevima",
+      "clanovi": [
+        "51b"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "6. Putevi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-06-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/16f0e44b-d580-4d3b-a2f7-6000cf6ee269",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/16f0e44b-d580-4d3b-a2f7-6000cf6ee269?lawActId=425976",
+    "pis_guid": "16f0e44b-d580-4d3b-a2f7-6000cf6ee269",
+    "pis_id": 425976,
+    "verzija_guid": "CBE99EBD-5E96-4614-9C0F-761316DD0404",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2005/49/1",
+    "glasnici_u_pis": [
+      "49/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6477ee49d50a3fdda0f48f87ba92c644b07b35979b9750f12621c8425059dbb4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

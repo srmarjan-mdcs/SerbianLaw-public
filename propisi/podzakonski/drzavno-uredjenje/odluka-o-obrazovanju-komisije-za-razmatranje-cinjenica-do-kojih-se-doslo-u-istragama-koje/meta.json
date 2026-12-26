@@ -1,0 +1,84 @@
+{
+  "id": "odluka-o-obrazovanju-komisije-za-razmatranje-cinjenica-do-kojih-se-doslo-u-istragama-koje",
+  "naziv": "Odluka o obrazovanju Komisije za razmatranje činjenica do kojih se došlo u istragama koje su vođene povodom ubistava novinara",
+  "vrsta": "odluka",
+  "donosilac": "Ha osnovu člana 33. st. 2. i 3. Zakona o Vladi („Službeni glasnik PC”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US i 72/12), Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-01-25"
+    },
+    {
+      "broj": "29/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-03-29"
+    },
+    {
+      "broj": "12/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-01-31"
+    },
+    {
+      "broj": "60/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-08-03"
+    },
+    {
+      "broj": "43/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-05-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "43/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c4f954ae-25db-4d6d-93c6-4e7fdef51ffd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c4f954ae-25db-4d6d-93c6-4e7fdef51ffd?lawActId=435555",
+    "pis_guid": "c4f954ae-25db-4d6d-93c6-4e7fdef51ffd",
+    "pis_id": 435555,
+    "verzija_guid": "6A96EAE2-0052-4204-8FF9-1E26A528C54A",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2013/8/7",
+    "glasnici_u_pis": [
+      "8/2013",
+      "29/2013",
+      "12/2015",
+      "60/2018",
+      "43/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9de9cfaebbdd77631240f2e6b7cb4eaa218ab0454cb953c5ac1fc9c1d189df7d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

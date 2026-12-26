@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-utvrdjivanju-spomenika-sloboda-na-iriskom-vencu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju spomenika „Sloboda” na Iriškom vencu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2019. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-04-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "26/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/19d3ce67-6377-493c-b2d2-14c2fceb04ad",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/19d3ce67-6377-493c-b2d2-14c2fceb04ad?lawActId=428157",
+    "pis_guid": "19d3ce67-6377-493c-b2d2-14c2fceb04ad",
+    "pis_id": 428157,
+    "verzija_guid": "155AA445-E055-4439-A9B4-9E971D141BCC",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/26/4",
+    "glasnici_u_pis": [
+      "26/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "566e928f880e77a058f3ae3f8a0ab622c83e5d8752d5b6c7d1f13b98727b9a00",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

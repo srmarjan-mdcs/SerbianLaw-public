@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-utvrdjivanju-crkve-vaznesenja-gospodnjeg-u-cvetulji-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju Crkve Vaznesenja Gospodnjeg u Cvetulji za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2022. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "144/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "144/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2b66d282-b540-4dee-ba63-e4960a14f8d4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2b66d282-b540-4dee-ba63-e4960a14f8d4?lawActId=434937",
+    "pis_guid": "2b66d282-b540-4dee-ba63-e4960a14f8d4",
+    "pis_id": 434937,
+    "verzija_guid": "BB13C86D-6B77-4A17-BC7C-10BE3EF60318",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/144/13",
+    "glasnici_u_pis": [
+      "144/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "44ccac41c7d2ba47f53c2b16ff11273a18c7e659d20d8d2237a896eab64f528d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

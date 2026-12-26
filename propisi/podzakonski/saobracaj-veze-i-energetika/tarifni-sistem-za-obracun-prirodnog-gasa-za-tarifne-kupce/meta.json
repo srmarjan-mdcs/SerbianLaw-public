@@ -1,0 +1,65 @@
+{
+  "id": "tarifni-sistem-za-obracun-prirodnog-gasa-za-tarifne-kupce",
+  "naziv": "Tarifni sistem za obračun prirodnog gasa za tarifne kupce",
+  "vrsta": "tarifni",
+  "donosilac": "Savet Agencije za energetiku Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-01-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ada5e146-47c7-4253-9ee5-82142a149fda",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ada5e146-47c7-4253-9ee5-82142a149fda?lawActId=419832",
+    "pis_guid": "ada5e146-47c7-4253-9ee5-82142a149fda",
+    "pis_id": 419832,
+    "verzija_guid": "2CF49F8E-20B3-4CF0-B7EF-A02518F8928E",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/tarifa/2007/1/6",
+    "glasnici_u_pis": [
+      "1/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bcd1d7d6798358aeb29e2f2a0335a9b20706b5d5e00451e8b5157f5b70600e33",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

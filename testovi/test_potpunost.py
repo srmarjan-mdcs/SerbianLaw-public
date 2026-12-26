@@ -23,6 +23,19 @@ class Stranica(unittest.TestCase):
     def test_potpun_tekst(self):
         self.assertEqual(potpunost.uporedi(STRANICA, pis_tekst.html_u_tekst(STRANICA)), [])
 
+    def test_neispravan_html_stranice(self):
+        """<head> bez </head>, navodnik koji nije zatvoren i oznaka bez „>“: tekst se i dalje ceo poredi."""
+        h = STRANICA.replace("</head>", "").replace(
+            '<div>Члан 2.', '<p class="a&nbsp;</p><p>Напомена („број "5")</p><p style="text-align: right; >У Београду</p>\n<p>12/2019, <span title=""133 од 6. новембра 2020</p>'
+                            '<p style="color: red; -webkit-text-stroke-width(1) петља <b>„Трупале”</b>;</p>'
+                            '<p>Службени гласник РС, борј 117/2003 – испр.</p><div>Члан 2.')
+        t = pis_tekst.html_u_tekst(h)
+        self.assertIn("У Београду\n", t)
+        self.assertIn("(1) петља „Трупале”;\n", t)
+        self.assertIn('12/2019, 133 од 6. новембра 2020\n', t)
+        self.assertEqual(potpunost.uporedi(h, t), [])
+        self.assertTrue(potpunost.uporedi(h, t.replace("У Београду\n", "")))
+
     def test_nedostaje_kraj(self):
         # rupa na kraju akta: numeracija je uredna, pa je provera brojeva članova ne vidi
         skracen = pis_tekst.html_u_tekst(STRANICA).split("Члан 2.")[0]
@@ -96,8 +109,9 @@ class Struktura(unittest.TestCase):
             self.assertIn("samostalni_clan", doc["clanovi"][1])
 
     def test_fusnota_sa_navodnikom(self):
-        doc = self.razlozi("ПРАВИЛНИК\nЧлан 1.\nПрви.\n* „Службени лист СФРЈ\", број 52/83\nЧлан 2.\nДруги.\n")
-        self.assertIsNone(doc["clanovi"][1]["naslov"])
+        for fusnota in ("* „Службени лист СФРЈ\", број 52/83", "1Службени гласник РС, број 58/2016"):
+            doc = self.razlozi(f"ПРАВИЛНИК\nЧлан 1.\nПрви.\n{fusnota}\nЧлан 2.\nДруги.\n")
+            self.assertIsNone(doc["clanovi"][1]["naslov"])
 
     def test_spisak_iza_poslednjeg_clana_ide_u_prilog(self):
         doc = self.razlozi("ЗАКОН\nЧлан 1.\nСтупа на снагу.\nСПИСАК БОЛЕСТИ\n1) Беснило\n2) Сап\n")

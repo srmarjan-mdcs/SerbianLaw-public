@@ -1,0 +1,61 @@
+{
+  "id": "protokol-o-fitosanitarnim-uslovima-za-izvoz-svezih-jabuka-iz-republike-srbije-u-narodnu-re",
+  "naziv": "Protokol o fitosanitarnim uslovima za izvoz svežih jabuka iz Republike Srbije u Narodnu Republiku Kinu između Ministarstva poljoprivrede, šumarstva i vodoprivrede Republike Srbije i Generalne uprave carina Narodne Republike Kine",
+  "vrsta": "protokol",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIII POLjOPRIVREDA I RURALNI RAZVOJ",
+    "3. Poljoprivredna služba i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0c238885-2019-4e69-a250-66ae47824a52",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0c238885-2019-4e69-a250-66ae47824a52?lawActId=436676",
+    "pis_guid": "0c238885-2019-4e69-a250-66ae47824a52",
+    "pis_id": 436676,
+    "verzija_guid": "D49307D8-37F3-42F4-A246-BE4036274C9D",
+    "eli": "/eli/rep/mu/ministarstva/protokol/2023/7/1",
+    "glasnici_u_pis": [
+      "7/2023"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b243ce737dcca3e8c34726f29876a22a441c699c68c2549f0fd97c378f9a9902",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

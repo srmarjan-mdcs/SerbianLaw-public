@@ -1,0 +1,65 @@
+{
+  "id": "strategija-povecanja-ucesca-domace-industrije-u-razvoju-telekomunikacija-u-republici-srbij",
+  "naziv": "Strategija povećanja učešća domaće industrije u razvoju telekomunikacija u Republici Srbiji",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-01-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/78270ec8-11cf-4807-bf66-e6590c14a16e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/78270ec8-11cf-4807-bf66-e6590c14a16e?lawActId=425662",
+    "pis_guid": "78270ec8-11cf-4807-bf66-e6590c14a16e",
+    "pis_id": 425662,
+    "verzija_guid": "232592B0-BEA3-4241-88F1-BAD150BE9374",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2010/3/1",
+    "glasnici_u_pis": [
+      "3/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2f3d6fa052eb01ea9eb8827119492d9a4e622cd0baca9fcc37809315d27c580a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

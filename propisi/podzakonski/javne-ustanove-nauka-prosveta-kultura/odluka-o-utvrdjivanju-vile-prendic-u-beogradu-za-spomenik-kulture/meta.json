@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-utvrdjivanju-vile-prendic-u-beogradu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju Vile Prendić u Beogradu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2020. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-03-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6ad06e21-c641-4afd-9c0e-124f1a824570",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6ad06e21-c641-4afd-9c0e-124f1a824570?lawActId=430101",
+    "pis_guid": "6ad06e21-c641-4afd-9c0e-124f1a824570",
+    "pis_id": 430101,
+    "verzija_guid": "86D95261-6E93-4B96-91F3-5078A2EF2458",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2020/27/3",
+    "glasnici_u_pis": [
+      "27/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2a4a383e2501265d773c301726caf9a24006d3a33f91b8b190613e99a7e0e33c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

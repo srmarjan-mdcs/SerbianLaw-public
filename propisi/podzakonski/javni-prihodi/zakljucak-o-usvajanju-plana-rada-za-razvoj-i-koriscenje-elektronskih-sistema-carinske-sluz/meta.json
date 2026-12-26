@@ -1,0 +1,80 @@
+{
+  "id": "zakljucak-o-usvajanju-plana-rada-za-razvoj-i-koriscenje-elektronskih-sistema-carinske-sluz",
+  "naziv": "Zaključak o usvajanju Plana rada za razvoj i korišćenje elektronskih sistema carinske službe Ministarstva finansija za period 2025–2029. godine",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "carinski-zakon",
+      "clanovi": [
+        "243"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "119/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "119/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c43f4597-2045-49b8-99f6-0e7583db3868",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c43f4597-2045-49b8-99f6-0e7583db3868?lawActId=439569",
+    "pis_guid": "c43f4597-2045-49b8-99f6-0e7583db3868",
+    "pis_id": 439569,
+    "verzija_guid": "8fcae0ea-e2f9-456e-8c3a-71ab529e2568",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2025/119/1",
+    "glasnici_u_pis": [
+      "119/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ca61f6ccf22e379152002741da5aa572fcb4a159bd6afa9080918d44ded1250d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (1); njihov tekst je u prilogu, bez podele na odredbe"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

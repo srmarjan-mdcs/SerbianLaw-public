@@ -1,0 +1,67 @@
+{
+  "id": "opsta-pravila-zadruznog-saveza-jugoslavije",
+  "naziv": "Opšta pravila Zadružnog saveza Jugoslavije",
+  "vrsta": "opsta",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zadrugama",
+      "clanovi": [
+        "85"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "4. Zadruge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "25/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-05-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "25/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/40b70696-687f-407c-97b8-42e2703fc592",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/40b70696-687f-407c-97b8-42e2703fc592?lawActId=423289",
+    "pis_guid": "40b70696-687f-407c-97b8-42e2703fc592",
+    "pis_id": 423289,
+    "verzija_guid": "8452E498-D551-477B-8136-FCEE82D7981A",
+    "eli": "/eli/rep/slsrj/drugeorganizacije/pravila/1998/25/2",
+    "glasnici_u_pis": [
+      "25/1998"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "81d974874bfd65e188f21a658823f44ee489186f3a4c853107c043942a3aa6ae",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

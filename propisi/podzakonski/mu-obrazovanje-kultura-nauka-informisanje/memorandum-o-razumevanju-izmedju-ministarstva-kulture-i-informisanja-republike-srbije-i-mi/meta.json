@@ -1,0 +1,62 @@
+{
+  "id": "memorandum-o-razumevanju-izmedju-ministarstva-kulture-i-informisanja-republike-srbije-i-mi",
+  "naziv": "Memorandum o razumevanju između Ministarstva kulture i informisanja Republike Srbije i Ministarstva kulture i sporta Republike Grčke za period 2017–2021.",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.3 Akti objavljeni u periodu od 2015. do 2020."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-01-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/034f15b3-f41d-4223-85ae-b216f6af01da",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/034f15b3-f41d-4223-85ae-b216f6af01da?lawActId=424690",
+    "pis_guid": "034f15b3-f41d-4223-85ae-b216f6af01da",
+    "pis_id": 424690,
+    "verzija_guid": "66B881DB-9511-45CB-B69D-76BBAAB1FDEC",
+    "eli": null,
+    "glasnici_u_pis": [
+      "1/2018"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "df7848bdc838ac73a0c1c5dcc254c11d207b30fb6f6ffa2c5d6913bfb0a0987f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

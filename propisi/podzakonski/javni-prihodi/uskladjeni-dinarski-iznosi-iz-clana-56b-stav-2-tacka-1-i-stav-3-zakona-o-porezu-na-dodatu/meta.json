@@ -1,0 +1,66 @@
+{
+  "id": "uskladjeni-dinarski-iznosi-iz-clana-56b-stav-2-tacka-1-i-stav-3-zakona-o-porezu-na-dodatu",
+  "naziv": "Usklađeni dinarski iznosi iz člana 56b stav 2. tačka 1) i stav 3. Zakona o porezu na dodatu vrednost",
+  "vrsta": "uskladjeni",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-porezu-na-dodatu-vrednost",
+      "clanovi": [
+        "56b"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-01-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6c35451b-2804-4b38-9625-fbc670fd9a95",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6c35451b-2804-4b38-9625-fbc670fd9a95?lawActId=429797",
+    "pis_guid": "6c35451b-2804-4b38-9625-fbc670fd9a95",
+    "pis_id": 429797,
+    "verzija_guid": "203F79C7-E278-44CA-B9E6-2121636EB8B2",
+    "eli": "/eli/rep/sgrs/vlada/iznos/2020/8/1",
+    "glasnici_u_pis": [
+      "8/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "59eb6cbf1e0b4a03241919f582ae575903d3739fa007e5dd37d2cea11d659e93",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

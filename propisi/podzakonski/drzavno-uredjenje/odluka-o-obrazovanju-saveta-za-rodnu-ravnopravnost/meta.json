@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-obrazovanju-saveta-za-rodnu-ravnopravnost",
+  "naziv": "Odluka o obrazovanju Saveta za rodnu ravnopravnost",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-rodnoj-ravnopravnosti",
+      "clanovi": [
+        "60"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "32/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-04-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "32/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/733c2d98-9c45-4fb8-a25b-53c937ffefd6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/733c2d98-9c45-4fb8-a25b-53c937ffefd6?lawActId=435385",
+    "pis_guid": "733c2d98-9c45-4fb8-a25b-53c937ffefd6",
+    "pis_id": 435385,
+    "verzija_guid": "AA0BC54D-BBB7-4550-AB66-BE5411AE0D7A",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/32/1",
+    "glasnici_u_pis": [
+      "32/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "aff3cfa7fcd9e7b15daa562fca6de5c638777b8bee44a55f7a76163d627be989",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-osnivanju-apotekarske-ustanove-pristina-1998",
+  "naziv": "Odluka o osnivanju Apotekarske ustanove Priština",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "3. Osnivački akti zdravstvenih ustanova"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-02-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/79a7e22a-c8ec-4f0a-9845-f2aae498bea3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/79a7e22a-c8ec-4f0a-9845-f2aae498bea3?lawActId=425489",
+    "pis_guid": "79a7e22a-c8ec-4f0a-9845-f2aae498bea3",
+    "pis_id": 425489,
+    "verzija_guid": "2828AFD4-E9A0-4327-A225-1FBDA045BE99",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1998/3/15",
+    "glasnici_u_pis": [
+      "3/1998"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "697a94dc784149492263ddc00d0d9b47f0ae5f4fcb630561c9ec676cdda8e3aa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-planu-mreze-zdravstvenih-ustanova"
+    ]
+  }
+}

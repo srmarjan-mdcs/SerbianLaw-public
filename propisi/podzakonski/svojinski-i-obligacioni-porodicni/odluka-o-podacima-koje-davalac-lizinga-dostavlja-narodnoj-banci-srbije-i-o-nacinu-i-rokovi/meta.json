@@ -1,0 +1,98 @@
+{
+  "id": "odluka-o-podacima-koje-davalac-lizinga-dostavlja-narodnoj-banci-srbije-i-o-nacinu-i-rokovi",
+  "naziv": "Odluka o podacima koje davalac lizinga dostavlja Narodnoj banci Srbije i o načinu i rokovima dostavljanja tih podataka",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-finansijskom-lizingu",
+      "clanovi": [
+        "13g"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "11. Opšti obligacioni odnosi, finansijski lizing i faktoring"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "87/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-09-07"
+    },
+    {
+      "broj": "4/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-01-16"
+    },
+    {
+      "broj": "33/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-04-09"
+    },
+    {
+      "broj": "11/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-02-12"
+    },
+    {
+      "broj": "119/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-12-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "119/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/051d2c9f-f1e1-4fac-85c9-94d1366d9453",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/051d2c9f-f1e1-4fac-85c9-94d1366d9453?lawActId=433168",
+    "pis_guid": "051d2c9f-f1e1-4fac-85c9-94d1366d9453",
+    "pis_id": 433168,
+    "verzija_guid": "70CB8D2C-AB98-4704-A5D8-5BDAA92F1505",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2012/87/2",
+    "glasnici_u_pis": [
+      "87/2012",
+      "4/2015",
+      "33/2015",
+      "11/2021",
+      "119/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b5d0e72daea3010ac12e99aadfcb3bd6ef9ec810ad4702c01f9a64e2d5115fec",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

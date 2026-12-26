@@ -1,0 +1,68 @@
+{
+  "id": "ispravka-uredbe-komisije-ez-broj-729-2004-od-15-aprila-2004-godine-u-vezi-sa-svrstavanjem",
+  "naziv": "Ispravka Uredbe Komisije (EZ) broj 729/2004 od 15. aprila 2004. godine u vezi sa svrstavanjem određenih roba prema Kombinovanoj nomenklaturi",
+  "vrsta": "ispravka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "8. Propisi Evropske unije",
+    "8.15 Propisi objavljeni u 2012. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "118/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-12-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "118/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c75a190d-0e81-43f9-a793-bd475c48e3e2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c75a190d-0e81-43f9-a793-bd475c48e3e2?lawActId=417384",
+    "pis_guid": "c75a190d-0e81-43f9-a793-bd475c48e3e2",
+    "pis_id": 417384,
+    "verzija_guid": "B5FEAE00-C194-48AE-BE4C-0730458F3A7A",
+    "eli": "/eli/rep/sgrs/ministarstva/ispravka/2012/118/3",
+    "glasnici_u_pis": [
+      "118/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a9d4f569558c740401ddb1da8977b97fccb05d8033f441154956354a4e1f9f86",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

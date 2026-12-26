@@ -1,0 +1,77 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-negotinskog-vinogorja",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene Negotinskog vinogorja",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-06-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0dbfac7d-a3b6-41fa-8506-8959eb4ef9d5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0dbfac7d-a3b6-41fa-8506-8959eb4ef9d5?lawActId=434037",
+    "pis_guid": "0dbfac7d-a3b6-41fa-8506-8959eb4ef9d5",
+    "pis_id": 434037,
+    "verzija_guid": "D82645DF-8234-4067-B70B-BD3AF4E09594",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/65/1",
+    "glasnici_u_pis": [
+      "65/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5ce47dacf8aa35a08a7f8ed7995ebd5fc0b481657485059a54b571634b1ddc50",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva tačaka: 14"
+    }
+  ]
+}

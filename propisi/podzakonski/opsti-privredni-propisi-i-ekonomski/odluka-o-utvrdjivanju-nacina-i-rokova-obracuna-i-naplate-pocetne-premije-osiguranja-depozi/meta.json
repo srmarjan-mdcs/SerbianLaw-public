@@ -1,0 +1,76 @@
+{
+  "id": "odluka-o-utvrdjivanju-nacina-i-rokova-obracuna-i-naplate-pocetne-premije-osiguranja-depozi",
+  "naziv": "Odluka o utvrđivanju načina i rokova obračuna i naplate početne premije osiguranja depozita",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-agenciji-za-osiguranje-depozita",
+      "clanovi": [
+        "13"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-osiguranju-depozita",
+      "clanovi": [
+        "11"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-04-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f54f95ac-b5a8-4505-b4ba-4b137d36bf23",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f54f95ac-b5a8-4505-b4ba-4b137d36bf23?lawActId=423870",
+    "pis_guid": "f54f95ac-b5a8-4505-b4ba-4b137d36bf23",
+    "pis_id": 423870,
+    "verzija_guid": "5C58C4DC-CB39-4FF7-A83A-EB40FFA2752B",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2015/37/1",
+    "glasnici_u_pis": [
+      "37/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ebdc852ace7481eeb4c3ce43728d9be918b7da6ec84ae4af4d27db2072911da2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

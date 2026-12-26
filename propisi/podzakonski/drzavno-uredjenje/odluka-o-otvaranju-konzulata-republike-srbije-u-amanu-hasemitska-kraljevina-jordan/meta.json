@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-otvaranju-konzulata-republike-srbije-u-amanu-hasemitska-kraljevina-jordan",
+  "naziv": "Odluka o otvaranju Konzulata Republike Srbije u Amanu, Hašemitska Kraljevina Jordan",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-06-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "46/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d4ca4432-ac05-4da2-9ebf-53beeae217a9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d4ca4432-ac05-4da2-9ebf-53beeae217a9?lawActId=418991",
+    "pis_guid": "d4ca4432-ac05-4da2-9ebf-53beeae217a9",
+    "pis_id": 418991,
+    "verzija_guid": "E2291049-BC18-43FC-AA89-97B6C1B2BD30",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2011/46/3",
+    "glasnici_u_pis": [
+      "46/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7b0867b760a02b0b429a962f94d9e9e19e093829a40fe1c92ec4ae3cc09526c2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 893 znakova"
+    }
+  ]
+}

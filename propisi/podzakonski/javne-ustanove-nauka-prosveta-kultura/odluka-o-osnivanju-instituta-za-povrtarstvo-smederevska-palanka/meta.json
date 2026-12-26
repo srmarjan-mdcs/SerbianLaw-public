@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-osnivanju-instituta-za-povrtarstvo-smederevska-palanka",
+  "naziv": "Odluka o osnivanju Instituta za povrtarstvo Smederevska Palanka",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-naucnoistrazivackoj-delatnosti",
+      "clanovi": [
+        "35"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "4. Naučnoistraživačka delatnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-05-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1900b919-6640-48c8-b7a9-9fa1da40f024",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1900b919-6640-48c8-b7a9-9fa1da40f024?lawActId=428424",
+    "pis_guid": "1900b919-6640-48c8-b7a9-9fa1da40f024",
+    "pis_id": 428424,
+    "verzija_guid": "549D7793-539B-40FF-9DBB-D5EF87C12AD9",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/36/2",
+    "glasnici_u_pis": [
+      "36/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "451888b50394583d39ce093b5b11d034e5bff5a8b5910ec74da1568ade013266",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

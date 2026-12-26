@@ -6692,9 +6692,7 @@ o budžetu Republike Srbije za 2019. godinu
 
 <a id="cl3-st3046"></a>2.808.126.898.305
 
-#### * Prema Ugovoru o novaciji
-
-###### Član 4 – 1Službeni glasnik RS, broj 72/2019
+###### Član 4 – * Prema Ugovoru o novaciji
 
 <a id="cl4-st1"></a>Sredstva za sufinansiranje i predfinansiranje projekata u okviru Instrumenta za pretpristupnu pomoć Evropske unije u 2019. godini utvrđena su u Posebnom delu ovog zakona i odnose se na sledeće projekte:
 

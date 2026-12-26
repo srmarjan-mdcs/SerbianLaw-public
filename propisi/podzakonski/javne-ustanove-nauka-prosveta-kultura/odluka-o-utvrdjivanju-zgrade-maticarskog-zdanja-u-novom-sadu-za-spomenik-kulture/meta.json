@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-utvrdjivanju-zgrade-maticarskog-zdanja-u-novom-sadu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju zgrade Matičarskog zdanja u Novom Sadu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 1997. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c9a2825d-ed72-49b7-9665-ffc1704dcccf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c9a2825d-ed72-49b7-9665-ffc1704dcccf?lawActId=421117",
+    "pis_guid": "c9a2825d-ed72-49b7-9665-ffc1704dcccf",
+    "pis_id": 421117,
+    "verzija_guid": "33218D4B-5B8C-4AE4-AC3C-681F945E893D",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1997/37/13",
+    "glasnici_u_pis": [
+      "37/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9513fca451b8769541010476f7e04097be8566a9be4960609bf1b7631c3b3290",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[37/1997].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-izradi-regionalnog-prostornog-plana-administrativnog-podrucja-grada-beograda",
+  "naziv": "Odluka o izradi Regionalnog prostornog plana administrativnog područja grada Beograda",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 27. stav 1. i člana 35. stav 2. Zakona o planiranju i uređenju prostora i naselja („Službeni glasnik RS”, br. 44/95, 23/96, 16/97 i 46/98)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "16/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-04-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3237ff83-3c94-496b-b6b0-9d179db7a30d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3237ff83-3c94-496b-b6b0-9d179db7a30d?lawActId=418244",
+    "pis_guid": "3237ff83-3c94-496b-b6b0-9d179db7a30d",
+    "pis_id": 418244,
+    "verzija_guid": "CF289F3E-E58E-4D5C-B227-7C018B536963",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2002/16/4",
+    "glasnici_u_pis": [
+      "16/2002"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "217f234c9f06f3b95abba267a6a4779400414cf6f3b2f78c18f454f4d9d867d8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-osnivanju-prirodno-matematickog-fakulteta-u-nisu",
+  "naziv": "Odluka o osnivanju Prirodno-matematičkog fakulteta u Nišu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 14. stav 1. i člana 17. Zakona o univerzitetu („Službeni glasnik RS”, broj 20/98)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "40/1999",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1999-09-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "40/1999",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/feb093a1-ed5f-4933-8de0-9e3f30e565d9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/feb093a1-ed5f-4933-8de0-9e3f30e565d9?lawActId=417797",
+    "pis_guid": "feb093a1-ed5f-4933-8de0-9e3f30e565d9",
+    "pis_id": 417797,
+    "verzija_guid": "8A7E504B-5A5F-42BB-8C3B-C95489B4313B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1999/40/2",
+    "glasnici_u_pis": [
+      "40/1999"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fe4c385ed132225d3176ce98ecd2bcc88f981edea2529d46c98a9a38f49bed4b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

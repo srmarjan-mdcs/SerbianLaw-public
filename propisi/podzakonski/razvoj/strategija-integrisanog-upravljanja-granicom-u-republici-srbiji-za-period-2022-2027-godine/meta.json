@@ -1,0 +1,76 @@
+{
+  "id": "strategija-integrisanog-upravljanja-granicom-u-republici-srbiji-za-period-2022-2027-godine",
+  "naziv": "Strategija integrisanog upravljanja granicom u Republici Srbiji za period 2022–2027. godine",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "89/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-08-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "89/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4e79318c-5b5a-41a2-97ac-0489c1b77225",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4e79318c-5b5a-41a2-97ac-0489c1b77225?lawActId=434311",
+    "pis_guid": "4e79318c-5b5a-41a2-97ac-0489c1b77225",
+    "pis_id": 434311,
+    "verzija_guid": "69AE1413-2C7E-495D-9F24-7392C61FC3C6",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2022/89/1",
+    "glasnici_u_pis": [
+      "89/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2ab78f11278a77da5c2a153ff9845db4635fc26995150ece88f092bbec4c5a29",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

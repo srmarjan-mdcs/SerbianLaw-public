@@ -1,0 +1,62 @@
+{
+  "id": "protokol-o-saradnji-izmedju-narodne-biblioteke-srbije-ustanove-kulture-od-nacionalnog-znac",
+  "naziv": "Protokol o saradnji između Narodne biblioteke Srbije – Ustanove kulture od nacionalnog značaja i Nacionalne biblioteke Alžira",
+  "vrsta": "protokol",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.3 Akti objavljeni u periodu od 2015. do 2020."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-06-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c75ef5a1-7910-41be-b5b1-2ac4f9ebdabd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c75ef5a1-7910-41be-b5b1-2ac4f9ebdabd?lawActId=414566",
+    "pis_guid": "c75ef5a1-7910-41be-b5b1-2ac4f9ebdabd",
+    "pis_id": 414566,
+    "verzija_guid": "86F46420-B352-4DA9-9772-81D07016C156",
+    "eli": "/eli/rep/mu/ministarstva/protokol/2016/6/1",
+    "glasnici_u_pis": [
+      "6/2016"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "06423a6cf18af0e36992d83cdc593a35bcd5e5ce5426ee0899d138ef635328ca",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

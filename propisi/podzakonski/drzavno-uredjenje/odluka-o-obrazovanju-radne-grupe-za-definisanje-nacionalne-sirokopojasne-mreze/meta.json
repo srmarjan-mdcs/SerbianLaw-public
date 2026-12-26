@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-definisanje-nacionalne-sirokopojasne-mreze",
+  "naziv": "Odluka o obrazovanju Radne grupe za definisanje nacionalne širokopojasne mreže",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "52/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-06-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "52/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e22e8126-b6ea-4f77-91b6-a368238f483b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e22e8126-b6ea-4f77-91b6-a368238f483b?lawActId=410104",
+    "pis_guid": "e22e8126-b6ea-4f77-91b6-a368238f483b",
+    "pis_id": 410104,
+    "verzija_guid": "D182F7F1-4956-4164-966E-0585D0BEA8DF",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2015/52/1",
+    "glasnici_u_pis": [
+      "52/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "412d88e32649dd090a5e602589170730d151f4995b25db6e7aab8719883fba64",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

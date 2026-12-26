@@ -1,0 +1,84 @@
+{
+  "id": "odluka-o-sprovodjenju-odredaba-zakona-o-platnim-uslugama-koje-se-odnose-na-davanje-dozvola",
+  "naziv": "Odluka o sprovođenju odredaba Zakona o platnim uslugama koje se odnose na davanje dozvola i saglasnosti Narodne banke Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-platnim-uslugama",
+      "clanovi": [
+        "80",
+        "81",
+        "82",
+        "82a",
+        "104",
+        "119",
+        "127",
+        "135"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Platni sistem i platne usluge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "102/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-12-23"
+    },
+    {
+      "broj": "95/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-10-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fd066e8d-81d0-4bb0-a01e-a43808911020",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fd066e8d-81d0-4bb0-a01e-a43808911020?lawActId=439193",
+    "pis_guid": "fd066e8d-81d0-4bb0-a01e-a43808911020",
+    "pis_id": 439193,
+    "verzija_guid": "0c7d623a-dc45-42f0-af3c-0913c56a3f07",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2024/102/5",
+    "glasnici_u_pis": [
+      "102/2024",
+      "95/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b8847276359944f44b398b79044a8f19450e70b87e00c4645d9864c64df7dd60",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

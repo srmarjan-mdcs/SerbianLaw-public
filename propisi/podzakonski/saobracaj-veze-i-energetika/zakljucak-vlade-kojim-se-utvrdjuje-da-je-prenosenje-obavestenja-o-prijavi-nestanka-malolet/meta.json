@@ -1,0 +1,76 @@
+{
+  "id": "zakljucak-vlade-kojim-se-utvrdjuje-da-je-prenosenje-obavestenja-o-prijavi-nestanka-malolet",
+  "naziv": "Zaključak Vlade (kojim se utvrđuje da je prenošenje obaveštenja o prijavi nestanka maloletnog lica putem javno dostupne elektronske komunikacione usluge između lica zasnovane na korišćenju numeracije u mobilnoj elektronskoj komunikacionoj mreži, s ciljem hitnog preduzimanja mera i radnji na pronalaženju nestalog maloletnog lica, od značaja za ostvarivanje javnog interesa)",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-elektronskim-komunikacijama",
+      "clanovi": [
+        "96"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "60/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-07-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "60/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/918a59ec-f228-4c16-8dc8-89fe62de033e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/918a59ec-f228-4c16-8dc8-89fe62de033e?lawActId=435775",
+    "pis_guid": "918a59ec-f228-4c16-8dc8-89fe62de033e",
+    "pis_id": 435775,
+    "verzija_guid": "4201889B-1207-4D56-B048-50B63EEF450F",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2023/60/1",
+    "glasnici_u_pis": [
+      "60/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f63022cdc02f7ab76810cc038fb90ddd0ca2b02010e14ffb986d4b5b6b4afce4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "statut-agencije-za-osiguranje-depozita",
+  "naziv": "Statut Agencije za osiguranje depozita",
+  "vrsta": "statut",
+  "donosilac": "Upravni odbor Agencije za osiguranje depozita",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-agenciji-za-osiguranje-depozita",
+      "clanovi": [
+        "4",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "59/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-07-04"
+    },
+    {
+      "broj": "105/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-10-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "105/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f137a615-aa0e-4f1e-a9d0-76d5a1336bc6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f137a615-aa0e-4f1e-a9d0-76d5a1336bc6?lawActId=440785",
+    "pis_guid": "f137a615-aa0e-4f1e-a9d0-76d5a1336bc6",
+    "pis_id": 440785,
+    "verzija_guid": "5c0695e5-340f-4362-b27b-f172c1de0bfd",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/statut/2025/59/1",
+    "glasnici_u_pis": [
+      "59/2025",
+      "105/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5e228ef0bf6ef539a45c1b9ee9dacb0a0fb4355d45ba63d18b8cac3b3effa390",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

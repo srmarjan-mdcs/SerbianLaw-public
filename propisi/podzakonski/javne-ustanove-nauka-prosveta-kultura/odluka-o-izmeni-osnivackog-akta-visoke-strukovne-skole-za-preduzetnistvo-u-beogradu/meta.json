@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-izmeni-osnivackog-akta-visoke-strukovne-skole-za-preduzetnistvo-u-beogradu",
+  "naziv": "Odluka o izmeni osnivačkog akta Visoke strukovne škole za preduzetništvo u Beogradu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-visokom-obrazovanju",
+      "clanovi": [
+        "51"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "124/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-10-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "124/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2d83438b-642d-4433-aaf6-3f9fce95836a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2d83438b-642d-4433-aaf6-3f9fce95836a?lawActId=431041",
+    "pis_guid": "2d83438b-642d-4433-aaf6-3f9fce95836a",
+    "pis_id": 431041,
+    "verzija_guid": "DD0FA4EB-50E1-446F-A42E-B01296F949B6",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2020/124/1",
+    "glasnici_u_pis": [
+      "124/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "01f736ccd128a16af993c3306372b63445fd52735a8b2b7b6523743de033f5ba",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

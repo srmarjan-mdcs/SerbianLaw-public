@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-izmeni-osnivackog-akta-privrednog-drustva-za-rekultivaciju-i-ozelenjavanje-zemlji",
+  "naziv": "Odluka o izmeni Osnivačkog akta Privrednog društva za rekultivaciju i ozelenjavanje zemljišta „RIO”d.o.o. Kostolac",
+  "vrsta": "odluka",
+  "donosilac": "Skupština Privrednog društva za rekultivaciju i ozelenjavanje zemljišta „RIO” d.o.o. Kostolac",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "142"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "91/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-11-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "91/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/75d47b71-8a9b-44cd-a284-a098e4160c33",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/75d47b71-8a9b-44cd-a284-a098e4160c33?lawActId=418510",
+    "pis_guid": "75d47b71-8a9b-44cd-a284-a098e4160c33",
+    "pis_id": 418510,
+    "verzija_guid": "55288407-BA4E-4B70-93A2-C3D99771754E",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2016/91/1",
+    "glasnici_u_pis": [
+      "91/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4f41864618965ee3a1161ab69917cb9055f30318463ff143d204ca08f1cad9c6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

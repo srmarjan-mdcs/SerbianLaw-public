@@ -1,0 +1,60 @@
+{
+  "id": "uputstvo-o-nacinu-primene-odredaba-zakona-o-elektronskim-medijima-kojima-se-uredjuje-sopst",
+  "naziv": "Uputstvo o načinu primene odredaba Zakona o elektronskim medijima kojima se uređuje sopstvena produkcija",
+  "vrsta": "uputstvo",
+  "donosilac": "Savet Regulatornog tela za elektronske medije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-elektronskim-medijima",
+      "clanovi": [
+        "83"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "9. Informisanje i oglašavanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "43/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-05-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "43/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/03be7aa4-6ae1-4919-bec4-da8e5c0d9710",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/03be7aa4-6ae1-4919-bec4-da8e5c0d9710?lawActId=437215",
+    "pis_guid": "03be7aa4-6ae1-4919-bec4-da8e5c0d9710",
+    "pis_id": 437215,
+    "verzija_guid": "f1f1768d-9934-47ba-8af0-44b3586ce230",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/uputstvo/2024/43/1",
+    "glasnici_u_pis": [
+      "43/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b43ce581d9db2919b30c6291f211fefcd22fea96e58c7840e59b7469c4ef8837",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

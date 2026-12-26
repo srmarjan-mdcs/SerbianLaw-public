@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-dinamici-davanja-dozvola-za-priredjivanje-posebnih-igara-na-srecu-u-igracnicama",
+  "naziv": "Odluka o dinamici davanja dozvola za priređivanje posebnih igara na sreću u igračnicama",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-igrama-na-srecu",
+      "clanovi": [
+        "35"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "7. Igre na sreću"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "146/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "146/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f463b8a4-0caa-4130-b407-f4c46f47f7f7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f463b8a4-0caa-4130-b407-f4c46f47f7f7?lawActId=431216",
+    "pis_guid": "f463b8a4-0caa-4130-b407-f4c46f47f7f7",
+    "pis_id": 431216,
+    "verzija_guid": "0468DF49-BAA0-4CA4-8FD5-1F7054A58842",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2020/146/5",
+    "glasnici_u_pis": [
+      "146/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a3acfa6708273d5fbed6f8fcbeb4191394e3680a18098026a8dd25f6a8e584b5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "posebne-uzanse-o-gradjenju",
+  "naziv": "Posebne uzanse o građenju",
+  "vrsta": "posebne",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 5. Zakona o udruživanju privrednih organizacija u Privrednu komoru Jugoslavije („Službeni list SFRJ“, br, 23/72) i člana 38. stav 2. alineja šesta Statuta Privredne komore Jugoslavije, Skupština Privredne komore Jugoslavije donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "11. Opšti obligacioni odnosi, finansijski lizing i faktoring"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/1977",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1977-04-01"
+    },
+    {
+      "broj": "29/1978",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1978-05-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "29/1978",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/859fc51f-3516-454d-b592-63b5033f001b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/859fc51f-3516-454d-b592-63b5033f001b?lawActId=405473",
+    "pis_guid": "859fc51f-3516-454d-b592-63b5033f001b",
+    "pis_id": 405473,
+    "verzija_guid": "9FC736E0-C362-49B5-9669-AFC28EC94925",
+    "eli": "/eli/rep/slsfrj/drugeorganizacije/ostalo/1977/18/1",
+    "glasnici_u_pis": [
+      "18/1977",
+      "29/1978"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8136666316ff68aa91a70ad7b55965fa6f9d089a722e18a98848ca52ce532e8a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva tačaka: 20"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-sadrzaju-i-nacinu-vodjenja-evidencije-platnih-sistema",
+  "naziv": "Odluka o sadržaju i načinu vođenja evidencije platnih sistema",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-platnim-uslugama",
+      "clanovi": [
+        "165"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "59"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Platni sistem i platne usluge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-06-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/33813e40-74b6-454e-adca-b8fc20a87c89",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/33813e40-74b6-454e-adca-b8fc20a87c89?lawActId=426569",
+    "pis_guid": "33813e40-74b6-454e-adca-b8fc20a87c89",
+    "pis_id": 426569,
+    "verzija_guid": "42F41D58-D1FB-419A-8B68-85F5AD262B9F",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2015/49/6",
+    "glasnici_u_pis": [
+      "49/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a8891ddda9c535447f585b4577abafe39057af770753049aec59b8267ac51d20",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "statut-akreditacionog-tela-srbije",
+  "naziv": "Statut Akreditacionog tela Srbije",
+  "vrsta": "statut",
+  "donosilac": "Upravni odbor ATS Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-akreditaciji",
+      "clanovi": [
+        "7"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "odluka-o-izmenama-i-dopunama-osnivackog-akta-akreditacionog-tela-srbije",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "4. Kontrola predmeta od dragocenih metala i akreditacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "97/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-12-21"
+    },
+    {
+      "broj": "98/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-09-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "98/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5221a44f-9bfe-4d11-9ac1-7b94a50528eb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5221a44f-9bfe-4d11-9ac1-7b94a50528eb?lawActId=434376",
+    "pis_guid": "5221a44f-9bfe-4d11-9ac1-7b94a50528eb",
+    "pis_id": 434376,
+    "verzija_guid": "BFCD2E45-9DF4-4342-8F09-4AB80223DA8C",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/statut/2011/97/1",
+    "glasnici_u_pis": [
+      "97/2011",
+      "98/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9cacb41aa449aed61e6ac5140aa301961ef1c2f89556b4ade691da8681e82ab6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

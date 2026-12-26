@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-obrazovanju-saveta-za-dijasporu",
+  "naziv": "Odluka o obrazovanju Saveta za dijasporu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-dijaspori-i-srbima-u-regionu",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "21. Dijaspora i Srbi u regionu"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "54/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-07-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "54/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/adab3d6f-23c8-4c88-a3ca-ac1725335a47",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/adab3d6f-23c8-4c88-a3ca-ac1725335a47?lawActId=233778",
+    "pis_guid": "adab3d6f-23c8-4c88-a3ca-ac1725335a47",
+    "pis_id": 233778,
+    "verzija_guid": "04A3C88A-10F0-45CD-B2F7-3977A276BC37",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2011/54/1",
+    "glasnici_u_pis": [
+      "54/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "02fbd36771b4c2b51a69dbf059b5e26f3b1287f793d9729b9fbd6e0e04fd64d1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

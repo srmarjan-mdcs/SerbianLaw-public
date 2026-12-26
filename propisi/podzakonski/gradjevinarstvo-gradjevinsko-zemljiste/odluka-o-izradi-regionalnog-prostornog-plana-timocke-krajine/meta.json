@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-izradi-regionalnog-prostornog-plana-timocke-krajine",
+  "naziv": "Odluka o izradi Regionalnog prostornog plana Timočke krajine",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "24"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-02-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7ec31f6e-6f43-4fb0-aa67-8235bfa439e5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7ec31f6e-6f43-4fb0-aa67-8235bfa439e5?lawActId=418165",
+    "pis_guid": "7ec31f6e-6f43-4fb0-aa67-8235bfa439e5",
+    "pis_id": 418165,
+    "verzija_guid": "6BDB47BD-65FA-4D44-B5D8-1BB32BF81A26",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2009/15/6",
+    "glasnici_u_pis": [
+      "15/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "31a9d8ff7980a6d72e4085e65ea754550e7fcf47528c629aac55bdb493aeb671",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (1); njihov tekst je u prilogu, bez podele na odredbe"
+    }
+  ]
+}

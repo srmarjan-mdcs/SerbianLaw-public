@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-odredjivanju-200-godisnjice-dolaska-dositeja-obradovica-u-srbiju-kao-dogadjaja-po",
+  "naziv": "Odluka o određivanju 200 – godišnjice dolaska Dositeja Obradovića u Srbiju kao događaja povodom koga će se u 2007. godini izdati prigodni kovani novac",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "123"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "6. Izdavanje, osnovna obeležja i puštanje u opticaj novčanica, kovanog novca i prigodnog kovanog novca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "67/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-07-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "67/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/61a560ae-6358-44c7-bdcf-c08c3daf533b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/61a560ae-6358-44c7-bdcf-c08c3daf533b?lawActId=407979",
+    "pis_guid": "61a560ae-6358-44c7-bdcf-c08c3daf533b",
+    "pis_id": 407979,
+    "verzija_guid": "59CEF442-184C-4B5F-8B53-3B4F5D9C521E",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2007/67/2",
+    "glasnici_u_pis": [
+      "67/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "befe17b1c389bdf6f40a13ff0b6b6ece6adcd55aa202d323ea095003c841bd3b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

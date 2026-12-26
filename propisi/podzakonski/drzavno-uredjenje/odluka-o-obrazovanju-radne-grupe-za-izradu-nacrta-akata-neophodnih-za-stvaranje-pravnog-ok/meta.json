@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-izradu-nacrta-akata-neophodnih-za-stvaranje-pravnog-ok",
+  "naziv": "Odluka o obrazovanju Radne grupe za izradu nacrta akata neophodnih za stvaranje pravnog okvira za realizaciju projekta – Kartica pogodnosti „Za naše heroje”",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "129/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-10-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "129/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d7b5f4a4-b588-4a87-b063-91819390f2ee",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d7b5f4a4-b588-4a87-b063-91819390f2ee?lawActId=431086",
+    "pis_guid": "d7b5f4a4-b588-4a87-b063-91819390f2ee",
+    "pis_id": 431086,
+    "verzija_guid": "CB8F031E-FA0E-4880-BAA9-108CD87D53FE",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2020/129/1",
+    "glasnici_u_pis": [
+      "129/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f8265dfa230adda637c38af1a572f37cc0cca475f9a40a6bbdb0e7fc9ca965d1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

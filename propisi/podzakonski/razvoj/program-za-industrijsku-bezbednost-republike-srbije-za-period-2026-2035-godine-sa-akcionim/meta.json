@@ -1,0 +1,66 @@
+{
+  "id": "program-za-industrijsku-bezbednost-republike-srbije-za-period-2026-2035-godine-sa-akcionim",
+  "naziv": "Program za industrijsku bezbednost Republike Srbije za period 2026–2035. godine sa akcionim planom za period 2026–2030. godine",
+  "vrsta": "program",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "43/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-05-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "43/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/78b92a57-d2bb-4010-975a-bd8202f33ecf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/78b92a57-d2bb-4010-975a-bd8202f33ecf?lawActId=440089",
+    "pis_guid": "78b92a57-d2bb-4010-975a-bd8202f33ecf",
+    "pis_id": 440089,
+    "verzija_guid": "03e2c7a9-1299-4aee-981b-bbb7cb5fb43e",
+    "eli": "/eli/rep/sgrs/vlada/drugiakt/2026/43/1",
+    "glasnici_u_pis": [
+      "43/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e59986a99fb6d015ea86f915787907196251f90194c2f3f150837017c8e85b40",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

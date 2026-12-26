@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-listi-drveta-i-drvnih-proizvoda-za-koje-se-obezbedjuje-sledljivost-porekla-prilik",
+  "naziv": "Odluka o listi drveta i drvnih proizvoda za koje se obezbeđuje sledljivost porekla prilikom stavljanja na tržište",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-stavljanju-na-trziste-drveta-i-drvnih-proizvoda",
+      "clanovi": [
+        "6"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina, javne nabavke i zaštita potrošača"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-01-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1972ab2b-f49e-4d26-8c35-6d5e654dc418",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1972ab2b-f49e-4d26-8c35-6d5e654dc418?lawActId=439637",
+    "pis_guid": "1972ab2b-f49e-4d26-8c35-6d5e654dc418",
+    "pis_id": 439637,
+    "verzija_guid": "bc55e713-353a-4934-bd8c-c0bc6c10ba33",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/4/11",
+    "glasnici_u_pis": [
+      "4/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "38db9523ca7627ec093f3c06eb2169f1aa157069bd9edd70a4657787b857331e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

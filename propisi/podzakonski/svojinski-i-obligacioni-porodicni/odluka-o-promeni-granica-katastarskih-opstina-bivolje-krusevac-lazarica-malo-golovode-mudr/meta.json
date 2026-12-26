@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-promeni-granica-katastarskih-opstina-bivolje-krusevac-lazarica-malo-golovode-mudr",
+  "naziv": "Odluka o promeni granica katastarskih opština Bivolje, Kruševac, Lazarica, Malo Golovode, Mudrakovac i Pakašnica",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-03-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/254917ca-ee8d-404c-9d46-9baba3fd1466",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/254917ca-ee8d-404c-9d46-9baba3fd1466?lawActId=416947",
+    "pis_guid": "254917ca-ee8d-404c-9d46-9baba3fd1466",
+    "pis_id": 416947,
+    "verzija_guid": "3E68681D-AAFF-44B2-80D1-69E73C15CA15",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2001/21/3",
+    "glasnici_u_pis": [
+      "21/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d80f343854a07dd4170fa8818c92d8152b2c5537eaca7f0d2a198b9aaa4d6a6c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

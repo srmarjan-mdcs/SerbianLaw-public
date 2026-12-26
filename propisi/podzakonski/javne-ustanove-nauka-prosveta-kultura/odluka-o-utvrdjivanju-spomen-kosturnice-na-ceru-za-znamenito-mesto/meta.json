@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-utvrdjivanju-spomen-kosturnice-na-ceru-za-znamenito-mesto",
+  "naziv": "Odluka o utvrđivanju Spomen-kosturnice na Ceru za znamenito mesto",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju ostalih kulturnih dobara:"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "32/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "32/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/321c6f91-1a51-4244-98f5-2adcffff437a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/321c6f91-1a51-4244-98f5-2adcffff437a?lawActId=421229",
+    "pis_guid": "321c6f91-1a51-4244-98f5-2adcffff437a",
+    "pis_id": 421229,
+    "verzija_guid": "AC1B5542-C489-4373-993A-19CC9C8E2611",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2001/32/36",
+    "glasnici_u_pis": [
+      "32/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "21eec45bc94c9fea2bf7e4720bb4443c688f3483fdf771833af8f836564cf9cb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[32/2001].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

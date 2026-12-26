@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-osnovama-jedinstvene-metodologije-i-jedinstvenim-pokazateljima-za-planiranje-razv",
+  "naziv": "Odluka o osnovama jedinstvene metodologije i jedinstvenim pokazateljima za planiranje razvoja opštenarodne odbrane",
+  "vrsta": "odluka",
+  "donosilac": "Savezni izvršno veće",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 77. tačka 5. i člana 201. Zakona o opštenarodnoj odbrani („Službeni list SFRJ“, br. 21/82)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "61/1985",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1985-11-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "61/1985",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b5225e25-b503-428f-b968-49575fd0d268",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b5225e25-b503-428f-b968-49575fd0d268?lawActId=401856",
+    "pis_guid": "b5225e25-b503-428f-b968-49575fd0d268",
+    "pis_id": 401856,
+    "verzija_guid": "287755D8-E229-4A91-A544-3C454C6D1BCC",
+    "eli": "/eli/rep/slsfrj/vlada/odluka/1985/61/2",
+    "glasnici_u_pis": [
+      "61/1985"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "960f612d62e4e812bbe9bb34bc6a129b73cfef2521abc648a9467218bccd4466",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

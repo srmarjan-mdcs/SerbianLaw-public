@@ -1,0 +1,61 @@
+{
+  "id": "pismo-o-namerama-republike-bugarske-republike-grcke-i-republike-srbije-o-saradnji-u-oblast",
+  "naziv": "Pismo o namerama Republike Bugarske, Republike Grčke i Republike Srbije o saradnji u oblasti povezane i automatizovane vožnje",
+  "vrsta": "pismo",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-09-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/63d01427-1918-4435-a228-7c298af7a6f1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/63d01427-1918-4435-a228-7c298af7a6f1?lawActId=426692",
+    "pis_guid": "63d01427-1918-4435-a228-7c298af7a6f1",
+    "pis_id": 426692,
+    "verzija_guid": "943995F6-B67A-47B4-839D-80AF196DADDD",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2018/12/1",
+    "glasnici_u_pis": [
+      "12/2018"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2afb93a5ac1c22450b8c7bd15e67f3f6cac13a1a175f2e73ce5438bf4be83fbf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

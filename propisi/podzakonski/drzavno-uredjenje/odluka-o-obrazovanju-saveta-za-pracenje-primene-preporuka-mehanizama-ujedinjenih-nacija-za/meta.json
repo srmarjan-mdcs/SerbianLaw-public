@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-obrazovanju-saveta-za-pracenje-primene-preporuka-mehanizama-ujedinjenih-nacija-za",
+  "naziv": "Odluka o obrazovanju Saveta za praćenje primene preporuka mehanizama Ujedinjenih nacija za ljudska prava",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "140/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-12-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "140/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/512d700e-47e5-413b-9ca3-106ae3d40981",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/512d700e-47e5-413b-9ca3-106ae3d40981?lawActId=410120",
+    "pis_guid": "512d700e-47e5-413b-9ca3-106ae3d40981",
+    "pis_id": 410120,
+    "verzija_guid": "67B0B29B-A5C5-4B46-A2EA-4791CE407E99",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2014/140/3",
+    "glasnici_u_pis": [
+      "140/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3cdf6582f7a50a7759acb89e6a71329ecda75244f684db3a249edc20cd20436a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

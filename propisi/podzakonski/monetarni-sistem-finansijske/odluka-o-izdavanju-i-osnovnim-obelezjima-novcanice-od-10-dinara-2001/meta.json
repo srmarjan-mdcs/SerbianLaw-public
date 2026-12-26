@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-izdavanju-i-osnovnim-obelezjima-novcanice-od-10-dinara-2001",
+  "naziv": "Odluka o izdavanju i osnovnim obeležjima novčanice od 10 dinara",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 16a. stav 2. i člana 50. stav 1. Zakona o Narodnoj banci Jugoslavije (“Službeni list SRJ”, br. 32/93, 41/94, 61/95, 29/97, 44/99 i 73/2000), guverner Narodne banke Jugoslavije donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "6. Izdavanje, osnovna obeležja i puštanje u opticaj novčanica, kovanog novca i prigodnog kovanog novca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-05-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/697ea2ba-223b-474f-8e72-7d3cb4a82ef0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/697ea2ba-223b-474f-8e72-7d3cb4a82ef0?lawActId=407947",
+    "pis_guid": "697ea2ba-223b-474f-8e72-7d3cb4a82ef0",
+    "pis_id": 407947,
+    "verzija_guid": "900D37B5-F729-46E9-95A6-38B27A0B8905",
+    "eli": "/eli/rep/slsrj/narodnabanka/odluka/2001/24/1",
+    "glasnici_u_pis": [
+      "24/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6597e093a013d458eed03858603209c504cb5bab87d7dd49723527a8b0890fd2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

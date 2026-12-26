@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-primeni-posebnog-kolektivnog-ugovora-za-delatnost-putne-privrede-republike-srbije",
+  "naziv": "Odluka o primeni Posebnog kolektivnog ugovora za delatnost putne privrede Republike Srbije i na poslodavce koji nisu članovi udruženja poslodavaca – učesnika kolektivnog ugovora, a koji obavljaju pretežnu delatnost u oblasti putne privrede, osim na javna preduzeća čiji je osnivač Republika Srbija, autonomna pokrajina ili jedinica lokalne samouprave",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-radu",
+      "clanovi": [
+        "257"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "6. Kolektivni ugovori"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "75/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-09-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "75/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/121ff543-0111-4ee5-9bb7-3f0ffc91624a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/121ff543-0111-4ee5-9bb7-3f0ffc91624a?lawActId=437540",
+    "pis_guid": "121ff543-0111-4ee5-9bb7-3f0ffc91624a",
+    "pis_id": 437540,
+    "verzija_guid": "c18720f2-fee7-405d-bee6-40ef9146de4e",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2024/75/1",
+    "glasnici_u_pis": [
+      "75/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5ff1d7f3536716d050c7d60173517203fe3396f1f2e9534ff788e4f599bf30b0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

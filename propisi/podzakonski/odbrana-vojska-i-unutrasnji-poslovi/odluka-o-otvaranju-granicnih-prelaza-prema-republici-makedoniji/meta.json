@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-otvaranju-granicnih-prelaza-prema-republici-makedoniji",
+  "naziv": "Odluka o otvaranju graničnih prelaza prema Republici Makedoniji",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "10",
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "7. Državna granica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "97/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-11-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "97/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c4bb90a8-8739-4535-8eda-ae26a74e0b1a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c4bb90a8-8739-4535-8eda-ae26a74e0b1a?lawActId=425100",
+    "pis_guid": "c4bb90a8-8739-4535-8eda-ae26a74e0b1a",
+    "pis_id": 425100,
+    "verzija_guid": "13AA7EDE-93F4-4CCD-AAF7-33EE335861C7",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2005/97/4",
+    "glasnici_u_pis": [
+      "97/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "16f25967b43f9cc1eccff03fbb90f8e906f1186b37955233027fe30d02ee5c1b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

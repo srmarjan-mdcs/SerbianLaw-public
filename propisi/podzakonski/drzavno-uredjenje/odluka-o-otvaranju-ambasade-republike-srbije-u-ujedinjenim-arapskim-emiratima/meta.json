@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-otvaranju-ambasade-republike-srbije-u-ujedinjenim-arapskim-emiratima",
+  "naziv": "Odluka o otvaranju Ambasade Republike Srbije u Ujedinjenim Arapskim Emiratima",
+  "vrsta": "odluka",
+  "donosilac": "Ha osnovu člana 23. stav 1. Zakona o spoljnim poslovima („Službeni glasnik PC”, br. 116/07, 126/07 – ispravka i 41/09) i člana 43. stav 1. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US i 72/12), Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-02-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/94366ca7-d78d-4d62-abc9-b7587c09b740",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/94366ca7-d78d-4d62-abc9-b7587c09b740?lawActId=418973",
+    "pis_guid": "94366ca7-d78d-4d62-abc9-b7587c09b740",
+    "pis_id": 418973,
+    "verzija_guid": "84E6E062-0543-4F22-B0BC-9486B8E5345B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2013/13/2",
+    "glasnici_u_pis": [
+      "13/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0588fd85a49f64fae7d824a47d183bcfb2b4d4050027f758f21ebc22d0fcc61f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 889 znakova"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

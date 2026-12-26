@@ -1,0 +1,75 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-izradu-predloga-akcionog-plana-za-podizanje-kapaciteta",
+  "naziv": "Odluka o obrazovanju Radne grupe za izradu Predloga akcionog plana za podizanje kapaciteta u trgovini u zemljama zapadnog Balkana",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-05-13"
+    },
+    {
+      "broj": "91/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-11-10"
+    },
+    {
+      "broj": "2/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-01-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/40d4fc37-853c-41c3-9a77-31647ad99bcd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/40d4fc37-853c-41c3-9a77-31647ad99bcd?lawActId=420261",
+    "pis_guid": "40d4fc37-853c-41c3-9a77-31647ad99bcd",
+    "pis_id": 420261,
+    "verzija_guid": "A27ACC1D-92D5-4E83-967F-0C89D4F9ACF6",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2016/46/1",
+    "glasnici_u_pis": [
+      "46/2016",
+      "91/2016",
+      "2/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eebe68346f3ef1058152513a814ae4e4db57054b6296d6088618cf4da1c1db55",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

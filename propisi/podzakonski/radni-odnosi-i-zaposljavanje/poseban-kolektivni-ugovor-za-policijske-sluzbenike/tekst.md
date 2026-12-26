@@ -622,6 +622,34 @@ Sporazumom o produženju roka važenja Posebnog kolektivnog ugovora za policijsk
 
 <a id="cl65-st1"></a>Ugovor stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjivaće se tri godine od dana stupanja na snagu.
 
+## Odredbe koje nisu unete u prečišćen tekst: Aneks Posebnog kolektivnog ugovora za policijske službenike ("Sl. glasnik RS", br. 62/2020)
+
+###### Član 2
+
+<a id="izm-62-2020-cl2-st1"></a>Ovaj aneks je sastavni deo Posebnog kolektivnog ugovora za policijske službenike.
+
+###### Član 3
+
+<a id="izm-62-2020-cl3-st1"></a>Aneks je sačinjen u šest istovetnih primeraka, od kojih svaki od učesnika zadržava po dva primerka i smatra se zaključenim kad ga potpišu ovlašćeni predstavnici učesnika.
+
+###### Član 4
+
+<a id="izm-62-2020-cl4-st1"></a>Aneks Posebnog kolektivnog ugovora za policijske službenike stupa na snagu danom objavljivanja u ,,Službenom glasniku Republike Srbije”.
+
+## Odredbe koje nisu unete u prečišćen tekst: Aneks Posebnog kolektivnog ugovora za policijske službenike ("Sl. glasnik RS", br. 81/2021)
+
+###### Član 2
+
+<a id="izm-81-2021-cl2-st1"></a>Ovaj aneks je sastavni deo Posebnog kolektivnog ugovora za policijske službenike.
+
+###### Član 3
+
+<a id="izm-81-2021-cl3-st1"></a>Aneks je sačinjen u šest istovetnih primeraka, od kojih svaki od učesnika zadržava po dva primerka i smatra se zaključenim kad ga potpišu ovlašćeni predstavnici učesnika.
+
+###### Član 4
+
+<a id="izm-81-2021-cl4-st1"></a>Aneks Posebnog kolektivnog ugovora za policijske službenike stupa na snagu osmog dana od dana objavljivanja u ,,Službenom glasniku Republike Srbije”.
+
 ## Potpis i prilozi (posle člana 65)
 
 Broj 01-9565/19-8
@@ -645,31 +673,3 @@ Nezavisni sindikat policije
 Predsedavajući Predsedništva,
 
 Velimir Lukić, s.r.
-
-Aneks Posebnog kolektivnog ugovora za policijske službenike: „Službeni glasnik RS", broj 62/2020-7
-
-Član 2.
-
-Ovaj aneks je sastavni deo Posebnog kolektivnog ugovora za policijske službenike.
-
-Član 3.
-
-Aneks je sačinjen u šest istovetnih primeraka, od kojih svaki od učesnika zadržava po dva primerka i smatra se zaključenim kad ga potpišu ovlašćeni predstavnici učesnika.
-
-Član 4.
-
-Aneks Posebnog kolektivnog ugovora za policijske službenike stupa na snagu danom objavljivanja u ,,Službenom glasniku Republike Srbije”.
-
-Aneks Posebnog kolektivnog ugovora za policijske službenike: „Službeni glasnik RS”, broj 81/2021-3
-
-Član 2.
-
-Ovaj aneks je sastavni deo Posebnog kolektivnog ugovora za policijske službenike.
-
-Član 3.
-
-Aneks je sačinjen u šest istovetnih primeraka, od kojih svaki od učesnika zadržava po dva primerka i smatra se zaključenim kad ga potpišu ovlašćeni predstavnici učesnika.
-
-Član 4.
-
-Aneks Posebnog kolektivnog ugovora za policijske službenike stupa na snagu osmog dana od dana objavljivanja u ,,Službenom glasniku Republike Srbije”.

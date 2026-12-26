@@ -1,0 +1,65 @@
+{
+  "id": "jedinstvena-tarifa-naknada-za-emitovanje-fonograma-i-na-njima-zabelezenih-interpretacija-o",
+  "naziv": "Jedinstvena tarifa naknada za emitovanje fonograma i na njima zabeleženih interpretacija od strane javnih medijskih ustanova",
+  "vrsta": "jedinstvena",
+  "donosilac": "Upravni odbor OFPS – Organizacije proizvođača fonograma Srbije i Upravni odbor PI – Organizacija za kolektivno ostvarivanje prava interpretatora",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-autorskom-i-srodnim-pravima",
+      "clanovi": [
+        "177"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "6. Autorsko i srodna prava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-06-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ff35a08e-5006-4f04-ba9d-ab1301c26de0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ff35a08e-5006-4f04-ba9d-ab1301c26de0?lawActId=423350",
+    "pis_guid": "ff35a08e-5006-4f04-ba9d-ab1301c26de0",
+    "pis_id": 423350,
+    "verzija_guid": "109ED827-D066-4E1F-9996-695720A31136",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/tarifa/2017/63/1",
+    "glasnici_u_pis": [
+      "63/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "905f0ed87c49e0c004702aa30b8a7ff201be6b910c5558121a5f2db47904bfd5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

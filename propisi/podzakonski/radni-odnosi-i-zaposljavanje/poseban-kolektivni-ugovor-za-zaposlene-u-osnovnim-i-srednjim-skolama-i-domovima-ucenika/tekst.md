@@ -835,6 +835,22 @@ Važenje Posebnog kolektivnog ugovora za zaposlene u osnovnim i srednjim školam
 
 <a id="cl66-st1"></a>Ovaj ugovor stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
+## Odredbe koje nisu unete u prečišćen tekst: Poseban kolektivni ugovor o dopuni Posebnog kolektivnog ugovora za zaposlene u osnovnim i srednjim školama i domovima učenika ("Sl. glasnik RS", br. 92/2020)
+
+###### Član 2
+
+<a id="izm-92-2020-cl2-st1"></a>Ovaj kolektivni ugovor stupa na snagu danom objavljivanja u „Službenom glasniku Republike Srbije”.
+
+## Odredbe koje nisu unete u prečišćen tekst: Poseban kolektivni ugovor o izmenama i dopunama Posebnog kolektivnog ugovora za zaposlene u osnovnim i srednjim školama i domovima učenika ("Sl. glasnik RS", br. 13/2025)
+
+###### Član 18
+
+<a id="izm-13-2025-cl18-st1"></a>Važenje Posebnog kolektivnog ugovora za zaposlene u osnovnim i srednjim školama i domovima učenika („Službeni glasnik RS”, br. 21/15, 16/18 – dr. propis, 8/19 – dr. propis, 92/20, 27/22 – dr. propis i 123/22), sa izmenama i dopunama utvrđenim ovim ugovorom, produžava se do 5. marta 2028. godine.
+
+###### Član 19
+
+<a id="izm-13-2025-cl19-st1"></a>Ovaj ugovor stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
+
 ## Potpis i prilozi (posle člana 66)
 
 Broj 110-00-334/2014-01
@@ -854,19 +870,3 @@ Radomir Šojanović, s.r.
 Za GSPRS Nezavisnost,
 
 prof. dr Tomislav Živanović, s.r.
-
-Poseban kolektivni ugovor o dopuni Posebnog kolektivnog ugovora za zaposlene u osnovnim i srednjim školama i domovima učenika : „Službeni glasnik RS“, broj 92/2020-31
-
-Član 2.
-
-Ovaj kolektivni ugovor stupa na snagu danom objavljivanja u „Službenom glasniku Republike Srbije”.
-
-Poseban kolektivni ugovor o izmenama i dopunama Posebnog kolektivnog ugovora za zaposlene u osnovnim i srednjim školama i domovima učenika : „Službeni glasnik RS“, broj 13/2025-144
-
-Član 18.
-
-Važenje Posebnog kolektivnog ugovora za zaposlene u osnovnim i srednjim školama i domovima učenika („Službeni glasnik RS”, br. 21/15, 16/18 – dr. propis, 8/19 – dr. propis, 92/20, 27/22 – dr. propis i 123/22), sa izmenama i dopunama utvrđenim ovim ugovorom, produžava se do 5. marta 2028. godine.
-
-Član 19.
-
-Ovaj ugovor stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.

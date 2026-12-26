@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-utvrdjivanju-zbirne-izborne-liste-kandidata-za-clanove-nacionalnog-saveta-makedon",
+  "naziv": "Odluka o utvrđivanju Zbirne izborne liste kandidata za članove Nacionalnog saveta makedonske nacionalne manjine",
+  "vrsta": "odluka",
+  "donosilac": "Republička izborna komisija",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-nacionalnim-savetima-nacionalnih-manjina",
+      "clanovi": [
+        "79"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-10-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "104/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a92e25c3-aa1b-4020-9bbd-2b440e469567",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a92e25c3-aa1b-4020-9bbd-2b440e469567?lawActId=440766",
+    "pis_guid": "a92e25c3-aa1b-4020-9bbd-2b440e469567",
+    "pis_id": 440766,
+    "verzija_guid": "9f4c1380-46da-44c5-b8ab-80e2052afd93",
+    "eli": "/eli/rep/sgrs/izbornakomisija/odluka/2026/104/10",
+    "glasnici_u_pis": [
+      "104/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ae0b1a590bc77d163d278386fc7f755f21ad7a3f1a7477cff3115be7659e8e65",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

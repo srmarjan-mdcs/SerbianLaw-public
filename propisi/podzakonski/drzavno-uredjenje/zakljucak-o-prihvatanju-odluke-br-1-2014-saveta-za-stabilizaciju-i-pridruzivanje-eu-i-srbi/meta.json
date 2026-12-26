@@ -1,0 +1,70 @@
+{
+  "id": "zakljucak-o-prihvatanju-odluke-br-1-2014-saveta-za-stabilizaciju-i-pridruzivanje-eu-i-srbi",
+  "naziv": "Zaključak (o prihvatanju Odluke br. 1/2014 Saveta za stabilizaciju i pridruživanje EU i Srbije o zameni Protokola 3 Sporazuma o stabilizaciji i pridruživanju između Evropskih zajednica i njihovih država članica, sa jedne strane, i Republike Srbije, sa druge strane, o definiciji pojma `proizvodi sa poreklom` i metodama administrativne saradnje)",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-01-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/329be0b5-a416-4135-8ea3-651fb4ddee9d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/329be0b5-a416-4135-8ea3-651fb4ddee9d?lawActId=407753",
+    "pis_guid": "329be0b5-a416-4135-8ea3-651fb4ddee9d",
+    "pis_id": 407753,
+    "verzija_guid": "0E101226-7984-4B8E-A4BD-0A2C1F8EFF05",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2015/12/1",
+    "glasnici_u_pis": [
+      "12/2015"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bf034964ddd682ff75b2e2077c6c473e08b190b448bb5637d82e1578d0f8b040",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "ponovljena_numeracija",
+      "opis": "isti broj više puta u tekstu (aneks, dodatak ili greška u aktu), 2 odredaba: 1, 2"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

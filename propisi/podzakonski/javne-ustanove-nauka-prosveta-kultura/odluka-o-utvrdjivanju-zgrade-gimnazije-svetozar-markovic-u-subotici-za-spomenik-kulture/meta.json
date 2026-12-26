@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-utvrdjivanju-zgrade-gimnazije-svetozar-markovic-u-subotici-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju zgrade Gimnazije „Svetozar Marković” u Subotici za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2001. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-08-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/500ccfba-9bfe-49c5-8328-2b8b1ba57ce2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/500ccfba-9bfe-49c5-8328-2b8b1ba57ce2?lawActId=420860",
+    "pis_guid": "500ccfba-9bfe-49c5-8328-2b8b1ba57ce2",
+    "pis_id": 420860,
+    "verzija_guid": "F90063EF-4B3A-41A4-9347-7FA63CCF13A1",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2001/48/13",
+    "glasnici_u_pis": [
+      "48/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "31040683da63782011d0d9c8dd6323775b7821fe8d7ac700533922bdbd529541",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

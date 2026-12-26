@@ -1,0 +1,98 @@
+{
+  "id": "odluka-o-ogranicenju-visine-cena-i-marzi-osnovnih-zivotnih-namirnica-i-zastitne-opreme",
+  "naziv": "Odluka o ograničenju visine cena i marži osnovnih životnih namirnica i zaštitne opreme",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-trgovini",
+      "clanovi": [
+        "39"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina, javne nabavke i zaštita potrošača"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "35/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-03-18"
+    },
+    {
+      "broj": "55/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-04-14"
+    },
+    {
+      "broj": "57/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-04-16"
+    },
+    {
+      "broj": "67/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-05-08"
+    },
+    {
+      "broj": "75/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-05-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "75/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d46225e7-4f70-435a-bc41-785f92de45ec",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d46225e7-4f70-435a-bc41-785f92de45ec?lawActId=430413",
+    "pis_guid": "d46225e7-4f70-435a-bc41-785f92de45ec",
+    "pis_id": 430413,
+    "verzija_guid": "8682138E-C184-4297-AE9A-401870C0740C",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2020/35/1",
+    "glasnici_u_pis": [
+      "35/2020",
+      "55/2020",
+      "57/2020",
+      "67/2020",
+      "75/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e5ec87d6d5d1ae53276e0aadaea341ff5ddcc3b6c371ef3d76ad5f13a1d78fab",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

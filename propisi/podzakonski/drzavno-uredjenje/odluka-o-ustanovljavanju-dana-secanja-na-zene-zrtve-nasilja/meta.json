@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-ustanovljavanju-dana-secanja-na-zene-zrtve-nasilja",
+  "naziv": "Odluka o ustanovljavanju Dana sećanja na žene žrtve nasilja",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "4. Državni i drugi praznici, godišnjice i dani koji se posebno obeležavaju"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "53/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-05-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "53/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/021817db-c77e-4b4c-9928-bf0df20ccd71",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/021817db-c77e-4b4c-9928-bf0df20ccd71?lawActId=423120",
+    "pis_guid": "021817db-c77e-4b4c-9928-bf0df20ccd71",
+    "pis_id": 423120,
+    "verzija_guid": "B597A21C-561A-4393-A970-BE49B73DF5C2",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2017/53/5",
+    "glasnici_u_pis": [
+      "53/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "70514c9515a1b9e41709ffc7631dd3744d8b1108dee9d6b3b75ce31b737feb87",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 644 znakova"
+    }
+  ]
+}

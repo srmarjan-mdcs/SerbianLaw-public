@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-troskovima-finansiranja-solidarne-pomoci-korisnicima-penzija-u-paketima-sa-osnovn",
+  "naziv": "Odluka o troškovima finansiranja solidarne pomoći korisnicima penzija u paketima sa osnovnim životnim namirnicama i sredstvima za higijenu, kao i druge vrste pomoći, u cilju unapređenja standarda korisnika penzija",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor Republičkog fonda za penzijsko i invalidsko osiguranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "statut-republickog-fonda-za-penzijsko-i-invalidsko-osiguranje",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "pravilnik-o-drustvenom-standardu-korisnika-penzija-republickog-fonda-za-penzijsko-i-invali",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-01-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fe2d2cbf-e132-4db4-9582-6383ecdaf886",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fe2d2cbf-e132-4db4-9582-6383ecdaf886?lawActId=439611",
+    "pis_guid": "fe2d2cbf-e132-4db4-9582-6383ecdaf886",
+    "pis_id": 439611,
+    "verzija_guid": "b53c0222-5005-4d84-a3d5-70f25b0c4cd0",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2026/2/3",
+    "glasnici_u_pis": [
+      "2/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "375a77fa47569bbd28c7d160537c90ff6621d5bb6bc3d7a3bc7245c6a94dd7e5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-osnivanju-instituta-za-medicinu-rada-srbije-dr-dragomir-karajovic",
+  "naziv": "Odluka o osnivanju Instituta za medicinu rada Srbije „Dr Dragomir Karajović“",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "46",
+        "48"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "3. Osnivački akti zdravstvenih ustanova"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-03-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7cc10c9c-fb6f-4669-8102-7e20ae835b7a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7cc10c9c-fb6f-4669-8102-7e20ae835b7a?lawActId=425420",
+    "pis_guid": "7cc10c9c-fb6f-4669-8102-7e20ae835b7a",
+    "pis_id": 425420,
+    "verzija_guid": "643D4B58-F814-42BC-8FCC-5EFDF2992E8E",
+    "eli": null,
+    "glasnici_u_pis": [
+      "31/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "59b08914e64f2eb121d8a5aea41e037ae30e6890c286e620807873c65eeaaadd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

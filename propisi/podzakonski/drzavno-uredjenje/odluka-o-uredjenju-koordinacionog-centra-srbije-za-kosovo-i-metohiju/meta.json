@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-uredjenju-koordinacionog-centra-srbije-za-kosovo-i-metohiju",
+  "naziv": "Odluka o uređenju Koordinacionog centra Srbije za Kosovo i Metohiju",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "53/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-06-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "53/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5f22e3e9-088c-424e-a50b-5f1cf32d23a7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5f22e3e9-088c-424e-a50b-5f1cf32d23a7?lawActId=407748",
+    "pis_guid": "5f22e3e9-088c-424e-a50b-5f1cf32d23a7",
+    "pis_id": 407748,
+    "verzija_guid": "F0FE3655-B451-45E2-BD6C-8B3E02C3C2CA",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2006/53/1",
+    "glasnici_u_pis": [
+      "53/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dfdeed6a2b138f01c4aa0d2ba50c66dd9d9c42be6ef1014f02b3972e5cef1b0c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

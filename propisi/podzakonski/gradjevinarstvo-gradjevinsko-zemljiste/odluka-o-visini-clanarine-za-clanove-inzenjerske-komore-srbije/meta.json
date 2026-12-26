@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-visini-clanarine-za-clanove-inzenjerske-komore-srbije",
+  "naziv": "Odluka o visini članarine za članove Inženjerske komore Srbije",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Statut Inženjerske komore Srbije",
+      "pis_id": 428452,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "1. Planiranje i izgradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "125/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-12-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "125/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dd46a6eb-9bf8-46cc-a8e1-033d0fe782c5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dd46a6eb-9bf8-46cc-a8e1-033d0fe782c5?lawActId=433220",
+    "pis_guid": "dd46a6eb-9bf8-46cc-a8e1-033d0fe782c5",
+    "pis_id": 433220,
+    "verzija_guid": "1DA44824-0511-497E-8E6C-BF21474F3C64",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2021/125/1",
+    "glasnici_u_pis": [
+      "125/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b5b00036a72f83368031d99b69d2a93251652eac01f266d2e1316bc28d99d55a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "akcioni-plan-za-period-od-2023-do-2025-godine-za-sprovodjenje-strategije-pametne-specijali",
+  "naziv": "Akcioni plan za period od 2023. do 2025. godine, za sprovođenje Strategije pametne specijalizacije u Republici Srbiji za period od 2020. do 2027. godine",
+  "vrsta": "akcioni",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "120/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "120/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/800d2cc1-3258-4380-bd42-d824702c9b0f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/800d2cc1-3258-4380-bd42-d824702c9b0f?lawActId=436725",
+    "pis_guid": "800d2cc1-3258-4380-bd42-d824702c9b0f",
+    "pis_id": 436725,
+    "verzija_guid": "CFAA95D2-BE0F-47F3-9B93-BEAAF9EC0A92",
+    "eli": "/eli/rep/sgrs/vlada/drugiakt/2023/120/1",
+    "glasnici_u_pis": [
+      "120/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cb4f8f696928d026e2d769289c55ccb2f9d4e5b7b94cec2ba1f6ae7aaf74f534",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "nejasna_numeracija",
+      "opis": "na 3 mesta broj može pripadati i unutrašnjem spisku i tačkama akta"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

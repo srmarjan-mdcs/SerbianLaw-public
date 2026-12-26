@@ -1,0 +1,66 @@
+{
+  "id": "uskladjeni-dinarski-iznosi-posebne-naknade-za-upotrebu-javnog-puta-njegovog-dela-ili-putno",
+  "naziv": "Usklađeni dinarski iznosi posebne naknade za upotrebu javnog puta, njegovog dela ili putnog objekta propisane Zakonom o naknadama za korišćenje javnih dobara",
+  "vrsta": "uskladjeni",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-naknadama-za-koriscenje-javnih-dobara",
+      "clanovi": [
+        "273"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "3. Takse i druge dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-02-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ac2223b6-7be3-4114-a824-852a5b6aa48f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ac2223b6-7be3-4114-a824-852a5b6aa48f?lawActId=435146",
+    "pis_guid": "ac2223b6-7be3-4114-a824-852a5b6aa48f",
+    "pis_id": 435146,
+    "verzija_guid": "FF8EAFED-AE40-4BE0-9F00-0CC5E6ABF1A3",
+    "eli": "/eli/rep/sgrs/vlada/iznos/2023/15/1",
+    "glasnici_u_pis": [
+      "15/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2e17f9b887dc87aacbcbfe661cf7dd1d4d060218e13c1b4ba6a5e967f526c86a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

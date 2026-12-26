@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-promeni-granice-katastarskih-opstina-badjoglava-i-donja-mikuljana",
+  "naziv": "Odluka o promeni granice katastarskih opština Bađoglava i Donja Mikuljana",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "75/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-09-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "75/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e1f6ae29-74b8-4d62-93ef-99fd61ca9977",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e1f6ae29-74b8-4d62-93ef-99fd61ca9977?lawActId=416885",
+    "pis_guid": "e1f6ae29-74b8-4d62-93ef-99fd61ca9977",
+    "pis_id": 416885,
+    "verzija_guid": "DB22EA09-B3A0-464A-ADFF-04945CEBBB26",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2006/75/2",
+    "glasnici_u_pis": [
+      "75/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5ed1832f44951f53460b18caf2129aaa18037c42ad530bf2b893a8fb80ded3eb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

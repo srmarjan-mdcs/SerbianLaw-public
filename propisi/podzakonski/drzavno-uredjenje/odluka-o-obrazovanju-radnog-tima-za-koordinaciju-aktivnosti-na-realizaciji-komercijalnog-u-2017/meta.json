@@ -1,0 +1,85 @@
+{
+  "id": "odluka-o-obrazovanju-radnog-tima-za-koordinaciju-aktivnosti-na-realizaciji-komercijalnog-u-2017",
+  "naziv": "Odluka o obrazovanju Radnog tima za koordinaciju aktivnosti na realizaciji Komercijalnog ugovora o projektovanju i izvođenju radova na izgradnji auto-puta E-763, deonica Surčin–Obrenovac",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 25. stav 1. Uredbe o načelima za unutrašnje uređenje i sistematizaciju radnih mesta u ministarstvima, posebnim organizacijama i službama Vlade („Službeni glasnik RS”, br. 81/07 – prečišćen tekst, 69/08, 98/12 i 87/13)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-01-13"
+    },
+    {
+      "broj": "21/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-03-19"
+    },
+    {
+      "broj": "78/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "78/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1a15807b-13e0-4e3f-945a-ed8c69cd5a4b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1a15807b-13e0-4e3f-945a-ed8c69cd5a4b?lawActId=426816",
+    "pis_guid": "1a15807b-13e0-4e3f-945a-ed8c69cd5a4b",
+    "pis_id": 426816,
+    "verzija_guid": "9F83CF6F-4436-4934-83E1-A3973AE8C171",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2017/2/2",
+    "glasnici_u_pis": [
+      "2/2017",
+      "21/2018",
+      "78/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "98e2222fea212b70fee3cf1b33bfb4afd24c0400e1261b29bd9e3f6814fe5e9b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[78/2018].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-nacelima-za-unutrasnje-uredjenje-i-sistematizaciju-radnih-mesta-u-ministarstvima"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 2/2017, 21/2018; registar: 2/2017, 21/2018, 78/2018"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "strategija-razvoja-postanskih-usluga-u-srbiji",
+  "naziv": "Strategija razvoja poštanskih usluga u Srbiji",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "23/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2008-02-29"
+    },
+    {
+      "broj": "21/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-04-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/72c37d78-896c-413d-8e54-17fe84c6ceef",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/72c37d78-896c-413d-8e54-17fe84c6ceef?lawActId=425024",
+    "pis_guid": "72c37d78-896c-413d-8e54-17fe84c6ceef",
+    "pis_id": 425024,
+    "verzija_guid": "03CBF999-D380-43F0-B96B-E5638E2EB67E",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2008/23/1",
+    "glasnici_u_pis": [
+      "23/2008",
+      "21/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eaad1979ee8bd27fcb515d765f1fa7a14b1a91a6e4b103fcc2149753de9f3021",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

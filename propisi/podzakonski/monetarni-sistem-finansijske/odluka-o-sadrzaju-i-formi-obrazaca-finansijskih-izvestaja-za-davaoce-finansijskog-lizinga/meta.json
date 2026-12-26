@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-sadrzaju-i-formi-obrazaca-finansijskih-izvestaja-za-davaoce-finansijskog-lizinga",
+  "naziv": "Odluka o sadržaju i formi obrazaca finansijskih izveštaja za davaoce finansijskog lizinga",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-racunovodstvu",
+      "clanovi": [
+        "30"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "4. Računovodstvo i revizija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "117/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-12-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "117/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e034d4f8-e87c-4a29-b729-912337e099a0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e034d4f8-e87c-4a29-b729-912337e099a0?lawActId=433130",
+    "pis_guid": "e034d4f8-e87c-4a29-b729-912337e099a0",
+    "pis_id": 433130,
+    "verzija_guid": "1F56F9F1-A2CA-4259-B87D-49AA85DA9748",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2021/117/2",
+    "glasnici_u_pis": [
+      "117/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bceeba8b797f879a2e7ea40b43053933a3cd7049567ad6b44d437e8f2cf2a7d4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

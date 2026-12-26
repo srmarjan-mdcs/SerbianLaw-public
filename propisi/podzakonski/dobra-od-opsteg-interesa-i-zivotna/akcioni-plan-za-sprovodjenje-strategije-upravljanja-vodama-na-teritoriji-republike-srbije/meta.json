@@ -1,0 +1,66 @@
+{
+  "id": "akcioni-plan-za-sprovodjenje-strategije-upravljanja-vodama-na-teritoriji-republike-srbije",
+  "naziv": "Akcioni plan za sprovođenje Strategije upravljanja vodama na teritoriji Republike Srbije za 2026. godinu",
+  "vrsta": "akcioni",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "2. Vode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "67/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-07-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "67/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/43cb23cd-cdc1-4977-bd2a-fd6dee7633e2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/43cb23cd-cdc1-4977-bd2a-fd6dee7633e2?lawActId=440393",
+    "pis_guid": "43cb23cd-cdc1-4977-bd2a-fd6dee7633e2",
+    "pis_id": 440393,
+    "verzija_guid": "d65f6a87-6e4c-400a-a8f8-bffe3b22786a",
+    "eli": "/eli/rep/sgrs/vlada/drugiakt/2026/67/1",
+    "glasnici_u_pis": [
+      "67/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2dc8472f2993978eca70370586505b96d55d743e55cc95a9b861def8e09e4ccb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

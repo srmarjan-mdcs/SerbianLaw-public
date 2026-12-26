@@ -1,0 +1,83 @@
+{
+  "id": "odluka-o-broju-studenata-za-upis-u-prvu-godinu-studijskih-programa-master-strukovnih-i-aka",
+  "naziv": "Odluka o broju studenata za upis u prvu godinu studijskih programa master strukovnih i akademskih studija koji se finansiraju iz budžeta Republike Srbije za univerzitete i fakultete čiji je osnivač Republika Srbija u školskoj 2026/2027. godini",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-visokom-obrazovanju",
+      "clanovi": [
+        "99"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "69/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-07-24"
+    },
+    {
+      "broj": "92/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-09-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7a55192b-b717-4bfe-8d9c-8e20bb317329",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7a55192b-b717-4bfe-8d9c-8e20bb317329?lawActId=440658",
+    "pis_guid": "7a55192b-b717-4bfe-8d9c-8e20bb317329",
+    "pis_id": 440658,
+    "verzija_guid": "54d603e3-c472-42d9-8cb8-293aef33a5e3",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/69/1",
+    "glasnici_u_pis": [
+      "69/2026",
+      "92/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4dc46bc470dac8d4c9f53649d74cb255edc45934250ea78b287a9ceffd4ba8b3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva tačaka: 3"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-vrsti-obimu-i-nacinu-isporuke-podataka-i-dokumenata-koji-se-ustupaju-bez-naknade",
+  "naziv": "Odluka o vrsti, obimu i načinu isporuke podataka i dokumenata koji se ustupaju bez naknade državnim organima i organizacijama, organima autonomnih pokrajina i jedinicama lokalne samouprave",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor Agencije za privredne registre",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-agenciji-za-privredne-registre",
+      "clanovi": [
+        "5a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "11. Registracija privrednih subjekata"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "59/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-07-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "59/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8a53d9f6-c07a-4639-a9cc-5be4b7bde118",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8a53d9f6-c07a-4639-a9cc-5be4b7bde118?lawActId=437357",
+    "pis_guid": "8a53d9f6-c07a-4639-a9cc-5be4b7bde118",
+    "pis_id": 437357,
+    "verzija_guid": "d42e1785-4f02-450c-ac8e-155c18158fb9",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2024/59/1",
+    "glasnici_u_pis": [
+      "59/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1c4fb8dbb6a009bb6ce617b4900bbf02ee562d07323f902be007fc38dec91e00",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

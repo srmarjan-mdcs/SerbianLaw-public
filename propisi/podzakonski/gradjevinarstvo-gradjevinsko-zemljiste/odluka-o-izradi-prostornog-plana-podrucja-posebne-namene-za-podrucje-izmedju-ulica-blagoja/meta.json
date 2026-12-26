@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-za-podrucje-izmedju-ulica-blagoja",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene za područje između ulica Blagoja Parovića, Kneza Višeslava, Miloja Zakića i Vladimira Rolovića, katastarska opština Čukarica, grad Beograd",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "110/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "110/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6d543b3c-e468-46dd-b411-9f854069dbe4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6d543b3c-e468-46dd-b411-9f854069dbe4?lawActId=439370",
+    "pis_guid": "6d543b3c-e468-46dd-b411-9f854069dbe4",
+    "pis_id": 439370,
+    "verzija_guid": "8eec6235-82f7-477d-bc69-aadbc1bd0840",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2025/110/6",
+    "glasnici_u_pis": [
+      "110/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9ee39b4d7a71d98a91e6c158070e4da68d3e36e09f195e2fc8fd2ab51af9551c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

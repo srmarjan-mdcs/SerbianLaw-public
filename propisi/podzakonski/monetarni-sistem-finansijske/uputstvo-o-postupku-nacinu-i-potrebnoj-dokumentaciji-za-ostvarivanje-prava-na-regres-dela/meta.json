@@ -1,0 +1,67 @@
+{
+  "id": "uputstvo-o-postupku-nacinu-i-potrebnoj-dokumentaciji-za-ostvarivanje-prava-na-regres-dela",
+  "naziv": "Uputstvo o postupku, načinu i potrebnoj dokumentaciji za ostvarivanje prava na regres dela kamate na kredite koji se koriste za izvoz opreme i brodova i izvođenje investicionih radova u inostranstvu na kredit",
+  "vrsta": "uputstvo",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 5. Zakona o regresu dela kamate na kredite koji se koriste za izvoz opreme i brodova i izvođenje inesticionih radova u inostranstvu na kredit („Službeni list SFRJ“, br. 21/90), savezni sekretar za finansije donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "8. Kamate"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/1990",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1990-05-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "26/1990",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/11f76751-36d1-4b0a-8a43-a485d7516dee",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/11f76751-36d1-4b0a-8a43-a485d7516dee?lawActId=275371",
+    "pis_guid": "11f76751-36d1-4b0a-8a43-a485d7516dee",
+    "pis_id": 275371,
+    "verzija_guid": "C5420F8A-DA7B-49C5-9A4A-FCDF4D5A1B2F",
+    "eli": "/eli/rep/slsfrj/ministarstva/uputstvo/1990/26/1",
+    "glasnici_u_pis": [
+      "26/1990"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f5fb8338e024e15f5c4f6471980fd82b4f0a425d85edb3b5277ec8023887d729",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

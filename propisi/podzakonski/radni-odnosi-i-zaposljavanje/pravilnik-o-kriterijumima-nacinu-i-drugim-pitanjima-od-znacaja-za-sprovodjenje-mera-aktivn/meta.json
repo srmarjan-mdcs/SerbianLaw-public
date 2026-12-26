@@ -1,0 +1,112 @@
+{
+  "id": "pravilnik-o-kriterijumima-nacinu-i-drugim-pitanjima-od-znacaja-za-sprovodjenje-mera-aktivn",
+  "naziv": "Pravilnik o kriterijumima, načinu i drugim pitanjima od značaja za sprovođenje mera aktivne politike zapošljavanja",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Nacionalne službe za zapošljavanje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "statut-nacionalne-sluzbe-za-zaposljavanje",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-zaposljavanju-i-osiguranju-za-slucaj-nezaposlenosti",
+      "clanovi": [
+        "13",
+        "43",
+        "45",
+        "52",
+        "74"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-profesionalnoj-rehabilitaciji-i-zaposljavanju-osoba-sa-invaliditetom",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "3. Zapošljavanje i upućivanje zaposlenih na privremeni rad u inostranstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "102/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-12-11"
+    },
+    {
+      "broj": "5/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-01-25"
+    },
+    {
+      "broj": "9/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-02-02"
+    },
+    {
+      "broj": "73/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "73/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ec111f84-04fe-4197-8434-087b2f420ad1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ec111f84-04fe-4197-8434-087b2f420ad1?lawActId=440474",
+    "pis_guid": "ec111f84-04fe-4197-8434-087b2f420ad1",
+    "pis_id": 440474,
+    "verzija_guid": "e0d2d884-5f6f-4ece-bb62-4b9ce1ca57a8",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2015/102/1",
+    "glasnici_u_pis": [
+      "102/2015",
+      "5/2017",
+      "9/2018",
+      "73/2026"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4b44fe00988aee1cf5989616851b24f16146fcb74428f5d86331dc65f7909f6f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "ponovljena_numeracija",
+      "opis": "isti broj više puta u tekstu (aneks, dodatak ili greška u aktu), 1 odredaba: 28"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

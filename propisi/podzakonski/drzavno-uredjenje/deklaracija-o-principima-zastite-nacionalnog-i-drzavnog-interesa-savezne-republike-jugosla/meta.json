@@ -1,0 +1,67 @@
+{
+  "id": "deklaracija-o-principima-zastite-nacionalnog-i-drzavnog-interesa-savezne-republike-jugosla",
+  "naziv": "Deklaracija o principima zaštite nacionalnog i državnog interesa Savezne Republike Jugoslavije povodom eskalacije albanskog terorizma na Kosovu i Metohiji i u kopnenoj zoni bezbednosti",
+  "vrsta": "deklaracija",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "na osnovu člana 77. tačka 7) i člana 78. tačka 4) Ustava Savezne Republike Jugoslavije, Savezna skupština, na sednici Veća građana od 29. decembra 2000. godine i na sednici Veća republika od 29. decembra 2000. godine, donela je",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "6. Narodna skupština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "73/2000",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2000-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "73/2000",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/457ed0b1-f23a-41dc-bb12-9cf0ce465088",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/457ed0b1-f23a-41dc-bb12-9cf0ce465088?lawActId=422162",
+    "pis_guid": "457ed0b1-f23a-41dc-bb12-9cf0ce465088",
+    "pis_id": 422162,
+    "verzija_guid": "C7CC6767-F4FD-4491-AC48-48561BAFCC6C",
+    "eli": "/eli/rep/slsrj/skupstina/deklaracija/2000/73/1",
+    "glasnici_u_pis": [
+      "73/2000"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "aad2181dcd221126680e3b4e26c77794b2be1c5bcbbdeae4b499b700c3636d68",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

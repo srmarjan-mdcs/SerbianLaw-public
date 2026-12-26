@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-utvrdjivanju-programa-monetarne-politike-narodne-banke-srbije-u-2023-godini",
+  "naziv": "Odluka o utvrđivanju Programa monetarne politike Narodne banke Srbije u 2023. godini",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "14"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "1. Narodna banka"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "137/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-12-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "137/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/daf1548b-ca51-4a15-a610-0fa154d09ca9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/daf1548b-ca51-4a15-a610-0fa154d09ca9?lawActId=434757",
+    "pis_guid": "daf1548b-ca51-4a15-a610-0fa154d09ca9",
+    "pis_id": 434757,
+    "verzija_guid": "69765D7D-8697-48CB-B0A5-183D9D31E887",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2022/137/1",
+    "glasnici_u_pis": [
+      "137/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "035840da0b956e011a0603b834b3ab3714f65dac9a6095c36efa11f7ec110205",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

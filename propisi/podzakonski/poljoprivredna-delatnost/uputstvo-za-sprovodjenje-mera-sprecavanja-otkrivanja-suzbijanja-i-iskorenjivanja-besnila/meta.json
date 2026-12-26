@@ -1,0 +1,65 @@
+{
+  "id": "uputstvo-za-sprovodjenje-mera-sprecavanja-otkrivanja-suzbijanja-i-iskorenjivanja-besnila",
+  "naziv": "Uputstvo za sprovođenje mera sprečavanja, otkrivanja, suzbijanja i iskorenjivanja besnila",
+  "vrsta": "uputstvo",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti-zivotinja",
+      "clanovi": [
+        "7"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "2. Zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/1992",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1992-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "99/1992",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/34bf0828-ec55-48d3-b153-dc462d4400af",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/34bf0828-ec55-48d3-b153-dc462d4400af?lawActId=425787",
+    "pis_guid": "34bf0828-ec55-48d3-b153-dc462d4400af",
+    "pis_id": 425787,
+    "verzija_guid": "8631C44D-D50B-464A-8578-73F37B7E391B",
+    "eli": "/eli/rep/sgrs/ministarstva/uputstvo/1992/99/1",
+    "glasnici_u_pis": [
+      "99/1992"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6b4dbb9be0ad716a4db504b27164b073099be0f28651d961c47da033871cc538",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "nejasna_numeracija",
+      "opis": "na 1 mesta broj može pripadati i unutrašnjem spisku i tačkama akta"
+    }
+  ]
+}

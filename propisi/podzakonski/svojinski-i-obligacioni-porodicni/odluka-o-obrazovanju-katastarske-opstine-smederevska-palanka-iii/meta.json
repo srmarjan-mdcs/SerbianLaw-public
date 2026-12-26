@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-obrazovanju-katastarske-opstine-smederevska-palanka-iii",
+  "naziv": "Odluka o obrazovanju katastarske opštine Smederevska Palanka III",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-04-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6f9164de-8b12-4fc6-bd02-775d0ca944a4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6f9164de-8b12-4fc6-bd02-775d0ca944a4?lawActId=416851",
+    "pis_guid": "6f9164de-8b12-4fc6-bd02-775d0ca944a4",
+    "pis_id": 416851,
+    "verzija_guid": "730D575D-276A-43BF-87C8-5E5050E0D2FF",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2016/44/1",
+    "glasnici_u_pis": [
+      "44/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "14ca17a826f0c9adf86bcb33ddc015aafa6cf84350a2bc0712cd03b858755dfa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

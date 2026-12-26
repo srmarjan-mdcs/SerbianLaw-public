@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-promeni-sedista-muzeja-naivne-i-marginalne-umetnosti",
+  "naziv": "Odluka o promeni sedišta Muzeja naivne i marginalne umetnosti",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kulturi",
+      "clanovi": [
+        "26",
+        "27"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "10. Kultura"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-02-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7f619ad0-27f8-4d54-95f3-980db07059c0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7f619ad0-27f8-4d54-95f3-980db07059c0?lawActId=433602",
+    "pis_guid": "7f619ad0-27f8-4d54-95f3-980db07059c0",
+    "pis_id": 433602,
+    "verzija_guid": "82C4EE68-14B8-4DD9-B5AA-B0EFB41D9293",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/18/10",
+    "glasnici_u_pis": [
+      "18/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dcecdc55170c10fbf509d7b4656198d64351604d74ced2108b18db5394b6d2a3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

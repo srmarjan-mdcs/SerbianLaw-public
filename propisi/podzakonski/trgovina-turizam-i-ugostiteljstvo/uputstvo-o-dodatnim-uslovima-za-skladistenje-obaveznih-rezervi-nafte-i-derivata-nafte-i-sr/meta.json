@@ -1,0 +1,76 @@
+{
+  "id": "uputstvo-o-dodatnim-uslovima-za-skladistenje-obaveznih-rezervi-nafte-i-derivata-nafte-i-sr",
+  "naziv": "Uputstvo o dodatnim uslovima za skladištenje obaveznih rezervi nafte i derivata nafte i sredstva obezbeđenja za uskladištene obavezne rezerve kod energetskih subjekata",
+  "vrsta": "uputstvo",
+  "donosilac": "V.d. direktora Republičke direkcije za robne rezerve",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-robnim-rezervama",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "4. Robne rezerve"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "47/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-05-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "47/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/941ffb2a-2d76-45a1-91e5-39df80f5118e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/941ffb2a-2d76-45a1-91e5-39df80f5118e?lawActId=422761",
+    "pis_guid": "941ffb2a-2d76-45a1-91e5-39df80f5118e",
+    "pis_id": 422761,
+    "verzija_guid": "549A30EE-582F-4452-814E-D3810255D048",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/uputstvo/2017/47/2",
+    "glasnici_u_pis": [
+      "47/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f1455ab84fc6efcb86a34402ad6578d31f7f0294f7f0fb49a5b5b40cf0affcfd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 47/2017, 47/2017; registar: 47/2017"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

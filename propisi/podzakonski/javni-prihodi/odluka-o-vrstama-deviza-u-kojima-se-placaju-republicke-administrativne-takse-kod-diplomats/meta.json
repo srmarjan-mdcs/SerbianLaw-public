@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-vrstama-deviza-u-kojima-se-placaju-republicke-administrativne-takse-kod-diplomats",
+  "naziv": "Odluka o vrstama deviza u kojima se plaćaju republičke administrativne takse kod diplomatsko-konzularnih predstavništava Republike Srbije i o visini kursa dinara za preračunavanje dinarskih iznosa taksi u devize",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-republickim-administrativnim-taksama",
+      "clanovi": [
+        "4"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "3. Takse i druge dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "54/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "54/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/38f6a672-465c-4ad7-8553-91aa9d403bce",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/38f6a672-465c-4ad7-8553-91aa9d403bce?lawActId=440231",
+    "pis_guid": "38f6a672-465c-4ad7-8553-91aa9d403bce",
+    "pis_id": 440231,
+    "verzija_guid": "242cee1f-ba7b-4ec4-9664-3c55d81895bd",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/54/3",
+    "glasnici_u_pis": [
+      "54/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "165c380f63cc943d13aa3501c41f9dd8836d52305ebe2de2ce13adb48e8a2a17",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

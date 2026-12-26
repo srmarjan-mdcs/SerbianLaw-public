@@ -1,0 +1,115 @@
+{
+  "id": "statut-lekarske-komore-srbije",
+  "naziv": "Statut Lekarske komore Srbije",
+  "vrsta": "statut",
+  "donosilac": "Skupština Lekarske komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-komorama-zdravstvenih-radnika",
+      "clanovi": [
+        "19"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "8. Komore zdravstvenih radnika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "111/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-12-12"
+    },
+    {
+      "broj": "68/2008",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2008-07-11"
+    },
+    {
+      "broj": "14/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-03-17"
+    },
+    {
+      "broj": "36/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-05-27"
+    },
+    {
+      "broj": "43/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-06-14"
+    },
+    {
+      "broj": "22/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-03-23"
+    },
+    {
+      "broj": "70/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-07-20"
+    },
+    {
+      "broj": "63/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-05-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6482311e-822a-4372-8432-c2c6bc4d44fa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6482311e-822a-4372-8432-c2c6bc4d44fa?lawActId=434035",
+    "pis_guid": "6482311e-822a-4372-8432-c2c6bc4d44fa",
+    "pis_id": 434035,
+    "verzija_guid": "8C30DC97-E995-4CD1-8E1A-0505106D40B3",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/statut/2006/111/1",
+    "glasnici_u_pis": [
+      "111/2006",
+      "68/2008",
+      "14/2010",
+      "36/2011",
+      "43/2011",
+      "22/2012",
+      "70/2017",
+      "63/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c53e4a3c756c4d25554d582ba16a29e607998a141d94dd5b890ee728584c6e50",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

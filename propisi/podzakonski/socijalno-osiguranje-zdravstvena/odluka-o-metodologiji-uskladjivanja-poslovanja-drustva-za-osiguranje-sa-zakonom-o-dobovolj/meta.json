@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-metodologiji-uskladjivanja-poslovanja-drustva-za-osiguranje-sa-zakonom-o-dobovolj",
+  "naziv": "Odluka o metodologiji usklađivanja poslovanja društva za  osiguranje sa Zakonom o dobovoljnim penzijskim fonodovima i penzijskim planovima",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-dobrovoljnim-penzijskim-fondovima-i-penzijskim-planovima",
+      "clanovi": [
+        "76"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-03-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5e9687de-c66a-434e-8b59-2fe33e01142c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5e9687de-c66a-434e-8b59-2fe33e01142c?lawActId=423695",
+    "pis_guid": "5e9687de-c66a-434e-8b59-2fe33e01142c",
+    "pis_id": 423695,
+    "verzija_guid": "3C6EF33B-6983-4846-AA1D-8940A1588F51",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2006/27/6",
+    "glasnici_u_pis": [
+      "27/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "040e975382e8333d8a233165385e351c5fa577c7f6885007cb87bff419b9c118",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

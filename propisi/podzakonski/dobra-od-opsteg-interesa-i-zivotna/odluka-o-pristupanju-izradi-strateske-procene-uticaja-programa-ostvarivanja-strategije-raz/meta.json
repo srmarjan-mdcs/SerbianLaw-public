@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-pristupanju-izradi-strateske-procene-uticaja-programa-ostvarivanja-strategije-raz",
+  "naziv": "Odluka o pristupanju izradi Strateške procene uticaja Programa ostvarivanja Strategije razvoja energetike Republike Srbije do 2040. godine sa projekcijama do 2050. godine za period 2026–2028. godina na životnu sredinu",
+  "vrsta": "odluka",
+  "donosilac": "Ministarstvo rudarstva i energetike",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "90/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-10-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "90/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/03e19f44-3d72-45ab-9768-74e4055c9a0a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/03e19f44-3d72-45ab-9768-74e4055c9a0a?lawActId=439104",
+    "pis_guid": "03e19f44-3d72-45ab-9768-74e4055c9a0a",
+    "pis_id": 439104,
+    "verzija_guid": "734cf412-de8c-4580-b29c-6c8d7dd9f9b4",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2025/90/1",
+    "glasnici_u_pis": [
+      "90/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7e9a252cb19deff4cfd8af439288ed6803a5313a2b5c9b4fdc84efa70bd1854a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

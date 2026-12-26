@@ -709,8 +709,6 @@ o uslovima za nesmetan i bezbedan transport prirodnog gasa gasovodima pritiska v
 
 <a id="cl13-st129"></a>Rastojanje objekata iz stava 1. ovog člana od železničkih pruga meri se od spoljne ivice pružnog pojasa, a rastojanje od javnih puteva meri se od spoljne ivice zemljišnog pojasa.
 
-<a id="cl13-st130"></a>1Službeni glasnik RS, broj 87/2015
-
 ### IV. ZAŠTITA GASOVODA
 
 ###### Član 14

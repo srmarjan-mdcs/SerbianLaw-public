@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-izboru-strateskog-partnera",
+  "naziv": "Odluka o izboru strateškog partnera",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "13",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-koriscenju-obnovljivih-izvora-energije",
+      "clanovi": [
+        "88"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "93/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8ca486f8-5790-4804-9d0d-a5d01f06aa8b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8ca486f8-5790-4804-9d0d-a5d01f06aa8b?lawActId=436278",
+    "pis_guid": "8ca486f8-5790-4804-9d0d-a5d01f06aa8b",
+    "pis_id": 436278,
+    "verzija_guid": "17237C05-9B67-486C-A6EF-F99D4D8A219B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/93/1",
+    "glasnici_u_pis": [
+      "93/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f7cb7ce2c06984817dc01c56de51097720b6d8c7efd0f2dc0d34ed8a942779c5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-izboru-strateskog-partnera-za-realizaciju-projekta-izgradnje-bez-upravljanja-i-od"
+    ]
+  }
+}

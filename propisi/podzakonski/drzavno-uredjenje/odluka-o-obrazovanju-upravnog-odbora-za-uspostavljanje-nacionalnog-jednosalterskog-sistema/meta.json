@@ -1,0 +1,77 @@
+{
+  "id": "odluka-o-obrazovanju-upravnog-odbora-za-uspostavljanje-nacionalnog-jednosalterskog-sistema",
+  "naziv": "Odluka o obrazovanju Upravnog odbora za uspostavljanje Nacionalnog jednošalterskog sistema za spoljnotrgovinsko poslovanje",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-02-25"
+    },
+    {
+      "broj": "31/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4a36bd07-f43b-436c-aa15-ae7bd7896a09",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4a36bd07-f43b-436c-aa15-ae7bd7896a09?lawActId=438524",
+    "pis_guid": "4a36bd07-f43b-436c-aa15-ae7bd7896a09",
+    "pis_id": 438524,
+    "verzija_guid": "52615176-80b4-46bb-8873-2686efc2a6ff",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/27/2",
+    "glasnici_u_pis": [
+      "27/2022",
+      "31/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5dedc5d701e45d637e449890be7597c08275ae6d76055e0378db1c4292794712",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[31/2025].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 27/2022; registar: 27/2022, 31/2025"
+    }
+  ]
+}

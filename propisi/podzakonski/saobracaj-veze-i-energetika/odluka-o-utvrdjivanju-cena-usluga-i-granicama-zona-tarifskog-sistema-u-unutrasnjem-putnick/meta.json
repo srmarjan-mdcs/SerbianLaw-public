@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-utvrdjivanju-cena-usluga-i-granicama-zona-tarifskog-sistema-u-unutrasnjem-putnick",
+  "naziv": "Odluka o utvrđivanju cena usluga i granicama zona tarifskog sistema u unutrašnjem putničkom saobraćaju JP „Železnice Srbije”",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor Javnog preduzeća „Železnice Srbije”",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-preduzecima",
+      "clanovi": [
+        "20"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-03-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2fdb5fe4-6af7-475c-9dc0-1120a205daea",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2fdb5fe4-6af7-475c-9dc0-1120a205daea?lawActId=422548",
+    "pis_guid": "2fdb5fe4-6af7-475c-9dc0-1120a205daea",
+    "pis_id": 422548,
+    "verzija_guid": "C4DA13CB-384A-43DC-9C38-B7E4055C6A2F",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2010/12/1",
+    "glasnici_u_pis": [
+      "12/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "886eb3136c25fbe246b3a9c0ff1a1af1dac9eb88126f9f7dee925df75de042b3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "odluka-o-obrascu-i-nacinu-dostavljanja-godisnjeg-izvestaja-organa-javne-vlasti-o-radnjama",
+  "naziv": "Odluka o obrascu i načinu dostavljanja godišnjeg izveštaja organa javne vlasti o radnjama preduzetim u cilju primene Zakona o slobodnom pristupu informacijama od javnog značaja",
+  "vrsta": "odluka",
+  "donosilac": "Poverenik za informacije od javnog značaja i zaštitu podataka o ličnosti",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-slobodnom-pristupu-informacijama-od-javnog-znacaja",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Odluka o radu Stručne službe Poverenika za informacije od javnog značaja i zaštitu podataka o ličnosti",
+      "pis_id": 388710,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "9. Informisanje i oglašavanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-01-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/44b381d6-d22d-4819-9563-8336bf44c9f2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/44b381d6-d22d-4819-9563-8336bf44c9f2?lawActId=433474",
+    "pis_guid": "44b381d6-d22d-4819-9563-8336bf44c9f2",
+    "pis_id": 433474,
+    "verzija_guid": "D003144B-7064-4772-9D3B-2C5575599629",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2022/10/1",
+    "glasnici_u_pis": [
+      "10/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0a3518f5aa434f971b42ee5546f9e7693dbcc563d691d9dea73dc0bd4c95bef1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

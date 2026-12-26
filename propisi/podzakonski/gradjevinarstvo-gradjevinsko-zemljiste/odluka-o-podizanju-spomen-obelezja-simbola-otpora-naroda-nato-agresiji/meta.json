@@ -1,0 +1,72 @@
+{
+  "id": "odluka-o-podizanju-spomen-obelezja-simbola-otpora-naroda-nato-agresiji",
+  "naziv": "Odluka o podizanju Spomen obeležja - simbola otpora naroda NATO agresiji",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "90"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "5. Groblja i sahranjivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2000",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2000-06-09"
+    },
+    {
+      "broj": "23/2000",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2000-06-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "23/2000",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/419fe3d2-34c3-4f0f-827b-038a36c97d6b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/419fe3d2-34c3-4f0f-827b-038a36c97d6b?lawActId=425384",
+    "pis_guid": "419fe3d2-34c3-4f0f-827b-038a36c97d6b",
+    "pis_id": 425384,
+    "verzija_guid": "5AD41BD1-61AE-46E9-8855-F4E4F72F0E87",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2000/21/4",
+    "glasnici_u_pis": [
+      "21/2000",
+      "23/2000"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a3e6637b3c6ff4a9eca59bbec11ee1a940b6eddded4435a3c4b0a888d2b6b3e2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 933 znakova"
+    }
+  ]
+}

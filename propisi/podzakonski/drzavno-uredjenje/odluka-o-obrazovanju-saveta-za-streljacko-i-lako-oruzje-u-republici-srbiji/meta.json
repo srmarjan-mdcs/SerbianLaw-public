@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-obrazovanju-saveta-za-streljacko-i-lako-oruzje-u-republici-srbiji",
+  "naziv": "Odluka o obrazovanju Saveta za streljačko i lako oružje u Republici Srbiji",
+  "vrsta": "odluka",
+  "donosilac": "Ha osnovu člana 33. st. 2. i 3. Zakona o Vladi („Službeni glasnik PC”, br. 55/05, 71/05 – ispravka, 101/07, 65/08 i 16/11) i Strategije kontrole streljačkog i lakog oružja u Republici Srbiji za period 2010–2015. godine („Službeni glasnik PC”, broj 36/10), Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "81/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-11-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "81/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2a01fdde-aecb-4eec-a2e2-c9d71cbdb27a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2a01fdde-aecb-4eec-a2e2-c9d71cbdb27a?lawActId=419620",
+    "pis_guid": "2a01fdde-aecb-4eec-a2e2-c9d71cbdb27a",
+    "pis_id": 419620,
+    "verzija_guid": "92C2E0B3-B82D-4286-B173-1140B7A93393",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2011/81/2",
+    "glasnici_u_pis": [
+      "81/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1fc316223f01c521ac4cebd45be37f50864351a9ecbf792e4c245f350e8b0394",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva tačaka: 3"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

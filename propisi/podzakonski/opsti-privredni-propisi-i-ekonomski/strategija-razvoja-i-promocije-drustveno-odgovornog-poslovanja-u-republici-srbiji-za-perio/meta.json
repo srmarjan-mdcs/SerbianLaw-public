@@ -1,0 +1,69 @@
+{
+  "id": "strategija-razvoja-i-promocije-drustveno-odgovornog-poslovanja-u-republici-srbiji-za-perio",
+  "naziv": "Strategija razvoja i promocije društveno odgovornog poslovanja u Republici Srbiji za period od 2010. do 2015. godine",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "1. Privredna društva, preduzeća i preduzetnici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-07-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f207e52b-d1ea-4831-8300-92e3020d8ba5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f207e52b-d1ea-4831-8300-92e3020d8ba5?lawActId=425350",
+    "pis_guid": "f207e52b-d1ea-4831-8300-92e3020d8ba5",
+    "pis_id": 425350,
+    "verzija_guid": "B6202084-671E-4ACC-8819-0E2143913AC8",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2010/51/1",
+    "glasnici_u_pis": [
+      "51/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "29fd3fac40bf9b3d3f21c9d1422ffab1bf958e54c5a9ed613187c4c0227253c9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 2 brojeva tačaka: III-3, III-4"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

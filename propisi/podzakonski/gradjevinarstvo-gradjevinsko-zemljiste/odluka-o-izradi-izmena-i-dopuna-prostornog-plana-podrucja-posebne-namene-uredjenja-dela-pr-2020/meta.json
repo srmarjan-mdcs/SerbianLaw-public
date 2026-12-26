@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-izradi-izmena-i-dopuna-prostornog-plana-podrucja-posebne-namene-uredjenja-dela-pr-2020",
+  "naziv": "Odluka o izradi izmena i dopuna Prostornog plana područja posebne namene uređenja dela priobalja grada Beograda – područje priobalja reke Save za projekat „Beograd na vodi”",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "114/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-09-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "114/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/de843211-e908-43bc-9b05-315c4ac5a3b4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/de843211-e908-43bc-9b05-315c4ac5a3b4?lawActId=430917",
+    "pis_guid": "de843211-e908-43bc-9b05-315c4ac5a3b4",
+    "pis_id": 430917,
+    "verzija_guid": "3784E8BB-7C17-45C0-96B3-0E01382E803F",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2020/114/2",
+    "glasnici_u_pis": [
+      "114/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0b03767ed246e2c10a62255194c44877f14440fc164e0ec0eefa91b2125dc0c3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

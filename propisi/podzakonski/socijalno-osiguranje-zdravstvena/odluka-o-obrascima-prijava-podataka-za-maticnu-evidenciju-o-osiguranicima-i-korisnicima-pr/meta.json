@@ -1,0 +1,80 @@
+{
+  "id": "odluka-o-obrascima-prijava-podataka-za-maticnu-evidenciju-o-osiguranicima-i-korisnicima-pr",
+  "naziv": "Odluka o obrascima prijava podataka za matičnu evidenciju o osiguranicima i korisnicima prava iz penzijskog i invalidskog osiguranja",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "clanovi": [
+        "126"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "118/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-12-02"
+    },
+    {
+      "broj": "11/2006",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2006-02-07"
+    },
+    {
+      "broj": "54/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-08-04"
+    },
+    {
+      "broj": "44/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a9d9975e-fbee-424f-9bfe-2c0d46b1afb5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a9d9975e-fbee-424f-9bfe-2c0d46b1afb5?lawActId=426344",
+    "pis_guid": "a9d9975e-fbee-424f-9bfe-2c0d46b1afb5",
+    "pis_id": 426344,
+    "verzija_guid": "CFD31305-0B32-4D12-818A-6536F75D2059",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2003/118/3",
+    "glasnici_u_pis": [
+      "118/2003",
+      "11/2006",
+      "54/2010",
+      "44/2018"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4a806676d215500f8077ee63ed04edf4fc2316792613eea31ad8795d91f0dc0e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

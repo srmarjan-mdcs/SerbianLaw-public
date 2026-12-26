@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-izradu-plana-zastite-tajnih-podataka-za-vanredne-i-hit",
+  "naziv": "Odluka o obrazovanju Radne grupe za izradu plana zaštite tajnih podataka za vanredne i hitne slučajeve",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "75/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-10-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "75/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dd43173d-32a5-4d2d-862c-2a1760b47052",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dd43173d-32a5-4d2d-862c-2a1760b47052?lawActId=410171",
+    "pis_guid": "dd43173d-32a5-4d2d-862c-2a1760b47052",
+    "pis_id": 410171,
+    "verzija_guid": "7782FB82-6CDF-4CE3-B159-F2397193C43A",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2010/75/2",
+    "glasnici_u_pis": [
+      "75/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "64ccdc2af2b65d7a5898aa929ed8a56e6b96c6c02bdd6b4d29a4430551f8ea4a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

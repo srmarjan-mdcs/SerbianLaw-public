@@ -1,0 +1,61 @@
+{
+  "id": "memorandum-o-razumevanju-i-saradnji-na-realizaciji-infrastrukturnih-projekata-izmedju-vlad",
+  "naziv": "Memorandum o razumevanju i saradnji na realizaciji infrastrukturnih projekata između Vlade Republike Srbije i Vlade Crne Gore",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XII GRAĐEVINARSTVO",
+    "1. Izgradnja objekata"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-10-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b07e83a3-3556-432d-b184-be1740da16a7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b07e83a3-3556-432d-b184-be1740da16a7?lawActId=426788",
+    "pis_guid": "b07e83a3-3556-432d-b184-be1740da16a7",
+    "pis_id": 426788,
+    "verzija_guid": "48A4D40F-06CA-462F-BFB7-ECD6B79744B0",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2018/13/4",
+    "glasnici_u_pis": [
+      "13/2018"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "39cc943f732678fc7d5c6d5b5d9f4a530213b84415a3898d9dca13ad9c53a46a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

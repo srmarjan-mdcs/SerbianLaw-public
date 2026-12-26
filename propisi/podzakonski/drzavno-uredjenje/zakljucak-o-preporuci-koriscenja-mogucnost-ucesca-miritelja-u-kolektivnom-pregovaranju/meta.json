@@ -1,0 +1,68 @@
+{
+  "id": "zakljucak-o-preporuci-koriscenja-mogucnost-ucesca-miritelja-u-kolektivnom-pregovaranju",
+  "naziv": "Zaključak (o preporuci korišćenja mogućnost učešća miritelja u kolektivnom pregovaranju)",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "96/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "96/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c58f2e91-626c-449e-8a22-3476574fffe8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c58f2e91-626c-449e-8a22-3476574fffe8?lawActId=424187",
+    "pis_guid": "c58f2e91-626c-449e-8a22-3476574fffe8",
+    "pis_id": 424187,
+    "verzija_guid": "BC8044E4-3409-496E-A4B5-0BA89ACEB5DE",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2017/96/1",
+    "glasnici_u_pis": [
+      "96/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "26e12821095bd973f3409c0b802995498e962d25619c7e7565714dc4b7c00e5c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[96/2017].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

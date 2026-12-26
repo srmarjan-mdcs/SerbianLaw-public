@@ -1,0 +1,65 @@
+{
+  "id": "memorandum-o-razumevanju-izmedju-ministarstva-spoljnih-poslova-ministarstva-prosvete-nauke",
+  "naziv": "Memorandum o razumevanju između Ministarstva spoljnih poslova, Ministarstva prosvete, nauke i tehnološkog razvoja, Ministarstva omladine i sporta Republike Srbije i OEBS-ove Kancelarije za demokratske institucije i ljudska prava (ODIHR)",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "2. Spoljna politika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-07-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6ee65a85-caf4-4268-b5dc-b6bd3bc688bf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6ee65a85-caf4-4268-b5dc-b6bd3bc688bf?lawActId=408466",
+    "pis_guid": "6ee65a85-caf4-4268-b5dc-b6bd3bc688bf",
+    "pis_id": 408466,
+    "verzija_guid": "3C8EED26-7E2D-47ED-96B3-976C49099FF8",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2016/8/2",
+    "glasnici_u_pis": [
+      "8/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "32567078229531752df354e7f69cc31222b646c06864fd2f1ece6caa8a6a2f7c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "nejasna_numeracija",
+      "opis": "na 4 mesta broj može pripadati i unutrašnjem spisku i tačkama akta"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

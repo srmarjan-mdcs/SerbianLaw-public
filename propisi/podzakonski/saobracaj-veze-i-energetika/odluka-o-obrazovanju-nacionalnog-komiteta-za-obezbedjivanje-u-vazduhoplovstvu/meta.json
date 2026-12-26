@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-obrazovanju-nacionalnog-komiteta-za-obezbedjivanje-u-vazduhoplovstvu",
+  "naziv": "Odluka o obrazovanju Nacionalnog komiteta za obezbeđivanje u vazduhoplovstvu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "222"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-02-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/07b407c6-87f5-4b66-aa3e-194599c4e70f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/07b407c6-87f5-4b66-aa3e-194599c4e70f?lawActId=433498",
+    "pis_guid": "07b407c6-87f5-4b66-aa3e-194599c4e70f",
+    "pis_id": 433498,
+    "verzija_guid": "6446A617-2852-49B1-B1C8-C73DF6511AD9",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/12/1",
+    "glasnici_u_pis": [
+      "12/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "74e16b5111e4b3c214a860359fe73042f4e504aacded6580e0bd0f7ed6776df2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

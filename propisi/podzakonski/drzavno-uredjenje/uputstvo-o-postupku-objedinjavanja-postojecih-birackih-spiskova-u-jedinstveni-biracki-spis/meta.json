@@ -1,0 +1,59 @@
+{
+  "id": "uputstvo-o-postupku-objedinjavanja-postojecih-birackih-spiskova-u-jedinstveni-biracki-spis",
+  "naziv": "Uputstvo o postupku objedinjavanja postojećih biračkih spiskova u Jedinstveni birački spisak",
+  "vrsta": "uputstvo",
+  "donosilac": "Ministar za ljudska i manjinska prava, državnu upravu i lokalnu samoupravu",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zjbs",
+      "clanovi": [
+        "27"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "13. Izbori, referendum i narodna inicijativa"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-04-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "26/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/aad02229-0f25-4ec7-bf48-144584bf5f10",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/aad02229-0f25-4ec7-bf48-144584bf5f10?lawActId=421827",
+    "pis_guid": "aad02229-0f25-4ec7-bf48-144584bf5f10",
+    "pis_id": 421827,
+    "verzija_guid": "64898B8F-9EC3-4229-92BC-CBD58057D310",
+    "eli": "/eli/rep/sgrs/ministarstva/uputstvo/2011/26/1",
+    "glasnici_u_pis": [
+      "26/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f7f58e8c8f0dd581982d95175256691501996fda493cc93e7676a2af07540ac0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

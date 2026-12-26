@@ -1,0 +1,117 @@
+{
+  "id": "pravilnik-o-programu-obuke-za-lobistu",
+  "naziv": "Pravilnik o programu obuke za lobistu",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-lobiranju",
+      "clanovi": [
+        "13"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-sprecavanju-korupcije",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o Agenciji za borbu protiv korupcije",
+      "pis_id": 429455,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "16. Sprečavanje korupcije, zaštita uzbunjivača i lobiranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "54/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "145/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "4/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-01-20"
+    },
+    {
+      "broj": "110/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "110/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/06b421b3-a03e-4651-821c-2a105e642326",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/06b421b3-a03e-4651-821c-2a105e642326?lawActId=439382",
+    "pis_guid": "06b421b3-a03e-4651-821c-2a105e642326",
+    "pis_id": 439382,
+    "verzija_guid": "406cc461-48e1-4be0-b63a-d8fbb717b807",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2019/54/1",
+    "glasnici_u_pis": [
+      "54/2019",
+      "145/2020",
+      "4/2021",
+      "110/2025"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "be09e37fb2e0f3c3fcefd9fc5c63ebec8f495fdd5629c2bf20f0e7f1b6e0085f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[54/2019].datum_objave",
+      "sluzbeni_glasnik[145/2020].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "ponovljena_numeracija",
+      "opis": "isti broj više puta u tekstu (aneks, dodatak ili greška u aktu), 1 odredaba: 10"
+    },
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 4/2021, 110/2025; registar: 54/2019, 145/2020, 4/2021, 110/2025"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

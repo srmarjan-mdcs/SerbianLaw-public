@@ -1,0 +1,83 @@
+{
+  "id": "odluka-o-utvrdjivanju-stope-redovne-tromesecne-premije-osiguranja-depozita-fizickih-lica-p",
+  "naziv": "Odluka o utvrđivanju stope redovne tromesečne premije osiguranja depozita fizičkih lica, preduzetnika, mikro, malih i srednjih pravnih lica za 2027. godinu",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor Agencije za osiguranje depozita",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-agenciji-za-osiguranje-depozita",
+      "clanovi": [
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-osiguranju-depozita",
+      "clanovi": [
+        "12"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "statut-agencije-za-osiguranje-depozita",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "87/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-09-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "87/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2875c482-6bf2-4cd2-8b2a-9807d9769042",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2875c482-6bf2-4cd2-8b2a-9807d9769042?lawActId=440626",
+    "pis_guid": "2875c482-6bf2-4cd2-8b2a-9807d9769042",
+    "pis_id": 440626,
+    "verzija_guid": "52d1b946-12c0-4d7b-af8d-8efc9e4a42cd",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2026/87/1",
+    "glasnici_u_pis": [
+      "87/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5c50e3503f54939bf1ca761aabd0747daf63f2be1b79bbac02e0e9b4ad1f59c8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

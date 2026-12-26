@@ -1,0 +1,65 @@
+{
+  "id": "memorandum-o-razumevanju-izmedju-ministarstva-informisanja-i-telekomunikacija-republike-sr-2026",
+  "naziv": "Memorandum o razumevanju između Ministarstva informisanja i telekomunikacija Republike Srbije i Ministarstva pošte i telekomunikacija Narodne Demokratske Republike Alžir u oblasti pošte i telekomunikacija",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "5. Elektronske komunikacije i poštanski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8ea3c2c1-85c1-405f-a957-d50d59136c60",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8ea3c2c1-85c1-405f-a957-d50d59136c60?lawActId=440178",
+    "pis_guid": "8ea3c2c1-85c1-405f-a957-d50d59136c60",
+    "pis_id": 440178,
+    "verzija_guid": "23005127-6ec1-4b80-a63c-67d5d1038f49",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2026/4/4",
+    "glasnici_u_pis": [
+      "4/2026"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "35285730a70ccdad3dd43fe679c7577bcbf0a469ea3da82fafbb9898a0305890",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

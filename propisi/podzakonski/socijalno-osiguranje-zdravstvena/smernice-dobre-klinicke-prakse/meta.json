@@ -1,0 +1,66 @@
+{
+  "id": "smernice-dobre-klinicke-prakse",
+  "naziv": "Smernice dobre kliničke prakse",
+  "vrsta": "smernice",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-lekovima-i-medicinskim-sredstvima",
+      "clanovi": [
+        "26"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-07-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c5bcbba8-e34d-4c48-a34a-74b3c1f04e55",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c5bcbba8-e34d-4c48-a34a-74b3c1f04e55?lawActId=438870",
+    "pis_guid": "c5bcbba8-e34d-4c48-a34a-74b3c1f04e55",
+    "pis_id": 438870,
+    "verzija_guid": "7f666164-67b6-4c5f-b3bc-635403ec2c4d",
+    "eli": "/eli/rep/sgrs/ministarstva/drugiakt/2025/65/1",
+    "glasnici_u_pis": [
+      "65/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "92d4b2f0928e4d61808c26abec6365e18689d9428b6d1ae40a970cf7db57d115",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

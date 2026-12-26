@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-utvrdjivanju-crkve-sv-arhandjela-mihaila-u-beljini-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju crkve Sv. arhanđela Mihaila u Beljini za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2005. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "115/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-12-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "115/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0e30a2d2-7030-43ae-bb6a-66d0c70d0bfb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0e30a2d2-7030-43ae-bb6a-66d0c70d0bfb?lawActId=420769",
+    "pis_guid": "0e30a2d2-7030-43ae-bb6a-66d0c70d0bfb",
+    "pis_id": 420769,
+    "verzija_guid": "D7C4A980-332F-4FBF-874A-D6B0E338D1DC",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2005/115/8",
+    "glasnici_u_pis": [
+      "115/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b1cf249f6bf0c338949854a99ac5384643af29126cc84ebf9a5f4ac95f37293a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

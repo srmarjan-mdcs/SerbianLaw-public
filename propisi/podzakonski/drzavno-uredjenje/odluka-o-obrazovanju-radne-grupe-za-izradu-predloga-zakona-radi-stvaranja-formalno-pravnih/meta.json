@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-izradu-predloga-zakona-radi-stvaranja-formalno-pravnih",
+  "naziv": "Odluka o obrazovanju Radne grupe za izradu predloga zakona radi stvaranja formalno-pravnih uslova za postupanje nadležnih organa po prijavama o nestanku novorođene dece iz porodilišta",
+  "vrsta": "odluka",
+  "donosilac": "Narodna skupština Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "99"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-skupstini",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "6. Narodna skupština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-05-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e6d3cf44-9dec-4be7-b87c-272b4072e67c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e6d3cf44-9dec-4be7-b87c-272b4072e67c?lawActId=420251",
+    "pis_guid": "e6d3cf44-9dec-4be7-b87c-272b4072e67c",
+    "pis_id": 420251,
+    "verzija_guid": "10D080B0-1F97-47C4-BA8D-E4F4DB479DDB",
+    "eli": "/eli/rep/sgrs/skupstina/odluka/2010/30/2",
+    "glasnici_u_pis": [
+      "30/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ed8e3656ccc82d52b841bf92acf0199019ff355a23eb9a6c38f586829a3caf33",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "odluka-o-osnivanju-nacionalne-turisticke-korporacije",
+  "naziv": "Odluka o osnivanju Nacionalne turističke korporacije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-turizmu",
+      "clanovi": [
+        "24"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "104"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "2. Turizam i ugostiteljstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-07-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "50/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/79797205-1a98-4dfb-8a7c-a3a0c9876752",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/79797205-1a98-4dfb-8a7c-a3a0c9876752?lawActId=419769",
+    "pis_guid": "79797205-1a98-4dfb-8a7c-a3a0c9876752",
+    "pis_id": 419769,
+    "verzija_guid": "20907DD0-F3F0-4CCD-B85A-6D832612391B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2009/50/4",
+    "glasnici_u_pis": [
+      "50/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d4f723b0e676fa492d2c5b8e278b631f9f03f8a6186e56e97b70fb7121dfd5a4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

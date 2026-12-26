@@ -1,0 +1,65 @@
+{
+  "id": "nacionalna-strategija-o-starenju",
+  "naziv": "Nacionalna strategija o starenju",
+  "vrsta": "nacionalna",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "76/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-09-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "76/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f82e91ec-3951-4c77-a330-adb4060caf43",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f82e91ec-3951-4c77-a330-adb4060caf43?lawActId=423668",
+    "pis_guid": "f82e91ec-3951-4c77-a330-adb4060caf43",
+    "pis_id": 423668,
+    "verzija_guid": "DA54D3E5-52E9-4B76-9C1D-39951189D90B",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2006/76/1",
+    "glasnici_u_pis": [
+      "76/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dee0af7452fa096b101e61019f0942abcbaac0f2702dfb32637d58f479747fcc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}
