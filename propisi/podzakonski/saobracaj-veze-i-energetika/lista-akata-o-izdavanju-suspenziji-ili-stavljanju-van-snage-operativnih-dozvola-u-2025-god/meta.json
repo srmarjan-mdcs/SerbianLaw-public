@@ -1,0 +1,66 @@
+{
+  "id": "lista-akata-o-izdavanju-suspenziji-ili-stavljanju-van-snage-operativnih-dozvola-u-2025-god",
+  "naziv": "Lista akata o izdavanju, suspenziji ili stavljanju van snage operativnih dozvola u 2025. godini",
+  "vrsta": "lista",
+  "donosilac": "Direktor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "83"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-01-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2513cd70-6351-4e4e-a424-e8e51b6b243b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2513cd70-6351-4e4e-a424-e8e51b6b243b?lawActId=439685",
+    "pis_guid": "2513cd70-6351-4e4e-a424-e8e51b6b243b",
+    "pis_id": 439685,
+    "verzija_guid": "5ce37e7a-071a-4544-97ce-19625e79ace1",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/lista/2026/10/1",
+    "glasnici_u_pis": [
+      "10/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8612692fb2e963c3955b20b128b5b7f081cc9e1da10c7fadfbb570460da6c6b3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

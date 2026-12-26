@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-utvrdjivanju-stare-i-retke-bibliotecke-gradje-za-kulturno-dobro-od-velikog-znacaj-2014",
+  "naziv": "Odluka o utvrđivanju stare i retke bibliotečke građe za kulturno dobro od velikog značaja (0101 broj 6/5)",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor Narodne biblioteke Srbije – Ustanove kulture od nacionalnog značaja",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-staroj-i-retkoj-biblioteckoj-gradji",
+      "clanovi": [
+        "33",
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "10. Kultura"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "34/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-03-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "34/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c059a18c-3cc2-4bd6-aaf1-636bd5f62908",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c059a18c-3cc2-4bd6-aaf1-636bd5f62908?lawActId=424987",
+    "pis_guid": "c059a18c-3cc2-4bd6-aaf1-636bd5f62908",
+    "pis_id": 424987,
+    "verzija_guid": "04A08A4E-AB3E-4BA1-A1D0-2A74A6295EC1",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2014/34/3",
+    "glasnici_u_pis": [
+      "34/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ec4268b1f385fa816ef969fee25e14d31898b8d014943117476f5e3de80d8a38",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

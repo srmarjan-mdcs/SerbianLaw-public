@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-izradi-strateske-procene-uticaja-prostornog-plana-podrucja-posebne-namene-infrast-2026",
+  "naziv": "Odluka o izradi Strateške procene uticaja Prostornog plana područja posebne namene infrastrukturnog koridora brze saobraćajnice Petlja „Lajkovac” (Nepričava) – Lajkovac – Lazarevac na životnu sredinu",
+  "vrsta": "odluka",
+  "donosilac": "Agencija za prostorno planiranje i urbanizam Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4d59c593-b0b5-4830-b178-7bec938661ba",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4d59c593-b0b5-4830-b178-7bec938661ba?lawActId=439931",
+    "pis_guid": "4d59c593-b0b5-4830-b178-7bec938661ba",
+    "pis_id": 439931,
+    "verzija_guid": "e9d5c245-9ba9-4564-816b-7396e2b90d69",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2026/31/1",
+    "glasnici_u_pis": [
+      "31/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7f94548f7d42a8f136bd0c49a2f0e64141e733f0ac5dc2c9e657c27e764c6182",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

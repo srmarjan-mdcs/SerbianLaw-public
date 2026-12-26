@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-obavljanju-obracuna-i-poravnanja-platnih-kartica",
+  "naziv": "Odluka o obavljanju obračuna i poravnanja platnih kartica",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-platnom-prometu",
+      "clanovi": [
+        "39"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Platni sistem i platne usluge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-01-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/13fad0f3-8298-4d46-8208-c2dbc092012d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/13fad0f3-8298-4d46-8208-c2dbc092012d?lawActId=426046",
+    "pis_guid": "13fad0f3-8298-4d46-8208-c2dbc092012d",
+    "pis_id": 426046,
+    "verzija_guid": "3C8697FD-A177-4BE5-AA14-4C124EE859C0",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2009/4/1",
+    "glasnici_u_pis": [
+      "4/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "10ede6f3131c2f9ed5d2fadc1bf87509041bad397378b66a91ca6a9d0c52e03b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

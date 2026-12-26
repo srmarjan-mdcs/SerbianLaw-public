@@ -1,0 +1,56 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-strucnu-redakturu-prevoda-pravnih-tekovina-evropske-un",
+  "naziv": "Odluka o obrazovanju Radne grupe za stručnu redakturu prevoda pravnih tekovina Evropske unije",
+  "vrsta": "odluka",
+  "donosilac": "Ha osnovu člana 33. st. 2. i 3. Zakona o Vladi („Službeni glasnik PC”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US i 72/12), Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "115/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-12-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "115/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ea06170c-93b2-45c0-a35d-1263ffbd0c6c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ea06170c-93b2-45c0-a35d-1263ffbd0c6c?lawActId=410142",
+    "pis_guid": "ea06170c-93b2-45c0-a35d-1263ffbd0c6c",
+    "pis_id": 410142,
+    "verzija_guid": "F6FB8C92-C25E-4BC3-91F9-7E4D64140975",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2013/115/3",
+    "glasnici_u_pis": [
+      "115/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "826711c54ff75cf01310fb2996bbb700b566a0f12037672e174d36a810e980f8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

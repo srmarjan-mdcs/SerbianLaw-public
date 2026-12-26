@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-izmeni-osnivackog-akta-privrednog-drustva-za-odrzavanje-i-obezbedjivanje-objekata",
+  "naziv": "Odluka o izmeni Osnivačkog akta Privrednog društva za održavanje i obezbeđivanje objekata „Kostolac – Usluge” d.o.o. Kostolac",
+  "vrsta": "odluka",
+  "donosilac": "Skupština Privrednog društva za održavanje i obezbeđivanje objekata „Kostolac – Usluge” d.o.o. Kostolac",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "142"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-03-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/39c49723-b9d2-4213-a865-42da8ffd13c1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/39c49723-b9d2-4213-a865-42da8ffd13c1?lawActId=417944",
+    "pis_guid": "39c49723-b9d2-4213-a865-42da8ffd13c1",
+    "pis_id": 417944,
+    "verzija_guid": "144D5783-AFD2-4AF0-B9D9-73308817CE43",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2016/27/1",
+    "glasnici_u_pis": [
+      "27/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "463791d8aa028d0275279cefc4da75efcf06dc30c2df1b9aeadb4fd50408e9db",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

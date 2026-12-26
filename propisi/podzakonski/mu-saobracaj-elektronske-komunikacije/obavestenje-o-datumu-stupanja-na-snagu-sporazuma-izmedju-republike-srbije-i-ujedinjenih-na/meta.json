@@ -1,0 +1,71 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sporazuma-izmedju-republike-srbije-i-ujedinjenih-na",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sporazuma između Republike Srbije i Ujedinjenih nacija o Centralnoj kancelariji Projekta Trans-evropske železnice",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-03-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f6156a15-ade6-43f9-a0d2-264c095cbcd7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f6156a15-ade6-43f9-a0d2-264c095cbcd7?lawActId=422063",
+    "pis_guid": "f6156a15-ade6-43f9-a0d2-264c095cbcd7",
+    "pis_id": 422063,
+    "verzija_guid": "C16AB8E0-C9FD-4D7B-A6F2-04BBF92379D9",
+    "eli": null,
+    "glasnici_u_pis": [
+      "1/2017"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f742c0b76010c6800583b6a7366aea4c3e202877a1ac7f8c346aa5a05a835ec7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 577 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

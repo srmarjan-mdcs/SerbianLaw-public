@@ -1,0 +1,75 @@
+{
+  "id": "resenja-o-pocetku-obavljanja-javnobeleznicke-delatnosti-imenovanih-javnih-beleznika-br-135",
+  "naziv": "Rešenja o početku obavljanja javnobeležničke delatnosti imenovanih javnih beležnika (br. 135/2014 - 227/2014)",
+  "vrsta": "resenja",
+  "donosilac": "Predsednik Javnobeležničke komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnom-beleznistvu",
+      "clanovi": [
+        "22"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "4. Advokatura, javno beležništvo i besplatna pravna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "92/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/24945376-7276-494f-b090-830a3637a1d4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/24945376-7276-494f-b090-830a3637a1d4?lawActId=418501",
+    "pis_guid": "24945376-7276-494f-b090-830a3637a1d4",
+    "pis_id": 418501,
+    "verzija_guid": "9790423E-684F-451C-8DF0-BED6C0EFF166",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/resenje/2014/92/1",
+    "glasnici_u_pis": [
+      "92/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8193578ddfd926c62c6fdd4cef3a416651d0908cbc569c8e532f88b5a45d3e52",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[92/2014].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (92); njihov tekst je u prilogu, bez podele na odredbe"
+    },
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

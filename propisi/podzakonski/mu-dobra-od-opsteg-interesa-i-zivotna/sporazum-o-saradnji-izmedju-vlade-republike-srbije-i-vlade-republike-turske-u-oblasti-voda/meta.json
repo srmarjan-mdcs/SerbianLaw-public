@@ -1,0 +1,61 @@
+{
+  "id": "sporazum-o-saradnji-izmedju-vlade-republike-srbije-i-vlade-republike-turske-u-oblasti-voda",
+  "naziv": "Sporazum o saradnji između Vlade Republike Srbije i Vlade Republike Turske u oblasti voda",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "1. Vode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/51a7885f-80ca-47dc-9a3c-c4a405036b32",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/51a7885f-80ca-47dc-9a3c-c4a405036b32?lawActId=424305",
+    "pis_guid": "51a7885f-80ca-47dc-9a3c-c4a405036b32",
+    "pis_id": 424305,
+    "verzija_guid": "D26984C7-C82C-40DB-A901-B0EE35DEE377",
+    "eli": "/eli/rep/mu/ministarstva/sporazum/2017/10/1",
+    "glasnici_u_pis": [
+      "10/2017"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7b06cb817cc6b741429e5afea2596454819b50665c5ee6a6599b92196edf8eb8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

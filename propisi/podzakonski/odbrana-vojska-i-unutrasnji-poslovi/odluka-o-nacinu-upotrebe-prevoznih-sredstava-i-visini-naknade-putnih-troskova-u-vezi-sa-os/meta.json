@@ -1,0 +1,89 @@
+{
+  "id": "odluka-o-nacinu-upotrebe-prevoznih-sredstava-i-visini-naknade-putnih-troskova-u-vezi-sa-os",
+  "naziv": "Odluka o načinu upotrebe prevoznih sredstava i visini naknade putnih troškova u vezi sa ostvarivanjem prava iz zdravstvenog osiguranja",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenom-osiguranju",
+      "clanovi": [
+        "40",
+        "41"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "2. Vojska Srbije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/1983",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1983-04-08"
+    },
+    {
+      "broj": "15/1984",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1984-03-30"
+    },
+    {
+      "broj": "31/1985",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1985-06-28"
+    },
+    {
+      "broj": "30/1986",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1986-05-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/1986",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e7436974-5819-4d52-9b5d-5934ac5d78b0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e7436974-5819-4d52-9b5d-5934ac5d78b0?lawActId=425853",
+    "pis_guid": "e7436974-5819-4d52-9b5d-5934ac5d78b0",
+    "pis_id": 425853,
+    "verzija_guid": "5FA769D3-9B51-4182-AEE8-A606B15DAF6C",
+    "eli": "/eli/rep/slsfrj/drugeorganizacije/odluka/1983/17/2",
+    "glasnici_u_pis": [
+      "17/1983",
+      "15/1984",
+      "31/1985",
+      "30/1986"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5f989f4f599ebad51a7510ced67a56eb2a99d014e428c99dc9c49b88221c0d27",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

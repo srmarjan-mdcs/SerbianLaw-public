@@ -1,0 +1,66 @@
+{
+  "id": "izmene-i-dopune-tehnickih-propisa-koji-su-sastavni-deo-ustava-i-konvecije-medjunarodnog-sa",
+  "naziv": "Izmene i dopune tehničkih propisa koji su sastavni deo Ustava i Konvecije Međunarodnog saveza za telekomunikacije, usvojene na Svetskoj konferenciji o radio-komunikacijama 27. noovembra 2015. godine u Ženevi, Švajcarska Konfederacija",
+  "vrsta": "izmene",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "5. Elektronske komunikacije i poštanski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6acfb2ea-fe6f-41d1-a335-156edccbb035",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6acfb2ea-fe6f-41d1-a335-156edccbb035?lawActId=426112",
+    "pis_guid": "6acfb2ea-fe6f-41d1-a335-156edccbb035",
+    "pis_id": 426112,
+    "verzija_guid": "8D343557-105A-42EB-BE73-39432F5188AE",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2018/7/1",
+    "glasnici_u_pis": [
+      "7/2018"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "614d672cc367affa8998e22423b38171037a81d9629249c9cbdb0392bb892c1a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[7/2018].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

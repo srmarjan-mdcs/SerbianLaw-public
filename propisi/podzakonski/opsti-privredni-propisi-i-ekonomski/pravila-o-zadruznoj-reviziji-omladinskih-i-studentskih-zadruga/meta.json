@@ -1,0 +1,81 @@
+{
+  "id": "pravila-o-zadruznoj-reviziji-omladinskih-i-studentskih-zadruga",
+  "naziv": "Pravila o zadružnoj reviziji omladinskih i studentskih zadruga",
+  "vrsta": "pravila",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zadrugama",
+      "clanovi": [
+        "85"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "4. Zadruge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-04-24"
+    },
+    {
+      "broj": "65/1999",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1999-11-05"
+    },
+    {
+      "broj": "7/2000",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2000-02-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2000",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b1aa0924-6a8c-4323-ac0c-f3809bf37a74",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b1aa0924-6a8c-4323-ac0c-f3809bf37a74?lawActId=423291",
+    "pis_guid": "b1aa0924-6a8c-4323-ac0c-f3809bf37a74",
+    "pis_id": 423291,
+    "verzija_guid": "FFC8B968-F7AC-447C-9AC9-77872A008A29",
+    "eli": "/eli/rep/slsrj/drugeorganizacije/pravila/1998/21/1",
+    "glasnici_u_pis": [
+      "21/1998",
+      "65/1999",
+      "7/2000"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a0c2b3126b82ff15b229ddc642a90ed9ba7272add2fffbb0ea7c7c4c3fc22c67",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

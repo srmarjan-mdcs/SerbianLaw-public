@@ -1,0 +1,71 @@
+{
+  "id": "obavestenje-o-datumu-stupanju-na-snagu-sporazuma-izmedju-vlade-republike-srbije-i-vlade-re-9-2017",
+  "naziv": "Obaveštenje o datumu stupanju na snagu Sporazuma između Vlade Republike Srbije i Vlade Republike Češke o zaštiti ratnih grobova i vojnih memorijala",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XVI SOCIJALNA POLITIKA I ZAŠTITA ZDRAVLjA",
+    "4. Boračka zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-10-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6d2f8d4f-a4c3-47ab-9e47-6801022fdc4a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6d2f8d4f-a4c3-47ab-9e47-6801022fdc4a?lawActId=423977",
+    "pis_guid": "6d2f8d4f-a4c3-47ab-9e47-6801022fdc4a",
+    "pis_id": 423977,
+    "verzija_guid": "9E8C1B57-D349-442D-A81B-847D65610BF1",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2017/9/3",
+    "glasnici_u_pis": [
+      "9/2017"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eadbc86e082a9c793f2c8487ad2b7724b0cb7a51cfb4185c6d320c403b2777c2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 621 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

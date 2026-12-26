@@ -1,0 +1,77 @@
+{
+  "id": "odluka-o-ukidanju-osnovne-skole-milos-crnjanski-u-subotici",
+  "naziv": "Odluka o ukidanju Osnovne škole „Miloš Crnjanski” u Subotici",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja",
+      "clanovi": [
+        "107"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-sluzbama",
+      "clanovi": [
+        "27"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "7. Osnovno i predškolsko obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "66/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-08-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "66/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/21794a32-d589-4321-987b-740534a4d884",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/21794a32-d589-4321-987b-740534a4d884?lawActId=426616",
+    "pis_guid": "21794a32-d589-4321-987b-740534a4d884",
+    "pis_id": 426616,
+    "verzija_guid": "BB595448-868C-4A43-8AE3-5B34A4BDD6FF",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2018/66/4",
+    "glasnici_u_pis": [
+      "66/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e4073d4bd13b20f63be8d268830b5eabe7baa0aef391f06420c32eb1e01e0c98",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sporazuma-izmedju-vlade-republike-srbije-i-vlade-re-18-2015",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sporazuma između Vlade Republike Srbije i Vlade Republike Makedonije o utvrđivanju granične procedure za železnički granični prelaz Preševo–Tabanovce",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "5. Prelazak državne granice"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-10-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0c40e1cd-bf93-42de-b19c-2466e6062482",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0c40e1cd-bf93-42de-b19c-2466e6062482?lawActId=408630",
+    "pis_guid": "0c40e1cd-bf93-42de-b19c-2466e6062482",
+    "pis_id": 408630,
+    "verzija_guid": "F3409276-6868-4A19-88BA-81CC211FAAC2",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2015/18/3",
+    "glasnici_u_pis": [
+      "18/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e21360a5b1fbea62b67438b44d7b3c38111432ebd77603bbe18b7f90a9a7b8b7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 577 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

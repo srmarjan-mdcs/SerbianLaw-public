@@ -1,0 +1,76 @@
+{
+  "id": "tarifa-taksi-koje-se-placaju-direktoratu-civilnog-vazduhoplovstva-republike-srbije",
+  "naziv": "Tarifa taksi koje se plaćaju Direktoratu civilnog vazduhoplovstva Republike Srbije",
+  "vrsta": "tarifa",
+  "donosilac": "Upravni odbor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-agencijama",
+      "clanovi": [
+        "40"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "237"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "71/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-07-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "71/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/721f162f-8781-44f8-b0a1-e5edf9517046",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/721f162f-8781-44f8-b0a1-e5edf9517046?lawActId=440437",
+    "pis_guid": "721f162f-8781-44f8-b0a1-e5edf9517046",
+    "pis_id": 440437,
+    "verzija_guid": "a98a2bdc-126b-45cb-ba24-5c708df082be",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/tarifa/2026/71/1",
+    "glasnici_u_pis": [
+      "71/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fa104f4d4a13aaad811cd01ea8863106af2434eb41b5bfe3a02a4cf32877fac1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-izmeni-osnivackog-akta-javnog-preduzeca-aerodrom-ponikve-uzice",
+  "naziv": "Odluka o izmeni osnivačkog akta Javnog preduzeća „Aerodrom Ponikve” Užice",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-preduzecima",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-03-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1299e3c2-9c3a-4ff4-a8f9-ea3af5b5ac52",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1299e3c2-9c3a-4ff4-a8f9-ea3af5b5ac52?lawActId=430111",
+    "pis_guid": "1299e3c2-9c3a-4ff4-a8f9-ea3af5b5ac52",
+    "pis_id": 430111,
+    "verzija_guid": "BC0337CA-62D1-4761-954E-68AB93AC14B5",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2020/27/4",
+    "glasnici_u_pis": [
+      "27/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5f6ed5e331f4cc391381f69bd5f7468df88919d1da6a3f38231f0f2f09fdb40f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

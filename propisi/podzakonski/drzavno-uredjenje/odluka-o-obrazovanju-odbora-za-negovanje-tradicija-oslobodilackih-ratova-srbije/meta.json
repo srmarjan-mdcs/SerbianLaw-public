@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-obrazovanju-odbora-za-negovanje-tradicija-oslobodilackih-ratova-srbije",
+  "naziv": "Odluka o obrazovanju Odbora za negovanje tradicija oslobodilačkih ratova Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-02-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b5d915ae-f3ae-4830-b906-edb078654e71",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b5d915ae-f3ae-4830-b906-edb078654e71?lawActId=439740",
+    "pis_guid": "b5d915ae-f3ae-4830-b906-edb078654e71",
+    "pis_id": 439740,
+    "verzija_guid": "bb5c7392-b2e8-4b17-b5f0-ba873027263d",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/14/5",
+    "glasnici_u_pis": [
+      "14/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3c7b095ef118b48d1928a3416b8a799639cc8821c0597053a154dc36ccade3d6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "nejasna_numeracija",
+      "opis": "na 1 mesta broj može pripadati i unutrašnjem spisku i tačkama akta"
+    }
+  ]
+}

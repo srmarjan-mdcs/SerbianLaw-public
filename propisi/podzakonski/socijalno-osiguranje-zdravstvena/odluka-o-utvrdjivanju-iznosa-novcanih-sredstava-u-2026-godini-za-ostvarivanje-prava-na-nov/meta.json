@@ -1,0 +1,81 @@
+{
+  "id": "odluka-o-utvrdjivanju-iznosa-novcanih-sredstava-u-2026-godini-za-ostvarivanje-prava-na-nov",
+  "naziv": "Odluka o utvrđivanju iznosa novčanih sredstava u 2026. godini za ostvarivanje prava na novčana sredstva za izgradnju, učešće u kupovini, odnosno kupovinu porodično-stambene zgrade ili stana po osnovu rođenja deteta",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-finansijskoj-podrsci-porodici-sa-decom",
+      "clanovi": [
+        "25b"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-budzetu-republike-srbije-za-2026-godinu",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "10. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "92/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-09-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4a0dcaa5-9c98-4274-8ca2-ef8bf6b6d052",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4a0dcaa5-9c98-4274-8ca2-ef8bf6b6d052?lawActId=440657",
+    "pis_guid": "4a0dcaa5-9c98-4274-8ca2-ef8bf6b6d052",
+    "pis_id": 440657,
+    "verzija_guid": "2c50bfc3-5b79-4367-81e0-c1afcfbd2da8",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/92/3",
+    "glasnici_u_pis": [
+      "92/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cfb3e4e953806401d78585a8617b1761feb767fc4ba08c65cd932ef3e6d285b7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

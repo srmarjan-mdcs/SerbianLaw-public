@@ -1,0 +1,65 @@
+{
+  "id": "strategija-razvoja-ministarstva-unutrasnjih-poslova-za-period-2018-2023-godine",
+  "naziv": "Strategija razvoja Ministarstva unutrašnjih poslova za period 2018–2023. godine",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "4. Policija, javni red i mir i javno okupljanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "78/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-10-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "78/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a5636df5-2761-4015-855a-f7b0019c23aa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a5636df5-2761-4015-855a-f7b0019c23aa?lawActId=426811",
+    "pis_guid": "a5636df5-2761-4015-855a-f7b0019c23aa",
+    "pis_id": 426811,
+    "verzija_guid": "61001BDF-A0B4-43E0-B4B4-6FD86ED094CB",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2018/78/1",
+    "glasnici_u_pis": [
+      "78/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3dae606e5ca5122dbd2a88d60c8e81b03235602e27fb7c5e8e5e282c7de48d92",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

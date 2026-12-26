@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-unapredjenje-proizvodnje-i-trzista-rakije-u-republici",
+  "naziv": "Odluka o obrazovanju Radne grupe za unapređenje proizvodnje i tržišta rakije u Republici Srbiji",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-03-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/03178178-af15-4034-9dc5-f6e7858fb341",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/03178178-af15-4034-9dc5-f6e7858fb341?lawActId=431890",
+    "pis_guid": "03178178-af15-4034-9dc5-f6e7858fb341",
+    "pis_id": 431890,
+    "verzija_guid": "A82EB9A7-491F-4018-AF84-5C28DE887427",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/24/5",
+    "glasnici_u_pis": [
+      "24/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "32f26da09e928c1e4c1af1ee10f1e654b26aa1c9fb855b8602b2e5cabb4adbcc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

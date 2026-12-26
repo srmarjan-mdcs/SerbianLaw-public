@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-naknadi-za-rad-clanova-zalbenih-komisija-preciscen-tekst",
+  "naziv": "Odluka o naknadi za rad članova žalbenih komisija (prečišćen tekst)",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 97. Poslovnika Vlade („Službeni glasnik RS”, broj 61/06 – prečišćen tekst) i tačke 2. Odluke o izmeni Odluke o naknadi za rad članova žalbenih komisija („Službeni glasnik RS”, broj 6/07)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "29/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-03-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "29/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7207fadf-08be-4f4d-8b85-7f64a912bd6b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7207fadf-08be-4f4d-8b85-7f64a912bd6b?lawActId=424130",
+    "pis_guid": "7207fadf-08be-4f4d-8b85-7f64a912bd6b",
+    "pis_id": 424130,
+    "verzija_guid": "1FAD9431-8704-4A11-9DE0-91E87979664F",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2007/29/4",
+    "glasnici_u_pis": [
+      "29/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9115a6345567c5ac303393f810e2c1e0d2d47a85c269a5176f0db262a1c1169b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

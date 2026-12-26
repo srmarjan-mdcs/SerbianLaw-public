@@ -952,6 +952,22 @@ Sporazumom o produženju roka važenja Posebnog kolektivnog ugovora za zaposlene
 
 <a id="cl90-st1"></a>Ovaj kolektivni ugovor stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjivaće se tri godine od dana stupanja na snagu.
 
+## Odredbe koje nisu unete u prečišćen tekst: Poseban kolektivni ugovor o izmeni i dopuni Posebnog kolektivnog ugovora za zaposlene u ustanovama predškolskog vaspitanja i obrazovanja čiji je osnivač Republika Srbija, autonomna pokrajina i jedinica lokalne samouprave ("Sl. glasnik RS", br. 6/2023)
+
+###### Član 2
+
+<a id="izm-6-2023-cl2-st1"></a>Ovaj kolektivni ugovor stupa na snagu danom objavljivanja u „Službenom glasniku Republike Srbije”.
+
+## Odredbe koje nisu unete u prečišćen tekst: Poseban kolektivni ugovor o izmeni i dopuni Posebnog kolektivnog ugovora za zaposlene u ustanovama predškolskog vaspitanja i obrazovanja čiji je osnivač Republika Srbija, autonomna pokrajina i jedinica lokalne samouprave ("Sl. glasnik RS", br. 101/2026)
+
+###### Član 11
+
+<a id="izm-101-2026-cl11-st1"></a>Odredba člana 5. ovog ugovora (izmenjen član 34.) primenjuje se počev od 1. januara 2027. godine.
+
+###### Član 12
+
+<a id="izm-101-2026-cl12-st1"></a>Ovaj kolektivni ugovor stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
+
 ## Potpis i prilozi (posle člana 90)
 
 Broj 110-00-142/2020-07/1
@@ -987,21 +1003,3 @@ Za Granski sindikat prosvetnih radnika Srbije „Nezavisnost”
 Predsednik,
 
 prof. dr Tomislav Živanović, s.r.
-
-Poseban kolektivni ugovor o izmeni i dopuni Posebnog kolektivnog ugovora za zaposlene u ustanovama predškolskog vaspitanja i obrazovanja čiji je osnivač Republika Srbija, autonomna pokrajina i jedinica lokalne samouprave: "Službeni glasnik RS", broj 6/2023-73
-
-Član 2.
-
-Ovaj kolektivni ugovor stupa na snagu danom objavljivanja u „Službenom glasniku Republike Srbije”.
-
-Poseban kolektivni ugovor o izmeni i dopuni Posebnog kolektivnog ugovora za zaposlene u ustanovama predškolskog vaspitanja i obrazovanja čiji je osnivač Republika Srbija, autonomna pokrajina i jedinica lokalne samouprave: "Službeni glasnik RS", broj 101/2026-286
-
-PRELAZNE I ZAVRŠNE ODREDBE
-
-Član 11.
-
-Odredba člana 5. ovog ugovora (izmenjen član 34.) primenjuje se počev od 1. januara 2027. godine.
-
-Član 12.
-
-Ovaj kolektivni ugovor stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.

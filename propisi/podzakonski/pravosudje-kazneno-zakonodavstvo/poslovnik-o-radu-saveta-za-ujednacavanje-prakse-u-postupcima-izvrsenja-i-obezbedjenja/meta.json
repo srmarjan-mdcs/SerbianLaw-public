@@ -1,0 +1,65 @@
+{
+  "id": "poslovnik-o-radu-saveta-za-ujednacavanje-prakse-u-postupcima-izvrsenja-i-obezbedjenja",
+  "naziv": "Poslovnik o radu Saveta za ujednačavanje prakse u postupcima izvršenja i obezbeđenja",
+  "vrsta": "poslovnik",
+  "donosilac": "Izvršni odbor Komore javnih izvršitelja (u daljem tekstu: Izvršni odbor)",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-izvrsenju-i-obezbedjenju",
+      "clanovi": [
+        "518"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "11. Postupci u oblasti građanskog prava, upravni i ostali postupci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-03-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fdc7eaba-dd99-40a2-8549-163a6ab6a38d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fdc7eaba-dd99-40a2-8549-163a6ab6a38d?lawActId=424993",
+    "pis_guid": "fdc7eaba-dd99-40a2-8549-163a6ab6a38d",
+    "pis_id": 424993,
+    "verzija_guid": "A72F3EC1-4F97-414D-8A56-4FB24215217E",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/poslovnik/2018/19/1",
+    "glasnici_u_pis": [
+      "19/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "80fef1de68cb96b6e7247feee5e3bb38cf693f6cdb61e29d7847663b9c37bb1c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

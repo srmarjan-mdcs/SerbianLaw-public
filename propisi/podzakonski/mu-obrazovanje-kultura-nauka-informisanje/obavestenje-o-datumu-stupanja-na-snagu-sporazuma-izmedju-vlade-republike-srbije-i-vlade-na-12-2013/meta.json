@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sporazuma-izmedju-vlade-republike-srbije-i-vlade-na-12-2013",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sporazuma između Vlade Republike Srbije i Vlade Narodne Demokratske Republike Laos o saradnji u oblasti kulture i obrazovanja",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.4 Akti objavljeni u periodu od 2005. do 2014."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-10-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0779f322-164b-45f1-b0b3-43c98c5bb02f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0779f322-164b-45f1-b0b3-43c98c5bb02f?lawActId=414584",
+    "pis_guid": "0779f322-164b-45f1-b0b3-43c98c5bb02f",
+    "pis_id": 414584,
+    "verzija_guid": "C80274C0-3D43-494C-B5DC-355CA72A8664",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2013/12/3",
+    "glasnici_u_pis": [
+      "12/2013"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "29580c336305d67b1f7717aa7f5c3494c46147be5a54e1dafe390c6cbf21f4c2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 556 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

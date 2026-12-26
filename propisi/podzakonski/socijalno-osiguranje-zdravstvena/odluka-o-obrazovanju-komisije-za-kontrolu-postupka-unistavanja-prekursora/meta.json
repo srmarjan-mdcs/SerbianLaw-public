@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-obrazovanju-komisije-za-kontrolu-postupka-unistavanja-prekursora",
+  "naziv": "Odluka o obrazovanju Komisije za kontrolu postupka uništavanja prekursora",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-supstancama-koje-se-koriste-u-nedozvoljenoj-proizvodnji-opojnih-droga-i-psihotropn",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "78/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-11-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "78/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/34258c89-72c6-4c60-96e6-5ac5dc31733f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/34258c89-72c6-4c60-96e6-5ac5dc31733f?lawActId=429250",
+    "pis_guid": "34258c89-72c6-4c60-96e6-5ac5dc31733f",
+    "pis_id": 429250,
+    "verzija_guid": "3849FF98-32A2-46FD-9A99-00ABBBE76806",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/78/5",
+    "glasnici_u_pis": [
+      "78/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8daa91508285a1e425f5488d5a7511a94396722cfed6487dd8fb17b5c306fdd3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

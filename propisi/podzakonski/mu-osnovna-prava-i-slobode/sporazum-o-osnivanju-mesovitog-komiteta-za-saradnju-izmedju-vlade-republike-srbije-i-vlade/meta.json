@@ -1,0 +1,61 @@
+{
+  "id": "sporazum-o-osnivanju-mesovitog-komiteta-za-saradnju-izmedju-vlade-republike-srbije-i-vlade",
+  "naziv": "Sporazum o osnivanju Mešovitog komiteta za saradnju između Vlade Republike Srbije i Vlade Ujedinjenih Arapskih Emirata",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "2. Spoljna politika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-04-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/835f8b5f-22a3-4f53-9e87-1f4377082b75",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/835f8b5f-22a3-4f53-9e87-1f4377082b75?lawActId=408482",
+    "pis_guid": "835f8b5f-22a3-4f53-9e87-1f4377082b75",
+    "pis_id": 408482,
+    "verzija_guid": "23A6A396-28E2-49C9-B6CB-5E13A0880360",
+    "eli": null,
+    "glasnici_u_pis": [
+      "3/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "62ccc2b81e682d8867f60bba851767984027845d962d83ef0f19d80ad06dbc79",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

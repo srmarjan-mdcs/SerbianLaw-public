@@ -1,0 +1,65 @@
+{
+  "id": "eticki-kodeks-posrednika",
+  "naziv": "Etički kodeks posrednika",
+  "vrsta": "eticki",
+  "donosilac": "Ministar pravde",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-posredovanju-u-resavanju-sporova",
+      "clanovi": [
+        "34"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "11. Postupci u oblasti građanskog prava, upravni i ostali postupci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "146/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "146/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8b13615b-8bd0-4757-8218-91cb677adfd6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8b13615b-8bd0-4757-8218-91cb677adfd6?lawActId=404485",
+    "pis_guid": "8b13615b-8bd0-4757-8218-91cb677adfd6",
+    "pis_id": 404485,
+    "verzija_guid": "9AA26616-7BAA-47C3-AD18-D2F24816C4F1",
+    "eli": "/eli/rep/sgrs/ministarstva/kodeks/2014/146/1",
+    "glasnici_u_pis": [
+      "146/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "94f9cf96063477c4443a512174f914a0bb380d779795d766f039ca8c3a99c641",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

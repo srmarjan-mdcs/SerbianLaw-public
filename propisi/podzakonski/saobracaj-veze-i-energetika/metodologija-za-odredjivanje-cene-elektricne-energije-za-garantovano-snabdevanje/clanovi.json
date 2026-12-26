@@ -1,0 +1,2706 @@
+{
+ "akt": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje",
+ "verzija": "40/2026",
+ "uvod": [
+  "Na osnovu člana 46. stav 1. tačka 1) podtačka (1) i stav 2. tačka 3) istog člana, člana 67. stav 2, a u vezi sa članom 37. stav 1. Zakona o energetici („Službeni glasnik RS”, br. 57/11, 80/11 – ispravka, 93/12 i 124/12),",
+  "Savet Agencije za energetiku Republike Srbije, na 270. sednici od 6. avgusta 2014. godine, doneo je",
+  "METODOLOGIJU",
+  "za određivanje cene električne energije za garantovano snabdevanje",
+  "\"Službeni glasnik RS\", br. 84 od 8. avgusta 2014, 109 od 25. decembra 2015, 105 od 26. decembra 2016, 79 od 25. avgusta 2017, 99 od 18. decembra 2018, 158 od 29. decembra 2020, 75 od 5. jula 2022, 141 od 23. decembra 2022, 101 od 20. decembra 2024, 28 od 28. marta 2025, 74 od 21. avgusta 2025, 40 od 30. aprila 2026."
+ ],
+ "sluzbeni_glasnik": [
+  "84/2014",
+  "109/2015",
+  "105/2016",
+  "79/2017",
+  "99/2018",
+  "158/2020",
+  "75/2022",
+  "141/2022",
+  "101/2024",
+  "28/2025",
+  "74/2025",
+  "40/2026"
+ ],
+ "clanovi": [
+  {
+   "broj": "I",
+   "naslov": "PREDMET METODOLOGIJE",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Ovom metodologijom se određuje metod regulacije cene električne energije za garantovano snabdevanje koji je zasnovan na opravdanim troškovima poslovanja i odgovarajućem prinosu na sredstva uložena u efikasno obavljanje energetske delatnosti, elementi za koje se utvrđuju tarife (u daljem tekstu: tarifni elementi) i način izračunavanja regulisanih cena, odnosno tarifa, način obračuna električne energije za garantovano snabdevanje, kategorije i grupe kupaca, dužina regulatornog perioda kao vremenskog perioda za koji se izračunava cena garantovanog snabdevanja, način utvrđivanja opravdanosti troškova, kao i način, postupak i rokovi za dostavljanje dokumentacije i vrsta dokumentacije koju garantovani snabdevač dostavlja Agenciji za energetiku Republike Srbije (u daljem tekstu: Agencija).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-I/st-1"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-I"
+  },
+  {
+   "broj": "II",
+   "naslov": "METODOLOŠKI PRISTUP",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Metodologija se bazira na mehanizmu kontrole cena električne energije za garantovano snabdevanje primenom metode regulacije „troškovi plus”, kojom se garantovanom snabdevaču određuje maksimalna visina prihoda u regulatornom periodu, odnosno cena električne energije za garantovano snabdevanje kojom se obezbeđuje:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-II/st-1/t-1",
+       "tekst": "1) pokrivanje opravdanih troškova poslovanja u obavljanju delatnosti snabdevanja električnom energijom kao javne usluge kojima se obezbeđuje kratkoročna i dugoročna sigurnost snabdevanja;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-II/st-1/t-2",
+       "tekst": "2) podsticanje ekonomske i energetske efikasnosti;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-II/st-1/t-3",
+       "tekst": "3) nediskriminacija, odnosno jednaki položaj za kupce i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-II/st-1/t-4",
+       "tekst": "4) sprečavanje međusobnog subvencionisanja između pojedinih delatnosti koje obavlja garantovani snabdevač i između pojedinih kategorija i grupa kupaca."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-II/st-1"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-II"
+  },
+  {
+   "broj": "III",
+   "naslov": "POJMOVI I DEFINICIJE",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Pojmovi upotrebljeni u metodologiji imaju sledeće značenje:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-III/st-1"
+    },
+    {
+     "tekst": "Info pravila",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-III/st-2"
+    },
+    {
+     "tekst": "Skup energetskih i ekonomskih podataka sistematizovanih u tabelama koji se dostavljaju Agenciji i u cilju njenog redovnog izveštavanja i prilikom podnošenja odluke o ceni električne energije za garantovano snabdevanje na saglasnost;",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-III/st-3"
+    },
+    {
+     "tekst": "Kupac",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-III/st-4"
+    },
+    {
+     "tekst": "Krajnji kupac električne energije koji pripada kategoriji „domaćinstvo” ili „mali kupac”, koje definiše zakon koji uređuje oblast energetike, i tradiocionalne crkve i verske zajednice definisane zakonom koji uređuje položaj crkava i verskih zajednica, a koji istovremeno može biti registrovan kao kupac-proizvođač u skladu sa posebnim zakonom;",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-III/st-5"
+    },
+    {
+     "tekst": "Maksimalno odobreni prihod",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-III/st-6"
+    },
+    {
+     "tekst": "Maksimalni iznos prihoda garantovanog snabdevača kojim se u regulatornom periodu nadoknađuju svi opravdani troškovi koji nastaju obavljanjem delatnosti snabdevanja električnom energijom kao javne usluge;",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-III/st-7"
+    },
+    {
+     "tekst": "Obračunski period",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-III/st-8"
+    },
+    {
+     "tekst": "Vremenski period koji je, po pravilu, kalendarski mesec;",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-III/st-9"
+    },
+    {
+     "tekst": "Regulatorni period",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-III/st-10"
+    },
+    {
+     "tekst": "Vremenski period u trajanju od jedne kalendarske godine – u daljem tekstu u formulama i objašnjenjima formula označen sa t, i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-III/st-11"
+    },
+    {
+     "tekst": "Tarifni elementi",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-III/st-12"
+    },
+    {
+     "tekst": "Obračunske veličine na koje se raspoređuje maksimalno odobreni prihod garantovanog snabdevača koji je određen za regulatorni period u skladu sa ovom metodologijom.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-III/st-13"
+    },
+    {
+     "tekst": "Ostali pojmovi upotrebljeni u ovoj metodologiji imaju isto značenje kao u zakonu kojim se uređuje oblast energetike i propisima donetim na osnovu ovog zakona.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-III/st-14"
+    },
+    {
+     "tekst": "Pri izračunavanju prema formulama u ovoj metodologiji, sve vrednosti koje se izražavaju u procentima se dele sa 100.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-III/st-15"
+    },
+    {
+     "tekst": "**Službeni glasnik RS, broj 75/2022",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-III/st-16"
+    },
+    {
+     "tekst": "***Službeni glasnik RS, broj 28/2025",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-III/st-17"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-III"
+  },
+  {
+   "broj": "IV",
+   "naslov": "ODREĐIVANJE MAKSIMALNO ODOBRENOG PRIHODA",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Maksimalno odobreni prihod garantovanog snabdevača se obračunava na osnovu opravdanih troškova poslovanja u obavljanju delatnosti snabdevanja električnom energijom kao javne usluge.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-1"
+    },
+    {
+     "tekst": "Opravdanost troškova se ocenjuje prema prirodi konkretnog troška, sagledavanjem njegove svrsishodnosti, proverom količina i cene kojom je izazvan konkretan trošak, uporednom analizom troškova garantovanog snabdevača zasnovanom na podacima o troškovima u prethodnom periodu i troškovima energetskih subjekata koji obavljaju istu energetsku delatnost u zemlji i okruženju (benchmarking).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-2"
+    },
+    {
+     "tekst": "IV.1. Zajednički operativni troškovi, sredstva, troškovi amortizacije i ostali prihodi",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-3"
+    },
+    {
+     "tekst": "Zajedničkim operativnim troškovima se smatraju operativni troškovi nastali radi omogućavanja funkcionisanja garantovanog snabdevača koji, pored delatnosti snabdevanja električnom energijom kao javne usluge, obavlja drugu energetsku delatnost čija je cena regulisana ili koji, pored tih energetskih delatnosti obavlja i druge energetske, odnosno druge delatnosti koje se ne smatraju energetskim delatnostima, a koji se ne mogu direktno rasporediti na pojedine delatnosti.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-4"
+    },
+    {
+     "tekst": "Zajedničkim sredstvima se smatraju sredstva (nematerijalna ulaganja osim goodwill-a, nekretnine, postrojenja i oprema) koja su neophodna za funkcionisanje garantovanog snabdevača koji, pored delatnosti snabdevanja električnom energijom kao javne usluge obavlja drugu energetsku delatnost čija je cena regulisana ili koji, pored tih energetskih delatnosti obavlja i druge energetske, odnosno druge delatnosti koje se ne smatraju energetskim delatnostima, a koji se ne mogu direktno rasporediti na pojedine delatnosti.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-5"
+    },
+    {
+     "tekst": "Zajedničkim troškovima amortizacije se smatraju troškovi amortizacije zajedničkih sredstava nastali radi omogućavanja funkcionisanja garantovanog snabdevača koji, pored delatnosti snabdevanja električnom energijom kao javne usluge, obavlja drugu energetsku delatnost čija je cena regulisana ili koji, pored tih energetskih delatnosti obavlja i druge energetske, odnosno druge delatnosti koje se ne smatraju energetskim delatnostima, a koji se ne mogu direktno rasporediti na pojedine delatnosti.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-6"
+    },
+    {
+     "tekst": "Zajedničkim ostalim prihodima se smatraju ostali prihodi ostvareni angažovanjem zajedničkih resursa garantovanog snabdevača koji se ne mogu direktno rasporediti na pojedine delatnosti.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-7"
+    },
+    {
+     "tekst": "Zajednički operativni troškovi, sredstva, troškovi amortizacije i ostali prihodi se raspoređuju na delatnost snabdevanja električnom energijom kao javnu uslugu za koju se utvrđuje maksimalno odobreni prihod i na druge energetske, odnosno druge delatnosti koje se ne smatraju energetskim delatnostima, na osnovu transparentnih pravila (ključeva) utvrđenih u skladu sa opštim aktom o računovodstvu i računovodstvenim politikama energetskog subjekta i odlukom Agencije kojom se uređuje način, postupak i rokovi za vođenje knjigovodstvenih evidencija za potrebe regulacije i sprovođenje postupka razdvajanja računa po delatnostima.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-8"
+    },
+    {
+     "tekst": "**Službeni glasnik RS, broj 40/2026",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-9"
+    },
+    {
+     "tekst": "IV.2. Obračun maksimalno odobrenog prihoda",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-10"
+    },
+    {
+     "tekst": "Maksimalno odobreni prihod garantovnog snabdevača po osnovu obavljanja delatnosti snabdevanja električnom energijom kao javne usluge, obračunava se primenom sledeće formule:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-11"
+    },
+    {
+     "tekst": "MOPt = OTt + At + NEEt + TPt +TDt + PDt -OPt+ KEt",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-12"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-13"
+    },
+    {
+     "tekst": "MOPt – maksimalno odobreni prihod po osnovu obavljanja delatnosti snabdevanja električnom energijom kao javne usluge u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-14"
+    },
+    {
+     "tekst": "OTt – operativni troškovi u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-15"
+    },
+    {
+     "tekst": "At – troškovi amortizacije u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-16"
+    },
+    {
+     "tekst": "NEEt – troškovi nabavke električne energije, uključujući i sve zavisne troškove nabavke električne energije u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-17"
+    },
+    {
+     "tekst": "TPt – troškovi korišćenja prenosnog sistema električne energije za kupce koji koriste pravo na garantovano snabdevanje i čiji su objekti priključeni na prenosni sistem električne energije (u daljem tekstu: prenosni sistem), u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-18"
+    },
+    {
+     "tekst": "TDt – troškovi korišćenja distributivnog sistema električne energije za kupce koji koriste pravo na garantovano snabdevanje i čiji su objekti priključeni na distributivni sistem električne energije (u daljem tekstu: distributivni sistem) u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-19"
+    },
+    {
+     "tekst": "PDt – poslovna dobit garantovanog snabdevača u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-20"
+    },
+    {
+     "tekst": "OPt – ostali prihodi u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-21"
+    },
+    {
+     "tekst": "KEt – korekcioni element u periodu t (u dinarima).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-22"
+    },
+    {
+     "tekst": "Troškovi koji ulaze u obračun maksimalno odobrenog prihoda se utvrđuju na osnovu podataka o planiranoj prodaji električne energije iz godišnjeg bilansa potreba kupaca za električnom energijom i Energetskog bilansa Republike Srbije, odnosno na osnovu podataka koji služe za njihovo donošenje. Analitički podaci koji nisu sadržani u godišnjem bilansu potreba kupaca za električnom energijom i Energetskom bilansu Republike Srbije, procenjuju se na osnovu ostvarenja iz prethodnog perioda, kao i na osnovu drugih objektivnih kriterijuma.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-23"
+    },
+    {
+     "tekst": "IV.2.1. Operativni troškovi",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-24"
+    },
+    {
+     "tekst": "Operativni troškovi predstavljaju opravdane troškove nastale po osnovu obavljanja delatnosti snabdevanja električnom energijom kao javne usluge i čine ih:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-25/t-1",
+       "tekst": "1) troškovi materijala;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-25/t-2",
+       "tekst": "2) troškovi zarada, naknada zarada i ostali lični rashodi;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-25/t-3",
+       "tekst": "3) troškovi proizvodnih usluga;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-25/t-4",
+       "tekst": "4) nematerijalni troškovi;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-25/t-5",
+       "tekst": "5) deo rezervisanja za naknade i druge beneficije zaposlenih, a koji se isplaćuju u regulatornom periodu i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-25/t-6",
+       "tekst": "6) troškovi lizinga sredstava sa pravom korišćenja preko godinu dana."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-25"
+    },
+    {
+     "tekst": "**Službeni glasnik RS, broj 40/2026",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-26"
+    },
+    {
+     "tekst": "IV.2.2. Troškovi amortizacije",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-27"
+    },
+    {
+     "tekst": "Troškovi amortizacije predstavljaju opravdane troškove amortizacije sredstava koja su u funkciji obavljanja delatnosti snabdevanja električnom energijom kao javne usluge.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-28"
+    },
+    {
+     "tekst": "Troškovi amortizacije obuhvataju troškove amortizacije postojećih sredstava na početku regulatornog perioda i troškove amortizacije sredstava koja će biti aktivirana u regulatornom periodu.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-29"
+    },
+    {
+     "tekst": "Troškovi amortizacije postojećih i sredstava koja će biti aktivirana u regulatornom periodu, obračunavaju se proporcionalnom metodom u procenjenom korisnom veku trajanja sredstava.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-30"
+    },
+    {
+     "tekst": "Troškovi amortizacije sredstava koja će biti aktivirana u regulatornom periodu, obračunavaju se na osnovicu koju čini 50% vrednosti aktiviranih nematerijalnih ulaganja, nekretnina, postrojenja i opreme u pripremi i avansa datih za nabavku istih.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-31"
+    },
+    {
+     "tekst": "Troškovi amortizacije se računaju prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-32"
+    },
+    {
+     "tekst": "At = APSt + AASt",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-33"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-34"
+    },
+    {
+     "tekst": "At – troškovi amortizacije u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-35"
+    },
+    {
+     "tekst": "APSt – troškovi amortizacije postojećih sredstava u periodu t (u dinarima) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-36"
+    },
+    {
+     "tekst": "AASt – troškovi amortizacije sredstava koja će biti aktivirana u periodu t (u dinarima).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-37"
+    },
+    {
+     "tekst": "IV.2.3. Troškovi nabavke električne energije",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-38"
+    },
+    {
+     "tekst": "Troškovi nabavke električne energije za garantovano snabdevanje predstavljaju opravdane troškove koje garantovani snabdevač ima po osnovu nabavke električne energije za garantovano snabdevanje.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-39"
+    },
+    {
+     "tekst": "Troškovi nabavljene električne energije obuhvataju i sve zavisne troškove nabavke električne energije u skladu sa međunarodnim računovodstvenim standardima.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-40"
+    },
+    {
+     "tekst": "IV.2.4. Troškovi korišćenja prenosnog sistema električne energije",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-41"
+    },
+    {
+     "tekst": "Troškovi korišćenja prenosnog sistema predstavljaju proizvod tarifa za pristup sistemu za prenos električne energije i odgovarajućih fizičkih veličina na osnovu kojih se koristi prenosni sistem za potrebe garantovanog snabdevanja.”.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-42"
+    },
+    {
+     "tekst": "IV.2.5. Troškovi korišćenja distributivnog sistema električne energije",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-43"
+    },
+    {
+     "tekst": "Troškovi korišćenja distributivnog sistema predstavljaju proizvod tarifa za pristup sistemu za distribuciju električne energije i odgovarajućih fizičkih veličina na osnovu kojih se koristi distributivni sistem za potrebe garantovanog snabdevanja.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-44"
+    },
+    {
+     "tekst": "IV.2.6. Poslovna dobit garantovanog snabdevača",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-45"
+    },
+    {
+     "tekst": "**Službeni glasnik RS, broj 28/2025",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-46"
+    },
+    {
+     "tekst": "Poslovna dobit garantovanog snabdevača, u smislu ove metodologije, obračunava se prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-47"
+    },
+    {
+     "tekst": "PDt = n * (OTt + At + NEEt +TPt+ TDt -OPt+ KEt) / (1 – n)",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-48"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-49"
+    },
+    {
+     "tekst": "PDt – poslovna dobit garantovanog snabdevača u periodu t (u dinarima) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-50"
+    },
+    {
+     "tekst": "n – procenat poslovne dobiti garantovanog snabdevača u periodu t (u %).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-51"
+    },
+    {
+     "tekst": "Procenat poslovne dobiti garantovanog snabdevača može biti najviše 2%.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-52"
+    },
+    {
+     "tekst": "IV.2.7. Ostali prihodi",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-53"
+    },
+    {
+     "tekst": "Ostali prihodi su prihodi ostvareni angažovanjem resursa namenjenih obavljanju delatnosti snabdevanja električnom energijom kao javne usluge, kao što su: dobici od prodaje sredstava, prihodi po osnovu naknađenih šteta, prihodi po osnovu naplaćenih troškova sudskih sporova i drugi prihodi.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-54"
+    },
+    {
+     "tekst": "IV.2.8. Korekcioni element",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-55"
+    },
+    {
+     "tekst": "Korekcioni element je vrednosni izraz (novčani iznos) kojim se umanjuje ili uvećava maksimalno odobreni prihod za regulatorni period (t) za iznos odstupanja ostvarenog prihoda po osnovu realizovanih tarifnih elemenata i regulisanih cena na koje je data saglasnost za t-2 regulatorni period od opravdanog prihoda za t-2 regulatorni period obračunatog na način utvrđen ovom metodologijom, a na osnovu ostvarenih energetskih veličina i vrednosti opravdanih troškova ostvarenih u t-2 regulatornom periodu, odnosno u prethodnim regulatornim periodima za koje korekcija nije izvršena.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-56"
+    },
+    {
+     "tekst": "Korekcioni element se obračunava prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-57"
+    },
+    {
+     "tekst": "KEt = (OPPRt-2 – OPRt-2) * (1 + I t-2)",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-58"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-59"
+    },
+    {
+     "tekst": "KEt – korekcioni element za period t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-60"
+    },
+    {
+     "tekst": "OPPRt-2 – opravdani prihod po osnovu obavljanja delatnosti snabdevanja električnom energijom kao javne usluge u periodu t-2, obračunat u skladu sa ovom metodologijom na osnovu ostvarenih energetskih veličina i vrednosti opravdanih troškova i ostalih prihoda (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-61"
+    },
+    {
+     "tekst": "OPRt-2 – ostvareni prihod po osnovu realizovanih tarifnih elemenata i regulisanih cena na koje je data saglasnost u periodu t-2 (u dinarima) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-62"
+    },
+    {
+     "tekst": "It-2 – indeks potrošačkih cena u Republici Srbiji u periodu t-2, prema objavljenom podatku organa nadležnog za poslove statistike (u %).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-63"
+    },
+    {
+     "tekst": "U slučaju iz st. 1. i 2. ovog pododeljka, korekcioni element se ne primenjuje prilikom obračuna maksimalno odobrenog prihoda za prva dva regulatorna perioda.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-64"
+    },
+    {
+     "tekst": "Garantovani snabdevač u tabelama info pravila za izračunavanje cene električne energije za garantovano snabdevanje može da isključi primenu korekcionog elementa ukoliko je njegova obračunata vrednost pozitivna u prethodnim regulatornim periodima za koje korekcija nije izvršena.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-65"
+    },
+    {
+     "tekst": "Ako garantovani snabdevač prilikom podnošenja odluke o ceni električne energije za garantovano snabdevanje na saglasnost Agenciji, raspolaže podacima o ostvarenim energetskim veličinama i finansijskim izveštajima za t-1 regulatorni period, korekcioni element se izračunava na osnovu podataka iz t-1 regulatornog perioda, odnosno prethodnih regulatornih perioda za koje korekcija nije izvršena. U ovom slučaju se korekcioni element ne primenjuje prilikom obračuna maksimalno odobrenog prihoda za prvi regulatorni period.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-66"
+    },
+    {
+     "tekst": "U slučaju da regulisane cene nisu primenjivane od početka regulatornog perioda, korekcioni element se obračunava samo za deo regulatornog perioda u kome su regulisane cene primenjivane, pod uslovom da garantovani snabdevač raspolaže finansijskim izveštajima za deo regulatornog perioda u kome su regulisane cene primenjivane. Kada garantovani snabdevač ne raspolaže finansijskim izveštajima za deo regulatornog perioda u kome su regulisane cene primenjivane, ostvareni prihod se obračunava i za deo regulatornog perioda u kome nisu primenjivane regulisane cene.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-67"
+    },
+    {
+     "tekst": "Prvi regulatorni period u smislu ovog pododeljka je kalendarska godina u kojoj su primenjene regulisane cene tog energetskog subjekta za garantovano snabdevanje, obrazovane u skladu sa zakonom kojim se uređuje oblast energetike.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV/st-68"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IV"
+  },
+  {
+   "broj": "V",
+   "naslov": "**Službeni glasnik RS, broj 28/2025",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "KATEGORIJE I GRUPE KUPACA",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-1"
+    },
+    {
+     "tekst": "Primenom ove metodologije, obračunava se električna energija prodata kupcima.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-2"
+    },
+    {
+     "tekst": "V.1. Kategorije kupaca",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-3"
+    },
+    {
+     "tekst": "Kategorije kupaca se određuju u zavisnosti od vrste mernih uređaja, odnosno načina merenja električne energije i drugih kriterijuma utvrđenih ovom metodologijom (u daljem tekstu: kategorije kupaca).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-4"
+    },
+    {
+     "tekst": "Kategorije kupaca su:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-5/t-1",
+       "tekst": "1) Potrošnja na visokom naponu"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-5/t-2",
+       "tekst": "2) Potrošnja na srednjem naponu"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-5/t-3",
+       "tekst": "3) Potrošnja na niskom naponu;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-5/t-4",
+       "tekst": "4) Široka potrošnja i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-5/t-5",
+       "tekst": "5) Javno osvetljenje."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-5"
+    },
+    {
+     "tekst": "V.1.1. Potrošnja na visokom naponu",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-6"
+    },
+    {
+     "tekst": "U kategoriji Potrošnja na visokom naponu su kupci čiji su objekti priključeni na sistem naponskog nivoa 110 kV ili višeg.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-7"
+    },
+    {
+     "tekst": "V.1.2. Potrošnja na srednjem naponu",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-8"
+    },
+    {
+     "tekst": "U kategoriji Potrošnja na srednjem naponu su kupci čiji su objekti priključeni na distributivni sistem naponskog nivoa višeg od 1 kV, a nižeg od 110 kV.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-9"
+    },
+    {
+     "tekst": "V.1.3. Potrošnja na niskom naponu",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-10"
+    },
+    {
+     "tekst": "U kategoriji Potrošnja na niskom naponu su kupci čiji su objekti priključeni na distributivni sistem naponskog nivoa do 1 kV i kojima se isporučena aktivna snaga, aktivna i reaktivna energija utvrđuju merenjem.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-11"
+    },
+    {
+     "tekst": "V.1.4. Široka potrošnja",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-12"
+    },
+    {
+     "tekst": "U kategoriji Široka potrošnja su kupci čiji su objekti priključeni na distributivni sistem naponskog nivoa do 1 kV, kojima se aktivna snaga utvrđuje, u skladu sa ovom metodologijom, prema odobrenoj snazi priključka (najviše 14,49 kW za monofazni priključak, odnosno 43,47 kW za trofazni priključak), isporučena aktivna energija se utvrđuje merenjem, a reaktivna energija se ne meri.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-13"
+    },
+    {
+     "tekst": "V.1.5. Javno osvetljenje",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-14"
+    },
+    {
+     "tekst": "U kategoriji Javno osvetljenje su kupci čiji su uređaji povezani na distributivni sistem naponskog nivoa do 1 kV, koji električnu energiju koriste za osvetljenje ulica, trgova, tunela, pešačkih prolaza, parkova, puteva, istorijskih i drugih obeležja, uređaja za putnu signalizaciju i druga potrošnja za osvetljenje javnih površina i javnih objekata i kupci koji električnu energiju koriste za osvetljavanje reklamnih panoa, kojima se isporučena aktivna energija utvrđuje merenjem ili obračunom prema trajanju isporuke, a aktivna snaga i reaktivna energija se ne meri.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-15"
+    },
+    {
+     "tekst": "V.2. Grupe kupaca",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-16"
+    },
+    {
+     "tekst": "Grupe kupaca se utvrđuju u zavisnosti od načina merenja i uslova isporuke aktivne energije i u zavisnosti od namene potrošnje električne energije.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-17"
+    },
+    {
+     "tekst": "V.2.1. Grupe kupaca u kategoriji Široka potrošnja",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-18"
+    },
+    {
+     "tekst": "V.2.1.1. Grupe kupaca u kategoriji Široka potrošnja u zavisnosti od načina merenja i uslova isporuke aktivne energije",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-19"
+    },
+    {
+     "tekst": "U kategoriji Široka potrošnja, utvrđuju se četiri grupe kupaca u zavisnosti od načina merenja i uslova preuzimanja aktivne energije:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-20/t-1",
+       "tekst": "1) Potrošnja sa jednotarifnim merenjem;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-20/t-2",
+       "tekst": "2) Potrošnja sa dvotarifnim merenjem;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-20/t-3",
+       "tekst": "3) Upravljana potrošnja, u kojoj su kupci čijom se potrošnjom upravlja sistemom za daljinsko upravljanje napajanjem električnom energijom kotlova za grejanje prostorija, TA peći i protočnih bojlera, tako da se napajanje može prekinuti najviše dva puta od po tri časa dnevno, s tim što se između dva prekida mora obezbediti napajanje u trajanju od najmanje četiri časa i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-20/t-4",
+       "tekst": "4) Upravljana potrošnja sa posebnim merenjem, u kojoj su kupci čijom se potrošnjom upravlja sistemom za daljinsko upravljanje napajanjem električnom energijom kotlova za grejanje prostorija, TA peći i protočnih bojlera, a isporučena aktivna energija meri preko posebnog mernog uređaja. Električna energija se isporučuje u trajanju od deset časova dnevno, od čega osam časova neprekidno, u trajanju koje određuje operator distributivnog sistema, u skladu sa mogućnostima distributivnog sistema. Ako je dnevna temperatura, merena u 07h, minus 10°S ili niža, u naseljenom mestu sa upravljanom potrošnjom, električna energija se dodatno isporučuje u trajanju od dva časa. Napajanje električnom energijom u trajanju od dodatna dva časa se obezbeđuje u periodu od 12h do 22h."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-20"
+    },
+    {
+     "tekst": "V.2.1.2. Grupe kupaca u kategoriji Široka potrošnja u zavisnosti od namene potrošnje",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-21"
+    },
+    {
+     "tekst": "U kategoriji Široka potrošnja, utvrđuju se tri grupe kupaca u zavisnosti od namene potrošnje električne energije:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-22/t-1",
+       "tekst": "1) Domaćinstvo, u kojoj su kupci koji električnu energiju koriste za potrebe domaćinstva u stanovima, stambenim zgradama i objektima za odmor, za potrebe osvetljavanja pripadajućih sporednih, ekonomskih objekata i garaža i prilaza tim objektima, kao i za pogon elektromotora i aparata u poljoprivrednim domaćinstvima;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-22/t-2",
+       "tekst": "2) Javna i zajednička potrošnja, u kojoj su kupci ustanove koje je osnovala država, odnosno autonomna pokrajina ili jedinica lokalne samouprave u oblasti: obrazovanja, kulture, zdravstvene zaštite stanovništva, dečje zaštite, socijalne zaštite, zdravstvene zaštite životinja; tradicionalne crkve i verske zajednice i njihove ustanove i dr. organizacije koje osnivaju u skladu sa zakonom koji uređuje pravni položaj crkava i verskih zajedinica; potrošnja električne energije za napajanje zajedničkih uređaja i instalacija u stambenim zgradama, zajedničkim i sporednim prostorijama, kao i potrošnja za pogon uređaja i instalacija kućnih i zajedničkih seoskih vodovoda i sl., i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-22/t-3",
+       "tekst": "3) Ostala komercijalna potrošnja, u kojoj su kupci koji električnu energiju koriste za potrebe osvetljavanja i zagrevanja poslovnih objekata i poslovnih prostorija i pogon motora i aparata u tim objektima i prostorijama, pogon zajedničkih uređaja i instalacija u tim objektima i ostali potrošači iz kategorije Široka potrošnja, koji električnu energiju koriste za potrebe obavljanja privrednih i drugih delatnosti i druge potrebe, osim za namene iz tač. 1) i 2) ovog pododeljka."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-22"
+    },
+    {
+     "tekst": "V.2.2. Grupe kupaca u kategoriji Javno osvetljenje",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-23"
+    },
+    {
+     "tekst": "U kategoriji Javno osvetljenje, utvrđuju se dve grupe kupaca u zavisnosti od namene potrošnje električne energije:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-24/t-1",
+       "tekst": "1) Javno osvetljenje, u kojoj su kupci koji električnu energiju koriste za osvetljenje ulica, trgova, tunela, pešačkih prolaza, parkova, puteva, istorijskih i drugih obeležja, uređaja za putnu signalizaciju i druga potrošnja za osvetljenje javnih površina i javnih objekata i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-24/t-2",
+       "tekst": "2) Svetleće reklame, u kojoj su kupci koji električnu energiju koriste za osvetljavanje reklamnih panoa."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-24"
+    },
+    {
+     "tekst": "V.2.3. Grupe kupaca u kategorijama Potrošnja na srednjem naponu i Potrošnja na niskom naponu",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-25"
+    },
+    {
+     "tekst": "U kategorijama Potrošnja na srednjem naponu i Potrošnja na niskom naponu, utvrđuje se grupa kupaca Elektrane, koju čine energetski subjekti za proizvodnju električne energije.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V/st-26"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-V"
+  },
+  {
+   "broj": "VI",
+   "naslov": "TARIFNI ELEMENTI",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Tarifni elementi su obračunske veličine na koje se raspoređuje maksimalno odobreni prihod garantovanog snabdevača, utvrđen za regulatorni period.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-1"
+    },
+    {
+     "tekst": "Tarifni elementi su:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-2/t-1",
+       "tekst": "1) „aktivna snaga”;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-2/t-2",
+       "tekst": "2) „aktivna energija”;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-2/t-3",
+       "tekst": "3) „reaktivna energija” i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-2/t-4",
+       "tekst": "4) „mesto isporuke”."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-2"
+    },
+    {
+     "tekst": "Tarifni elementi kao obračunske veličine ove metodologije, utvrđuju se za svaku od kategorija kupaca za regulatorni period, ako ovom metodologijom nije drugačije određeno.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-3"
+    },
+    {
+     "tekst": "VI.1. Tarifni element „aktivna snaga”",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-4"
+    },
+    {
+     "tekst": "Tarifni element „aktivna „snaga” je godišnja suma odobrenih snaga svih kupaca iz određene kategorije.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-5"
+    },
+    {
+     "tekst": "Snaga se izražava u kilovatima (kW).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-6"
+    },
+    {
+     "tekst": "VI.1.1. Utvrđivanje mesečne maksimalne aktivne snage",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-7"
+    },
+    {
+     "tekst": "Mesečna maksimalna aktivna snaga jednog kupca iz kategorije Potrošnja na visokom naponu, Potrošnja na srednjem naponu i Potrošnja na niskom naponu se utvrđuje merenjem srednje petnaestominutne aktivne snage u obračunskom periodu.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-8"
+    },
+    {
+     "tekst": "Ako se jednom kupcu srednja petnaestominutna aktivna snaga meri na jednom mernom mestu u objektu priključenom na prenosni sistem distributivni sistem, mesečna maksimalna aktivna snaga je jednaka najvećoj izmerenoj vrednosti. Ako se za jednog kupca srednja petnaestominutna aktivna snaga meri na više mernih mesta u jednom objektu priključenom na prenosni sistem distributivni sistem, mesečna maksimalna aktivna snaga je najveći zbir jednovremenih srednjih petnaestominutnih aktivnih snaga izmerenih na svim mernim mestima na istom naponskom nivou, ako su ostvarene tehničke mogućnosti za utvrđivanje tog zbira.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-9"
+    },
+    {
+     "tekst": "Ako se za jednog kupca električna energija isporučuje iz više trafostanica 10/0,4 kV/kV koje se napajaju iz iste transformatorske stanice 35/10 kV/kV, mesečna maksimalna aktivna snaga je najveći zbir jednovremenih srednjih petnaestominutnih aktivnih snaga izmerenih na svim mernim mestima u trafostanicama 10/0,4 kV/kV na istom naponskom nivou, ako su ostvarene tehničke mogućnosti za utvrđivanje tog zbira.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-10"
+    },
+    {
+     "tekst": "Ako se za jednog kupca električna energija isporučuje iz više trafostanica 10/0,4 kV/kV, odnosno 20/0,4 kV/kV koji se napajaju sa istog izvoda iz transformatorske stanice 110/10 kV/kV, odnosno 110/20 kV/kV, mesečna maksimalna aktivna snaga je najveći zbir jednovremenih srednjih petnaestominutnih aktivnih snaga izmerenih na svim mernim mestima u trafostanicama 10/0,4 kV/kV, odnosno 20/0,4 kV/kV na istom naponskom nivou, ako su ostvarene tehničke mogućnosti za utvrđivanje tog zbira.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-11"
+    },
+    {
+     "tekst": "Kupcima iz kategorije Široka potrošnja, mesečna maksimalna aktivna snaga se obračunava za kalendarski mesec, po pravilu, prema odobrenoj snazi – vršnom opterećenju utvrđenom odobrenjem za priključenje kupca na sistem, odnosno elektroenergetskom saglasnošću. Ako su, u skladu sa propisom kojim se uređuju uslovi isporuke i snabdevanja električnom energijom, kupcu iz kategorije Široka potrošnja, na njegov zahtev, ugrađeni automatski osigurači manje nazivne snage – struje od odobrene, snaga se obračunava prema nazivnoj struji ugrađenog automatskog osigurača, množenjem nazivne struje sa 0,23 za monofazni priključak, a sa 0,69 za trofazni priključak.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-12"
+    },
+    {
+     "tekst": "VI.2. Tarifni element „aktivna energija”",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-13"
+    },
+    {
+     "tekst": "Tarifni element „aktivna energija” je ukupna aktivna energija koja se godišnje isporučuje određenoj kategoriji kupaca.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-14"
+    },
+    {
+     "tekst": "Aktivna energija jednog kupca je suma aktivnih energija koje su izmerene na svim mernim mestima tokom obračunskog perioda, u okviru iste kategorije i grupe kupaca.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-15"
+    },
+    {
+     "tekst": "Aktivna energija se izražava u kilovatčasovima (kWh).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-16"
+    },
+    {
+     "tekst": "VI.3. Tarifni element „reaktivna energija”",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-17"
+    },
+    {
+     "tekst": "Tarifni element „reaktivna energija” je ukupna reaktivna energija koja se godišnje isporučuje određenoj kategoriji kupaca.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-18"
+    },
+    {
+     "tekst": "Reaktivna energija jednog kupca je suma reaktivnih energija koje su izmerene na svim mernim mestima tokom obračunskog perioda, u okviru iste kategorije i grupe kupaca.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-19"
+    },
+    {
+     "tekst": "Reaktivna energija se izražava u kilovarčasovima (kvarh).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-20"
+    },
+    {
+     "tekst": "VI.4. Tarifni element „mesto isporuke”",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-21"
+    },
+    {
+     "tekst": "Tarifni element „mesto isporuke” je ukupan broj mernih mesta svih kupaca koje snabdeva garantovani snabdevač.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-22"
+    },
+    {
+     "tekst": "Za kupce iz kategorije Javno osvetljenje, kojima se preuzeta aktivna energija ne meri, već utvrđuje obračunom prema vremenu preuzimanja, mesto isporuke se utvrđuje prema broju izvoda – priključaka na distributivnu mrežu, a za kupce iz grupe Svetleće reklame, prema broju reklamnih panoa.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-23"
+    },
+    {
+     "tekst": "Tarifni element „mesto isporuke” se utvrđuje kao aritmetički prosek broja mesta isporuke na početku i na kraju regulatornog perioda.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI/st-24"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VI"
+  },
+  {
+   "broj": "VII",
+   "naslov": "TARIFE",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Tarife se utvrđuju za svaki od tarifnih elemenata iz poglavlja VI. ove metodologije i iskazuju zaokruženo na četiri decimalna mesta.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-1"
+    },
+    {
+     "tekst": "Tarife se utvrđuju po kategorijama i grupama kupaca, ako ovom metodologijom nije drugačije određeno.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-2"
+    },
+    {
+     "tekst": "VII.1. Tarife za tarifni element „aktivna snaga”",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-3"
+    },
+    {
+     "tekst": "Za kupce iz kategorije Potrošnja na visokom naponu, Potrošnja na srednjem naponu i Potrošnja na niskom naponu za tarifni element „aktivna snaga” se utvrđuju dve tarife:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-4/t-1",
+       "tekst": "1) „obračunska snaga” i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-4/t-2",
+       "tekst": "2) „prekomerna snaga”."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-4"
+    },
+    {
+     "tekst": "Tarifa „obračunska snaga” se primenjuje na iznos odobrene snage, ako je mesečna maksimalna aktivna snaga manja ili jednaka odobrenoj snazi.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-5"
+    },
+    {
+     "tekst": "Tarifa „prekomerna snaga” se primenjuje ako je izmerena mesečna maksimalna aktivna snaga veća od odobrene snage, tako što se na iznos odobrene snage primenjuje tarifa „obračunska snaga”, a na iznos razlike između izmerene mesečne maksimalne aktivne i odobrene snage, primenjuje se tarifa „prekomerna snaga.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-6"
+    },
+    {
+     "tekst": "Za kupce iz kategorije Široka potrošnja, utvrđuje se jedna tarifa: „obračunska snaga”, koja se primenjuje na odobrenu snagu, u skladu sa pododeljkom VI.1.1. ove metodologije.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-7"
+    },
+    {
+     "tekst": "VII.2. Tarife za tarifni element „aktivna energija”",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-8"
+    },
+    {
+     "tekst": "Za tarifni element „aktivna energija”, u zavisnosti od načina merenja, doba dana preuzimanja električne energije i namene potrošnje električne energije, utvrđuju se tarife:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-9/t-1",
+       "tekst": "1) „viša dnevna tarifa za aktivnu energiju”;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-9/t-2",
+       "tekst": "2) „niža dnevna tarifa za aktivnu energiju”;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-9/t-3",
+       "tekst": "3) „jednotarifno merenje”;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-9/t-4",
+       "tekst": "4) „aktivna energija – javna rasveta” i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-9/t-5",
+       "tekst": "5) „aktivna energija – svetleće reklame”."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-9"
+    },
+    {
+     "tekst": "„Viša dnevna tarifa za aktivnu energiju” se primenjuje na iznos aktivne energije koju kupci preuzimaju iz sistema tokom obračunskog perioda, po pravilu u vremenu od 07h do 23h svakog dana.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-10"
+    },
+    {
+     "tekst": "„Niža dnevna tarifa za aktivnu energiju” se primenjuje na iznos aktivne energije koju kupci preuzimaju iz sistema tokom obračunskog perioda, po pravilu u vremenu od 00h do 07h i od 23h do 24h svakog dana.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-11"
+    },
+    {
+     "tekst": "Doba primene tarifa za aktivnu energiju u distributivnom sistemu ili pojedinim delovima sistema se može odrediti i u drugom periodu dana, radi obezbeđivanja uravnoteženog rada sistema i sprečavanja preopterećenja uređaja i opreme, pod uslovom da doba primene „niže dnevne tarife za aktivnu energiju” počinje između 22h i 24h i traje neprekidno osam časova.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-12"
+    },
+    {
+     "tekst": "Garantovani snabdevač o svim promenama doba primene tarifa za aktivnu energiju blagovremeno obaveštava kupce putem sredstava javnog informisanja ili na drugi pogodan način, a najkasnije 24 časa pre pomeranja vremena primene tarifa za aktivnu energiju.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-13"
+    },
+    {
+     "tekst": "VII.2.1. Tarife za tarifni element „aktivna energija” za kupce iz kategorije Potrošnja na visokom naponu, Potrošnja na srednjem naponu i Potrošnja na niskom naponu",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-14"
+    },
+    {
+     "tekst": "Za kupce iz kategorije Potrošnja na visokom naponu, Potrošnja na srednjem naponu i Potrošnja na niskom naponu, utvrđuju se dve tarife za aktivnu energiju:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-15/t-1",
+       "tekst": "1) „viša dnevna tarifa za aktivnu energiju” i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-15/t-2",
+       "tekst": "2) „niža dnevna tarifa za aktivnu energiju.”"
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-15"
+    },
+    {
+     "tekst": "VII.2.2. Tarife za tarifni element „aktivna energija” za kupce iz kategorije Široka potrošnja",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-16"
+    },
+    {
+     "tekst": "Za kupce iz kategorije Široka potrošnja, tarife za aktivnu energiju utvrđuju se i u zavisnosti od količine, namene i načina potrošnje aktivne energije i to:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-17/t-1",
+       "tekst": "1) „tarifa za malu potrošnju”;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-17/t-2",
+       "tekst": "2) „tarifa za umerenu potrošnju” i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-17/t-3",
+       "tekst": "3) „tarifa za veliku potrošnju”."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-17"
+    },
+    {
+     "tekst": "„Tarifa za malu potrošnju” obuhvata mesečnu potrošnju do 350 kWh (u daljem tekstu: zelena zona).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-18"
+    },
+    {
+     "tekst": "„Tarifa za umerenu potrošnju” obuhvata mesečnu potrošnju preko 350 kWh do 1200 kWh (u daljem tekstu: plava zona).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-19"
+    },
+    {
+     "tekst": "„Tarifa za veliku potrošnju” obuhvata mesečnu potrošnju preko 1200 kWh (u daljem tekstu: crvena zona).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-20"
+    },
+    {
+     "tekst": "Tarife iz ovog pododeljka primenjuju se na obračun utrošene aktivne energije u obračunskom periodu, tako što se tarifa za zelenu zonu primenjuje na količinu mesečno preuzete aktivne energije do 350 kWh, tarifa za plavu zonu primenjuje se na mesečno preuzetu aktivnu energiju preko 350 kWh do 1600 kWh, a tarifa za crvenu zonu primenjuje se na mesečno preuzetu aktivnu energiju preko 1200 kWh.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-21"
+    },
+    {
+     "tekst": "Za kupce iz kategorije Široka potrošnja – grupa kupaca Javna i zajednička potrošnja, tarifa za zelenu zonu se primenjuje na količinu mesečno preuzete aktivne energije do 350 kWh, a tarifa za plavu zonu na mesečno preuzetu aktivnu energiju preko 350 kWh.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-22"
+    },
+    {
+     "tekst": "Mesečnom potrošnjom u smislu ovog pododeljka, smatra se potrošnja aktivne energije u vremenskom periodu od 30 dana. Ukoliko je obračunski period duži ili kraći od 30 dana, mesečna potrošnja se utvrđuje srazmerno odnosu broja dana u obračunskom periodu i 30 dana.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-23"
+    },
+    {
+     "tekst": "VII.2.2.1. Tarife za tarifni element „aktivna energija” za kupce iz kategorije Široka potrošnja – grupa kupaca Potrošnja sa dvotarifnim merenjem i grupa kupaca Upravljana potrošnja",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-24"
+    },
+    {
+     "tekst": "Za kupce iz kategorije Široka potrošnja – grupa kupaca Potrošnja sa dvotarifnim merenjem i grupa kupaca Upravljana potrošnja, utvrđuju se sledeće tarife za aktivnu energiju:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-25/t-1",
+       "tekst": "1) „viša dnevna tarifa – zelena zona”;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-25/t-2",
+       "tekst": "2) „niža dnevna tarifa – zelena zona”;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-25/t-3",
+       "tekst": "3) „viša dnevna tarifa – plava zona”;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-25/t-4",
+       "tekst": "4) „niža dnevna tarifa – plava zona”;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-25/t-5",
+       "tekst": "5) „viša dnevna tarifa – crvena zona” i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-25/t-6",
+       "tekst": "6) „niža dnevna tarifa – crvena zona”."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-25"
+    },
+    {
+     "tekst": "VII.2.2.2. Tarife za tarifni element „aktivna energija” za kupce iz kategorije Široka potrošnja – grupa kupaca Potrošnja sa jednotarifnim merenjem",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-26"
+    },
+    {
+     "tekst": "Za kupce iz kategorije Široka potrošnja – grupa kupaca Potrošnja sa jednotarifnim merenjem, utvrđuju se sledeće tarife za aktivnu energiju:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-27/t-1",
+       "tekst": "1) „jednotarifno merenje – zelena zona”;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-27/t-2",
+       "tekst": "2) „jednotarifno merenje – plava zona” i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-27/t-3",
+       "tekst": "3) „jednotarifno merenje – crvena zona”."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-27"
+    },
+    {
+     "tekst": "VII.2.2.3. Tarife za tarifni element „aktivna energija” za kupce iz kategorije Široka potrošnja – grupa kupaca Upravljana potrošnja sa posebnim merenjem",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-28"
+    },
+    {
+     "tekst": "Za kupce iz kategorije Široka potrošnja – grupa kupaca Upravljana potrošnja sa posebnim merenjem, na iznos aktivne energije koju kupci preuzimaju iz sistema tokom obračunskog perioda se primenjuju:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-29/t-1",
+       "tekst": "1) „niža dnevna tarifa – zelena zona”;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-29/t-2",
+       "tekst": "2) „niža dnevna tarifa – plava zona” i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-29/t-3",
+       "tekst": "3) „niža dnevna tarifa – crvena zona”."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-29"
+    },
+    {
+     "tekst": "VII.2.3. Tarife za tarifni element „aktivna energija” za kupce iz kategorije Javno osvetljenje",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-30"
+    },
+    {
+     "tekst": "Za kupce iz kategorije Javno osvetljenje, utvrđuju se sledeće tarife za aktivnu energiju, bez obzira na doba dana u kome se energija preuzima:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-31/t-1",
+       "tekst": "1) „aktivna energija – javna rasveta” i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-31/t-2",
+       "tekst": "2) „aktivna energija – svetleće reklame”."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-31"
+    },
+    {
+     "tekst": "Za kupce iz kategorije Javno osvetljenje – grupa kupaca Svetleće reklame, na iznos aktivne energije koju kupci preuzimaju iz sistema tokom obračunskog perioda se primenjuje tarifa – „aktivna energija – svetleće reklame”, a za sve ostale kupce iz ove kategorije tarifa – „aktivna energija – javna rasveta”.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-32"
+    },
+    {
+     "tekst": "VII.3. Tarife za tarifni element „reaktivna energija”",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-33"
+    },
+    {
+     "tekst": "Za tarifni element „reaktivna energija” utvrđuju se dve tarife:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-34/t-1",
+       "tekst": "1) „reaktivna energija” i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-34/t-2",
+       "tekst": "2) „prekomerna reaktivna energija”."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-34"
+    },
+    {
+     "tekst": "Tarifa „reaktivna energija” se primenjuje na iznos izmerene reaktivne energije, ako je faktor snage na mestu preuzimanja iz distributivnog sistema za obračunski period veći ili jednak 0,95.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-35"
+    },
+    {
+     "tekst": "Ako je faktor snage na mestu preuzimanja iz distributivnog sistema za obračunski period manji od 0,95, tarifa „reaktivna energija” se primenjuje na iznos reaktivne energije koja odgovara faktoru snage 0,95, a tarifa „prekomerna reaktivna energija” se primenjuje na iznos pozitivne razlike izmerene reaktivne energije i reaktivne energije koja odgovara faktoru snage 0,95.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-36"
+    },
+    {
+     "tekst": "VII.4. Tarifa za tarifni element „mesto isporuke”",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-37"
+    },
+    {
+     "tekst": "Za tarifni element „mesto isporuke” se utvrđuje tarifa „trošak garantovanog snabdevača”.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII/st-38"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VII"
+  },
+  {
+   "broj": "VIII",
+   "naslov": "NAČIN IZRAČUNAVANJA TARIFA I NJIHOVI RELATIVNI ODNOSI",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Tarife za prodaju električne energije za sve kupce koje snabdeva garantovani snabdevač u okviru iste kategorije i grupe kupaca jednake su na celoj teritoriji Republike Srbije.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-1"
+    },
+    {
+     "tekst": "VIII.1. Izračunavanje tarifa za tarifni element „aktivna snaga”",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-2"
+    },
+    {
+     "tekst": "Tarife za tarifni element „aktivna snaga” se utvrđuju za kategorije kupaca Potrošnja na visokom naponu, Potrošnja na srednjem naponu, Potrošnja na niskom naponu i Široka potrošnja i izražavaju se u dinarima po kW.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-3"
+    },
+    {
+     "tekst": "VIII.1.1. Tarife „obračunska snaga” i „prekomerna snaga” za kategoriju Potrošnja na visokom naponu",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-4"
+    },
+    {
+     "tekst": "Tarifa „obračunska snaga” za kategoriju Potrošnja na visokom naponu se određuje na osnovu troška korišćenja prenosnog sistema prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-5"
+    },
+    {
+     "tekst": "TOSvn= TPSASvn.t / (ASvn.t+ RODpas,oas * PSvn.t)",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-6"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-7"
+    },
+    {
+     "tekst": "TOSvn – tarifa „obračunska snaga” za kategoriju Potrošnja na visokom naponu (u dinarima po kW);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-8"
+    },
+    {
+     "tekst": "TPSASvn.t – trošak korišćenja prenosnog sistema koji je određen kao proizvod tarifa za pristup prenosnom sistemu i odgovarajućih veličina za tarifni element „aktivna snaga”, za kategoriju Potrošnja na visokom naponu u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-9"
+    },
+    {
+     "tekst": "ASvn.t – tarifni element „aktivna snaga” za kategoriju Potrošnja na visokom naponu (u kW);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-10"
+    },
+    {
+     "tekst": "PSvn.t – iznos prekomerne snage, kada je izmerena mesečna maksimalna aktivna snaga veća od odobrene snage, za kategoriju Potrošnja na visokom naponu u periodu t (u kW) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-11"
+    },
+    {
+     "tekst": "RODps.os – relativni odnos tarifa „prekomerna snaga” i „obračunska snaga” za kategoriju Potrošnja na visokom naponu.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-12"
+    },
+    {
+     "tekst": "Tarifa „prekomerna snaga” za kategoriju Potrošnja na visokom naponu se određuje prema formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-13"
+    },
+    {
+     "tekst": "TPSvn= RODps,os * TOSvn",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-14"
+    },
+    {
+     "tekst": "gde je",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-15"
+    },
+    {
+     "tekst": "TPSvn – tarifa „prekomerna snaga” za kategoriju Potrošnja na visokom naponu (u dinarima po kW).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-16"
+    },
+    {
+     "tekst": "Relativni odnos tarifa „prekomerna snaga” i „obračunska snaga” je 4.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-17"
+    },
+    {
+     "tekst": "VIII.1.2. Tarife „obračunska snaga” i „prekomerna snaga” za kategoriju Potrošnja na srednjem naponu",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-18"
+    },
+    {
+     "tekst": "Tarifa „obračunska snaga” za kategoriju Potrošnja na srednjem naponu se određuje na osnovu troška korišćenja distributivnog sistema prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-19"
+    },
+    {
+     "tekst": "TOSsn= TDSASsn.t / (ASsn.t+ RODpas,oas * PSsn.t)",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-20"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-21"
+    },
+    {
+     "tekst": "TOSsn – tarifa „obračunska snaga” za kategoriju Potrošnja na srednjem naponu (u dinarima po kW);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-22"
+    },
+    {
+     "tekst": "TDSASsn.t – trošak korišćenja distributivnog sistema koji je određen kao proizvod tarifa za pristup distributivnom sistemu i odgovarajućih veličina za tarifni element „aktivna snaga”, za kategoriju Potrošnja na srednjem naponu u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-23"
+    },
+    {
+     "tekst": "ASsn.t – tarifni element „aktivna snaga” za kategoriju Potrošnja na srednjem naponu (u kW);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-24"
+    },
+    {
+     "tekst": "PSsn.t – iznos prekomerne snage, kada je izmerena mesečna maksimalna aktivna snaga veća od odobrene snage, za kategoriju Potrošnja na srednjem naponu u periodu t (u kW) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-25"
+    },
+    {
+     "tekst": "RODps.os – relativni odnos tarifa „prekomerna snaga” i „obračunska snaga” za kategoriju Potrošnja na srednjem naponu.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-26"
+    },
+    {
+     "tekst": "Tarifa „prekomerna snaga” za kategoriju Potrošnja na srednjem naponu se određuje prema formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-27"
+    },
+    {
+     "tekst": "TPSsn= RODps,os * TOSsn",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-28"
+    },
+    {
+     "tekst": "gde je",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-29"
+    },
+    {
+     "tekst": "TPSsn – tarifa „prekomerna snaga” za kategoriju Potrošnja na srednjem naponu (u dinarima po kW).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-30"
+    },
+    {
+     "tekst": "Relativni odnos tarifa „prekomerna snaga” i „obračunska snaga” je 4.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-31"
+    },
+    {
+     "tekst": "VIII.1.3. Tarife „obračunska snaga” i „prekomerna snaga” za kategoriju Potrošnja na niskom naponu",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-32"
+    },
+    {
+     "tekst": "Tarifa „obračunska snaga” za kategoriju Potrošnja na niskom naponu se određuje na osnovu troška korišćenja distributivnog sistema prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-33"
+    },
+    {
+     "tekst": "TOSnn= TDSASnn.t / (ASnn.t+ RODpas,oas * PSnn.t)",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-34"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-35"
+    },
+    {
+     "tekst": "TOSnn – tarifa „obračunska snaga” za kategoriju Potrošnja na niskom naponu (u dinarima po kW);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-36"
+    },
+    {
+     "tekst": "TDSASnn.t – trošak korišćenja distributivnog sistema koji je određen kao proizvod tarifa za pristup distributivnom sistemu i odgovarajućih veličina za tarifni element „aktivna snaga”, za kategoriju Potrošnja na niskom naponu u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-37"
+    },
+    {
+     "tekst": "ASnn.t – tarifni element „aktivna snaga” za kategoriju Potrošnja na niskom naponu (u kW);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-38"
+    },
+    {
+     "tekst": "PSnn.t – iznos prekomerne snage, kada je izmerena mesečna maksimalna aktivna snaga veća od odobrene snage, za kategoriju Potrošnja na niskom naponu u periodu t (u kW) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-39"
+    },
+    {
+     "tekst": "RODps.os – relativni odnos tarifa „prekomerna snaga” i „obračunska snaga” za kategoriju Potrošnja na niskom naponu.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-40"
+    },
+    {
+     "tekst": "Tarifa „prekomerna snaga” za kategoriju Potrošnja na niskom naponu se određuje prema formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-41"
+    },
+    {
+     "tekst": "TPSnn= RODps,os * TOSnn",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-42"
+    },
+    {
+     "tekst": "gde je",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-43"
+    },
+    {
+     "tekst": "TPSnn – tarifa „prekomerna snaga” za kategoriju Potrošnja na niskom naponu (u dinarima po kW).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-44"
+    },
+    {
+     "tekst": "Relativni odnos tarifa „prekomerna snaga” i „obračunska snaga” je 4.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-45"
+    },
+    {
+     "tekst": "VIII.1.4. Tarifa „obračunska snaga” za kategoriju Široka potrošnja",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-46"
+    },
+    {
+     "tekst": "Tarifa „obračunska snaga” za kategoriju Široka potrošnja se određuje na osnovu troška korišćenja distributivnog sistema, prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-47"
+    },
+    {
+     "tekst": "TOSšp = TDSASšp.t / ASšp.t",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-48"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-49"
+    },
+    {
+     "tekst": "TOSšp – tarifa „obračunska snaga” za kategoriju Široka potrošnja (u dinarima po kW);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-50"
+    },
+    {
+     "tekst": "TDSASšp.t – trošak korišćenja distributivnog sistema koji je određen kao proizvod tarifa za pristup distributivnom sistemu i odgovarajuće veličine za tarifni element „aktivna snaga” za kategoriju Široka potrošnja u periodu t (u dinarima) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-51"
+    },
+    {
+     "tekst": "ASšp,t – tarifni element „aktivna snaga” za kategoriju Široka potrošnja u periodu t (u kW).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-52"
+    },
+    {
+     "tekst": "VIII.2. Izračunavanje tarifa za tarifni element „aktivna energija”",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-53"
+    },
+    {
+     "tekst": "Tarife za tarifni element „aktivna energija” za kategorije kupaca Potrošnja na visokom naponu, Potrošnja na srednjem naponu i Potrošnja na niskom naponu se utvrđuju prema tarifi „niža dnevna tarifa za aktivnu energiju”, koja se utvrđuje kao bazna tarifa i kojoj se dodeljuje koeficijent 1, a prema sledećem relativnom odnosu:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-54/t-1",
+       "tekst": "1) „viša dnevna tarifa za aktivnu energiju” 3,00"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-54/t-2",
+       "tekst": "2) „niža dnevna tarifa za aktivnu energiju” 1,00."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-54"
+    },
+    {
+     "tekst": "Tarife za tarifni element „aktivna energija” za kategoriju kupaca Široka potrošnja se utvrđuju prema tarifi „niža dnevna tarifa – zelena zona”, koja se utvrđuje kao bazna tarifa kojoj se dodeljuje koeficijent 1, a prema sledećim relativnim odnosima:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-55/t-1",
+       "tekst": "1) „viša dnevna tarifa – zelena zona” 4,00"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-55/t-2",
+       "tekst": "2) „niža dnevna tarifa – zelena zona” 1,00"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-55/t-3",
+       "tekst": "3) „jednotarifno merenje – zelena zona” 3.50"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-55/t-4",
+       "tekst": "4) „viša dnevna tarifa – plava zona” 6,00"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-55/t-5",
+       "tekst": "5) „niža dnevna tarifa – plava zona” 1,50"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-55/t-6",
+       "tekst": "6) „jednotarifno merenje – plava zona” 5,25"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-55/t-7",
+       "tekst": "7) „viša dnevna tarifa – crvena zona” 12,00"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-55/t-8",
+       "tekst": "8) „niža dnevna tarifa – crvena zona” 3,00"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-55/t-9",
+       "tekst": "9) „jednotarifno merenje – crvena zona” 10,50."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-55"
+    },
+    {
+     "tekst": "Tarifa za tarifni element „aktivna energija” za kategoriju kupaca Javno osvetljenje se utvrđuje prema tarifi „aktivna energija – javna rasveta”, koja se utvrđuje kao bazna i kojoj se dodeljuje koeficijent 1, a prema sledećem relativnom odnosu:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-56/t-1",
+       "tekst": "1) „aktivna energija – javna rasveta” 1 ,00"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-56/t-2",
+       "tekst": "2) „aktivna energija – svetleće reklame” 1,50."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-56"
+    },
+    {
+     "tekst": "Tarife za tarifni element „aktivna energija” se izražavaju u dinarima po kWh.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-57"
+    },
+    {
+     "tekst": "VIII.2.1. Tarife za tarifni element „aktivna energija” za kategoriju Potrošnja na visokom naponu",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-58"
+    },
+    {
+     "tekst": "VIII.2.1.1. „Niža dnevna tarifa za aktivnu energiju” za kategoriju Potrošnja na visokom naponu",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-59"
+    },
+    {
+     "tekst": "„Niža dnevna tarifa za aktivnu energiju” za kategoriju Potrošnja na visokom naponu se određuje na osnovu troška korišćenja prenosnog sistema, troškova nabavke električne energije, poslovne dobiti i korekcionog elementa, određenih u skladu sa poglavljem IV,2,ove metodologije, prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-60"
+    },
+    {
+     "tekst": "NTvn = (TPSAEvn,t + 0,055 * OAEVNt * (NEEt +PDt + KEt)) / (AENTvn,t + ROvt,nt * AEVTvn,t)",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-61"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-62"
+    },
+    {
+     "tekst": "NTvn – „niža dnevna tarifa za aktivnu energiju” za kategoriju Potrošnja na visokom naponu (u dinarima po kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-63"
+    },
+    {
+     "tekst": "TPSAEvn,t – trošak korišćenja prenosnog sistema koji je određen kao proizvod tarifa za pristup prenosnom sistemu i odgovarajućih veličina za tarifni element „aktivna energija” za kategoriju Potrošnja na visokom naponu u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-64"
+    },
+    {
+     "tekst": "OAEVNt – odnos aktivne energije planirane za prodaju kupcima iz kategorije Potrošnja na visokom naponu i sume aktivnih energija planiranih za prodaju kupcima iz kategorije Potrošnja na srednjem naponu i kategorije Potrošnja na visokom naponu",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-65"
+    },
+    {
+     "tekst": "NEEt – troškovi nabavke električne energije, uključujući i sve zavisne troškove nabavke električne energije u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-66"
+    },
+    {
+     "tekst": "PDt – poslovna dobit garantovanog snabdevača u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-67"
+    },
+    {
+     "tekst": "KEt – korekcioni element u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-68"
+    },
+    {
+     "tekst": "AENTvn,t – aktivna energija planirana za prodaju kupcima iz kategorije Potrošnja na visokom naponu tokom trajanja niže dnevne tarife u periodu t (u kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-69"
+    },
+    {
+     "tekst": "ROvt,nt – relativni odnos više i niže dnevne tarife za aktivnu energiju;",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-70"
+    },
+    {
+     "tekst": "AEVTvn,t – aktivna energija planirana za prodaju kupcima iz kategorije Potrošnja na visokom naponu tokom trajanja više dnevne tarife u periodu t (u kWh).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-71"
+    },
+    {
+     "tekst": "Relativni odnos tarifa ima vrednost iz odeljka VIII.2. ove metodologije.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-72"
+    },
+    {
+     "tekst": "VIII.2.1.2. „Viša dnevna tarifa za aktivnu energiju” za kategoriju Potrošnja na visokom naponu",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-73"
+    },
+    {
+     "tekst": "„Viša dnevna tarifa za aktivnu energiju” za kategoriju Potrošnja na visokom naponu se određuje prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-74"
+    },
+    {
+     "tekst": "VTvn= ROvt.nt * NTvn",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-75"
+    },
+    {
+     "tekst": "gde je",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-76"
+    },
+    {
+     "tekst": "VTvn – „Viša dnevna tarifa za aktivnu energiju” za kategoriju Potrošnja na visokom naponu (u dinarima po kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-77"
+    },
+    {
+     "tekst": "VIII.2.2. Tarife za tarifni element „aktivna energija” za kategoriju Potrošnja na srednjem naponu",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-78"
+    },
+    {
+     "tekst": "VIII.2.2.1. „Niža dnevna tarifa za aktivnu energiju” za kategoriju Potrošnja na srednjem naponu",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-79"
+    },
+    {
+     "tekst": "„Niža dnevna tarifa za aktivnu energiju” za kategoriju Potrošnja na srednjem naponu se određuje na osnovu troška korišćenja distributivnog sistema, troškova nabavke električne energije, poslovne dobiti i korekcionog elementa, određenih u skladu sa poglavljem IV,2,ove metodologije, prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-80"
+    },
+    {
+     "tekst": "NTsn = (TDSAEsn,t + 0,055 * OAESNt * (NEEt +PDt + KEt)) / (AENTsn,t + ROvt,nt * AEVTsn,t)",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-81"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-82"
+    },
+    {
+     "tekst": "NTsn – „niža dnevna tarifa za aktivnu energiju” za kategoriju Potrošnja na srednjem naponu (u dinarima po kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-83"
+    },
+    {
+     "tekst": "TDSAEsn,t – trošak korišćenja distributivnog sistema koji je određen kao proizvod tarifa za pristup distributivnom sistemu i odgovarajućih veličina za tarifni element „aktivna energija” za kategoriju Potrošnja na srednjem naponu u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-84"
+    },
+    {
+     "tekst": "OAESNt – odnos aktivne energije planirane za prodaju kupcima iz kategorije Potrošnja na srednjem naponu i sume aktivnih energija planiranih za prodaju kupcima iz kategorije Potrošnja na srednjem naponu i kategorije Potrošnja na visokom naponu",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-85"
+    },
+    {
+     "tekst": "NEEt – troškovi nabavke električne energije, uključujući i sve zavisne troškove nabavke električne energije u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-86"
+    },
+    {
+     "tekst": "PDt – poslovna dobit garantovanog snabdevača u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-87"
+    },
+    {
+     "tekst": "KEt – korekcioni element u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-88"
+    },
+    {
+     "tekst": "AENTsn,t – aktivna energija planirana za prodaju kupcima iz kategorije Potrošnja na srednjem naponu tokom trajanja niže dnevne tarife u periodu t (u kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-89"
+    },
+    {
+     "tekst": "ROvt,nt – relativni odnos više i niže dnevne tarife za aktivnu energiju;",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-90"
+    },
+    {
+     "tekst": "AEVTsn,t – aktivna energija planirana za prodaju kupcima iz kategorije Potrošnja na srednjem naponu tokom trajanja više dnevne tarife u periodu t (u kWh).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-91"
+    },
+    {
+     "tekst": "Relativni odnos tarifa ima vrednost iz odeljka VIII.2. ove metodologije.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-92"
+    },
+    {
+     "tekst": "VIII.2.2.2. „Viša dnevna tarifa za aktivnu energiju” za kategoriju Potrošnja na srednjem naponu",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-93"
+    },
+    {
+     "tekst": "„Viša dnevna tarifa za aktivnu energiju” za kategoriju Potrošnja na srednjem naponu se određuje prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-94"
+    },
+    {
+     "tekst": "VTsn= ROvt.nt * NTsn",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-95"
+    },
+    {
+     "tekst": "gde je",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-96"
+    },
+    {
+     "tekst": "VTsn – „Viša dnevna tarifa za aktivnu energiju” za kategoriju Potrošnja na srednjem naponu (u dinarima po kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-97"
+    },
+    {
+     "tekst": "VIII.2.3. Tarife za tarifni element „aktivna energija” za kategoriju Potrošnja na niskom naponu",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-98"
+    },
+    {
+     "tekst": "VIII.2.3.1. „Niža dnevna tarifa za aktivnu energiju” za kategoriju Potrošnja na niskom naponu",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-99"
+    },
+    {
+     "tekst": "„Niža dnevna tarifa za aktivnu energiju” za kategoriju Potrošnja na niskom naponu se određuje na osnovu troška korišćenja distributivnog sistema troškova nabavke električne energije, poslovne dobiti i korekcionog elementa, određenih u skladu sa poglavljem IV.2. ove metodologije, prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-100"
+    },
+    {
+     "tekst": "NTnn = (TDSAEnn,t + 0,084 * (NEEt +PDt + KEt)) / (AENTnn,t + ROvt,nt * AEVTnn,t)",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-101"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-102"
+    },
+    {
+     "tekst": "NTnn – „niža dnevna tarifa za aktivnu energiju” za kategoriju Potrošnja na niskom naponu (u dinarima po kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-103"
+    },
+    {
+     "tekst": "TDSAEnn,t – trošak korišćenja distributivnog sistema koji je određen kao proizvod tarifa za pristup distributivnom sistemu i odgovarajućih veličina za tarifni element „aktivna energija” za kategoriju Potrošnja na niskom naponu u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-104"
+    },
+    {
+     "tekst": "NEEt – troškovi nabavke električne energije, uključujući i sve zavisne troškove nabavke električne energije u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-105"
+    },
+    {
+     "tekst": "PDt – poslovna dobit garantovanog snabdevača u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-106"
+    },
+    {
+     "tekst": "KEt – korekcioni element u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-107"
+    },
+    {
+     "tekst": "AENTnn,t – aktivna energija planirana za prodaju kupcima iz kategorije Potrošnja na niskom naponu tokom trajanja niže dnevne tarife u periodu t (u kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-108"
+    },
+    {
+     "tekst": "ROvt,nt – relativni odnos više i niže dnevne tarife za aktivnu energiju;",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-109"
+    },
+    {
+     "tekst": "AEVTnn,t – aktivna energija planirana za prodaju kupcima iz kategorije Potrošnja na niskom naponu tokom trajanja više dnevne tarife u periodu t (u kWh).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-110"
+    },
+    {
+     "tekst": "Relativni odnos tarifa ima vrednost iz odeljka VIII.2. ove metodologije.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-111"
+    },
+    {
+     "tekst": "VIII.2.3.2. „Viša dnevna tarifa za aktivnu energiju” za kategoriju Potrošnja na niskom naponu",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-112"
+    },
+    {
+     "tekst": "„Viša dnevna tarifa za aktivnu energiju” za kategoriju Potrošnja na niskom naponu se određuje prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-113"
+    },
+    {
+     "tekst": "VTnn= ROvt.nt * NTnn",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-114"
+    },
+    {
+     "tekst": "gde je",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-115"
+    },
+    {
+     "tekst": "VTnn – „Viša dnevna tarifa za aktivnu energiju” za kategoriju Potrošnja na niskom naponu (u dinarima po kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-116"
+    },
+    {
+     "tekst": "VIII.2.4. Tarife za tarifni element „aktivna energija” za kategoriju Široka potrošnja",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-117"
+    },
+    {
+     "tekst": "„Niža dnevna tarifa za aktivnu energiju” za kategoriju Široka potrošnja se određuje na osnovu troška korišćenja distributivnog sistema, troškova nabavke električne energije, poslovne dobiti i korekcionog elementa, određenih u skladu sa poglavljem IV.2. ove metodologije, prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-118"
+    },
+    {
+     "tekst": "NTZšp = (TDSAEšp.t + 0,860* (NEEt +PDT + KEt)) / (AENTZšp,t + ROZvtz,ntz* AEVTZšp,t + ROZjtz.ntz * AEJTZšp.t + ROPntp.ntz * AENTPšp.t + ROPvtp,ntz * AEVTPšp.t + ROPjtp,ntz * AEJTPšp.t + ROCvtc.ntc * AENTCšp.t + ROCvtc.ntz * AEVTCšp,t + ROC jtc,ntz * AEJTCšp.t)",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-119"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-120"
+    },
+    {
+     "tekst": "NTZšp – „niža dnevna tarifa – zelena zona” za kategoriju Široka potrošnja (u dinarima po kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-121"
+    },
+    {
+     "tekst": "TDSAEšp.t – trošak korišćenja distributivnog sistema koji je određen kao proizvod tarifa za pristup distributivnom sistemu i odgovarajućih veličina za tarifni element „aktivna energija” za kategoriju široka potrošnja u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-122"
+    },
+    {
+     "tekst": "NEEt – troškovi nabavke električne energije, uključujući i sve zavisne troškove nabavke električne energije u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-123"
+    },
+    {
+     "tekst": "PDt – poslovna dobit garantovanog snabdevača u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-124"
+    },
+    {
+     "tekst": "KEt – korekcioni element u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-125"
+    },
+    {
+     "tekst": "AENTZšp,r – aktivna energija planirana za prodaju kupcima iz kategorije Široka potrošnja tokom trajanja niže dnevne tarife u zelenoj zoni u periodu t (u kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-126"
+    },
+    {
+     "tekst": "AEVTZšp.t – aktivna energija planirana za prodaju kupcima iz kategorije Široka potrošnja tokom trajanja više dnevne tarife u zelenoj zoni u periodu t (u kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-127"
+    },
+    {
+     "tekst": "AEJTZšp,t – aktivna energija planirana za prodaju kupcima iz kategorije Široka potrošnja sa jednotarifnim merenjem u zelenoj zoni u periodu t (u kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-128"
+    },
+    {
+     "tekst": "AENTPšp,t – aktivna energija planirana za prodaju kupcima iz kategorije Široka potrošnja tokom trajanja niže dnevne tarife u plavoj zoni u periodu t (u kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-129"
+    },
+    {
+     "tekst": "AEVTPšp,t – aktivna energija planirana za prodaju kupcima iz kategorije Široka potrošnja tokom trajanja više dnevne tarife u plavoj zoni u periodu t (u kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-130"
+    },
+    {
+     "tekst": "AEJTPšp,t – aktivna energija planirana za prodaju kupcima iz kategorije Široka potrošnja sa jednotarifnim merenjem u plavoj zoni u periodu t (u kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-131"
+    },
+    {
+     "tekst": "AENTCšp,t – aktivna energija planirana za prodaju kupcima iz kategorije Široka potrošnja tokom trajanja niže dnevne tarife u crvenoj zoni u periodu t (u kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-132"
+    },
+    {
+     "tekst": "AEVTCšp,t – aktivna energija planirana za prodaju kupcima iz kategorije Široka potrošnja tokom trajanja više dnevne tarife u crvenoj zoni u periodu t (u kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-133"
+    },
+    {
+     "tekst": "AEJTCšp,t – aktivna energija planirana za prodaju kupcima iz kategorije Široka potrošnja sa jednotarifnim merenjem u crvenoj zoni u periodu t (u kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-134"
+    },
+    {
+     "tekst": "ROZvtz,ntz – relativni odnos „više dnevne tarife – zelena zona” i „niže dnevne tarife – zelena zona”;",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-135"
+    },
+    {
+     "tekst": "ROZjTZ,ntz – relativni odnos tarife „jednotarifno merenje – zelena zona” i „niže dnevne tarife – zelena zona”;",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-136"
+    },
+    {
+     "tekst": "ROPntp,NT3 – relativni odnos „niže dnevne tarife – plava zona” i „niže dnevne tarife – zelena zona”;",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-137"
+    },
+    {
+     "tekst": "ROPvtp,ntz – relativni odnos „više dnevne tarife – plava zona” i „niže dnevne tarife – zelena zona”;",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-138"
+    },
+    {
+     "tekst": "ROPjtp,ntz – relativni odnos tarife „jednotarifno merenje – plava zona” i „niže dnevne tarife – zelena zona”;",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-139"
+    },
+    {
+     "tekst": "ROCntc,NT3 – relativni odnos „niže dnevne tarife – crvena zona” i „niže dnevne tarife – zelena zona”;",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-140"
+    },
+    {
+     "tekst": "ROCvtc,NT3 – relativni odnos „više dnevne tarife – crvena zona” i „niže dnevne tarife – zelena zona” i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-141"
+    },
+    {
+     "tekst": "ROC jtc,NT3 – relativni odnos tarife „jednotarifno merenje – crvena zona” i „niže dnevne tarife – zelena zona”.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-142"
+    },
+    {
+     "tekst": "Aktivna energija u plavoj i crvenoj zoni planirana za prodaju kupcima iz kategorije Široka potrošnja se određuje kao zbir energija planiranih za prodaju kupcima iz grupa koje su definisane u pododeljku V.2.1.1. pri čemu se aktivna energija u plavoj i crvenoj zoni za grupu kupaca Upravljana potrošnja množi koeficijentom 0,85.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-143"
+    },
+    {
+     "tekst": "Relativni odnosi tarifa u formuli imaju vrednosti iz odeljka VIII.2. ove metodologije.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-144"
+    },
+    {
+     "tekst": "Tarife za tarifni element „aktivna energija” za kategoriju Široka potrošnja i to: viša dnevna tarifa – zelena zona”, „jednotarifno merenje – zelena zona”, „niža dnevna tarifa – plava zona”, „viša dnevna tarifa – plava zona”, jednotarifno merenje – plava zona”, „niža dnevna tarifa – crvena zona”, „viša dnevna tarifa – crvena zona” i „jednotarifno merenje – crvena zona”, određuju se prema sledećim formulama:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-145"
+    },
+    {
+     "tekst": "VTZšp = ROZ vtz,ntz * NTZšp",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-146"
+    },
+    {
+     "tekst": "JTZšp = ROZ jtz,ntz* NTZšp",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-147"
+    },
+    {
+     "tekst": "NTPšp = ROPntp,ntz* NTZšp",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-148"
+    },
+    {
+     "tekst": "VTPšp = ROPvtp,ntz * NTZšp",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-149"
+    },
+    {
+     "tekst": "JTPšp = ROPjtp,ntz * NTZšp",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-150"
+    },
+    {
+     "tekst": "NTCšp = ROCntc, NT3 * NTZšp",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-151"
+    },
+    {
+     "tekst": "VTCšp = ROCvtc,ntz * NTZšp",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-152"
+    },
+    {
+     "tekst": "JTCšp = ROC jtc.ntz * NTZšp",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-153"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-154"
+    },
+    {
+     "tekst": "VT3šp – „viša dnevna tarifa – zelena zona” za kategoriju Široka potrošnja (u dinarima po kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-155"
+    },
+    {
+     "tekst": "JT3šp – „jednotarifno merenje – zelena zona” za kategoriju Široka potrošnja (u dinari ma po kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-156"
+    },
+    {
+     "tekst": "NTPšp – „niža dnevna tarifa – plava zona” za kategoriju Široka potrošnja (u dinari ma po kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-157"
+    },
+    {
+     "tekst": "VTPšp – „viša dnevna tarifa – plava zona” za kategoriju Široka potrošnja (u dinari ma po kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-158"
+    },
+    {
+     "tekst": "JTPšp – „jednotarifno merenje – plava zona” za kategoriju Široka potrošnja (u dinarima po kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-159"
+    },
+    {
+     "tekst": "NTCšp – „niža dnevna tarifa – crvena zona” za kategoriju Široka potrošnja (u dinari ma po kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-160"
+    },
+    {
+     "tekst": "VTCšp – „viša dnevna tarifa – crvena zona” za kategoriju Široka potrošnja (u dinarima po kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-161"
+    },
+    {
+     "tekst": "JTCšp – „jednotarifno merenje – crvena zona” za kategoriju Široka potrošnja (u dinarima po kWh).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-162"
+    },
+    {
+     "tekst": "VIII.2.5. Tarife za tarifni element „aktivna energija” za kategoriju kupaca Široka potrošnja – grupa kupaca Upravljana potrošnja",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-163"
+    },
+    {
+     "tekst": "Za kupce iz kategorije Široka potrošnja – grupa kupaca Upravljana potrošnja, tarifa za aktivnu energiju: „viša dnevna tarifa – plava zona”, „niža dnevna tarifa – plava zona”, „viša dnevna tarifa – crvena zona” i „niža dnevna tarifa – crvena zona” se određuju množenjem odgovarajućih tarifa, utvrđenih saglasno pododeljku VIII.2.4. ove metodologije, koeficijentom 0,85.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-164"
+    },
+    {
+     "tekst": "VIII.2.6. Tarife za tarifni element „aktivna energija” za kategoriju kupaca Javno osvetljenje",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-165"
+    },
+    {
+     "tekst": "Tarifa „aktivna energija – javna rasveta” za kategoriju Javno osvetljenje se određuje na osnovu troška korišćenja distributivnog sistema, troškova nabavke električne energije, poslovne dobiti i korekcionog elementa, određenih u skladu sa poglavljem IV.2.ove metodologije, prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-166"
+    },
+    {
+     "tekst": "TAEjr = (TDSAEjr,t + 0,001 * (NEEt + PDt + KEt)) / (AEjr,t + ROjr,sr * AEsr.t)",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-167"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-168"
+    },
+    {
+     "tekst": "TAEjr – tarifa „aktivna energija – javna rasveta” (u dinarima po kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-169"
+    },
+    {
+     "tekst": "TDSAEjr.t – trošak korišćenja distributivnog sistema koji je određen kao proizvod tarifa za pristup distributivnom sistemu i odgovarajućih veličina za tarifni element „aktivna energija” za kategoriju javna rasveta u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-170"
+    },
+    {
+     "tekst": "NEEt – troškovi nabavke električne energije, uključujući i sve zavisne troškove nabavke električne energije u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-171"
+    },
+    {
+     "tekst": "PDt – poslovna dobit garantovanog snabdevača u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-172"
+    },
+    {
+     "tekst": "KEt – korekcioni element u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-173"
+    },
+    {
+     "tekst": "AEjr,t – aktivna energija planirana za prodaju kupcima iz kategorije Javno osvetljenje grupa Javna rasveta u periodu t (u kWh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-174"
+    },
+    {
+     "tekst": "AEsr,t – aktivna energija planirana za prodaju kupcima iz kategorije Javno osvetljenje grupa Svetleće reklame u periodu t (u kWh) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-175"
+    },
+    {
+     "tekst": "ROjr,sr – relativni odnos tarife „aktivna energija – svetleće reklame” i „aktivna energija – javna rasveta” koji ima vrednost iz odeljka VIII.2. ove metodologije.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-176"
+    },
+    {
+     "tekst": "Tarifa „aktivna energija – svetleće reklame” se određuje prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-177"
+    },
+    {
+     "tekst": "TAEsr = ROjr,sr * TAEjo",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-178"
+    },
+    {
+     "tekst": "gde je:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-179"
+    },
+    {
+     "tekst": "TAEsr – tarifa „aktivna energija – svetleće reklame” (u dinarima po kWh).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-180"
+    },
+    {
+     "tekst": "VIII.3. Izračunavanje tarifa za tarifni element „reaktivna energija”",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-181"
+    },
+    {
+     "tekst": "VIII.3.1. Tarife za tarifni element „reaktivna energija” za kategoriju kupaca Potrošnja na visokom naponu",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-182"
+    },
+    {
+     "tekst": "Tarifa „reaktivna energija” za kategoriju Potrošnja na visokom naponu se određuje na osnovu troška korišćenja prenosnog sistema, prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-183"
+    },
+    {
+     "tekst": "TREvn = TPSREvn.t / (REvn.t + ROREpre,re * PREvn,t)",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-184"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-185"
+    },
+    {
+     "tekst": "TREvn – tarifa „reaktivna energija” za kategoriju Potrošnja na visokom naponu (u dinarima po kvarh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-186"
+    },
+    {
+     "tekst": "TDSREvn.t – trošak korišćenja prenosnog sistema koji je određen kao proizvod tarifa za pristup prenosnom sistemu i odgovarajućih veličina za tarifni element „reaktivna energija” za kategoriju Potrošnja na visokom naponu u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-187"
+    },
+    {
+     "tekst": "REvn,t – iznos izmerene reaktivne energije, kada je faktor snage na mestu preuzimanja iz prenosnog sistema za obračunski period veći ili jednak 0,95 za kategoriju Potrošnja na visokom naponu u periodu t (u kvagh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-188"
+    },
+    {
+     "tekst": "PREvn,t – iznos pozitivne razlike izmerene reaktivne energije i reaktivne energije koja odgovara faktoru snage 0,95 za kategoriju Potrošnja na visokom naponu u periodu t (u kvarh) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-189"
+    },
+    {
+     "tekst": "ROREpre.re – relativni odnos tarifa „prekomerna reaktivna energija” i „reaktivna energija”.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-190"
+    },
+    {
+     "tekst": "Tarifa „prekomerna reaktivna energija” za kategoriju Potrošnja na visokom naponu određuje se prema formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-191"
+    },
+    {
+     "tekst": "TPREvn = ROREpr,re * TREvn",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-192"
+    },
+    {
+     "tekst": "gde je:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-193"
+    },
+    {
+     "tekst": "TPREvn – tarifa „prekomerna reaktivna energija” za kategoriju Potrošnja na visokom naponu (u dinarima po kvarh).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-194"
+    },
+    {
+     "tekst": "Relativni odnos tarifa „prekomerna reaktivna energija” i „reaktivna energija” je 2.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-195"
+    },
+    {
+     "tekst": "VIII.3.2. Tarife za tarifni element „reaktivna energija” za kategoriju kupaca Potrošnja na srednjem naponu",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-196"
+    },
+    {
+     "tekst": "Tarifa „reaktivna energija” za kategoriju Potrošnja na srednjem naponu se određuje na osnovu troška korišćenja distributivnog sistema, prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-197"
+    },
+    {
+     "tekst": "TREsn = TDSREsn.t / (REsn.t + ROREpre,re * PREsn,t)",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-198"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-199"
+    },
+    {
+     "tekst": "TREsn – tarifa „reaktivna energija” za kategoriju Potrošnja na srednjem naponu (u dinarima po kvarh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-200"
+    },
+    {
+     "tekst": "TDSREnn.t – trošak korišćenja distributivnog sistema koji je određen kao proizvod tarifa za pristup distributivnom sistemu i odgovarajućih veličina za tarifni element „reaktivna energija” za kategoriju Potrošnja na srednjem naponu u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-201"
+    },
+    {
+     "tekst": "REsn,t – iznos izmerene reaktivne energije, kada je faktor snage na mestu preuzimanja iz distributivnog sistema za obračunski period veći ili jednak 0,95 za kategoriju Potrošnja na srednjem naponu u periodu t (u kvarh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-202"
+    },
+    {
+     "tekst": "PREsn,t – iznos pozitivne razlike izmerene reaktivne energije i reaktivne energije koja odgovara faktoru snage 0,95 za kategoriju Potrošnja na srednjem naponu u periodu t (u kvarh) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-203"
+    },
+    {
+     "tekst": "ROREpre.re – relativni odnos tarifa „prekomerna reaktivna energija” i „reaktivna energija”.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-204"
+    },
+    {
+     "tekst": "Tarifa „prekomerna reaktivna energija” za kategoriju Potrošnja na srednjem naponu određuje se prema formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-205"
+    },
+    {
+     "tekst": "TPREsn = ROREpr,re * TREsn",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-206"
+    },
+    {
+     "tekst": "gde je:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-207"
+    },
+    {
+     "tekst": "TPREsn – tarifa „prekomerna reaktivna energija” za kategoriju Potrošnja na srednjem naponu (u dinarima po kvarh).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-208"
+    },
+    {
+     "tekst": "Relativni odnos tarifa „prekomerna reaktivna energija” i „reaktivna energija” je 2.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-209"
+    },
+    {
+     "tekst": "VIII.3.3. Tarife za tarifni element „reaktivna energija” za kategoriju kupaca Potrošnja na niskom naponu",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-210"
+    },
+    {
+     "tekst": "Tarifa „reaktivna energija” za kategoriju Potrošnja na niskom naponu se određuje na osnovu troška korišćenja distributivnog sistema, prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-211"
+    },
+    {
+     "tekst": "TREnn = TDSREnn.t / (REnn.t + ROREpre,re * PREnn,t)",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-212"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-213"
+    },
+    {
+     "tekst": "TREnn – tarifa „reaktivna energija” za kategoriju Potrošnja na niskom naponu (u dinarima po kvarh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-214"
+    },
+    {
+     "tekst": "TDSREnn.t – trošak korišćenja distributivnog sistema koji je određen kao proizvod tarifa za pristup distributivnom sistemu i odgovarajućih veličina za tarifni element „reaktivna energija” za kategoriju Potrošnja na niskom naponu u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-215"
+    },
+    {
+     "tekst": "REnn,t – iznos izmerene reaktivne energije, kada je faktor snage na mestu preuzimanja iz distributivnog sistema za obračunski period veći ili jednak 0,95 za kategoriju Potrošnja na niskom naponu u periodu t (u kvarh);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-216"
+    },
+    {
+     "tekst": "PREnn,t – iznos pozitivne razlike izmerene reaktivne energije i reaktivne energije koja odgovara faktoru snage 0,95 za kategoriju Potrošnja na niskom naponu u periodu t (u kvarh) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-217"
+    },
+    {
+     "tekst": "ROREpre.re – relativni odnos tarifa „prekomerna reaktivna energija” i „reaktivna energija”.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-218"
+    },
+    {
+     "tekst": "Tarifa „prekomerna reaktivna energija” za kategoriju Potrošnja na niskom naponu određuje se prema formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-219"
+    },
+    {
+     "tekst": "TPREnn = ROREpr,re * TREnn",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-220"
+    },
+    {
+     "tekst": "gde je:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-221"
+    },
+    {
+     "tekst": "TPREnn – tarifa „prekomerna reaktivna energija” za kategoriju Potrošnja na niskom naponu (u dinarima po kvarh).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-222"
+    },
+    {
+     "tekst": "VIII.4. Izračunavanje tarife za tarifni element „mesto isporuke”",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-223"
+    },
+    {
+     "tekst": "Tarifa „trošak garantovanog snabdevača” za sve kategorije kupaca se utvrđuje u jednakom iznosu za kalendarski mesec.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-224"
+    },
+    {
+     "tekst": "Tarifa „trošak garantovanog snabdevača” se izražava u dinarima po mestu isporuke.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-225"
+    },
+    {
+     "tekst": "Tarifa „trošak garantovanog snabdevača” se određuje na osnovu operativnih troškova, troškova amortizacije i ostalih prihoda garantovanog snabdevača određenih u skladu sa poglavljem IV.2. ove metodologije, prema sledećoj formuli:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-226"
+    },
+    {
+     "tekst": "TGS = ((OTt + At – OPt)/ MIt)/12",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-227"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-228"
+    },
+    {
+     "tekst": "TGS – tarifa „trošak garantovanog snabdevača” (u dinarima po mestu isporuke);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-229"
+    },
+    {
+     "tekst": "OTt – operativni troškovi u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-230"
+    },
+    {
+     "tekst": "At – troškovi amortizacije u periodu t (u dinarima);",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-231"
+    },
+    {
+     "tekst": "OPt – ostali prihodi u periodu t (u dinarima) i",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-232"
+    },
+    {
+     "tekst": "MIt – tarifni element „mesto isporuke” u periodu t.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII/st-233"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-VIII"
+  },
+  {
+   "broj": "IX",
+   "naslov": "NAČIN OBRAČUNA",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Prodata električna energija se obračunava na osnovu tarifa za obračunski period.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IX/st-1"
+    },
+    {
+     "tekst": "Kupcima iz poglavlja V.2.3. ove Metodologije, zavisno od vrste elektrane, učešća u regulaciji napona, reaktivne snage ili faktora snage i načina priključenja na sistem, prodata električna energija se obračunava na sledeći način:",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IX/st-2"
+    },
+    {
+     "tekst": "– elektranama sa sinhronim generatorskim jedinicama koje rade u režimu regulacije napona, reaktivne snage ili faktora snage, koje su na distributivni sistem priključene direktno preko blok transformatora i kojima se električna energija meri preko dvosmernog brojila, prodata električna energija se obračunava primenom tarifa za „aktivnu energiju” i „mesto isporuke”;",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IX/st-3"
+    },
+    {
+     "tekst": "– elektranama sa generatorskim jedinicama koje rade u režimu regulacije napona, reaktivne snage ili faktora snage, koje su preko invertorskih pretvarača priključene na sistem i kojima se električna energija meri preko dvosmernog brojila, prodata električna energija se obračunava primenom tarifa za „aktivnu energiju” i „mesto isporuke”;",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IX/st-4"
+    },
+    {
+     "tekst": "– elektranama sa sinhronim generatorskim jedinicama koje rade u režimu regulacije napona, reaktivne snage ili faktora snage, koje su na distributivni sistem priključene direktno preko blok transformatora i kojima se električna energija za sopstvene potrebe meri preko posebnih mernih uređaja, prodata električna energija se obračunava primenom tarifa za „aktivnu energiju”, „reaktivnu energiju”, „aktivnu snagu” i „mesto isporuke”;",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IX/st-5"
+    },
+    {
+     "tekst": "– elektranama sa generatorskim jedinicama koje rade u režimu regulacije napona, reaktivne snage ili faktora snage, koje su preko invertorskih pretvarača priključene na sistem i kojima se električna energija za sopstvene potrebe meri preko posebnih mernih uređaja, prodata električna energija se obračunava primenom tarifa za „aktivnu energiju”, „reaktivnu energiju”, „aktivnu snagu” i „mesto isporuke”;",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IX/st-6"
+    },
+    {
+     "tekst": "– elektranama sa generatorskim jedinicama koje su preko invertorskih pretvarača priključene na sistem koje ne rade u režimu regulacije napona, reaktivne snage ili faktora snage, prodata električna energija se obračunava primenom tarifa za „aktivnu energiju”, „reaktivnu energiju”, „aktivnu snagu” i „mesto isporuke”, pri čemu se na celokupan iznos izmerene reaktivne energije primenjuje tarifa „reaktivna energija”.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IX/st-7"
+    },
+    {
+     "tekst": "– elektranama sa generatorskim jedinicama koje nisu sinhronog tipa, koje su na distributivni sistem priključene direktno preko blok transformatora, prodata električna energija se obračunava primenom tarifa za „aktivnu energiju”, „reaktivnu energiju”, „aktivnu snagu” i „mesto isporuke”, pri čemu se na celokupan iznos izmerene reaktivne energije primenjuje tarifa „reaktivna energija\".",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IX/st-8"
+    },
+    {
+     "tekst": "Ako se u toku obračunskog perioda promene tarife, električna energija se obračunava primenom do tada važećih i novih tarifa, srazmerno broju dana njihovog važenja u obračunskom periodu.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IX/st-9"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-IX"
+  },
+  {
+   "broj": "X",
+   "naslov": "POSEBNE ODREDBE ZA OBRAČUN",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "X.1. Prekid ili ograničenje isporuke električne energije zbog poremećaja u sistemu",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-X/st-1"
+    },
+    {
+     "tekst": "U slučaju prekida isporuke električne energije zbog poremećaja u prenosnog, odnosno distributivnom sistemu, pri utvrđivanju mesečne maksimalne aktivne snage, neće se uzimati u obzir postignuta opterećenja u prvih osam časova nakon uspostavljanja normalne isporuke električne energije, ako su ostvarene tehničke mogućnosti za utvrđivanje tog opterećenja.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-X/st-2"
+    },
+    {
+     "tekst": "Ako je prekid isporuke električne energije zbog poremećaja u prenosnog, odnosno distributivnom sistemu ili usled kvara na postrojenjima kupca prouzrokovanog višom silom, trajao duže od 24 časa neprekidno, iznosi obračunati po tarifnom elementu „aktivna snaga” će se umanjiti srazmerno započetom broju dana trajanja prekida u obračunskom periodu.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-X/st-3"
+    },
+    {
+     "tekst": "Kupcu se, kao maksimalna mesečna snaga, obračunava snaga izmerena u periodu ograničenja isporuke, ako je veća od najveće snage izmerene izvan tog perioda.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-X/st-4"
+    },
+    {
+     "tekst": "X.2. Objekat koji se prvi put priključuje na sistem, prijava i odjava kupca i obustava isporuke objektu kupca",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-X/st-5"
+    },
+    {
+     "tekst": "Kupcu, odnosno energetskom subjektu, čiji se objekat prvi put priključuje na prenosni odnosno distributivni sistem, kupcu kojem je odobreno priključenje privremenog objekta na rok kraći od 30 dana, kao i kupcu koji se u skladu sa propisom kojim se utvrđuju uslovi isporuke električne energije odjavi ili prijavi u toku meseca, obračun po tarifnim elementima „aktivna snaga” i „mesto isporuke” se utvrđuje primenom važećih tarifa „obračunska snaga”, „prekomerna snaga”, i „trošak garantovnog snabdevača” srazmerno broju dana koliko je objekat bio priključen na prenosni, odnosno distributivni sistem u obračunskom periodu.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-X/st-6"
+    },
+    {
+     "tekst": "Kupcu kod koga u toku obračunskog perioda dođe do promene broja mernih mesta, za novoutvrđeni broj mernih mesta obračun se vrši počev od narednog kalendarskog meseca u odnosu na mesec u kojem je došlo do promene.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-X/st-7"
+    },
+    {
+     "tekst": "Kupcu kome je, u skladu sa zakonom i propisom o uslovima isporuke i snabdevanja električne energije, obustavljena isporuka električne energije, električna energija se obračunava prema tarifama „obračunska snaga” i „trošak garantovanog snabdevača” za sve vreme trajanja obustave, osim u slučaju kada je na njegov zahtev obustavljena isporuka koja traje najmanje godinu dana.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-X/st-8"
+    },
+    {
+     "tekst": "X.3. Zamena automatskih osigurača automatskim osiguračima nazivne snage – struje koja je manja ili jednaka odobrenoj snazi",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-X/st-9"
+    },
+    {
+     "tekst": "U slučaju kada je, u skladu sa propisom kojim se uređuju uslovi isporuke električne energije, na zahtev kupca iz kategorije Široka potrošnja, zamenjen glavni topljivi osigurač automatskim osiguračem ili je izvršena zamena automatskih osigurača automatskim osiguračima nazivne snage – struje koja je manja od odobrene, obračun po tarifnom elementu „aktivna snaga” se utvrđuje prema nazivnoj struji ugrađenog automatskog osigurača, množenjem nazivne struje sa 0,23 za monofazni priključak, a sa 0,69 za trofazni priključak i primenjuje se od narednog obračunskog perioda u odnosu na mesec u kojem je ugrađen ili zamenjen automatski osigurač.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-X/st-10"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-X"
+  },
+  {
+   "broj": "XI",
+   "naslov": "NAČIN, POSTUPAK I ROKOVI DOSTAVLJANJA PODATAKA I DOKUMENTACIJE I PROMENA CENE GARANTOVANOG SNABDEVAČA ZA ELEKTRIČNU ENERGIJU",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "XI.1. Dokumentacija i rokovi za dostavljanje",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-XI/st-1"
+    },
+    {
+     "tekst": "Garantovani snabdevač Agenciji dostavlja:",
+     "tacke": [
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-XI/st-2/t-1",
+       "tekst": "1) podatke i dokumentaciju u skladu sa propisom kojim se utvrđuje način, postupak i rokovi vođenja knjigovodstvenih evidencija, sprovođenja razdvajanja računa po delatnostima i dostava podataka i dokumentacije za potrebe regulacije;"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-XI/st-2/t-2",
+       "tekst": "2) popunjene tabele info pravila za izračunavanje cene električne energije za garantovano snabdevanje koje se objavljuju na sajtu Agencije (www.aers.rs) (uz zahtev za davanje saglasnosti na odluku o ceni i na zahtev Agencije);"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-XI/st-2/t-3",
+       "tekst": "3) popunjene tabele info pravila za redovno izveštavanje koje se objavljuju na sajtu Agencije u skladu sa dinamikom definisanom u tabelama i"
+      },
+      {
+       "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-XI/st-2/t-4",
+       "tekst": "4) druge podatke i dokumentaciju na zahtev Agencije, u skladu sa Zakonom."
+      }
+     ],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-XI/st-2"
+    },
+    {
+     "tekst": "XI.2. Način dostavljanja",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-XI/st-3"
+    },
+    {
+     "tekst": "Podatke i dokumentaciju iz odeljka XI.1. ove metodologije garantovani snabdevač dostavlja u pismenoj formi, potpisane od strane ovlašćenog lica, a popunjene tabele info pravila i u elektronskoj formi na e-mail adresu Agencije.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-XI/st-4"
+    },
+    {
+     "tekst": "XI.3. Izmena cene električne energije za garantovano snabdevanje",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-XI/st-5"
+    },
+    {
+     "tekst": "Agencija može da inicira izmenu cene garantovanog snabdevanja u slučaju da utvrdi da zbog promena elemenata koji su služili za njeno donošenje u prethodnom postupku, garantovani snabdevač primenom regulisane cene ostvaruje prihode koji su za 5% veći od opravdanog prihoda koji se dobija primenom ove metodologije. Garantovani snabdevač je dužan da na zahtev Agencije, u roku od 30 dana od dana prijema tog zahteva, podnese novi zahtev za davanje saglasnosti na odluku o ceni električne energije za garantovano snabdevanje, sa odlukom o ceni.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-XI/st-6"
+    },
+    {
+     "tekst": "Ako cena električne energije, koja je korišćena za obračun troškova nabavke električne energije prilikom poslednjeg davanja saglasnosti na odluku o ceni, poraste za više od 10%, garantovani snabdevač može da podnese Agenciji novi zahtev za davanje saglasnosti na odluku o ceni električne energije za garantovano snabdevanje na osnovu poslednjeg odobrenog i primenjenog maksimalno odobrenog prihoda korigovanog po osnovu troškova nabavke električne energije, poslovne dobiti i obračunatog korekcionog elementa i postojećih i odobrenih tarifnih elemenata.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-XI/st-7"
+    },
+    {
+     "tekst": "XI.4. Neurednost zahteva",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-XI/st-8"
+    },
+    {
+     "tekst": "Smatra se da zahtev za davanje saglasnosti na odluku o ceni električne energije za garantovano snabdevanje sa odlukom o ceni nije podnet, ukoliko dokumentacija iz odeljka XI.1. ove metodologije nije dostavljena Agenciji u rokovima i na način utvrđen propisom kojim se utvrđuje način, postupak i rokovi vođenja knjigovodstvenih evidencija, sprovođenja razdvajanja računa po delatnostima i dostava podataka i dokumentacije za potrebe regulacije i ovom metodologijom.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-XI/st-9"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-XI"
+  },
+  {
+   "broj": "XII",
+   "naslov": "PRIMENA METODOLOGIJE",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "Do prvog obrazovanja cene električne energije za javno snabdevanje u skladu sa odredbama ove metodologije, primenjivaće se cene energetskog subjekta koje su bile primenjene po tarifama utvrđenim za tarifne elemente „aktivna snaga”, „aktivna energija”, „reaktivna energija” i „mesto isporuke”, na dan stupanja na snagu ove metodologije.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-XII/st-1"
+    },
+    {
+     "tekst": "U periodu od dana stupanja na snagu ove metodologije do 31. decembra 2026. godine, kupcima iz kategorije Široka potrošnja – grupa kupaca Domaćinstvo, za objekte sa trofaznim priključkom za koje je odobrena snaga od 11,04 kW ali najviše 17,25 kW, u smislu odeljka VI.1. i odeljka X.3. ove metodologije, odobrena aktivna snaga će se obračunavati za 11,04 kW, a ako je mesečna potrošnja aktivne energije u objektu do 350 kWh, odobrena snaga za taj kalendarski mesec će se obračunavati za 6,90 kW.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-XII/st-2"
+    },
+    {
+     "tekst": "Mesečna potrošnja aktivne energije do 350 kWh, u smislu stava 2. ovog poglavlja, utvrđuje se primenom stava 7. odeljka VII.2.2. ove metodologije.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-XII/st-3"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-XII"
+  },
+  {
+   "broj": "XIII",
+   "naslov": "**Službeni glasnik RS, broj 74/2025",
+   "jedinica": "odeljak",
+   "glava": null,
+   "stavovi": [
+    {
+     "tekst": "ZAVRŠNE ODREDBE",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-XIII/st-1"
+    },
+    {
+     "tekst": "Danom stupanja na snagu ove metodologije prestaje da važi Metodologija za određivanje cene električne energije za javno snabdevanje („Službeni glasnik RS”, br. 52/13 i 110/13).",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-XIII/st-2"
+    },
+    {
+     "tekst": "Ovu metodologiju objaviti u „Službenom glasniku Republike Srbije” i ona stupa na snagu osmog dana od dana objavljivanja.",
+     "tacke": [],
+     "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-XIII/st-3"
+    }
+   ],
+   "id": "metodologija-za-odredjivanje-cene-elektricne-energije-za-garantovano-snabdevanje/odl-XIII"
+  }
+ ],
+ "napomene_redakcije": [
+  {
+   "posle_clana": null,
+   "tekst": "Brisan je raniji stav 1. (vidi tačku 1. Odluke - 75/2022-5)"
+  },
+  {
+   "posle_clana": null,
+   "tekst": "Brisan je raniji stav 2. (vidi tačku 4. Odluke - 75/2022-5)"
+  }
+ ],
+ "prilozi": [
+  {
+   "posle_clana": "XIII",
+   "tekst": [
+    "Broj 464/2014-D-I/8",
+    "U Beogradu, 6. avgusta 2014. godine",
+    "Savet Agencije za energetiku Republike Srbije",
+    "Predsednik,",
+    "Ljubo Maćić, s.r.",
+    "ODREDBE KOJE NISU UNETE U \"PREČIŠĆEN TEKST\" METODOLOGIJE",
+    "Odluka o izmenama Metodologije za određivanje cene električne energije za javno snabdevanje: \"Službeni glasnik RS\", broj 109/2015-23",
+    "6. Ovu odluku objaviti u „Službenom glasniku Republike Srbije”, i ona stupa na snagu i primenjuje se od 1. februara 2016. godine, osim izmene koja se odnosi na poglavlje XII. PRIMENA METODOLOGIJE koja stupa na snagu i primenjuje se od 1. januara 2016. godine.",
+    "Odluka o izmeni Metodologije za određivanje cene električne energije za javno snabdevanje: \"Službeni glasnik RS\", broj 105/2016-48",
+    "2. Ovu odluku objaviti u „Službenom glasniku Republike Srbije” i ona stupa na snagu i primenjuje se od 1. januara 2017. godine.",
+    "Odluka o izmeni Metodologije za određivanje cene električne energije za javno snabdevanje: \"Službeni glasnik RS\", broj 99/2018-193",
+    "2. Ovu odluku objaviti u „Službenom glasniku Republike Srbije” i ona stupa na snagu i primenjuje se od 1. januara 2019. godine.",
+    "Odluka o izmeni Metodologije za određivanje cene električne energije za javno snabdevanje: \"Službeni glasnik RS\", broj 158/2020-237",
+    "2. Ovu odluku objaviti u „Službenom glasniku Republike Srbije” i ona stupa na snagu i primenjuje se od 1. januara 2021. godine.",
+    "Odluka o izmenama i dopunama Metodologije za određivanje cene električne energije za javno snabdevanje: \"Službeni glasnik RS\", broj 28/2025-137",
+    "19. Garantovni snabdevač električnom energijom dostaviće Agenciji najkasnije do 15. aprila 2025. godine zahtev za davanje saglasnosti na akt o cenama garantovnog snabdevanja električnom energijom, uz koji prilaže akt o cenama, dokumentaciju i popunjene tabele info pravila za izračunavanje cene električne energije za garantovano snabdevanje koje su objavljene na internet stranici Agencije.",
+    "Do prvog obrazovanja cena električne energije za garantovano snabdevanje garantovani snabdevač nastavlja da primenjuje cene koje je odredio u skladu sa Odlukom o utvrđivanju Metodologije za određivanje cene električne energije za garantovano snabdevanje („Službeni glasnik RS”, br. 84/14, 109/15, 105/16, 79/17, 99/18, 150/20, 75/22, 141/22 i 101/24) koje su bile u primeni do dana stupanja na snagu ove odluke.",
+    "Ova odluka se objavljuje u „Službenom glasniku Republike Srbije” i stupa na snagu osmog dana od dana objavljivanja.",
+    "Odluka o izmenama Metodologije za određivanje cene električne energije za javno snabdevanje: \"Službeni glasnik RS\", broj 74/2025-19",
+    "3. Garantovani snabdevač električnom energijom dostaviće Agenciji za energetiku Republike Srbije zahtev za davanje saglasnosti na akt o cenama sa odlukom o cenama električne energije za garantovano snabdevanje koje je dužan da odredi u skladu sa ovom odlukom i Metodologijom za određivanje cene električne energije za garantovano snabdevanje („Službeni glasnik RS”, br. 84/14, 109/15, 105/16, 79/17, 99/18, 150/20, 75/22, 141/22, 101/24 i 28/25) – u daljem tekstu: Metodologija, uz koji prilaže propisanu dokumentaciju i popunjene tabele info pravila za izračunavanje cene električne energije za garantovano snabdevanje iz odeljka XI.1. Metodologije.",
+    "Do prvog obrazovanja i primene cena električne energije za garantovano snabdevanje određenih u skladu sa ovom odlukom i Metodologijom garantovani snabdevač električnom energijom nastavlja da primenjuje cene električne energije za garantovano snabdevanje koje je odredio po propisanim tarifama koje su bile u primeni na dan donošenja ove odluke.",
+    "Do prvog obrazovanja i primene cena električne energije za garantovano snabdevanje određenih u skladu sa ovom odlukom i Metodologijom garantovani snabdevač električnom energijom nastavlja da kupcima iz kategorije Široka potrošnja obračunava aktivnu energiju u obračunskom periodu u skladu sa pododeljkom VII. 2.2. Metodologije, tako što tarifu za plavu zonu primenjuje na mesečno preuzetu aktivnu energiju preko 350 kWh do 1600 kWh, a tarifu za crvenu zonu na mesečno preuzetu aktivnu energiju preko 1600 kWh.",
+    "4. Ova odluka se objavljuje u „Službenom glasniku Republike Srbije” i stupa na snagu narednog dana od dana objavljivanja."
+   ]
+  }
+ ]
+}

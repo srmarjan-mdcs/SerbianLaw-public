@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-izdavanju-i-osnovnim-obelezjima-novcanice-od-5000-dinara",
+  "naziv": "Odluka o izdavanju i osnovnim obeležjima novčanice od 5000 dinara",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18",
+        "55"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "6. Izdavanje, osnovna obeležja i puštanje u opticaj novčanica, kovanog novca i prigodnog kovanog novca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-04-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a9270d4a-8e40-4033-89af-292e2f1dc955",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a9270d4a-8e40-4033-89af-292e2f1dc955?lawActId=407859",
+    "pis_guid": "a9270d4a-8e40-4033-89af-292e2f1dc955",
+    "pis_id": 407859,
+    "verzija_guid": "32249F14-2057-43A8-85C7-AD12B80490D1",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2016/44/1",
+    "glasnici_u_pis": [
+      "44/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d2484be65b60816aedfcc04b5f5b48ff9ea92ac967f65ca9c87a3135cef166b4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

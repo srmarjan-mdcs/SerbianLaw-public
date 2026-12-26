@@ -1,0 +1,91 @@
+{
+  "id": "odluka-o-kontroli-bankarske-grupe-na-konsolidovanoj-osnovi",
+  "naziv": "Odluka o kontroli bankarske grupe na konsolidovanoj osnovi",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bankama",
+      "clanovi": [
+        "122",
+        "126",
+        "127"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "2. Banke i druge finansijske organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "45/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-06-21"
+    },
+    {
+      "broj": "58/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-06-15"
+    },
+    {
+      "broj": "54/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-07-13"
+    },
+    {
+      "broj": "51/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-06-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7922d809-e803-431c-855b-cce1a5092f70",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7922d809-e803-431c-855b-cce1a5092f70?lawActId=438726",
+    "pis_guid": "7922d809-e803-431c-855b-cce1a5092f70",
+    "pis_id": 438726,
+    "verzija_guid": "b279734f-00ca-4040-b71f-357bad350910",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2011/45/10",
+    "glasnici_u_pis": [
+      "45/2011",
+      "58/2017",
+      "54/2018",
+      "51/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "371d9f499861ee62fd18d078c2d9f2b4b5de0fccf007a8f0e95c27856f8fdf8f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

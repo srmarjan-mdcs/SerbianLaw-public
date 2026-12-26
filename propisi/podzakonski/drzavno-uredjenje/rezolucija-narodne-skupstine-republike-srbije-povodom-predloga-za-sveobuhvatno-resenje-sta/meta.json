@@ -1,0 +1,65 @@
+{
+  "id": "rezolucija-narodne-skupstine-republike-srbije-povodom-predloga-za-sveobuhvatno-resenje-sta",
+  "naziv": "Rezolucija  Narodne skupštine Republike Srbije povodom „Predloga za sveobuhvatno rešenje statusa Kosova“ Specijalnog izaslanika generalnog sekretara UN Martija Ahtisarija i nastavka pregovora o budućem statusu Kosova i Metohije",
+  "vrsta": "rezolucija",
+  "donosilac": "Narodna skupština Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "99"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "6. Narodna skupština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-02-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ae6dc5ed-b54a-4f50-8f68-47c94000ff98",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ae6dc5ed-b54a-4f50-8f68-47c94000ff98?lawActId=422150",
+    "pis_guid": "ae6dc5ed-b54a-4f50-8f68-47c94000ff98",
+    "pis_id": 422150,
+    "verzija_guid": "9AEE9488-ACBA-4926-98FE-F87897BB3456",
+    "eli": "/eli/rep/sgrs/skupstina/rezolucija/2007/18/1",
+    "glasnici_u_pis": [
+      "18/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c4e1f7af460bdc4fafd7c251e28e313b26b9dba3a1569fddb2cb0f743e2bac76",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

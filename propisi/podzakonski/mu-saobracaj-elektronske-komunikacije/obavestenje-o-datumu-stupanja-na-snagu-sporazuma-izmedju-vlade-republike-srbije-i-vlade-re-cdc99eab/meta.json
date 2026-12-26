@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sporazuma-izmedju-vlade-republike-srbije-i-vlade-re-cdc99eab",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sporazuma između Vlade Republike Srbije i Vlade Republike Tunis o zameni i korišćenju vozačkih dozvola",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "16/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-12-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cdc99eab-00b0-4d87-89f7-229447d2dd61",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cdc99eab-00b0-4d87-89f7-229447d2dd61?lawActId=429619",
+    "pis_guid": "cdc99eab-00b0-4d87-89f7-229447d2dd61",
+    "pis_id": 429619,
+    "verzija_guid": "4E9DC68F-D425-4113-8734-2372A736CDBF",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2019/16/5",
+    "glasnici_u_pis": [
+      "16/2019"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ab3d68435315ecb87574cc20b232cd7eef57c9065ef4131547bf2d3094b96fea",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 534 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

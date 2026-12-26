@@ -1,0 +1,72 @@
+{
+  "id": "podatak-o-prosecnoj-zaradi-po-zaposlenom-u-republici-srbiji-za-period-od-oktobra-2025-do-s",
+  "naziv": "Podatak o prosečnoj zaradi po zaposlenom u Republici Srbiji za period od oktobra 2025. do septembra 2026. godine",
+  "vrsta": "podatak",
+  "donosilac": "Republički zavod za statistiku Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-doprinosima-za-obavezno-socijalno-osiguranje",
+      "clanovi": [
+        "37",
+        "38",
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "9. Doprinosi za obavezno socijalno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "119/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-11-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "119/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/abf1eb8e-057a-47b1-96cf-64bbf2284c10",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/abf1eb8e-057a-47b1-96cf-64bbf2284c10?lawActId=440891",
+    "pis_guid": "abf1eb8e-057a-47b1-96cf-64bbf2284c10",
+    "pis_id": 440891,
+    "verzija_guid": "c6e45e6e-e92d-43a0-a4fa-2e7dc8512c86",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/podatak/2026/119/1",
+    "glasnici_u_pis": [
+      "119/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ca1801db027205016ec926fcee8b1a86ac31b5e1a5361888cfe55f047c8fdbd4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 660 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

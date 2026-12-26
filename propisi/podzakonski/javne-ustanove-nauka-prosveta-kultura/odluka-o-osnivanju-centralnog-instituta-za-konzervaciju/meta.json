@@ -1,0 +1,77 @@
+{
+  "id": "odluka-o-osnivanju-centralnog-instituta-za-konzervaciju",
+  "naziv": "Odluka o osnivanju Centralnog instituta za konzervaciju",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-sluzbama",
+      "clanovi": [
+        "4",
+        "13"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "2. Javne službe i javne ustanove"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/991c35bc-f8cd-42f9-b825-57f9b288c9f3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/991c35bc-f8cd-42f9-b825-57f9b288c9f3?lawActId=423857",
+    "pis_guid": "991c35bc-f8cd-42f9-b825-57f9b288c9f3",
+    "pis_id": 423857,
+    "verzija_guid": "E79387C2-04B5-4681-97AE-A898D9655F25",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2009/6/1",
+    "glasnici_u_pis": [
+      "6/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e81e0308c63ffce32a8d8fa12c7613bf48a6555c9313247b3d71468b050a9ece",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[6/2009].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 6/2009"
+    }
+  ]
+}

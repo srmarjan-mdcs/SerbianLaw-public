@@ -1,0 +1,71 @@
+{
+  "id": "odluka-broj-2020-06-regionalnog-upravnog-odbora-transportne-zajednice-o-finansijskim-pravi",
+  "naziv": "Odluka broj 2020/06 Regionalnog upravnog odbora Transportne zajednice o finansijskim pravilima i postupcima revizije koji se primenjuju na Transportnu zajednicu",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Zakon o potvrđivanju Ugovora o osnivanju Transportne zajednice",
+      "pis_id": 424398,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "5. Istraživanje nesreća u saobraćaju, Transportna zajednica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-08-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/620ccf3e-6741-423b-ae54-e18fcbf6031b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/620ccf3e-6741-423b-ae54-e18fcbf6031b?lawActId=430862",
+    "pis_guid": "620ccf3e-6741-423b-ae54-e18fcbf6031b",
+    "pis_id": 430862,
+    "verzija_guid": "2DC12386-F193-4100-97B9-F78C0B9B1F36",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2020/109/3",
+    "glasnici_u_pis": [
+      "109/2020"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b485217e3f35e5c722cc7f521797cfea7ce9c63804a3317fe0318c2ee38c1512",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "ponovljena_numeracija",
+      "opis": "isti broj više puta u tekstu (aneks, dodatak ili greška u aktu), 2 odredaba: 1, 2"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-utvrdjivanju-stare-i-retke-bibliotecke-gradje-za-kulturno-dobro-od-velikog-znacaj",
+  "naziv": "Odluka o utvrđivanju stare i retke bibliotečke građe za kulturno dobro od velikog značaja (0101 broj 173/2)",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-staroj-i-retkoj-biblioteckoj-gradji",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "10. Kultura"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-06-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/55344ac1-0a92-4c99-8119-c377f8dd7d70",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/55344ac1-0a92-4c99-8119-c377f8dd7d70?lawActId=438689",
+    "pis_guid": "55344ac1-0a92-4c99-8119-c377f8dd7d70",
+    "pis_id": 438689,
+    "verzija_guid": "ed60a53f-41ed-4a70-a7ea-591c1adba154",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2025/48/1",
+    "glasnici_u_pis": [
+      "48/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3209ca498d6d4e07217d4c4fb1336f6883385f6e62eb2fa9b3aae92df7db1e46",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-eksploatacije-mineralnih-sirovina",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene eksploatacije mineralnih sirovina na lokalitetu rudnika „Čukaru Peki” u opštini Bor",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "76/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-08-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "76/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/26e131af-8a0c-4169-a3c1-893c486d5c34",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/26e131af-8a0c-4169-a3c1-893c486d5c34?lawActId=423647",
+    "pis_guid": "26e131af-8a0c-4169-a3c1-893c486d5c34",
+    "pis_id": 423647,
+    "verzija_guid": "4753E770-E45B-44B9-9C48-A1FF64754EFD",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2017/76/4",
+    "glasnici_u_pis": [
+      "76/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e0beb383d7dde12b8587ee478d11b982c1687c6c0515196486b86ec0f025637c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

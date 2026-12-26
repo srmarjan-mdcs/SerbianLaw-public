@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-jedinstvenoj-strukturi-za-identifikaciju-i-klasifikaciju-racuna-i-o-planu-racuna",
+  "naziv": "Odluka o jedinstvenoj strukturi za identifikaciju i klasifikaciju računa i o planu računa za primenu međunarodnih pravila i IBAN  standarda",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "21",
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-deviznom-poslovanju",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "8. Devizno poslovanje i strana ulaganja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "116/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "116/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fa7896df-9cc5-4106-802e-416815c4bac8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fa7896df-9cc5-4106-802e-416815c4bac8?lawActId=423075",
+    "pis_guid": "fa7896df-9cc5-4106-802e-416815c4bac8",
+    "pis_id": 423075,
+    "verzija_guid": "C7A9E172-8A6D-43AB-92E2-443E5B9BFAF4",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2006/116/1",
+    "glasnici_u_pis": [
+      "116/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "42b678ee950f983643f0ed1e703d8f265fd6e2952f39be514888c569194572aa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-licenciranju-skola-racunara-za-standardnu-obuku-korisnika-informaciono-komunik",
+  "naziv": "Pravilnik o licenciranju škola računara za standardnu obuku korisnika informaciono komunikacionih tehnologija u Privrednoj komori Srbije",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Privredne komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-komorama",
+      "clanovi": [
+        "45",
+        "10",
+        "11"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "5. Privredne komore"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "22/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-03-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "22/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c95d1302-51e2-400b-ad6e-845353175c45",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c95d1302-51e2-400b-ad6e-845353175c45?lawActId=420194",
+    "pis_guid": "c95d1302-51e2-400b-ad6e-845353175c45",
+    "pis_id": 420194,
+    "verzija_guid": "74E22A39-AE23-41BB-8DE7-6F3BDD601B25",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2005/22/1",
+    "glasnici_u_pis": [
+      "22/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "17c4106ae68e8c9e91e145de1797ee4cf523cdf63cefda77a93fc8602bdc398d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

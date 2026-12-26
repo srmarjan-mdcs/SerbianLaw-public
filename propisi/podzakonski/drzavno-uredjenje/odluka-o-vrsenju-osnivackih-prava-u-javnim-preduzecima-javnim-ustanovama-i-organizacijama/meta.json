@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-vrsenju-osnivackih-prava-u-javnim-preduzecima-javnim-ustanovama-i-organizacijama",
+  "naziv": "Odluka o vršenju osnivačkih prava u javnim preduzećima, javnim ustanovama i organizacijama u kojim je osnivačka prava imala Savezna Republika Jugoslavija",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "90"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "6. Narodna skupština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-06-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/de321868-1cc3-4e92-9ab0-c82507743047",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/de321868-1cc3-4e92-9ab0-c82507743047?lawActId=422132",
+    "pis_guid": "de321868-1cc3-4e92-9ab0-c82507743047",
+    "pis_id": 422132,
+    "verzija_guid": "30787B7F-62F0-4DB2-957D-BAE5965C0244",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2006/49/1",
+    "glasnici_u_pis": [
+      "49/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f49b3882b13bbbdca11a014c74ccedb9f54ea29d6f39e86366d0a10f93441b1f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

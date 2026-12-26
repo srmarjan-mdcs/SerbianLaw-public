@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-utvrdjivanju-metodologije-za-izracunavanje-kamatnih-stopa-koje-su-osnov-za-odredj",
+  "naziv": "Odluka o utvrđivanju Metodologije za izračunavanje kamatnih stopa koje su osnov za određivanje maksimalnih kamatnih stopa u skladu sa Zakonom o zaštiti korisnika finansijskih usluga",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-korisnika-finansijskih-usluga",
+      "clanovi": [
+        "12"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "2. Banke i druge finansijske organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/57e98123-88b2-4878-aa9a-9ae702e6880e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/57e98123-88b2-4878-aa9a-9ae702e6880e?lawActId=438363",
+    "pis_guid": "57e98123-88b2-4878-aa9a-9ae702e6880e",
+    "pis_id": 438363,
+    "verzija_guid": "a69ceca9-552b-4ad3-8ff7-72c2f7d2e9f5",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2025/21/3",
+    "glasnici_u_pis": [
+      "21/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a4f2daec7cb836b25f22aa30c9eaaa4a084f93598ecbf5400953621eddfd4384",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

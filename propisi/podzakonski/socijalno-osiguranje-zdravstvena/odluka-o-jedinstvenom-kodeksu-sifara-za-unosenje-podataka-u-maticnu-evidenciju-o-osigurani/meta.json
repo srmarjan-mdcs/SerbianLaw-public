@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-jedinstvenom-kodeksu-sifara-za-unosenje-podataka-u-maticnu-evidenciju-o-osigurani",
+  "naziv": "Odluka o jedinstvenom kodeksu šifara za unošenje podataka u matičnu evidenciju o osiguranicima i korisnicima prava iz penzijskog i invalidskog osiguranja",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "clanovi": [
+        "126"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "118/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-12-02"
+    },
+    {
+      "broj": "11/2006",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2006-02-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/620b699f-1e4b-4939-a840-3d15e102b8a3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/620b699f-1e4b-4939-a840-3d15e102b8a3?lawActId=426738",
+    "pis_guid": "620b699f-1e4b-4939-a840-3d15e102b8a3",
+    "pis_id": 426738,
+    "verzija_guid": "56D05656-A442-4727-9EB2-5DCD352DDC89",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2003/118/2",
+    "glasnici_u_pis": [
+      "118/2003",
+      "11/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8539919101e1c4e7dbe2b24553ed301ef6f9fe092fe0dc2a84069106fe7d2e43",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

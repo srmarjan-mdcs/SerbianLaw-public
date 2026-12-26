@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-promeni-naziva-visoke-poslovno-tehnicke-skole-strukovnih-studija-uzice",
+  "naziv": "Odluka o promeni naziva Visoke poslovno-tehničke škole strukovnih studija Užice",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-visokom-obrazovanju",
+      "clanovi": [
+        "54"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-04-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3f51f4f9-4861-41f2-80e5-946264ed6bd8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3f51f4f9-4861-41f2-80e5-946264ed6bd8?lawActId=425731",
+    "pis_guid": "3f51f4f9-4861-41f2-80e5-946264ed6bd8",
+    "pis_id": 425731,
+    "verzija_guid": "C776799B-44FE-45D7-89BF-E3D0557A3347",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2018/31/4",
+    "glasnici_u_pis": [
+      "31/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a774854b95b6840792ab65405210edf187772e7913c59fd862af594a000f40b9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 944 znakova"
+    }
+  ]
+}

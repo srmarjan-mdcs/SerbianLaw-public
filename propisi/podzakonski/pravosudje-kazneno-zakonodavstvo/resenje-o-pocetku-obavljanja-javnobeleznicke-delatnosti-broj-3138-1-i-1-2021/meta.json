@@ -1,0 +1,70 @@
+{
+  "id": "resenje-o-pocetku-obavljanja-javnobeleznicke-delatnosti-broj-3138-1-i-1-2021",
+  "naziv": "Rešenje o početku obavljanja javnobeležničke delatnosti (broj 3138-1-I-1/2021)",
+  "vrsta": "resenje",
+  "donosilac": "Predsednik Javnobeležničke komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnom-beleznistvu",
+      "clanovi": [
+        "22"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "4. Advokatura, javno beležništvo i besplatna pravna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "92/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-09-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/79d33603-50cb-4905-9469-7ca6ec94329e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/79d33603-50cb-4905-9469-7ca6ec94329e?lawActId=432799",
+    "pis_guid": "79d33603-50cb-4905-9469-7ca6ec94329e",
+    "pis_id": 432799,
+    "verzija_guid": "D1152543-9969-4BF2-888E-50545213ADBE",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/resenje/2021/92/1",
+    "glasnici_u_pis": [
+      "92/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "adf9f60b88c30f77207f98d5f19ed14486964f2dabf35678010d63529f8f239f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 825 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

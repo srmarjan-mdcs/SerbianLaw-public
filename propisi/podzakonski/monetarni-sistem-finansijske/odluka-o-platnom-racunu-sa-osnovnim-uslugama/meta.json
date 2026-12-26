@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-platnom-racunu-sa-osnovnim-uslugama",
+  "naziv": "Odluka o platnom računu sa osnovnim uslugama",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-platnim-uslugama",
+      "clanovi": [
+        "73r",
+        "173"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Platni sistem i platne usluge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "89/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-08-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "89/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/28233dec-f291-461a-bdc3-da62efe79490",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/28233dec-f291-461a-bdc3-da62efe79490?lawActId=434312",
+    "pis_guid": "28233dec-f291-461a-bdc3-da62efe79490",
+    "pis_id": 434312,
+    "verzija_guid": "F667AA71-89A5-4005-A2F7-04091932D9F4",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2022/89/2",
+    "glasnici_u_pis": [
+      "89/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3eefa465e4367a656fb7da4111dd48d6421506a44087d64fd6fb1f6d55806e38",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

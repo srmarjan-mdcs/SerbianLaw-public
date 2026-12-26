@@ -1,0 +1,94 @@
+{
+  "id": "odluka-o-mrezi-javnih-srednjih-skola",
+  "naziv": "Odluka o mreži javnih srednjih škola",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja",
+      "clanovi": [
+        "104"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "1. Osnovi obrazovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-06-27"
+    },
+    {
+      "broj": "62/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-08-10"
+    },
+    {
+      "broj": "94/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-07"
+    },
+    {
+      "broj": "4/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-01-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d857daca-1bd1-4e24-a9d2-82bbf37d63ae",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d857daca-1bd1-4e24-a9d2-82bbf37d63ae?lawActId=435007",
+    "pis_guid": "d857daca-1bd1-4e24-a9d2-82bbf37d63ae",
+    "pis_id": 435007,
+    "verzija_guid": "27E34977-F765-4CFF-ABDD-BBF481795026",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2018/49/1",
+    "glasnici_u_pis": [
+      "49/2018",
+      "62/2018",
+      "94/2018",
+      "4/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c7cce7e194f316acc7fa204d59ba025f169f9ca1e377d6bc0a24262d892dd002",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-kriterijumima-za-donosenje-akta-o-mrezi-javnih-srednjih-skola"
+    ]
+  }
+}

@@ -303,9 +303,7 @@ o kriterijumima za izbor kandidata za polaznike kursa za Osnovnu obuku pripadnik
 
 <a id="cl10-st8"></a>Kandidati imaju mogućnost da ostvare uvid u sopstvene rezultate.
 
-#### 1Službeni glasnik RS, broj 27/2022
-
-###### Član 11 – 2Službeni glasnik RS, broj 118/2025
+###### Član 11
 
 <a id="cl11-st1"></a>Na osnovu konačne rang liste, odluku o prijemu kandidata na Osnovnu obuku pripadnika VSJ donosi ministar.
 

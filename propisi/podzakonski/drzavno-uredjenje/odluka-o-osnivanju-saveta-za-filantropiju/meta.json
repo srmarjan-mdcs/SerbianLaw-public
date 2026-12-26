@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-osnivanju-saveta-za-filantropiju",
+  "naziv": "Odluka o osnivanju Saveta za filantropiju",
+  "vrsta": "odluka",
+  "donosilac": "Predsednik Vlade",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "28"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-08-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/569caa2c-726d-4b67-8a81-29c4b2d0b1eb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/569caa2c-726d-4b67-8a81-29c4b2d0b1eb?lawActId=426549",
+    "pis_guid": "569caa2c-726d-4b67-8a81-29c4b2d0b1eb",
+    "pis_id": 426549,
+    "verzija_guid": "EB28ADE2-4E0D-4B53-8414-36DFF2B8BD02",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2018/65/1",
+    "glasnici_u_pis": [
+      "65/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "120a14c5ffe72046f3a0371c5412e459b8d5bb70c5abad359924db87d2e04a53",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

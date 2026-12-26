@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-preuzimanju-osnivackih-prava-nad-specijalnom-bolnicom-za-plucne-i-ocne-bolesti-i",
+  "naziv": "Odluka o preuzimanju osnivačkih prava nad specijalnom bolnicom za plućne i očne bolesti i tuberkulozu „Ozren” Soko Banja",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "3. Osnivački akti zdravstvenih ustanova"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "60/1993",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1993-08-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "60/1993",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/de618df9-7cf6-444d-949b-b03dfb16d383",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/de618df9-7cf6-444d-949b-b03dfb16d383?lawActId=425517",
+    "pis_guid": "de618df9-7cf6-444d-949b-b03dfb16d383",
+    "pis_id": 425517,
+    "verzija_guid": "30035FD9-FE36-4DC7-9012-6F63CCF95707",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1993/60/1",
+    "glasnici_u_pis": [
+      "60/1993"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a44ef23fd784ad55252efaff784f94bb83db536fe40195adc26c7873139503d9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 843 znakova"
+    }
+  ]
+}

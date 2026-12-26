@@ -1,0 +1,70 @@
+{
+  "id": "program-razvoja-vinarstva-i-vinogradarstva-republike-srbije-za-period-2021-2031-godine",
+  "naziv": "Program razvoja vinarstva i vinogradarstva Republike Srbije za period 2021–2031. godine",
+  "vrsta": "program",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "154/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "154/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8fbf8d0b-ae7e-438d-aa48-0ed0422c17e5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8fbf8d0b-ae7e-438d-aa48-0ed0422c17e5?lawActId=431340",
+    "pis_guid": "8fbf8d0b-ae7e-438d-aa48-0ed0422c17e5",
+    "pis_id": 431340,
+    "verzija_guid": "3388DB35-C3FC-4004-9166-75AA374CB373",
+    "eli": "/eli/rep/sgrs/vlada/drugiakt/2020/154/1",
+    "glasnici_u_pis": [
+      "154/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e58a278d86886923cb42468b4715a1b7702ab0a5421faddaaa7d14fa7b5656c2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "nejasna_numeracija",
+      "opis": "na 2 mesta broj može pripadati i unutrašnjem spisku i tačkama akta"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

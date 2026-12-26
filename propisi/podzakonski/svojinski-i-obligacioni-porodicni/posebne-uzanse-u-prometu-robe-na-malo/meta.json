@@ -1,0 +1,72 @@
+{
+  "id": "posebne-uzanse-u-prometu-robe-na-malo",
+  "naziv": "Posebne uzanse u prometu robe na malo",
+  "vrsta": "posebne",
+  "donosilac": "Skupština Privrene komore Jugoslavije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 17. Zakona o odruživanju organizacija udruženog rada u opšta udruženja i Privrednu komoru Jugoslavije („Službeni list SFRJ“, broj 54/76) i člana 38. stav 2. alineja 6. Statuta Privredne komore Jugoslavije, a u cilju:",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "11. Opšti obligacioni odnosi, finansijski lizing i faktoring"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/1978",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1978-03-10"
+    },
+    {
+      "broj": "29/1978",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1978-05-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "29/1978",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/db2a70dd-6c63-49da-b8c3-fbae7a51af65",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/db2a70dd-6c63-49da-b8c3-fbae7a51af65?lawActId=276955",
+    "pis_guid": "db2a70dd-6c63-49da-b8c3-fbae7a51af65",
+    "pis_id": 276955,
+    "verzija_guid": "1E3AB778-4269-4B5E-BF57-D2825F5665D3",
+    "eli": "/eli/rep/slsfrj/drugeorganizacije/ostalo/1978/12/1",
+    "glasnici_u_pis": [
+      "12/1978",
+      "29/1978"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "69d84a1fd3c96be16412a37a01c7f07b0502cdd065328ebc718281b06ad6ab25",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

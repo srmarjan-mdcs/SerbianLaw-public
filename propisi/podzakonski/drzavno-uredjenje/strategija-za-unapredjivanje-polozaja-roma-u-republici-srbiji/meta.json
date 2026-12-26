@@ -1,0 +1,65 @@
+{
+  "id": "strategija-za-unapredjivanje-polozaja-roma-u-republici-srbiji",
+  "naziv": "Strategija za unapređivanje položaja Roma u Republici Srbiji",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-04-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/28cb1408-ae84-4a4e-83af-b9ef2f838648",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/28cb1408-ae84-4a4e-83af-b9ef2f838648?lawActId=418315",
+    "pis_guid": "28cb1408-ae84-4a4e-83af-b9ef2f838648",
+    "pis_id": 418315,
+    "verzija_guid": "246E71B0-15C1-4048-BE7C-3577A4AE53CA",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2009/27/1",
+    "glasnici_u_pis": [
+      "27/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "05b0e3f8a4217095009231fab5bebe923e12149c395e0164a1cb73d22a064ac4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

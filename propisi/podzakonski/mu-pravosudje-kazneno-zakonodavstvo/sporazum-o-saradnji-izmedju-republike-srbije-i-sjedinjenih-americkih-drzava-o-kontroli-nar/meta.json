@@ -1,0 +1,61 @@
+{
+  "id": "sporazum-o-saradnji-izmedju-republike-srbije-i-sjedinjenih-americkih-drzava-o-kontroli-nar",
+  "naziv": "Sporazum o saradnji između Republike Srbije i Sjedinjenih Američkih Država o kontroli narkotika i sprovođenju zakona",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I MEĐUNARODNA PRAVNA POMOĆ",
+    "4. Krivična dela"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-10-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2d64e2d1-a2b6-40c5-a6fe-93c6c4badd41",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2d64e2d1-a2b6-40c5-a6fe-93c6c4badd41?lawActId=409298",
+    "pis_guid": "2d64e2d1-a2b6-40c5-a6fe-93c6c4badd41",
+    "pis_id": 409298,
+    "verzija_guid": "3ACD7D3E-6E81-4CAD-8A66-592AF17CA161",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2014/14/2",
+    "glasnici_u_pis": [
+      "14/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5ccfba31625e06d83f33c5c4fd9d127f94ba3760ba22155f55ae1ac53a535865",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

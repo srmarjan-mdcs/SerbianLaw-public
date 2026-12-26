@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-ulasku-nosilaca-pasosa-specijalne-administrativne-regije-hong-kong-u-okviru-narod",
+  "naziv": "Odluka o ulasku nosilaca pasoša Specijalne administrativne regije Hong Kong u okviru Narodne Republike Kine u Republiku Srbiju bez vize",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strancima",
+      "clanovi": [
+        "12"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "9. Boravak stranaca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "79/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-11-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "79/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/27c001c8-8d31-4cd8-ae8e-c7c9de0ba031",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/27c001c8-8d31-4cd8-ae8e-c7c9de0ba031?lawActId=431188",
+    "pis_guid": "27c001c8-8d31-4cd8-ae8e-c7c9de0ba031",
+    "pis_id": 431188,
+    "verzija_guid": "6492D8AD-0705-4B85-811C-B0B57EC96971",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2011/79/1",
+    "glasnici_u_pis": [
+      "79/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "35b279a8a4d1329183dc1612e33a1d82c49dab17d1245a2603be9fc373cc6949",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 756 znakova"
+    }
+  ]
+}

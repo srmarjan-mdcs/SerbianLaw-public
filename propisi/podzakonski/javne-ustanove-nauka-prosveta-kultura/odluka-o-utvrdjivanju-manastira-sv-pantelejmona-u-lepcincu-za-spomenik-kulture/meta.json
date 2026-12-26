@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-utvrdjivanju-manastira-sv-pantelejmona-u-lepcincu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju manastira Sv. Pantelejmona u Lepčincu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2005. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "108/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-12-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "108/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/420b044c-c28b-4635-b522-97501711ac7d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/420b044c-c28b-4635-b522-97501711ac7d?lawActId=420786",
+    "pis_guid": "420b044c-c28b-4635-b522-97501711ac7d",
+    "pis_id": 420786,
+    "verzija_guid": "25B58984-FCE6-4B0A-837F-81C4C6027231",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2005/108/12",
+    "glasnici_u_pis": [
+      "108/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5f3d21f8a110b0a82a420090481a5083a0c84af381b75ae5cd554880d68bfdff",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

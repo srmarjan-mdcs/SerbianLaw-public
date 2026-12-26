@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-osnivanju-skole-za-osnovno-obrazovanje-odraslih-radnicki-univerzitet-u-pristini",
+  "naziv": "Odluka o osnivanju Škole za osnovno obrazovanje odraslih „Radnički univerzitet” u Prištini",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 9. Zakona o osnovnoj školi (\"Službeni glasnik RS\", broj 50/92)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "7. Osnovno i predškolsko obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/1995",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1995-11-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/1995",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e0452a5e-aef3-4509-9ac2-e15f342d12bf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e0452a5e-aef3-4509-9ac2-e15f342d12bf?lawActId=422380",
+    "pis_guid": "e0452a5e-aef3-4509-9ac2-e15f342d12bf",
+    "pis_id": 422380,
+    "verzija_guid": "CECD3AAB-1B6E-4688-B04F-32ABF4ECB059",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1995/49/21",
+    "glasnici_u_pis": [
+      "49/1995"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "079bb2fd2e87813b0b33f285511dcaf879607d67ff976e7bb86375222ec8049e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

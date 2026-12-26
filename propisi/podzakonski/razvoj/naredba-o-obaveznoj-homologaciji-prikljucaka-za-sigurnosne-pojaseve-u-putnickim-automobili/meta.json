@@ -1,0 +1,70 @@
+{
+  "id": "naredba-o-obaveznoj-homologaciji-prikljucaka-za-sigurnosne-pojaseve-u-putnickim-automobili",
+  "naziv": "Naredba o obaveznoj homologaciji priključaka za sigurnosne pojaseve u putničkim automobilima",
+  "vrsta": "naredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-standardizaciji",
+      "clanovi": [
+        "56",
+        "58",
+        "60"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/1985",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1985-02-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/1985",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/388edd52-4695-4890-96af-16a14d898ea6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/388edd52-4695-4890-96af-16a14d898ea6?lawActId=421527",
+    "pis_guid": "388edd52-4695-4890-96af-16a14d898ea6",
+    "pis_id": 421527,
+    "verzija_guid": "5AD4ADC4-E3CB-4092-8C94-E8830364D6F0",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/naredba/1985/4/3",
+    "glasnici_u_pis": [
+      "4/1985"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9c79269b47ef28d796d45c1efdd2056a0b3fc38db978145c666d3066d6a12cd1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

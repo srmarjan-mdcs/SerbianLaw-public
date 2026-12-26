@@ -1,0 +1,66 @@
+{
+  "id": "uputstvo-o-obrazovanju-odbora-za-upravljanje-programom-reforme-ministarstva-unutrasnjih-po",
+  "naziv": "Uputstvo o obrazovanju Odbora za upravljanje Programom reforme Ministarstva unutrašnjih poslova",
+  "vrsta": "uputstvo",
+  "donosilac": "Ministar unutrašnjih poslova",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [
+        "71"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "4. Policija, javni red i mir i javno okupljanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-06-17"
+    },
+    {
+      "broj": "65/2003",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2003-06-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/437b85e1-0cea-43fd-8219-4e091cfe63be",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/437b85e1-0cea-43fd-8219-4e091cfe63be?lawActId=420118",
+    "pis_guid": "437b85e1-0cea-43fd-8219-4e091cfe63be",
+    "pis_id": 420118,
+    "verzija_guid": "70FE06C2-3641-4B85-8D57-2D7932DEB837",
+    "eli": "/eli/rep/sgrs/ministarstva/uputstvo/2003/62/1",
+    "glasnici_u_pis": [
+      "62/2003",
+      "65/2003"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "40065b604a44325d6b30171ca72e5428c0e393d12265cedc53e8082ff42b09fd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

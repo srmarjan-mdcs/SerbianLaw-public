@@ -1,0 +1,65 @@
+{
+  "id": "zakljucak-o-usvajanju-akcionog-plana-za-efikasno-koriscenje-telekomunikacione-infrastruktu",
+  "naziv": "Zaključak o usvajanju Akcionog plana za efikasno korišćenje telekomunikacione infrastrukture",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-04-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f8a3b9c1-091b-4db4-b2fe-f6de4324b7ab",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f8a3b9c1-091b-4db4-b2fe-f6de4324b7ab?lawActId=422515",
+    "pis_guid": "f8a3b9c1-091b-4db4-b2fe-f6de4324b7ab",
+    "pis_id": 422515,
+    "verzija_guid": "354BF54F-31EA-498B-9BC0-0928E8754549",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2017/36/1",
+    "glasnici_u_pis": [
+      "36/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f3e24d5bee8e6e45621850f94887adc831c023bf828f3c9836a7a0af938ace9f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

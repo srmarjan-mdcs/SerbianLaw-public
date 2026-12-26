@@ -1,0 +1,77 @@
+{
+  "id": "resenje-o-davanju-saglasnosti-za-prosirenje-podrucja-slobodne-zone-sabac-u-sapcu-2019",
+  "naziv": "Rešenje o davanju saglasnosti za proširenje područja Slobodne zone „Šabac” u Šapcu",
+  "vrsta": "resenje",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-slobodnim-zonama",
+      "clanovi": [
+        "8",
+        "9"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "6. Slobodne zone"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-07-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2656eee1-8e3e-4b9b-b3aa-31a8c5f77e97",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2656eee1-8e3e-4b9b-b3aa-31a8c5f77e97?lawActId=428768",
+    "pis_guid": "2656eee1-8e3e-4b9b-b3aa-31a8c5f77e97",
+    "pis_id": 428768,
+    "verzija_guid": "BADEEC75-E478-405F-92DA-680E9323142A",
+    "eli": "/eli/rep/sgrs/vlada/resenje/2019/51/8",
+    "glasnici_u_pis": [
+      "51/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c8c1a8ce742d9cbaa2345aba12ccae10d21992cfda485838f6fe7e2b0d172d7d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

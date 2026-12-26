@@ -1,0 +1,69 @@
+{
+  "id": "multilateralni-sporazum-nadleznih-organa-o-razmeni-izvestaja-po-drzavama-sa-izjavom-i-obav",
+  "naziv": "Multilateralni sporazum nadležnih organa o razmeni izveštaja po državama sa Izjavom i Obaveštenjima",
+  "vrsta": "multilateralni",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-05-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1cb3fd5b-5a25-47d5-88d9-de517d803bf7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1cb3fd5b-5a25-47d5-88d9-de517d803bf7?lawActId=438617",
+    "pis_guid": "1cb3fd5b-5a25-47d5-88d9-de517d803bf7",
+    "pis_id": 438617,
+    "verzija_guid": "9945b48f-5d50-4665-a486-f893baf0a8b3",
+    "eli": "/eli/rep/mu/ministarstva/sporazum/2025/4/1",
+    "glasnici_u_pis": [
+      "4/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8f7cc774362d56441df1c99e2a6ffa3a35641fe41f685b724d4a19e5ae3ae13e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "nejasna_numeracija",
+      "opis": "na 10 mesta broj može pripadati i unutrašnjem spisku i tačkama akta"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

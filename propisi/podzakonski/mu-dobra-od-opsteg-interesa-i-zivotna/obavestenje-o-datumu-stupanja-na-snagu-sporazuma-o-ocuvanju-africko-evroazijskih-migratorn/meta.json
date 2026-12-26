@@ -1,0 +1,71 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sporazuma-o-ocuvanju-africko-evroazijskih-migratorn",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sporazuma o očuvanju afričko-evroazijskih migratornih ptica vodenih staništa",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "3. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f4b7487c-009c-44a1-9733-35c64d7bbf64",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f4b7487c-009c-44a1-9733-35c64d7bbf64?lawActId=427858",
+    "pis_guid": "f4b7487c-009c-44a1-9733-35c64d7bbf64",
+    "pis_id": 427858,
+    "verzija_guid": "D47427D7-1F67-499D-84FD-997BF88CA806",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2019/2/4",
+    "glasnici_u_pis": [
+      "2/2019"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a2892e499d882fa58b1be3a017b61113ec9e02f6c9945d7cf36e60407cf4f326",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 610 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

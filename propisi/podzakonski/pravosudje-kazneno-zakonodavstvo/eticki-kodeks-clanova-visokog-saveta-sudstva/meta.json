@@ -1,0 +1,65 @@
+{
+  "id": "eticki-kodeks-clanova-visokog-saveta-sudstva",
+  "naziv": "Etički kodeks članova Visokog saveta sudstva",
+  "vrsta": "eticki",
+  "donosilac": "Visoki savet sudstva",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-visokom-savetu-sudstva",
+      "clanovi": [
+        "13"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "1. Sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-03-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "26/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c8a62272-6fb8-43ce-ab19-54c6caac1a38",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c8a62272-6fb8-43ce-ab19-54c6caac1a38?lawActId=408045",
+    "pis_guid": "c8a62272-6fb8-43ce-ab19-54c6caac1a38",
+    "pis_id": 408045,
+    "verzija_guid": "FCCD43C0-5760-4CF4-8745-328E8FAF69CA",
+    "eli": "/eli/rep/sgrs/pravosudje/kodeks/2016/26/1",
+    "glasnici_u_pis": [
+      "26/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "beae250e3ba3b87ac2ebca6411298339f327ea6aaf680aad3e44c35e58d412a4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

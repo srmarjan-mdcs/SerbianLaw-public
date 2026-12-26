@@ -1,0 +1,153 @@
+{
+  "id": "odluka-o-osnivanju-sektorskog-veca-za-sektor-trgovine-ugostiteljstva-i-turizma",
+  "naziv": "Odluka o osnivanju Sektorskog veća za sektor trgovine, ugostiteljstva i turizma",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-nacionalnom-okviru-kvalifikacija-republike-srbije",
+      "clanovi": [
+        "21"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "1. Osnovi obrazovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-28"
+    },
+    {
+      "broj": "57/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-08-09"
+    },
+    {
+      "broj": "82/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-11-22"
+    },
+    {
+      "broj": "27/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-03-13"
+    },
+    {
+      "broj": "5/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-01-22"
+    },
+    {
+      "broj": "5/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-01-22"
+    },
+    {
+      "broj": "30/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-03-26"
+    },
+    {
+      "broj": "9/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-01-21"
+    },
+    {
+      "broj": "3/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-01-12"
+    },
+    {
+      "broj": "78/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-09-27"
+    },
+    {
+      "broj": "118/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-26"
+    },
+    {
+      "broj": "12/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-02-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/205e6da4-8eda-44d1-a209-b8e179237b6c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/205e6da4-8eda-44d1-a209-b8e179237b6c?lawActId=439708",
+    "pis_guid": "205e6da4-8eda-44d1-a209-b8e179237b6c",
+    "pis_id": 439708,
+    "verzija_guid": "92a9b7f7-1869-4524-832f-aac0710995f1",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2018/104/6",
+    "glasnici_u_pis": [
+      "104/2018",
+      "57/2019",
+      "82/2019",
+      "27/2020",
+      "5/2021",
+      "5/2021",
+      "30/2021",
+      "9/2022",
+      "3/2024",
+      "78/2024",
+      "118/2025",
+      "12/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "181787d3512442f75923f4d84755173d0bd8616773f733a318ae055d1dea28a3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 104/2018, 57/2019, 82/2019, 27/2020, 5/2021, 30/2021, 9/2022, 3/2024, 78/2024, 118/2025, 12/2026; registar: 104/2018, 57/2019, 82/2019, 27/2020, 5/2021, 5/2021, 30/2021, 9/2022, 3/2024, 78/2024, 118/2025, 12/2026"
+    }
+  ]
+}

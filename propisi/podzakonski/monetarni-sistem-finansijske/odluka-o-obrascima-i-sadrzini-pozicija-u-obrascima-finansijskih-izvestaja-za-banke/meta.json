@@ -1,0 +1,77 @@
+{
+  "id": "odluka-o-obrascima-i-sadrzini-pozicija-u-obrascima-finansijskih-izvestaja-za-banke",
+  "naziv": "Odluka o obrascima i sadržini pozicija u obrascima finansijskih izveštaja za banke",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-racunovodstvu",
+      "clanovi": [
+        "30"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "4. Računovodstvo i revizija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-07-01"
+    },
+    {
+      "broj": "56/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-06-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "56/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/971a7079-31f5-4514-847f-c3b5e7f1658a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/971a7079-31f5-4514-847f-c3b5e7f1658a?lawActId=438787",
+    "pis_guid": "971a7079-31f5-4514-847f-c3b5e7f1658a",
+    "pis_id": 438787,
+    "verzija_guid": "e1f26e9d-cd25-434d-955c-8cc468cf74fb",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2020/93/5",
+    "glasnici_u_pis": [
+      "93/2020",
+      "56/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7707fe9c428ac47ea3a4c7543e3edda4ca90d1aaba1adbc00c6f93a02b4e7deb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

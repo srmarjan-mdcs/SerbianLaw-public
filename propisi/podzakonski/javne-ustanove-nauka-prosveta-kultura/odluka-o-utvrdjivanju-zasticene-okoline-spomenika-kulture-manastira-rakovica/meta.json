@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-utvrdjivanju-zasticene-okoline-spomenika-kulture-manastira-rakovica",
+  "naziv": "Odluka o utvrđivanju zaštićene okoline spomenika kulture Manastira Rakovica",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2006. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "58/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-07-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "58/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/48c6cc55-3c66-4e35-8480-b797ab7f8360",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/48c6cc55-3c66-4e35-8480-b797ab7f8360?lawActId=420747",
+    "pis_guid": "48c6cc55-3c66-4e35-8480-b797ab7f8360",
+    "pis_id": 420747,
+    "verzija_guid": "85AB3517-5BB6-40A6-8089-F00616FA1581",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2006/58/4",
+    "glasnici_u_pis": [
+      "58/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "70dd163dcc7579bb3899ebbb3a7ac0f7ebca721ca80aa40406dfb7d21f596f29",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

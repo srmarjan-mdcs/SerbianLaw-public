@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-osnivanju-osnovne-muzicke-skole-u-kladovu",
+  "naziv": "Odluka o osnivanju Osnovne muzičke škole u Kladovu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 10. stav 1. Zakona o osnovnoj školi (\"Službeni glasnik RS\", br. 50/92, 53/93, 67/93,48/94 i 66/94)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "7. Osnovno i predškolsko obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/04d199aa-8b2a-4953-9e36-dd17a175269d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/04d199aa-8b2a-4953-9e36-dd17a175269d?lawActId=422374",
+    "pis_guid": "04d199aa-8b2a-4953-9e36-dd17a175269d",
+    "pis_id": 422374,
+    "verzija_guid": "B9B1AD3E-905C-4908-8811-29F03769C6F6",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1998/31/3",
+    "glasnici_u_pis": [
+      "31/1998"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d0b57dff1c53a66cdd7c2ad4ec00df8d4f801bc6fdce07d9ee29fd261e1111ef",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-utvrdjivanju-kompleksa-pasterovog-zavoda-u-novom-sadu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju kompleksa Pasterovog zavoda u Novom Sadu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2001. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-08-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9cabd31b-dec2-4a1c-aa5f-076efc9eb3bc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9cabd31b-dec2-4a1c-aa5f-076efc9eb3bc?lawActId=420871",
+    "pis_guid": "9cabd31b-dec2-4a1c-aa5f-076efc9eb3bc",
+    "pis_id": 420871,
+    "verzija_guid": "EF5EAD87-1596-4AF4-A67C-25A4FC8E785B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2001/48/2",
+    "glasnici_u_pis": [
+      "48/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3d3d87832a6d3e12473b037b050d38e1ee022c561e10b0dc9af4212e0eaaef61",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

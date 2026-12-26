@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-obrazovanju-medjuresorske-radne-grupe-za-predlaganje-mera-u-vezi-sa-koriscenjem-i",
+  "naziv": "Odluka o obrazovanju Međuresorske radne grupe za predlaganje mera u vezi sa korišćenjem  imovine bivših republika SFRJ",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "76/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-09-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "76/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ee99f02f-2125-41c1-8d2d-6428c911a83f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ee99f02f-2125-41c1-8d2d-6428c911a83f?lawActId=410197",
+    "pis_guid": "ee99f02f-2125-41c1-8d2d-6428c911a83f",
+    "pis_id": 410197,
+    "verzija_guid": "8EEE2796-97D3-4269-AFD5-BEDAFB184C7A",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2005/76/2",
+    "glasnici_u_pis": [
+      "76/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "346fd5f2df5311c43ad5ce401a3290f9580b79550ff25f61197cb22405a2d35c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

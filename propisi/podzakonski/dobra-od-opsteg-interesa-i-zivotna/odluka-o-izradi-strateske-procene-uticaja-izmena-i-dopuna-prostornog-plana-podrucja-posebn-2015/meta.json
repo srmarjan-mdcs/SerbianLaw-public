@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-izradi-strateske-procene-uticaja-izmena-i-dopuna-prostornog-plana-podrucja-posebn-2015",
+  "naziv": "Odluka o izradi Strateške procene uticaja izmena i dopuna Prostornog plana područja posebne namene Kostolačkog ugljenog basena na životnu sredinu",
+  "vrsta": "odluka",
+  "donosilac": "Ministarstvo građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "108/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-12-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "108/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fc954f3f-7e4b-4175-90cb-cf55d43b5e8b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fc954f3f-7e4b-4175-90cb-cf55d43b5e8b?lawActId=417026",
+    "pis_guid": "fc954f3f-7e4b-4175-90cb-cf55d43b5e8b",
+    "pis_id": 417026,
+    "verzija_guid": "7DBCA2A7-F04E-4100-97B4-5EC06B00F9C3",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2015/108/1",
+    "glasnici_u_pis": [
+      "108/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d68ebe14b15834afccdb1b11ce27874619db52d8816923142e65011b3e76cdc2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

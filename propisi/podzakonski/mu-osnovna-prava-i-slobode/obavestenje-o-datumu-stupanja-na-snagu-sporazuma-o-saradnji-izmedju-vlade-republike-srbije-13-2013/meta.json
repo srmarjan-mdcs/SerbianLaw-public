@@ -1,0 +1,71 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sporazuma-o-saradnji-izmedju-vlade-republike-srbije-13-2013",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sporazuma o saradnji između Vlade Republike Srbije i Vlade Ujedinjenih Arapskih Emirata",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "2. Spoljna politika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-11-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7faf9093-d649-4b88-8ee4-663638f25e6c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7faf9093-d649-4b88-8ee4-663638f25e6c?lawActId=408488",
+    "pis_guid": "7faf9093-d649-4b88-8ee4-663638f25e6c",
+    "pis_id": 408488,
+    "verzija_guid": "F41935BC-7050-45D6-92ED-9200C6FD46A1",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2013/13/5",
+    "glasnici_u_pis": [
+      "13/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "86561509b31ac282b58b4b43c22a471529701d657c6cac86b998067c1bc1253d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 612 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

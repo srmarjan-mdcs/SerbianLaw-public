@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-objavljivanju-ukupnog-broja-biraca-u-republici-srbiji-za-izbore-za-predsednika-re",
+  "naziv": "Odluka o objavljivanju ukupnog broja birača u Republici Srbiji za izbore za predsednika Republike, raspisane za 27. decembar 2026. godine",
+  "vrsta": "odluka",
+  "donosilac": "Republička izborna komisija",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zjbs",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "13. Izbori, referendum i narodna inicijativa"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "124/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-12-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "124/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/87fcc2f4-1c03-4950-a4b9-1923a8ff2d23",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/87fcc2f4-1c03-4950-a4b9-1923a8ff2d23?lawActId=440926",
+    "pis_guid": "87fcc2f4-1c03-4950-a4b9-1923a8ff2d23",
+    "pis_id": 440926,
+    "verzija_guid": "0241d9e4-47b7-4255-9945-bf4201083236",
+    "eli": "/eli/rep/sgrs/izbornakomisija/odluka/2026/124/1",
+    "glasnici_u_pis": [
+      "124/2026"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "65a4802017ca9880bc44527a3b7d211184cb5c452e0704f270261afe09674ae1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 727 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

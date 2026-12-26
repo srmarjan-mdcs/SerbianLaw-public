@@ -1,0 +1,65 @@
+{
+  "id": "jedinstvena-tarifa-naknada-za-emitovanje-fonograma-i-na-njima-zabelezenih-interpretacija-p",
+  "naziv": "Jedinstvena tarifa naknada za emitovanje fonograma i na njima zabeleženih interpretacija putem veb radija i veb televizije",
+  "vrsta": "jedinstvena",
+  "donosilac": "Organizacija proizvođača fonograma Srbije „OFPS”, iz Beograda, Masarikova broj 5/19, i Organizacija za kolektivno ostvarivanje prava interpretatora „PI”, iz Beograda, Majke Jevrosime 38, (u daljem tekstu: kolektivne organizacije), zajednički",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-autorskom-i-srodnim-pravima",
+      "clanovi": [
+        "177"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "6. Autorsko i srodna prava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-01-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/45ba960a-60ec-404c-a099-d277f2a14163",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/45ba960a-60ec-404c-a099-d277f2a14163?lawActId=420502",
+    "pis_guid": "45ba960a-60ec-404c-a099-d277f2a14163",
+    "pis_id": 420502,
+    "verzija_guid": "E7F60653-040B-4FA2-892A-14B6367944C7",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/tarifa/2017/7/1",
+    "glasnici_u_pis": [
+      "7/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f86b85369fe9fb7a0be48513cf267886fcd5169a95e066f384d7f1e810a8845f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

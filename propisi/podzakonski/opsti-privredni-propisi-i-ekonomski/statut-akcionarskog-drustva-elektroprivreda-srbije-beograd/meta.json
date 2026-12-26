@@ -1,0 +1,67 @@
+{
+  "id": "statut-akcionarskog-drustva-elektroprivreda-srbije-beograd",
+  "naziv": "Statut Akcionarskog društva „Elektroprivreda Srbije” Beograd",
+  "vrsta": "statut",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "11",
+        "246"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-04-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b09ace3e-7d21-4a41-a0b2-70ec6b8d7a25",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b09ace3e-7d21-4a41-a0b2-70ec6b8d7a25?lawActId=435341",
+    "pis_guid": "b09ace3e-7d21-4a41-a0b2-70ec6b8d7a25",
+    "pis_id": 435341,
+    "verzija_guid": "237AE6EA-D171-42E4-A94D-89A06A795A4E",
+    "eli": "/eli/rep/sgrs/vlada/drugiakt/2023/27/1",
+    "glasnici_u_pis": [
+      "27/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8e7e189464f59805dbe4c0dace3805cbfb38be5a03a3e5c0d0798e038449dbd5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

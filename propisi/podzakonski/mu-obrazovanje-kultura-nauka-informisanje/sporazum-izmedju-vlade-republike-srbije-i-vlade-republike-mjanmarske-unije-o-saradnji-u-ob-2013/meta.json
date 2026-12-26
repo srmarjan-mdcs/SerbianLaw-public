@@ -1,0 +1,62 @@
+{
+  "id": "sporazum-izmedju-vlade-republike-srbije-i-vlade-republike-mjanmarske-unije-o-saradnji-u-ob-2013",
+  "naziv": "Sporazum između Vlade Republike Srbije i Vlade Republike Mjanmarske Unije o saradnji u oblasti kulture i obrazovanja",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.4 Akti objavljeni u periodu od 2005. do 2014."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-07-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/81cb14b9-96e7-4f86-a90a-847fea4be483",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/81cb14b9-96e7-4f86-a90a-847fea4be483?lawActId=414585",
+    "pis_guid": "81cb14b9-96e7-4f86-a90a-847fea4be483",
+    "pis_id": 414585,
+    "verzija_guid": "7DE60557-1B02-4C6C-B872-4120395CFF0E",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2013/9/1",
+    "glasnici_u_pis": [
+      "9/2013"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "de6fb1e7fc46c2563d219f693287ace36128d361d003987909ac0c94fa079451",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

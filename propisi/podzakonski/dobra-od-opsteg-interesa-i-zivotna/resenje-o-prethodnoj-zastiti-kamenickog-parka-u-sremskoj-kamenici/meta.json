@@ -1,0 +1,65 @@
+{
+  "id": "resenje-o-prethodnoj-zastiti-kamenickog-parka-u-sremskoj-kamenici",
+  "naziv": "Rešenje o prethodnoj zaštiti „Kameničkog parka“ u Sremskoj Kamenici",
+  "vrsta": "resenje",
+  "donosilac": "Zavod za zaštitu prirode Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-zivotne-sredine",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "77/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-08-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "77/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/340fb605-a971-48d5-8351-13a01c54dd63",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/340fb605-a971-48d5-8351-13a01c54dd63?lawActId=425216",
+    "pis_guid": "340fb605-a971-48d5-8351-13a01c54dd63",
+    "pis_id": 425216,
+    "verzija_guid": "3980CA7C-CF0A-463E-BEA8-06B468FC0C7E",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/resenje/2007/77/1",
+    "glasnici_u_pis": [
+      "77/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "61d771b04bf3acd2874bd1c17440bacaac3fd802c2ae2760e6d43572bfe81f46",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "pravilnik-o-unutrasnjem-uredjenju-i-sistematizaciji-radnih-mesta-u-strucnoj-sluzbi-zastitn",
+  "naziv": "Pravilnik o unutrašnjem uređenju i sistematizaciji radnih mesta u Stručnoj službi Zaštitnika građana",
+  "vrsta": "pravilnik",
+  "donosilac": "Zaštitnik građana",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "uredba-o-razvrstavanju-radnih-mesta-namestenika",
+      "clanovi": [
+        "3"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "uredba-o-razvrstavanju-radnih-mesta-i-merilima-za-opis-radnih-mesta-drzavnih-sluzbenika",
+      "clanovi": [
+        "4"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnim-sluzbenicima",
+      "clanovi": [
+        "3",
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zastitniku-gradjana",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o Zaštitniku građana",
+      "pis_id": 342678,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o načinu određivanja maksimalnog broja zaposlenih u javnom sektoru",
+      "pis_id": 427286,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "10. Zaštitnik građana"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "99/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4ee0e13a-9044-406b-b7b3-edac3c8001ae",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4ee0e13a-9044-406b-b7b3-edac3c8001ae?lawActId=427415",
+    "pis_guid": "4ee0e13a-9044-406b-b7b3-edac3c8001ae",
+    "pis_id": 427415,
+    "verzija_guid": "5ACCED93-A554-4535-913E-AB3F48C13F52",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2018/99/2",
+    "glasnici_u_pis": [
+      "99/2018"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "72a8f32203de982a790aadb334d5a3de40e247af8b63f9917cf6515d3ef8db4c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "ponovljena_numeracija",
+      "opis": "isti broj više puta u tekstu (aneks, dodatak ili greška u aktu), 2 odredaba: 22, 23"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

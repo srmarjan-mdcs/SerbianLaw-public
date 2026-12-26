@@ -1,0 +1,73 @@
+{
+  "id": "odluka-o-medjubankarskom-kliringu-placanja-u-devizama",
+  "naziv": "Odluka o međubankarskom kliringu plaćanja u devizama",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "21"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-deviznom-poslovanju",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "8. Devizno poslovanje i strana ulaganja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-03-30"
+    },
+    {
+      "broj": "93/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-10-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "93/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1beeabfb-1b42-4e3e-9a06-8116bf2451c3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1beeabfb-1b42-4e3e-9a06-8116bf2451c3?lawActId=408049",
+    "pis_guid": "1beeabfb-1b42-4e3e-9a06-8116bf2451c3",
+    "pis_id": 408049,
+    "verzija_guid": "CD9CA316-D10F-4A4E-8281-7D76ED806AD2",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2007/31/6",
+    "glasnici_u_pis": [
+      "31/2007",
+      "93/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "19f693fcec41bb06f755856b374fdb35b14cced7a3e7ac37f5531a6a157a7438",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

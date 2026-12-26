@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-osnivanju-saveta-za-strateska-pitanja-i-reforme-u-oblasti-obrazovanja-i-vaspitanj",
+  "naziv": "Odluka o osnivanju Saveta za strateška pitanja i reforme u oblasti obrazovanja i vaspitanja i nauke",
+  "vrsta": "odluka",
+  "donosilac": "Predsednik Vlade",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "28"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "poslovnik-vlade",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "134/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-11-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "134/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4d5332fa-954e-4122-8040-81a9ddddd141",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4d5332fa-954e-4122-8040-81a9ddddd141?lawActId=431111",
+    "pis_guid": "4d5332fa-954e-4122-8040-81a9ddddd141",
+    "pis_id": 431111,
+    "verzija_guid": "B9E4B7D4-E599-4010-8D5A-23A1487DBD62",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2020/134/1",
+    "glasnici_u_pis": [
+      "134/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "06360deac26c3d198a4557d5b5f286681e0d100e1e08f2286db1d7662687ddbd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-potvrdjivanju-nacionalnih-simbola-i-praznika-bosnjacke-nacionalne-manjine-u-repub",
+  "naziv": "Odluka o potvrđivanju nacionalnih simbola i praznika bošnjačke nacionalne manjine u Republici Srbiji",
+  "vrsta": "odluka",
+  "donosilac": "Savet Republike Srbije za nacionalne manjine",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-prava-i-sloboda-nacionalnih-manjina",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "23/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-03-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "23/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ba6de8a7-a639-4674-82de-54952afb603e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ba6de8a7-a639-4674-82de-54952afb603e?lawActId=423675",
+    "pis_guid": "ba6de8a7-a639-4674-82de-54952afb603e",
+    "pis_id": 423675,
+    "verzija_guid": "3CF90E9F-AFE9-4FF3-9DE0-9C0BFE9119BE",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2006/23/2",
+    "glasnici_u_pis": [
+      "23/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2487e2632864d64583a4b3ee70e4a25bfe8b5a50de527861bf9ce1eba8e4e776",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

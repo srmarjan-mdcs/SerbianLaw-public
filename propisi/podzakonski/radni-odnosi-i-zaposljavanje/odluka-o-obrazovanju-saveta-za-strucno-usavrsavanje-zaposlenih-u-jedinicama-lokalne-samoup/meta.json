@@ -1,0 +1,92 @@
+{
+  "id": "odluka-o-obrazovanju-saveta-za-strucno-usavrsavanje-zaposlenih-u-jedinicama-lokalne-samoup",
+  "naziv": "Odluka o obrazovanju Saveta za stručno usavršavanje zaposlenih u jedinicama lokalne samouprave",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zaposlenima-u-autonomnim-pokrajinama-i-jedinicama-lokalne-samouprave",
+      "clanovi": [
+        "117",
+        "118"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "2. Radni odnosi u državnim organima, autonomnim pokrajinama i jedinicama lokalne samouprave"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "105/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-26"
+    },
+    {
+      "broj": "17/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-02-28"
+    },
+    {
+      "broj": "5/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-01-22"
+    },
+    {
+      "broj": "83/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-08-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "83/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fca94310-dfc2-43b1-bc42-8eaf97dce94c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fca94310-dfc2-43b1-bc42-8eaf97dce94c?lawActId=432673",
+    "pis_guid": "fca94310-dfc2-43b1-bc42-8eaf97dce94c",
+    "pis_id": 432673,
+    "verzija_guid": "40A3ABA6-371C-4DAF-84C2-724F5741AA5F",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2016/105/7",
+    "glasnici_u_pis": [
+      "105/2016",
+      "17/2020",
+      "5/2021",
+      "83/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f0d607aa3d412e9acc49331f71db86860b4eb221e2ef101d66873f70a2a81d6b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

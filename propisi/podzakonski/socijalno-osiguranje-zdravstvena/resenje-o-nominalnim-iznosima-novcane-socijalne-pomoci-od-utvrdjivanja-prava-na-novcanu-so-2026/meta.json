@@ -1,0 +1,87 @@
+{
+  "id": "resenje-o-nominalnim-iznosima-novcane-socijalne-pomoci-od-utvrdjivanja-prava-na-novcanu-so-2026",
+  "naziv": "Rešenje o nominalnim iznosima novčane socijalne pomoći (od utvrđivanja prava na novčanu socijalnu pomoć za oktobar 2026. godine)",
+  "vrsta": "resenje",
+  "donosilac": "Ministar za rad, zapošljavanje, boračka i socijalna pitanja",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-socijalnoj-zastiti",
+      "clanovi": [
+        "87"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "10. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "121/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "121/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6ba960c9-ecd3-4be6-9892-5a9e8a56c703",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6ba960c9-ecd3-4be6-9892-5a9e8a56c703?lawActId=440908",
+    "pis_guid": "6ba960c9-ecd3-4be6-9892-5a9e8a56c703",
+    "pis_id": 440908,
+    "verzija_guid": "1287c64d-1e9b-467c-a0fc-d1daff63f615",
+    "eli": "/eli/rep/sgrs/ministarstva/resenje/2026/121/1",
+    "glasnici_u_pis": [
+      "121/2026"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c75c514f8a5c14d068306494c9031f4837f75dfe6abe3f16a2daa7a5a84f89ab",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

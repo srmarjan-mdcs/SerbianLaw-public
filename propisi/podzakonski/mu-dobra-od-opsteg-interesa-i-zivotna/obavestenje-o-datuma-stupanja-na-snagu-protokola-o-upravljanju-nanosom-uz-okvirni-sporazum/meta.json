@@ -1,0 +1,71 @@
+{
+  "id": "obavestenje-o-datuma-stupanja-na-snagu-protokola-o-upravljanju-nanosom-uz-okvirni-sporazum",
+  "naziv": "Obaveštenje o datuma stupanja na snagu Protokola o upravljanju nanosom uz Okvirni sporazum o slivu reke Save, sačinjen u Brčkom",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "1. Vode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d3888b42-b145-494c-ba00-5688c5db8c81",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d3888b42-b145-494c-ba00-5688c5db8c81?lawActId=424300",
+    "pis_guid": "d3888b42-b145-494c-ba00-5688c5db8c81",
+    "pis_id": 424300,
+    "verzija_guid": "0234BD7A-D172-48D7-900A-E4217FED30B4",
+    "eli": null,
+    "glasnici_u_pis": [
+      "10/2017"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fa99fa1aea85ebcb8f3fa344b7398ee0895ddbd686ebdf01c04425a40d1e83f7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 600 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

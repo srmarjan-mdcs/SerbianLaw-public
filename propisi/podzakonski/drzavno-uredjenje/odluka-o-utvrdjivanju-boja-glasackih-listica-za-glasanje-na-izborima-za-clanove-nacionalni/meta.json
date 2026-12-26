@@ -1,0 +1,75 @@
+{
+  "id": "odluka-o-utvrdjivanju-boja-glasackih-listica-za-glasanje-na-izborima-za-clanove-nacionalni",
+  "naziv": "Odluka o utvrđivanju boja glasačkih listića za glasanje na izborima za članove nacionalnih saveta nacionalnih manjina putem elektorskih skupština, raspisanim za 8. novembar 2026. godine",
+  "vrsta": "odluka",
+  "donosilac": "Republička izborna komisija",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-nacionalnim-savetima-nacionalnih-manjina",
+      "clanovi": [
+        "43",
+        "62",
+        "109"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "uputstvo-za-sprovodjenje-elektorske-skupstine-za-izbor-clanova-nacionalnih-saveta-nacional",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-10-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "104/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/de94d21b-4d50-442c-a11a-0d5593fb0830",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/de94d21b-4d50-442c-a11a-0d5593fb0830?lawActId=440781",
+    "pis_guid": "de94d21b-4d50-442c-a11a-0d5593fb0830",
+    "pis_id": 440781,
+    "verzija_guid": "d9d44110-7ca8-4dfd-a1df-0429aff3ed60",
+    "eli": "/eli/rep/sgrs/izbornakomisija/odluka/2026/104/23",
+    "glasnici_u_pis": [
+      "104/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6c48ffeca67ad57092215ad8bfe16a965678926c12882d3eea96a079b9c5a67b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

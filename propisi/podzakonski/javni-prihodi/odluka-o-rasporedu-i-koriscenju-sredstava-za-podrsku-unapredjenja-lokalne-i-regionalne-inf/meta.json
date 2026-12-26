@@ -1,0 +1,75 @@
+{
+  "id": "odluka-o-rasporedu-i-koriscenju-sredstava-za-podrsku-unapredjenja-lokalne-i-regionalne-inf",
+  "naziv": "Odluka o rasporedu i korišćenju sredstava za podršku unapređenja lokalne i regionalne infrastrukture – Gradimo zajedno – EIB 8",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-07-28"
+    },
+    {
+      "broj": "80/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-09-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/aa2fb57c-b11f-4ade-9a5a-7212bb520bf4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/aa2fb57c-b11f-4ade-9a5a-7212bb520bf4?lawActId=416535",
+    "pis_guid": "aa2fb57c-b11f-4ade-9a5a-7212bb520bf4",
+    "pis_id": 416535,
+    "verzija_guid": "9E00B366-4FFA-4C3B-A92D-AA994D057EA1",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2016/65/1",
+    "glasnici_u_pis": [
+      "65/2016",
+      "80/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "403f925bfd70e9221f899785d67fead3e21259736754af8e4c8c855890b855d8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

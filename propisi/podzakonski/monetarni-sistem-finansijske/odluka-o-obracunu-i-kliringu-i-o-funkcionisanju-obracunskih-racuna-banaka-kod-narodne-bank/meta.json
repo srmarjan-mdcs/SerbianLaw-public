@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-obracunu-i-kliringu-i-o-funkcionisanju-obracunskih-racuna-banaka-kod-narodne-bank",
+  "naziv": "Odluka o obračunu i kliringu i o funkcionisanju obračunskih računa banaka kod Narodne banke Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-platnom-prometu",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Platni sistem i platne usluge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "57/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "57/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f48de29a-f9fa-467f-b7c6-f6f06b9aa25d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f48de29a-f9fa-467f-b7c6-f6f06b9aa25d?lawActId=426048",
+    "pis_guid": "f48de29a-f9fa-467f-b7c6-f6f06b9aa25d",
+    "pis_id": 426048,
+    "verzija_guid": "865676E0-6418-49D1-9FB0-AF47D578EFFC",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2004/57/8",
+    "glasnici_u_pis": [
+      "57/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0e7f4980f61e44b165c537ae898c68999eff0dfa73731de2c4333a560a269104",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[57/2004].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

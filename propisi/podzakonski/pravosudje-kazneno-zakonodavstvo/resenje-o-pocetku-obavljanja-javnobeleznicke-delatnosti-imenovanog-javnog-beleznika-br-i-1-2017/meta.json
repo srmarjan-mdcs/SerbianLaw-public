@@ -1,0 +1,69 @@
+{
+  "id": "resenje-o-pocetku-obavljanja-javnobeleznicke-delatnosti-imenovanog-javnog-beleznika-br-i-1-2017",
+  "naziv": "Rešenje o početku obavljanja javnobeležničke delatnosti imenovanog javnog beležnika (br. I-1-5507/2017 i I-1-5508/2017)",
+  "vrsta": "resenje",
+  "donosilac": "Predsednik Javnobeležničke komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnom-beleznistvu",
+      "clanovi": [
+        "22"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "4. Advokatura, javno beležništvo i besplatna pravna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-07-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "72/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9d7e380e-ef1f-4e92-b617-3cbfff39ffd9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9d7e380e-ef1f-4e92-b617-3cbfff39ffd9?lawActId=423524",
+    "pis_guid": "9d7e380e-ef1f-4e92-b617-3cbfff39ffd9",
+    "pis_id": 423524,
+    "verzija_guid": "A05F2A6F-BF82-49E2-BE86-1F006CCE47C0",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/resenje/2017/72/2",
+    "glasnici_u_pis": [
+      "72/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "109c72b79493b1b29a1d993ad8b1824793b68f74fc2590df7287c221d18e9aa2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (1); njihov tekst je u prilogu, bez podele na odredbe"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

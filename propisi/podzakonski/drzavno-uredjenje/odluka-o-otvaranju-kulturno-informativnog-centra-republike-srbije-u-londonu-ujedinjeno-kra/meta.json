@@ -1,0 +1,76 @@
+{
+  "id": "odluka-o-otvaranju-kulturno-informativnog-centra-republike-srbije-u-londonu-ujedinjeno-kra",
+  "naziv": "Odluka o otvaranju Kulturno-informativnog centra Republike Srbije u Londonu, Ujedinjeno Kraljevstvo Velike Britanije i Severne Irske",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-07-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/76ce8f7c-4491-4faa-b768-707d74044982",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/76ce8f7c-4491-4faa-b768-707d74044982?lawActId=428782",
+    "pis_guid": "76ce8f7c-4491-4faa-b768-707d74044982",
+    "pis_id": 428782,
+    "verzija_guid": "397A5492-0632-451E-AC96-7EDE91C2753F",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/51/4",
+    "glasnici_u_pis": [
+      "51/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3c04be6a027210a27e24c8ab259bdf8e9844ebd9614d97f5871becb82c9827cc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 870 znakova"
+    }
+  ]
+}

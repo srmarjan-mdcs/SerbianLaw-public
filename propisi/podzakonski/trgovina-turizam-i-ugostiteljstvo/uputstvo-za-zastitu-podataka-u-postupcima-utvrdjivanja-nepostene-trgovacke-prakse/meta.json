@@ -1,0 +1,67 @@
+{
+  "id": "uputstvo-za-zastitu-podataka-u-postupcima-utvrdjivanja-nepostene-trgovacke-prakse",
+  "naziv": "Uputstvo za zaštitu podataka u postupcima utvrđivanja nepoštene trgovačke prakse",
+  "vrsta": "uputstvo",
+  "donosilac": "Savet Komisije za zaštitu konkurencije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-trgovackim-praksama-za-odredjene-vrste-proizvoda",
+      "clanovi": [
+        "9",
+        "37"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina, javne nabavke i zaštita potrošača"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "71/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-07-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "71/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fce36153-1d96-42ef-a581-0564478ab8de",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fce36153-1d96-42ef-a581-0564478ab8de?lawActId=440431",
+    "pis_guid": "fce36153-1d96-42ef-a581-0564478ab8de",
+    "pis_id": 440431,
+    "verzija_guid": "e64da03f-467a-48c2-a2e8-2bd129816d57",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/uputstvo/2026/71/1",
+    "glasnici_u_pis": [
+      "71/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6deabb720e347a1c6b1d1159fbafc72e7f63132f6fab61343321c1355890a37b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-utvrdjivanju-prostora-na-staroj-planini-na-lokaciji-golema-konjarnik-babin-zub-to",
+  "naziv": "Odluka o utvrđivanju prostora na Staroj planini na lokaciji Golema, Konjarnik, Babin Zub, Topli Do, Leskova i Jabučko Ravnište kao prostora pogodnog za uređenje javnog skijališta",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-skijalistima",
+      "clanovi": [
+        "4"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "7. Skijališta i žičare"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-08-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1f2e3e8d-347e-4438-99cf-8b0e915a1d98",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1f2e3e8d-347e-4438-99cf-8b0e915a1d98?lawActId=332009",
+    "pis_guid": "1f2e3e8d-347e-4438-99cf-8b0e915a1d98",
+    "pis_id": 332009,
+    "verzija_guid": "517366A1-E035-41EA-9D5B-2A4ADDCD2650",
+    "eli": null,
+    "glasnici_u_pis": [
+      "62/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4ddc51878d63941a6c3b1e58fabaa940836a903dce156585e9346f0b3085547e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sporazuma-izmedju-republike-srbije-i-republike-make",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sporazuma između Republike Srbije i Republike Makedonije o zapošljavanju članova porodica osoblja diplomatsko-konzularnih predstavništva",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VII RAD I ZAPOŠLjAVANjE",
+    "1. Rad, zapošljavanje i zaštita na radu"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-07-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/adb550f5-790e-4b60-9832-ee671634b9ef",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/adb550f5-790e-4b60-9832-ee671634b9ef?lawActId=410487",
+    "pis_guid": "adb550f5-790e-4b60-9832-ee671634b9ef",
+    "pis_id": 410487,
+    "verzija_guid": "4F48469B-CC0B-475A-9FA5-8C22A27F881F",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2013/9/6",
+    "glasnici_u_pis": [
+      "9/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "66808a69d19de3a8fd068d89c0f3a0c03e14842aa247bf6d597578af8a11af89",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 637 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

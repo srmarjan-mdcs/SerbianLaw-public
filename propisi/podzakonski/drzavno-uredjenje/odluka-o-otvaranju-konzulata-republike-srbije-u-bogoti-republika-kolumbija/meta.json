@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-otvaranju-konzulata-republike-srbije-u-bogoti-republika-kolumbija",
+  "naziv": "Odluka o otvaranju Konzulata Republike Srbije u Bogoti, Republika Kolumbija",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "107/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-11-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "107/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ec184b22-6427-443e-9b65-eef8228b5eb1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ec184b22-6427-443e-9b65-eef8228b5eb1?lawActId=418984",
+    "pis_guid": "ec184b22-6427-443e-9b65-eef8228b5eb1",
+    "pis_id": 418984,
+    "verzija_guid": "B0101B6E-82A4-4C1D-BC2A-4992BCE1B5BD",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2012/107/1",
+    "glasnici_u_pis": [
+      "107/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "345d73d8618f4ce0e016d23697f2464d39a110d0c01e5fa62aae52143e4b7d62",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 853 znakova"
+    }
+  ]
+}

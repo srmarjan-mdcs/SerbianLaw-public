@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-izradi-izmena-i-dopuna-prostornog-plana-podrucja-infrastrukturnog-koridora-autopu",
+  "naziv": "Odluka o izradi izmena i dopuna Prostornog plana područja infrastrukturnog koridora autoputa E-75 Subotica – Beograd (Batajnica)",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-06-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/540a2775-94ae-4e39-9965-12917d9c183f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/540a2775-94ae-4e39-9965-12917d9c183f?lawActId=435642",
+    "pis_guid": "540a2775-94ae-4e39-9965-12917d9c183f",
+    "pis_id": 435642,
+    "verzija_guid": "1B9689E8-5A45-4800-9129-017E3FDFAF3C",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/49/1",
+    "glasnici_u_pis": [
+      "49/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "212b7fba16dc295d75922b92c1e76e66e27d0fa1764fcf284f0aeadce4e6c1be",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

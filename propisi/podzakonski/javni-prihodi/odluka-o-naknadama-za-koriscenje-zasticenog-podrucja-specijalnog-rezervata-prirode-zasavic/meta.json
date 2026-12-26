@@ -1,0 +1,84 @@
+{
+  "id": "odluka-o-naknadama-za-koriscenje-zasticenog-podrucja-specijalnog-rezervata-prirode-zasavic",
+  "naziv": "Odluka o naknadama za korišćenje zaštićenog područja Specijalnog rezervata prirode „Zasavica”",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "uredba-o-proglasenju-specijalnog-rezervata-prirode-zasavica",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "70"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Uredba o bližim kriterijumima, načinu obračuna i postupku naplate naknade za korišćenje zaštićenog područja",
+      "pis_id": 306092,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "3. Takse i druge dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-03-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8527fc66-76ae-43e2-9dd6-809d106b63e5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8527fc66-76ae-43e2-9dd6-809d106b63e5?lawActId=435258",
+    "pis_guid": "8527fc66-76ae-43e2-9dd6-809d106b63e5",
+    "pis_id": 435258,
+    "verzija_guid": "6B7EB12D-6D6B-4B96-AE6A-0FA68500C6CF",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2023/21/1",
+    "glasnici_u_pis": [
+      "21/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3f3e2a7f18d0c18b02db124485e54acd40fc160c12f81d8b35d2d7aafd63d3e2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

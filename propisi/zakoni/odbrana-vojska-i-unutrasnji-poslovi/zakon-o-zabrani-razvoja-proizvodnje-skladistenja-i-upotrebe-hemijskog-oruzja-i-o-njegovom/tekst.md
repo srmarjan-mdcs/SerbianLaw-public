@@ -225,9 +225,7 @@ o zabrani razvoja, proizvodnje, skladištenja i upotrebe hemijskog oružja i o n
   - a) manja ili jednaka 1% u odnosu na ukupnu masu;1
   - b) veća od 1%, ali manja ili jednaka 10% u odnosu na ukupnu masu, pod uslovom da je godišnje proizvedeno, prerađeno ili iskorišćeno manje od 10 kilograma hemijske supstance označene sa (*) sa Liste 2, deo A, odnosno 1 tone bilo koje druge hemijske supstance sa Liste 2, deo A;1
 
-##### 2) iz stava 1. tačka 3) ovog člana ako je koncentracija te supstance manja od 30% u odnosu na ukupnu masu.1
-
-###### Član 24 – 1Službeni glasnik RS, broj 104/2013
+###### Član 24 – 2) iz stava 1. tačka 3) ovog člana ako je koncentracija te supstance manja od 30% u odnosu na ukupnu masu.1
 
 <a id="cl24-st1"></a>Izveštaj iz člana 16. stav 1. ovog zakona za hemijsku supstancu sa Liste 2. sadrži:
 

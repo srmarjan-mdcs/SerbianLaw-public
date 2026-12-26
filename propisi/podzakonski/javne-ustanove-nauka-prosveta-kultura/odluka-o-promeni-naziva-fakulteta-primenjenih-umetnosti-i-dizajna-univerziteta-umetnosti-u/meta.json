@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-promeni-naziva-fakulteta-primenjenih-umetnosti-i-dizajna-univerziteta-umetnosti-u",
+  "naziv": "Odluka o promeni naziva Fakulteta primenjenih umetnosti i dizajna Univerziteta umetnosti u Beogradu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 17. Zakona o univerzitetu („Službeni glasnik RS”, broj 20/98)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "16/1999",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1999-04-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/1999",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/faff40fb-833f-4b97-8276-00853bf6c582",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/faff40fb-833f-4b97-8276-00853bf6c582?lawActId=417799",
+    "pis_guid": "faff40fb-833f-4b97-8276-00853bf6c582",
+    "pis_id": 417799,
+    "verzija_guid": "5A66BF80-C98A-46AD-93C6-F75BA775D185",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1999/16/2",
+    "glasnici_u_pis": [
+      "16/1999"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "65c89b9bcdb25dc01fe8a849f61005339a764aa80dc3ba43ea129dc3d45379d8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 920 znakova"
+    }
+  ]
+}

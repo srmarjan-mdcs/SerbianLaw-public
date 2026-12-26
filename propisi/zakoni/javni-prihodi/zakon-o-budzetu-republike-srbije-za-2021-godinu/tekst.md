@@ -610,7 +610,7 @@ o budžetu Republike Srbije za 2021. godinu
 
 <a id="cl3-st1"></a>A. U 2021. godini mogu se izdati garancije Republike Srbije do iznosa od 133.584.150.000 dinara (EUR 1.123.500.000), i to:1
 
-###### Član 4 – 1Službeni glasnik RS, broj 100/2021
+###### Član 4
 
 <a id="cl4-st1"></a>Sredstva za sufinansiranje i predfinansiranje projekata u okviru Instrumenta za pretpristupnu pomoć Evropske unije u 2021. godini utvrđena su u Posebnom delu ovog zakona i odnose se na sledeće projekte:
 

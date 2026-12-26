@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-otvaranju-konzulata-republike-srbije-u-konakriju-republika-gvineja",
+  "naziv": "Odluka o otvaranju Konzulata Republike Srbije u Konakriju, Republika Gvineja",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 6. stav 3. Zakona o inostranim poslovima (\"Službeni list SRJ\", br. 59/98), Savezna vlada donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-08-16"
+    },
+    {
+      "broj": "32/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-04-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "32/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/88c2c0ab-4916-4953-8815-ce12da51dd97",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/88c2c0ab-4916-4953-8815-ce12da51dd97?lawActId=437117",
+    "pis_guid": "88c2c0ab-4916-4953-8815-ce12da51dd97",
+    "pis_id": 437117,
+    "verzija_guid": "a7b45bbb-9a83-4f4c-802f-bc65912daa0a",
+    "eli": "/eli/rep/slsrj/vlada/odluka/2002/44/2",
+    "glasnici_u_pis": [
+      "44/2002",
+      "32/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e321c0977e6c0e0c6a2a2b8e7ca9109cb0412b7f62c3a5d651061926d7a3efd0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 704 znakova"
+    }
+  ]
+}

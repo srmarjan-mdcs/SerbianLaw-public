@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-osnivanju-naucno-obrazovnog-centra-sumadijska-akademija",
+  "naziv": "Odluka o osnivanju Naučno-obrazovnog centra „Šumadijska akademija”",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-sluzbama",
+      "clanovi": [
+        "4",
+        "13"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "2. Javne službe i javne ustanove"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "90/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-12-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "90/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f22adadd-da04-485b-abb2-5a3698a423ff",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f22adadd-da04-485b-abb2-5a3698a423ff?lawActId=429502",
+    "pis_guid": "f22adadd-da04-485b-abb2-5a3698a423ff",
+    "pis_id": 429502,
+    "verzija_guid": "66F62B1C-2629-4AC3-9DB5-09574F62D41E",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/90/1",
+    "glasnici_u_pis": [
+      "90/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d58c54eecb0d218f9b537bc3f54fd9b26f6fa4485c1a4f2b4e75b1ecc2a76701",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

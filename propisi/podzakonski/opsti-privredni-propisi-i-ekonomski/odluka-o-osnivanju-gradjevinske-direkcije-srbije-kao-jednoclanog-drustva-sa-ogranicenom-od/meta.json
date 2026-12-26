@@ -1,0 +1,106 @@
+{
+  "id": "odluka-o-osnivanju-gradjevinske-direkcije-srbije-kao-jednoclanog-drustva-sa-ogranicenom-od",
+  "naziv": "Odluka o osnivanju Građevinske direkcije Srbije kao jednočlanog društva sa ograničenom odgovornošću",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-drustvima-2004",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "452"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "106/2006",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2006-11-24"
+    },
+    {
+      "broj": "25/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-03-09"
+    },
+    {
+      "broj": "83/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-11-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "83/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c889c28b-1681-4e85-beab-5863a0d81213",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c889c28b-1681-4e85-beab-5863a0d81213?lawActId=429359",
+    "pis_guid": "c889c28b-1681-4e85-beab-5863a0d81213",
+    "pis_id": 429359,
+    "verzija_guid": "D66CBB4D-0E5A-4F47-958A-2C87F80CB394",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2001/62/1",
+    "glasnici_u_pis": [
+      "62/2001",
+      "106/2006",
+      "25/2007",
+      "83/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8c567dda7a1a17abe0d1b92430d54fc9d21282c768db350931f6b890f052c1ba",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[62/2001].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 106/2006, 25/2007, 83/2019; registar: 62/2001, 106/2006, 25/2007, 83/2019"
+    }
+  ]
+}

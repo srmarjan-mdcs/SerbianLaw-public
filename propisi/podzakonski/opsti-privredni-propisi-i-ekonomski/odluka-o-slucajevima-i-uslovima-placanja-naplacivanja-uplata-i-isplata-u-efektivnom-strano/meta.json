@@ -1,0 +1,103 @@
+{
+  "id": "odluka-o-slucajevima-i-uslovima-placanja-naplacivanja-uplata-i-isplata-u-efektivnom-strano",
+  "naziv": "Odluka o slučajevima i uslovima plaćanja, naplaćivanja, uplata i isplata u efektivnom stranom novcu",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-deviznom-poslovanju",
+      "clanovi": [
+        "34"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "14"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "8. Devizno poslovanje i strana ulaganja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-06-12"
+    },
+    {
+      "broj": "3/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-01-15"
+    },
+    {
+      "broj": "29/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-03-18"
+    },
+    {
+      "broj": "91/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-11-10"
+    },
+    {
+      "broj": "24/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-03-17"
+    },
+    {
+      "broj": "29/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-04-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "29/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3854a34c-d0d7-421e-9c7c-415f7f7e48dc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3854a34c-d0d7-421e-9c7c-415f7f7e48dc?lawActId=425323",
+    "pis_guid": "3854a34c-d0d7-421e-9c7c-415f7f7e48dc",
+    "pis_id": 425323,
+    "verzija_guid": "1AFF2D58-A11B-4547-9CE6-DC552B3D56CC",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2015/51/4",
+    "glasnici_u_pis": [
+      "51/2015",
+      "3/2016",
+      "29/2016",
+      "91/2016",
+      "24/2017",
+      "29/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cdf0535765299d4329253a43413de8faa394d9965b0a5b21b4dfdce876b116ac",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

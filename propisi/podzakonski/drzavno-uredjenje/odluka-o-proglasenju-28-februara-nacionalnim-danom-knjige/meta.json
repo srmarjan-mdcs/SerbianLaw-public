@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-proglasenju-28-februara-nacionalnim-danom-knjige",
+  "naziv": "Odluka o proglašenju 28. februara Nacionalnim danom knjige",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "4. Državni i drugi praznici, godišnjice i dani koji se posebno obeležavaju"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-02-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5030f180-715a-4fe9-888b-b9f53badb2d4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5030f180-715a-4fe9-888b-b9f53badb2d4?lawActId=421601",
+    "pis_guid": "5030f180-715a-4fe9-888b-b9f53badb2d4",
+    "pis_id": 421601,
+    "verzija_guid": "BBE0AC23-F5FD-442C-BE2A-744F7F982CBE",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2013/18/1",
+    "glasnici_u_pis": [
+      "18/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b5a1e7b5580d5513768de9f351cb4851d587c214f081b2ac6ff34e2699e4eda1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 569 znakova"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "odluka-o-promeni-pravne-forme-javnog-preduzeca-zeleznice-srbije-beograd",
+  "naziv": "Odluka o promeni pravne forme Javnog preduzeća „Železnice Srbije”, Beograd",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "426",
+        "431",
+        "436"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-preduzecima",
+      "clanovi": [
+        "4"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-05-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e8db3faf-b2b7-477b-8623-6b0f0b889858",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e8db3faf-b2b7-477b-8623-6b0f0b889858?lawActId=418005",
+    "pis_guid": "e8db3faf-b2b7-477b-8623-6b0f0b889858",
+    "pis_id": 418005,
+    "verzija_guid": "86F3DDE3-C1E9-43CD-8BE0-3AFDB095AB1D",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2011/37/2",
+    "glasnici_u_pis": [
+      "37/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "43b2367f94de646c32fbc155e4e275bb9d193511b1baf04c459ee8aab64b13fa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

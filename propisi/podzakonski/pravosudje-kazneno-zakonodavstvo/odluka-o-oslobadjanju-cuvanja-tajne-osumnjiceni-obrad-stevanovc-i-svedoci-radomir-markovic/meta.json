@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-oslobadjanju-cuvanja-tajne-osumnjiceni-obrad-stevanovc-i-svedoci-radomir-markovic",
+  "naziv": "Odluka o oslobađanju čuvanja tajne (osumnjičeni Obrad Stevanovć i svedoci Radomir Marković i Teodor Stančić)",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 11. Zakona o saradnji Savezne Republike Jugoslavije sa Međunarodnim tribunalom za krivično gonjenje lica odgovornih za teška kršenja međunarodnog humanitarnog prava počinjena na teritoriji bivše Jugoslavije od 1991. godine (“Službeni list SRJ”, br. 18/2002), Savezna vlada donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "7. Krivična dela i krivični postupak"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "40/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-07-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "40/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/de616d5d-e6d4-4fe3-824c-bb7815f75039",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/de616d5d-e6d4-4fe3-824c-bb7815f75039?lawActId=418733",
+    "pis_guid": "de616d5d-e6d4-4fe3-824c-bb7815f75039",
+    "pis_id": 418733,
+    "verzija_guid": "98BBD947-45A5-47A0-B13C-5D43A5001661",
+    "eli": "/eli/rep/slsrj/vlada/odluka/2002/40/3",
+    "glasnici_u_pis": [
+      "40/2002"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "97365fa3f9fdd2c68e9746ac07267caaba5cba03403f3398ad7b699e562e059f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

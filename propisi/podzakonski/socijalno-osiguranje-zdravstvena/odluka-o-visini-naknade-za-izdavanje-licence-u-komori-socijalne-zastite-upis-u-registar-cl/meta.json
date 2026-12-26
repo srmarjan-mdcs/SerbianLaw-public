@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-visini-naknade-za-izdavanje-licence-u-komori-socijalne-zastite-upis-u-registar-cl",
+  "naziv": "Odluka o visini naknade za izdavanje licence u Komori socijalne zaštite, upis u Registar članova Komore i izdavanje uverenja o činjenicama iz registara koje vodi Komora socijalne zaštite za 2015. godinu",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-socijalnoj-zastiti",
+      "clanovi": [
+        "48"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "10. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "140/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "140/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c395aa61-3994-448f-93a0-b7f18622edd4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c395aa61-3994-448f-93a0-b7f18622edd4?lawActId=416775",
+    "pis_guid": "c395aa61-3994-448f-93a0-b7f18622edd4",
+    "pis_id": 416775,
+    "verzija_guid": "4A2CD22E-E8EE-4934-9CFF-1796D60795B2",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2014/140/2",
+    "glasnici_u_pis": [
+      "140/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "34ee5acca87c1b0c664395327c77ee034e3495bf43fc1caf9eb8d88034c0951d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[140/2014].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 47/2014; registar: 140/2014"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

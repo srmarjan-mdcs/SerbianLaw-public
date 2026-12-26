@@ -1,0 +1,66 @@
+{
+  "id": "poslovnik-drzavne-revizorske-institucije",
+  "naziv": "Poslovnik Državne revizorske institucije",
+  "vrsta": "poslovnik",
+  "donosilac": "Savet Državne revizorske institucije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnoj-revizorskoj-instituciji",
+      "clanovi": [
+        "6",
+        "59"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "4. Računovodstvo i revizija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-02-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ddf3bc87-49fd-48d8-b51a-2e8cac93bf82",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ddf3bc87-49fd-48d8-b51a-2e8cac93bf82?lawActId=385838",
+    "pis_guid": "ddf3bc87-49fd-48d8-b51a-2e8cac93bf82",
+    "pis_id": 385838,
+    "verzija_guid": "28374CBD-035A-4042-ACB9-39EC0D5A2E18",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/poslovnik/2009/9/1",
+    "glasnici_u_pis": [
+      "9/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "21e2e54c66bf05a727a2df1a31584a05a750acc5e37f44f4c60951f6abb3672a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

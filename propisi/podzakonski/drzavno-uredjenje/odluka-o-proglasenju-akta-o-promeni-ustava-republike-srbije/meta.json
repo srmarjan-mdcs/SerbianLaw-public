@@ -1,0 +1,79 @@
+{
+  "id": "odluka-o-proglasenju-akta-o-promeni-ustava-republike-srbije",
+  "naziv": "Odluka o proglašenju Akta o promeni Ustava Republike Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Narodna skupština Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "203"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-referendumu-i-narodnoj-inicijativi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "1. Ustav"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "16/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-02-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d3059115-f33d-4ca1-8ff6-db06ceb49480",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d3059115-f33d-4ca1-8ff6-db06ceb49480?lawActId=433544",
+    "pis_guid": "d3059115-f33d-4ca1-8ff6-db06ceb49480",
+    "pis_id": 433544,
+    "verzija_guid": "7475EC08-042B-4EEB-90BC-8CBE0DBCCFAA",
+    "eli": "/eli/rep/sgrs/skupstina/odluka/2022/16/1",
+    "glasnici_u_pis": [
+      "16/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "506dbda2ecb1a708671bbe253d5649e402fc1284f3c61ce1ef5401438ea83fd7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 850 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "protokol-izmedju-ministarstva-poljoprivrede-sumarstva-i-vodoprivrede-republike-srbije-i-ge-2019",
+  "naziv": "Protokol između Ministarstva poljoprivrede, šumarstva i vodoprivrede Republike Srbije i Generalne uprave carina Narodne Republike Kine o karantinu i zdravstvenim zahtevima koji se odnose na svinjsko meso za izvoz iz Republike Srbije u Narodnu Republiku Kinu",
+  "vrsta": "protokol",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIII POLjOPRIVREDA I RURALNI RAZVOJ",
+    "1. Veterinarstvo i zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-06-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ecd07cf3-b0e5-42b6-958a-b21d7de2f8bb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ecd07cf3-b0e5-42b6-958a-b21d7de2f8bb?lawActId=428644",
+    "pis_guid": "ecd07cf3-b0e5-42b6-958a-b21d7de2f8bb",
+    "pis_id": 428644,
+    "verzija_guid": "99B24CDC-A78C-4BE9-9F20-3A75422458F6",
+    "eli": "/eli/rep/mu/ministarstva/protokol/2019/7/2",
+    "glasnici_u_pis": [
+      "7/2019"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4a6559f1a2e69c440de8bf4c1ef8d75811b9e187434d147c75b19826505b129a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

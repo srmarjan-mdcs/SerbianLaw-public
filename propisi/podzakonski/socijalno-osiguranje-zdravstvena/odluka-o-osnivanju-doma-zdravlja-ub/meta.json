@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-osnivanju-doma-zdravlja-ub",
+  "naziv": "Odluka o osnivanju Doma zdravlja Ub",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "3. Osnivački akti zdravstvenih ustanova"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-05-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/44cfb98b-a44e-49c2-b3bf-363de09c6236",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/44cfb98b-a44e-49c2-b3bf-363de09c6236?lawActId=425475",
+    "pis_guid": "44cfb98b-a44e-49c2-b3bf-363de09c6236",
+    "pis_id": 425475,
+    "verzija_guid": "68F1FDE9-8A1E-4B20-8BC4-87263FF5CA69",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1998/17/1",
+    "glasnici_u_pis": [
+      "17/1998"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3c6df3f8bd253830ffdae6ba3f225492fb5d4e1c463ad592814a135d0c876a4b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-planu-mreze-zdravstvenih-ustanova"
+    ]
+  }
+}

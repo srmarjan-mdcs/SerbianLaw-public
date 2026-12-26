@@ -1,0 +1,67 @@
+{
+  "id": "uputstvo-o-cuvanju-registraturskog-materijala-i-arhivske-gradje-saveznih-organa-uprave-i-s",
+  "naziv": "Uputstvo o čuvanju registraturskog materijala i arhivske građe saveznih organa uprave i saveznih organizacija i o informisanju Arhiva Jugoslavije o arhivskoj građi",
+  "vrsta": "uputstvo",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 13. stav 4. Zakona o arhivskoj građi federacije (“Službeni list SFRJ”, broj 11/86), direktor Arhiva Jugoslavije donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "13. Biblioteke, muzeji i arhivi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "57/1987",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1987-09-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "57/1987",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e7c31188-11cf-4d3d-a614-f7fa2869b28a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e7c31188-11cf-4d3d-a614-f7fa2869b28a?lawActId=425618",
+    "pis_guid": "e7c31188-11cf-4d3d-a614-f7fa2869b28a",
+    "pis_id": 425618,
+    "verzija_guid": "8B261EE8-CE09-4C81-9CDF-32B3FD43E804",
+    "eli": "/eli/rep/slsfrj/drugeorganizacije/uputstvo/1987/57/1",
+    "glasnici_u_pis": [
+      "57/1987"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8aa2554fea2f78c70c78de9fae8acca0faa849db14c982cd738806e1708bcae7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

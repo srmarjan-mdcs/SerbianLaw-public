@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-infrastrukturnog-koridora-beograd",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene infrastrukturnog koridora Beograd – Južni Jadran, deonica Požega–Boljare (granica sa Crnom Gorom) (Autoput E-763)",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "78/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-08-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "78/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2633fa2c-c26f-4a95-b7f5-5eeac288e0d9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2633fa2c-c26f-4a95-b7f5-5eeac288e0d9?lawActId=423717",
+    "pis_guid": "2633fa2c-c26f-4a95-b7f5-5eeac288e0d9",
+    "pis_id": 423717,
+    "verzija_guid": "3C8C23B2-801F-4FF5-BFC5-0D8F7EC74792",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2017/78/3",
+    "glasnici_u_pis": [
+      "78/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1f59bb8c64407e6c96b610a6a1044953d2fbbe82ba1cd0bd8228487916d2c78b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-osnivanju-klinickog-centra-novi-sad",
+  "naziv": "Odluka o osnivanju Kliničkog centra Novi Sad",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "3. Osnivački akti zdravstvenih ustanova"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1997-04-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a7bb12bc-7025-4b51-b5b9-b0bbd4f47be8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a7bb12bc-7025-4b51-b5b9-b0bbd4f47be8?lawActId=425512",
+    "pis_guid": "a7bb12bc-7025-4b51-b5b9-b0bbd4f47be8",
+    "pis_id": 425512,
+    "verzija_guid": "242C2EC9-5468-458E-9CA9-420EA7FDE49B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1997/15/1",
+    "glasnici_u_pis": [
+      "15/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "40469851e6da05a452dca9edcfb31de9227b1db03bf5b16c21a169780d293dd1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-planu-mreze-zdravstvenih-ustanova"
+    ]
+  }
+}

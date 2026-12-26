@@ -1,0 +1,72 @@
+{
+  "id": "odluka-o-promeni-granice-katastarskih-opstina-citluk-i-lazarica",
+  "naziv": "Odluka o promeni granice katastarskih opština Čitluk i Lazarica",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-03-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "33/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e0c31a26-e107-412e-80c0-e55b4a1c15c8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e0c31a26-e107-412e-80c0-e55b4a1c15c8?lawActId=433752",
+    "pis_guid": "e0c31a26-e107-412e-80c0-e55b4a1c15c8",
+    "pis_id": 433752,
+    "verzija_guid": "F88C5C9E-5B3B-4219-B1AF-D597350D9282",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/33/5",
+    "glasnici_u_pis": [
+      "33/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0c92e6d9237d165e8ca15f55561881628749942150e5cc69bc28efe217f315d0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

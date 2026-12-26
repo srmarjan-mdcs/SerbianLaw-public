@@ -1,0 +1,67 @@
+{
+  "id": "deklaracija-o-ljudskim-pravima-i-pravima-pripadnika-nacionalnih-manjina",
+  "naziv": "Deklaracija o ljudskim pravima i pravima pripadnika nacionalnih manjina",
+  "vrsta": "deklaracija",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "73"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "89/1992",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1992-12-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "89/1992",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c4a1a81e-c662-4945-b4df-2bfb35aeaaf7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c4a1a81e-c662-4945-b4df-2bfb35aeaaf7?lawActId=427044",
+    "pis_guid": "c4a1a81e-c662-4945-b4df-2bfb35aeaaf7",
+    "pis_id": 427044,
+    "verzija_guid": "12F6D207-51A1-4AE9-B871-A9756F9C94DE",
+    "eli": "/eli/rep/sgrs/skupstina/deklaracija/1992/89/1",
+    "glasnici_u_pis": [
+      "89/1992"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "51b58e62d880a0c317a83d6240f4c34833c82becea783c3fa04776dd3f6664cb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

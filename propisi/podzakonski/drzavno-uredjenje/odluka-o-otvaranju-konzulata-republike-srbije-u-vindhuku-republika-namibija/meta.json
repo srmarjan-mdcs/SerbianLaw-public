@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-otvaranju-konzulata-republike-srbije-u-vindhuku-republika-namibija",
+  "naziv": "Odluka o otvaranju Konzulata Republike Srbije u Vindhuku, Republika Namibija",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-02-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0be7c9ef-0e5f-49e5-87bf-6fb39175aeaa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0be7c9ef-0e5f-49e5-87bf-6fb39175aeaa?lawActId=424915",
+    "pis_guid": "0be7c9ef-0e5f-49e5-87bf-6fb39175aeaa",
+    "pis_id": 424915,
+    "verzija_guid": "0412A136-C994-4B94-A0A0-5F478C5472E5",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2018/14/5",
+    "glasnici_u_pis": [
+      "14/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d42f2a4c4b386b07d2c1972069ab3c8c7b10a4692885b18c06916432d356d363",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 875 znakova"
+    }
+  ]
+}

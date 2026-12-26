@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-izradi-strateske-procene-uticaja-prostornog-plana-podrucja-posebne-namene-infrast",
+  "naziv": "Odluka o izradi Strateške procene uticaja Prostornog plana područja posebne namene infrastrukturnog koridora železničke pruge (Beograd Centar) – Pančevački most – Pančevo glavna – Vršac – državna granica – (Stamora Moravita) na životnu sredinu",
+  "vrsta": "odluka",
+  "donosilac": "Agencija za prostorno planiranje i urbanizam Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "66/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-07-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "66/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5450b513-4238-4e43-b5ac-90d3f80c7bc3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5450b513-4238-4e43-b5ac-90d3f80c7bc3?lawActId=440389",
+    "pis_guid": "5450b513-4238-4e43-b5ac-90d3f80c7bc3",
+    "pis_id": 440389,
+    "verzija_guid": "a14a608f-7a2e-4f79-bf5e-2607e1649f9e",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2026/66/1",
+    "glasnici_u_pis": [
+      "66/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d2c8997e5050ff454462b6d9a9f8ad4ddd68315fcf5f45569d60183f0a043f53",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

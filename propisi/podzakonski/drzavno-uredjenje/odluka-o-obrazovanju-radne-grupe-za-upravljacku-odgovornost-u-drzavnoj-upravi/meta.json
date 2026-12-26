@@ -1,0 +1,92 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-upravljacku-odgovornost-u-drzavnoj-upravi",
+  "naziv": "Odluka o obrazovanju Radne grupe za upravljačku odgovornost u državnoj upravi",
+  "vrsta": "odluka",
+  "donosilac": "Ha osnovu člana 33. st. 2. i 3. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 7/14 – US, 44/14 i 30/18 – dr. zakon), Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "79/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-09-15"
+    },
+    {
+      "broj": "48/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-06-06"
+    },
+    {
+      "broj": "120/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-30"
+    },
+    {
+      "broj": "4/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-01-16"
+    },
+    {
+      "broj": "34/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-04-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "34/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bed16fff-0013-49c0-bd96-c109ecbb7f78",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bed16fff-0013-49c0-bd96-c109ecbb7f78?lawActId=439960",
+    "pis_guid": "bed16fff-0013-49c0-bd96-c109ecbb7f78",
+    "pis_id": 439960,
+    "verzija_guid": "08bc8358-d84b-4535-80ca-8d584ecca12c",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/79/6",
+    "glasnici_u_pis": [
+      "79/2023",
+      "48/2025",
+      "120/2025",
+      "4/2026",
+      "34/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8c6e995a82f20b4bcc69a35ff6329e59ae56991b76de7f71cb387a273ac9612e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "nejasna_numeracija",
+      "opis": "na 1 mesta broj može pripadati i unutrašnjem spisku i tačkama akta"
+    }
+  ]
+}

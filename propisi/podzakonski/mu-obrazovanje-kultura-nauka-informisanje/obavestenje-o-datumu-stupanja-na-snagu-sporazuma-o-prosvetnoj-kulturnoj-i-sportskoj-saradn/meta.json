@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sporazuma-o-prosvetnoj-kulturnoj-i-sportskoj-saradn",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sporazuma o prosvetnoj, kulturnoj i sportskoj saradnji između Vlade Republike Srbije i Vlade Sjedinjenih Meksičkih Država",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.2 Akti objavljeni u periodu od 2021. do 2025."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "22/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-11-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "22/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4f0eafc7-8773-469b-b2a7-e97e7a6be47a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4f0eafc7-8773-469b-b2a7-e97e7a6be47a?lawActId=432975",
+    "pis_guid": "4f0eafc7-8773-469b-b2a7-e97e7a6be47a",
+    "pis_id": 432975,
+    "verzija_guid": "CC4A45A8-0694-441C-8471-9A0060B5715E",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2021/22/2",
+    "glasnici_u_pis": [
+      "22/2021"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f72cbb44538e14e3f3aae632ea21827064a9a7abd93acc1ee805b7a36ab07158",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 548 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

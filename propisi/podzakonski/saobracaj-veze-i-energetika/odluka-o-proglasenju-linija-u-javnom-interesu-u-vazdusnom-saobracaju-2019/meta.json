@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-proglasenju-linija-u-javnom-interesu-u-vazdusnom-saobracaju-2019",
+  "naziv": "Odluka o proglašenju linija u javnom interesu u vazdušnom saobraćaju",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "90"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "73/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-10-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "73/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e17d343b-4af6-4981-a8a3-bf22b89d496f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e17d343b-4af6-4981-a8a3-bf22b89d496f?lawActId=429151",
+    "pis_guid": "e17d343b-4af6-4981-a8a3-bf22b89d496f",
+    "pis_id": 429151,
+    "verzija_guid": "6FE3F05A-9CE0-42F1-895F-69F21D37C242",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/73/1",
+    "glasnici_u_pis": [
+      "73/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9f823ad6c8084dcc62e2749b16090183c7e7076981c52424cdbc68ef1e23d0ac",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

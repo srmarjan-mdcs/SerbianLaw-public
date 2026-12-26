@@ -1,0 +1,69 @@
+{
+  "id": "odluka-o-otvaranju-vodjenju-i-prenosu-individualnih-racuna-clanova-dobrovoljnog-penzijskog",
+  "naziv": "Odluka o otvaranju, vođenju i prenosu individualnih računa članova dobrovoljnog penzijskog fonda",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-dobrovoljnim-penzijskim-fondovima-i-penzijskim-planovima",
+      "clanovi": [
+        "43",
+        "44"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "60/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-08-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "60/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e7a07316-002e-4e04-ab84-b5e966738971",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e7a07316-002e-4e04-ab84-b5e966738971?lawActId=423682",
+    "pis_guid": "e7a07316-002e-4e04-ab84-b5e966738971",
+    "pis_id": 423682,
+    "verzija_guid": "58D5644F-5F3F-46A6-9145-E1EE8A918AAA",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2011/60/13",
+    "glasnici_u_pis": [
+      "60/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "144344bbf30256b3dc9a7b05e8d0ff25f40f327e005820efd0f843cddc4f5617",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

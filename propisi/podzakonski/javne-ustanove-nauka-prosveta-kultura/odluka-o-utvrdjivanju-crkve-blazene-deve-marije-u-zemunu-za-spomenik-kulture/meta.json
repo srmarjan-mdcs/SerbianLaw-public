@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-utvrdjivanju-crkve-blazene-deve-marije-u-zemunu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju Crkve Blažene deve Marije u Zemunu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2022. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "144/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "144/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ec248942-1474-43ec-8dc2-66f87d76bf66",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ec248942-1474-43ec-8dc2-66f87d76bf66?lawActId=434935",
+    "pis_guid": "ec248942-1474-43ec-8dc2-66f87d76bf66",
+    "pis_id": 434935,
+    "verzija_guid": "809D6180-3973-4EAC-92A3-A5043F9DD89C",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/144/11",
+    "glasnici_u_pis": [
+      "144/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "01990ff578ad72428c1d8937bcde0abebfcd24add7b941d7e384576048fdd483",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

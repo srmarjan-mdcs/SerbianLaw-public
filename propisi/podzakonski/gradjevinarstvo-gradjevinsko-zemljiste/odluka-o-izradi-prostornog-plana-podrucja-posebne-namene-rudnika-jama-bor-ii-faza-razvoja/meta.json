@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-rudnika-jama-bor-ii-faza-razvoja",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene  rudnika „Jama Borˮ – II faza razvoja rudnika",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "73/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-08-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "73/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4df00a42-5b9d-43a4-a7fe-936bd6d234ca",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4df00a42-5b9d-43a4-a7fe-936bd6d234ca?lawActId=440463",
+    "pis_guid": "4df00a42-5b9d-43a4-a7fe-936bd6d234ca",
+    "pis_id": 440463,
+    "verzija_guid": "af9ab392-bf0d-4c5a-b5f1-a404f35cd7f0",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/73/1",
+    "glasnici_u_pis": [
+      "73/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "37b8209a61cbeabdc59d974b43a68ebe5f7acea4fa6ada0f3eed56a43e982b8c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

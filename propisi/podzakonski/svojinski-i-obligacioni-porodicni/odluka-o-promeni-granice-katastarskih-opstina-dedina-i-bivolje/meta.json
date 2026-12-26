@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-promeni-granice-katastarskih-opstina-dedina-i-bivolje",
+  "naziv": "Odluka o promeni granice katastarskih opština Dedina i Bivolje",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "75/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-09-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "75/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9f806bf1-0408-4ee7-9721-d1814a67ab20",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9f806bf1-0408-4ee7-9721-d1814a67ab20?lawActId=416886",
+    "pis_guid": "9f806bf1-0408-4ee7-9721-d1814a67ab20",
+    "pis_id": 416886,
+    "verzija_guid": "D807384F-9EE1-4283-BAB0-3298F2085DAD",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2006/75/3",
+    "glasnici_u_pis": [
+      "75/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9a882961db6751a6ad130f7d0a4d8452d3fe59a69fce91953f1bf1a84ce3e789",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

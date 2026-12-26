@@ -1,0 +1,76 @@
+{
+  "id": "odluka-o-otvaranju-konzulata-republike-srbije-u-bandzulu-republika-gambija",
+  "naziv": "Odluka o otvaranju Konzulata Republike Srbije u Bandžulu, Republika Gambija",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "127/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-12-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "127/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e02284c2-315f-4b03-a1e9-a34a684afa44",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e02284c2-315f-4b03-a1e9-a34a684afa44?lawActId=433246",
+    "pis_guid": "e02284c2-315f-4b03-a1e9-a34a684afa44",
+    "pis_id": 433246,
+    "verzija_guid": "06AA04C7-73C6-4590-9348-8866C1E43897",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/127/2",
+    "glasnici_u_pis": [
+      "127/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c1f9d20fe24f7e0b830871b6f6bdfe710404d4427a26de9002642f1e161c04b9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 889 znakova"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-protokola-o-izmeni-sporazuma-izmedju-vlade-republik",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Protokola o izmeni Sporazuma između Vlade Republike Srbije i Vlade Ruske Federacije o isporukama prirodnog gasa iz Ruske Federacije u Republiku Srbiju od 13. oktobra 2012. godine",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-10-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ac5b11bb-cbe9-4091-b986-1ca656df261e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ac5b11bb-cbe9-4091-b986-1ca656df261e?lawActId=426918",
+    "pis_guid": "ac5b11bb-cbe9-4091-b986-1ca656df261e",
+    "pis_id": 426918,
+    "verzija_guid": "26B9FDAA-1431-469F-97A9-9C4046AA3C00",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2018/14/1",
+    "glasnici_u_pis": [
+      "14/2018"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "28a49b4d1c42a40b14e46fc7f00a5ba6e84435566d064e9694943ccdd1f6c7e4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 611 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

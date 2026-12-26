@@ -1,0 +1,76 @@
+{
+  "id": "odluka-o-privremenom-broju-zamenika-javnih-tuzilaca",
+  "naziv": "Odluka o privremenom broju zamenika javnih tužilaca",
+  "vrsta": "odluka",
+  "donosilac": "Državno veće tužilaca",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnom-tuzilastvu",
+      "clanovi": [
+        "75"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "2. Tužilaštvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "20/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-03-01"
+    },
+    {
+      "broj": "106/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-12-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "106/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5b3deed3-1125-48f3-9bb0-3388b96a7feb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5b3deed3-1125-48f3-9bb0-3388b96a7feb?lawActId=377517",
+    "pis_guid": "5b3deed3-1125-48f3-9bb0-3388b96a7feb",
+    "pis_id": 377517,
+    "verzija_guid": "BD00FD77-FC42-4D5F-93E7-EB6336AA1CD1",
+    "eli": "/eli/rep/sgrs/pravosudje/odluka/2013/20/2",
+    "glasnici_u_pis": [
+      "20/2013",
+      "106/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7612f7adff7c4ff014afcc2b457be0f62e44430d568613ecd3ed7d26c1778b2f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 3 brojeva članova: 1, 2, 3"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

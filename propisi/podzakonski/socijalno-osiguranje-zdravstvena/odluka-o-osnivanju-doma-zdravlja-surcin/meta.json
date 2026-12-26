@@ -1,0 +1,80 @@
+{
+  "id": "odluka-o-osnivanju-doma-zdravlja-surcin",
+  "naziv": "Odluka o osnivanju Doma zdravlja Surčin",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "28",
+        "29",
+        "30",
+        "74"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "3. Osnivački akti zdravstvenih ustanova"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-02-12"
+    },
+    {
+      "broj": "65/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-06-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b73ec8b9-78e1-4b43-a660-7cc0bae1e5ef",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b73ec8b9-78e1-4b43-a660-7cc0bae1e5ef?lawActId=434039",
+    "pis_guid": "b73ec8b9-78e1-4b43-a660-7cc0bae1e5ef",
+    "pis_id": 434039,
+    "verzija_guid": "3E15A8E9-A0FF-4B06-8C79-7F4076F6FE01",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/11/42",
+    "glasnici_u_pis": [
+      "11/2021",
+      "65/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "706f6d664006d67dbf8078ea0d008d8b508fb232e590138cf9dac6e36d364269",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "zakljucak-o-prihvatanju-izvestaju-o-sprovodjenju-nacionalnog-akcionog-plana-za-koriscenje",
+  "naziv": "Zaključak (o prihvatanju Izveštaju o sprovođenju Nacionalnog akcionog plana za korišćenje obnovljivih izvora energije Republike Srbije)",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-01-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0a6c1ccf-fc6e-42f8-98ea-56e241e62ab9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0a6c1ccf-fc6e-42f8-98ea-56e241e62ab9?lawActId=418851",
+    "pis_guid": "0a6c1ccf-fc6e-42f8-98ea-56e241e62ab9",
+    "pis_id": 418851,
+    "verzija_guid": "4D1EB37A-42A8-4416-BDB0-C8BE26C09F46",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2015/8/1",
+    "glasnici_u_pis": [
+      "8/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "74db50057009836a13ee28e7d5f51c3ef1e13d2214cc05e5f1bb0f31147bd2ce",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (1); njihov tekst je u prilogu, bez podele na odredbe"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

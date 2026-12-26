@@ -1,0 +1,70 @@
+{
+  "id": "koeficijent-za-izracunavanje-visine-mesecne-zakupnine-za-koriscenje-stanova-jul-decembar-2",
+  "naziv": "Koeficijent za izračunavanje visine mesečne zakupnine za korišćenje stanova (jul–decembar 2026. godine)",
+  "vrsta": "koeficijent",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "52"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "1. Planiranje i izgradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "90/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-09-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "90/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0ca90c5c-a3e9-428f-8727-3c7756f1ccde",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0ca90c5c-a3e9-428f-8727-3c7756f1ccde?lawActId=440640",
+    "pis_guid": "0ca90c5c-a3e9-428f-8727-3c7756f1ccde",
+    "pis_id": 440640,
+    "verzija_guid": "a80721f7-00d5-4a90-a4b1-ca789d61e899",
+    "eli": "/eli/rep/sgrs/ministarstva/koeficijent/2026/90/1",
+    "glasnici_u_pis": [
+      "90/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3edd0dd533a6d1baf38ea7e7d277653009002441d0e0d11a8dbf031334f697dd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 977 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

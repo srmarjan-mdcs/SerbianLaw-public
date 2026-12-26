@@ -1,0 +1,71 @@
+{
+  "id": "zakljucak-o-prihvatanju-teksta-odluke-zajednickog-komiteta-sporazuma-o-slobodnoj-trgovini",
+  "naziv": "Zaključak (o prihvatanju teksta Odluke Zajedničkog komiteta Sporazuma o slobodnoj trgovini u centralnoj Evropi - CEFTA 2006)",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "28/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-03-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "28/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f96f69ad-1cf8-432f-978d-c98d4979303c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f96f69ad-1cf8-432f-978d-c98d4979303c?lawActId=407754",
+    "pis_guid": "f96f69ad-1cf8-432f-978d-c98d4979303c",
+    "pis_id": 407754,
+    "verzija_guid": "1D31A41A-CE52-4478-9552-3F7182EC9117",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2014/28/1",
+    "glasnici_u_pis": [
+      "28/2014"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "03859aabfcb68c131468bfa8c6b6d276b3d458f0f2a3e4012286faa21779e527",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "ponovljena_numeracija",
+      "opis": "isti broj više puta u tekstu (aneks, dodatak ili greška u aktu), 2 odredaba: 1, 2"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-promeni-naziva-klinike-za-stomatologiju-nis",
+  "naziv": "Odluka o promeni naziva Klinike za stomatologiju Niš",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "3. Osnivački akti zdravstvenih ustanova"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-01-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0a432e57-a564-4142-8c91-706d9f61ced1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0a432e57-a564-4142-8c91-706d9f61ced1?lawActId=431552",
+    "pis_guid": "0a432e57-a564-4142-8c91-706d9f61ced1",
+    "pis_id": 431552,
+    "verzija_guid": "0F8053AE-EA1C-44D4-AF70-7C23358BE037",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/5/6",
+    "glasnici_u_pis": [
+      "5/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d7a0e5c1b135113987b869a4f5d729b17edd90a1749e56e0db6459992a3265c1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-planu-mreze-zdravstvenih-ustanova"
+    ]
+  }
+}

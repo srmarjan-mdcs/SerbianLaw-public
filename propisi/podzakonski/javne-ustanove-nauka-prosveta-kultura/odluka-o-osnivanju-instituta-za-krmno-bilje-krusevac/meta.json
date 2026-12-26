@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-osnivanju-instituta-za-krmno-bilje-krusevac",
+  "naziv": "Odluka o osnivanju Instituta za krmno bilje Kruševac",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-naucnoistrazivackoj-delatnosti",
+      "clanovi": [
+        "35"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "4. Naučnoistraživačka delatnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "74/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-10-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "74/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e1ff76ae-a791-49ba-b382-7e7c1756ae5c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e1ff76ae-a791-49ba-b382-7e7c1756ae5c?lawActId=426751",
+    "pis_guid": "e1ff76ae-a791-49ba-b382-7e7c1756ae5c",
+    "pis_id": 426751,
+    "verzija_guid": "D578E2F5-3112-4367-B9AF-E829B3B4A137",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2018/74/2",
+    "glasnici_u_pis": [
+      "74/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "87320a1f8e7fcc9de8df2f2532db9f07511a49d89c7c0a1deea5fd686b1890f3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

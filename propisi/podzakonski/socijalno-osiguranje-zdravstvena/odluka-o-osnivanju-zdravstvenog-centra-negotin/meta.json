@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-osnivanju-zdravstvenog-centra-negotin",
+  "naziv": "Odluka o osnivanju Zdravstvenog centra Negotin",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "96"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "3. Osnivački akti zdravstvenih ustanova"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-02-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/16f95a71-f52e-424c-8edd-c15a13bff8a6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/16f95a71-f52e-424c-8edd-c15a13bff8a6?lawActId=431716",
+    "pis_guid": "16f95a71-f52e-424c-8edd-c15a13bff8a6",
+    "pis_id": 431716,
+    "verzija_guid": "4BAA4B31-9785-4474-80C8-B67792B6E621",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/11/25",
+    "glasnici_u_pis": [
+      "11/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fede7c07dd6982b5e2282d3abd66495ab78ed9328eb12c31c337cb9daf73e8df",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

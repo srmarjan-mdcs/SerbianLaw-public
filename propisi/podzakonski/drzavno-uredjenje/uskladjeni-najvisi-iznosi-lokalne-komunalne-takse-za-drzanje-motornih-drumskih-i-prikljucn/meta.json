@@ -1,0 +1,66 @@
+{
+  "id": "uskladjeni-najvisi-iznosi-lokalne-komunalne-takse-za-drzanje-motornih-drumskih-i-prikljucn",
+  "naziv": "Usklađeni najviši iznosi lokalne komunalne takse za držanje motornih drumskih i priključnih vozila, osim poljoprivrednih vozila i mašina",
+  "vrsta": "uskladjeni",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-finansiranju-lokalne-samouprave",
+      "clanovi": [
+        "15v"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "17. Teritorijalna organizacija i lokalna samouprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "115/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "115/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/35fc800f-39f4-451d-a079-49258c4c4fd3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/35fc800f-39f4-451d-a079-49258c4c4fd3?lawActId=439486",
+    "pis_guid": "35fc800f-39f4-451d-a079-49258c4c4fd3",
+    "pis_id": 439486,
+    "verzija_guid": "f06a9a67-69c1-4646-800f-52eb14b42945",
+    "eli": "/eli/rep/sgrs/vlada/iznos/2025/115/1",
+    "glasnici_u_pis": [
+      "115/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cb4d3637a4fae743480dd667293a20aef3da1a0fcbb58833d9d46881485ab823",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

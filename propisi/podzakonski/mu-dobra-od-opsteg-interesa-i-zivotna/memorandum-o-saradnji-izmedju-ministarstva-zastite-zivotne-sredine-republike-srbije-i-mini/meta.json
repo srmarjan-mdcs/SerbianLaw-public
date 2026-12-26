@@ -1,0 +1,61 @@
+{
+  "id": "memorandum-o-saradnji-izmedju-ministarstva-zastite-zivotne-sredine-republike-srbije-i-mini",
+  "naziv": "Memorandum o saradnji između Ministarstva zaštite životne sredine Republike Srbije i Ministarstva životne sredine i energetike Republike Grčke u oblasti zaštite životne sredine i održivog razvoja",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "3. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-05-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9b9dd440-cac6-4804-b5c4-baa3ea1569fc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9b9dd440-cac6-4804-b5c4-baa3ea1569fc?lawActId=428411",
+    "pis_guid": "9b9dd440-cac6-4804-b5c4-baa3ea1569fc",
+    "pis_id": 428411,
+    "verzija_guid": "FBEC9A3B-6D80-4CA4-98A2-2C35682F5DAF",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2019/6/4",
+    "glasnici_u_pis": [
+      "6/2019"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "541c79502da803220f841d30e6a35f432759a0dd3131570c7899614b04d061e2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

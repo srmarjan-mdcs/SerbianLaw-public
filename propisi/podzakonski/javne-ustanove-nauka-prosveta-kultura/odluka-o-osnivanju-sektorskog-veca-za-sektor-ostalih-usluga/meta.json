@@ -1,0 +1,105 @@
+{
+  "id": "odluka-o-osnivanju-sektorskog-veca-za-sektor-ostalih-usluga",
+  "naziv": "Odluka o osnivanju Sektorskog veća za sektor ostalih usluga",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-nacionalnom-okviru-kvalifikacija-republike-srbije",
+      "clanovi": [
+        "21"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "1. Osnovi obrazovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-28"
+    },
+    {
+      "broj": "57/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-08-09"
+    },
+    {
+      "broj": "137/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-12-09"
+    },
+    {
+      "broj": "3/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-01-12"
+    },
+    {
+      "broj": "78/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-09-27"
+    },
+    {
+      "broj": "53/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-06-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "53/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/513c558d-422f-47b0-aa9f-0d677286d95d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/513c558d-422f-47b0-aa9f-0d677286d95d?lawActId=440212",
+    "pis_guid": "513c558d-422f-47b0-aa9f-0d677286d95d",
+    "pis_id": 440212,
+    "verzija_guid": "c151c31e-ee4f-417a-b5bc-fdcc0909dd18",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2018/104/11",
+    "glasnici_u_pis": [
+      "104/2018",
+      "57/2019",
+      "137/2022",
+      "3/2024",
+      "78/2024",
+      "53/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d93c5847e6b366dc2ce8c437a9795d14cc5a2a66a53d929497f5b86fade54c82",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

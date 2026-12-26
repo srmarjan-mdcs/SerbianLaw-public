@@ -1,0 +1,78 @@
+{
+  "id": "odluka-o-utvrdjivanju-mora-vagei-u-mihajlovcu-za-nepokretno-kulturno-dobro-arheolosko-nala",
+  "naziv": "Odluka o utvrđivanju Mora Vagei u Mihajlovcu za nepokretno kulturno dobro – arheološko nalazište od izuzetnog značaja",
+  "vrsta": "odluka",
+  "donosilac": "Narodna skupština Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-skupstini",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kulturnom-nasledju",
+      "clanovi": [
+        "48",
+        "41",
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "10. Kultura"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "35/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9279217f-d04d-4434-adea-1a61bc4dd98e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9279217f-d04d-4434-adea-1a61bc4dd98e?lawActId=439992",
+    "pis_guid": "9279217f-d04d-4434-adea-1a61bc4dd98e",
+    "pis_id": 439992,
+    "verzija_guid": "6615c77f-abba-45ce-a012-a722fcd4d278",
+    "eli": "/eli/rep/sgrs/skupstina/odluka/2026/35/5",
+    "glasnici_u_pis": [
+      "35/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e7db4f32f9b76cd368981750f8134cd698f0989c574b9f3948aca67acdd08135",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

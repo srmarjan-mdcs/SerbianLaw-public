@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-promeni-granice-katastarskih-opstina-bivolje-i-parunovac",
+  "naziv": "Odluka o promeni granice katastarskih opština Bivolje i Parunovac",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-03-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/232b6296-3f70-470a-93f0-7858a6bca75e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/232b6296-3f70-470a-93f0-7858a6bca75e?lawActId=435198",
+    "pis_guid": "232b6296-3f70-470a-93f0-7858a6bca75e",
+    "pis_id": 435198,
+    "verzija_guid": "EACFF8A2-7620-4B46-AFCD-004851F5182C",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/18/1",
+    "glasnici_u_pis": [
+      "18/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4e8571225fa22796c0415f46d1d0792f1fad35e7bd8dcf8537f95d52994d16c9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-sliva-vodoakumulacije-stuborovni",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene sliva vodoakumulacije Stuborovni",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 27. stav 1. i člana 35. stav 2. Zakona o planiranju i uređenju prostora i naselja („Službeni glasnik RS”, br. 44/95, 23/96, 16/97 i 46/98)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "91/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-12-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "91/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c44cd8c2-5ffd-49d4-97af-fa29e11e33f7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c44cd8c2-5ffd-49d4-97af-fa29e11e33f7?lawActId=418210",
+    "pis_guid": "c44cd8c2-5ffd-49d4-97af-fa29e11e33f7",
+    "pis_id": 418210,
+    "verzija_guid": "0DEB5935-2145-481E-BF23-4E1208D4F16B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2002/91/2",
+    "glasnici_u_pis": [
+      "91/2002"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "25aec524ab237021d9b9e59a50c985fcc21861d3d4a92d904caf34a1930ff705",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

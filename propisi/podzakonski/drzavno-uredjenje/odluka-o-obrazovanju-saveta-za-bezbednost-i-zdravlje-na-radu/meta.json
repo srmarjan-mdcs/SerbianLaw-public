@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-obrazovanju-saveta-za-bezbednost-i-zdravlje-na-radu",
+  "naziv": "Odluka o obrazovanju Saveta za bezbednost i zdravlje na radu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "26"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "40/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-05-13"
+    },
+    {
+      "broj": "71/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-07-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "71/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cdaded4c-82f6-45f3-9919-9f0f7f2a2a43",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cdaded4c-82f6-45f3-9919-9f0f7f2a2a43?lawActId=410200",
+    "pis_guid": "cdaded4c-82f6-45f3-9919-9f0f7f2a2a43",
+    "pis_id": 410200,
+    "verzija_guid": "08E1AA5A-E01B-4841-9A26-4E05937F2642",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2005/40/1",
+    "glasnici_u_pis": [
+      "40/2005",
+      "71/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d8c4fe13f5661c6630ea0f3e511397ed35490208eed5752956e66c462c2484f6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-otvaranju-konzularne-kancelarije-generalnog-konzulata-republike-srbije-u-banjaluc",
+  "naziv": "Odluka o otvaranju Konzularne kancelarije Generalnog konzulata Republike Srbije u Banjaluci, Bosna i Hercegovina, sa sedištem u Trebinju",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-02-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b1eb35d7-f01b-4f41-bca2-11bafc26aefa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b1eb35d7-f01b-4f41-bca2-11bafc26aefa?lawActId=424916",
+    "pis_guid": "b1eb35d7-f01b-4f41-bca2-11bafc26aefa",
+    "pis_id": 424916,
+    "verzija_guid": "957B966C-311E-4050-9F86-6D19EDD8A2D8",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2018/14/4",
+    "glasnici_u_pis": [
+      "14/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ef5889539cc1f67897766fe220301dfb289afe51d14ccaaf19b74b7415c5dafa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

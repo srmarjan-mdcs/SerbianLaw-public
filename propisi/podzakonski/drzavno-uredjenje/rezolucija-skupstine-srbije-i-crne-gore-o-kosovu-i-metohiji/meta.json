@@ -1,0 +1,67 @@
+{
+  "id": "rezolucija-skupstine-srbije-i-crne-gore-o-kosovu-i-metohiji",
+  "naziv": "Rezolucija Skupštine Srbije i Crne Gore o Kosovu i Metohiji",
+  "vrsta": "rezolucija",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 19. stav 1. Ustavne povelje državne zajednice Srbija i Crna Gora, imajući na umu Rezoluciju o Kosovu i Metohiji Skupštine Srbije i Crne Gore od 4. septembra 2003. godine, Skupština Srbije i Crne Gore, na sednici održanoj 1. aprila 2004. godine, donela je",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "6. Narodna skupština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-04-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3d890b5f-2038-445c-9490-e39f6f48634a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3d890b5f-2038-445c-9490-e39f6f48634a?lawActId=422163",
+    "pis_guid": "3d890b5f-2038-445c-9490-e39f6f48634a",
+    "pis_id": 422163,
+    "verzija_guid": "DFAA5FC2-631E-4F6B-ADB9-8A7A99D0ACE0",
+    "eli": "/eli/rep/slscg/skupstina/rezolucija/2004/15/1",
+    "glasnici_u_pis": [
+      "15/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "475ed46f7a2ec64064522b4cab4a65680bd570fe373e04b0c975e47a83a5c277",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

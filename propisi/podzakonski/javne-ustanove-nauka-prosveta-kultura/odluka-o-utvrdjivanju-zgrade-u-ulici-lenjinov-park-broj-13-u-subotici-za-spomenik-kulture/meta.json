@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-utvrdjivanju-zgrade-u-ulici-lenjinov-park-broj-13-u-subotici-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju zgrade u Ulici Lenjinov park broj 13 u Subotici za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2001. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-08-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e459e368-736b-4c3a-9fd0-c243b7c2cd99",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e459e368-736b-4c3a-9fd0-c243b7c2cd99?lawActId=420854",
+    "pis_guid": "e459e368-736b-4c3a-9fd0-c243b7c2cd99",
+    "pis_id": 420854,
+    "verzija_guid": "A0F31FEC-03ED-4989-82F0-6DE0643902B4",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2001/48/19",
+    "glasnici_u_pis": [
+      "48/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4c87050626482ad1897ee2c7126ceda7725edd1cdb30eb64e6c30f1943c2d311",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "odluka-o-osnivanju-drustva-sa-ogranicenom-odgovornoscu-beograd-na-vodi",
+  "naziv": "Odluka o osnivanju Društva sa ograničenom odgovornošću ``Beograd na vodi``",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "11",
+        "141"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "66/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-06-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "66/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2a690588-0f65-45e5-b476-d0421d18c531",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2a690588-0f65-45e5-b476-d0421d18c531?lawActId=417976",
+    "pis_guid": "2a690588-0f65-45e5-b476-d0421d18c531",
+    "pis_id": 417976,
+    "verzija_guid": "9E107C5B-AB1F-4876-8640-AD1E9B6A8C8F",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2014/66/1",
+    "glasnici_u_pis": [
+      "66/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c67ca07526b93e2f0b4ddc9cfc878a0f375675dd26e58418e80354a54cf90ed1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

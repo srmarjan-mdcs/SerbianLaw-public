@@ -1,0 +1,74 @@
+{
+  "id": "program-razvoja-cirkularne-ekonomije-u-republici-srbiji-za-period-2026-2030-godine",
+  "naziv": "Program razvoja cirkularne ekonomije u Republici Srbiji za period 2026–2030. godine",
+  "vrsta": "program",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-05-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "41/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f48ddf17-c079-4957-8cd4-ca6c43b9c76e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f48ddf17-c079-4957-8cd4-ca6c43b9c76e?lawActId=440073",
+    "pis_guid": "f48ddf17-c079-4957-8cd4-ca6c43b9c76e",
+    "pis_id": 440073,
+    "verzija_guid": "2c09b0da-2295-465c-8fcd-55cb6410c5d5",
+    "eli": "/eli/rep/sgrs/vlada/drugiakt/2026/41/1",
+    "glasnici_u_pis": [
+      "41/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "519d846623c5da221f13839d1743b4d54f43acdb6eeaa237791b33ef5438eb09",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "nejasna_numeracija",
+      "opis": "na 1 mesta broj može pripadati i unutrašnjem spisku i tačkama akta"
+    },
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (1); njihov tekst je u prilogu, bez podele na odredbe"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

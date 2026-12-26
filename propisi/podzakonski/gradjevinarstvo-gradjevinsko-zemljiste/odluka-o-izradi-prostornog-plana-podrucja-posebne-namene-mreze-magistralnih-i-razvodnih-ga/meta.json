@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-mreze-magistralnih-i-razvodnih-ga",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene mreže magistralnih i razvodnih gasovoda istočne Srbije sa elementima detaljne regulacije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "84/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-07-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "84/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a8d5d028-1931-4206-bdd5-e7db2cf05282",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a8d5d028-1931-4206-bdd5-e7db2cf05282?lawActId=434280",
+    "pis_guid": "a8d5d028-1931-4206-bdd5-e7db2cf05282",
+    "pis_id": 434280,
+    "verzija_guid": "90CFACC1-8CB0-4207-BD21-023A1B3462D9",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/84/3",
+    "glasnici_u_pis": [
+      "84/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "15f136bf1a3246144bb4d8201d1f85abd9fa7a7e7950ba41e72a8473d76ddbb2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

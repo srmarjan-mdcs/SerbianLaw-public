@@ -1,0 +1,108 @@
+{
+  "id": "poseban-kolektivni-ugovor-za-zaposlene-u-jedinicama-lokalne-samouprave",
+  "naziv": "Poseban kolektivni ugovor za zaposlene u jedinicama lokalne samouprave",
+  "vrsta": "poseban",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zaposlenima-u-autonomnim-pokrajinama-i-jedinicama-lokalne-samouprave",
+      "clanovi": [
+        "6"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-radu",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "6. Kolektivni ugovori"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "38/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-05-31"
+    },
+    {
+      "broj": "55/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-04-14"
+    },
+    {
+      "broj": "51/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-04-29"
+    },
+    {
+      "broj": "44/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-05-31"
+    },
+    {
+      "broj": "48/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-05-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6a8b674e-3377-45dd-9c56-7c5efe756eac",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6a8b674e-3377-45dd-9c56-7c5efe756eac?lawActId=440144",
+    "pis_guid": "6a8b674e-3377-45dd-9c56-7c5efe756eac",
+    "pis_id": 440144,
+    "verzija_guid": "b7fd0a94-6cd0-42ac-bfd2-f0eaa5434427",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/kolektivniugovor/2019/38/2",
+    "glasnici_u_pis": [
+      "38/2019",
+      "55/2020",
+      "51/2022",
+      "44/2023",
+      "48/2026"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d992ed136e7c7443698b3f2ef04b2212a9fe58c0e7208ee3e370b444984c754f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "ponovljena_numeracija",
+      "opis": "isti broj više puta u tekstu (aneks, dodatak ili greška u aktu), 5 odredaba: 2, 5, 6, 6, 7"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

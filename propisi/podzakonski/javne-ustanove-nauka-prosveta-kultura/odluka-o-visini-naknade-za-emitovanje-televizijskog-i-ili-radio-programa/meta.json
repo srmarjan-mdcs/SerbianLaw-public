@@ -1,0 +1,72 @@
+{
+  "id": "odluka-o-visini-naknade-za-emitovanje-televizijskog-i-ili-radio-programa",
+  "naziv": "Odluka o visini naknade za emitovanje televizijskog i/ili radio programa",
+  "vrsta": "odluka",
+  "donosilac": "Savet Republičke radiodifuzne agencije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 66. st. 5. i 6. Zakona o radiodifuziji („Službeni glasnik RS”, br. 42/02, 97/04, 76/05, 79/05 – dr. zakon, 62/06, 85/06 i 41/09) i Pravilnika o merilima za utvrđivanje visine naknade za emitovanje radio i/ili televizijskog programa („Službeni glasnik RS”, broj 50/09)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "9. Informisanje i oglašavanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "75/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-08-25"
+    },
+    {
+      "broj": "6/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-01-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1351111c-04c1-4717-94fb-a1807ae446c7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1351111c-04c1-4717-94fb-a1807ae446c7?lawActId=419327",
+    "pis_guid": "1351111c-04c1-4717-94fb-a1807ae446c7",
+    "pis_id": 419327,
+    "verzija_guid": "CD6BDBA1-80F2-4F4A-9535-EBBAF677D180",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2013/75/1",
+    "glasnici_u_pis": [
+      "75/2013",
+      "6/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "64ba90b261d9e7c6aa49e1977b93d149756c33b21135c1011b7770779d501e4c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

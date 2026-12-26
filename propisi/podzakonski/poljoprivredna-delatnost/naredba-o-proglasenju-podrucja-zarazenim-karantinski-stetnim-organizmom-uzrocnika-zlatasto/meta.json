@@ -1,0 +1,87 @@
+{
+  "id": "naredba-o-proglasenju-podrucja-zarazenim-karantinski-stetnim-organizmom-uzrocnika-zlatasto",
+  "naziv": "Naredba o proglašenju područja zaraženim karantinski štetnim organizmom uzročnika zlatastog žutila vinove loze (Flavescence doree) i o preduzimanju mera njenog suzbijanja",
+  "vrsta": "naredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 41. Zakona o zaštiti bilja („Službeni list SRJ”, br. 24/98 i 26/98)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "25/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "48/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "114/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-12-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "114/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a0553b20-fdc7-47dd-9994-3a5a5fbc1b54",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a0553b20-fdc7-47dd-9994-3a5a5fbc1b54?lawActId=425757",
+    "pis_guid": "a0553b20-fdc7-47dd-9994-3a5a5fbc1b54",
+    "pis_id": 425757,
+    "verzija_guid": "49CEAA73-348B-4C45-BB60-1A9112663FC7",
+    "eli": "/eli/rep/sgrs/ministarstva/naredba/2005/25/1",
+    "glasnici_u_pis": [
+      "25/2005",
+      "48/2005",
+      "114/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b685ec440595597683e2abeeb0993f349ce2ff0a35b40cc6a31f8a9b5b09df1a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[25/2005].datum_objave",
+      "sluzbeni_glasnik[48/2005].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 114/2005; registar: 25/2005, 48/2005, 114/2005"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

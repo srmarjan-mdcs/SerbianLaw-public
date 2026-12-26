@@ -1,0 +1,61 @@
+{
+  "id": "memorandum-o-saradnji-izmedju-ministarstva-spoljnih-poslova-republike-srbije-i-ministarstv-2017",
+  "naziv": "Memorandum o saradnji između Ministarstva spoljnih poslova Republike Srbije i Ministarstva za spoljne poslove i međunarodnu saradnju Republike Italije u oblasti rada dvojezičnih srpsko-italijanskih odeljenja u Republici Srbiji",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "1. Obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-04-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/579f2777-ebcf-4505-b9ab-28654ad53583",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/579f2777-ebcf-4505-b9ab-28654ad53583?lawActId=422614",
+    "pis_guid": "579f2777-ebcf-4505-b9ab-28654ad53583",
+    "pis_id": 422614,
+    "verzija_guid": "E816CD58-DF3C-4ABF-B7C3-F9C5F818ADFF",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2017/2/1",
+    "glasnici_u_pis": [
+      "2/2017"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5c0b83dfda87a337364f31d113976fcff934289bbf38b1a1c1181fdb5ecb26c1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

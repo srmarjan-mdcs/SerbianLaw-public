@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-utvrdjivanju-osnovice-i-stope-doprinosa-zadruznom-savezu-jugoslavije",
+  "naziv": "Odluka o utvrđivanju osnovice i stope doprinosa Zadružnom savezu Jugoslavije",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zadrugama",
+      "clanovi": [
+        "28"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "4. Zadruge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "78/1994",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1994-10-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "78/1994",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/02f34cf7-6623-4021-a664-9097799aa9df",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/02f34cf7-6623-4021-a664-9097799aa9df?lawActId=423286",
+    "pis_guid": "02f34cf7-6623-4021-a664-9097799aa9df",
+    "pis_id": 423286,
+    "verzija_guid": "528B0F01-7388-40AD-9BF3-677826FC2A62",
+    "eli": "/eli/rep/slsrj/drugeorganizacije/odluka/1994/78/1",
+    "glasnici_u_pis": [
+      "78/1994"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "977148d869e35a85a934898073afc96be31ae75c6058f1cd8233b9514cee9073",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 904 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

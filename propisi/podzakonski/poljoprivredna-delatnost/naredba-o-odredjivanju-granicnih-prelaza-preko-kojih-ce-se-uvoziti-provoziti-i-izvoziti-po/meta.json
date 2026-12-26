@@ -1,0 +1,59 @@
+{
+  "id": "naredba-o-odredjivanju-granicnih-prelaza-preko-kojih-ce-se-uvoziti-provoziti-i-izvoziti-po",
+  "naziv": "Naredba o određivanju graničnih prelaza preko kojih će se uvoziti, provoziti i izvoziti pošiljke bilja, biljnih proizvoda i propisanih objekata",
+  "vrsta": "naredba",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravlju-bilja",
+      "clanovi": [
+        "66"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "107/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-12-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "107/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b0e34732-d91e-431d-ad13-7ebe61dd6de4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b0e34732-d91e-431d-ad13-7ebe61dd6de4?lawActId=422877",
+    "pis_guid": "b0e34732-d91e-431d-ad13-7ebe61dd6de4",
+    "pis_id": 422877,
+    "verzija_guid": "E23AEC9F-FB26-46F2-B73B-24A057CD0F3C",
+    "eli": "/eli/rep/sgrs/ministarstva/naredba/2009/107/1",
+    "glasnici_u_pis": [
+      "107/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "344165637f2a55a0a3e806c3ac806ab0a6dcced0571f7a3d4904dfd2995732df",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

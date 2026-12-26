@@ -1,0 +1,80 @@
+{
+  "id": "odluka-o-izmenama-i-dopunama-osnivackog-akta-vodoprivrednog-privrednog-drustva-galovica-dr",
+  "naziv": "Odluka o izmenama i dopunama osnivačkog akta Vodoprivrednog privrednog društva „Galovica” društvo s ograničenom odgovornošću, Beograd",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-upravljanju-privrednim-drustvima-koja-su-u-vlasnistvu-republike-srbije",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "11",
+        "12",
+        "141"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "118/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "118/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1ebfdb37-ddb0-4c01-9b10-535d8d275a3f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1ebfdb37-ddb0-4c01-9b10-535d8d275a3f?lawActId=439540",
+    "pis_guid": "1ebfdb37-ddb0-4c01-9b10-535d8d275a3f",
+    "pis_id": 439540,
+    "verzija_guid": "0e1c7655-c062-4019-a172-de38ed7d4d42",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2025/118/6",
+    "glasnici_u_pis": [
+      "118/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9a2b6c24201908abd24861624b03adf6f6ebbf1ad4dd9f71b4262580aec84f15",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

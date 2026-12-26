@@ -1,0 +1,119 @@
+{
+  "id": "odluka-o-obrazovanju-komisije-republike-srbije-za-sprovodjenje-konvencije-o-zabrani-razvoj",
+  "naziv": "Odluka o obrazovanju Komisije Republike Srbije za sprovođenje Konvencije o zabrani razvoja, proizvodnje, skladištenja i upotrebe hemijskog oružja i o njegovom uništavanju",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zabrani-razvoja-proizvodnje-skladistenja-i-upotrebe-hemijskog-oruzja-i-o-njegovom",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "5. Oružje, municija, opasne i eksplozivne materije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-02-22"
+    },
+    {
+      "broj": "71/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-09-26"
+    },
+    {
+      "broj": "25/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-04-04"
+    },
+    {
+      "broj": "102/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-11-22"
+    },
+    {
+      "broj": "110/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-10-14"
+    },
+    {
+      "broj": "36/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-04-09"
+    },
+    {
+      "broj": "99/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-10-22"
+    },
+    {
+      "broj": "113/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-10-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "113/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/01d4d63e-88f2-4d3f-9635-60718bea1413",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/01d4d63e-88f2-4d3f-9635-60718bea1413?lawActId=434501",
+    "pis_guid": "01d4d63e-88f2-4d3f-9635-60718bea1413",
+    "pis_id": 434501,
+    "verzija_guid": "7A8BA795-3887-42AE-B959-C29B6DDE41F5",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2011/11/1",
+    "glasnici_u_pis": [
+      "11/2011",
+      "71/2011",
+      "25/2012",
+      "102/2013",
+      "110/2014",
+      "36/2021",
+      "99/2021",
+      "113/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1c4567ff23384f29ff7f1d24bc072ee15a00f2eaf83126d2e2035540837136f6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

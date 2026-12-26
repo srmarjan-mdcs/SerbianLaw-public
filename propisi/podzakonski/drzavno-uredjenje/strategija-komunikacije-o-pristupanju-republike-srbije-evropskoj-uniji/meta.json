@@ -1,0 +1,70 @@
+{
+  "id": "strategija-komunikacije-o-pristupanju-republike-srbije-evropskoj-uniji",
+  "naziv": "Strategija komunikacije o pristupanju Republike Srbije Evropskoj uniji",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-12-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "93/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0d92ee78-f56b-48cb-b887-5c1b8c58e17f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0d92ee78-f56b-48cb-b887-5c1b8c58e17f?lawActId=416721",
+    "pis_guid": "0d92ee78-f56b-48cb-b887-5c1b8c58e17f",
+    "pis_id": 416721,
+    "verzija_guid": "DF2E3B72-30DF-4D55-91DA-68A015D079E9",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2011/93/1",
+    "glasnici_u_pis": [
+      "93/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eca405db866991a0b9feb267396e3d6f3b696e8adb09ca8fe27eb6b97e07d520",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "nejasna_numeracija",
+      "opis": "na 3 mesta broj može pripadati i unutrašnjem spisku i tačkama akta"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

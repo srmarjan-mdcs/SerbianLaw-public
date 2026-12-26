@@ -1,0 +1,87 @@
+{
+  "id": "resenje-o-usvajanju-standarda-kvalifikacije-trgovac",
+  "naziv": "Rešenje o usvajanju standarda kvalifikacije „Trgovac”",
+  "vrsta": "resenje",
+  "donosilac": "Ministar prosvete, nauke i tehnološkog razvoja",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-nacionalnom-okviru-kvalifikacija-republike-srbije",
+      "clanovi": [
+        "29"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "PROPISI IZ OBLASTI PROSVETE",
+    "III GIMNAZIJE, STRUČNE ŠKOLE I OBRAZOVANjE ODRASLIH",
+    "4. Standardi kvalifikacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/82d8b233-3a0b-40b6-8bda-5082937c3472",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/82d8b233-3a0b-40b6-8bda-5082937c3472?lawActId=434411",
+    "pis_guid": "82d8b233-3a0b-40b6-8bda-5082937c3472",
+    "pis_id": 434411,
+    "verzija_guid": "7E7D1A97-06D9-40AB-8B06-FA89C919B342",
+    "eli": "/eli/rep/pg/ministarstva/resenje/2022/11/1",
+    "glasnici_u_pis": [
+      "11/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "100e801a04f502039f6300912cf58ae4a0e0720f29a4d63ab9c0db25a44e0bb0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[11/2022].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    },
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 821 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

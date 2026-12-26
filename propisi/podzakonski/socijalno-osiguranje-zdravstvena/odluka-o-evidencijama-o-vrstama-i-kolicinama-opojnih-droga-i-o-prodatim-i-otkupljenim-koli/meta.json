@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-evidencijama-o-vrstama-i-kolicinama-opojnih-droga-i-o-prodatim-i-otkupljenim-koli",
+  "naziv": "Odluka o evidencijama o vrstama i količinama opojnih droga i o prodatim i otkupljenim količinama i zalihama maka i makove slame",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 99. tačka 4. Ustava Savezne Republike Jugoslavije, a u vezi sa čl. 21 do 23. Zakona o proizvodnji i prometu opojnih droga (“Službeni list SRJ”, br. 46/96), Savezna vlada donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1997-08-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "41/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8ab31967-849d-430a-90c2-9ab99db6ce0d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8ab31967-849d-430a-90c2-9ab99db6ce0d?lawActId=419239",
+    "pis_guid": "8ab31967-849d-430a-90c2-9ab99db6ce0d",
+    "pis_id": 419239,
+    "verzija_guid": "BAC2B88F-118A-4EE9-851D-3409D5E13C3B",
+    "eli": "/eli/rep/slsrj/vlada/odluka/1997/41/2",
+    "glasnici_u_pis": [
+      "41/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7984150934ee08ca257ae1437386ad1d84e7485364432f24fcbf5b12a11d467b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

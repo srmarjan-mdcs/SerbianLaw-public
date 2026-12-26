@@ -1,0 +1,1025 @@
+{
+ "akt": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti",
+ "verzija": "10/2022",
+ "uvod": [
+  "Na osnovu člana 40. Zakona o slobodnom pristupu informacijama od javnog značaja („Službeni glasnik RS”, br. 120/04, 54/07, 104/09, 36/10 i 105/21),",
+  "Poverenik za informacije od javnog značaja i zaštitu podataka o ličnosti doneo je",
+  "UPUTSTVO",
+  "za izradu i objavljivanje informatora o radu organa javne vlasti",
+  "\"Službeni glasnik RS\", broj 10 od 28. januara 2022."
+ ],
+ "sluzbeni_glasnik": [
+  "10/2022"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet",
+   "jedinica": "tacka",
+   "glava": "I. Uvodne odredbe",
+   "stavovi": [
+    {
+     "tekst": "Ovim uputstvom uređuje se izrada i objavljivanje informatora o radu organa javne vlasti određenih članom 39. Zakona o slobodnom pristupu informacijama od javnog značaja („Službeni glasnik RS”, br. 120/04, 54/07, 104/09, 36/10 i 105/21 – u daljem tekstu: Zakon), i to:",
+     "tacke": [
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-1/st-1/t-1",
+       "tekst": "1) organa Republike Srbije;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-1/st-1/t-2",
+       "tekst": "2) organa autonomne pokrajine;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-1/st-1/t-3",
+       "tekst": "3) organa opštine, grada, gradske opštine i grada Beograda;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-1/st-1/t-4",
+       "tekst": "4) javnog preduzeća, ustanove, organizacije i drugog pravnog lica, koje je osnovano propisom ili odlukom organa iz tač. 1) do 3) ovog stava;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-1/st-1/t-5",
+       "tekst": "5) privrednog društva čiji je osnivač ili član Republika Srbija, autonomna pokrajina, jedinica lokalne samouprave, odnosno jedan ili više organa vlasti iz tač. 1) do 4) ovog stava sa 50% ili više akcija ili udela u zbiru odnosno sa više od polovine članova organa upravljanja;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-1/st-1/t-6",
+       "tekst": "6) privrednog društva čiji je osnivač ili član jedan ili više organa vlasti iz tač. 1) do 5) ovog stava sa 50% ili više akcija ili udela u zbiru i"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-1/st-1/t-7",
+       "tekst": "7) pravnog lica čiji je osnivač privredno društvo iz tač. 5) ili 6) ovog stava."
+      }
+     ],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-1/st-1"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Informator o radu",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "Informator o radu organa javne vlasti (u daljem tekstu: informator) je dokument koji se izrađuje u elektronskom i mašinski čitljivom obliku i objavljuje se putem jedinstvenog informacionog sistema informatora o radu (u daljem tekstu: Informacioni sistem), koji vodi i održava Poverenik za informacije od javnog značaja i zaštitu podataka o ličnosti (u daljem tekstu: Poverenik), u skladu sa Zakonom i ovim uputstvom.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-2/st-1"
+    },
+    {
+     "tekst": "Za tačnost i potpunost podataka u informatoru, pravilnu izradu i objavljivanje informatora i njegovo redovno ažuriranje, odgovoran je rukovodilac organa javne vlasti.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-2/st-2"
+    },
+    {
+     "tekst": "Organ javne vlasti, odnosno lice određeno za unos podataka u informator, može od Poverenika zatražiti savet kada ima nedoumice u pogledu primene odredaba Zakona i ovog uputstva u vezi sa izradom i objavljivanjem informatora.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-2/st-3"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Način izrade i objavljivanja informatora",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "Informator se izrađuje i objavljuje u okviru Informacionog sistema koji je strukturiran na način da se uneti sadržaj može automatski prevesti u mašinski čitljive podatke.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-3/st-1"
+    },
+    {
+     "tekst": "U informator se unose odgovarajući tekstualni sadržaji i podaci prema strukturi određenoj Informacionim sistemom.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-3/st-2"
+    },
+    {
+     "tekst": "U deo informatora se može, kao dodatan materijal, unositi i materijal u vidu grafičkih šema, slika, Ehsel i Word dokumenata, kada je to predviđeno u strukturi Informacionog sistema.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-3/st-3"
+    },
+    {
+     "tekst": "Kada se u informator unose linkovi, to se čini tako, da se pri pregledanju informatora u elektronskom obliku, klikom na link dolazi do odgovarajuće internet stranice, pri čemu se vidljivi tekst linka podudara sa internet stranicom na koju link vodi.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-3/st-4"
+    },
+    {
+     "tekst": "U okvirima tehničkih mogućnosti, internet stranicu u linku treba izabrati tako da se ne menja pri promeni strukture sadržaja internet stranice ili promene tehnološkog rešenja koje koristi internet stranica, da ne bude suviše dugačka ili na drugi način nepogodna za upisivanje.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-3/st-5"
+    },
+    {
+     "tekst": "Informator o radu se može izrađivati u delovima, a ukoliko organ javne vlasti nema podatke za pojedini deo, ta informacija se obeležava u okviru Informacionog sistema na način na koji je u njemu predviđeno.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-3/st-6"
+    },
+    {
+     "tekst": "Dan objave informatora o radu Informacioni sistem beleži kao datum poslednje izmene odnosno dopune informatora a ujedno i vreme kada je izvršena poslednja provera ažurnosti sadržaja.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-3/st-7"
+    },
+    {
+     "tekst": "Objavom informatora Informacioni sistem generiše verziju informatora u obliku PDF dokumenta, a ujedno i jedinstven link ka elektronskom veb izdanju informatora koji organ u vidu banera može povezati sa svojom veb prezentacijom.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-3/st-8"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Jezik i pismo informatora",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "Informator se izrađuje na srpskom jeziku, ćiriličkim pismom, a uneti sadržaj se može automatski konvertovati u latinično pismo.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-4/st-1"
+    },
+    {
+     "tekst": "Informator se izrađuje i na jeziku nacionalne manjine koji je u službenoj upotrebi u radu organa javne vlasti u skladu sa zakonom kojim se uređuje službena upotreba jezika i pisma.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-4/st-2"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Ažuriranje informatora",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "Organ javne vlasti redovno vrši proveru tačnosti i potpunosti podataka objavljenih u informatoru i, najkasnije 30 dana od dana nastanka promene, ažurira informator unošenjem odgovarajućih promena.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-5/st-1"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Sadržaj informatora",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "Informator sadrži naročito:",
+     "tacke": [
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1/t-1",
+       "tekst": "1) osnovne podatke o organu i informatoru (uključujući radno vreme i informaciju o pristupačnosti osobama sa invaliditetom objekata koje koristi organ);"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1/t-2",
+       "tekst": "2) organizacionu strukturu (organigram);"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1/t-3",
+       "tekst": "3) imena, podatke za kontakt i opis funkcija rukovodilaca organizacionih jedinica;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1/t-4",
+       "tekst": "4) opis pravila u vezi sa javnošću rada;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1/t-5",
+       "tekst": "5) opis nadležnosti, ovlašćenja i obaveza;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1/t-6",
+       "tekst": "6) opis postupanja u okviru nadležnosti, ovlašćenja i obaveza;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1/t-7",
+       "tekst": "7) za kolegijalne organe, podatke o održanim sednicama i opis načina donošenja odluka;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1/t-8",
+       "tekst": "8) navođenje propisa koje organ primenjuje u svom radu i propisa za čije donošenje je nadležan;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1/t-9",
+       "tekst": "9) navođenje strategija, programa, planova i izveštaja koje je doneo organ;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1/t-10",
+       "tekst": "10) navođenje akata iz tač. 8) i 9) ovog stava koji su u postupku pripreme od strane organa;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1/t-11",
+       "tekst": "11) spisak usluga koje organ pruža zainteresovanim licima;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1/t-12",
+       "tekst": "12) postupak radi pružanja usluga iz tačke 11) ovog stava;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1/t-13",
+       "tekst": "13) pregled podataka o pruženim uslugama iz tačke 11) ovog stava;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1/t-14",
+       "tekst": "14) finansijske podatke (podatke o budžetu, odnosno finansijskom planu i izvorima prihoda);"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1/t-15",
+       "tekst": "15) podatke o javnim nabavkama, uključujući plan javnih nabavki i spisak zaključenih ugovora o nabavkama dobara, usluga, radova i nepokretnosti, sa vrednostima zaključenih ugovora, datumom zaključenja i rokom trajanja;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1/t-16",
+       "tekst": "16) podatke o državnoj pomoći (sa podacima o subjektima subvencija i donacija i njihovim iznosima);"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1/t-17",
+       "tekst": "17) podatke o izvršenim inspekcijama i revizijama poslovanja organa;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1/t-18",
+       "tekst": "18) podatke o isplaćenim platama, zaradama i drugim primanjima, uključujući podatke o platama organa rukovođenja, odnosno upravljanja i rukovodilaca organizacionih jedinica;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1/t-19",
+       "tekst": "19) podatke o sredstvima rada i objektima koje organ poseduje, odnosno koristi;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1/t-20",
+       "tekst": "20) čuvanje nosača informacija;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1/t-21",
+       "tekst": "21) vrste informacija u posedu, uključujući sadržaj baza podataka i registara kojima rukuje organ;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1/t-22",
+       "tekst": "22) vrste informacija kojima organ vlasti omogućava pristup;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1/t-23",
+       "tekst": "23) spisak najčešće traženih informacija od javnog značaja;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1/t-24",
+       "tekst": "24) informacije o podnošenju zahteva, sa adresama za prijem pošte i elektronske pošte i podacima o rokovima za postupanje po zahtevu, pravu na pravno sredstvo i licu nadležnom za postupanje po zahtevu."
+      }
+     ],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6/st-1"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Osnovni podaci o organu javne vlasti i informatoru",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "U informator se unose sledeći osnovni podaci o organu javne vlasti i informatoru:",
+     "tacke": [
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-7/st-1/t-1",
+       "tekst": "1) naziv, adresa sedišta, matični broj, poreski identifikacioni broj i adresa elektronske pošte određene za prijem elektronskih podnesaka organa;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-7/st-1/t-2",
+       "tekst": "2) podaci o radnom vremenu organa javne vlasti;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-7/st-1/t-3",
+       "tekst": "3) podaci o pristupačnosti osobama sa invaliditetom objekata koje organ javne vlasti koristi;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-7/st-1/t-4",
+       "tekst": "4) ime i kontakt lica određenog za unos podataka u informator;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-7/st-1/t-5",
+       "tekst": "5) ime i kontakt lica ovlašćenog za postupanje po zahtevima za pristup informacijama od javnog značaja, odnosno, ako nije određeno to lice, ime i kontakt rukovodioca organa;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-7/st-1/t-6",
+       "tekst": "6) datum izrade i objavljivanja prvog informatora o radu organa javne vlasti;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-7/st-1/t-7",
+       "tekst": "7) internet stranica organa javne vlasti."
+      }
+     ],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-7/st-1"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Organizaciona struktura (organigram)",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "U informator se unose podaci o organizacionoj strukturi organa javne vlasti, u grafičkom obliku (u daljem tekstu: organigram).",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-8/st-1"
+    },
+    {
+     "tekst": "Organigram se izrađuje tako da prikaže sve organizacione jedinice i odnose nadređenosti i podređenosti koji među njima postoje, uz navođenje punog ili skraćenog naziva organizacione celine u odgovarajućem polju.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-8/st-2"
+    },
+    {
+     "tekst": "Organ javne vlasti koji ima složenu organizacionu strukturu može je prikazati u više organigrama.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-8/st-3"
+    },
+    {
+     "tekst": "Ukoliko je na internet stranici organ javne vlasti objavio važeći akt o sistematizaciji radnih mesta ili drugi akt u kojem se opisuje koje poslove bi pojedine organizacione celine trebalo da obavljaju, u informator se unosi link ka tom aktu.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-8/st-4"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Imena, podaci za kontakt i opis funkcija rukovodilaca organizacionih jedinica",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "U informator se unose podaci o rukovodiocu organa javne vlasti, odnosno ime rukovodioca organa, kontakt podaci, naziv funkcije i opis funkcije.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-9/st-1"
+    },
+    {
+     "tekst": "U informator se unose imena, kontakt podaci i opis funkcija rukovodilaca svih unutrašnjih organizacionih jedinica organa javne vlasti.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-9/st-2"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Opis pravila u vezi sa javnošću rada",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "U informator se unose navodi iz propisa kojima se uređuje način ostvarivanja javnosti rada organa javne vlasti, kao i isključenje i ograničavanje javnosti rada tog organa.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-10/st-1"
+    },
+    {
+     "tekst": "Podaci iz stava 1. ove tačke se unose navođenjem naziva propisa, godine njihovog donošenja i mesta objavljivanja, odnosno mesta gde se tekst dokumenta može preuzeti.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-10/st-2"
+    },
+    {
+     "tekst": "U informator se unose sledeći podaci, odnosno napomena da podatak ne postoji ili napomena da obaveza iz ovog uputstva nije primenjiva u slučaju konkretnog organa:",
+     "tacke": [
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-10/st-3/t-1",
+       "tekst": "1) kontakt podaci lica koja su ovlašćena za saradnju sa novinarima i javnim glasilima;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-10/st-3/t-2",
+       "tekst": "2) izgled i opis postupka za dobijanje identifikacionih obeležja za praćenje rada organa;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-10/st-3/t-3",
+       "tekst": "3) izgled identifikacionih obeležja zaposlenih u organu koji mogu doći u dodir sa građanima po prirodi svog posla ili link ka mestu gde se ona mogu videti;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-10/st-3/t-4",
+       "tekst": "4) mogućnost prisustva sednicama organa javne vlasti i neposrednog uvida u rad organa javne vlasti, način upoznavanja sa vremenom i mestom održavanja sednica i drugih aktivnosti organa javne vlasti na kojima je dozvoljeno prisustvo građana i opis postupka za dobijanje odobrenja za prisustvovanje sednicama i drugim aktivnostima organa javne vlasti, ukoliko je takvo odobrenje potrebno;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-10/st-3/t-5",
+       "tekst": "5) dopuštenost audio i video snimanja objekata koje koristi organ javne vlasti i aktivnosti organa javne vlasti."
+      }
+     ],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-10/st-3"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Opis nadležnosti, ovlašćenja i obaveza",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "U informator se unose podaci o nadležnostima, ovlašćenjima i obavezama koje organ javne vlasti ima.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-11/st-1"
+    },
+    {
+     "tekst": "Opis nadležnosti, ovlašćenja i obaveza se unosi u informator na osnovu relevantnih odredaba propisa kojima su nadležnosti, ovlašćenja ili obaveze utvrđeni, ali tako da prosečnom čitaocu pruži više informacija nego što bi ih imao čitanjem samih odredaba.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-11/st-2"
+    },
+    {
+     "tekst": "U informator se unose i obaveze organa javne vlasti koje ne proističu iz propisa, već po nekom drugom osnovu (npr. strategija, zaključak Vlade, smernice).",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-11/st-3"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Opis postupanja u okviru nadležnosti, ovlašćenja i obaveza",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "U informator se unosi sažet opis postupanja organa javne vlasti u okviru njegove nadležnosti.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-12/st-1"
+    },
+    {
+     "tekst": "U opisu iz stava 1. ove tačke navodi se:",
+     "tacke": [
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-12/st-2/t-1",
+       "tekst": "1) iz kog akta proizlazi obaveza organa javne vlasti;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-12/st-2/t-2",
+       "tekst": "2) da li je organ javne vlasti određenu obavezu vršio ili ne u proteklom periodu i da li je trenutno vrši;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-12/st-2/t-3",
+       "tekst": "3) na koji način je organ javne vlasti obavezu izvršio ili je izvršava (npr. donošenjem nekog akta, obavljanjem određenih provera, formiranjem određenih službi, vođenjem određenih postupaka);"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-12/st-2/t-4",
+       "tekst": "4) kojim se ovlašćenjem organ javne vlasti služio ili služi."
+      }
+     ],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-12/st-2"
+    },
+    {
+     "tekst": "Podatke o postupanju organ javne vlasti će potkrepiti korišćenjem konkretnih primera, na osnovu stvarnih ili izmišljenih slučajeva, pri čemu se podaci na osnovu kojih bi mogao da se utvrdi identitet lica na koje se određeni primer odnosi izostavljaju, ili zamenjuju izmišljenim, skraćenim ili opisnim podacima.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-12/st-3"
+    },
+    {
+     "tekst": "Organ javne vlasti unosi u informator statističke i druge podatke o izvršenju obaveza, u prethodnoj i tekućoj godini, uključujući i planove za izvršenje obaveza.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-12/st-4"
+    },
+    {
+     "tekst": "Ukoliko organ javne vlasti izrađuje plan rada i priprema izveštaj o radu, ili drugi dokument srodne prirode, na ovom mestu se o tome daje napomena i postavlja link ka mestu sa koga se ti dokumenti mogu preuzeti.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-12/st-5"
+    },
+    {
+     "tekst": "Ukoliko organ javne vlasti ne sačinjava plan rada ili izveštaj o radu, na ovom mestu unosi napomenu o tome.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-12/st-6"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Podaci kolegijalnih organa o održanim sednicama i načinu donošenja odluka",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "Kolegijalni organ javne vlasti u informator unosi informacije o tome na koji način donosi odluke o pitanjima iz svoje nadležnosti.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-13/st-1"
+    },
+    {
+     "tekst": "Kolegijalni organ javne vlasti navodi i druge vrste sednica i sastanaka koje održava u cilju izvršavanja poslova iz svoje nadležnosti (pripremne sednice, konsultativni sastanci i dr.).",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-13/st-2"
+    },
+    {
+     "tekst": "Kolegijalni organ javne vlasti u informator unosi podatke o vremenu i mestu održavanja sednice, odnosno sastanka i odlukama koje su na sednici, odnosno sastanku donete.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-13/st-3"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Propisi koje organ javne vlasti primenjuje u svom radu i propisi za čije donošenje je nadležan",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "U informator se unosi pun naziv propisa kojim je utvrđena nadležnost organa javne vlasti, odnosno poslovi koje obavlja.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-14/st-1"
+    },
+    {
+     "tekst": "U informator se unosi i pun naziv drugih propisa koje organ javne vlasti primenjuje u svom radu, u vidu spiska.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-14/st-2"
+    },
+    {
+     "tekst": "U spisku iz stava 3. ove tačke posebno se grupišu propisi koje je organ javne vlasti sam doneo.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-14/st-3"
+    },
+    {
+     "tekst": "U informator se unose i linkovi koji vode do propisa iz st. 1–3. ove tačke pojedinačno, ili do internet stranice na kojoj su ti propisi objavljeni.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-14/st-4"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Strategije, programi, planovi i izveštaji koje je doneo organ javne vlasti",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "U informator se unosi pun naziv strategija, programa, planova i izveštaja koje je, u okviru svoje nadležnosti, organ javne vlasti doneo.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-15/st-1"
+    },
+    {
+     "tekst": "Organ javne vlasti unosi u informator i linkove koji vode do akata iz stava 1. ove tačke pojedinačno ili do internet stranice na kojoj su ti akti objavljeni.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-15/st-2"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Propisi, strategije, programi, planovi i izveštaji koji su u postupku pripreme od strane organa javne vlasti",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "U informator se unosi pun naziv propisa, strategija, programa, planova i izveštaja iz delokruga organa javne vlasti, a koji su u postupku pripreme.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-16/st-1"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Spisak usluga koje organ javne vlasti pruža zainteresovanim licima",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "U informator se unose podaci o uslugama koje organ javne vlasti, u okviru nadležnosti, neposredno pruža zainteresovanim fizičkim i pravnim licima. Usluge koje organ javne vlasti pruža samo drugim organima javne vlasti, svojim zaposlenima ili članovima, ne moraju se opisivati u informatoru.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-17/st-1"
+    },
+    {
+     "tekst": "Pod pružanjem usluga iz stava 1. ove tačke smatra se obavljanje privredne i društvene delatnosti, odnosno poslova za koje je zakonom utvrđeno da se vrše u opštem interesu, delatnosti odnosno poslova uprave od strane organa vlasti, kojima se obezbeđuje ostvarivanje prava i pravnih interesa, odnosno zadovoljavanje potreba korisnika usluga, a koji ne predstavljaju drugi oblik upravnog postupanja (upravni akt, garantni akt, upravni ugovor, upravne radnje).",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-17/st-2"
+    },
+    {
+     "tekst": "U informatoru se navode sve usluge iz stava 1. ove tačke, po njihovom nazivu ili opisno, kao i informacije o obaveznosti pružanja određene usluge.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-17/st-3"
+    },
+    {
+     "tekst": "Za svaku uslugu se navode sledeći podaci: kratak opis u čemu se ona sastoji; navođenje kategorija lica koja imaju pravo na uslugu; navođenje uslova koje lica moraju ispuniti da bi im usluga bila pružena; da li je propisan rok za pružanje usluge i koji je to rok; na koji način se usluga može dobiti (npr. zahtev, molba); u kojem roku se može očekivati da usluga bude pružena. U informator se unose i drugi korisni podaci o uslugama.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-17/st-4"
+    },
+    {
+     "tekst": "U informatoru se posebno ističe koje usluge se pružaju elektronskim putem, uz postavljanje linkova ka odgovarajućim internet stranicama.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-17/st-5"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Postupak radi pružanja usluga",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "U informator se unose podaci o postupku radi dobijanja usluga koje pruža organ javne vlasti.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-18/st-1"
+    },
+    {
+     "tekst": "Organ javne vlasti opisuje kojom radnjom (npr. usmeni zahtev službeniku, poziv na određeni telefon, podnošenje pisanog zahteva ili molbe, popunjavanje aplikacije na internet stranici itd.) zainteresovano lice može pokrenuti postupak za dobijanje usluge, za svaku uslugu posebno, i uz to daje podatke o taksama i troškovima postupka, dokazima koje podnosilac zahteva prilaže, druge korisne informacije u vezi sa podnošenjem zahteva (adresa, broj kancelarije, šalter, internet stranica, adresa elektronske pošte, radno vreme za rad sa strankama i sl.) kao i informacije od koga i na koji način se mogu dobiti informacije o toku postupka.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-18/st-2"
+    },
+    {
+     "tekst": "Organ javne vlasti navodi da li zainteresovano lice može uložiti žalbu, prigovor ili neko drugo pravno sredstvo u slučaju da nije zadovoljno donetom odlukom, radnjom ili propustom organa javne vlasti, odnosno, time što usluga nije pružena ili nije pružena na određeni način, kome se iz ovih razloga zainteresovano lice može obratiti, u kom roku i pod kojim uslovima, za svaku uslugu posebno.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-18/st-3"
+    },
+    {
+     "tekst": "U informator se unose primeri popunjenih tipičnih dokumenata iz ove tačke (npr. popunjen zahtev, rešenje ili odgovor organa javne vlasti, popunjena žalba ili prigovor, odgovor po prigovoru itd.), na osnovu stvarnih ili izmišljenih primera, pri čemu se podaci na osnovu kojih bi mogao da se utvrdi identitet lica na koje se određeni primer odnosi izostavljaju ili zamenjuju izmišljenim, skraćenim ili opisnim podacima.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-18/st-4"
+    },
+    {
+     "tekst": "U informator se unose linkovi koji vode ka mestu na internet stranici gde se može popuniti ili preuzeti formular ili aplikacija radi dobijanja usluge i drugi podaci o uslugama.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-18/st-5"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Pregled podataka o pruženim uslugama",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "U informator se unose podaci o pruženim uslugama u prethodnoj i tekućoj godini.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-19/st-1"
+    },
+    {
+     "tekst": "Podaci iz stava 1. ove tačke uključuju: broj traženja određene usluge, broj slučajeva kada je usluga pružena (posebno u roku i posle isteka roka), broj i vrste preduzetih mera od strane organa javne vlasti, broj slučajeva u kojima su korišćena pravna sredstva i podatak o tome kako je odlučeno po tim pravnim sredstvima.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-19/st-2"
+    },
+    {
+     "tekst": "Organ javne vlasti koji omogućava pretragu ili dobijanje informacija o postupcima koji su u toku, u informator unosi link koji vodi ka takvoj pretrazi ili podatak o tome gde se informacija može dobiti.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-19/st-3"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-19"
+  },
+  {
+   "broj": "20",
+   "naslov": "Finansijski podaci",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "U informator se unose podaci o planiranim, odobrenim i ostvarenim prihodima i rashodima organa javne vlasti u prethodnoj i tekućoj godini, kao i podaci o planiranim i odobrenim prihodima i rashodima za narednu godinu, u vidu tabele u kojoj su prihodi i rashodi prikazani ukupno i po stavkama.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-20/st-1"
+    },
+    {
+     "tekst": "Podatke o planiranim prihodima i rashodima za narednu godinu korisnici budžeta unose iz predloga finansijskog plana, a drugi organi javne vlasti iz finansijskog plana ili drugog dokumenta koji ima sličnu svrhu.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-20/st-2"
+    },
+    {
+     "tekst": "Podatke o odobrenim prihodima i rashodima u prethodnoj i tekućoj godini budžetski korisnik unosi prenošenjem tabelarnog prikaza prihoda i rashoda budžetskog razdela iz zakona ili odluke o budžetu, koji se na njega odnosi a drugi organi javne vlasti prenošenjem tabelarnog prikaza prihoda i rashoda iz finansijskog plana ili drugog dokumenta koji ima sličnu svrhu.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-20/st-3"
+    },
+    {
+     "tekst": "Podatke o ostvarenim prihodima i rashodima u toku prethodne godine budžetski korisnik unosi prenošenjem tabelarnog prikaza prihoda i rashoda budžetskog razdela koji se na njega odnosi iz predloga zakona ili odluke o završnom računu budžeta, a drugi organ javne vlasti prenošenjem tabelarnog prikaza prihoda i rashoda iz dokumenta u kojem su oni prikazani po istim stavkama kao i u finansijskom planu.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-20/st-4"
+    },
+    {
+     "tekst": "Podatke o ostvarenim prihodima i rashodima tokom tekuće godine, budžetski korisnik unosi prenošenjem tabelarnog prikaza prihoda i rashoda iz periodičnog izveštaja koji sačinjava na osnovu propisa kojima se uređuje budžetski sistem, a drugi organ javne vlasti na osnovu periodičnih izveštaja koje sačinjava tokom godine.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-20/st-5"
+    },
+    {
+     "tekst": "U informator se unosi podatak o tome da li je budžet u prethodnim godinama bio podvrgnut reviziji, a ako jeste i sažeti nalaz revizora i navođenje mesta gde se revizorski izveštaj može preuzeti sa interneta ili dobiti na zahtev.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-20/st-6"
+    },
+    {
+     "tekst": "U informator se unose podaci o tome gde zainteresovano lice može da preuzme (link ka dokumentu koji je postavljen na internet stranici organa javne vlasti) ili dobije po zahtevu (naziv organa javne vlasti koji poseduje dokument) sledeće podatke: pun tekst zakona ili odluke o budžetu; obrazloženje predloga finansijskog plana, odnosno finansijskog plana; narativni deo i obrazloženje predloga zakona ili odluke o završnom računu budžeta, odnosno drugog dokumenta u kojem su prikazani ostvareni prihodi i rashodi u toku godine; narativno objašnjenje podataka o prihodima i rashodima u toku godine, ukoliko takav dokument postoji.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-20/st-7"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-20"
+  },
+  {
+   "broj": "21",
+   "naslov": "Podaci o javnim nabavkama",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "U informator se unosi plan javnih nabavki za tekuću godinu i njegove eventualne izmene i dopune tokom godine.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-21/st-1"
+    },
+    {
+     "tekst": "U informator se periodično, u skladu sa dinamikom obaveštavanja koju propisuje zakon koji uređuje javne nabavke, unose i podaci o sprovedenim postupcima javnih nabavki u tekućoj godini i zaključenim ugovorima o javnim nabavkama dobara, usluga, radova i nepokretnosti sa vrednostima zaključenih ugovora, datumom zaključenja i rokom trajanja.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-21/st-2"
+    },
+    {
+     "tekst": "Organ javne vlasti koji je sprovodio nabavke koje su izuzete iz primene zakona kojim se uređuju javne nabavke u informator unosi zbirne podatke o ukupnoj vrednosti i vrsti takvih nabavki po svakom osnovu za izuzeće iz godišnjeg izveštaja koji je objavio na Portalu javnih nabavki za prethodnu godinu.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-21/st-3"
+    },
+    {
+     "tekst": "Organ javne vlasti može unositi u informator i podatke o nabavkama koje su izuzete iz primene zakona kojim se uređuju javne nabavke a koje je sproveo na osnovu odredaba navedenog zakona koje dozvoljavaju izuzeća od primene tog zakona.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-21/st-4"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-21"
+  },
+  {
+   "broj": "22",
+   "naslov": "Podaci o državnoj pomoći",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "U informator se unose podaci o sredstvima koje organ javne vlasti dodeljuje drugim licima (npr. poljoprivrednici, studenti, mediji…) po nekom osnovu koji ne podrazumeva obavezu jednakih uzvratnih davanja organu javne vlasti kao što su transferi, subvencije, dotacije, donacije, učešće u finansiranju projekata, krediti pod povlašćenim uslovima, oslobađanje od plaćanja naknada, ustupanje zemljišta, povlašćene cene zakupa itd. (u daljem tekstu: državna pomoć).",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-22/st-1"
+    },
+    {
+     "tekst": "U informator se unose sledeći podaci o državnoj pomoći: vrsta, pravni osnov, iznos ili procena iznosa sredstava dodeljenih u prethodnoj i tekućoj godini, iznos ili procena iznosa sredstava čija je dodela planirana u prethodnoj i tekućoj godini, broj ili procena broja korisnika.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-22/st-2"
+    },
+    {
+     "tekst": "U informator se unose i podaci o subjektima subvencija i donacija sa njihovim iznosima.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-22/st-3"
+    },
+    {
+     "tekst": "U informator se unosi i link ka dokumentima koji sadrže detaljnije informacije o državnoj pomoći ili nazive dokumenata u kojima su takve informacije sadržane.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-22/st-4"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-22"
+  },
+  {
+   "broj": "23",
+   "naslov": "Podaci o izvršenim inspekcijama i revizijama poslovanja organa javne vlasti",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "Organ javne vlasti u informatoru navodi podatke o izvršenim inspekcijama i revizijama poslovanja tog organa u prethodnoj i tekućoj godini.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-23/st-1"
+    },
+    {
+     "tekst": "Organ javne vlasti navodi vrstu inspekcijskog nadzora i revizije poslovanja (interna, eksterna), osnov za pokretanje i rezultat izvršenog nadzora, odnosno revizije.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-23/st-2"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-23"
+  },
+  {
+   "broj": "24",
+   "naslov": "Podaci o isplaćenim platama, zaradama i drugim primanjima",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "U informator se unose podaci o ukupnom (zbirnom) iznosu isplaćenih plata, odnosno zarada i drugih primanja rukovodilaca i zaposlenih, po kategorijama.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-24/st-1"
+    },
+    {
+     "tekst": "U informator se unose i podaci o visini plate organa rukovođenja, odnosno upravljanja i rukovodilaca organizacionih jedinica, pojedinačno, bez dodataka i odbitaka.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-24/st-2"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-24"
+  },
+  {
+   "broj": "25",
+   "naslov": "Podaci o sredstvima rada i objektima koje organ poseduje, odnosno koristi",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "U informator se unose podaci o nepokretnostima i pokretnim stvarima veće vrednosti uz naznaku organa javne vlasti da li nepokretnosti odnosno pokretne stvari veće vrednosti predstavljaju njegovu imovinu ili ih koristi po osnovu međunarodne i druge saradnje ili po nekom drugom pravnom osnovu i kom.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-25/st-1"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-25"
+  },
+  {
+   "broj": "26",
+   "naslov": "Čuvanje nosača informacija",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "U informator se unose podaci o vrstama nosača informacija koje organ javne vlasti poseduje, mestu i načinu njihovog čuvanja.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-26/st-1"
+    },
+    {
+     "tekst": "Informacije obuhvataju podatke u datotekama i bazama podataka, programski kôd, konfiguraciju hardverskih komponenata, tehničku i korisničku dokumentaciju, zapise o korišćenju hardverskih komponenti, unutrašnje opšte akte, procedure i slično.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-26/st-2"
+    },
+    {
+     "tekst": "Organ javne vlasti navodi koje je procedure uspostavio i nivoe pristupa odredio (fizička, hardverska i softverska kontrola pristupa) za upravljanje i čuvanje nosača informacija.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-26/st-3"
+    },
+    {
+     "tekst": "Ukoliko organ čuva informacije u okviru informaciono-komunikacionog sistema, navode se preduzete mere prevencije i zaštite od bezbednosnih rizika.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-26/st-4"
+    },
+    {
+     "tekst": "Ukoliko su neke informacije nastale u radu ili u vezi sa radom organa javne vlasti pohranjene na nosačima informacija koje čuva drugi organ (npr. zajednička pisarnica republičkih organa, arhiv grada), u informator se unosi podatak o tome.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-26/st-5"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-26"
+  },
+  {
+   "broj": "27",
+   "naslov": "Vrste informacija u posedu, uključujući sadržaj baza podataka i registara kojima rukuje organ javne vlasti",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "U informator se unosi spisak svih vrsta informacija koje su nastale u radu ili u vezi sa radom tog organa i koje se nalaze u njegovom posedu, kao i uspostavljeni registri i evidencije iz nadležnosti organa.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-27/st-1"
+    },
+    {
+     "tekst": "Organ javne vlasti unosi spisak informacija i uspostavljenih registara i evidencija u elektronskom obliku kao i osnov uspostavljanja, vrstu podataka koji se prikupljaju uz označavanje izvora podataka.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-27/st-2"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-27"
+  },
+  {
+   "broj": "28",
+   "naslov": "Vrste informacija kojima organ javne vlasti omogućava pristup",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "U spisak iz tačke 27. stav 1. ovog uputstva unosi se i informacija da li organ javne vlasti omogućava pristup podacima određene vrste.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-28/st-1"
+    },
+    {
+     "tekst": "Informacija o omogućavanju pristupa se unosi na jedan od sledećih načina:",
+     "tacke": [
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-28/st-2/t-1",
+       "tekst": "1) pristup se omogućava bez ograničenja;"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-28/st-2/t-2",
+       "tekst": "2) pristup se u načelu omogućava bez ograničenja, osim u situacijama koje organ javne vlasti opisuje (npr. „da za pristup zapisnicima sa sednica nema ograničenja osim kada su sednice bile zatvorene za javnost”; „da se pristup podnescima stranaka bez ograničenja omogućava samo strankama u tom postupku”) ili"
+      },
+      {
+       "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-28/st-2/t-3",
+       "tekst": "3) postoji mogućnost da pristup informacijama bude ograničen u skladu sa zakonom, pri čemu se navodi osnov mogućeg ograničenja prava iz čl. 9, 10. ili 14. Zakona (npr. da se neće omogućiti pristup izdatim saopštenjima organa javne vlasti, zato što su ona već objavljena na internet stranici organa javne vlasti; da neće biti omogućen uvid u dokumenta iz pretkrivičnog postupka; da neće biti omogućen pristup podacima o brojevima tekućih računa zaposlenih)."
+      }
+     ],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-28/st-2"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-28"
+  },
+  {
+   "broj": "29",
+   "naslov": "Spisak najčešće traženih informacija od javnog značaja",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "U informator se unosi spisak najčešće traženih informacija od javnog značaja.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-29/st-1"
+    },
+    {
+     "tekst": "Informacije iz stava 1. ove tačke su one koje su od istog organa javne vlasti tražene više puta, bilo da je traženje obavljeno zahtevom za pristup informacijama ili na drugi način.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-29/st-2"
+    },
+    {
+     "tekst": "Ukoliko organ javne vlasti i inače objavljuje odgovore na često postavljana ili očekivana pitanja u vezi sa nekom temom, u ovom delu informatora se unosi link koji vodi ka tim odgovorima. Organ na ovom mestu postavlja i linkove ka sudskoj praksi, službenim mišljenjima i objašnjenjima o primeni propisa objavljenih na internetu.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-29/st-3"
+    },
+    {
+     "tekst": "Organ javne vlasti koji ima info-servis ili službu koja pruža odgovore na pitanja građana, u ovom delu informatora postavlja linkove ka odgovarajućim delovima internet stranice ili podatke o info-servisu ili info-službi.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-29/st-4"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-29"
+  },
+  {
+   "broj": "30",
+   "naslov": "Informacije o podnošenju zahteva za pristup informacijama od javnog značaja",
+   "jedinica": "tacka",
+   "glava": "II. Informator o radu, njegova izrada, objavljivanje i sadržaj",
+   "stavovi": [
+    {
+     "tekst": "U informator se unose podaci o načinu podnošenja zahteva za pristup informacijama od javnog značaja.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-30/st-1"
+    },
+    {
+     "tekst": "Organ javne vlasti precizno navodi sve vidove podnošenja zahteva koji se kod tog organa mogu koristiti, i bitne kontakt podatke za podnošenje zahteva, kao što su: poštanska adresa, broj faksa, adrese za prijem elektronske pošte, tačno mesto (npr. adresa, broj šaltera ili kancelarije), vreme u kojem se zahtev može podneti usmeno na zapisnik.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-30/st-2"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-30"
+  },
+  {
+   "broj": "31",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": "III. Prelazne odredbe",
+   "stavovi": [
+    {
+     "tekst": "Organ javne vlasti ima obavezu da izradi i objavi informator u skladu sa ovim uputstvom u roku koji je utvrđen članom 32. stav 1. Zakona o izmenama i dopunama Zakona o slobodnom pristupu informacijama od javnog značaja („Službeni glasnik RS”, broj 105/21) – izmenjeni član 39. Zakona, odnosno najkasnije 17. novembra 2022. godine.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-31/st-1"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-31"
+  },
+  {
+   "broj": "32",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": "III. Prelazne odredbe",
+   "stavovi": [
+    {
+     "tekst": "Do izrade i objavljivanja informatora u skladu sa ovim uputstvom, organ javne vlasti iz člana 3. tačka 1) Zakona o slobodnom pristupu informacijama od javnog značaja („Službeni glasnik RS”, br. 120/04, 54/07, 104/09 i 36/10) izrađuje i objavljuje informator u skladu sa Uputstvom za izradu i objavljivanje informatora o radu državnog organa („Službeni glasnik RS”, broj 68/10).",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-32/st-1"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-32"
+  },
+  {
+   "broj": "33",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": "IV. Završne odredbe",
+   "stavovi": [
+    {
+     "tekst": "Ovo uputstvo stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od dana početka primene Zakona o izmenama i dopunama Zakona o slobodnom pristupu informacijama od javnog značaja („Službeni glasnik RS”, broj 105/21), odnosno od 17. februara 2022. godine.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-33/st-1"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-33"
+  },
+  {
+   "broj": "34",
+   "naslov": null,
+   "jedinica": "tacka",
+   "glava": "IV. Završne odredbe",
+   "stavovi": [
+    {
+     "tekst": "Danom početka primene ovog uputstva prestaje da važi Uputstvo za izradu i objavljivanje informatora o radu državnog organa („Službeni glasnik RS”, broj 68/10), osim u odnosu na organ javne vlasti iz člana 3. tačka 1) Zakona o slobodnom pristupu informacijama od javnog značaja („Službeni glasnik RS”, br. 120/04, 54/07, 104/09 i 36/10), na koji će se primenjivati do izrade i objavljivanja informatora u skladu sa ovim uputstvom, a najkasnije do isteka roka iz tačke 31. ovog uputstva.",
+     "tacke": [],
+     "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-34/st-1"
+    }
+   ],
+   "id": "uputstvo-za-izradu-i-objavljivanje-informatora-o-radu-organa-javne-vlasti/tac-34"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "34",
+   "tekst": [
+    "Broj 021-00-6/2022-04",
+    "U Beogradu, 17. januara 2022. godine",
+    "Poverenik,",
+    "Milan Marinović, s.r."
+   ]
+  }
+ ]
+}

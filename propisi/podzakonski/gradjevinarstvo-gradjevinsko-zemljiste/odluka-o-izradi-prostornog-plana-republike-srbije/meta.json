@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-republike-srbije",
+  "naziv": "Odluka o izradi Prostornog plana Republike Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada, na predlog Ministarstva životne sredine i prostornog planiranja",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c6945527-abf5-4261-860e-577d5f81e875",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c6945527-abf5-4261-860e-577d5f81e875?lawActId=418208",
+    "pis_guid": "c6945527-abf5-4261-860e-577d5f81e875",
+    "pis_id": 418208,
+    "verzija_guid": "C4F5AA4B-7FEC-4393-BC47-15FF444B4B81",
+    "eli": null,
+    "glasnici_u_pis": [
+      "101/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "72f095f2ca5fc0d7c56210781bcc969caf57f4a83b45f4cccbd5b10c83bf18f7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

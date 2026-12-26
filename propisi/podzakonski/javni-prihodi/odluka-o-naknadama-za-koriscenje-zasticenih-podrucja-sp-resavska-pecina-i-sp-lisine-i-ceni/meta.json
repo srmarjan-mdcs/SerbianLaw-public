@@ -1,0 +1,73 @@
+{
+  "id": "odluka-o-naknadama-za-koriscenje-zasticenih-podrucja-sp-resavska-pecina-i-sp-lisine-i-ceni",
+  "naziv": "Odluka o naknadama za korišćenje zaštićenih područja SP „Resavska pećina” i SP „Lisine” i ceni usluga upravljača",
+  "vrsta": "odluka",
+  "donosilac": "Nadzorni odbor",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-naknadama-za-koriscenje-javnih-dobara",
+      "clanovi": [
+        "107"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "3. Takse i druge dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "20/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-03-22"
+    },
+    {
+      "broj": "68/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-06-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "68/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/201d2228-c8a7-457e-8cc2-21d4b116f533",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/201d2228-c8a7-457e-8cc2-21d4b116f533?lawActId=434114",
+    "pis_guid": "201d2228-c8a7-457e-8cc2-21d4b116f533",
+    "pis_id": 434114,
+    "verzija_guid": "2EB8F33F-D8F8-4B63-B916-BE0B533F2799",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2019/20/2",
+    "glasnici_u_pis": [
+      "20/2019",
+      "68/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5997db33ffc0df874e14a6e43a5a447872335e5bd347233e28665461c1c2e1a4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

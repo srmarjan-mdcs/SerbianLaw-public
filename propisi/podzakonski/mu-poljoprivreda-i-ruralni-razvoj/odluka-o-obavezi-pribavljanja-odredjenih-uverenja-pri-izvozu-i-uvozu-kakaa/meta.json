@@ -1,0 +1,78 @@
+{
+  "id": "odluka-o-obavezi-pribavljanja-odredjenih-uverenja-pri-izvozu-i-uvozu-kakaa",
+  "naziv": "Odluka o obavezi pribavljanja određenih uverenja pri izvozu i uvozu kakaa",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "37"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIII POLjOPRIVREDA I RURALNI RAZVOJ",
+    "3. Poljoprivredna služba i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/1979",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1979-09-28"
+    },
+    {
+      "broj": "48/1979",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1979-09-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/1979",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9e22357b-ae96-4bb1-b6a5-de9ef5ebf18f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9e22357b-ae96-4bb1-b6a5-de9ef5ebf18f?lawActId=411421",
+    "pis_guid": "9e22357b-ae96-4bb1-b6a5-de9ef5ebf18f",
+    "pis_id": 411421,
+    "verzija_guid": "46B8E91B-72B3-4197-B76B-9F765620B0A2",
+    "eli": null,
+    "glasnici_u_pis": [
+      "48/1979",
+      "48/1979"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e19afa448a94ae2babdf13385ad174a5870211f7ebff17f0bd33ce06ec3bfd64",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 48/1979; registar: 48/1979, 48/1979"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

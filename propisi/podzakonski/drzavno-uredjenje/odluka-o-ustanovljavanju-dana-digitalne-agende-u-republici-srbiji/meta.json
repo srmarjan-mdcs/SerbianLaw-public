@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-ustanovljavanju-dana-digitalne-agende-u-republici-srbiji",
+  "naziv": "Odluka o ustanovljavanju Dana Digitalne agende u Republici Srbiji",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "4. Državni i drugi praznici, godišnjice i dani koji se posebno obeležavaju"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "34/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-05-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "34/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cf3749b7-0b33-4487-84fa-31797953a32c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cf3749b7-0b33-4487-84fa-31797953a32c?lawActId=427953",
+    "pis_guid": "cf3749b7-0b33-4487-84fa-31797953a32c",
+    "pis_id": 427953,
+    "verzija_guid": "7C0429FA-7B28-467F-A0BE-9C923AC98AE2",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2010/34/3",
+    "glasnici_u_pis": [
+      "34/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3b7c2394a040e1ba9f191c79934741e25c157b70462ccb4ad1927c4ee17ffe22",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 977 znakova"
+    }
+  ]
+}

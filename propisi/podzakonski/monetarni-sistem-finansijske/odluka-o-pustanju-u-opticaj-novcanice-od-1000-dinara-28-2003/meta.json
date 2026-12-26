@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-pustanju-u-opticaj-novcanice-od-1000-dinara-28-2003",
+  "naziv": "Odluka o puštanju u opticaj novčanice od 1000 dinara",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 16a stav 2. i člana 50. stav 3. Zakona o Narodnoj banci Jugoslavije („Službeni list SRJ”, br. 32/93, 41/94, 61/95, 29/97, 44/99 i 73/2000)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "6. Izdavanje, osnovna obeležja i puštanje u opticaj novčanica, kovanog novca i prigodnog kovanog novca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "28/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-03-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "28/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3dd0ce8f-2434-46b6-aac0-472674e6b57e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3dd0ce8f-2434-46b6-aac0-472674e6b57e?lawActId=407937",
+    "pis_guid": "3dd0ce8f-2434-46b6-aac0-472674e6b57e",
+    "pis_id": 407937,
+    "verzija_guid": "57A5B821-24CA-4822-B440-C784666572C7",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2003/28/3",
+    "glasnici_u_pis": [
+      "28/2003"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "98aed391d4a8a322bc30ec02c6a5f6f026975238aaf9b5eb6e4c40ca4efa28fe",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 686 znakova"
+    }
+  ]
+}

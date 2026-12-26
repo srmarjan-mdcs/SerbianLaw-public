@@ -1,0 +1,72 @@
+{
+  "id": "pravilnik-o-standardima-za-pocetnu-akreditaciju-visokoskolskih-ustanova-i-studijskih-progr",
+  "naziv": "Pravilnik o standardima za početnu akreditaciju visokoškolskih ustanova i studijskih programa",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-visokom-obrazovanju",
+      "clanovi": [
+        "12"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-01-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1eb86e78-6b44-4fcc-b039-ec9276bb475a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1eb86e78-6b44-4fcc-b039-ec9276bb475a?lawActId=439662",
+    "pis_guid": "1eb86e78-6b44-4fcc-b039-ec9276bb475a",
+    "pis_id": 439662,
+    "verzija_guid": "d87e5cbb-aa86-4d8c-abba-666a7675a01e",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2026/8/1",
+    "glasnici_u_pis": [
+      "8/2026"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "decdd6f29f5f47efd5848a01b3250736305d86c554353ce2c23859c92bed1e30",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "ponovljena_numeracija",
+      "opis": "isti broj više puta u tekstu (aneks, dodatak ili greška u aktu), 1 odredaba: 13"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

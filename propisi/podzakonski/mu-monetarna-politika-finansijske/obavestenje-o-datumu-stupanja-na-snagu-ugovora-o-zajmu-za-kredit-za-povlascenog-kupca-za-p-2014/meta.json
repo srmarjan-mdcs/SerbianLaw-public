@@ -1,0 +1,71 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-ugovora-o-zajmu-za-kredit-za-povlascenog-kupca-za-p-2014",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Ugovora o zajmu za kredit za povlašćenog kupca za Projekat izgradnje autotputa E763 (deonica Obrenovac–Ljig) između Vlade Republike Srbije koju predstavlja Ministarstvo finansija i privrede, kao Zajmoprimca i kineske Export-Import banke, kao Zajmodavca",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-04-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/02048a81-77b9-4655-bb21-0f35f7926bc7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/02048a81-77b9-4655-bb21-0f35f7926bc7?lawActId=409746",
+    "pis_guid": "02048a81-77b9-4655-bb21-0f35f7926bc7",
+    "pis_id": 409746,
+    "verzija_guid": "EDA79B93-1270-4A6C-8A80-8F6642FC6CCA",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2014/3/4",
+    "glasnici_u_pis": [
+      "3/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0f0195cf8a6776b8252d83ee07468a5bc2d1be1cdc8db3f7d85de64a381bc28c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 762 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

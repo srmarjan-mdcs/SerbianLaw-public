@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-bezbednost-i-zastitu-novinara",
+  "naziv": "Odluka o obrazovanju Radne grupe za bezbednost i zaštitu novinara",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "149/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "149/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/52ec17dd-8079-4780-998a-3e72b51acf2d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/52ec17dd-8079-4780-998a-3e72b51acf2d?lawActId=431250",
+    "pis_guid": "52ec17dd-8079-4780-998a-3e72b51acf2d",
+    "pis_id": 431250,
+    "verzija_guid": "87F90E25-C9E6-4FAC-99CC-092BC0F9370D",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2020/149/2",
+    "glasnici_u_pis": [
+      "149/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "960d98e108244cea0206b49d9d829c0dcfda294e2ca66c95d71f3be9dc16bfb1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

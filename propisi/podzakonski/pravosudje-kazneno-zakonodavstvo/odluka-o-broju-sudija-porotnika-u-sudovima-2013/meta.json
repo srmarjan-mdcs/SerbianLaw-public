@@ -1,0 +1,99 @@
+{
+  "id": "odluka-o-broju-sudija-porotnika-u-sudovima-2013",
+  "naziv": "Odluka o broju sudija porotnika u sudovima",
+  "vrsta": "odluka",
+  "donosilac": "Visoki savet sudstva",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-sudijama",
+      "clanovi": [
+        "10"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o sudijama",
+      "pis_id": 432583,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "1. Sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "110/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-12-13"
+    },
+    {
+      "broj": "10/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-02-07"
+    },
+    {
+      "broj": "10/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-02-15"
+    },
+    {
+      "broj": "67/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-09-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "67/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e3ce6cd2-0e98-4841-918f-f12565d6192c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e3ce6cd2-0e98-4841-918f-f12565d6192c?lawActId=429068",
+    "pis_guid": "e3ce6cd2-0e98-4841-918f-f12565d6192c",
+    "pis_id": 429068,
+    "verzija_guid": "A65951D2-496A-43EF-A53B-F4F0BE8A8F77",
+    "eli": "/eli/rep/sgrs/pravosudje/odluka/2013/110/1",
+    "glasnici_u_pis": [
+      "110/2013",
+      "10/2018",
+      "10/2019",
+      "67/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a0f216a105a129d170b47d5aa61498eb3abb1cbc2c45bcb5266f2b8d5bde24d2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 4 brojeva članova: 1, 2, 3, 4"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

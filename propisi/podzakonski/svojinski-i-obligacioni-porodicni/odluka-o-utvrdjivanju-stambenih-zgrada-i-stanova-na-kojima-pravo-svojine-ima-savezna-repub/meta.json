@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-utvrdjivanju-stambenih-zgrada-i-stanova-na-kojima-pravo-svojine-ima-savezna-repub",
+  "naziv": "Odluka o utvrđivanju stambenih zgrada i stanova na kojima pravo svojine ima Savezna Republika Jugoslavija koji se ne mogu otkupljivati, odnosno prodavati",
+  "vrsta": "odluka",
+  "donosilac": "Savezna vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 27. stav 2. Zakona o imovini Savezne Republike Jugoslavije (“Službeni list SRJ”, br. 41/93 i 30/96)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "1. Oblici svojine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/318a5a71-ba2b-4b1b-b91e-41366fb98a1c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/318a5a71-ba2b-4b1b-b91e-41366fb98a1c?lawActId=424732",
+    "pis_guid": "318a5a71-ba2b-4b1b-b91e-41366fb98a1c",
+    "pis_id": 424732,
+    "verzija_guid": "CD09C9B7-6BC9-4560-A238-0C6DD5C15EEB",
+    "eli": "/eli/rep/slsrj/vlada/odluka/1997/5/5",
+    "glasnici_u_pis": [
+      "5/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d2393dd6c52fe1206896f8cc127054c0538913bbfc3a45b1ccdd30abd82f0942",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[5/1997].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 5/1997"
+    }
+  ]
+}

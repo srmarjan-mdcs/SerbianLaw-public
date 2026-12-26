@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-dopunskog-protokola-uz-konvenciju-o-ugovoru-za-medj",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Dopunskog protokola uz Konvenciju o ugovoru za međunarodni prevoz robe drumom (CMR) o elektronskom tovarnom listu",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-11-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f4442bf1-9d53-4cb0-a21b-77b0831afa8d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f4442bf1-9d53-4cb0-a21b-77b0831afa8d?lawActId=440809",
+    "pis_guid": "f4442bf1-9d53-4cb0-a21b-77b0831afa8d",
+    "pis_id": 440809,
+    "verzija_guid": "1a7c3cf4-5b15-49c5-8282-a5aaff2c0f98",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2026/8/13",
+    "glasnici_u_pis": [
+      "8/2026"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2e47cc4aa10f67fe1626ff78b294b453ae8600f639485fc19aa11cdabbce9d19",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 546 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

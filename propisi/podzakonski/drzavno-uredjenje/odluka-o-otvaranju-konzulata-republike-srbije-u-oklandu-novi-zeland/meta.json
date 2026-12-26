@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-otvaranju-konzulata-republike-srbije-u-oklandu-novi-zeland",
+  "naziv": "Odluka o otvaranju Konzulata Republike Srbije u Oklandu, Novi Zeland",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "80/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-08-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2b5b0f1f-feed-4350-b3ef-7903feb9b0c3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2b5b0f1f-feed-4350-b3ef-7903feb9b0c3?lawActId=423755",
+    "pis_guid": "2b5b0f1f-feed-4350-b3ef-7903feb9b0c3",
+    "pis_id": 423755,
+    "verzija_guid": "8F5475CE-9FD9-46BD-8FA1-314C6328E4DF",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2017/80/3",
+    "glasnici_u_pis": [
+      "80/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "63dc375367950ca7515f37bf4fcc6c81e5cc80e29d7c7a13f04cb314ec923559",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 852 znakova"
+    }
+  ]
+}

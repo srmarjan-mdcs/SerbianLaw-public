@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-obrazovanju-medjuresorske-radne-grupe-za-izradu-programa-reformi-politike-zaposlj",
+  "naziv": "Odluka o obrazovanju Međuresorske radne grupe za izradu programa reformi politike zapošljavanja i socijalne politike",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "105/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-10-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "105/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/49a3cc79-3970-443f-aa3f-1cf5af870009",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/49a3cc79-3970-443f-aa3f-1cf5af870009?lawActId=422704",
+    "pis_guid": "49a3cc79-3970-443f-aa3f-1cf5af870009",
+    "pis_id": 422704,
+    "verzija_guid": "EAA3D9AA-81FC-490A-BDC0-16080A5DA607",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2014/105/1",
+    "glasnici_u_pis": [
+      "105/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5f5fe12226940cbf0661e82dddcc4a41e0bd6f602d53a2619e6d77352466cbf8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

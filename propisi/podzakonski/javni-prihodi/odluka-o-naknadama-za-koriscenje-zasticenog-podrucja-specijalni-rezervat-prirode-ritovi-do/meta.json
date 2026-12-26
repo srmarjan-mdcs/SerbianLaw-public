@@ -1,0 +1,73 @@
+{
+  "id": "odluka-o-naknadama-za-koriscenje-zasticenog-podrucja-specijalni-rezervat-prirode-ritovi-do",
+  "naziv": "Odluka o naknadama za korišćenje zaštićenog područja Specijalni rezervat prirode „Ritovi donjeg Potisja”",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor Ustanove „Rezervati prirode”, Zrenjanin",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-naknadama-za-koriscenje-javnih-dobara",
+      "clanovi": [
+        "107"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "uredba-o-proglasenju-specijalnog-rezervata-prirode-ritovi-donjeg-potisja",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "3. Takse i druge dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "35/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-05-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/47d9fb70-dc2b-463c-9f83-2acf4c692ecd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/47d9fb70-dc2b-463c-9f83-2acf4c692ecd?lawActId=428399",
+    "pis_guid": "47d9fb70-dc2b-463c-9f83-2acf4c692ecd",
+    "pis_id": 428399,
+    "verzija_guid": "842A2769-07E9-4151-A65A-00214BBBF3DE",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2019/35/1",
+    "glasnici_u_pis": [
+      "35/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f49a15e5b7d3afc2eefc82b4fa048bd6213a3a18499e753edf71cece9fee1b42",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

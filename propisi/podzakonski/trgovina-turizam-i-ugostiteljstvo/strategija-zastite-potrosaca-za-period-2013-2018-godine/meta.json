@@ -1,0 +1,74 @@
+{
+  "id": "strategija-zastite-potrosaca-za-period-2013-2018-godine",
+  "naziv": "Strategija zaštite potrošača za period 2013–2018. godine",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-potrosaca",
+      "clanovi": [
+        "124"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina, javne nabavke i zaštita potrošača"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "71/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-08-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "71/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/abd03947-cf1f-4b01-9463-64eda115fd6e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/abd03947-cf1f-4b01-9463-64eda115fd6e?lawActId=419225",
+    "pis_guid": "abd03947-cf1f-4b01-9463-64eda115fd6e",
+    "pis_id": 419225,
+    "verzija_guid": "D3A8C690-D2D1-4E54-A0D1-E8776E846A4D",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2013/71/1",
+    "glasnici_u_pis": [
+      "71/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cbbf35a215feed5aa3d028ab5f2cc89a1641bd0b38774013455662693832cb67",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

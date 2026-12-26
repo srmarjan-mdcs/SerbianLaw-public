@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-prihvatanju-izvestaja-o-pregovarackom-procesu-sa-privremenim-institucijama-samoup",
+  "naziv": "Odluka o prihvatanju Izveštaja o pregovaračkom procesu sa Privremenim institucijama samouprave u Prištini od 1. septembra 2022. do 15. januara 2023. godine",
+  "vrsta": "odluka",
+  "donosilac": "Narodna skupština Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-skupstini",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "6. Narodna skupština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-02-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7e40f82a-bcfb-4f56-928e-9a7714097f7c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7e40f82a-bcfb-4f56-928e-9a7714097f7c?lawActId=435044",
+    "pis_guid": "7e40f82a-bcfb-4f56-928e-9a7714097f7c",
+    "pis_id": 435044,
+    "verzija_guid": "80DA0864-79E8-444D-A252-FC2A3EB7F47D",
+    "eli": "/eli/rep/sgrs/skupstina/odluka/2023/8/1",
+    "glasnici_u_pis": [
+      "8/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4514e4337bf4f306c640876a3dd4d9431ba6ae035e1d5d524f3e80e1ca762e55",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 757 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-memoranduma-o-razumevanju-izmedju-vlade-republike-s-2022",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Memoranduma o razumevanju između Vlade Republike Srbije i Vlade Republike Turske o sprovođenju zajedničkih policijskih patrola",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "4. Policijska saradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-11-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5492bdf8-a181-4281-b07b-767c8a7fb157",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5492bdf8-a181-4281-b07b-767c8a7fb157?lawActId=434626",
+    "pis_guid": "5492bdf8-a181-4281-b07b-767c8a7fb157",
+    "pis_id": 434626,
+    "verzija_guid": "0B08990B-E61C-4385-974A-18BBEC13CD69",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2022/4/5",
+    "glasnici_u_pis": [
+      "4/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bdf89d8b3f7d99d6e49c7fade69f0e8db24db2c99066ec414d244f2fbb7ac495",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 553 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

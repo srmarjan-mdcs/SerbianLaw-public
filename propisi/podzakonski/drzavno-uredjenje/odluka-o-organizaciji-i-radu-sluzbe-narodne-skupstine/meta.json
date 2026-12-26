@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-organizaciji-i-radu-sluzbe-narodne-skupstine",
+  "naziv": "Odluka o organizaciji i radu službe Narodne skupštine",
+  "vrsta": "odluka",
+  "donosilac": "Narodna skupština Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-skupstini",
+      "clanovi": [
+        "8",
+        "68"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "6. Narodna skupština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-04-20"
+    },
+    {
+      "broj": "64/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-07-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "64/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/78433c5a-48f6-4bfe-8b8d-eb29da1ee253",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/78433c5a-48f6-4bfe-8b8d-eb29da1ee253?lawActId=437417",
+    "pis_guid": "78433c5a-48f6-4bfe-8b8d-eb29da1ee253",
+    "pis_id": 437417,
+    "verzija_guid": "8ee70884-1bb1-440e-bc01-8dd7c1724a4d",
+    "eli": "/eli/rep/sgrs/skupstina/odluka/2018/30/3",
+    "glasnici_u_pis": [
+      "30/2018",
+      "64/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6ad91ea2e664f8050665c9480bbe993d7aa62669afcb9340b4fee995e3e50b49",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

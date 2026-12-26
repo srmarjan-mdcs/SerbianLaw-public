@@ -1,0 +1,66 @@
+{
+  "id": "eticki-kodeks-drzavne-revizorske-institucije",
+  "naziv": "Etički kodeks Državne revizorske institucije",
+  "vrsta": "eticki",
+  "donosilac": "Savet Državne revizorske institucije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnoj-revizorskoj-instituciji",
+      "clanovi": [
+        "14"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "4. Računovodstvo i revizija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "117/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-12-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "117/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/74801a6e-f253-4ddd-bac5-11c39ddaac11",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/74801a6e-f253-4ddd-bac5-11c39ddaac11?lawActId=433135",
+    "pis_guid": "74801a6e-f253-4ddd-bac5-11c39ddaac11",
+    "pis_id": 433135,
+    "verzija_guid": "55EF20EB-E345-424A-AF06-63360F42FE2A",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/drugiakt/2021/117/1",
+    "glasnici_u_pis": [
+      "117/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f1f7b38b6ba8144e0f1953489416d655f44e06d96ef55f116238e48514c7d75d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

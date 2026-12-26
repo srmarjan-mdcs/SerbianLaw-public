@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-otvaranju-konzulata-republike-srbije-u-mumbaju-republika-indija",
+  "naziv": "Odluka o otvaranju Konzulata Republike Srbije u Mumbaju, Republika Indija",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "71/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-08-25"
+    },
+    {
+      "broj": "113/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-10-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "113/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f7a03076-8e3b-470e-b165-82bcc99169ef",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f7a03076-8e3b-470e-b165-82bcc99169ef?lawActId=434499",
+    "pis_guid": "f7a03076-8e3b-470e-b165-82bcc99169ef",
+    "pis_id": 434499,
+    "verzija_guid": "FDF980DE-5DC7-48A4-A44D-3C41ECC5FC50",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2006/71/2",
+    "glasnici_u_pis": [
+      "71/2006",
+      "113/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "499408f831d077ac351ad3728152fd8b4adb1bff2ef94ff487f76dbec6360be6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

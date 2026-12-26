@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-izdavanju-prigodnog-zlatnog-kovanog-novca-povodom-120-godisnjice-narodne-banke-sr",
+  "naziv": "Odluka o izdavanju prigodnog zlatnog kovanog novca povodom 120-godišnjice Narodne banke Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "21"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "6. Izdavanje, osnovna obeležja i puštanje u opticaj novčanica, kovanog novca i prigodnog kovanog novca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-06-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5397ebbe-1580-4232-9e8c-64b737f0e512",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5397ebbe-1580-4232-9e8c-64b737f0e512?lawActId=407989",
+    "pis_guid": "5397ebbe-1580-4232-9e8c-64b737f0e512",
+    "pis_id": 407989,
+    "verzija_guid": "66042F3E-9AD2-4E54-B5EE-49F09AB3C700",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2004/65/2",
+    "glasnici_u_pis": [
+      "65/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b117abd809d4f6b00058acaaff6c2b4a20eeddd655ea41f4ff00f3bc808f71eb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

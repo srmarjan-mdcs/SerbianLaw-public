@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-utvrdjivanju-osnovice-stope-i-nacinu-i-rokovima-placanja-clanarine-doprinosa-okru",
+  "naziv": "Odluka o utvrđivanju osnovice, stope i načinu i rokovima plaćanja članarine (doprinosa) Okružnom savezu zemljoradničkih zadruga Užice za 2009. godinu",
+  "vrsta": "odluka",
+  "donosilac": "Skupština Okružnog saveza zemljoradničkih zadruga Užice",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zadrugama",
+      "clanovi": [
+        "74"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "4. Zadruge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-01-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f4b8ca10-d44f-4d9f-8fd3-3cafd445d613",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f4b8ca10-d44f-4d9f-8fd3-3cafd445d613?lawActId=423283",
+    "pis_guid": "f4b8ca10-d44f-4d9f-8fd3-3cafd445d613",
+    "pis_id": 423283,
+    "verzija_guid": "907E213C-D42A-428B-A4C0-148A0CC1E4F5",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2009/4/2",
+    "glasnici_u_pis": [
+      "4/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bc925aaaf60cffc570250b42bf43e2e24aac90db38c61d87b771319bdd1dde3e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

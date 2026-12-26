@@ -354,7 +354,7 @@ o vrstama merila koja podležu zakonskoj kontroli
 
 <a id="cl2-st170"></a>21
 
-###### Član 3 – 1Službeni glasnik RS, broj 84/2022
+###### Član 3
 
 <a id="cl3-st1"></a>Vremenski interval periodičnog overavanja počinje da se računa od datuma kada je izvršeno ocenjivanje usaglašenosti, odnosno od datuma prvog overavanja merila./p>
 

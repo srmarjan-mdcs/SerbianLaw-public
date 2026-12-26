@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-utvrdjivanju-srpske-pravoslavne-crkve-sv-georgija-u-tarasu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju srpske pravoslavne crkve Sv. Georgija u Tarašu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2000. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2000",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2000",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c4f8e3a4-8cee-4334-8ade-10d2a596f5fc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c4f8e3a4-8cee-4334-8ade-10d2a596f5fc?lawActId=420953",
+    "pis_guid": "c4f8e3a4-8cee-4334-8ade-10d2a596f5fc",
+    "pis_id": 420953,
+    "verzija_guid": "F52D53EC-4A9E-4A7B-97A3-6C5BC43E90F3",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2000/5/49",
+    "glasnici_u_pis": [
+      "5/2000"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "895a7081122e61c74eb821ee7ee6e613c72996e9a1017dcbc52f5d4e06d6c016",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[5/2000].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

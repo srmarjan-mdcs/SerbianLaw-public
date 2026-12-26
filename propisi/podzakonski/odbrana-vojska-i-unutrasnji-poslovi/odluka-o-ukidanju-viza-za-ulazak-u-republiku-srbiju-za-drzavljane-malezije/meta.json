@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-ukidanju-viza-za-ulazak-u-republiku-srbiju-za-drzavljane-malezije",
+  "naziv": "Odluka o ukidanju viza za ulazak u Republiku Srbiju za državljane Malezije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strancima",
+      "clanovi": [
+        "12"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "9. Boravak stranaca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "81/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-10-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "81/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/822312d1-dccd-4395-be9b-56eec4d57898",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/822312d1-dccd-4395-be9b-56eec4d57898?lawActId=416570",
+    "pis_guid": "822312d1-dccd-4395-be9b-56eec4d57898",
+    "pis_id": 416570,
+    "verzija_guid": "9362A50B-A208-4924-B7F2-314D88426560",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2016/81/6",
+    "glasnici_u_pis": [
+      "81/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d0553410582d1095fdc4f09952416d8ce1ccab83d1f341775024857575be500d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 930 znakova"
+    }
+  ]
+}

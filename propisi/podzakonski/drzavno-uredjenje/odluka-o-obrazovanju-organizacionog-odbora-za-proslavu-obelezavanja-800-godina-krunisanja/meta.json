@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-obrazovanju-organizacionog-odbora-za-proslavu-obelezavanja-800-godina-krunisanja",
+  "naziv": "Odluka o obrazovanju Organizacionog odbora za proslavu obeležavanja 800 godina krunisanja Stevana Prvovenčanog za kralja Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "73/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-07-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "73/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/00b27fa0-2505-4e09-ad90-dc28badc5f94",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/00b27fa0-2505-4e09-ad90-dc28badc5f94?lawActId=423587",
+    "pis_guid": "00b27fa0-2505-4e09-ad90-dc28badc5f94",
+    "pis_id": 423587,
+    "verzija_guid": "909F83F4-4C40-41F9-A621-299148C6DADB",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2017/73/3",
+    "glasnici_u_pis": [
+      "73/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ec2f11810138b949c49dfde1647f4d1a2726b5ce4704ea60daf7abbc0b277837",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

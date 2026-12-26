@@ -1,0 +1,119 @@
+{
+  "id": "odluka-o-obliku-sadrzini-i-nacinu-koriscenja-obrazaca-platnih-naloga-za-izvrsenje-platnih",
+  "naziv": "Odluka o obliku, sadržini i načinu korišćenja obrazaca platnih naloga za izvršenje platnih transakcija u dinarima",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-platnim-uslugama",
+      "clanovi": [
+        "34"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Platni sistem i platne usluge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-06-25"
+    },
+    {
+      "broj": "78/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-09-11"
+    },
+    {
+      "broj": "82/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-09-08"
+    },
+    {
+      "broj": "65/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-08-24"
+    },
+    {
+      "broj": "78/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-10-19"
+    },
+    {
+      "broj": "22/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-03-28"
+    },
+    {
+      "broj": "125/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-10-22"
+    },
+    {
+      "broj": "82/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-10-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "82/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4e015868-7e99-4ca7-9fa4-e66f5aaee61c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4e015868-7e99-4ca7-9fa4-e66f5aaee61c?lawActId=437676",
+    "pis_guid": "4e015868-7e99-4ca7-9fa4-e66f5aaee61c",
+    "pis_id": 437676,
+    "verzija_guid": "62c542dc-b043-4c85-8aea-55a37353ca2e",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2015/55/14",
+    "glasnici_u_pis": [
+      "55/2015",
+      "78/2015",
+      "82/2017",
+      "65/2018",
+      "78/2018",
+      "22/2019",
+      "125/2020",
+      "82/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f8f56cb3bd099b074cf90f723673ad57422ec9ed3d4c9433f66a630cb330ade2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

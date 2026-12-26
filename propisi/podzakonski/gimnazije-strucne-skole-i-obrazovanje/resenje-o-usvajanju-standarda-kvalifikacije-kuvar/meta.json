@@ -1,0 +1,70 @@
+{
+  "id": "resenje-o-usvajanju-standarda-kvalifikacije-kuvar",
+  "naziv": "Rešenje o usvajanju standarda kvalifikacije „Kuvar” ",
+  "vrsta": "resenje",
+  "donosilac": "Ministar prosvete, nauke i tehnološkog razvoja",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-nacionalnom-okviru-kvalifikacija-republike-srbije",
+      "clanovi": [
+        "29"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "PROPISI IZ OBLASTI PROSVETE",
+    "III GIMNAZIJE, STRUČNE ŠKOLE I OBRAZOVANjE ODRASLIH",
+    "4. Standardi kvalifikacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-05-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dc10610b-1a0c-4eb9-b3d1-8cca215ab0ee",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dc10610b-1a0c-4eb9-b3d1-8cca215ab0ee?lawActId=432237",
+    "pis_guid": "dc10610b-1a0c-4eb9-b3d1-8cca215ab0ee",
+    "pis_id": 432237,
+    "verzija_guid": "11AE7CF4-2B40-4C0D-AE70-5C9A5E0A8B73",
+    "eli": "/eli/rep/pg/ministarstva/resenje/2021/4/1",
+    "glasnici_u_pis": [
+      "4/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4cec799e9b11f18d0b1b266e569065da381782d25e8894cbc30b24477f8038bd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 592 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

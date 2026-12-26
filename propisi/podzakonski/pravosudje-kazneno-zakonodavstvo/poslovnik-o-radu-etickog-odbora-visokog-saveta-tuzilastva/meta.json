@@ -1,0 +1,73 @@
+{
+  "id": "poslovnik-o-radu-etickog-odbora-visokog-saveta-tuzilastva",
+  "naziv": "Poslovnik o radu Etičkog odbora Visokog saveta tužilaštva",
+  "vrsta": "poslovnik",
+  "donosilac": "Visoki savet tužilaštva",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-visokom-savetu-tuzilastva",
+      "clanovi": [
+        "19"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "2. Tužilaštvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-01-05"
+    },
+    {
+      "broj": "121/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "121/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5b95e262-77d2-4c04-90cd-71eafb7ee5e5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5b95e262-77d2-4c04-90cd-71eafb7ee5e5?lawActId=440909",
+    "pis_guid": "5b95e262-77d2-4c04-90cd-71eafb7ee5e5",
+    "pis_id": 440909,
+    "verzija_guid": "e1515a70-c3e5-4191-88af-6e2649642002",
+    "eli": "/eli/rep/sgrs/pravosudje/poslovnik/2024/1/1",
+    "glasnici_u_pis": [
+      "1/2024",
+      "121/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e7179619df0ee4296028bdb3b286bd81b8b8c27f681e0289c6e23fdae66bfc2b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

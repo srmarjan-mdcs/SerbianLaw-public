@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-obrazovanju-zajednicke-sluzbe-za-vodjenje-civilnih-i-vojnih-vazduhoplova",
+  "naziv": "Odluka o obrazovanju zajedničke službe za vođenje civilnih i vojnih vazduhoplova",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 107. st. 4. i 5. Zakona o vazdušnoj plovidbi (\"Službeni list SFRJ\", br. 33/73), Savezno izvršno veće",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/1974",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1974-12-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/1974",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/10efd2f4-cd1e-4053-9ba7-35e4b1363501",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/10efd2f4-cd1e-4053-9ba7-35e4b1363501?lawActId=413720",
+    "pis_guid": "10efd2f4-cd1e-4053-9ba7-35e4b1363501",
+    "pis_id": 413720,
+    "verzija_guid": "70ED7572-28C8-4B46-A7B8-DA5839B107B8",
+    "eli": "/eli/rep/slsfrj/vlada/odluka/1974/65/2",
+    "glasnici_u_pis": [
+      "65/1974"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fe249ab11000b424def343eb357b56e7d1cdc2cf58be8092ccfcb463d1082e5a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

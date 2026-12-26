@@ -1,0 +1,75 @@
+{
+  "id": "odluka-o-uredjenju-koordinacionog-tela-vlade-republike-srbije-za-opstine-presevo-bujanovac",
+  "naziv": "Odluka o uređenju Koordinacionog tela Vlade Republike Srbije za opštine Preševo, Bujanovac i Medveđa",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-04-14"
+    },
+    {
+      "broj": "127/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-11-21"
+    },
+    {
+      "broj": "38/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-04-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "38/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fa5a3e2b-7540-41e9-abb9-ae56986e31e6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fa5a3e2b-7540-41e9-abb9-ae56986e31e6?lawActId=438567",
+    "pis_guid": "fa5a3e2b-7540-41e9-abb9-ae56986e31e6",
+    "pis_id": 438567,
+    "verzija_guid": "706c9085-3205-4631-8672-4998826b2b12",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2009/26/2",
+    "glasnici_u_pis": [
+      "26/2009",
+      "127/2014",
+      "38/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7813e1be14575519dce4b9986a2160a459c76846b7c9aca93d59f1913e8ce1a7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

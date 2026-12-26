@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-emisiji-obveznica-republike-srbije-radi-izmirenja-obaveza-po-osnovu-obestecenja-z",
+  "naziv": "Odluka o emisiji obveznica Republike Srbije radi izmirenja obaveza po osnovu obeštećenja za oduzetu imovinu (05 broj 424-9240/2026)",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vracanju-oduzete-imovine-i-obestecenju",
+      "clanovi": [
+        "30",
+        "35"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "3. Eksproprijacija i drugi oblici ograničavanja svojine i vraćanje imovine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "90/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-09-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "90/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e4c46454-180a-4dda-bcac-232dbdc4ce54",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e4c46454-180a-4dda-bcac-232dbdc4ce54?lawActId=440637",
+    "pis_guid": "e4c46454-180a-4dda-bcac-232dbdc4ce54",
+    "pis_id": 440637,
+    "verzija_guid": "319ab0b7-27af-496f-b361-54d4ab5a924a",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/90/2",
+    "glasnici_u_pis": [
+      "90/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "54c589e8308971afada4f4348ff539f4d0ea8b1b62bf5141c8965d6681d20dc9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

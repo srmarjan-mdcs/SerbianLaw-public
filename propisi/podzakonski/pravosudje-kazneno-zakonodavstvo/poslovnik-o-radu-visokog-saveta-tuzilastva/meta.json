@@ -1,0 +1,66 @@
+{
+  "id": "poslovnik-o-radu-visokog-saveta-tuzilastva",
+  "naziv": "Poslovnik o radu Visokog saveta tužilaštva",
+  "vrsta": "poslovnik",
+  "donosilac": "Visoki savet tužilaštva",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-visokom-savetu-tuzilastva",
+      "clanovi": [
+        "21"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "2. Tužilaštvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-07-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/40d58f46-aa4e-4630-97ab-59e199577eb0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/40d58f46-aa4e-4630-97ab-59e199577eb0?lawActId=435808",
+    "pis_guid": "40d58f46-aa4e-4630-97ab-59e199577eb0",
+    "pis_id": 435808,
+    "verzija_guid": "25C5917D-8FA9-4208-B9D0-8E396EA58C7D",
+    "eli": "/eli/rep/sgrs/pravosudje/poslovnik/2023/63/1",
+    "glasnici_u_pis": [
+      "63/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4f9bbe7b3086db2e5aa55388da75b15a49dbf60f15bcd0e3fe48e83bafcf3fcd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

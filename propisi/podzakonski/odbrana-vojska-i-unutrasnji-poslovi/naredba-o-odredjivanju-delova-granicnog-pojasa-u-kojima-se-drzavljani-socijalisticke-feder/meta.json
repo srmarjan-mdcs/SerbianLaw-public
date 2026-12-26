@@ -1,0 +1,74 @@
+{
+  "id": "naredba-o-odredjivanju-delova-granicnog-pojasa-u-kojima-se-drzavljani-socijalisticke-feder",
+  "naziv": "Naredba o određivanju delova graničnog pojasa u kojima se državljani Socijalističke Federativne Republike Jugoslavije i stranci mogu kretati i boraviti bez dozvole",
+  "vrsta": "naredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 33. stav 3. i člana 34. stav 4. Zakona o prelaženju državne granice i kretanju u graničnom pojasu („Službeni list SFRJ“, br. 34/79), u sporazumu sa saveznim sekretarom za narodnu odbran, savezni sekretar za unutrašnje poslove izdaje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "7. Državna granica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/1980",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1980-02-01"
+    },
+    {
+      "broj": "44/1983",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1983-08-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/1983",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bb8b9356-1aa6-4680-9f4a-a7a37d444e61",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bb8b9356-1aa6-4680-9f4a-a7a37d444e61?lawActId=425107",
+    "pis_guid": "bb8b9356-1aa6-4680-9f4a-a7a37d444e61",
+    "pis_id": 425107,
+    "verzija_guid": "888B9520-9059-403B-8CD7-9CF891429C76",
+    "eli": "/eli/rep/slsfrj/ministarstva/naredba/1980/5/1",
+    "glasnici_u_pis": [
+      "5/1980",
+      "44/1983"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f7f5184fe65c6422b40994ae3c1117d26bf98ecac1e7e4289e27e156aef8f543",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

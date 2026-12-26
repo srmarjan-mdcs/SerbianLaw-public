@@ -1,0 +1,61 @@
+{
+  "id": "memorandum-o-razumevanju-izmedju-ministarstva-spoljnih-poslova-republike-srbije-i-ministar-acc8a6a0",
+  "naziv": "Memorandum o razumevanju između Ministarstva spoljnih poslova Republike Srbije i Ministarstva inostranih poslova Republike Madagaskar",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "2. Spoljna politika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-06-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/acc8a6a0-b9e3-4246-9ba6-a82e09336e2f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/acc8a6a0-b9e3-4246-9ba6-a82e09336e2f?lawActId=428639",
+    "pis_guid": "acc8a6a0-b9e3-4246-9ba6-a82e09336e2f",
+    "pis_id": 428639,
+    "verzija_guid": "DA36AA97-4458-49D3-B775-777D0041488C",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2019/7/2",
+    "glasnici_u_pis": [
+      "7/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9a8f7405086daf7a28fd1f7a1f916dc6adf0399d7f178a02d2c451b47f8c9c63",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

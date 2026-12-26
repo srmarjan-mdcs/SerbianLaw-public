@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-otvaranju-konzulata-republike-srbije-u-martinezu-republika-argentina",
+  "naziv": "Odluka o otvaranju Konzulata Republike Srbije u Martinezu, Republika Argentina",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "66/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-09-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "66/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8e1add7d-04d0-4cb3-b270-6e38fa35777e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8e1add7d-04d0-4cb3-b270-6e38fa35777e?lawActId=418990",
+    "pis_guid": "8e1add7d-04d0-4cb3-b270-6e38fa35777e",
+    "pis_id": 418990,
+    "verzija_guid": "8F1A59B5-8BA6-4C51-B572-0C0D6CE3B396",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2011/66/1",
+    "glasnici_u_pis": [
+      "66/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3af964ccc846b386ad0f99bb325a5c0f06293b8198656a399702522ae47761c4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 891 znakova"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "odluka-o-naknadama-za-koriscenje-zasticenog-podrucja-park-prirode-sargan-mokra-gora",
+  "naziv": "Odluka o naknadama za korišćenje zaštićenog područja Park prirode „Šargan – Mokra Gora”",
+  "vrsta": "odluka",
+  "donosilac": "Skupština Parka prirode „Mokra Gora”",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "68"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-naknadama-za-koriscenje-javnih-dobara",
+      "clanovi": [
+        "107"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "3. Takse i druge dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-04-12"
+    },
+    {
+      "broj": "149/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-12-11"
+    },
+    {
+      "broj": "83/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-09-08"
+    },
+    {
+      "broj": "95/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-10-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fa5422cd-f77e-4abb-841b-ea19b1500411",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fa5422cd-f77e-4abb-841b-ea19b1500411?lawActId=440680",
+    "pis_guid": "fa5422cd-f77e-4abb-841b-ea19b1500411",
+    "pis_id": 440680,
+    "verzija_guid": "ab7fa2e3-dd96-4c8a-ae85-43885d5ec58f",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2019/27/1",
+    "glasnici_u_pis": [
+      "27/2019",
+      "149/2020",
+      "83/2026",
+      "95/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0c070de811d99e86926a77e35133f9f9321d6050eb0aa71718ea532dd4b380f3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

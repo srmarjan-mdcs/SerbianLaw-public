@@ -1,0 +1,73 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sveobuhvatnog-sporazuma-o-ekonomskom-partnerstvu-iz",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sveobuhvatnog sporazuma o ekonomskom partnerstvu između Vlade Republike Srbije i Vlade Ujedinjenih Arapskih Emirata",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IX PRAVO PRIVREDNIH DRUŠTAVA I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "4. Međunarodna privredna i tehnička saradnja",
+    "4.2 Akti objavljeni u periodu od 2016. do 2025."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-05-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/67473f07-2ae9-4eee-973e-60e643b67c79",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/67473f07-2ae9-4eee-973e-60e643b67c79?lawActId=438622",
+    "pis_guid": "67473f07-2ae9-4eee-973e-60e643b67c79",
+    "pis_id": 438622,
+    "verzija_guid": "a19aa9dd-f1a4-4222-979c-86e93d745d2f",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2025/4/9",
+    "glasnici_u_pis": [
+      "4/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "605dd9e11536a1a45568a88306ae01f5cf0a4613f5cb7c72186831a2c90d5110",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 524 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

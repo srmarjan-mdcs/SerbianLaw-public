@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-obrazovanju-katastarske-opstine-salas-i-gasenju-katastarskih-opstina-salas-varos",
+  "naziv": "Odluka o obrazovanju katastarske opštine Salaš i gašenju katastarskih opština Salaš-varoš i Salaš-selo",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "32/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-06-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "32/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d1c79761-8893-43c1-b8e4-3ba2d4dbd0f7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d1c79761-8893-43c1-b8e4-3ba2d4dbd0f7?lawActId=416943",
+    "pis_guid": "d1c79761-8893-43c1-b8e4-3ba2d4dbd0f7",
+    "pis_id": 416943,
+    "verzija_guid": "A8EF8C70-676F-4222-94DF-E6D4D3163F56",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2001/32/67",
+    "glasnici_u_pis": [
+      "32/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3b818702b9628b7985f067a916da47493d3bfef2ae1628b2bd75e1570ad6a778",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 865 znakova"
+    }
+  ]
+}

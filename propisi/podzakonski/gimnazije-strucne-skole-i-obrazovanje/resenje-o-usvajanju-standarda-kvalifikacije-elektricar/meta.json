@@ -1,0 +1,70 @@
+{
+  "id": "resenje-o-usvajanju-standarda-kvalifikacije-elektricar",
+  "naziv": "Rešenje o usvajanju standarda kvalifikacije „Električar”",
+  "vrsta": "resenje",
+  "donosilac": "Ministar prosvete, nauke i tehnološkog razvoja",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-nacionalnom-okviru-kvalifikacija-republike-srbije",
+      "clanovi": [
+        "29"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "PROPISI IZ OBLASTI PROSVETE",
+    "III GIMNAZIJE, STRUČNE ŠKOLE I OBRAZOVANjE ODRASLIH",
+    "4. Standardi kvalifikacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dcfea53b-1d1e-4d56-a3df-e7cab4e32075",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dcfea53b-1d1e-4d56-a3df-e7cab4e32075?lawActId=431439",
+    "pis_guid": "dcfea53b-1d1e-4d56-a3df-e7cab4e32075",
+    "pis_id": 431439,
+    "verzija_guid": "910DD5C2-1E58-4F24-A7F3-0E95079C0776",
+    "eli": "/eli/rep/pg/ministarstva/resenje/2020/19/17",
+    "glasnici_u_pis": [
+      "19/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "30b36e97a87e84edbe31cdc7df96c648348ec353d548d6fa0aaef94d2d0f460d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 611 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

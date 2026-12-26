@@ -1,0 +1,61 @@
+{
+  "id": "memorandum-o-saradnji-izmedju-vlade-republike-srbije-i-vlade-republike-litvanije-u-oblasti",
+  "naziv": "Memorandum o saradnji između Vlade Republike Srbije i Vlade Republike Litvanije u oblasti evropskih integracija",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "2. Spoljna politika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-05-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ed862e92-1807-44ad-8373-8ba91f83fff8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ed862e92-1807-44ad-8373-8ba91f83fff8?lawActId=408486",
+    "pis_guid": "ed862e92-1807-44ad-8373-8ba91f83fff8",
+    "pis_id": 408486,
+    "verzija_guid": "1E570B5A-A102-43F3-BACC-4076361C6B1D",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2013/5/1",
+    "glasnici_u_pis": [
+      "5/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1b24c3799eced68fe3ca2ba5aa2674f00919d5434c18d853fb0839c0f362c8f7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-uslovima-za-upis-i-nacinu-vodjenja-registra-banaka-ovlascenih-za-obavljanje-poslo",
+  "naziv": "Odluka o uslovima za upis i načinu vođenja registra banaka ovlašćenih za obavljanje poslova sa inostranstvom",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "67"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "1. Narodna banka"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "118/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-10-29"
+    },
+    {
+      "broj": "5/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-01-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9164e292-0c08-4b4c-81a1-0ad9b0440d3d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9164e292-0c08-4b4c-81a1-0ad9b0440d3d?lawActId=408017",
+    "pis_guid": "9164e292-0c08-4b4c-81a1-0ad9b0440d3d",
+    "pis_id": 408017,
+    "verzija_guid": "B7E3926A-67C1-4D65-B6EB-D1D3469814FC",
+    "eli": "/eli/rep/sgrs/narodnabanka/resenje/2004/118/1",
+    "glasnici_u_pis": [
+      "118/2004",
+      "5/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8d4d21bd54dc566faaafc1394372c2161d49e76e75b73bf4dcaf385f6c8546fd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-promeni-granice-katastarskih-opstina-bajina-basta-i-visesava",
+  "naziv": "Odluka o promeni granice katastarskih opština Bajina Bašta i Višesava",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1997-02-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/39432323-4c0d-4f59-8415-2b90862eb0dd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/39432323-4c0d-4f59-8415-2b90862eb0dd?lawActId=416966",
+    "pis_guid": "39432323-4c0d-4f59-8415-2b90862eb0dd",
+    "pis_id": 416966,
+    "verzija_guid": "FA7F6CB7-E38C-47AD-904F-B6078CC31AA5",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1997/3/2",
+    "glasnici_u_pis": [
+      "3/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0f69e5bda525e3cb4b09221c1dd6bc46593a2faedb80f59d1c0e9d1f0b0ce297",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

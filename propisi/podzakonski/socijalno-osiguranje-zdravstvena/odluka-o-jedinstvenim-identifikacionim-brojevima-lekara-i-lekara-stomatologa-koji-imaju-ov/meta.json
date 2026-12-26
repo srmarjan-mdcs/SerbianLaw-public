@@ -1,0 +1,73 @@
+{
+  "id": "odluka-o-jedinstvenim-identifikacionim-brojevima-lekara-i-lekara-stomatologa-koji-imaju-ov",
+  "naziv": "Odluka o jedinstvenim identifikacionim brojevima lekara i lekara stomatologa koji imaju ovlašćenje za propisivanje lekova na recept na teret sredstava zdravstvenog osiguranja",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor Republičkog zavoda za zdravstveno osiguranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenom-osiguranju",
+      "clanovi": [
+        "69",
+        "100"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "4. Zdravstveno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-02-26"
+    },
+    {
+      "broj": "44/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-05-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b4039104-8911-48f9-b3bc-9d6a6eb3f44d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b4039104-8911-48f9-b3bc-9d6a6eb3f44d?lawActId=407843",
+    "pis_guid": "b4039104-8911-48f9-b3bc-9d6a6eb3f44d",
+    "pis_id": 407843,
+    "verzija_guid": "C87D3D8E-B4D2-4BA2-9179-871A62CB4821",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2002/9/2",
+    "glasnici_u_pis": [
+      "9/2002",
+      "44/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ece4549ddd9ea1969563155146f4cdc1f2b848fdb59e3137ee6ae2eb84a3effb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

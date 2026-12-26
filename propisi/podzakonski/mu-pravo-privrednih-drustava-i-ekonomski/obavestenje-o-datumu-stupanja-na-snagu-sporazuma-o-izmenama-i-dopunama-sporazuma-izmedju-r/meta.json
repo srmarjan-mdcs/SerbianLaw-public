@@ -1,0 +1,71 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sporazuma-o-izmenama-i-dopunama-sporazuma-izmedju-r",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sporazuma o izmenama i dopunama Sporazuma između Republike Srbije i Republike Italije o kreditu za realizaciju programa „Kredit za pomoć malim i srednjim preduzećima preko domaćeg bankarskog sektora i podršku lokalnom razvoju kroz javna komunalna preduzeća”",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IX PRAVO PRIVREDNIH DRUŠTAVA I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Strana ulaganja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dd2e6374-46e0-44a0-9f6c-10e5569ab6f6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dd2e6374-46e0-44a0-9f6c-10e5569ab6f6?lawActId=410976",
+    "pis_guid": "dd2e6374-46e0-44a0-9f6c-10e5569ab6f6",
+    "pis_id": 410976,
+    "verzija_guid": "C9C5057F-E5E1-4671-9341-D55DF9A55D12",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2015/4/2",
+    "glasnici_u_pis": [
+      "4/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2adee101652afda6c68a367ab8a17001585975e87439a9847a48b75dd7e223ad",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 708 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

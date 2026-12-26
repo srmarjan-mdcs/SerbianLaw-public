@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-povecanju-cena-za-proteticka-i-ortoticka-sredstva-ocna-i-slusna-pomagala",
+  "naziv": "Odluka o povećanju cena za protetička i ortotička sredstva, očna i slušna pomagala",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor Republičkog zavoda za zdravstveno osiguranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenom-osiguranju",
+      "clanovi": [
+        "100"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "4. Zdravstveno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-01-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e7a6302a-d49d-44ad-842a-9755101ba96a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e7a6302a-d49d-44ad-842a-9755101ba96a?lawActId=407844",
+    "pis_guid": "e7a6302a-d49d-44ad-842a-9755101ba96a",
+    "pis_id": 407844,
+    "verzija_guid": "6087CE87-54E3-4AB0-912B-8CF11BB8CC28",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2001/6/2",
+    "glasnici_u_pis": [
+      "6/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ffadf4603fcf223c6c99453106701f475bf473a24fdcf59d5a3ac80f4203b0c8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-racunovodstvenom-otpisu-bilansne-aktive-banke",
+  "naziv": "Odluka o računovodstvenom otpisu bilansne aktive banke",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bankama",
+      "clanovi": [
+        "31"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "2. Banke i druge finansijske organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "77/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-08-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "77/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ea55ee75-95c8-4576-b2c7-2a5f053aab64",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ea55ee75-95c8-4576-b2c7-2a5f053aab64?lawActId=423707",
+    "pis_guid": "ea55ee75-95c8-4576-b2c7-2a5f053aab64",
+    "pis_id": 423707,
+    "verzija_guid": "52FCEF37-2A6A-4CBB-81D1-AF2C7B0AFFF9",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2017/77/4",
+    "glasnici_u_pis": [
+      "77/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1a8c9f4d956803630b51887fca23a412941e16505b8b268bbff07a6d039b46a0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

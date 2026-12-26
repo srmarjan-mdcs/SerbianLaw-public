@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-otvaranju-granicnog-prelaza-mokra-gora-prema-bosni-i-hercegovini",
+  "naziv": "Odluka o otvaranju graničnog prelaza „Mokra Gora“ prema Bosni i Hercegovini",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "10",
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "7. Državna granica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2008-04-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/2008",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e64ce7d4-bae4-40f5-808a-dab4fb01ac2b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e64ce7d4-bae4-40f5-808a-dab4fb01ac2b?lawActId=425097",
+    "pis_guid": "e64ce7d4-bae4-40f5-808a-dab4fb01ac2b",
+    "pis_id": 425097,
+    "verzija_guid": "B8548672-D21E-4E33-8343-57B3B8FB6C8F",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2008/37/2",
+    "glasnici_u_pis": [
+      "37/2008"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cc7f01dfa7a1cc4f4d5b5b5b50a1d9b9425c90efb8de81db077b74dd582d804f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

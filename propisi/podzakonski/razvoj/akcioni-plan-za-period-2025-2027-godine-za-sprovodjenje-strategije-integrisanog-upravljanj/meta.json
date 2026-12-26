@@ -1,0 +1,66 @@
+{
+  "id": "akcioni-plan-za-period-2025-2027-godine-za-sprovodjenje-strategije-integrisanog-upravljanj",
+  "naziv": "Akcioni plan za period 2025–2027. godine za sprovođenje Strategije integrisanog upravljanja granicom u Republici Srbiji za period 2022–2027. godine",
+  "vrsta": "akcioni",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "119/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "119/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4ff0a05f-5806-4e65-9ff3-d8d3f843e13a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4ff0a05f-5806-4e65-9ff3-d8d3f843e13a?lawActId=439571",
+    "pis_guid": "4ff0a05f-5806-4e65-9ff3-d8d3f843e13a",
+    "pis_id": 439571,
+    "verzija_guid": "4b78dd82-2aed-4246-9496-b6c81c3573eb",
+    "eli": "/eli/rep/sgrs/vlada/drugiakt/2025/119/2",
+    "glasnici_u_pis": [
+      "119/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "03c1b07ac20811248bf53174c12877d81ba74506c06d9c00a3bf9cee5ef73e97",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

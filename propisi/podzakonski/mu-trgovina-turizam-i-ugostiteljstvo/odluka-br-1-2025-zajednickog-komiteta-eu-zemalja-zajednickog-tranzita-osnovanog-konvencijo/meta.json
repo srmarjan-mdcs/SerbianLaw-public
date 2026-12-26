@@ -1,0 +1,66 @@
+{
+  "id": "odluka-br-1-2025-zajednickog-komiteta-eu-zemalja-zajednickog-tranzita-osnovanog-konvencijo",
+  "naziv": "Odluka br. 1/2025 Zajedničkog komiteta EU – zemalja zajedničkog tranzita osnovanog Konvencijom o pojednostavljenju formalnosti u trgovini robom od 19. septembra 2025. godine u vezi sa pozivom upućenim Crnoj Gori da pristupi toj Konvenciji",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina",
+    "1.1 Akti objavljeni u periodu od 2005."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c7bbafed-3ec5-42e4-8b0c-17b45a580655",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c7bbafed-3ec5-42e4-8b0c-17b45a580655?lawActId=440041",
+    "pis_guid": "c7bbafed-3ec5-42e4-8b0c-17b45a580655",
+    "pis_id": 440041,
+    "verzija_guid": "f4890756-f51d-47ce-aefe-98b047c4032f",
+    "eli": "/eli/rep/mu/ministarstva/odluka/2026/3/1",
+    "glasnici_u_pis": [
+      "3/2026"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2ba59b45d890cc53870792cdfb610d39bb0785e1f0388687d376afe0e8bc9a60",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

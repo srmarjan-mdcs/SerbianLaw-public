@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-utvrdjivanju-stare-i-retke-bibliotecke-gradje-za-kulturno-dobro-od-velikog-znacaj-2-2014",
+  "naziv": "Odluka o utvrđivanju stare i retke bibliotečke građe za kulturno dobro od velikog značaja",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor Narodne biblioteke Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-staroj-i-retkoj-biblioteckoj-gradji",
+      "clanovi": [
+        "33",
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "10. Kultura"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-01-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8cea09be-4d16-431b-b4e4-7262515b74ab",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8cea09be-4d16-431b-b4e4-7262515b74ab?lawActId=424989",
+    "pis_guid": "8cea09be-4d16-431b-b4e4-7262515b74ab",
+    "pis_id": 424989,
+    "verzija_guid": "A9A101B3-CEB4-41D7-8589-CDE5696C061F",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2014/2/1",
+    "glasnici_u_pis": [
+      "2/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "44410a54e85454dea094265b5084f5d4bb9f3337c4f63bf725ebf16e4af42d92",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-osnivanju-osnovne-skole-jovan-jovanovic-zmaj-u-malci",
+  "naziv": "Odluka o osnivanju Osnovne škole „Jovan Jovanović Zmaj” u Malči",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 9. Zakona o osnovnoj školi (\"Službeni glasnik RS\", br. 50/92, 53/93, 67/93,48/94 i 66/94)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "7. Osnovno i predškolsko obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "40/1999",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1999-09-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "40/1999",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dadb2a2c-ba0c-4313-8a03-b5e9347b2924",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dadb2a2c-ba0c-4313-8a03-b5e9347b2924?lawActId=422371",
+    "pis_guid": "dadb2a2c-ba0c-4313-8a03-b5e9347b2924",
+    "pis_id": 422371,
+    "verzija_guid": "D7CA197D-5C88-47DF-A093-C32EC39F1DC8",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1999/40/7",
+    "glasnici_u_pis": [
+      "40/1999"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "26165bd4d97fdba2f41ff6afec8a5c6f0da0425ca2352b9786bf5d92e43d3f38",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

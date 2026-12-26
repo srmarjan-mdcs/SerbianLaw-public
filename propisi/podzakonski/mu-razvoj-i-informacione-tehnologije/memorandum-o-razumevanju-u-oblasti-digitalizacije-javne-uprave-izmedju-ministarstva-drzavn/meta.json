@@ -1,0 +1,61 @@
+{
+  "id": "memorandum-o-razumevanju-u-oblasti-digitalizacije-javne-uprave-izmedju-ministarstva-drzavn",
+  "naziv": "Memorandum o razumevanju u oblasti digitalizacije javne uprave između Ministarstva državne uprave i lokalne samouprave Republike Srbije i Ministarstva za javnu upravu Republike Slovenije",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VIII RAZVOJ I INFORMACIONE TEHNOLOGIJE",
+    "2. Informacione tehnologije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-03-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2264e2c1-7298-49d1-87f3-7ee4980d4ae8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2264e2c1-7298-49d1-87f3-7ee4980d4ae8?lawActId=422064",
+    "pis_guid": "2264e2c1-7298-49d1-87f3-7ee4980d4ae8",
+    "pis_id": 422064,
+    "verzija_guid": "D9A71902-68C5-4F60-940A-93BEFBB8F39F",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2017/1/1",
+    "glasnici_u_pis": [
+      "1/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ca6f3333505b29e8059ccea56be91d1e328ead70c9e0dd1710ebb77b921973cd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

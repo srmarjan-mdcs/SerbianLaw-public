@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-izradi-izmena-i-dopuna-prostornog-plana-podrucja-posebne-namene-infrastrukturnog-2026",
+  "naziv": "Odluka o izradi izmena i dopuna Prostornog plana područja posebne namene infrastrukturnog koridora državnog puta I reda br. 21 Novi Sad – Ruma – Šabac i državnog puta I reda br. 19 Šabac–Loznica",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-01-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b52ed395-8ffa-44b7-80a0-47ee763ce6f1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b52ed395-8ffa-44b7-80a0-47ee763ce6f1?lawActId=439687",
+    "pis_guid": "b52ed395-8ffa-44b7-80a0-47ee763ce6f1",
+    "pis_id": 439687,
+    "verzija_guid": "1ab77e72-8ec5-4e89-b230-47ba2c102b76",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/10/3",
+    "glasnici_u_pis": [
+      "10/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fa137935c17a2111e329f00aa3fc32ee4698d9d7da2a31a2db917a1bcd7c5dbb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

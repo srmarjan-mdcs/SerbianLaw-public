@@ -1,0 +1,66 @@
+{
+  "id": "strucno-uputstvo-za-sprovodjenje-upisa-u-prvu-godinu-studijskih-programa-master-i-doktorsk",
+  "naziv": "Stručno uputstvo za sprovođenje upisa u prvu godinu studijskih programa master i doktorskih studija na visokoškolskim ustanovama čiji je osnivač Republika Srbija za školsku 2026/2027. godinu",
+  "vrsta": "strucno",
+  "donosilac": "Ministar prosvete",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-visokom-obrazovanju",
+      "clanovi": [
+        "100"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "69/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-07-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "69/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/68566d22-735c-42fe-8120-3165d34d872c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/68566d22-735c-42fe-8120-3165d34d872c?lawActId=440416",
+    "pis_guid": "68566d22-735c-42fe-8120-3165d34d872c",
+    "pis_id": 440416,
+    "verzija_guid": "2ad73979-53f7-484d-bd1e-8712fa3ef770",
+    "eli": "/eli/rep/sgrs/ministarstva/uputstvo/2026/69/1",
+    "glasnici_u_pis": [
+      "69/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e9a541cc773c5bdc1672ef401553235ecedd0954b4b7ff19644089309a1b95e5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

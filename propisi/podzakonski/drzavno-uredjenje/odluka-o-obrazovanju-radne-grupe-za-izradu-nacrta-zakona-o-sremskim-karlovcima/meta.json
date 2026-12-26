@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-izradu-nacrta-zakona-o-sremskim-karlovcima",
+  "naziv": "Odluka o obrazovanju Radne grupe za izradu Nacrta zakona o Sremskim Karlovcima",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "78/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-10-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "78/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3d74197c-3b32-41fa-bc58-754b9423eba1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3d74197c-3b32-41fa-bc58-754b9423eba1?lawActId=426832",
+    "pis_guid": "3d74197c-3b32-41fa-bc58-754b9423eba1",
+    "pis_id": 426832,
+    "verzija_guid": "2352400B-0438-4688-8323-851A481446A0",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2018/78/16",
+    "glasnici_u_pis": [
+      "78/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2726e4f9a1876a9e85169f3dd54bb7a2f7fe2537c0b829670410540f91542c8c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

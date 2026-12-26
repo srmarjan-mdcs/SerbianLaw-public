@@ -1,0 +1,63 @@
+{
+  "id": "zakljucak-o-utvrdjivanju-akcionog-plana-za-sprovodjenje-strategije-za-unapredjivanje-poloz",
+  "naziv": "Zaključak (o utvrđivanju Akcionog plana za sprovođenje Strategije za unapređivanje položaja Roma u Republici Srbiji za period do 1. januara 2015. godine)",
+  "vrsta": "zakljucak",
+  "donosilac": "Ha osnovu člana 43. stav 3. Zakona o Vladi („Službeni glasnik PC”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US i 72/12) na predlog Kancelarije za ljudska i manjinska prava, Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "53/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-06-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "53/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a320448b-5497-4cb8-98ad-f3673c1ee9cf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a320448b-5497-4cb8-98ad-f3673c1ee9cf?lawActId=418314",
+    "pis_guid": "a320448b-5497-4cb8-98ad-f3673c1ee9cf",
+    "pis_id": 418314,
+    "verzija_guid": "E3F10058-7783-4692-83A4-E2C46C8198EE",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2013/53/2",
+    "glasnici_u_pis": [
+      "53/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "79b6bbe1901611fcbd917fc2d09293d22c819a6dc298fe1b0946d6aa12e58e81",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (3); njihov tekst je u prilogu, bez podele na odredbe"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

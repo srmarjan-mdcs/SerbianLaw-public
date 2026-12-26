@@ -1,0 +1,82 @@
+{
+  "id": "odluka-o-preuzimanju-osnivackih-prava-nad-muzejom-naivne-i-marginalne-umetnosti-sa-sediste",
+  "naziv": "Odluka o preuzimanju osnivačkih prava nad Muzejom naivne i marginalne umetnosti sa sedištem u Jagodini od grada Jagodine",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-sluzbama",
+      "clanovi": [
+        "4"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kulturi",
+      "clanovi": [
+        "23",
+        "26",
+        "27"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "2. Javne službe i javne ustanove"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-03-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ad0e81b7-9bf4-4d60-8d83-e32c5f86d708",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ad0e81b7-9bf4-4d60-8d83-e32c5f86d708?lawActId=431889",
+    "pis_guid": "ad0e81b7-9bf4-4d60-8d83-e32c5f86d708",
+    "pis_id": 431889,
+    "verzija_guid": "2DA9E1E3-3A3A-4B8B-98AB-7401CACF50B7",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/24/4",
+    "glasnici_u_pis": [
+      "24/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f05e3860d0093250728a828d5d9ddc8557b0660fdd3b9caf027d69e699721290",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

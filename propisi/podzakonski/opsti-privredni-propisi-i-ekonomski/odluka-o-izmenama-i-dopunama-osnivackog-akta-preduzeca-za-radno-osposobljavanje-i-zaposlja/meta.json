@@ -1,0 +1,77 @@
+{
+  "id": "odluka-o-izmenama-i-dopunama-osnivackog-akta-preduzeca-za-radno-osposobljavanje-i-zaposlja",
+  "naziv": "Odluka o izmenama i dopunama osnivačkog akta Preduzeća za radno osposobljavanje i zapošljavanje invalida „Budućnost” sa p.o. Sevojno",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "104"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-profesionalnoj-rehabilitaciji-i-zaposljavanju-osoba-sa-invaliditetom",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-02-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/896703ea-83e2-4aca-bd03-ac8922abe54d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/896703ea-83e2-4aca-bd03-ac8922abe54d?lawActId=418022",
+    "pis_guid": "896703ea-83e2-4aca-bd03-ac8922abe54d",
+    "pis_id": 418022,
+    "verzija_guid": "316AF98C-C7E2-433F-A97C-4C3F8DBA0026",
+    "eli": null,
+    "glasnici_u_pis": [
+      "7/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9af28d24fbedb5115eb35acceef94b680974b5d826a60037e093b4bc7afdd9ef",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

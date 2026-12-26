@@ -1,0 +1,74 @@
+{
+  "id": "uputstvo-za-uredjivanje-glasackog-mesta-za-sprovodjenje-republickog-referenduma",
+  "naziv": "Uputstvo za uređivanje glasačkog mesta za sprovođenje republičkog referenduma",
+  "vrsta": "uputstvo",
+  "donosilac": "Republička izborna komisija",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-referendumu-i-narodnoj-inicijativi",
+      "clanovi": [
+        "21",
+        "79"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "13. Izbori, referendum i narodna inicijativa"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "113/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-11-29"
+    },
+    {
+      "broj": "117/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-12-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "117/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/88a84da3-50cb-4d3e-9111-5edc74ba33be",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/88a84da3-50cb-4d3e-9111-5edc74ba33be?lawActId=433086",
+    "pis_guid": "88a84da3-50cb-4d3e-9111-5edc74ba33be",
+    "pis_id": 433086,
+    "verzija_guid": "933A4D19-84EA-46DF-86C9-E0A96CB743FF",
+    "eli": "/eli/rep/sgrs/izbornakomisija/uputstvo/2021/113/7",
+    "glasnici_u_pis": [
+      "113/2021",
+      "117/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "29c346bf7d49d94743689b72cc3d5c95db518a7681c21ffdba94f12dca2e55bb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

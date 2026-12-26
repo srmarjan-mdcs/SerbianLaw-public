@@ -1,0 +1,72 @@
+{
+  "id": "posebne-uzanse-za-promet-blokova-i-ploca-od-kamena-mermera-i-granita",
+  "naziv": "Posebne uzanse za promet blokova i ploča od kamena, mermera i granita",
+  "vrsta": "posebne",
+  "donosilac": "Savezna privredna komora",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 19 st 3 i 4 Osnovnog zakona o jedinstvenim privrednim komorama i poslovnoj saradnji u privredi („Službeni list FNRJ“, br 28/60, 16/61 i 13/63 „Službeni list SFRJ“, br 10/65)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "11. Opšti obligacioni odnosi, finansijski lizing i faktoring"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/1967",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1967-02-22"
+    },
+    {
+      "broj": "29/1978",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1978-05-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "29/1978",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e9e99223-a229-4c6d-b6d9-f6ab015004ec",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e9e99223-a229-4c6d-b6d9-f6ab015004ec?lawActId=276957",
+    "pis_guid": "e9e99223-a229-4c6d-b6d9-f6ab015004ec",
+    "pis_id": 276957,
+    "verzija_guid": "A2A82910-1691-40DE-926D-74F9AA7E0456",
+    "eli": "/eli/rep/slsfrj/drugeorganizacije/ostalo/1967/9/1",
+    "glasnici_u_pis": [
+      "9/1967",
+      "29/1978"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dbf6ab22c7d0adeced540471f850c0362da9d77b8caed019f44af96a45723c52",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-blizim-uslovima-i-nacinu-vrsenja-nadzora-nad-obavljanjem-poslova-davaoca-lizinga",
+  "naziv": "Odluka o bližim uslovima i načinu vršenja nadzora nad obavljanjem poslova davaoca lizinga",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-finansijskom-lizingu",
+      "clanovi": [
+        "13ž"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "11. Opšti obligacioni odnosi, finansijski lizing i faktoring"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "85/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-11-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "85/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/06a4879d-58a3-40e6-89e2-a29ec0c8ba56",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/06a4879d-58a3-40e6-89e2-a29ec0c8ba56?lawActId=360657",
+    "pis_guid": "06a4879d-58a3-40e6-89e2-a29ec0c8ba56",
+    "pis_id": 360657,
+    "verzija_guid": "325A145E-95D6-42BB-A66E-3B157494C70B",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2011/85/4",
+    "glasnici_u_pis": [
+      "85/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e5089c99954e13ae24cf89edf12bd4d5aebf2cef9e167fc2e6501100b4daff67",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

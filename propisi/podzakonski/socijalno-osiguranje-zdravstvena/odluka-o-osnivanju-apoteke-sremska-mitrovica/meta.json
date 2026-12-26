@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-osnivanju-apoteke-sremska-mitrovica",
+  "naziv": "Odluka o osnivanju Apoteke Sremska Mitrovica",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "3. Osnivački akti zdravstvenih ustanova"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "45/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-12-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "45/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/18bc3ff0-18d1-4d99-a426-8143177b7f06",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/18bc3ff0-18d1-4d99-a426-8143177b7f06?lawActId=425472",
+    "pis_guid": "18bc3ff0-18d1-4d99-a426-8143177b7f06",
+    "pis_id": 425472,
+    "verzija_guid": "FBC2102B-14CE-44D0-AA2B-E9FF7B1FECCD",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1998/45/4",
+    "glasnici_u_pis": [
+      "45/1998"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "74ef6e78d8616ed16decaea7b0a7e0a522b39664a470e551495c9440cd2818c2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-planu-mreze-zdravstvenih-ustanova"
+    ]
+  }
+}

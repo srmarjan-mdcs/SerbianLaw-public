@@ -1,0 +1,75 @@
+{
+  "id": "zakljucak-o-usvajanju-smernica-za-organizovanje-drustvenog-dijaloga",
+  "naziv": "Zaključak o usvajanju Smernica za organizovanje društvenog dijaloga",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "94/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "94/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/57224397-54d4-4433-a4dd-489f8149d0b8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/57224397-54d4-4433-a4dd-489f8149d0b8?lawActId=436377",
+    "pis_guid": "57224397-54d4-4433-a4dd-489f8149d0b8",
+    "pis_id": 436377,
+    "verzija_guid": "057BCB20-7DD9-4197-8B1D-86522CCE0F76",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2023/94/1",
+    "glasnici_u_pis": [
+      "94/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6cae854635101f8bf41546fcd9eceb2d284080e851173a51c49302a44fb72edb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

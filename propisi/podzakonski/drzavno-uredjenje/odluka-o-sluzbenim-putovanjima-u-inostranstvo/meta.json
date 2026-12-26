@@ -1,0 +1,81 @@
+{
+  "id": "odluka-o-sluzbenim-putovanjima-u-inostranstvo",
+  "naziv": "Odluka o službenim putovanjima u inostranstvo",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "2"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/1995",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1995-06-01"
+    },
+    {
+      "broj": "22/1995",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1995-06-23"
+    },
+    {
+      "broj": "24/2001",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2001-04-12"
+    },
+    {
+      "broj": "73/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-06-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "73/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bbc77c82-88b2-47fa-ba56-3d4547660984",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bbc77c82-88b2-47fa-ba56-3d4547660984?lawActId=407759",
+    "pis_guid": "bbc77c82-88b2-47fa-ba56-3d4547660984",
+    "pis_id": 407759,
+    "verzija_guid": "4B3CCFE0-FA11-4840-BD41-4480A82E61FC",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1995/21/1",
+    "glasnici_u_pis": [
+      "21/1995",
+      "22/1995",
+      "24/2001",
+      "73/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "76c34f43b9104e7f9b2d04e9d254879cece90238de9ec895cc2086036c8691b2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

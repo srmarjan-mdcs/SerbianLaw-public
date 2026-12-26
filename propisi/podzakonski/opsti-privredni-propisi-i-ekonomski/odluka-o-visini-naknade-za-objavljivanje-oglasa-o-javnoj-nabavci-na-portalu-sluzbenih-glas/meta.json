@@ -1,0 +1,83 @@
+{
+  "id": "odluka-o-visini-naknade-za-objavljivanje-oglasa-o-javnoj-nabavci-na-portalu-sluzbenih-glas",
+  "naziv": "Odluka o visini naknade za objavljivanje oglasa o javnoj nabavci na Portalu službenih glasila Republike Srbije i baza propisa, u 2026. godini",
+  "vrsta": "odluka",
+  "donosilac": "Nadzorni odbor Javnog preduzeća „Službeni glasnik”",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "pravilnik-o-metodologiji-i-nacinu-utvrdjivanja-troskova-pruzanja-javne-usluge",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "odluka-o-uskladjivanju-poslovanja-javnog-preduzeca-sluzbeni-glasnik-beograd-sa-zakonom-o-j",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-nabavkama",
+      "clanovi": [
+        "105"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "1. Privredna društva, preduzeća i preduzetnici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "87/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-10-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "87/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a8c0b06d-eb65-46e3-9972-947b2cb996d4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a8c0b06d-eb65-46e3-9972-947b2cb996d4?lawActId=439089",
+    "pis_guid": "a8c0b06d-eb65-46e3-9972-947b2cb996d4",
+    "pis_id": 439089,
+    "verzija_guid": "ee38c6a6-d42a-49d0-b153-1a56a8b50d15",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2025/87/2",
+    "glasnici_u_pis": [
+      "87/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "74d5817a12e8b1ddbc649c11d165bca209335c4faa739f7829a31a84e1e3481d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

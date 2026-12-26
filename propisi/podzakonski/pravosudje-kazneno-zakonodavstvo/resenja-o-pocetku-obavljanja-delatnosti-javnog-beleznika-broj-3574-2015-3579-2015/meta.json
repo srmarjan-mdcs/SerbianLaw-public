@@ -1,0 +1,75 @@
+{
+  "id": "resenja-o-pocetku-obavljanja-delatnosti-javnog-beleznika-broj-3574-2015-3579-2015",
+  "naziv": "Rešenja o početku obavljanja delatnosti javnog beležnika (broj 3574/2015 - 3579/2015)",
+  "vrsta": "resenja",
+  "donosilac": "Predsednik Javnobeležničke komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnom-beleznistvu",
+      "clanovi": [
+        "22"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "4. Advokatura, javno beležništvo i besplatna pravna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "72/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/320d55df-4357-4b95-a1cb-a8688207b9ad",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/320d55df-4357-4b95-a1cb-a8688207b9ad?lawActId=418496",
+    "pis_guid": "320d55df-4357-4b95-a1cb-a8688207b9ad",
+    "pis_id": 418496,
+    "verzija_guid": "D470306C-CBAD-474C-93B0-5E88ADA5D5C7",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/resenje/2015/72/6",
+    "glasnici_u_pis": [
+      "72/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2015cd68d4ce278d65fb93ff9f02f0719d029e78bd1d50bd0e3857121e21806d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[72/2015].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (5); njihov tekst je u prilogu, bez podele na odredbe"
+    },
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

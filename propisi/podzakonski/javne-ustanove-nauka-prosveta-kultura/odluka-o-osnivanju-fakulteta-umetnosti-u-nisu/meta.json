@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-osnivanju-fakulteta-umetnosti-u-nisu",
+  "naziv": "Odluka o osnivanju Fakulteta umetnosti u Nišu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 13. stav 1. Zakona o univerzitetu („Službeni glasnik RS”, broj 21/2002)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "64/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-10-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "64/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c01226e9-d6fa-4e19-8d9d-54bf3ee1922c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c01226e9-d6fa-4e19-8d9d-54bf3ee1922c?lawActId=417791",
+    "pis_guid": "c01226e9-d6fa-4e19-8d9d-54bf3ee1922c",
+    "pis_id": 417791,
+    "verzija_guid": "9132E817-FA0A-4C32-A147-D0F7DA7738A0",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2002/64/2",
+    "glasnici_u_pis": [
+      "64/2002"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2de1336a2cb486fafc0acd9a2ff4e3cc6a99b6c66ac42490d3838cd2c29dc5c0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

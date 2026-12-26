@@ -1,0 +1,65 @@
+{
+  "id": "jedinstvena-tarifa-naknada-za-reemitovanje-fonograma-i-na-njima-zabelezenih-interpretacija",
+  "naziv": "Jedinstvena tarifa naknada za reemitovanje fonograma i na njima zabeleženih interpretacija",
+  "vrsta": "jedinstvena",
+  "donosilac": "Organizacija proizvođača fonograma Srbije „OFPS” iz Beograda, Masarikova broj 5/19, i Organizacija za kolektivno ostvarivanje prava interpretatora „PI”, iz Beograda, Majke Jevrosime broj 38 (u daljem tekstu: kolektivne organizacije), zajednički",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-autorskom-i-srodnim-pravima",
+      "clanovi": [
+        "177"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "6. Autorsko i srodna prava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "53/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-06-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "53/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6f65406b-0455-4157-af98-6c4a3253808e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6f65406b-0455-4157-af98-6c4a3253808e?lawActId=420506",
+    "pis_guid": "6f65406b-0455-4157-af98-6c4a3253808e",
+    "pis_id": 420506,
+    "verzija_guid": "E2F607A8-4FCB-4327-8620-1E4314F8F085",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/tarifa/2015/53/1",
+    "glasnici_u_pis": [
+      "53/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "84f87468bd87a72628569bfc3078c180040ff1788a18e9f15baa30f717ada7c3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

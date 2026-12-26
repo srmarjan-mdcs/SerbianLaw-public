@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-emisiji-obveznica-republike-srbije-radi-izmirenja-obaveza-po-osnovu-obestecenja-z-a161c740",
+  "naziv": "Odluka o emisiji obveznica Republike Srbije radi izmirenja obaveza po osnovu obeštećenja za oduzetu imovinu (05 broj 424-8609/2023)",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vracanju-oduzete-imovine-i-obestecenju",
+      "clanovi": [
+        "30",
+        "35"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "3. Eksproprijacija i drugi oblici ograničavanja svojine i vraćanje imovine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "81/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-09-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "81/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a161c740-827b-480f-bb33-a3b09d13fb83",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a161c740-827b-480f-bb33-a3b09d13fb83?lawActId=436056",
+    "pis_guid": "a161c740-827b-480f-bb33-a3b09d13fb83",
+    "pis_id": 436056,
+    "verzija_guid": "F333E437-EBB8-482C-BBA6-9B4D62E487C7",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/81/1",
+    "glasnici_u_pis": [
+      "81/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "002b394c49404ed10bcb1a16108f97553e8c0ec7036092b2d7b89d0b230d592c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "memorandum-o-razumevanju-izmedju-vlade-republike-srbije-i-vlade-republike-uzbekistan-o-sar",
+  "naziv": "Memorandum o razumevanju između Vlade Republike Srbije i Vlade Republike Uzbekistan o saradnji u cilju podrške Srednjem koridoru",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IX PRAVO PRIVREDNIH DRUŠTAVA I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "4. Međunarodna privredna i tehnička saradnja",
+    "4.1 Akti objavljeni u periodu od 2026. do 2035."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-11-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/270c0c0d-8e0f-4c00-9307-84bfb76f8b28",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/270c0c0d-8e0f-4c00-9307-84bfb76f8b28?lawActId=440790",
+    "pis_guid": "270c0c0d-8e0f-4c00-9307-84bfb76f8b28",
+    "pis_id": 440790,
+    "verzija_guid": "974bdf2b-365e-4e00-a933-e9e0b4179821",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2026/8/2",
+    "glasnici_u_pis": [
+      "8/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eb972665654037466618d92be5f0b7dcead4f42b4f94194e1d7d8489c74fa06a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

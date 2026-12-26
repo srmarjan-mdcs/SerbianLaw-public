@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-vodosnabdevanja-opstine-koceljeva",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene vodosnabdevanja opštine Koceljeva sa Mačvanskog regionalnog sistema vodosnabdevanja",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "66/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-07-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "66/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0e85bce0-128a-4fd7-b057-0e811a08aede",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0e85bce0-128a-4fd7-b057-0e811a08aede?lawActId=438883",
+    "pis_guid": "0e85bce0-128a-4fd7-b057-0e811a08aede",
+    "pis_id": 438883,
+    "verzija_guid": "39108c89-b072-456f-bc9b-41d7b0d6b634",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2025/66/3",
+    "glasnici_u_pis": [
+      "66/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bd6156d014fa886f97cb71df03e61dbefd3d0221e7ed100f7e5e7dd9314f592b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

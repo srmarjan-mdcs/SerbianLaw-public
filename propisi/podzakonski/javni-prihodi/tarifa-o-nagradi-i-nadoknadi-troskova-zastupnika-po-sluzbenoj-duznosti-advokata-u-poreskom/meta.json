@@ -1,0 +1,72 @@
+{
+  "id": "tarifa-o-nagradi-i-nadoknadi-troskova-zastupnika-po-sluzbenoj-duznosti-advokata-u-poreskom",
+  "naziv": "Tarifa o nagradi i nadoknadi troškova zastupnika po službenoj dužnosti – advokata u poreskom postupku",
+  "vrsta": "tarifa",
+  "donosilac": "Ministar finansija",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-poreskom-postupku-i-poreskoj-administraciji",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-05-21"
+    },
+    {
+      "broj": "59/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-07-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "59/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/33b696d9-476f-486d-9821-f0e5e7b5bdb1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/33b696d9-476f-486d-9821-f0e5e7b5bdb1?lawActId=416517",
+    "pis_guid": "33b696d9-476f-486d-9821-f0e5e7b5bdb1",
+    "pis_id": 416517,
+    "verzija_guid": "871B80C0-7ABB-4EFE-9CB5-C922558CFF31",
+    "eli": null,
+    "glasnici_u_pis": [
+      "55/2004",
+      "59/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3797d6a1f0940ee213d8a090df10fa3914e44a887cfabece7b4a5dfd6f2089a4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

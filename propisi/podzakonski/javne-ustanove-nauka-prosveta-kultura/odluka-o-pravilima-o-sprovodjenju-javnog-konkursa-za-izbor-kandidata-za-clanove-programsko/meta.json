@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-pravilima-o-sprovodjenju-javnog-konkursa-za-izbor-kandidata-za-clanove-programsko",
+  "naziv": "Odluka o pravilima o sprovođenju javnog konkursa za izbor kandidata za članove Programskog saveta Javne medijske ustanove „Radio-televizija Srbije”",
+  "vrsta": "odluka",
+  "donosilac": "Narodna skupština Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-skupstini",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-medijskim-servisima",
+      "clanovi": [
+        "59"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "9. Informisanje i oglašavanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "132/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-12-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "132/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2005c33d-f7ab-46cb-b017-3fd403088534",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2005c33d-f7ab-46cb-b017-3fd403088534?lawActId=420278",
+    "pis_guid": "2005c33d-f7ab-46cb-b017-3fd403088534",
+    "pis_id": 420278,
+    "verzija_guid": "E6EC2EDB-9681-4789-87EE-5B264937C7E9",
+    "eli": "/eli/rep/sgrs/skupstina/odluka/2014/132/1",
+    "glasnici_u_pis": [
+      "132/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "04f10426b136bae115176e41ae2df402c67b7d4eba131b24873c173f4fd03e1f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

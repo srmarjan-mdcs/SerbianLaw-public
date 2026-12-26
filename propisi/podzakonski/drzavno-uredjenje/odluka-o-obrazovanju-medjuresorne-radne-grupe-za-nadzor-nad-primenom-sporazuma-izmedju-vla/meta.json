@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-obrazovanju-medjuresorne-radne-grupe-za-nadzor-nad-primenom-sporazuma-izmedju-vla",
+  "naziv": "Odluka o obrazovanju Međuresorne radne grupe za nadzor nad primenom Sporazuma između Vlade i predstavnika Štrajkačkog odbora Republičkog geodetskog zavoda, Sindikata JOS RGZ-a i Sindikata Nezavisnost RGZ-a",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-04-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2a5530d1-3fdd-44a3-823c-9c6f47662a76",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2a5530d1-3fdd-44a3-823c-9c6f47662a76?lawActId=428131",
+    "pis_guid": "2a5530d1-3fdd-44a3-823c-9c6f47662a76",
+    "pis_id": 428131,
+    "verzija_guid": "25B1AA24-F971-4155-8251-62E70AD1482F",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/24/1",
+    "glasnici_u_pis": [
+      "24/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6ebbac106796e64c2e625e673fc1d476db948b2855e57432a4846bad2003b45f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "pravilnik-o-nastavnom-planu-i-programu-za-iii-i-iv-godinu-pedagoskih-akademija-za-obrazova",
+  "naziv": "Pravilnik o nastavnom planu i programu za III i IV godinu pedagoških akademija za obrazovanje nastavnika (učitelja)",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "PROPISI IZ OBLASTI PROSVETE",
+    "I OSNOVI OBRAZOVANjA I VASPITANjA, UDžBENICI",
+    "1. Obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "39/1982",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "5/1991",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/1991",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c0860141-97fe-4ba2-a481-f2ad3fa3ec16",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c0860141-97fe-4ba2-a481-f2ad3fa3ec16?lawActId=408067",
+    "pis_guid": "c0860141-97fe-4ba2-a481-f2ad3fa3ec16",
+    "pis_id": 408067,
+    "verzija_guid": "A5D9F763-52E3-42A4-AD65-070FDC52495C",
+    "eli": null,
+    "glasnici_u_pis": [
+      "39/1982",
+      "5/1991"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c299458e71fda726532d725af8009fc2735935003b41bebb89e57f1c022756c0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[39/1982].datum_objave",
+      "sluzbeni_glasnik[5/1991].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    },
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 367 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

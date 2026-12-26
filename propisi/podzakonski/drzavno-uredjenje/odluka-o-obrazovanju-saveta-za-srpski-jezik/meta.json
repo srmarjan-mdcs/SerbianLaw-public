@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-obrazovanju-saveta-za-srpski-jezik",
+  "naziv": "Odluka o obrazovanju Saveta za srpski jezik",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-upotrebi-srpskog-jezika-u-javnom-zivotu-i-zastiti-i-ocuvanju-cirilickog-pisma",
+      "clanovi": [
+        "4"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "5. Službena upotreba jezika i pisama"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-03-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a3c76ddd-5cef-4380-9822-0f31ada33330",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a3c76ddd-5cef-4380-9822-0f31ada33330?lawActId=435246",
+    "pis_guid": "a3c76ddd-5cef-4380-9822-0f31ada33330",
+    "pis_id": 435246,
+    "verzija_guid": "A0B9F6E3-4C74-4C41-99EF-A147D1F006CB",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/21/6",
+    "glasnici_u_pis": [
+      "21/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fc7c617046bd701fffbd40fbaede2d2ffbd88a4fe91ef51695f0826e2d68e999",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

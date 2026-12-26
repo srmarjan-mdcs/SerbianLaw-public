@@ -1,0 +1,104 @@
+{
+  "id": "odluka-o-visini-clanarine-za-clanove-farmaceutske-komore-srbije",
+  "naziv": "Odluka o visini članarine za članove Farmaceutske komore Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Skupština Farmaceutske komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-komorama-zdravstvenih-radnika",
+      "clanovi": [
+        "7",
+        "19"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Statut Farmaceutske komore Srbije",
+      "pis_id": 429830,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "8. Komore zdravstvenih radnika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-01-31"
+    },
+    {
+      "broj": "20/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-03-22"
+    },
+    {
+      "broj": "38/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-03-20"
+    },
+    {
+      "broj": "32/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-04-02"
+    },
+    {
+      "broj": "22/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-03-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "22/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/aac57faa-d0fc-4122-a40d-957ed991ee88",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/aac57faa-d0fc-4122-a40d-957ed991ee88?lawActId=435260",
+    "pis_guid": "aac57faa-d0fc-4122-a40d-957ed991ee88",
+    "pis_id": 435260,
+    "verzija_guid": "43C5D61C-153F-4539-8786-21C2DA2B2A8A",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2017/7/1",
+    "glasnici_u_pis": [
+      "7/2017",
+      "20/2019",
+      "38/2020",
+      "32/2021",
+      "22/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9f4b271fa03091f2d80e9e9c2cd22488135b2d18d3b98055ab9171cf69267e2f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

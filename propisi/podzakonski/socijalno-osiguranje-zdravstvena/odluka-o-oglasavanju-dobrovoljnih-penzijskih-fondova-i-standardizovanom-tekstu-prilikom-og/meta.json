@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-oglasavanju-dobrovoljnih-penzijskih-fondova-i-standardizovanom-tekstu-prilikom-og",
+  "naziv": "Odluka o oglašavanju dobrovoljnih penzijskih fondova i standardizovanom tekstu prilikom oglašavanja",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-dobrovoljnim-penzijskim-fondovima-i-penzijskim-planovima",
+      "clanovi": [
+        "50"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "23/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-03-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "23/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1e7764dd-8d9f-4bcb-8222-a766570a5769",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1e7764dd-8d9f-4bcb-8222-a766570a5769?lawActId=423701",
+    "pis_guid": "1e7764dd-8d9f-4bcb-8222-a766570a5769",
+    "pis_id": 423701,
+    "verzija_guid": "F312882B-251B-44C6-BB74-8ACD882B8CD1",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2006/23/4",
+    "glasnici_u_pis": [
+      "23/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9bdb24041161756d09733eecef4686c4dd908552126567e4d29af5977a31921e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

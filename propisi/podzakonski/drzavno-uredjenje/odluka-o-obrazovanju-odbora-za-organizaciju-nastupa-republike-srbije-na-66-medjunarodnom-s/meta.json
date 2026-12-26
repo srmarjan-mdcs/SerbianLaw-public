@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-obrazovanju-odbora-za-organizaciju-nastupa-republike-srbije-na-66-medjunarodnom-s",
+  "naziv": "Odluka o obrazovanju Odbora za organizaciju nastupa Republike Srbije na 66. Međunarodnom sajmu tehnike i tehničkih dostignuća u Beogradu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-01-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0e914e8b-8b85-4c11-a317-a9344a27979b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0e914e8b-8b85-4c11-a317-a9344a27979b?lawActId=436782",
+    "pis_guid": "0e914e8b-8b85-4c11-a317-a9344a27979b",
+    "pis_id": 436782,
+    "verzija_guid": "3F3DCEE2-BE5A-418E-A9B5-605362BD5E79",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2024/4/4",
+    "glasnici_u_pis": [
+      "4/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "769495c021621807695b7b5b944a08a8f1bf8f0ac533dc32749833ba15224efb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

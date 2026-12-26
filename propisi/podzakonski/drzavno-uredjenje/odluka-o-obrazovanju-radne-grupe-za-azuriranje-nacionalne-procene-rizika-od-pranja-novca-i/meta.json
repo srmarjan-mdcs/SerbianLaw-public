@@ -1,0 +1,76 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-azuriranje-nacionalne-procene-rizika-od-pranja-novca-i",
+  "naziv": "Odluka o obrazovanju Radne grupe za ažuriranje Nacionalne procene rizika od pranja novca i finansiranja terorizma",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-sprecavanju-pranja-novca-i-finansiranja-terorizma",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-03-05"
+    },
+    {
+      "broj": "55/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-06-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "55/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/243312b1-32b9-404a-b9cb-3959b6d584d2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/243312b1-32b9-404a-b9cb-3959b6d584d2?lawActId=437305",
+    "pis_guid": "243312b1-32b9-404a-b9cb-3959b6d584d2",
+    "pis_id": 437305,
+    "verzija_guid": "691d5474-bb39-451a-9aed-43c455084276",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/19/2",
+    "glasnici_u_pis": [
+      "19/2021",
+      "55/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "847ea4b7369687bcf51f4d67b430805e4f81455d0bf134326c8e5bc7d813577e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

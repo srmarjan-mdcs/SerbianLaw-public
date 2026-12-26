@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-utvrdjivanju-zgrade-gimnazije-u-cacku-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju zgrade Gimnazije u Čačku za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2019. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-09-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bb7f7248-c56d-4dcc-af02-37fc9a013293",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bb7f7248-c56d-4dcc-af02-37fc9a013293?lawActId=429036",
+    "pis_guid": "bb7f7248-c56d-4dcc-af02-37fc9a013293",
+    "pis_id": 429036,
+    "verzija_guid": "3D2D6AD9-049E-4E0B-8EEB-EEF5DAB20EFD",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/65/3",
+    "glasnici_u_pis": [
+      "65/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "09727e6c4a88e25a06e1b928ab2c8a6077745dc8912e2621885bf42dd2da3403",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

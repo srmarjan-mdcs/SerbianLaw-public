@@ -1,0 +1,67 @@
+{
+  "id": "naredba-o-vrstama-sadnog-materijala-iz-uvoza-i-pracenju-zdravstvenog-stanja-kod-krajnjeg-k",
+  "naziv": "Naredba o vrstama sadnog materijala iz uvoza i praćenju zdravstvenog stanja kod krajnjeg korisnika",
+  "vrsta": "naredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 32. st. 1. i 3. Zakona o zaštiti bilja (“Službeni list SRJ”, br. 24/98), savezni ministar za poljoprivredu donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/1999",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1999-02-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/1999",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/91772dce-e407-4a19-997d-18a8a1b28239",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/91772dce-e407-4a19-997d-18a8a1b28239?lawActId=425759",
+    "pis_guid": "91772dce-e407-4a19-997d-18a8a1b28239",
+    "pis_id": 425759,
+    "verzija_guid": "928B49E3-6C53-4A73-AF57-10757B26F1DC",
+    "eli": "/eli/rep/slsrj/ministarstva/naredba/1999/8/2",
+    "glasnici_u_pis": [
+      "8/1999"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "da6089f390b428f6eb15cbc31b25329b8091f77cd5873d10a0d02004ff320ad8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

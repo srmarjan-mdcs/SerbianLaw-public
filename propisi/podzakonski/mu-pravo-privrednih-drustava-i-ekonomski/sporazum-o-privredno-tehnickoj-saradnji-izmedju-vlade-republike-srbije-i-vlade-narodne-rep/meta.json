@@ -1,0 +1,62 @@
+{
+  "id": "sporazum-o-privredno-tehnickoj-saradnji-izmedju-vlade-republike-srbije-i-vlade-narodne-rep",
+  "naziv": "Sporazum o privredno-tehničkoj saradnji između Vlade Republike Srbije i Vlade Narodne Republike Kine",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IX PRAVO PRIVREDNIH DRUŠTAVA I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "4. Međunarodna privredna i tehnička saradnja",
+    "4.2 Akti objavljeni u periodu od 2016. do 2025."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-08-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3f5fe7d6-dcdc-413b-801e-43cb80dc2b93",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3f5fe7d6-dcdc-413b-801e-43cb80dc2b93?lawActId=423641",
+    "pis_guid": "3f5fe7d6-dcdc-413b-801e-43cb80dc2b93",
+    "pis_id": 423641,
+    "verzija_guid": "2B3C7A6B-8D7E-40C8-A6F8-A5FC8C6E5C0C",
+    "eli": null,
+    "glasnici_u_pis": [
+      "5/2017"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "377a56cf1f403b7563a7592e82dbd4ce0fc6e7ef2feb6a8ef222006390fe36e4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

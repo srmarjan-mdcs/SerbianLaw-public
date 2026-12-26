@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-izvrsenje-naloga-iz-presude-evropskog-suda-za-ljudska",
+  "naziv": "Odluka o obrazovanju Radne grupe za izvršenje naloga iz presude Evropskog suda za ljudska prava i rešavanje pitanja javnog duga Autonomne pokrajine Kosovo i Metohija",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "137/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-12-16"
+    },
+    {
+      "broj": "84/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-11-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "84/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b3148ba5-ee50-46dc-8562-f06ca573fed5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b3148ba5-ee50-46dc-8562-f06ca573fed5?lawActId=426924",
+    "pis_guid": "b3148ba5-ee50-46dc-8562-f06ca573fed5",
+    "pis_id": 426924,
+    "verzija_guid": "5B71817D-A313-40FE-8E12-4A5CD338690F",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2014/137/1",
+    "glasnici_u_pis": [
+      "137/2014",
+      "84/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2c08965d9b771f8422e469724f6476959694fb3f4ec4bd3b0219d5b098f7b000",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

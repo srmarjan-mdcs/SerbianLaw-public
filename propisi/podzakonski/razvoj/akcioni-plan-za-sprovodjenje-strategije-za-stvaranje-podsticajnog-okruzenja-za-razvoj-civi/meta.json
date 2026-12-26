@@ -1,0 +1,76 @@
+{
+  "id": "akcioni-plan-za-sprovodjenje-strategije-za-stvaranje-podsticajnog-okruzenja-za-razvoj-civi",
+  "naziv": "Akcioni plan za sprovođenje Strategije za stvaranje podsticajnog okruženja za razvoj civilnog društva u Republici Srbiji za period od 2022 do 2030. godine, za period 2022–2023. godine",
+  "vrsta": "akcioni",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-09-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fa1a9bdb-748a-43c6-a80a-2d5e88be7f7a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fa1a9bdb-748a-43c6-a80a-2d5e88be7f7a?lawActId=434444",
+    "pis_guid": "fa1a9bdb-748a-43c6-a80a-2d5e88be7f7a",
+    "pis_id": 434444,
+    "verzija_guid": "0D32560C-AD64-48FD-B7B9-7422188BB613",
+    "eli": "/eli/rep/sgrs/vlada/drugiakt/2022/109/1",
+    "glasnici_u_pis": [
+      "109/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "af7e558b4bc92902236924b2008f48999ecb68819bafdb87b683fdc84b52442e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

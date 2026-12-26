@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-utvrdjivanju-zgrade-u-strosmajerovoj-ulici-broj-8-u-subotici-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju zgrade u Štrosmajerovoj ulici broj 8 u Subotici za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2001. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-08-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/db367002-42e0-4293-a13c-83cd0bf46248",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/db367002-42e0-4293-a13c-83cd0bf46248?lawActId=420861",
+    "pis_guid": "db367002-42e0-4293-a13c-83cd0bf46248",
+    "pis_id": 420861,
+    "verzija_guid": "F3C7C66F-92E9-4C25-90D4-7D93820048F8",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2001/48/12",
+    "glasnici_u_pis": [
+      "48/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b9eb4ca267b512e5f8aae99f69021ec6ca13d2ce723a78328d011b3f2ee320eb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

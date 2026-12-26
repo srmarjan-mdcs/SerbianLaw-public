@@ -1,0 +1,73 @@
+{
+  "id": "odluka-da-se-ne-izradjuje-strateska-procena-uticaja-na-zivotnu-sredinu-osnova-gazdovanja-s",
+  "naziv": "Odluka da se ne izrađuje strateška procena uticaja na životnu sredinu Osnova gazdovanja šumama u državnom vlasništvu za gazdinske jedinice",
+  "vrsta": "odluka",
+  "donosilac": "Nadzorni odbor JP „Nacionalni park Fruška gora”",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "14",
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-sumama",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "92/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-10-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3524f9bb-1763-42ad-a5da-7d5e036bc0b0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3524f9bb-1763-42ad-a5da-7d5e036bc0b0?lawActId=424112",
+    "pis_guid": "3524f9bb-1763-42ad-a5da-7d5e036bc0b0",
+    "pis_id": 424112,
+    "verzija_guid": "52F38905-D1CD-45E4-8522-826EC1FBC079",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2017/92/1",
+    "glasnici_u_pis": [
+      "92/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "be378c86510fbed9fbe68b8ee457717b1ad2431f50bb842635b8bff298547cfc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

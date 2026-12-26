@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-ucesce-u-pregovorima-sa-privremenim-institucijama-samo",
+  "naziv": "Odluka o obrazovanju Radne grupe za učešće u pregovorima sa privremenim institucijama samouprave u Prištini o formiranju Zajednice srpskih opština",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-06-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/47a88407-a839-4ed5-b82c-7151d0750db0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/47a88407-a839-4ed5-b82c-7151d0750db0?lawActId=410105",
+    "pis_guid": "47a88407-a839-4ed5-b82c-7151d0750db0",
+    "pis_id": 410105,
+    "verzija_guid": "36CBF223-BE94-4743-B933-724A5822134E",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2015/51/1",
+    "glasnici_u_pis": [
+      "51/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "be074c618fd7a329f0f557c04b03dc3400b89c7ac854d10a6af6ebde7b7a4c0c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

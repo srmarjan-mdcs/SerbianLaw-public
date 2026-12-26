@@ -1,0 +1,109 @@
+{
+  "id": "metodologija-za-odredjivanje-cene-prirodnog-gasa-za-javno-snabdevanje",
+  "naziv": "Metodologija za određivanje cene prirodnog gasa za javno snabdevanje",
+  "vrsta": "metodologija",
+  "donosilac": "Savet Agencije za energetiku Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "uredba-o-uslovima-isporuke-i-snabdevanja-prirodnim-gasom",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "46",
+        "67"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "75/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-07-21"
+    },
+    {
+      "broj": "105/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-12-26"
+    },
+    {
+      "broj": "108/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-12-29"
+    },
+    {
+      "broj": "29/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-03-24"
+    },
+    {
+      "broj": "78/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-07-13"
+    },
+    {
+      "broj": "57/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-07-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "57/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/14697528-c7e0-476f-b0fa-fa5bf8fbc361",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/14697528-c7e0-476f-b0fa-fa5bf8fbc361?lawActId=435731",
+    "pis_guid": "14697528-c7e0-476f-b0fa-fa5bf8fbc361",
+    "pis_id": 435731,
+    "verzija_guid": "00D62123-BD9A-441E-8D40-ECD11AB754DE",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/ostalo/2014/75/1",
+    "glasnici_u_pis": [
+      "75/2014",
+      "105/2016",
+      "108/2016",
+      "29/2017",
+      "78/2022",
+      "57/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a578bf2d627c6a7fd939c6299b207920d77432b0b40255c28a3da22ad3d133d9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

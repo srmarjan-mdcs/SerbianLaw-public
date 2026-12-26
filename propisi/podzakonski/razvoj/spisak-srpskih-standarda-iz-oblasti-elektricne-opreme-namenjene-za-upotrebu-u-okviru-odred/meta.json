@@ -1,0 +1,74 @@
+{
+  "id": "spisak-srpskih-standarda-iz-oblasti-elektricne-opreme-namenjene-za-upotrebu-u-okviru-odred",
+  "naziv": "Spisak srpskih standarda iz oblasti električne opreme namenjene za upotrebu u okviru određenih granica napona",
+  "vrsta": "spisak",
+  "donosilac": "Ministar privrede",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "pravilnik-o-elektricnoj-opremi-namenjenoj-za-upotrebu-u-okviru-odredjenih-granica-napona",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-tehnickim-zahtevima-za-proizvode-i-ocenjivanju-usaglasenosti",
+      "clanovi": [
+        "7"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "2. Tehnički zahtevi za proizvode i ocenjivanje usaglašenosti"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-08-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "72/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/818319d5-3112-4f97-8146-0a130dcc7b38",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/818319d5-3112-4f97-8146-0a130dcc7b38?lawActId=440459",
+    "pis_guid": "818319d5-3112-4f97-8146-0a130dcc7b38",
+    "pis_id": 440459,
+    "verzija_guid": "582fd1a9-fb02-44a8-b3cd-98a86342cbc4",
+    "eli": "/eli/rep/sgrs/ministarstva/spisak/2026/72/1",
+    "glasnici_u_pis": [
+      "72/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c4275366723309e6826df3ab9d17d3b7391214227c9c1cd2c81708c9496f95a1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

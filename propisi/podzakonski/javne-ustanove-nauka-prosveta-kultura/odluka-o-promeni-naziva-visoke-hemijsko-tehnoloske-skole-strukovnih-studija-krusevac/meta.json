@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-promeni-naziva-visoke-hemijsko-tehnoloske-skole-strukovnih-studija-krusevac",
+  "naziv": "Odluka o promeni naziva Visoke hemijsko-tehnološke škole strukovnih studija – Kruševac",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-visokom-obrazovanju",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "85/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-10-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "85/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/59c3e1fa-04e3-4c78-84b4-842cd0f45655",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/59c3e1fa-04e3-4c78-84b4-842cd0f45655?lawActId=417775",
+    "pis_guid": "59c3e1fa-04e3-4c78-84b4-842cd0f45655",
+    "pis_id": 417775,
+    "verzija_guid": "D2EBF7E7-9B42-4C4C-A03A-79094977B822",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2015/85/2",
+    "glasnici_u_pis": [
+      "85/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f4f884f427c04cf039d103d14a37ca7befa10fe421ae7b3d7cad2e0d16e2b412",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

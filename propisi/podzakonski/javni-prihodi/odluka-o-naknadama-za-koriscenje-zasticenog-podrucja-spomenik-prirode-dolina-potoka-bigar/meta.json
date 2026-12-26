@@ -1,0 +1,97 @@
+{
+  "id": "odluka-o-naknadama-za-koriscenje-zasticenog-podrucja-spomenik-prirode-dolina-potoka-bigar",
+  "naziv": "Odluka o naknadama za korišćenje zaštićenog područja Spomenik prirode „Dolina potoka Bigar”",
+  "vrsta": "odluka",
+  "donosilac": "Nadzorni odbor Javnog preduzeća za gazdovanje šumama „Srbijašume”",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "uredba-o-proglasenju-spomenika-prirode-dolina-potoka-bigar",
+      "clanovi": [
+        "6"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-preduzecima",
+      "clanovi": [
+        "22"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "68"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-naknadama-za-koriscenje-javnih-dobara",
+      "clanovi": [
+        "107",
+        "109"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "3. Takse i druge dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "29/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-04-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "29/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/08173d87-b530-444b-9951-094d9c9b12a5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/08173d87-b530-444b-9951-094d9c9b12a5?lawActId=438488",
+    "pis_guid": "08173d87-b530-444b-9951-094d9c9b12a5",
+    "pis_id": 438488,
+    "verzija_guid": "54306cd3-c6c9-497c-82a1-fa3274f8ec47",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2025/29/16",
+    "glasnici_u_pis": [
+      "29/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7700cf60202c0606deb3c7d7ea6564098a9c190170071756550f90a01d200af3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

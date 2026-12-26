@@ -1,0 +1,72 @@
+{
+  "id": "spisak-pravnih-lica-ovlascenih-da-vrse-kontrolu-kvaliteta-poljoprivrednih-i-prehrambenih-p",
+  "naziv": "Spisak pravnih lica ovlašćenih da vrše kontrolu kvaliteta poljoprivrednih i prehrambenih proizvoda i njihovih prerađevina koji se izvoze",
+  "vrsta": "spisak",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 6. Zakona o kontroli kvaliteta poljoprivrednih i prehrambenih proizvoda u spoljnotrgovinskom prometu („Službeni list SRJ\", br. 12/95, 28/96 i 59/98), Ministarstvo poljoprivrede, šumarstva i vodoprivrede objavljuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "4. Kvalitet predmeta opšte upotrebe i životnih namirnica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "120/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "120/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1003f717-5ce4-4c69-8987-0c5b83f3ce3c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1003f717-5ce4-4c69-8987-0c5b83f3ce3c?lawActId=418382",
+    "pis_guid": "1003f717-5ce4-4c69-8987-0c5b83f3ce3c",
+    "pis_id": 418382,
+    "verzija_guid": "9252F8A7-7591-49A0-A6D3-B3BDEBEFE61C",
+    "eli": "/eli/rep/sgrs/ministarstva/spisak/2004/120/1",
+    "glasnici_u_pis": [
+      "120/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d99f0e28e8c4e0a8a11a0385e0b9c62b009ef99baf7ac06106ef13257e8bbb61",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[120/2004].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

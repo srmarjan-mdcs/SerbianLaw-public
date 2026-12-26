@@ -1,0 +1,78 @@
+{
+  "id": "odluka-o-stavljanju-van-snage-odluke-o-izboru-predsednika-i-clanova-saveta-narodne-banke-s",
+  "naziv": "Odluka o stavljanju van snage Odluke o izboru predsednika i članova Saveta Narodne banke Srbije",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 116. stav 2. i člana 130. Poslovnika Narodneskupštine Republike Srbije („Službeni glasnik RS”, br. 32/02 – Prečišćeni tekst, 57/03 i 12/04), Narodna skupština Republike Srbije, na sednici Trećeg vanrednog zasedanja u 2004. godini, održanoj 25. februara 2004. godine, donela je",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "6. Narodna skupština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-02-25"
+    },
+    {
+      "broj": "83/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-07-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "83/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/30602f75-ad34-4692-8c72-72af0ecba2df",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/30602f75-ad34-4692-8c72-72af0ecba2df?lawActId=420257",
+    "pis_guid": "30602f75-ad34-4692-8c72-72af0ecba2df",
+    "pis_id": 420257,
+    "verzija_guid": "CF25AFB4-D7B2-467C-8E81-BAAF1EF3352F",
+    "eli": "/eli/rep/sgrs/skupstina/odluka/2004/17/1",
+    "glasnici_u_pis": [
+      "17/2004",
+      "83/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "28000a15d12886c283d518927b92722f86a778ae5edadec771571fe4212300b5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 820 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

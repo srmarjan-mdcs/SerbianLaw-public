@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-otvaranju-ambasade-republike-srbije-u-drzavi-katar",
+  "naziv": "Odluka o otvaranju Ambasade Republike Srbije u Državi Katar",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "86/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-11-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "86/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/87d731e5-a70d-405c-a27d-cf9d267de3df",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/87d731e5-a70d-405c-a27d-cf9d267de3df?lawActId=418974",
+    "pis_guid": "87d731e5-a70d-405c-a27d-cf9d267de3df",
+    "pis_id": 418974,
+    "verzija_guid": "69D123BE-A73A-4E4B-931E-F267EB4B7C16",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2010/86/1",
+    "glasnici_u_pis": [
+      "86/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bda3d30884975834c79de41f7fbdf434511bfc261b57a3f74aa3c13d1159a84a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 742 znakova"
+    }
+  ]
+}

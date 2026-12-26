@@ -1,0 +1,62 @@
+{
+  "id": "okvirni-sporazum-izmedju-ministarstva-privrede-republike-srbije-i-nacionalne-komisije-za-r",
+  "naziv": "Okvirni sporazum između Ministarstva privrede Republike Srbije i Nacionalne komisije za razvoj i reforme Narodne Republike Kine o razvoju saradnje u oblasti proizvodnih kapaciteta",
+  "vrsta": "okvirni",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IX PRAVO PRIVREDNIH DRUŠTAVA I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "4. Međunarodna privredna i tehnička saradnja",
+    "4.2 Akti objavljeni u periodu od 2016. do 2025."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-11-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e0e88c63-0a81-446f-8595-67c642f27728",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e0e88c63-0a81-446f-8595-67c642f27728?lawActId=418558",
+    "pis_guid": "e0e88c63-0a81-446f-8595-67c642f27728",
+    "pis_id": 418558,
+    "verzija_guid": "CACE3B7E-B3CA-4847-9FCD-A783B9B6A22A",
+    "eli": "/eli/rep/mu/ministarstva/sporazum/2016/10/1",
+    "glasnici_u_pis": [
+      "10/2016"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "62a4c05d71e400727ce506a8a86489e30c014bb58edbfc4adc6472a56e2bc8e7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

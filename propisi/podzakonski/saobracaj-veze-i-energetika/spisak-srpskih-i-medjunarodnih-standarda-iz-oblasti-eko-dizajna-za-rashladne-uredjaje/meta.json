@@ -1,0 +1,72 @@
+{
+  "id": "spisak-srpskih-i-medjunarodnih-standarda-iz-oblasti-eko-dizajna-za-rashladne-uredjaje",
+  "naziv": "Spisak srpskih i međunarodnih standarda iz oblasti eko-dizajna za rashladne uređaje",
+  "vrsta": "spisak",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetskoj-efikasnosti-i-racionalnoj-upotrebi-energije",
+      "clanovi": [
+        "67"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "69/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-08-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "69/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/58714a94-0fd2-4f51-9c10-8cfddcb27940",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/58714a94-0fd2-4f51-9c10-8cfddcb27940?lawActId=437488",
+    "pis_guid": "58714a94-0fd2-4f51-9c10-8cfddcb27940",
+    "pis_id": 437488,
+    "verzija_guid": "88d38035-9f4f-4aa4-b619-839b887d6606",
+    "eli": "/eli/rep/sgrs/ministarstva/spisak/2024/69/1",
+    "glasnici_u_pis": [
+      "69/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3ace0c9391af241cb7b84bac2986203aea72a8271b33405a6664fc4f63d7fad3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 945 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

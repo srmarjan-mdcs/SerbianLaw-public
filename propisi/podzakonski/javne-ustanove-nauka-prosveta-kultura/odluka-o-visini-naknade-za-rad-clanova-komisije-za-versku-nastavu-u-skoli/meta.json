@@ -1,0 +1,76 @@
+{
+  "id": "odluka-o-visini-naknade-za-rad-clanova-komisije-za-versku-nastavu-u-skoli",
+  "naziv": "Odluka o visini naknade za rad članova Komisije za versku nastavu u školi",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja",
+      "clanovi": [
+        "67a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "1. Osnovi obrazovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "81/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-09-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "81/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/357a67c9-d27c-4921-bf0d-23ab264d3fdb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/357a67c9-d27c-4921-bf0d-23ab264d3fdb?lawActId=439032",
+    "pis_guid": "357a67c9-d27c-4921-bf0d-23ab264d3fdb",
+    "pis_id": 439032,
+    "verzija_guid": "62918ada-8fb9-488e-8ece-adaa4ba8f633",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2025/81/3",
+    "glasnici_u_pis": [
+      "81/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5444ca53015be3aaac11b30dabd560d045cd351f01a8dec0d9545b3c6ec26c5f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 942 znakova"
+    }
+  ]
+}

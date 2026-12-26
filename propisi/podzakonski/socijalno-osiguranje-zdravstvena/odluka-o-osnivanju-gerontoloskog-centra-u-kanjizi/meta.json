@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-osnivanju-gerontoloskog-centra-u-kanjizi",
+  "naziv": "Odluka o osnivanju Gerontološkog centra u Kanjiži",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-socijalnoj-zastiti",
+      "clanovi": [
+        "79"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "10. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-06-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2d3102f0-5a09-43e0-9d7f-59dc051c1864",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2d3102f0-5a09-43e0-9d7f-59dc051c1864?lawActId=416798",
+    "pis_guid": "2d3102f0-5a09-43e0-9d7f-59dc051c1864",
+    "pis_id": 416798,
+    "verzija_guid": "A3F5A4BE-6B45-4C06-9377-1AE6996709B2",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1998/21/6",
+    "glasnici_u_pis": [
+      "21/1998"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "808b24465eda64beb99298a18c80eecf1908d314b7e0cd92b5c8d3ca01cdd629",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

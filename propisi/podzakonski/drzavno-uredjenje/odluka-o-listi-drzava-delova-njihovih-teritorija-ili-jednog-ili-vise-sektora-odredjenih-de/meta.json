@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-listi-drzava-delova-njihovih-teritorija-ili-jednog-ili-vise-sektora-odredjenih-de",
+  "naziv": "Odluka o Listi država, delova njihovih teritorija ili jednog ili više sektora određenih delatnosti u tim državama i međunarodnih organizacija u kojima se smatra da je obezbeđen primereni nivo zaštite podataka o ličnosti",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zastiti-podataka-o-licnosti",
+      "clanovi": [
+        "64"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-08-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "55/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3ea8f64e-fb77-48f9-ac2f-bbeab49008b8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3ea8f64e-fb77-48f9-ac2f-bbeab49008b8?lawActId=428851",
+    "pis_guid": "3ea8f64e-fb77-48f9-ac2f-bbeab49008b8",
+    "pis_id": 428851,
+    "verzija_guid": "3013D228-31EE-40F8-AD9D-F59CDA4E8CC5",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/55/2",
+    "glasnici_u_pis": [
+      "55/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "53a01da385548faa8c935c9be47a668fe5746efabcc762c81870320fb36cb68c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

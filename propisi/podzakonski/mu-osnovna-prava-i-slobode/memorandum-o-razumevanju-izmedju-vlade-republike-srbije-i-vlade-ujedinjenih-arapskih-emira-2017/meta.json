@@ -1,0 +1,61 @@
+{
+  "id": "memorandum-o-razumevanju-izmedju-vlade-republike-srbije-i-vlade-ujedinjenih-arapskih-emira-2017",
+  "naziv": "Memorandum o razumevanju između Vlade Republike Srbije i Vlade Ujedinjenih Arapskih Emirata o osnivanju Mešovitog komiteta za konzularna pitanja",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "2. Spoljna politika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-11-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c4ff4179-508b-4416-b629-fe661318a423",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c4ff4179-508b-4416-b629-fe661318a423?lawActId=424399",
+    "pis_guid": "c4ff4179-508b-4416-b629-fe661318a423",
+    "pis_id": 424399,
+    "verzija_guid": "1469A5B8-EDC8-46EC-A13B-13D70DBA69E0",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2017/11/2",
+    "glasnici_u_pis": [
+      "11/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "feb6586d657f73389bd6b381e27e657c3038359dd39fa1de7d54d0ce36f9e39e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

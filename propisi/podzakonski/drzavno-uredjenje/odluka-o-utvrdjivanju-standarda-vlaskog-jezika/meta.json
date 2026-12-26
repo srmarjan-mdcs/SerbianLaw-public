@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-utvrdjivanju-standarda-vlaskog-jezika",
+  "naziv": "Odluka o utvrđivanju standarda vlaškog jezika",
+  "vrsta": "odluka",
+  "donosilac": "Nacionalni savet Vlaha u Republici Srbiji (u daljem tekstu: Savet)",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "odluka-o-standardizaciji-vlaskog-jezika",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-nacionalnim-savetima-nacionalnih-manjina",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-01-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0e3490a3-68ac-489e-8bce-568c47d0079d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0e3490a3-68ac-489e-8bce-568c47d0079d?lawActId=434997",
+    "pis_guid": "0e3490a3-68ac-489e-8bce-568c47d0079d",
+    "pis_id": 434997,
+    "verzija_guid": "22B2651E-F117-43CD-8B8C-DA0EC388F5BB",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2023/3/1",
+    "glasnici_u_pis": [
+      "3/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b133e170bbfa8ee4d194f1ad5b3fe38e2218db42db17b7cb8e20801af0361996",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

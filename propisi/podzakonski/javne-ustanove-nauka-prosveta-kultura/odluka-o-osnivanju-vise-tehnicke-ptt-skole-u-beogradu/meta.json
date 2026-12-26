@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-osnivanju-vise-tehnicke-ptt-skole-u-beogradu",
+  "naziv": "Odluka o osnivanju Više tehničke PTT škole u Beogradu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 9. stav 1. Zakona o višoj školi („Službeni glasnik RS”, br. 50/92, 39/93, 53/93, 67/93 i 24/96)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-01-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cb261807-5f4e-498d-af1d-7926faadd695",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cb261807-5f4e-498d-af1d-7926faadd695?lawActId=417800",
+    "pis_guid": "cb261807-5f4e-498d-af1d-7926faadd695",
+    "pis_id": 417800,
+    "verzija_guid": "AF5264A8-DB2C-4D79-B675-A66DB075133C",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2003/4/2",
+    "glasnici_u_pis": [
+      "4/2003"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9b65da5464df2c9a9183d94f4804f7290c12ade11e86b11f003b219b62282855",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

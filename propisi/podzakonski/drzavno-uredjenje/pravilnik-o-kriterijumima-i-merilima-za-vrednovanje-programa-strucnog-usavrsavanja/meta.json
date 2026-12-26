@@ -1,0 +1,87 @@
+{
+  "id": "pravilnik-o-kriterijumima-i-merilima-za-vrednovanje-programa-strucnog-usavrsavanja",
+  "naziv": "Pravilnik o kriterijumima i merilima za vrednovanje programa stručnog usavršavanja",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Nacionalne akademije za javnu upravu",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zaposlenima-u-autonomnim-pokrajinama-i-jedinicama-lokalne-samouprave",
+      "clanovi": [
+        "122j"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnim-sluzbenicima",
+      "clanovi": [
+        "97j"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ce156567-5cf2-43e0-9690-38016cd1a468",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ce156567-5cf2-43e0-9690-38016cd1a468?lawActId=427423",
+    "pis_guid": "ce156567-5cf2-43e0-9690-38016cd1a468",
+    "pis_id": 427423,
+    "verzija_guid": "51AE7E02-F79E-41D7-BDFF-77E05DF7AE66",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2018/101/1",
+    "glasnici_u_pis": [
+      "101/2018"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c6cf8196d8296bbd9b4ba19a754b383132b95ff46aeb8ccc22d2c0c0276c4bf6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "ponovljena_numeracija",
+      "opis": "isti broj više puta u tekstu (aneks, dodatak ili greška u aktu), 1 odredaba: 4"
+    }
+  ]
+}

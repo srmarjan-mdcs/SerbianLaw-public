@@ -1,0 +1,71 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sporazuma-o-socijalnoj-sigurnosti-izmedju-republike",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sporazuma o socijalnoj sigurnosti između Republike Srbije i Kanade i Administrativnog dogovora između Ministarstva rada, zapošljavanja i socijalne politike i Ministarstva za ljudske resurse i stručni razvoj za sprovođenje Sporazuma o socijalnoj sigurnosti između Republike Srbije i Kanade",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XVI SOCIJALNA POLITIKA I ZAŠTITA ZDRAVLjA",
+    "3. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-09-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b7b97802-3a19-4bbb-90ed-887fa4eaa8f6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b7b97802-3a19-4bbb-90ed-887fa4eaa8f6?lawActId=411644",
+    "pis_guid": "b7b97802-3a19-4bbb-90ed-887fa4eaa8f6",
+    "pis_id": 411644,
+    "verzija_guid": "358B776B-FBE8-457B-97BF-9EA269E6D6A9",
+    "eli": null,
+    "glasnici_u_pis": [
+      "9/2014"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c750371c9405b7e446876774044799a2cdab97ae87211fd6f715b2f8190b7784",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 698 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

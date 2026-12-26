@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-utvrdjivanju-javnog-preduzeca-za-informisanje-novi-pazar-za-ustanovu-od-posebnog",
+  "naziv": "Odluka o utvrđivanju Javnog preduzeća za informisanje Novi Pazar za ustanovu od posebnog značaja",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 18. stav 1. Zakona o nacionalnim savjetima nacionalnih manjina („Službeni glasnik RS”, br. 72/09, 20/14 – odluka US i 55/14), i člana 22. stav 1. Statuta Bošnjačkog nacionalnog vijeća 14/1-12/2014, od 17. novembra 2014. godine",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "137/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-12-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "137/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1044d818-bb21-4889-8a0f-499f271dc7d6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1044d818-bb21-4889-8a0f-499f271dc7d6?lawActId=416993",
+    "pis_guid": "1044d818-bb21-4889-8a0f-499f271dc7d6",
+    "pis_id": 416993,
+    "verzija_guid": "B8F7F1AA-A26E-4ACA-8771-0843B19A03F3",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/ostalo/2014/137/1",
+    "glasnici_u_pis": [
+      "137/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ba1d7ea0b98c96a172d8e0651b4ed390194bcfe775a1532ce59c3120b7e8a804",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "odluka-o-investiranju-sredstava-osiguranja",
+  "naziv": "Odluka o investiranju sredstava osiguranja",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osiguranju",
+      "clanovi": [
+        "134",
+        "135",
+        "137"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-06-25"
+    },
+    {
+      "broj": "111/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-11"
+    },
+    {
+      "broj": "149/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-12-11"
+    },
+    {
+      "broj": "137/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-12-09"
+    },
+    {
+      "broj": "82/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-10-11"
+    },
+    {
+      "broj": "31/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-04-11"
+    },
+    {
+      "broj": "96/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-10-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "96/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4a9f4156-5d1e-4567-8cbd-d368433e4a74",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4a9f4156-5d1e-4567-8cbd-d368433e4a74?lawActId=440702",
+    "pis_guid": "4a9f4156-5d1e-4567-8cbd-d368433e4a74",
+    "pis_id": 440702,
+    "verzija_guid": "f318b603-6e96-4ca4-a38d-89428a67d532",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2015/55/6",
+    "glasnici_u_pis": [
+      "55/2015",
+      "111/2017",
+      "149/2020",
+      "137/2022",
+      "82/2024",
+      "31/2025",
+      "96/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2075585fb25c8732bf51c8b5b434b3f80062cafdbd5955c9f92dceaaec6e5d64",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

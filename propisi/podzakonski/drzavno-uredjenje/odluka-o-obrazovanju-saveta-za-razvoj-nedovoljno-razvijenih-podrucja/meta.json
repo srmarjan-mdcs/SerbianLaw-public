@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-obrazovanju-saveta-za-razvoj-nedovoljno-razvijenih-podrucja",
+  "naziv": "Odluka o obrazovanju Saveta za razvoj nedovoljno razvijenih područja",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "70/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-09-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "70/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cee1213f-1f70-43b5-b199-812c7d5e8ca8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cee1213f-1f70-43b5-b199-812c7d5e8ca8?lawActId=410173",
+    "pis_guid": "cee1213f-1f70-43b5-b199-812c7d5e8ca8",
+    "pis_id": 410173,
+    "verzija_guid": "D2B19D65-2ED4-44C3-8938-8F92392B9818",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2010/70/5",
+    "glasnici_u_pis": [
+      "70/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9068121fb65ce83c3e084405c2170aed2f1e59084bcede33a55e6154320d8657",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

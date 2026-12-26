@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-pripremanju-detaljnog-prostornog-plana-za-termoelektranu-toplanu-kolubara-b",
+  "naziv": "Odluka o pripremanju Detaljnog prostornog plana za Termoelektranu-toplanu „Kolubara B”",
+  "vrsta": "odluka",
+  "donosilac": "Narodna skupština Republike Srbije na četvrtoj sednci Vanrednog zasedanja od 27. jula 1991. godine",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 22. stav 1. u vezi sa članom 25. stav 4 i člana 67. Zakona o planiranju i uređenju prostora i Prostornom planu Socijalističke Republike Jugoslavije („Službeni glasnik SRS”, broj 44/89)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "39/1991",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1991-07-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "39/1991",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a504dc91-3d30-4dc9-b62a-961b93b40d56",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a504dc91-3d30-4dc9-b62a-961b93b40d56?lawActId=418246",
+    "pis_guid": "a504dc91-3d30-4dc9-b62a-961b93b40d56",
+    "pis_id": 418246,
+    "verzija_guid": "A273FBD1-D1EE-40D2-9E54-3D899F883378",
+    "eli": "/eli/rep/sgrs/skupstina/odluka/1991/39/5",
+    "glasnici_u_pis": [
+      "39/1991"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "93cad8785d9f61d7b8b5edb0ce6a8cdfe290da64b271def65ede33cb78916f76",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

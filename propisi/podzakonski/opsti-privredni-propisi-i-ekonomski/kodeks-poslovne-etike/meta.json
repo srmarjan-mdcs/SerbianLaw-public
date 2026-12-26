@@ -1,0 +1,61 @@
+{
+  "id": "kodeks-poslovne-etike",
+  "naziv": "Kodeks poslovne etike",
+  "vrsta": "kodeks",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "5. Privredne komore"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-01-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/96880942-f50f-4eac-9cc3-1ac4fa7794c5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/96880942-f50f-4eac-9cc3-1ac4fa7794c5?lawActId=419409",
+    "pis_guid": "96880942-f50f-4eac-9cc3-1ac4fa7794c5",
+    "pis_id": 419409,
+    "verzija_guid": "17B417FD-4E06-403E-B4F1-D5F97CCF0DD1",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/kodeks/2006/1/1",
+    "glasnici_u_pis": [
+      "1/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "133c4c7dd883950cf7ad00cfd5735639213978b1ec8c2085ae8276e5bcb4f8fe",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

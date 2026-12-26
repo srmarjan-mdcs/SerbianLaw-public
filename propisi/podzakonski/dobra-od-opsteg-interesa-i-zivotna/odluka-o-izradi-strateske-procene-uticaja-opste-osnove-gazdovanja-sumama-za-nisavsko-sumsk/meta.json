@@ -1,0 +1,85 @@
+{
+  "id": "odluka-o-izradi-strateske-procene-uticaja-opste-osnove-gazdovanja-sumama-za-nisavsko-sumsk",
+  "naziv": "Odluka o izradi Strateške procene uticaja Opšte osnove gazdovanja šumama za Nišavsko šumsko područje (2009–2018) na životnu sredinu",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor Javnog preduzeća za gazdovanje šumama „Srbijašume”",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-sumama",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zastiti-zivotne-sredine",
+      "clanovi": [
+        "36",
+        "35"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "9",
+        "11"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-06-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2a452631-8887-42da-9342-e2de5076dad8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2a452631-8887-42da-9342-e2de5076dad8?lawActId=417077",
+    "pis_guid": "2a452631-8887-42da-9342-e2de5076dad8",
+    "pis_id": 417077,
+    "verzija_guid": "C69305CF-5382-4DDF-B8ED-24F466EEA277",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2010/37/1",
+    "glasnici_u_pis": [
+      "37/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7535cd098144e8535d1c3709f0dbb99a6629f63fb1f3f679cfd42c1ca757c523",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

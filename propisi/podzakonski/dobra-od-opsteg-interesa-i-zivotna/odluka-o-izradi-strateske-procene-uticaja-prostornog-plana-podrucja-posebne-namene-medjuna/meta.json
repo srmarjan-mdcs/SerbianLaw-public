@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-izradi-strateske-procene-uticaja-prostornog-plana-podrucja-posebne-namene-medjuna",
+  "naziv": "Odluka o izradi Strateške procene uticaja Prostornog plana područja posebne namene Međunarodnog plovnog puta E 80 – Dunav (Panevropski koridor VII) na životnu sredinu",
+  "vrsta": "odluka",
+  "donosilac": "Republička agencija za prostorno planiranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "5",
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "23/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-04-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "23/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/76ed0e30-6aa1-4597-b423-dfd352e135df",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/76ed0e30-6aa1-4597-b423-dfd352e135df?lawActId=417086",
+    "pis_guid": "76ed0e30-6aa1-4597-b423-dfd352e135df",
+    "pis_id": 417086,
+    "verzija_guid": "F739210F-26BD-4F1D-882A-46B06D7E5129",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2009/23/2",
+    "glasnici_u_pis": [
+      "23/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3cbe17c27e223f06718e64be0216863797458b0e4851ce7949229fd7c61c63c6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

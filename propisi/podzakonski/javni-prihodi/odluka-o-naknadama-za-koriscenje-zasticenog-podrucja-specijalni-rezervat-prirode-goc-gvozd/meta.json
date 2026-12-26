@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-naknadama-za-koriscenje-zasticenog-podrucja-specijalni-rezervat-prirode-goc-gvozd",
+  "naziv": "Odluka o naknadama za korišćenje zaštićenog područja Specijalni rezervat prirode „Goč–Gvozdac”",
+  "vrsta": "odluka",
+  "donosilac": "Savet Fakulteta",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-naknadama-za-koriscenje-javnih-dobara",
+      "clanovi": [
+        "105",
+        "106",
+        "107",
+        "108",
+        "109",
+        "110"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "3. Takse i druge dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "40/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-06-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "40/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/262670bd-10c8-41f9-a8ee-7b598db90ecb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/262670bd-10c8-41f9-a8ee-7b598db90ecb?lawActId=428545",
+    "pis_guid": "262670bd-10c8-41f9-a8ee-7b598db90ecb",
+    "pis_id": 428545,
+    "verzija_guid": "5E2DB517-284F-4845-A49F-B9349C87F8A8",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2019/40/2",
+    "glasnici_u_pis": [
+      "40/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "486477cd6a4b58e255e862ce5662b10fcc26c7a5442d468563687e6338649b8c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

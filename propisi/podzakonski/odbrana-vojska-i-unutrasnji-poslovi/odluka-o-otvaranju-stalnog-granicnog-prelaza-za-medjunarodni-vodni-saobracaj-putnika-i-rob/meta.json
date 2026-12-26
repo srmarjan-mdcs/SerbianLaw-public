@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-otvaranju-stalnog-granicnog-prelaza-za-medjunarodni-vodni-saobracaj-putnika-i-rob",
+  "naziv": "Odluka o otvaranju stalnog graničnog prelaza za međunarodni vodni saobraćaj putnika i roba sa svim inspekcijskim službama „Sremska Mitrovica”",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-granicnoj-kontroli",
+      "clanovi": [
+        "17"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "7. Državna granica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "58/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-07-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "58/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b529087e-6287-4692-8f7b-5e3ad6a35d69",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b529087e-6287-4692-8f7b-5e3ad6a35d69?lawActId=435753",
+    "pis_guid": "b529087e-6287-4692-8f7b-5e3ad6a35d69",
+    "pis_id": 435753,
+    "verzija_guid": "74F9D8A6-DD3F-4553-9D82-50FC27544657",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/58/6",
+    "glasnici_u_pis": [
+      "58/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b910dceb7df3dbf91ca26f8bba8679f879876ab6dac462f80c10f0fdf5aed777",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-memoranduma-o-razumevanju-izmedju-ministarstva-spol-2021",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Memoranduma o razumevanju između Ministarstva spoljnih poslova Republike Srbije i Ministarstva spoljnih poslova i međunarodne saradnje Republike Italije o zapošljavanju članova porodice diplomatskog, konzularnog i administrativno-tehničkog osoblja",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VII RAD I ZAPOŠLjAVANjE",
+    "1. Rad, zapošljavanje i zaštita na radu"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-09-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c246dbec-8244-4d97-b038-b9938e1f1738",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c246dbec-8244-4d97-b038-b9938e1f1738?lawActId=432739",
+    "pis_guid": "c246dbec-8244-4d97-b038-b9938e1f1738",
+    "pis_id": 432739,
+    "verzija_guid": "1A608C29-FE29-42FE-8B03-D02F8615039F",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2021/17/1",
+    "glasnici_u_pis": [
+      "17/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b8e6d938d4e0324e3f956b4e5443b7e7b471c6ccf99a1bbde2b5f9ce70ffba5d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 676 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "indeksi-potrosackih-cena-za-februar-2026-godine",
+  "naziv": "Indeksi potrošačkih cena za februar 2026. godine",
+  "vrsta": "indeksi",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-stanovanju",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-stanovanju-i-odrzavanju-zgrada",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "3. Stanovanje i održavanje stambenih zgrada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-03-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/67d0fcb8-7fdb-4275-be58-34f189afc691",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/67d0fcb8-7fdb-4275-be58-34f189afc691?lawActId=439846",
+    "pis_guid": "67d0fcb8-7fdb-4275-be58-34f189afc691",
+    "pis_id": 439846,
+    "verzija_guid": "27ed9383-5f04-4f13-a957-8ab1bf7d9255",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/indeks/2026/24/1",
+    "glasnici_u_pis": [
+      "24/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4f949730a5cbc5f06be2392043329a2c763c970b8489dde5b78674e1d4fca22e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 951 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

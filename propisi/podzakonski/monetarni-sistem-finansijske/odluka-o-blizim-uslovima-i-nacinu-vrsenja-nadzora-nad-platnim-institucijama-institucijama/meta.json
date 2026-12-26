@@ -1,0 +1,75 @@
+{
+  "id": "odluka-o-blizim-uslovima-i-nacinu-vrsenja-nadzora-nad-platnim-institucijama-institucijama",
+  "naziv": "Odluka o bližim uslovima i načinu vršenja nadzora nad platnim institucijama, institucijama elektronskog novca i javnim poštanskim operatorom",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-platnim-uslugama",
+      "clanovi": [
+        "175"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Platni sistem i platne usluge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-06-25"
+    },
+    {
+      "broj": "102/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-12-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "102/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1fadb3b2-9929-4491-8f07-51a32b8688ff",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1fadb3b2-9929-4491-8f07-51a32b8688ff?lawActId=438020",
+    "pis_guid": "1fadb3b2-9929-4491-8f07-51a32b8688ff",
+    "pis_id": 438020,
+    "verzija_guid": "b1d31fd7-0a1c-4e76-8c01-385aa2852c50",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2015/55/1",
+    "glasnici_u_pis": [
+      "55/2015",
+      "102/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "05319bbd5db65bb50bc90ee3041d69df09ef1a1c6e8da06c005bdb43395faeab",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

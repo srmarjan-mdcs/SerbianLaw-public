@@ -1,0 +1,65 @@
+{
+  "id": "odluka-o-ukidanju-viza-za-drzavljane-ruske-federacije",
+  "naziv": "Odluka o ukidanju viza za državljane Ruske Federacije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "9. Boravak stranaca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2008-03-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2008",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/53cc3ec2-91a7-489a-b48e-d779527de9d5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/53cc3ec2-91a7-489a-b48e-d779527de9d5?lawActId=407745",
+    "pis_guid": "53cc3ec2-91a7-489a-b48e-d779527de9d5",
+    "pis_id": 407745,
+    "verzija_guid": "783158D6-8A08-4EF6-8418-3A5F7FE4E020",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2008/24/2",
+    "glasnici_u_pis": [
+      "24/2008"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "af6bc1e9015c854ad668a9809f50394d565322689ad2d364e219eb09661694a4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 547 znakova"
+    }
+  ]
+}

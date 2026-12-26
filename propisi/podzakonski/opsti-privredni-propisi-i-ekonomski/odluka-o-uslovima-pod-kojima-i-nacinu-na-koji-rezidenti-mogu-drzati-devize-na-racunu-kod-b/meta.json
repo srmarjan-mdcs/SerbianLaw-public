@@ -1,0 +1,127 @@
+{
+  "id": "odluka-o-uslovima-pod-kojima-i-nacinu-na-koji-rezidenti-mogu-drzati-devize-na-racunu-kod-b",
+  "naziv": "Odluka o uslovima pod kojima i načinu na koji rezidenti mogu držati devize na računu kod banke u inostranstvu",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "14",
+        "34"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-deviznom-poslovanju",
+      "clanovi": [
+        "27"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "8. Devizno poslovanje i strana ulaganja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-04-12"
+    },
+    {
+      "broj": "71/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-08-09"
+    },
+    {
+      "broj": "98/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-11-08"
+    },
+    {
+      "broj": "125/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-11-14"
+    },
+    {
+      "broj": "102/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-12-11"
+    },
+    {
+      "broj": "37/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-05-11"
+    },
+    {
+      "broj": "13/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-02-14"
+    },
+    {
+      "broj": "67/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-08-10"
+    },
+    {
+      "broj": "13/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-02-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/503de846-f82b-453f-9f42-27fea4f4eb71",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/503de846-f82b-453f-9f42-27fea4f4eb71?lawActId=438228",
+    "pis_guid": "503de846-f82b-453f-9f42-27fea4f4eb71",
+    "pis_id": 438228,
+    "verzija_guid": "1c40d1d5-fc78-4857-9497-d4a2f79812cb",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2012/31/3",
+    "glasnici_u_pis": [
+      "31/2012",
+      "71/2013",
+      "98/2013",
+      "125/2014",
+      "102/2015",
+      "37/2018",
+      "13/2020",
+      "67/2023",
+      "13/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2bd84907c8af62dbe328fcfe6ded023f07fc257f57b5508ab96a671177c83d4e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

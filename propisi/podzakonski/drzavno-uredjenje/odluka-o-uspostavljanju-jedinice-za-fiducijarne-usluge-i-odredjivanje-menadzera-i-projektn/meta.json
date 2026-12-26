@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-uspostavljanju-jedinice-za-fiducijarne-usluge-i-odredjivanje-menadzera-i-projektn",
+  "naziv": "Odluka o uspostavljanju Jedinice za fiducijarne usluge i određivanje menadžera i projektnih administratora za Projekat „Pružanje unapređenih usluga na lokalnom nivou“",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "16/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a435e875-7a8c-4b89-9c14-5ad9f87b2d87",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a435e875-7a8c-4b89-9c14-5ad9f87b2d87?lawActId=407743",
+    "pis_guid": "a435e875-7a8c-4b89-9c14-5ad9f87b2d87",
+    "pis_id": 407743,
+    "verzija_guid": "F74935B2-2514-4237-9000-01EF4FE064CC",
+    "eli": null,
+    "glasnici_u_pis": [
+      "16/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "72f262eb9f133c8bc0b35af63b91fa794a4a44881e11d7b3c2d8a6677818f602",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

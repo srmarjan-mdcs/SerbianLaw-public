@@ -1,0 +1,65 @@
+{
+  "id": "sporazum-izmedju-vlade-republike-srbije-i-vlade-madjarske-o-uzajamnom-priznavanju-drzavno",
+  "naziv": "Sporazum između Vlade Republike Srbije i Vlade Mađarske o uzajamnom priznavanju državno priznatih javnih isprava o stečenom nivou obrazovanja izdatih u Republici Srbiji i Mađarskoj",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "1. Obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-09-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/04e97dcf-b3fb-4365-8adc-f5280f4011d2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/04e97dcf-b3fb-4365-8adc-f5280f4011d2?lawActId=429010",
+    "pis_guid": "04e97dcf-b3fb-4365-8adc-f5280f4011d2",
+    "pis_id": 429010,
+    "verzija_guid": "BCD575AB-45CC-463E-8AC2-646E8B964F23",
+    "eli": "/eli/rep/mu/ministarstva/sporazum/2019/10/2",
+    "glasnici_u_pis": [
+      "10/2019"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "87681380dfa6f6632bcd8b68d18aea6917d98afda28cb0c20ab321cb789add55",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

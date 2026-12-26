@@ -1,0 +1,64 @@
+{
+  "id": "odluka-vlade-o-stavljanju-van-snage-odluke-o-obrazovanju-privremenog-organa-grada-zajecara",
+  "naziv": "Odluka Vlade (o stavljanju van snage Odluke o obrazovanju Privremenog organa grada Zaječara i Rešenja o imenovanju predsednika i članova Privremenog organa grada Zaječara)",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-lokalnoj-samoupravi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "17. Teritorijalna organizacija i lokalna samouprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-05-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/98cc9493-e74c-4bc7-836a-b5afecdfdab5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/98cc9493-e74c-4bc7-836a-b5afecdfdab5?lawActId=440153",
+    "pis_guid": "98cc9493-e74c-4bc7-836a-b5afecdfdab5",
+    "pis_id": 440153,
+    "verzija_guid": "b53ee2db-7734-44e5-af2e-d365f4050aec",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/49/3",
+    "glasnici_u_pis": [
+      "49/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "180aed33600a990c9214b256d99e4dbad66525b5d3f190a535979f7fe60a96b9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "strategija-trzisnog-nadzora",
+  "naziv": "Strategija tržišnog nadzora",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina, javne nabavke i zaštita potrošača"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "68/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-09-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "68/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/460b8adf-d7ee-45e2-9498-524bb58900a9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/460b8adf-d7ee-45e2-9498-524bb58900a9?lawActId=419226",
+    "pis_guid": "460b8adf-d7ee-45e2-9498-524bb58900a9",
+    "pis_id": 419226,
+    "verzija_guid": "E6CFA629-269C-4AB7-89E9-4F5720D10048",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2010/68/2",
+    "glasnici_u_pis": [
+      "68/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f5a7f26f7f30968a59db2f478131d0a99eaf9a01fe3b453943ae5690558f9f92",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

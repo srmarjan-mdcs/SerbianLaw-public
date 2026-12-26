@@ -1,0 +1,75 @@
+{
+  "id": "odluka-o-utvrdjivanju-stepena-rizika-izdavaoca-duznickih-dugorocnih-hartija-od-vrednosti-u",
+  "naziv": "Odluka o utvrđivanju stepena rizika izdavaoca dužničkih dugoročnih hartija od vrednosti u koje rezidenti mogu da ulažu u inostranstvu",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "14"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-deviznom-poslovanju",
+      "clanovi": [
+        "13"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "8. Devizno poslovanje i strana ulaganja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "85/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-11-16"
+    },
+    {
+      "broj": "37/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-05-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fe641eae-e2e4-40af-a585-0fe2067c0b36",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fe641eae-e2e4-40af-a585-0fe2067c0b36?lawActId=425896",
+    "pis_guid": "fe641eae-e2e4-40af-a585-0fe2067c0b36",
+    "pis_id": 425896,
+    "verzija_guid": "D10786B2-35AF-4942-B3CE-314F8AEE74AA",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2011/85/1",
+    "glasnici_u_pis": [
+      "85/2011",
+      "37/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d84b2be7a33a04a5de471eca22a01e5a75a47af08c96b90edd13eff2675ecfba",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

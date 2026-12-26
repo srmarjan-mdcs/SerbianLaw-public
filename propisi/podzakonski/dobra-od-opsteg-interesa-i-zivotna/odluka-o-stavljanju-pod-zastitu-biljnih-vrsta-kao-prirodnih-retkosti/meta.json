@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-stavljanju-pod-zastitu-biljnih-vrsta-kao-prirodnih-retkosti",
+  "naziv": "Odluka o stavljanju pod zaštitu biljnih vrsta kao prirodnih retkosti",
+  "vrsta": "odluka",
+  "donosilac": "Izvršno veće Skupštine Socijalističke Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "12. Zaštita prirode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/1990",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1990-03-17"
+    },
+    {
+      "broj": "49/1991",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1991-08-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/1991",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/394e983e-96d0-4999-9879-c4877964ca1c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/394e983e-96d0-4999-9879-c4877964ca1c?lawActId=423334",
+    "pis_guid": "394e983e-96d0-4999-9879-c4877964ca1c",
+    "pis_id": 423334,
+    "verzija_guid": "617894C6-A976-4CE9-9AEC-CF47549DF89B",
+    "eli": "/eli/rep/sgsrs/vlada/odluka/1990/11/2",
+    "glasnici_u_pis": [
+      "11/1990",
+      "49/1991"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f144f7bfae9bf6a3448e5311f27029e23b5dfb120b6cbc1e9905998c147973f5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

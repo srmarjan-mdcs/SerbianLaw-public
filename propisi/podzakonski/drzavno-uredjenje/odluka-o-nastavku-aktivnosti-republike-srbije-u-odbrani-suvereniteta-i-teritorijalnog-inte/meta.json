@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-nastavku-aktivnosti-republike-srbije-u-odbrani-suvereniteta-i-teritorijalnog-inte",
+  "naziv": "Odluka o nastavku aktivnosti Republike Srbije u odbrani suvereniteta i teritorijalnog integriteta Republike Srbije",
+  "vrsta": "odluka",
+  "donosilac": "Imajući u vidu sadržinu mišljenja Međunarodnog suda pravde, Narodna skupština Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "97",
+        "99",
+        "182"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "6. Narodna skupština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-07-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/680ed17f-8b23-4f75-b5d6-83e9187fb39c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/680ed17f-8b23-4f75-b5d6-83e9187fb39c?lawActId=420250",
+    "pis_guid": "680ed17f-8b23-4f75-b5d6-83e9187fb39c",
+    "pis_id": 420250,
+    "verzija_guid": "5D41DBB2-CC44-462E-B0F1-EF3BC1969623",
+    "eli": "/eli/rep/sgrs/skupstina/odluka/2010/51/1",
+    "glasnici_u_pis": [
+      "51/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0eef968500f25038256201e2745a82ffaeeb371d8483cf25163b1dc3ab662df1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

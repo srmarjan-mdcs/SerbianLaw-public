@@ -1,0 +1,95 @@
+{
+  "id": "uputstvo-o-nacinu-pretvaranja-kredita-odobrenih-od-banaka-nosiocima-primarne-poljoprivredn",
+  "naziv": "Uputstvo o načinu pretvaranja kredita odobrenih od banaka nosiocima primarne poljoprivredne proizvodnje i turističke privrede u javni dug federacije",
+  "vrsta": "uputstvo",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-pretvaranju-kredita-odobrenih-od-banaka-nosiocima-primarne-poljoprivredne-proizvod",
+      "clanovi": [
+        "13"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "4. Javni zajmovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-04-10"
+    },
+    {
+      "broj": "31/1998",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1998-06-26"
+    },
+    {
+      "broj": "32/1998",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1998-07-03"
+    },
+    {
+      "broj": "34/1998",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1998-07-17"
+    },
+    {
+      "broj": "63/1998",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1998-12-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/19b0c25c-923a-4848-93b9-476ae581ceb5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/19b0c25c-923a-4848-93b9-476ae581ceb5?lawActId=419996",
+    "pis_guid": "19b0c25c-923a-4848-93b9-476ae581ceb5",
+    "pis_id": 419996,
+    "verzija_guid": "A3FAA19F-5FA4-4124-AE4E-C1E096466089",
+    "eli": "/eli/rep/slsrj/ministarstva/uputstvo/1998/19/1",
+    "glasnici_u_pis": [
+      "19/1998",
+      "31/1998",
+      "32/1998",
+      "34/1998",
+      "63/1998"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fb42f8bcdc10679e738b0d1a7b83f09eda67379076de56602af18d1af2a2d319",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

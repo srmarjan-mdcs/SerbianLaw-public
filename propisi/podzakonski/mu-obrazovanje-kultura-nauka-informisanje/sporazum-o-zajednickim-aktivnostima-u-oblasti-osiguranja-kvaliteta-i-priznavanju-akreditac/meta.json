@@ -1,0 +1,65 @@
+{
+  "id": "sporazum-o-zajednickim-aktivnostima-u-oblasti-osiguranja-kvaliteta-i-priznavanju-akreditac",
+  "naziv": "Sporazum o zajedničkim aktivnostima u oblasti osiguranja kvaliteta i priznavanju akreditacija u visokom obrazovanju",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "1. Obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-09-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/91e85097-e7e1-43c2-b7a6-badf5ce1d25b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/91e85097-e7e1-43c2-b7a6-badf5ce1d25b?lawActId=429007",
+    "pis_guid": "91e85097-e7e1-43c2-b7a6-badf5ce1d25b",
+    "pis_id": 429007,
+    "verzija_guid": "65D7C4CB-FE67-44D0-958A-B78566F51A5C",
+    "eli": "/eli/rep/mu/ministarstva/sporazum/2019/10/3",
+    "glasnici_u_pis": [
+      "10/2019"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7e75d83d4c9de46a3ebf00f14535eb06b842ba7c3fd276fd89bac5d01df801fa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

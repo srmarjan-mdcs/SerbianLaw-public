@@ -1,0 +1,69 @@
+{
+  "id": "resenje-o-pocetku-obavljanja-javnobeleznicke-delatnosti-imenovanog-javnog-beleznika-broj-i-42-2016",
+  "naziv": "Rešenje o početku obavljanja javnobeležničke delatnosti imenovanog javnog beležnika (broj I-1-2213/2016 i I-1-2214/2016)",
+  "vrsta": "resenje",
+  "donosilac": "Predsednik Javnobeležničke komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnom-beleznistvu",
+      "clanovi": [
+        "22"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "4. Advokatura, javno beležništvo i besplatna pravna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "42/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-04-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "42/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c46dfc31-0bed-4779-a91e-ef3b6dc3412a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c46dfc31-0bed-4779-a91e-ef3b6dc3412a?lawActId=418487",
+    "pis_guid": "c46dfc31-0bed-4779-a91e-ef3b6dc3412a",
+    "pis_id": 418487,
+    "verzija_guid": "A44FE5A3-D475-44C8-8BB9-866AD5930269",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/resenje/2016/42/1",
+    "glasnici_u_pis": [
+      "42/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "127f41fc53eec6908fd78a73f6c89edef7e621faf81e308605fc65ca715e1e5d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (1); njihov tekst je u prilogu, bez podele na odredbe"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "strategija-o-ekonomskim-migracijama-republike-srbije-za-period-2021-2027-godine",
+  "naziv": "Strategija o ekonomskim migracijama Republike Srbije za period 2021–2027. godine",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f2ed8504-2a64-4dab-ba4c-c5c37485cc0c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f2ed8504-2a64-4dab-ba4c-c5c37485cc0c?lawActId=430053",
+    "pis_guid": "f2ed8504-2a64-4dab-ba4c-c5c37485cc0c",
+    "pis_id": 430053,
+    "verzija_guid": "03B0447A-6068-4E8A-8345-B0300FB431C7",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2020/21/1",
+    "glasnici_u_pis": [
+      "21/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "69af82af8e4ea39c0b98a654a6b05f6b33623ad51f7d7a7e6bc50d66bc2ebfac",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "nejasna_numeracija",
+      "opis": "na 1 mesta broj može pripadati i unutrašnjem spisku i tačkama akta"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

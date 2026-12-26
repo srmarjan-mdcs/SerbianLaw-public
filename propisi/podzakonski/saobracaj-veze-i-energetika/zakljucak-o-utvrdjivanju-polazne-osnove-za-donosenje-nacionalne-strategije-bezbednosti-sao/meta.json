@@ -1,0 +1,72 @@
+{
+  "id": "zakljucak-o-utvrdjivanju-polazne-osnove-za-donosenje-nacionalne-strategije-bezbednosti-sao",
+  "naziv": "Zaključak (o utvrđivanju Polazne osnove za donošenje Nacionalne strategije bezbednosti saobraćaja na putevima)",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-bezbednosti-saobracaja-na-putevima",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "94/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-09-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "94/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/50dd40b6-2b96-46d2-a43c-9eadf37c8010",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/50dd40b6-2b96-46d2-a43c-9eadf37c8010?lawActId=422440",
+    "pis_guid": "50dd40b6-2b96-46d2-a43c-9eadf37c8010",
+    "pis_id": 422440,
+    "verzija_guid": "ABAA20B7-46E9-4E5D-8247-251125FBB811",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2014/94/1",
+    "glasnici_u_pis": [
+      "94/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "147beaf6c060b36a2ec0459efa9cb8bc04df98a8f7ab1e5436653ce4107599df",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

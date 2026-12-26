@@ -1,0 +1,74 @@
+{
+  "id": "pravila-o-zadruznoj-reviziji-zadruznog-saveza-jugoslavije",
+  "naziv": "Pravila o zadružnoj reviziji Zadružnog saveza Jugoslavije",
+  "vrsta": "pravila",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zadrugama",
+      "clanovi": [
+        "85"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "4. Zadruge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-05-29"
+    },
+    {
+      "broj": "28/1998",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1998-06-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "28/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f5ae15e8-c9b0-4b9c-ac73-2164722e90a9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f5ae15e8-c9b0-4b9c-ac73-2164722e90a9?lawActId=423288",
+    "pis_guid": "f5ae15e8-c9b0-4b9c-ac73-2164722e90a9",
+    "pis_id": 423288,
+    "verzija_guid": "CC79ABE6-DAD7-41DB-8F19-5BC33A10ED3C",
+    "eli": "/eli/rep/slsrj/drugeorganizacije/pravila/1998/26/1",
+    "glasnici_u_pis": [
+      "26/1998",
+      "28/1998"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8a4ddb67540c72d8019e609cfb1a980215a656db63d4b60b8e5ad5bdced6a58f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

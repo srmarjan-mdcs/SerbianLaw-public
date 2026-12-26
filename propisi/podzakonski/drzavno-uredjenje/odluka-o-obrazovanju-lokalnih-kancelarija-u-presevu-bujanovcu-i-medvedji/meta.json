@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-obrazovanju-lokalnih-kancelarija-u-presevu-bujanovcu-i-medvedji",
+  "naziv": "Odluka o obrazovanju lokalnih kancelarija u Preševu, Bujanovcu i Medveđi",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastitniku-gradjana",
+      "clanovi": [
+        "3"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "10. Zaštitnik građana"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "91/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-11-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "91/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4e6a6fc8-b5c3-4f5b-87b2-cda9ed497b44",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4e6a6fc8-b5c3-4f5b-87b2-cda9ed497b44?lawActId=423441",
+    "pis_guid": "4e6a6fc8-b5c3-4f5b-87b2-cda9ed497b44",
+    "pis_id": 423441,
+    "verzija_guid": "3C05B946-E896-404F-A365-E825F9E36EF1",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2009/91/1",
+    "glasnici_u_pis": [
+      "91/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b83a99a004f7d85632fc7259d74df8ef81dbb431a8105090bbc7fbfea03018cb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

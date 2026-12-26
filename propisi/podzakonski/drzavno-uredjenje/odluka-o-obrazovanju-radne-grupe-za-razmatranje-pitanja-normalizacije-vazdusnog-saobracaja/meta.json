@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-razmatranje-pitanja-normalizacije-vazdusnog-saobracaja",
+  "naziv": "Odluka o obrazovanju Radne grupe za razmatranje pitanja normalizacije vazdušnog saobraćaja na Balkanu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-02-03"
+    },
+    {
+      "broj": "97/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-10-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "97/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8a1d01f3-7ffe-4977-bd2b-81fd175654fb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8a1d01f3-7ffe-4977-bd2b-81fd175654fb?lawActId=432855",
+    "pis_guid": "8a1d01f3-7ffe-4977-bd2b-81fd175654fb",
+    "pis_id": 432855,
+    "verzija_guid": "08E3F2C0-A51D-4821-B549-BFDF10880B8B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2017/8/6",
+    "glasnici_u_pis": [
+      "8/2017",
+      "97/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "68f90e2073f1786794406afbeb73c44825afd30a661d768de796f3e7b3694ea1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

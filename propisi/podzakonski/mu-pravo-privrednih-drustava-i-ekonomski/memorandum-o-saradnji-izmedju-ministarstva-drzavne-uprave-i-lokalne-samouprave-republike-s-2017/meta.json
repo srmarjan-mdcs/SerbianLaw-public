@@ -1,0 +1,62 @@
+{
+  "id": "memorandum-o-saradnji-izmedju-ministarstva-drzavne-uprave-i-lokalne-samouprave-republike-s-2017",
+  "naziv": "Memorandum o saradnji između Ministarstva državne uprave i lokalne samouprave Republike Srbije i Ministarstva pravde Gruzije u oblasti reforme javne uprave",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IX PRAVO PRIVREDNIH DRUŠTAVA I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "4. Međunarodna privredna i tehnička saradnja",
+    "4.2 Akti objavljeni u periodu od 2016. do 2025."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-12-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1ca88c4a-59dd-43b2-a4aa-5b72444247d3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1ca88c4a-59dd-43b2-a4aa-5b72444247d3?lawActId=424570",
+    "pis_guid": "1ca88c4a-59dd-43b2-a4aa-5b72444247d3",
+    "pis_id": 424570,
+    "verzija_guid": "E3225DCA-8316-41BD-80F0-CBB98C22870D",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2017/12/1",
+    "glasnici_u_pis": [
+      "12/2017"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "70f39f31f3f41bfdd22ed3bf2901006489355431d8ab94f5d6d758504bc83ba2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

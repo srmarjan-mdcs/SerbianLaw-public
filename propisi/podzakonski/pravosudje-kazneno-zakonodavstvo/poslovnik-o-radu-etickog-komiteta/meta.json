@@ -1,0 +1,65 @@
+{
+  "id": "poslovnik-o-radu-etickog-komiteta",
+  "naziv": "Poslovnik o radu Etičkog komiteta",
+  "vrsta": "poslovnik",
+  "donosilac": "Izvršni odbor Komore javnih izvršitelja (u daljem tekstu: Izvršni odbor)",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-izvrsenju-i-obezbedjenju",
+      "clanovi": [
+        "518"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "11. Postupci u oblasti građanskog prava, upravni i ostali postupci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-08-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9770dfa8-a219-4319-a2ec-f65d84a1e071",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9770dfa8-a219-4319-a2ec-f65d84a1e071?lawActId=426527",
+    "pis_guid": "9770dfa8-a219-4319-a2ec-f65d84a1e071",
+    "pis_id": 426527,
+    "verzija_guid": "3E67624A-CCC0-457C-9AB7-43B19658CA76",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/poslovnik/2018/63/1",
+    "glasnici_u_pis": [
+      "63/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e578460009c06c49df2ccdc647bfd31e1b53bf93c5dee1cf056e4152b898b73d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

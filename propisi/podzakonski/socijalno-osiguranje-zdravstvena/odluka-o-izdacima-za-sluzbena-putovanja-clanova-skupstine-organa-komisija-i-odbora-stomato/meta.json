@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-izdacima-za-sluzbena-putovanja-clanova-skupstine-organa-komisija-i-odbora-stomato",
+  "naziv": "Odluka o izdacima za službena putovanja članova Skupštine, organa, komisija i odbora Stomatološke komore Srbije",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-komorama-zdravstvenih-radnika",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "8. Komore zdravstvenih radnika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "97/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "97/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5388d8f7-e6f3-46b6-950b-4af7db370f44",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5388d8f7-e6f3-46b6-950b-4af7db370f44?lawActId=421798",
+    "pis_guid": "5388d8f7-e6f3-46b6-950b-4af7db370f44",
+    "pis_id": 421798,
+    "verzija_guid": "3EA086B0-ABB5-46A2-8971-65F056989764",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2013/97/2",
+    "glasnici_u_pis": [
+      "97/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d987df403c29b6895aa0ed413252b7ec78287d9f1821968cb53394aa86861237",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[97/2013].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 93/2013; registar: 97/2013"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

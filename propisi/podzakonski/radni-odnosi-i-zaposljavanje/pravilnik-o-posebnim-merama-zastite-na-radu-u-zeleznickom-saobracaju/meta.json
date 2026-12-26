@@ -1,0 +1,69 @@
+{
+  "id": "pravilnik-o-posebnim-merama-zastite-na-radu-u-zeleznickom-saobracaju",
+  "naziv": "Pravilnik o posebnim merama zaštite na radu u železničkom saobraćaju",
+  "vrsta": "pravilnik",
+  "donosilac": "Republički komitet za rad",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 90. Zakona o zaštiti na radu (\"Službeni glasnik SR Srbije\", br. 21/78, 23/78, 22/79 i 10/85), a po pribavljenom mišljenju Saveza sindikata Srbije, Privredne komore Srbije, Republičkog komiteta za saobraćaj i nadležnih republičkih organa",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/1985",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1985-05-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/1985",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a36beebd-7d9a-4bb6-ad1d-b71190c8f6cc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a36beebd-7d9a-4bb6-ad1d-b71190c8f6cc?lawActId=410277",
+    "pis_guid": "a36beebd-7d9a-4bb6-ad1d-b71190c8f6cc",
+    "pis_id": 410277,
+    "verzija_guid": "1A5992C4-E3A2-4C6D-8804-689F41082EE9",
+    "eli": "/eli/rep/sgsrs/drugidrzavniorganiorganizacije/pravilnik/1985/19/2",
+    "glasnici_u_pis": [
+      "19/1985"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "801d75123972647ab91e5f20eda8d5712601f11482e58a6931bb26b0679c0701",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "ponovljena_numeracija",
+      "opis": "isti broj više puta u tekstu (aneks, dodatak ili greška u aktu), 1 odredaba: 16"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

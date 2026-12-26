@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-obrazovanju-saveta-za-osobe-sa-invaliditetom",
+  "naziv": "Odluka o obrazovanju Saveta za osobe sa invaliditetom",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "poslovnik-vlade",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "83/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-09-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "83/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/366914dd-437d-4a18-93be-8fb93f874503",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/366914dd-437d-4a18-93be-8fb93f874503?lawActId=439051",
+    "pis_guid": "366914dd-437d-4a18-93be-8fb93f874503",
+    "pis_id": 439051,
+    "verzija_guid": "54635269-ba1e-481b-800a-d669a5ced1fb",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2025/83/7",
+    "glasnici_u_pis": [
+      "83/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eaa276c40c56b84827f1ebe13c83c51e27f4373715537830f2bae9dc3a17f325",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

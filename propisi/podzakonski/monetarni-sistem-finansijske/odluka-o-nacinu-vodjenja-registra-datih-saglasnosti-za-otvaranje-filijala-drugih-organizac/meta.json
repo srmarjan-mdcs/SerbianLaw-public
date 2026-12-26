@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-nacinu-vodjenja-registra-datih-saglasnosti-za-otvaranje-filijala-drugih-organizac",
+  "naziv": "Odluka o načinu vođenja Registra datih saglasnosti za otvaranje filijala drugih organizacionih oblika i predstavništava banaka u inostranstvu",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "67"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-bankama",
+      "clanovi": [
+        "93"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "2. Banke i druge finansijske organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "53/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-06-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "53/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b35a8fa9-5a55-4de1-a759-a3ab870bfd9c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b35a8fa9-5a55-4de1-a759-a3ab870bfd9c?lawActId=419532",
+    "pis_guid": "b35a8fa9-5a55-4de1-a759-a3ab870bfd9c",
+    "pis_id": 419532,
+    "verzija_guid": "735F8400-6815-4C9A-895F-F2329851CA1E",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2006/53/4",
+    "glasnici_u_pis": [
+      "53/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b1d6c9204b9dc8263ac0e870221262b30142b845b7b25e2fe54af78486bbf6ef",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "memorandum-o-zastiti-zajednickih-trgovinskih-interesa-izmedju-ministarstva-unutrasnje-i-sp",
+  "naziv": "Memorandum o zaštiti zajedničkih trgovinskih interesa između Ministarstva unutrašnje i spoljne trgovine Republike Srbije i Ministarstva trgovine i turizma Republike Srpske",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina",
+    "1.1 Akti objavljeni u periodu od 2005."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-08-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/67dc0e4c-8ff6-4c32-996d-04c28f794363",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/67dc0e4c-8ff6-4c32-996d-04c28f794363?lawActId=437446",
+    "pis_guid": "67dc0e4c-8ff6-4c32-996d-04c28f794363",
+    "pis_id": 437446,
+    "verzija_guid": "65b84111-5877-4e59-9231-741d6fce28f9",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2024/7/1",
+    "glasnici_u_pis": [
+      "7/2024"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d85a20632223039643f5370eeaa959a2926e9395b97c5bb1d479a98d08ea723f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

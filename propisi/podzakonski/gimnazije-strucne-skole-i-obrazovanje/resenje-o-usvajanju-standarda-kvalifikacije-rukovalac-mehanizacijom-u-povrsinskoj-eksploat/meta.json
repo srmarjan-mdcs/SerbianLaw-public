@@ -1,0 +1,81 @@
+{
+  "id": "resenje-o-usvajanju-standarda-kvalifikacije-rukovalac-mehanizacijom-u-povrsinskoj-eksploat",
+  "naziv": "Rešenje o usvajanju standarda kvalifikacije „Rukovalac mehanizacijom u površinskoj eksploataciji”",
+  "vrsta": "resenje",
+  "donosilac": "Ministar prosvete",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-nacionalnom-okviru-kvalifikacija-republike-srbije",
+      "clanovi": [
+        "29"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "PROPISI IZ OBLASTI PROSVETE",
+    "III GIMNAZIJE, STRUČNE ŠKOLE I OBRAZOVANjE ODRASLIH",
+    "4. Standardi kvalifikacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-01-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/712abed8-0d32-4dc8-9b3c-ac86b451fc78",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/712abed8-0d32-4dc8-9b3c-ac86b451fc78?lawActId=436801",
+    "pis_guid": "712abed8-0d32-4dc8-9b3c-ac86b451fc78",
+    "pis_id": 436801,
+    "verzija_guid": "DF74294E-3BFE-4CCA-90F2-FD946F8EF5DD",
+    "eli": "/eli/rep/pg/ministarstva/resenje/2024/1/4",
+    "glasnici_u_pis": [
+      "1/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "49d60949ff78e8ab67f6cba266d0edbda63ae243fa6ca0323f9c68a3ee244c94",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 908 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

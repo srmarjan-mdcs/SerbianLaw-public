@@ -1,0 +1,61 @@
+{
+  "id": "memorandum-o-razumevanju-izmedju-ministarstva-rudarstva-i-energetike-republike-srbije-i-mi",
+  "naziv": "Memorandum o razumevanju između Ministarstva rudarstva i energetike Republike Srbije i Ministarstva prirodnih resursa i zaštite životne sredine Republike Belorusije o saradnji u oblasti geologije",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "4. Rude i geološka istraživanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-07-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fd0af697-4ae1-4789-ba9c-abef55a77417",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fd0af697-4ae1-4789-ba9c-abef55a77417?lawActId=413595",
+    "pis_guid": "fd0af697-4ae1-4789-ba9c-abef55a77417",
+    "pis_id": 413595,
+    "verzija_guid": "5044238C-C33B-4082-A84C-33801B93F960",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2014/7/1",
+    "glasnici_u_pis": [
+      "7/2014"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f90572727cc6bb7a482da0062bb3bd282c4df395d1eeda246c6ca8e2874e165d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "pravilnik-o-transfernim-cenama-i-metodama-koje-se-po-principu-van-dohvata-ruke-primenjuju",
+  "naziv": "Pravilnik o transfernim cenama i metodama koje se po principu \"van dohvata ruke\" primenjuju kod utvrđivanja cene transakcija među povezanim licima",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija i privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-porezu-na-dobit-pravnih-lica",
+      "clanovi": [
+        "61a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "61/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-07-12"
+    },
+    {
+      "broj": "8/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-01-29"
+    },
+    {
+      "broj": "94/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-12-27"
+    },
+    {
+      "broj": "95/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-10-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/04a70c48-9925-433d-9c24-05dc6dc41ed9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/04a70c48-9925-433d-9c24-05dc6dc41ed9?lawActId=432819",
+    "pis_guid": "04a70c48-9925-433d-9c24-05dc6dc41ed9",
+    "pis_id": 432819,
+    "verzija_guid": "3ED6D89F-C1CD-486A-8333-2779CC327A99",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2013/61/1",
+    "glasnici_u_pis": [
+      "61/2013",
+      "8/2014",
+      "94/2019",
+      "95/2021"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "970602ac489198673463a485d5e5b034e6b2c2f8b5620682d3216d9c347dc324",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "ponovljena_numeracija",
+      "opis": "isti broj više puta u tekstu (aneks, dodatak ili greška u aktu), 1 odredaba: 32"
+    }
+  ]
+}

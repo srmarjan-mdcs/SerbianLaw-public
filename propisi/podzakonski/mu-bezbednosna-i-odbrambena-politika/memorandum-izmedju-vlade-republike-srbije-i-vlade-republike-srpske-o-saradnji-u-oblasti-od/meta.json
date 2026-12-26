@@ -1,0 +1,61 @@
+{
+  "id": "memorandum-izmedju-vlade-republike-srbije-i-vlade-republike-srpske-o-saradnji-u-oblasti-od",
+  "naziv": "Memorandum između Vlade Republike Srbije i Vlade Republike Srpske o saradnji u oblasti odbrane od grada u regionu Podrinja",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "10. Vanredne situacije, civilna zaštita, elementarne i druge nepogode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-07-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8da32ea3-2239-4636-93c8-d3906bab3754",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8da32ea3-2239-4636-93c8-d3906bab3754?lawActId=428835",
+    "pis_guid": "8da32ea3-2239-4636-93c8-d3906bab3754",
+    "pis_id": 428835,
+    "verzija_guid": "AF291A68-325F-478E-8523-5230CA41C4E1",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2019/8/1",
+    "glasnici_u_pis": [
+      "8/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d75736528c28eaa44c52688dec04cd8a6c7c89b4adb1c3d5031b74e389a3bb7c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

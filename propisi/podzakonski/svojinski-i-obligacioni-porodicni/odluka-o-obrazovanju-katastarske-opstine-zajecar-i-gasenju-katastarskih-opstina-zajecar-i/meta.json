@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-obrazovanju-katastarske-opstine-zajecar-i-gasenju-katastarskih-opstina-zajecar-i",
+  "naziv": "Odluka o obrazovanju katastarske opštine Zaječar i gašenju katastarskih opština Zaječar I i Zaječar II",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-03-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b0f0c156-fc70-4a6e-80ce-6923e87c4191",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b0f0c156-fc70-4a6e-80ce-6923e87c4191?lawActId=416949",
+    "pis_guid": "b0f0c156-fc70-4a6e-80ce-6923e87c4191",
+    "pis_id": 416949,
+    "verzija_guid": "BFB367B8-5054-4BCE-8CD4-E1F4BB99A36E",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2001/21/2",
+    "glasnici_u_pis": [
+      "21/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5878ecd3cefc1319a7e7ca5b939dd68ae19d033eeba923142ff7ac53874f397a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 831 znakova"
+    }
+  ]
+}

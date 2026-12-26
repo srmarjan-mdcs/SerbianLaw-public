@@ -1,0 +1,95 @@
+{
+  "id": "odluka-o-visini-troskova-akreditacije-zdravstvenih-ustanova-drugih-pravnih-lica-i-privatne",
+  "naziv": "Odluka o visini troškova akreditacije zdravstvenih ustanova, drugih pravnih lica i privatne prakse",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "odluka-o-osnivanju-agencije-za-akreditaciju-zdravstvenih-ustanova-srbije",
+      "clanovi": [
+        "10"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-agencijama",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "pravilnik-o-akreditaciji-zdravstvenih-ustanova-drugih-pravnih-lica-i-privatne-prakse",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "201"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "2. Zdravstvena zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "154/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "154/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6c2d35e1-e019-40cd-a830-ec269d9302ed",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6c2d35e1-e019-40cd-a830-ec269d9302ed?lawActId=431366",
+    "pis_guid": "6c2d35e1-e019-40cd-a830-ec269d9302ed",
+    "pis_id": 431366,
+    "verzija_guid": "4E4062D2-A347-42BA-A1D7-4EC185A3B9FB",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2020/154/4",
+    "glasnici_u_pis": [
+      "154/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a2185075686e19c99665f0d2dbe8f226b7c09eb5a15e331283dc03469649c579",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "uredba-o-drzavnom-strucnom-ispitu",
+  "naziv": "Uredba o državnom stručnom ispitu",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnim-sluzbenicima",
+      "clanovi": [
+        "100"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "86/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-12-06"
+    },
+    {
+      "broj": "28/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-03-25"
+    },
+    {
+      "broj": "48/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-06-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a04dd0e7-eb35-4b60-b370-49046bb536c8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a04dd0e7-eb35-4b60-b370-49046bb536c8?lawActId=435618",
+    "pis_guid": "a04dd0e7-eb35-4b60-b370-49046bb536c8",
+    "pis_id": 435618,
+    "verzija_guid": "90C9DE87-6825-497C-B624-BA446DAFCB24",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2019/86/1",
+    "glasnici_u_pis": [
+      "86/2019",
+      "28/2021",
+      "48/2023"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bfec84f79522c628f25c71f4c10741ab020521125b11f056d863f1700cf4b6dc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "ponovljena_numeracija",
+      "opis": "isti broj više puta u tekstu (aneks, dodatak ili greška u aktu), 1 odredaba: 42"
+    }
+  ]
+}

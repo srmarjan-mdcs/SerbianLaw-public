@@ -1,0 +1,65 @@
+{
+  "id": "statut-inzenjerske-komore-srbije",
+  "naziv": "Statut Inženjerske komore Srbije",
+  "vrsta": "statut",
+  "donosilac": "Skupština Inženjerske komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 33. stav 1. tačka 1. Statuta Inženjerske komore Srbije („Službeni glasnik RS”, broj 36/19)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "1. Planiranje i izgradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-06-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d4aa7f2b-a1aa-480c-b6f5-d434d5b09cb6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d4aa7f2b-a1aa-480c-b6f5-d434d5b09cb6?lawActId=438687",
+    "pis_guid": "d4aa7f2b-a1aa-480c-b6f5-d434d5b09cb6",
+    "pis_id": 438687,
+    "verzija_guid": "04a8cf9b-6c55-4b71-a95b-56a402341b4e",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/statut/2025/48/1",
+    "glasnici_u_pis": [
+      "48/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f2b4ede49b7e159cba6e59265b2bc705859b965305045d342f8f3b7366530755",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

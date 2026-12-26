@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-utvrdjivanju-crkve-svete-trojice-u-vranovu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju crkve Svete Trojice u Vranovu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2002. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-12-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "88/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/42a8d069-ca3f-4273-995d-37e74d6c2f73",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/42a8d069-ca3f-4273-995d-37e74d6c2f73?lawActId=420825",
+    "pis_guid": "42a8d069-ca3f-4273-995d-37e74d6c2f73",
+    "pis_id": 420825,
+    "verzija_guid": "C4C991DC-82B6-4911-BEEB-F0FEA45A8BCF",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2002/88/3",
+    "glasnici_u_pis": [
+      "88/2002"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "977dfa74862612b2f0c847a80a179df175486dbaf5101cbc474fc778c5258be2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

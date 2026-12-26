@@ -1,0 +1,86 @@
+{
+  "id": "pravila-kodeks-omladinskog-i-studentskog-zadrugarstva",
+  "naziv": "Pravila (kodeks) omladinskog i studentskog zadrugarstva",
+  "vrsta": "pravila",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zadrugama",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "4. Zadruge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "96/1992",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1992-12-25"
+    },
+    {
+      "broj": "41/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-06-05"
+    },
+    {
+      "broj": "106/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-12-11"
+    },
+    {
+      "broj": "24/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-03-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/1994",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/81a1f9b7-161e-43fe-8ab3-3b8aa18a0069",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/81a1f9b7-161e-43fe-8ab3-3b8aa18a0069?lawActId=385812",
+    "pis_guid": "81a1f9b7-161e-43fe-8ab3-3b8aa18a0069",
+    "pis_id": 385812,
+    "verzija_guid": "EFDCD74C-9769-4C70-BF29-88DF23FEE39B",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravila/1992/96/1",
+    "glasnici_u_pis": [
+      "96/1992",
+      "41/1993",
+      "106/1993",
+      "24/1994"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d5505ef12ead75e74c0e9e531c39ec2a20c8bed5aed5bb3772b04f807e888a1d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

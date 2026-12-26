@@ -1,0 +1,85 @@
+{
+  "id": "odluka-o-uspostavljanju-diplomatskih-odnosa-izmedju-republike-srbije-i-republike-kiribati",
+  "naziv": "Odluka o uspostavljanju diplomatskih odnosa između Republike Srbije i Republike Kiribati",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "97"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "79/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-09-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "79/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b36533f3-d3fe-4bfe-ab3b-ad13ac0dad00",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b36533f3-d3fe-4bfe-ab3b-ad13ac0dad00?lawActId=436037",
+    "pis_guid": "b36533f3-d3fe-4bfe-ab3b-ad13ac0dad00",
+    "pis_id": 436037,
+    "verzija_guid": "3D23E7F3-0D5C-42A4-A46A-4BF4AEEC2C2D",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/79/2",
+    "glasnici_u_pis": [
+      "79/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "025e30076f60108dc819d43f052b55d27ad8aef4638ce5092d212c56f229c477",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 860 znakova"
+    }
+  ]
+}

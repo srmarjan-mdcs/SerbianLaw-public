@@ -592,7 +592,7 @@ o budžetu Republike Srbije za 2020. godinu
 
 <a id="cl3-st1"></a>A. U 2020. godini izdaće se garancije Republike Srbije do iznosa od 105.120.922.800 dinara (EUR 807.000.000 i KWD 18.000.000), i to:1
 
-###### Član 4 – 1Službeni glasnik RS, broj 135/2020
+###### Član 4
 
 <a id="cl4-st1"></a>Sredstva za sufinansiranje i predfinansiranje projekata u okviru Instrumenta za pretpristupnu pomoć Evropske unije u 2020. godini utvrđena su u Posebnom delu ovog zakona i odnose se na sledeće projekte:
 

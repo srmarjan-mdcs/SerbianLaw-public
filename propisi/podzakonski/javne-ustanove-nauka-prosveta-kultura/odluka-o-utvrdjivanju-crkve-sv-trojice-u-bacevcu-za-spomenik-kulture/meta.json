@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-utvrdjivanju-crkve-sv-trojice-u-bacevcu-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju crkve Sv. Trojice u Baćevcu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2005. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "115/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-12-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "115/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/66746db5-94a5-4dbb-a9a1-43852ec51df7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/66746db5-94a5-4dbb-a9a1-43852ec51df7?lawActId=420763",
+    "pis_guid": "66746db5-94a5-4dbb-a9a1-43852ec51df7",
+    "pis_id": 420763,
+    "verzija_guid": "0765FE4C-BE24-4CE6-A160-FCEE33AB2B17",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2005/115/14",
+    "glasnici_u_pis": [
+      "115/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "448958c1c14a78501c94aa60fddbb9280a0e16f1b9274bd4ad15f33d8bf4b5dd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-izdavanju-i-osnovnim-obelezjima-novcanice-od-5-novih-dinara",
+  "naziv": "Odluka o izdavanju i osnovnim obeležjima novčanice od 5 novih dinara",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 17. i člana 50. stav 1. Zakona o Narodnoj banci Jugoslavije (“Službeni list SRJ”, br. 32/93 i 41/94), a u vezi sa članom 1. Uredbe o novom dinaru (“Službeni list SRJ”, br. 6/94, 12/94 i 57/94), guverner Narodne banke Jugoslavije donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "6. Izdavanje, osnovna obeležja i puštanje u opticaj novčanica, kovanog novca i prigodnog kovanog novca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "85/1994",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1994-12-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "85/1994",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/206f33a8-15cb-46f4-a8d7-2efe836cf4a2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/206f33a8-15cb-46f4-a8d7-2efe836cf4a2?lawActId=407969",
+    "pis_guid": "206f33a8-15cb-46f4-a8d7-2efe836cf4a2",
+    "pis_id": 407969,
+    "verzija_guid": "4C2BFB01-10D9-4B96-B818-3E03A1DC77E9",
+    "eli": "/eli/rep/slsrj/narodnabanka/odluka/1994/85/1",
+    "glasnici_u_pis": [
+      "85/1994"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "08c4e97f711245319b0738a7b89617c4bca352a8e49f249a888e12d4410dc9b1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

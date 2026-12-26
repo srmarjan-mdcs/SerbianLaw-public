@@ -1,0 +1,80 @@
+{
+  "id": "uputstvo-o-nacinu-utvrdjivanja-zakupnine",
+  "naziv": "Uputstvo o načinu utvrđivanja zakupnine",
+  "vrsta": "uputstvo",
+  "donosilac": "Ministar građevina",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-stanovanju",
+      "clanovi": [
+        "32"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "3. Stanovanje i održavanje stambenih zgrada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1997-06-26"
+    },
+    {
+      "broj": "43/2001",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2001-07-17"
+    },
+    {
+      "broj": "28/2002",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2002-05-29"
+    },
+    {
+      "broj": "82/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-10-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "82/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b6cadeba-ae7c-4d9e-ba4a-ad9659483d25",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b6cadeba-ae7c-4d9e-ba4a-ad9659483d25?lawActId=419555",
+    "pis_guid": "b6cadeba-ae7c-4d9e-ba4a-ad9659483d25",
+    "pis_id": 419555,
+    "verzija_guid": "78E0149A-EA6A-44D8-BAC1-BB5115B46C2C",
+    "eli": "/eli/rep/sgrs/ministarstva/uputstvo/1997/27/1",
+    "glasnici_u_pis": [
+      "27/1997",
+      "43/2001",
+      "28/2002",
+      "82/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3cc2ca2e3764ec9dbee69f6b79014dc583bf72bfa3d9748b1a3f7bafee8b154c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

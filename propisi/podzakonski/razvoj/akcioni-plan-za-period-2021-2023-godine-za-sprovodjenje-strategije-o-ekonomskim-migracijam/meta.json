@@ -1,0 +1,66 @@
+{
+  "id": "akcioni-plan-za-period-2021-2023-godine-za-sprovodjenje-strategije-o-ekonomskim-migracijam",
+  "naziv": "Akcioni plan za period 2021–2023. godine za sprovođenje Strategije o ekonomskim migracijama Republike Srbije za period 2021–2027. godine",
+  "vrsta": "akcioni",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "89/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-09-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "89/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/71f7625b-9a5a-4072-a79a-e9c1038e8c0f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/71f7625b-9a5a-4072-a79a-e9c1038e8c0f?lawActId=432742",
+    "pis_guid": "71f7625b-9a5a-4072-a79a-e9c1038e8c0f",
+    "pis_id": 432742,
+    "verzija_guid": "5F612733-459F-4EFE-8160-32FB4BCD49C2",
+    "eli": "/eli/rep/sgrs/vlada/drugiakt/2021/89/1",
+    "glasnici_u_pis": [
+      "89/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9dd8de471535e9f53bfd7461d9e8aacc71d600851656936af5b26e00d2765349",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

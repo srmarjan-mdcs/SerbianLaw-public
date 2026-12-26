@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-otvaranju-ambasade-republike-srbije-u-republici-uzbekistan",
+  "naziv": "Odluka o otvaranju Ambasade Republike Srbije u Republici Uzbekistan",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "23",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "79/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-08-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "79/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1372a707-d21f-423b-9f23-07b7b3065ad5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1372a707-d21f-423b-9f23-07b7b3065ad5?lawActId=440511",
+    "pis_guid": "1372a707-d21f-423b-9f23-07b7b3065ad5",
+    "pis_id": 440511,
+    "verzija_guid": "8fb3bcbd-a572-42e5-ac74-00e499a484df",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/79/5",
+    "glasnici_u_pis": [
+      "79/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "476c33f070acb8850be9b02cd510259bd930cd8df8f27e351601d3591e489fed",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 786 znakova"
+    }
+  ]
+}

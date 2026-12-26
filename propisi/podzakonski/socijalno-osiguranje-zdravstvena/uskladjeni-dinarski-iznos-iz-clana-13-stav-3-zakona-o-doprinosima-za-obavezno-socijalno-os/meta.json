@@ -1,0 +1,66 @@
+{
+  "id": "uskladjeni-dinarski-iznos-iz-clana-13-stav-3-zakona-o-doprinosima-za-obavezno-socijalno-os",
+  "naziv": "Usklađeni dinarski iznos iz člana 13. stav 3. Zakona o doprinosima za obavezno socijalno osiguranje godišnjim indeksom potrošačkih cena u 2025. godini",
+  "vrsta": "uskladjeni",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-doprinosima-za-obavezno-socijalno-osiguranje",
+      "clanovi": [
+        "65a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "9. Doprinosi za obavezno socijalno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-01-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c147c3fe-bb8e-499c-8df0-a28f71da9124",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c147c3fe-bb8e-499c-8df0-a28f71da9124?lawActId=439653",
+    "pis_guid": "c147c3fe-bb8e-499c-8df0-a28f71da9124",
+    "pis_id": 439653,
+    "verzija_guid": "57982bcb-d4b6-45fc-a336-262fd5949342",
+    "eli": "/eli/rep/sgrs/vlada/iznos/2026/6/2",
+    "glasnici_u_pis": [
+      "6/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2542bddff32982e4bf787b552d5ca285ec953c860c6c9bd5ddbef7f42375abcb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

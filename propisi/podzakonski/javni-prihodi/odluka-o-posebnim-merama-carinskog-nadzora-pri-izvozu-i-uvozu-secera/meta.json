@@ -1,0 +1,87 @@
+{
+  "id": "odluka-o-posebnim-merama-carinskog-nadzora-pri-izvozu-i-uvozu-secera",
+  "naziv": "Odluka o posebnim merama carinskog nadzora pri izvozu i uvozu šećera",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "carinski-zakon",
+      "clanovi": [
+        "17"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "130/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-12-29"
+    },
+    {
+      "broj": "110/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-02-04"
+    },
+    {
+      "broj": "65/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-07-26"
+    },
+    {
+      "broj": "22/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-02-23"
+    },
+    {
+      "broj": "11/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-03-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c184ad6a-e213-4dee-8f8c-b5c7a89d76d1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c184ad6a-e213-4dee-8f8c-b5c7a89d76d1?lawActId=419863",
+    "pis_guid": "c184ad6a-e213-4dee-8f8c-b5c7a89d76d1",
+    "pis_id": 419863,
+    "verzija_guid": "D4A550F2-E5BE-44EE-A767-9942E54EE4F7",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2003/130/2",
+    "glasnici_u_pis": [
+      "130/2003",
+      "110/2004",
+      "65/2005",
+      "22/2007",
+      "11/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fb7bec599acb4a35f80a65aa5f2bf2fffe37c8d531d6ef4bfcdde5088f888772",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

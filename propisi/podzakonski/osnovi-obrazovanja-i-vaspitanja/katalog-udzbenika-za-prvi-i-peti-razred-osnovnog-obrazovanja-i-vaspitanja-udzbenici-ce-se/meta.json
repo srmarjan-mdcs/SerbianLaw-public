@@ -1,0 +1,71 @@
+{
+  "id": "katalog-udzbenika-za-prvi-i-peti-razred-osnovnog-obrazovanja-i-vaspitanja-udzbenici-ce-se",
+  "naziv": "Katalog udžbenika za prvi i peti razred osnovnog obrazovanja i vaspitanja (udžbenici će se koristiti od školske 2018/2019. godine)",
+  "vrsta": "katalog",
+  "donosilac": "Ministar prosvete, nauke i tehnološkog razvoja",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-udzbenicima",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "PROPISI IZ OBLASTI PROSVETE",
+    "I OSNOVI OBRAZOVANjA I VASPITANjA, UDžBENICI",
+    "2. Udžbenici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6a0fd9bf-49c3-4733-b3f2-f5d1626f61d5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6a0fd9bf-49c3-4733-b3f2-f5d1626f61d5?lawActId=425900",
+    "pis_guid": "6a0fd9bf-49c3-4733-b3f2-f5d1626f61d5",
+    "pis_id": 425900,
+    "verzija_guid": "8300F0B9-66B3-4795-99CE-525776FF8EF5",
+    "eli": "/eli/rep/pg/ministarstva/drugiakt/2018/4/1",
+    "glasnici_u_pis": [
+      "4/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "03e5a89efc524d89e76ecfc847ba399ab8f8a16db785d00eedad4f13b3387913",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[4/2018].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

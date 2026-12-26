@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-postupanju-banke-po-prigovoru-pravnog-lica-i-postupanju-narodne-banke-srbije-po-p",
+  "naziv": "Odluka o postupanju banke po prigovoru pravnog lica i postupanju Narodne banke Srbije po pritužbi tog lica",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bankama",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "2. Banke i druge finansijske organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-06-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/024741aa-1eb1-4cae-ab18-d4c548376f43",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/024741aa-1eb1-4cae-ab18-d4c548376f43?lawActId=419513",
+    "pis_guid": "024741aa-1eb1-4cae-ab18-d4c548376f43",
+    "pis_id": 419513,
+    "verzija_guid": "668A799B-DD15-441D-B264-DB09D944DB31",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2015/51/12",
+    "glasnici_u_pis": [
+      "51/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fa07a76e278d871ce5a144b891f23e532974476bd0804cb3421ad2f9610b173a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

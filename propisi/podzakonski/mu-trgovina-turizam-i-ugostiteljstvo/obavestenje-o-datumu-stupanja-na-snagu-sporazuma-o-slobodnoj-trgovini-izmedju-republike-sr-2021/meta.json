@@ -1,0 +1,73 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-sporazuma-o-slobodnoj-trgovini-izmedju-republike-sr-2021",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Sporazuma o slobodnoj trgovini između Republike Srbije, s jedne strane i Evroazijske ekonomske unije i njenih država članica, s druge strane",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina",
+    "1.1 Akti objavljeni u periodu od 2005."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-07-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/288629e8-6e97-44f1-8507-3265faef8f07",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/288629e8-6e97-44f1-8507-3265faef8f07?lawActId=432440",
+    "pis_guid": "288629e8-6e97-44f1-8507-3265faef8f07",
+    "pis_id": 432440,
+    "verzija_guid": "F3C5FC7E-5506-4BC7-811E-AA79DF4E6946",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2021/12/8",
+    "glasnici_u_pis": [
+      "12/2021"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3d5512d6016ef01fdcbbb518728ec73123c471090502cf1e91dbaeb7e6772c9b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 563 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

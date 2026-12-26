@@ -1,0 +1,73 @@
+{
+  "id": "odluka-o-emisiji-obveznica-savezne-republike-jugoslavije-za-izmirenje-obaveza-po-osnovu-de",
+  "naziv": "Odluka o emisiji obveznica Savezne Republike Jugoslavije za izmirenje obaveza po osnovu devizne štednje građana",
+  "vrsta": "odluka",
+  "donosilac": "Savezna vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 4. stav 4. Zakona o izmirenju obaveza po osnovu devizne štednje građana (“Službeni list SRJ”, br. 59/98 i 44/99)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "4. Javni zajmovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-01-26"
+    },
+    {
+      "broj": "6/2001",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2001-02-09"
+    },
+    {
+      "broj": "27/2001",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2001-06-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b2f1e550-d8c4-41f4-9085-4eded4ea71ab",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b2f1e550-d8c4-41f4-9085-4eded4ea71ab?lawActId=419986",
+    "pis_guid": "b2f1e550-d8c4-41f4-9085-4eded4ea71ab",
+    "pis_id": 419986,
+    "verzija_guid": "7A241787-4938-47E7-9E31-794AB1BD0555",
+    "eli": "/eli/rep/slsrj/vlada/odluka/2001/4/3",
+    "glasnici_u_pis": [
+      "4/2001",
+      "6/2001",
+      "27/2001"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bccd8a56ea07c04e5b79ae8037b1f78efbbd8ac0b22d23f794ed4332cd6f01a4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

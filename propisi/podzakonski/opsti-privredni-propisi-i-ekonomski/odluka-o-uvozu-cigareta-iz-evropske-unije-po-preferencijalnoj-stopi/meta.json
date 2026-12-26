@@ -1,0 +1,77 @@
+{
+  "id": "odluka-o-uvozu-cigareta-iz-evropske-unije-po-preferencijalnoj-stopi",
+  "naziv": "Odluka o uvozu cigareta iz Evropske unije po preferencijalnoj stopi",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnotrgovinskom-poslovanju",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "7. Spoljnotrgovinsko poslovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "79/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-07-29"
+    },
+    {
+      "broj": "6/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-02-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/07cf8e58-be24-40b5-963d-27a300b7e111",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/07cf8e58-be24-40b5-963d-27a300b7e111?lawActId=427722",
+    "pis_guid": "07cf8e58-be24-40b5-963d-27a300b7e111",
+    "pis_id": 427722,
+    "verzija_guid": "4E4F11E6-11EE-49E9-A70A-09E8191CC5C0",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2014/79/5",
+    "glasnici_u_pis": [
+      "79/2014",
+      "6/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ae8d3152366e67bbb8ca55db7c6cbf17a456a2f299c4d21d12aed15d3cfe3f6d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

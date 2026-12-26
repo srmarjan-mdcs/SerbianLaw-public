@@ -1,0 +1,162 @@
+{
+  "id": "odluka-o-privremenoj-zabrani-izvoza-nafte-i-naftnih-derivata",
+  "naziv": "Odluka o privremenoj zabrani izvoza nafte i naftnih derivata",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnotrgovinskom-poslovanju",
+      "clanovi": [
+        "19"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "7. Spoljnotrgovinsko poslovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "105/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "22/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-03-09"
+    },
+    {
+      "broj": "23/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-03-12"
+    },
+    {
+      "broj": "26/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-03-19"
+    },
+    {
+      "broj": "31/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-04-02"
+    },
+    {
+      "broj": "40/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-04-30"
+    },
+    {
+      "broj": "50/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-06-01"
+    },
+    {
+      "broj": "60/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-07-02"
+    },
+    {
+      "broj": "71/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-07-31"
+    },
+    {
+      "broj": "79/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-28"
+    },
+    {
+      "broj": "92/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-09-25"
+    },
+    {
+      "broj": "105/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-10-30"
+    },
+    {
+      "broj": "120/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-11-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "120/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7826b540-a2f0-4bad-a5f3-96dc5bc0903a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7826b540-a2f0-4bad-a5f3-96dc5bc0903a?lawActId=440895",
+    "pis_guid": "7826b540-a2f0-4bad-a5f3-96dc5bc0903a",
+    "pis_id": 440895,
+    "verzija_guid": "79698039-5fd4-4747-9975-d203778c5149",
+    "eli": null,
+    "glasnici_u_pis": [
+      "105/2025",
+      "22/2026",
+      "23/2026",
+      "26/2026",
+      "31/2026",
+      "40/2026",
+      "50/2026",
+      "60/2026",
+      "71/2026",
+      "79/2026",
+      "92/2026",
+      "105/2026",
+      "120/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dab7d434d3e9c209ddd906d4e5c3a9df6672a93acac85dfa10fd5fe8630b5a05",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[105/2025].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 22/2026, 23/2026, 26/2026, 31/2026, 40/2026, 50/2026, 60/2026, 71/2026, 79/2026, 92/2026, 105/2026, 120/2026; registar: 105/2025, 22/2026, 23/2026, 26/2026, 31/2026, 40/2026, 50/2026, 60/2026, 71/2026, 79/2026, 92/2026, 105/2026, 120/2026"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-utvrdjivanju-betonskog-pesackog-mosta-preko-lepenice-u-kragujevcu-za-spomenik-kul",
+  "naziv": "Odluka o utvrđivanju betonskog pešačkog mosta preko Lepenice u Kragujevcu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 1997. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e00a3d50-709f-4ba4-8be1-9d5593eca92e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e00a3d50-709f-4ba4-8be1-9d5593eca92e?lawActId=421157",
+    "pis_guid": "e00a3d50-709f-4ba4-8be1-9d5593eca92e",
+    "pis_id": 421157,
+    "verzija_guid": "9B33D085-E0D9-4151-8392-C2E287B88B3D",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1997/17/16",
+    "glasnici_u_pis": [
+      "17/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f22cc8a839d2be05c8c5eadf734eb45d24ac66554b8ed05dd86e79a6f96b93af",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[17/1997].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "lista-supstanci-kandidata-za-listu-supstanci-koje-izazivaju-zabrinutost",
+  "naziv": "Lista supstanci kandidata za Listu supstanci koje izazivaju zabrinutost",
+  "vrsta": "lista",
+  "donosilac": "Ministar poljoprivrede i zaštite životne sredine",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-hemikalijama",
+      "clanovi": [
+        "27"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "58/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-06-22"
+    },
+    {
+      "broj": "22/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-03-20"
+    },
+    {
+      "broj": "86/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-09-03"
+    },
+    {
+      "broj": "83/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-09-29"
+    },
+    {
+      "broj": "34/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-04-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "34/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e8b2ea1e-3e53-4198-a668-d0e0d22f3dbf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e8b2ea1e-3e53-4198-a668-d0e0d22f3dbf?lawActId=439969",
+    "pis_guid": "e8b2ea1e-3e53-4198-a668-d0e0d22f3dbf",
+    "pis_id": 439969,
+    "verzija_guid": "cdf47f8b-488d-4aca-b672-4368233b1755",
+    "eli": "/eli/rep/sgrs/ministarstva/drugiakt/2016/58/1",
+    "glasnici_u_pis": [
+      "58/2016",
+      "22/2018",
+      "86/2021",
+      "83/2023",
+      "34/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fadded359e7d287c212767364bb0c32e9d621214df77fc173d6cf47dcc6d5067",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 58/2016, 22/2018, 86/2021, 83/2023, 34/2026, 34/2026; registar: 58/2016, 22/2018, 86/2021, 83/2023, 34/2026"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

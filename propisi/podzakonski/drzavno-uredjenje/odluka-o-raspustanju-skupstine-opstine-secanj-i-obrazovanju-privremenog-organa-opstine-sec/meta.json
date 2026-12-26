@@ -1,0 +1,64 @@
+{
+  "id": "odluka-o-raspustanju-skupstine-opstine-secanj-i-obrazovanju-privremenog-organa-opstine-sec",
+  "naziv": "Odluka o raspuštanju Skupštine opštine Sečanj i obrazovanju Privremenog organa opštine Sečanj",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-lokalnoj-samoupravi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "17. Teritorijalna organizacija i lokalna samouprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "90/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-10-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "90/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4d8724db-bc4f-4b83-bbd0-30b5ba4cfca4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4d8724db-bc4f-4b83-bbd0-30b5ba4cfca4?lawActId=439098",
+    "pis_guid": "4d8724db-bc4f-4b83-bbd0-30b5ba4cfca4",
+    "pis_id": 439098,
+    "verzija_guid": "5af58d51-9db6-43a8-9794-084bc9ea4233",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2025/90/1",
+    "glasnici_u_pis": [
+      "90/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2a4d3c246b057b5fe4d56fcd3f00b2e12add6f658afc0f63efcec38a6c73e345",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-promeni-naziva-masinskog-fakulteta-univerziteta-u-kragujevcu",
+  "naziv": "Odluka o promeni naziva Mašinskog fakulteta Univerziteta u Kragujevcu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-visokom-obrazovanju",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "56/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-07-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "56/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b991ba9b-8e93-419c-abf9-41d8f96ca843",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b991ba9b-8e93-419c-abf9-41d8f96ca843?lawActId=417784",
+    "pis_guid": "b991ba9b-8e93-419c-abf9-41d8f96ca843",
+    "pis_id": 417784,
+    "verzija_guid": "792AC7EF-C5DF-4699-A52B-04E2D071FB54",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2011/56/3",
+    "glasnici_u_pis": [
+      "56/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "68fe6be7513b08da0c8e88edd7b2e0e3616232cf6157556fba62050d3641ba01",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 983 znakova"
+    }
+  ]
+}

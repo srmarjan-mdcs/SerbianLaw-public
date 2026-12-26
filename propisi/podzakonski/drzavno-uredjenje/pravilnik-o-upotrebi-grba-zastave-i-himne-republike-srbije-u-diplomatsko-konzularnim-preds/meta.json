@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-upotrebi-grba-zastave-i-himne-republike-srbije-u-diplomatsko-konzularnim-preds",
+  "naziv": "Pravilnik o upotrebi grba, zastave i himne Republike Srbije u diplomatsko-konzularnim predstavništvima Republike Srbije i na zvaničnim dokumentima Ministarstva spoljnih poslova",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar spoljnih poslova",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-izgledu-i-upotrebi-grba-zastave-i-himne-republike-srbije",
+      "clanovi": [
+        "40"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "2. Grb, zastava, himna i pečat"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-01-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/75fd96ec-821f-470a-9e61-61a786a4c116",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/75fd96ec-821f-470a-9e61-61a786a4c116?lawActId=231655",
+    "pis_guid": "75fd96ec-821f-470a-9e61-61a786a4c116",
+    "pis_id": 231655,
+    "verzija_guid": "206440AB-64F9-4134-8F09-373222BBC310",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/4/11",
+    "glasnici_u_pis": [
+      "4/2010"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3bd1f5728e59530acfe30ed7094817bc8e578fe0953fbe4de24a72717ed172ad",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "ponovljena_numeracija",
+      "opis": "isti broj više puta u tekstu (aneks, dodatak ili greška u aktu), 1 odredaba: 14"
+    }
+  ]
+}

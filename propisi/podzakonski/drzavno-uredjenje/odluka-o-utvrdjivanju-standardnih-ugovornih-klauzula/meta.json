@@ -1,0 +1,63 @@
+{
+  "id": "odluka-o-utvrdjivanju-standardnih-ugovornih-klauzula",
+  "naziv": "Odluka o utvrđivanju Standardnih ugovornih klauzula",
+  "vrsta": "odluka",
+  "donosilac": "Poverenik za informacije od javnog značaja i zaštitu podataka o ličnosti, na osnovu člana 78. stav 1. tačka 10) i člana 79. stav 3. tačka 1) Zakona o zaštiti podataka o ličnosti („Službeni glasnik RS”, broj 87/18)",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-podataka-o-licnosti",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-01-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/238cb924-e545-4792-907a-bef02e6d78b8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/238cb924-e545-4792-907a-bef02e6d78b8?lawActId=429748",
+    "pis_guid": "238cb924-e545-4792-907a-bef02e6d78b8",
+    "pis_id": 429748,
+    "verzija_guid": "D4EC5408-F248-426C-8FA6-F5CF1A11E119",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2020/5/1",
+    "glasnici_u_pis": [
+      "5/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c4e77bcce99effcff95c0d4efe81d1ed8ee5a058c9aa7970fb3b00c4df4028ef",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

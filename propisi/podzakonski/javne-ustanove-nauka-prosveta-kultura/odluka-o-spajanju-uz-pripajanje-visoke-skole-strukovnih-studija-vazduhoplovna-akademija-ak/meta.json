@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-spajanju-uz-pripajanje-visoke-skole-strukovnih-studija-vazduhoplovna-akademija-ak",
+  "naziv": "Odluka o spajanju uz pripajanje Visoke škole strukovnih studija Vazduhoplovna akademija Akademiji strukovnih studija Politehnika",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-visokom-obrazovanju",
+      "clanovi": [
+        "54",
+        "55"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-01-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1afa3ab5-fea4-4b47-a745-d15e3d3e84b1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1afa3ab5-fea4-4b47-a745-d15e3d3e84b1?lawActId=439683",
+    "pis_guid": "1afa3ab5-fea4-4b47-a745-d15e3d3e84b1",
+    "pis_id": 439683,
+    "verzija_guid": "ba9b49f6-4997-4194-999d-2b5a1ac0b246",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/10/4",
+    "glasnici_u_pis": [
+      "10/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "09d9581baef26c951827874ae5e70f3e5722ec854945b2f027fd4980fb5fcc70",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

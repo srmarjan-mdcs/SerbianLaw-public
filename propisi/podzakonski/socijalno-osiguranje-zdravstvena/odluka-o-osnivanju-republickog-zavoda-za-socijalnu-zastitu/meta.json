@@ -1,0 +1,59 @@
+{
+  "id": "odluka-o-osnivanju-republickog-zavoda-za-socijalnu-zastitu",
+  "naziv": "Odluka o osnivanju Republičkog zavoda za socijalnu zaštitu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-socijalnoj-zastiti",
+      "clanovi": [
+        "104a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "10. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "117/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "117/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0162d7a3-1738-4623-99e0-0a1a2a03242b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0162d7a3-1738-4623-99e0-0a1a2a03242b?lawActId=416790",
+    "pis_guid": "0162d7a3-1738-4623-99e0-0a1a2a03242b",
+    "pis_id": 416790,
+    "verzija_guid": "DC2F07CB-9BCB-4FCE-8064-6B1B8C80E1F4",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2005/117/6",
+    "glasnici_u_pis": [
+      "117/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "589ee081c2f7c7bc8a495d03a3289c3075c18781350158bcaf24dbe24163d259",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

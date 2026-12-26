@@ -1,0 +1,67 @@
+{
+  "id": "zakljucak-o-usvajanju-metodologije-obracuna-standardnih-troskova-za-izradu-planskih-dokume",
+  "naziv": "Zaključak o usvajanju Metodologije obračuna standardnih troškova za izradu planskih dokumenata i propisa",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "34/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-04-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "34/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d6d2fd85-63ba-447d-8099-b55d66df67d0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d6d2fd85-63ba-447d-8099-b55d66df67d0?lawActId=435419",
+    "pis_guid": "d6d2fd85-63ba-447d-8099-b55d66df67d0",
+    "pis_id": 435419,
+    "verzija_guid": "86005F9D-C4EB-4C06-B3A4-7F86716E1515",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2023/34/1",
+    "glasnici_u_pis": [
+      "34/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c484e5c44ac01d9f031dfd9d9adeb489bdd6996029f0a5a6bfbb3d4a56a8e509",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

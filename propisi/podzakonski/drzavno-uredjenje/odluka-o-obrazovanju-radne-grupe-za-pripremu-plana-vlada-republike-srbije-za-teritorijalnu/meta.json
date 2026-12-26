@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-pripremu-plana-vlada-republike-srbije-za-teritorijalnu",
+  "naziv": "Odluka o obrazovanju Radne grupe za pripremu plana Vlada Republike Srbije za teritorijalnu autonomiju na Kosovu i Metohiji",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "26"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-04-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c752c6d7-cd6f-4cb0-84c3-7c45c5b51333",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c752c6d7-cd6f-4cb0-84c3-7c45c5b51333?lawActId=410214",
+    "pis_guid": "c752c6d7-cd6f-4cb0-84c3-7c45c5b51333",
+    "pis_id": 410214,
+    "verzija_guid": "FD43AC9D-18EA-4AE8-9072-74026792FB2B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2004/36/1",
+    "glasnici_u_pis": [
+      "36/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a487c70102d824aafbd8346c2a9668b45bdd22fda50b75751aa602d03f91a07a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

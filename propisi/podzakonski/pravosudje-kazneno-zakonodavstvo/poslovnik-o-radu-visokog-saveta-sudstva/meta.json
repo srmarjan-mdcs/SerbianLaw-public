@@ -1,0 +1,66 @@
+{
+  "id": "poslovnik-o-radu-visokog-saveta-sudstva",
+  "naziv": "Poslovnik o radu Visokog saveta sudstva",
+  "vrsta": "poslovnik",
+  "donosilac": "Visoki savet sudstva",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-visokom-savetu-sudstva",
+      "clanovi": [
+        "21"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "1. Sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "110/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-12-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "110/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/631d69bd-1e71-46cf-b050-2a44dc664e39",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/631d69bd-1e71-46cf-b050-2a44dc664e39?lawActId=436576",
+    "pis_guid": "631d69bd-1e71-46cf-b050-2a44dc664e39",
+    "pis_id": 436576,
+    "verzija_guid": "88E1D0D1-0C59-4D6C-BBB5-EA945A9065B3",
+    "eli": "/eli/rep/sgrs/pravosudje/poslovnik/2023/110/1",
+    "glasnici_u_pis": [
+      "110/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "28ec5e419477f1a1a4b6a5e915f0bfb29c216037ff8dd65883f800c44035c3cf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

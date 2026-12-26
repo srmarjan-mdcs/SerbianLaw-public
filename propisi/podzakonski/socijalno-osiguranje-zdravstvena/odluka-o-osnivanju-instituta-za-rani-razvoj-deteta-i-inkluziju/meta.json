@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-osnivanju-instituta-za-rani-razvoj-deteta-i-inkluziju",
+  "naziv": "Odluka o osnivanju Instituta za rani razvoj deteta i inkluziju",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "98"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "3. Osnivački akti zdravstvenih ustanova"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-12-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6c34aa4b-de36-43f9-86de-68b1d463380d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6c34aa4b-de36-43f9-86de-68b1d463380d?lawActId=437980",
+    "pis_guid": "6c34aa4b-de36-43f9-86de-68b1d463380d",
+    "pis_id": 437980,
+    "verzija_guid": "d68854c8-daf3-43bf-ac8a-8a2716caf3d2",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2024/101/1",
+    "glasnici_u_pis": [
+      "101/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "052784913db784c01abbc74cce86bc4f7fca536540f6115fcdcd6e14a5ed2560",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

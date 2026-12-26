@@ -2358,7 +2358,7 @@ o budžetskom sistemu
 
 <a id="izm-93-2012-cl54-st1"></a>Ovaj zakon stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
-## Odredbe koje nisu unete u prečišćen tekst: Zakon o izmenama i dopunama Zakona o budžetskom sistemu ("Sl. glasnik RS", br. 62/2013)
+## Odredbe koje nisu unete u prečišćen tekst: Zakon o izmenama i dopunama Zakona o budžetskom sistemu ("Sl. glasnik RS", br. 62/2013, 63/2013)
 
 ###### Član 18
 

@@ -1,0 +1,77 @@
+{
+  "id": "uputstvo-za-utvrdjivanje-statusa-neizmirenja-obaveza",
+  "naziv": "Uputstvo za utvrđivanje statusa neizmirenja obaveza",
+  "vrsta": "uputstvo",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "2. Banke i druge finansijske organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "69/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-07-14"
+    },
+    {
+      "broj": "149/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-12-11"
+    },
+    {
+      "broj": "10/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-02-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4c33f50a-a01f-4512-a9d0-a972b91a7927",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4c33f50a-a01f-4512-a9d0-a972b91a7927?lawActId=436877",
+    "pis_guid": "4c33f50a-a01f-4512-a9d0-a972b91a7927",
+    "pis_id": 436877,
+    "verzija_guid": "09A8DBBA-3F28-4D5E-AD5D-082559C1AB7F",
+    "eli": "/eli/rep/sgrs/narodnabanka/uputstvo/2017/69/1",
+    "glasnici_u_pis": [
+      "69/2017",
+      "149/2020",
+      "10/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "849434163b58cade8644677da1d4d95b534b09b61b5016cd82c6d574c9b5ef99",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "odluka-o-adekvatnosti-kapitala-banke"
+    ]
+  }
+}

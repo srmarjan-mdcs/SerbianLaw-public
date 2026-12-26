@@ -1,0 +1,83 @@
+{
+  "id": "odluka-o-uspostavljanju-diplomatskih-odnosa-izmedju-republike-srbije-i-federacije-sent-kit",
+  "naziv": "Odluka o uspostavljanju diplomatskih odnosa između Republike Srbije i Federacije Sent Kits i Nevis",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "97"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "58/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-08-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "58/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f731e4ad-43fa-4025-a666-83d342a3f833",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f731e4ad-43fa-4025-a666-83d342a3f833?lawActId=423947",
+    "pis_guid": "f731e4ad-43fa-4025-a666-83d342a3f833",
+    "pis_id": 423947,
+    "verzija_guid": "78012E79-D0D5-4731-BD5B-403583C9AD0F",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2010/58/2",
+    "glasnici_u_pis": [
+      "58/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "efe7c108b72b0fe5eae5b34ccf61a31f89558432d2c8dcf378dc9fa1d70d4483",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 821 znakova"
+    }
+  ]
+}

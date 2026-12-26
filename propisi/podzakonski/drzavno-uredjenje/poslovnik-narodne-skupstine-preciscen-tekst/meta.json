@@ -1,0 +1,67 @@
+{
+  "id": "poslovnik-narodne-skupstine-preciscen-tekst",
+  "naziv": "Poslovnik Narodne skupštine (prečišćen tekst)",
+  "vrsta": "poslovnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 3. Odluke o izmeni i dopuni Poslovnika Narodne skupštine („Službeni glasnik RS”, broj 13/11)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "6. Narodna skupština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "20/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-03-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "20/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2e13f645-6a22-4588-99c7-f0e159b67864",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2e13f645-6a22-4588-99c7-f0e159b67864?lawActId=420235",
+    "pis_guid": "2e13f645-6a22-4588-99c7-f0e159b67864",
+    "pis_id": 420235,
+    "verzija_guid": "2DFE3AD7-05E7-4BFB-A1D8-20FC4190548F",
+    "eli": "/eli/rep/sgrs/skupstina/poslovnik/2012/20/1",
+    "glasnici_u_pis": [
+      "20/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "75d54988edfc38dafa3f523f7e2f857d42495f700b747958d60b958d793b4326",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

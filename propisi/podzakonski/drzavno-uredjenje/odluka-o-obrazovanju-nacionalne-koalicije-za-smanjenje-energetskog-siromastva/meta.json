@@ -1,0 +1,75 @@
+{
+  "id": "odluka-o-obrazovanju-nacionalne-koalicije-za-smanjenje-energetskog-siromastva",
+  "naziv": "Odluka o obrazovanju Nacionalne koalicije za smanjenje energetskog siromaštva",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-04-23"
+    },
+    {
+      "broj": "75/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-07-27"
+    },
+    {
+      "broj": "132/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "132/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b58f82db-c327-40de-b002-a7801135287f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b58f82db-c327-40de-b002-a7801135287f?lawActId=433364",
+    "pis_guid": "b58f82db-c327-40de-b002-a7801135287f",
+    "pis_id": 433364,
+    "verzija_guid": "EE5C3AFA-F98E-430F-861C-EE39B01DDE92",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/41/4",
+    "glasnici_u_pis": [
+      "41/2021",
+      "75/2021",
+      "132/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "650b85e3377d20b73afb85ea9b482c6ef948e0c123e3445687778c9899539de4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

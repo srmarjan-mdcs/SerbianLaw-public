@@ -1,0 +1,76 @@
+{
+  "id": "akcioni-plan-za-sprovodjenje-strategije-za-borbu-protiv-pranja-novca-i-finansiranja-terori",
+  "naziv": "Akcioni plan za sprovođenje Strategije za borbu protiv pranja novca i finansiranja terorizma za period 2022–2024. godine",
+  "vrsta": "akcioni",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "40/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-03-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "40/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d2045100-42d1-4138-8d9d-a150a14f18dc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d2045100-42d1-4138-8d9d-a150a14f18dc?lawActId=433796",
+    "pis_guid": "d2045100-42d1-4138-8d9d-a150a14f18dc",
+    "pis_id": 433796,
+    "verzija_guid": "7CFF3E2E-E1B0-45B7-A88A-DC305477BAB7",
+    "eli": "/eli/rep/sgrs/vlada/drugiakt/2022/40/1",
+    "glasnici_u_pis": [
+      "40/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "09933d59538ee7816f118bc2cb75296d48ec0427c40764736d35940d66bc970d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

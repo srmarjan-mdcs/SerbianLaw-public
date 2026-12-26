@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-obrazovanju-radne-grupe-za-obnovu-i-unapredjenje-objekata-javne-namene-u-javnoj-s",
+  "naziv": "Odluka o obrazovanju Radne grupe za obnovu i unapređenje objekata javne namene u javnoj svojini u oblasti obrazovanja, zdravstva, socijalne zaštite i sporta",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "83/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-09-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "83/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/feac3420-2514-41ed-a4e3-86651efaf735",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/feac3420-2514-41ed-a4e3-86651efaf735?lawActId=439055",
+    "pis_guid": "feac3420-2514-41ed-a4e3-86651efaf735",
+    "pis_id": 439055,
+    "verzija_guid": "1cafe2cc-01ec-492a-83f3-040590690a29",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2025/83/10",
+    "glasnici_u_pis": [
+      "83/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9b1830198a8e4f640f6c5346448abb178476689fd28d5af94da4b2a57e5a7b39",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "strucno-uputstvo-za-katalogizaciju-u-publikaciji-cip-2003",
+  "naziv": "Stručno uputstvo za katalogizaciju u publikaciji (CIP)",
+  "vrsta": "strucno",
+  "donosilac": "Narodna biblioteka Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-izdavanju-publikacija",
+      "clanovi": [
+        "13"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "13. Biblioteke, muzeji i arhivi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-10-10"
+    },
+    {
+      "broj": "74/2008",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2008-08-07"
+    },
+    {
+      "broj": "120/2008",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2008-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "120/2008",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cdde0934-ab52-40eb-85b3-abb4cbc92246",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cdde0934-ab52-40eb-85b3-abb4cbc92246?lawActId=424329",
+    "pis_guid": "cdde0934-ab52-40eb-85b3-abb4cbc92246",
+    "pis_id": 424329,
+    "verzija_guid": "8CE11882-DD3A-4FE8-8EEA-71E283D7A98A",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/uputstvo/2003/99/1",
+    "glasnici_u_pis": [
+      "99/2003",
+      "74/2008",
+      "120/2008"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e0c86173a7a2407f9f6cc970fe8af84223ba6700e2dcde885b6030530a3e6642",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

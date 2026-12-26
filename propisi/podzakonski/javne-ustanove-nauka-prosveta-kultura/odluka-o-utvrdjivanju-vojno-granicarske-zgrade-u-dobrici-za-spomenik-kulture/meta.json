@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-utvrdjivanju-vojno-granicarske-zgrade-u-dobrici-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju vojno-graničarske zgrade u Dobrici za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 1997. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2134cf78-2aef-4f93-baf6-3dbca712c37b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2134cf78-2aef-4f93-baf6-3dbca712c37b?lawActId=421170",
+    "pis_guid": "2134cf78-2aef-4f93-baf6-3dbca712c37b",
+    "pis_id": 421170,
+    "verzija_guid": "A84139BC-2AB2-4B4F-A311-4B9028F129F8",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1997/17/2",
+    "glasnici_u_pis": [
+      "17/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0ffc1078a5ce5e19f85610620d9d5ee32078f8e4b015cccf7357befdd6b43f6b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[17/1997].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

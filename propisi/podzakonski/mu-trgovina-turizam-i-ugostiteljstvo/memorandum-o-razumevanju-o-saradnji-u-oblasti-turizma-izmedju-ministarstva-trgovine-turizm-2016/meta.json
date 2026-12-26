@@ -1,0 +1,61 @@
+{
+  "id": "memorandum-o-razumevanju-o-saradnji-u-oblasti-turizma-izmedju-ministarstva-trgovine-turizm-2016",
+  "naziv": "Memorandum o razumevanju o saradnji u oblasti turizma između Ministarstva trgovine, turizma i telekomunikacija Republike Srbije i Ministarstva nacionalne ekonomije Mađarske",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "2. Turizam i ugostiteljstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-04-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/71d3a593-26b3-4ab9-b3f3-0d604d6f1bca",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/71d3a593-26b3-4ab9-b3f3-0d604d6f1bca?lawActId=413309",
+    "pis_guid": "71d3a593-26b3-4ab9-b3f3-0d604d6f1bca",
+    "pis_id": 413309,
+    "verzija_guid": "6F0306A9-C637-4D96-901A-F7E619FB30BA",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2016/5/2",
+    "glasnici_u_pis": [
+      "5/2016"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c9a79dd495feb2e45b8253f96920cd1731f392f7751058b38cef91e9c1e64a53",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

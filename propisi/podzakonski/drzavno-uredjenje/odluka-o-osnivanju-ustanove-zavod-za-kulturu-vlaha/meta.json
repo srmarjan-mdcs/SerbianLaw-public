@@ -1,0 +1,74 @@
+{
+  "id": "odluka-o-osnivanju-ustanove-zavod-za-kulturu-vlaha",
+  "naziv": "Odluka o osnivanju ustanove (Zavod za kulturu Vlaha)",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-prava-i-sloboda-nacionalnih-manjina",
+      "clanovi": [
+        "19"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "56/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-06-15"
+    },
+    {
+      "broj": "81/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-10-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "81/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/007e90af-a289-4395-9b2b-ac35e1b00835",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/007e90af-a289-4395-9b2b-ac35e1b00835?lawActId=416626",
+    "pis_guid": "007e90af-a289-4395-9b2b-ac35e1b00835",
+    "pis_id": 416626,
+    "verzija_guid": "6BCF2CDF-6463-4FE8-8C38-835E02E070F8",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2016/56/1",
+    "glasnici_u_pis": [
+      "56/2016",
+      "81/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f196fb2cc691f81ccb35c922a8495c07541dbfef2a5075a720f3c0ec71d5e0e6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

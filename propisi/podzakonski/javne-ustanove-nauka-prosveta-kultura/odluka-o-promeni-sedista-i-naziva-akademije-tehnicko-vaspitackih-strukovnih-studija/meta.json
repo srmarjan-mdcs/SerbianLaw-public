@@ -1,0 +1,64 @@
+{
+  "id": "odluka-o-promeni-sedista-i-naziva-akademije-tehnicko-vaspitackih-strukovnih-studija",
+  "naziv": "Odluka o promeni sedišta i naziva Akademije tehničko-vaspitačkih strukovnih studija",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-visokom-obrazovanju",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "121/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "121/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4c3bcaee-0024-4a9a-8729-7621ced8b69c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4c3bcaee-0024-4a9a-8729-7621ced8b69c?lawActId=440906",
+    "pis_guid": "4c3bcaee-0024-4a9a-8729-7621ced8b69c",
+    "pis_id": 440906,
+    "verzija_guid": "d5b243c5-97ac-4186-b0d3-933b64d55fdc",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/121/2",
+    "glasnici_u_pis": [
+      "121/2026"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dec24e14c059610216f4600b6d0f17dbdce206e088d0f046036ade3cce158c49",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

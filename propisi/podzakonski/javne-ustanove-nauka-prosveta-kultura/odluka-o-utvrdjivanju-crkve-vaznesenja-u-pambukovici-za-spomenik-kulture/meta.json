@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-utvrdjivanju-crkve-vaznesenja-u-pambukovici-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju crkve Vaznesenja u Pambukovici za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 1997. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0cc80f0f-7df6-4b83-bc03-74911ea325fb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0cc80f0f-7df6-4b83-bc03-74911ea325fb?lawActId=421052",
+    "pis_guid": "0cc80f0f-7df6-4b83-bc03-74911ea325fb",
+    "pis_id": 421052,
+    "verzija_guid": "F0D3089C-74A5-462A-9729-1855E95AEC8D",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1997/51/26",
+    "glasnici_u_pis": [
+      "51/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f2e066d3e9c98c0c007ef1a5e4cbda5bb1352c3fe6e83782dd5bb93f4395826a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[51/1997].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

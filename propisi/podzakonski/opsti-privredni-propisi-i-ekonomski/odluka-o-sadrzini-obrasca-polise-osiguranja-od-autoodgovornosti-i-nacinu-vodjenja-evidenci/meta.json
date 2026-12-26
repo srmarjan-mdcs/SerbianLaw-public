@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-sadrzini-obrasca-polise-osiguranja-od-autoodgovornosti-i-nacinu-vodjenja-evidenci",
+  "naziv": "Odluka o sadržini obrasca polise osiguranja od autoodgovornosti i načinu vođenja evidencije preuzetih polisa",
+  "vrsta": "odluka",
+  "donosilac": "Guverner Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-obaveznom-osiguranju-u-saobracaju",
+      "clanovi": [
+        "19"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "32/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-05-14"
+    },
+    {
+      "broj": "99/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-12-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "99/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ace0daa5-e6a8-4d84-817c-852fb54916cd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ace0daa5-e6a8-4d84-817c-852fb54916cd?lawActId=338917",
+    "pis_guid": "ace0daa5-e6a8-4d84-817c-852fb54916cd",
+    "pis_id": 338917,
+    "verzija_guid": "F8E3C529-130B-4E85-8B29-613F253CE38A",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2010/32/1",
+    "glasnici_u_pis": [
+      "32/2010",
+      "99/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7b0cbbc705ab869bc8078f4b7ea55c5b321b33cc1c92c8379fb3b1ec8d8a3f38",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

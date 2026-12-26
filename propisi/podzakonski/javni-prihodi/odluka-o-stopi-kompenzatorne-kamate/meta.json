@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-stopi-kompenzatorne-kamate",
+  "naziv": "Odluka o stopi kompenzatorne kamate",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "carinski-zakon",
+      "clanovi": [
+        "144",
+        "166"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "118/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-10-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "118/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3bb2189c-266f-4779-932d-590a6088420a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3bb2189c-266f-4779-932d-590a6088420a?lawActId=427211",
+    "pis_guid": "3bb2189c-266f-4779-932d-590a6088420a",
+    "pis_id": 427211,
+    "verzija_guid": "3C349F5B-05E2-4FB9-B8A7-D6FEB339EBD4",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2004/118/1",
+    "glasnici_u_pis": [
+      "118/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cf56919e69ab6a60069ecb2dd6ce8c43f4b106b071dee0b4855ba4ea61e05fec",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

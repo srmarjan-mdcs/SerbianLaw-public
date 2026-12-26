@@ -1,0 +1,61 @@
+{
+  "id": "sporazum-o-saradnji-u-procesu-pristupanja-evropskoj-uniji-izmedju-uprave-za-agrarna-placan",
+  "naziv": "Sporazum o saradnji u procesu pristupanja Evropskoj uniji između Uprave za agrarna plaćanja Ministarstva poljoprivrede, šumarstva i vodoprivrede Republike Srbije i Agencije za plaćanja u poljoprivredi, ribarstvu i ruralnom razvoju Republike Hrvatske",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIII POLjOPRIVREDA I RURALNI RAZVOJ",
+    "3. Poljoprivredna služba i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-12-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/86e9d1ea-9783-46c1-b30f-c2f4608d4cc2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/86e9d1ea-9783-46c1-b30f-c2f4608d4cc2?lawActId=411392",
+    "pis_guid": "86e9d1ea-9783-46c1-b30f-c2f4608d4cc2",
+    "pis_id": 411392,
+    "verzija_guid": "8FC8E2B6-62E8-400F-826D-92BB557BA2E0",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2014/17/1",
+    "glasnici_u_pis": [
+      "17/2014"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8c3b8dc960154c380fc011d820611a95aa53522ef60bd0a6b8d410db029245a4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

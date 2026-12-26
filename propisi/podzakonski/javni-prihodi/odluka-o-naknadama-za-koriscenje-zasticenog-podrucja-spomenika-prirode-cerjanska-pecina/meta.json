@@ -1,0 +1,93 @@
+{
+  "id": "odluka-o-naknadama-za-koriscenje-zasticenog-podrucja-spomenika-prirode-cerjanska-pecina",
+  "naziv": "Odluka o naknadama za korišćenje zaštićenog područja Spomenika prirode „Cerjanska pećina”",
+  "vrsta": "odluka",
+  "donosilac": "Nadzorni odbor JP Direkcija za izgradnju grada Niša",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "uredba-o-zastiti-spomenika-prirode-cerjanska-pecina",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "68"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-naknadama-za-koriscenje-javnih-dobara",
+      "clanovi": [
+        "107"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-preduzecima",
+      "clanovi": [
+        "6",
+        "22"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "3. Takse i druge dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "52/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "52/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e452d3b0-5046-409d-af67-cd18f5e07d43",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e452d3b0-5046-409d-af67-cd18f5e07d43?lawActId=440196",
+    "pis_guid": "e452d3b0-5046-409d-af67-cd18f5e07d43",
+    "pis_id": 440196,
+    "verzija_guid": "c1675442-ca4d-485b-9ba3-32c41e18ef1f",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2026/52/1",
+    "glasnici_u_pis": [
+      "52/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eec82801a62642b1284b97e5ab1a5570d0b435bd7b0805927d01b7414a50d2b4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

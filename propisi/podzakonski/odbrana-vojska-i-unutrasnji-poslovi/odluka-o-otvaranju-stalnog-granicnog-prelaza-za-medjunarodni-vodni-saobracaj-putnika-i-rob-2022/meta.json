@@ -1,0 +1,71 @@
+{
+  "id": "odluka-o-otvaranju-stalnog-granicnog-prelaza-za-medjunarodni-vodni-saobracaj-putnika-i-rob-2022",
+  "naziv": "Odluka o otvaranju stalnog graničnog prelaza za međunarodni vodni saobraćaj putnika i roba sa svim inspekcijskim službama „Bačka Palanka”",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-granicnoj-kontroli",
+      "clanovi": [
+        "17"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "7. Državna granica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "67/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-06-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "67/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/acfd0a12-ba7b-4fed-8aa3-2c93a3edfd8b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/acfd0a12-ba7b-4fed-8aa3-2c93a3edfd8b?lawActId=434098",
+    "pis_guid": "acfd0a12-ba7b-4fed-8aa3-2c93a3edfd8b",
+    "pis_id": 434098,
+    "verzija_guid": "2F5F91B2-47EE-48E0-B938-1016E15EA6DB",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2022/67/6",
+    "glasnici_u_pis": [
+      "67/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "106a3b4da8dca183e4429020f1e96b66b923df8ac6d4120cd9bb1756944cf1ff",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

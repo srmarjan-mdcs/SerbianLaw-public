@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-kodeksu-korporativnog-upravljanja-drustava-kapitala",
+  "naziv": "Odluka o Kodeksu korporativnog upravljanja društava kapitala",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-upravljanju-privrednim-drustvima-koja-su-u-vlasnistvu-republike-srbije",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "1. Privredna društva, preduzeća i preduzetnici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "77/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-09-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "77/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3981734c-8fa9-4042-8ce9-799d486acf30",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3981734c-8fa9-4042-8ce9-799d486acf30?lawActId=437569",
+    "pis_guid": "3981734c-8fa9-4042-8ce9-799d486acf30",
+    "pis_id": 437569,
+    "verzija_guid": "c70cce41-e208-4f78-b312-3593fe7a95e2",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2024/77/1",
+    "glasnici_u_pis": [
+      "77/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "70572edfac0d0b031d6e4bd0b432e8ec6ec5278991bc717813f3fce98a75ea0c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "sporazum-izmedju-ministarstva-poljoprivrede-sumarstva-i-vodoprivrede-republike-srbije-i-ag",
+  "naziv": "Sporazum između Ministarstva poljoprivrede, šumarstva i vodoprivrede Republike Srbije i Agencije za hranu i veterinarstvo Republike Severne Makedonije u oblasti bezbednosti hrane i veterinarstva",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIII POLjOPRIVREDA I RURALNI RAZVOJ",
+    "1. Veterinarstvo i zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-12-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b587e469-8a87-4856-9c91-ae3a821b582a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b587e469-8a87-4856-9c91-ae3a821b582a?lawActId=429426",
+    "pis_guid": "b587e469-8a87-4856-9c91-ae3a821b582a",
+    "pis_id": 429426,
+    "verzija_guid": "502F6AF0-FA27-46F3-BC1C-90DAEF4E7E76",
+    "eli": "/eli/rep/mu/ministarstva/sporazum/2019/14/1",
+    "glasnici_u_pis": [
+      "14/2019"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "83499e572c141e50798fdf774c01ef34ee02432eda4eb0792d6ddaf19f773857",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

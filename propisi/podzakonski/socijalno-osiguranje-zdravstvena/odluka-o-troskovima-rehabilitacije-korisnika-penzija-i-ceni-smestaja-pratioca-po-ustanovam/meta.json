@@ -1,0 +1,79 @@
+{
+  "id": "odluka-o-troskovima-rehabilitacije-korisnika-penzija-i-ceni-smestaja-pratioca-po-ustanovam",
+  "naziv": "Odluka o troškovima rehabilitacije korisnika penzija i ceni smeštaja pratioca, po ustanovama, po danu boravka",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor Republičkog fonda za penzijsko i invalidsko osiguranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "statut-republickog-fonda-za-penzijsko-i-invalidsko-osiguranje",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "pravilnik-o-drustvenom-standardu-korisnika-penzija-republickog-fonda-za-penzijsko-i-invali",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Odluka o troškovima rehabilitacije korisnika penzija i ceni smeštaja pratioca, po ustanovama, po danu boravka",
+      "pis_id": 438942,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-01-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3ee2a22a-d5e7-43f7-b3da-d23b87e48057",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3ee2a22a-d5e7-43f7-b3da-d23b87e48057?lawActId=439609",
+    "pis_guid": "3ee2a22a-d5e7-43f7-b3da-d23b87e48057",
+    "pis_id": 439609,
+    "verzija_guid": "15c5d496-6544-4560-b2ca-7f57b2d4061b",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2026/2/1",
+    "glasnici_u_pis": [
+      "2/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ce1a17b3b3883a5239653a8aa40fea8098e6397050d46dda980796593b8f6fa3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

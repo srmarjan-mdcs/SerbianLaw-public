@@ -1,0 +1,83 @@
+{
+  "id": "odluka-o-osnivanju-agencije-za-zastitu-od-jonizujucih-zracenja-i-nuklearnu-sigurnost-srbij",
+  "naziv": "Odluka o osnivanju Agencije za zaštitu od jonizujućih zračenja i nuklearnu sigurnost Srbije ",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-agencijama",
+      "clanovi": [
+        "5",
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "14. Zaštita od zračenja i nuklearna sigurnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "76/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-09-16"
+    },
+    {
+      "broj": "113/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-12-20"
+    },
+    {
+      "broj": "62/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-08-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c00e1f0c-1943-4f3c-896d-e8d31231ed16",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c00e1f0c-1943-4f3c-896d-e8d31231ed16?lawActId=426505",
+    "pis_guid": "c00e1f0c-1943-4f3c-896d-e8d31231ed16",
+    "pis_id": 426505,
+    "verzija_guid": "85D6CC88-BFF7-4908-AF3C-12CCC5DE8D43",
+    "eli": null,
+    "glasnici_u_pis": [
+      "76/2009",
+      "113/2013",
+      "62/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7fe4a57d1ec42323bc641747d2c2ea661e132602f1c51c4b9a1608e45058d13d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

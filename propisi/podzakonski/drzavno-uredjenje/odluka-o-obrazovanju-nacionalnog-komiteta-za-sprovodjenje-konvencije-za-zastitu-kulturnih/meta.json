@@ -1,0 +1,61 @@
+{
+  "id": "odluka-o-obrazovanju-nacionalnog-komiteta-za-sprovodjenje-konvencije-za-zastitu-kulturnih",
+  "naziv": "Odluka o obrazovanju Nacionalnog komiteta za sprovođenje Konvencije za zaštitu kulturnih dobara u slučaju oružanih sukoba",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "92/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-09-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/449fb85a-9cab-4a1a-935b-d89297b7a57a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/449fb85a-9cab-4a1a-935b-d89297b7a57a?lawActId=432773",
+    "pis_guid": "449fb85a-9cab-4a1a-935b-d89297b7a57a",
+    "pis_id": 432773,
+    "verzija_guid": "DE692C76-6DD3-4CF7-A101-FB7CB0444F3B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2021/92/3",
+    "glasnici_u_pis": [
+      "92/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3308c4403afd456c966c3ff3ff7595a69b51f86a56069ce6a6ac346fdf4ece39",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

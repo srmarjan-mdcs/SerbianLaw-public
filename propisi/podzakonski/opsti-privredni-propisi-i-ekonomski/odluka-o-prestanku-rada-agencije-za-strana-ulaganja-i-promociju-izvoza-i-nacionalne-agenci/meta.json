@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-prestanku-rada-agencije-za-strana-ulaganja-i-promociju-izvoza-i-nacionalne-agenci",
+  "naziv": "Odluka o prestanku rada Agencije za strana ulaganja i promociju izvoza i Nacionalne agencije za regionalni razvoj",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-ulaganjima",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "8. Devizno poslovanje i strana ulaganja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-01-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/287f09ed-f70a-4123-86f3-a7e374ba0398",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/287f09ed-f70a-4123-86f3-a7e374ba0398?lawActId=420060",
+    "pis_guid": "287f09ed-f70a-4123-86f3-a7e374ba0398",
+    "pis_id": 420060,
+    "verzija_guid": "9C108437-B307-4E71-B352-A6FF2BC1B280",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2016/2/1",
+    "glasnici_u_pis": [
+      "2/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8025bc1c8039509c8d484d16e40de47a04ebb60c9955d2488b8e0f99afe17eeb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

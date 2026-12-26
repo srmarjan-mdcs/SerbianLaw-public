@@ -1,0 +1,76 @@
+{
+  "id": "odluka-predsednika-vlade-o-zaduzenjima-ministara-bez-portfelja-broj-119-00-52-2025-01",
+  "naziv": "Odluka predsednika Vlade o zaduženjima ministara bez portfelja (broj 119-00-52/2025-01)",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "12"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "poslovnik-vlade",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-04-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d0a1a4ef-6264-4266-9055-8c0641ab6935",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d0a1a4ef-6264-4266-9055-8c0641ab6935?lawActId=438557",
+    "pis_guid": "d0a1a4ef-6264-4266-9055-8c0641ab6935",
+    "pis_id": 438557,
+    "verzija_guid": "f6553393-7474-4272-817b-6e69509483a9",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2025/36/1",
+    "glasnici_u_pis": [
+      "36/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5dd04567ffe273557d411cd92f5fefd4f5ac463c0c01b6e75fd68f62ac986084",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 960 znakova"
+    }
+  ]
+}

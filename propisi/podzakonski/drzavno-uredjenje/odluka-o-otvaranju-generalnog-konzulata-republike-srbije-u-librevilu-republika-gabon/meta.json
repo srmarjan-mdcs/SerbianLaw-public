@@ -1,0 +1,76 @@
+{
+  "id": "odluka-o-otvaranju-generalnog-konzulata-republike-srbije-u-librevilu-republika-gabon",
+  "naziv": "Odluka o otvaranju Generalnog konzulata Republike Srbije u Librevilu, Republika Gabon",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b404e244-58a7-4719-a8e8-c21cd69b935e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b404e244-58a7-4719-a8e8-c21cd69b935e?lawActId=418998",
+    "pis_guid": "b404e244-58a7-4719-a8e8-c21cd69b935e",
+    "pis_id": 418998,
+    "verzija_guid": "4BD75EA4-A9E6-4060-A9D8-0354A52CC1E5",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2010/48/4",
+    "glasnici_u_pis": [
+      "48/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9fd6e4124f5add0ed5f894eb540ec4bd8812a08b27b712e29d86ca20c79e35fa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[48/2010].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 48/2010"
+    }
+  ]
+}

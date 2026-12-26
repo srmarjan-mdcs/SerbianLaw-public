@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-izradi-prostornog-plana-podrucja-posebne-namene-rudnog-lezista-coka-rakita-u-rejo",
+  "naziv": "Odluka o izradi Prostornog plana područja posebne namene rudnog ležišta „Čoka Rakita” u rejonu Crnog Vrha",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-11-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/de1542c6-7afc-4b15-b83b-9c47e524e1ab",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/de1542c6-7afc-4b15-b83b-9c47e524e1ab?lawActId=439239",
+    "pis_guid": "de1542c6-7afc-4b15-b83b-9c47e524e1ab",
+    "pis_id": 439239,
+    "verzija_guid": "1ccec1ae-6803-401d-815b-c7dec71db0ba",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2025/101/1",
+    "glasnici_u_pis": [
+      "101/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "78d60441d1227711fb57b481f63b9f8fd5705b962ce5eaf86e37a0a23d9f8876",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

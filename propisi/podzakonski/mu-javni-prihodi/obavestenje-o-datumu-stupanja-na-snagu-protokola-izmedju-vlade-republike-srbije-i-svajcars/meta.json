@@ -1,0 +1,72 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-protokola-izmedju-vlade-republike-srbije-i-svajcars",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Protokola između Vlade Republike Srbije i Švajcarskog Saveznog veća o izmeni Ugovora između Saveta ministara Srbije i Crne Gore i Švajcarskog Saveznog veća o izbegavanju dvostrukog oporezivanja u odnosu na poreze na dohodak i imovinu",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1214d17e-d9b8-42f0-8fd4-12a7e84b6365",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1214d17e-d9b8-42f0-8fd4-12a7e84b6365?lawActId=439151",
+    "pis_guid": "1214d17e-d9b8-42f0-8fd4-12a7e84b6365",
+    "pis_id": 439151,
+    "verzija_guid": "e05ccf80-edfd-4cf9-874b-c5f9f608eb72",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2025/10/1",
+    "glasnici_u_pis": [
+      "10/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2237040ddd26a197d0d5a6d67486f9809657bee335baa1dc9b8272de98cb3836",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 663 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

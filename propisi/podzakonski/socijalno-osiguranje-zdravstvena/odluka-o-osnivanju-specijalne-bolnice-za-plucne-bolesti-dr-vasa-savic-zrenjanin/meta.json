@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-osnivanju-specijalne-bolnice-za-plucne-bolesti-dr-vasa-savic-zrenjanin",
+  "naziv": "Odluka o osnivanju Specijalne bolnice za plućne bolesti „Dr Vasa Savić” Zrenjanin",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "3. Osnivački akti zdravstvenih ustanova"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-02-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c8c5d7d5-edbc-4d0d-bb79-944426870fd5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c8c5d7d5-edbc-4d0d-bb79-944426870fd5?lawActId=425483",
+    "pis_guid": "c8c5d7d5-edbc-4d0d-bb79-944426870fd5",
+    "pis_id": 425483,
+    "verzija_guid": "3050A9A8-871E-41D3-8D2C-0B76B5355A65",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1998/4/2",
+    "glasnici_u_pis": [
+      "4/1998"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d45ce37c277d80d6e0ce63ff581dd5e463ed2aab8a510bd12c9692642b8b1f14",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "uredba-o-planu-mreze-zdravstvenih-ustanova"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-blizim-uslovima-i-nacinu-obavljanja-privremene-uprave-u-banci",
+  "naziv": "Odluka o bližim uslovima i načinu obavljanja privremene uprave u banci",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bankama",
+      "clanovi": [
+        "115"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "2. Banke i druge finansijske organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-03-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/aa4b666b-4424-4633-9e6f-9df037092bcb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/aa4b666b-4424-4633-9e6f-9df037092bcb?lawActId=419520",
+    "pis_guid": "aa4b666b-4424-4633-9e6f-9df037092bcb",
+    "pis_id": 419520,
+    "verzija_guid": "9D596633-3B60-4FE0-8202-BC3178A115D3",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2015/30/2",
+    "glasnici_u_pis": [
+      "30/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eb4167b042b77e21ba050f85602721f8def9cf4127da9216e139299fb4d7d324",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

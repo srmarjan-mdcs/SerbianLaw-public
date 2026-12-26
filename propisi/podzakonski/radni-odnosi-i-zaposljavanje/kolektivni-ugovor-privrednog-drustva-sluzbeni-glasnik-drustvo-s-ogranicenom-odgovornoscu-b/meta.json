@@ -1,0 +1,114 @@
+{
+  "id": "kolektivni-ugovor-privrednog-drustva-sluzbeni-glasnik-drustvo-s-ogranicenom-odgovornoscu-b",
+  "naziv": "Kolektivni ugovor privrednog društva „Službeni glasnik” društvo s ograničenom odgovornošću Beograd",
+  "vrsta": "kolektivni",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-radu",
+      "clanovi": [
+        "247"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "6. Kolektivni ugovori"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "102/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-10-29"
+    },
+    {
+      "broj": "12/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-02-01"
+    },
+    {
+      "broj": "2/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-01-13"
+    },
+    {
+      "broj": "118/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-12-28"
+    },
+    {
+      "broj": "107/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-12-30"
+    },
+    {
+      "broj": "118/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-26"
+    },
+    {
+      "broj": "40/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-04-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "40/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9ea12db1-14ac-4073-8f37-fe8ab66d68f9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9ea12db1-14ac-4073-8f37-fe8ab66d68f9?lawActId=440060",
+    "pis_guid": "9ea12db1-14ac-4073-8f37-fe8ab66d68f9",
+    "pis_id": 440060,
+    "verzija_guid": "a0d1c257-2b41-4f5f-848d-94f79b0daa80",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/kolektivniugovor/2021/102/1",
+    "glasnici_u_pis": [
+      "102/2021",
+      "12/2022",
+      "2/2023",
+      "118/2023",
+      "107/2024",
+      "118/2025",
+      "40/2026"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8c649b93f508cd6d78a242999d547135ff55250525dd39ea5ae4c9be2d125d72",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "ponovljena_numeracija",
+      "opis": "isti broj više puta u tekstu (aneks, dodatak ili greška u aktu), 5 odredaba: 2, 2, 2, 2, 2"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

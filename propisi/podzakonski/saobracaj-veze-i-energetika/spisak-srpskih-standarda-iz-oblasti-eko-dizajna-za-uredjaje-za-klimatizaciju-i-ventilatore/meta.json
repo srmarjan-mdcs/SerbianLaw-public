@@ -1,0 +1,68 @@
+{
+  "id": "spisak-srpskih-standarda-iz-oblasti-eko-dizajna-za-uredjaje-za-klimatizaciju-i-ventilatore",
+  "naziv": "Spisak srpskih standarda iz oblasti eko-dizajna za uređaje za klimatizaciju i ventilatore",
+  "vrsta": "spisak",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetskoj-efikasnosti-i-racionalnoj-upotrebi-energije",
+      "clanovi": [
+        "67"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "105/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-11-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "105/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/60ca9ae2-88ab-4fda-9557-2fc94312c613",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/60ca9ae2-88ab-4fda-9557-2fc94312c613?lawActId=439280",
+    "pis_guid": "60ca9ae2-88ab-4fda-9557-2fc94312c613",
+    "pis_id": 439280,
+    "verzija_guid": "b9684e8f-ae79-461d-a925-2c60306720b7",
+    "eli": "/eli/rep/sgrs/ministarstva/spisak/2025/105/1",
+    "glasnici_u_pis": [
+      "105/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bcf3b7a1c733467b0c848ad6e691ba3d4b8f91db568cb626e5262821f5d634a6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

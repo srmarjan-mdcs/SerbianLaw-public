@@ -1,0 +1,67 @@
+{
+  "id": "odluka-o-osnivanju-gimnazije-u-brusu",
+  "naziv": "Odluka o osnivanju Gimnazije u Brusu",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-srednjoj-skoli",
+      "clanovi": [
+        "11"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "6. Srednje obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "40/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "40/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/913629f9-3e3e-4d57-9778-c73441dcd8e1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/913629f9-3e3e-4d57-9778-c73441dcd8e1?lawActId=424237",
+    "pis_guid": "913629f9-3e3e-4d57-9778-c73441dcd8e1",
+    "pis_id": 424237,
+    "verzija_guid": "D556318A-E0EA-433E-839A-F0E6DB5714CB",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2003/40/2",
+    "glasnici_u_pis": [
+      "40/2003"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "74739d41897737b80279aa178e90c043b89f8a011281bb6b41ef55bc9a2e6572",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[40/2003].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 40/2003"
+    }
+  ]
+}

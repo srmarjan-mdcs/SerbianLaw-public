@@ -1,0 +1,67 @@
+{
+  "id": "pravila-o-zadruznoj-reviziji-stambenih-zadruga",
+  "naziv": "Pravila o zadružnoj reviziji stambenih zadruga",
+  "vrsta": "pravila",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zadrugama",
+      "clanovi": [
+        "85"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "4. Zadruge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-05-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "26/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/de23932c-7a69-4def-925b-df5fe9cd9061",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/de23932c-7a69-4def-925b-df5fe9cd9061?lawActId=423287",
+    "pis_guid": "de23932c-7a69-4def-925b-df5fe9cd9061",
+    "pis_id": 423287,
+    "verzija_guid": "8F6BD2EA-9A12-40DE-A3D6-F86B7D1DF3CA",
+    "eli": "/eli/rep/slsrj/drugeorganizacije/pravila/1998/26/2",
+    "glasnici_u_pis": [
+      "26/1998"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ca14a639056d4fdabb15da0f8c6e0207f7571e002a34e869cd1f587b518c2b0d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

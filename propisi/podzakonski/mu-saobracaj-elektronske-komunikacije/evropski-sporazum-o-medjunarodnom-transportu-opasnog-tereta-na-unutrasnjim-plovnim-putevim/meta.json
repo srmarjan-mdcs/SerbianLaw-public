@@ -1,0 +1,69 @@
+{
+  "id": "evropski-sporazum-o-medjunarodnom-transportu-opasnog-tereta-na-unutrasnjim-plovnim-putevim",
+  "naziv": "Evropski sporazum o međunarodnom transportu opasnog tereta na unutrašnjim plovnim putevima (ADN) 2013",
+  "vrsta": "evropski",
+  "donosilac": "Ministarstvo saobraćaja",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 3. Zakona o potvrđivanju Evropske konvencije o međunarodnom transportu opasnog tereta na unutrašnjim plovnim putevima ADN („Službeni glasnik RS – Međunarodni ugovori”, broj 3/10) i tačke 3) Zaključka Vlade 05 broj 018-10039/2013-2",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "4. Pomorska i unutrašnja plovidba"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-01-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b3099e23-c023-497f-8b8f-b56646010117",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b3099e23-c023-497f-8b8f-b56646010117?lawActId=414265",
+    "pis_guid": "b3099e23-c023-497f-8b8f-b56646010117",
+    "pis_id": 414265,
+    "verzija_guid": "AEC7595A-D5AF-4C87-88E7-FFC29C5FBB80",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2014/1/1",
+    "glasnici_u_pis": [
+      "1/2014"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "abc1cace351e119e204ad50e4a3d34adaa646cdef6ec084c600d0d5034932dc9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 637 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

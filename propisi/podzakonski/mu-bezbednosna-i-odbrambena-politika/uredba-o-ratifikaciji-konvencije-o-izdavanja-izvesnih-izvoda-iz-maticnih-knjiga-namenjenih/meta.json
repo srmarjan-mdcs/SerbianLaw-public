@@ -1,0 +1,74 @@
+{
+  "id": "uredba-o-ratifikaciji-konvencije-o-izdavanja-izvesnih-izvoda-iz-maticnih-knjiga-namenjenih",
+  "naziv": "Uredba o ratifikaciji Konvencije o izdavanja izvesnih izvoda iz matičnih knjiga namenjenih inostranstvu",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 228. tačka 8. Ustava Socijalističke Federativne Republike Jugoslavije, Savezno izvršno veće donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "9. Matične knjige"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/1967",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1967-08-22"
+    },
+    {
+      "broj": "4/1970",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1970-01-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/1970",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/af9f74c9-0cc6-468a-b2cc-22218bf1adf5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/af9f74c9-0cc6-468a-b2cc-22218bf1adf5?lawActId=409211",
+    "pis_guid": "af9f74c9-0cc6-468a-b2cc-22218bf1adf5",
+    "pis_id": 409211,
+    "verzija_guid": "C0E2108C-6A6E-4375-8541-322F5E1628B2",
+    "eli": "/eli/rep/mu/vlada/uredba/1967/9/3",
+    "glasnici_u_pis": [
+      "9/1967",
+      "4/1970"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8d274bab94014eca6f052761e3234833a8d2f421405251a46ad452d821221d6c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "ponovljena_numeracija",
+      "opis": "isti broj više puta u tekstu (aneks, dodatak ili greška u aktu), 2 odredaba: 1, 2"
+    }
+  ]
+}

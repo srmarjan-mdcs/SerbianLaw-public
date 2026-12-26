@@ -1,0 +1,56 @@
+{
+  "id": "odluka-o-obrazovanju-saveta-za-unapredjenje-polozaja-roma-i-sprovodjenje-dekade-ukljucivan",
+  "naziv": "Odluka o obrazovanju Saveta za unapređenje položaja Roma i sprovođenje Dekade uključivanja Roma",
+  "vrsta": "odluka",
+  "donosilac": "Ha osnovu člana 33. st. 2. i 3. Zakona o Vladi („Službeni glasnik PC”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US i 72/12), Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-05-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "46/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bdfce039-bb8e-49d9-af50-5baf517b358c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bdfce039-bb8e-49d9-af50-5baf517b358c?lawActId=410149",
+    "pis_guid": "bdfce039-bb8e-49d9-af50-5baf517b358c",
+    "pis_id": 410149,
+    "verzija_guid": "5D9580BC-6E9A-45ED-B44B-DABE00BF9520",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2013/46/11",
+    "glasnici_u_pis": [
+      "46/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "338dbbbb19c83eb280bf5b34421b2a07994dc82e8965582aa5c9f8f320848daf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

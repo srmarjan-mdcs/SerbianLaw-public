@@ -1,0 +1,67 @@
+{
+  "id": "uputstvo-o-nacinu-dostavljanja-izvestaja-o-sprovodjenju-zakona-o-zdravstvenoj-ispravnosti",
+  "naziv": "Uputstvo o načinu dostavljanja izveštaja o sprovođenju Zakona o zdravstvenoj ispravnosti životnih namirnica i predmeta opšte upotrebe i propisa donesenih na osnovu tog zakona",
+  "vrsta": "uputstvo",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 28. stav 2. Zakona o zdravstvenoj ispravnosti životnih namirnica i predmeta opšte upotrebe (“Službeni list SFRJ”, br. 55/78), predsedjnik Saveznog komiteta za rad, zdravstvo i socijalnu zaštitu propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "4. Kvalitet predmeta opšte upotrebe i životnih namirnica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "45/1984",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1984-08-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "45/1984",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/022fef93-8a78-4180-b133-8afae84ba97c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/022fef93-8a78-4180-b133-8afae84ba97c?lawActId=351402",
+    "pis_guid": "022fef93-8a78-4180-b133-8afae84ba97c",
+    "pis_id": 351402,
+    "verzija_guid": "B32104C5-5967-4B57-82E4-7696E86386B7",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/uputstvo/1984/45/1",
+    "glasnici_u_pis": [
+      "45/1984"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "79476dcaeb270a178db30a59d759993574bec37b9d3baf25142458674f24651b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

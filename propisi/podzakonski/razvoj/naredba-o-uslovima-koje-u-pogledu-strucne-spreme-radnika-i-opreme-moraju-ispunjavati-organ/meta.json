@@ -1,0 +1,67 @@
+{
+  "id": "naredba-o-uslovima-koje-u-pogledu-strucne-spreme-radnika-i-opreme-moraju-ispunjavati-organ",
+  "naziv": "Naredba o uslovima koje u pogledu stručne spreme radnika i opreme moraju ispunjavati organizacije udruženog rada za obavljanje kontrole kvaliteta poljoprivrednih i prehrambenih proizvoda i njihovih prerađevina u spoljnotrgovinskom prometu",
+  "vrsta": "naredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 7. stav 6. Zakona o kontroli kvaliteta poljoprivrednih i prehrambenih proizvoda u spoljnotrgovinskom prometu (\"Službeni list SFRJ\", br. 28/75), u sporazumu sa Saveznim komitetom za poljoprivredu, a po pribavljenom mišljenju Privredne komore Jugoslavije, savezni sekretar za tržište i cene izdaje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "4. Kvalitet predmeta opšte upotrebe i životnih namirnica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "39/1975",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1975-08-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "39/1975",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4e4a0b16-8d40-41da-9d4b-282af016e724",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4e4a0b16-8d40-41da-9d4b-282af016e724?lawActId=418381",
+    "pis_guid": "4e4a0b16-8d40-41da-9d4b-282af016e724",
+    "pis_id": 418381,
+    "verzija_guid": "FAFAC06C-667F-41CC-9E8C-E1B84BAB7FE7",
+    "eli": "/eli/rep/slsfrj/ministarstva/naredba/1975/39/1",
+    "glasnici_u_pis": [
+      "39/1975"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "992d3621471c28fa14a35625dac8a699083544b3784fe057c5d5288e47eca08c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

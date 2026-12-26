@@ -90,7 +90,7 @@ o tehničkim normativima za bezbednost od požara i eksplozija objekata maloprod
 
 <a id="cl9-st16"></a>Objekat maloprodaje mora biti udaljen najmanje 2 m od puta namenjenog za prilaz drugim objektima na parceli ili u kompleksu.
 
-###### Član 10 – 1Službeni glasnik RS, broj 85/2021
+###### Član 10
 
 <a id="cl10-st1"></a>Kada je dužina zatvorenih strana objekta manja ili jednaka dve trećine obima osnove objekta, taj objekat se svrstava u skladišni objekat kaveznog tipa. U dužinu zatvorenih strana uračunavaju se samo one strane koje su izvedene kao zatvorene po celoj visini objekta, poštujući uslove efikasne ventilacije.
 

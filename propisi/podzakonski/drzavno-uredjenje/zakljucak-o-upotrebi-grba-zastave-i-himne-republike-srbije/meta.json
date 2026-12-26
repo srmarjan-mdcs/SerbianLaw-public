@@ -1,0 +1,81 @@
+{
+  "id": "zakljucak-o-upotrebi-grba-zastave-i-himne-republike-srbije",
+  "naziv": "Zaključak o upotrebi grba, zastave i himne Republike Srbije",
+  "vrsta": "zakljucak",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu tačke II Zaključka o dopuni Zaključka o upotrebi zastave i himne Republike Srbije („Službeni glasnik RS“, broj 58/06)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "2. Grb, zastava, himna i pečat"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "61/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-07-18"
+    },
+    {
+      "broj": "117/2008",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2008-12-23"
+    },
+    {
+      "broj": "88/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-10-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "88/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ee859a8e-bea7-4466-9ebd-ed023ff7dac4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ee859a8e-bea7-4466-9ebd-ed023ff7dac4?lawActId=231657",
+    "pis_guid": "ee859a8e-bea7-4466-9ebd-ed023ff7dac4",
+    "pis_id": 231657,
+    "verzija_guid": "32471F3C-0783-48A1-B735-747FD4D942B5",
+    "eli": "/eli/rep/sgrs/ministarstva/zakljucak/2006/61/1",
+    "glasnici_u_pis": [
+      "61/2006",
+      "117/2008",
+      "88/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "398ad4a4599434bbb60196138cd59bf97c82347c99cbc4889c8a2d6dd3c2c56b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

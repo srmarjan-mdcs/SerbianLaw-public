@@ -1,0 +1,76 @@
+{
+  "id": "odluka-o-otvaranju-konzulata-republike-srbije-u-ho-si-minu-socijalisticka-republika-vijetn",
+  "naziv": "Odluka o otvaranju Konzulata Republike Srbije u Ho Ši Minu, Socijalistička Republika Vijetnam",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-spoljnim-poslovima",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-03-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b8ab116e-76cc-439a-bdad-cc65b425c97a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b8ab116e-76cc-439a-bdad-cc65b425c97a?lawActId=428029",
+    "pis_guid": "b8ab116e-76cc-439a-bdad-cc65b425c97a",
+    "pis_id": 428029,
+    "verzija_guid": "AC1ABE8C-7C5F-4442-9A2C-44F21E305B7E",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/18/2",
+    "glasnici_u_pis": [
+      "18/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d1541b8c7e97fb750107a3fdb0d5f53094d72ce7e2866cd88b28d651808dee8c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 940 znakova"
+    }
+  ]
+}

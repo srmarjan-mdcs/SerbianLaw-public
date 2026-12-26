@@ -1,0 +1,77 @@
+{
+  "id": "odluka-o-ukidanju-osnovne-skole-21-oktobar-sa-sedistem-u-somboru",
+  "naziv": "Odluka o ukidanju Osnovne škole „21. oktobar” sa sedištem u Somboru",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja",
+      "clanovi": [
+        "36"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-sluzbama",
+      "clanovi": [
+        "27"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "7. Osnovno i predškolsko obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "92/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fbd73a89-b45b-4edb-923c-fa67089af163",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fbd73a89-b45b-4edb-923c-fa67089af163?lawActId=422358",
+    "pis_guid": "fbd73a89-b45b-4edb-923c-fa67089af163",
+    "pis_id": 422358,
+    "verzija_guid": "F0EE185F-2E98-496D-BD8F-A6D7D01B1F2F",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2014/92/2",
+    "glasnici_u_pis": [
+      "92/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "11a679751a22e0d77267a6bba135baff2bf2c66481a6b5fce02eedbbb7fa7f8c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

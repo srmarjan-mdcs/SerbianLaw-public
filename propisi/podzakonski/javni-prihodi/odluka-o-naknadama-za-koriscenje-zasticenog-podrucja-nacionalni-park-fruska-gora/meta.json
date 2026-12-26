@@ -1,0 +1,78 @@
+{
+  "id": "odluka-o-naknadama-za-koriscenje-zasticenog-podrucja-nacionalni-park-fruska-gora",
+  "naziv": "Odluka o naknadama za korišćenje zaštićenog područja „Nacionalni park Fruška gora”",
+  "vrsta": "odluka",
+  "donosilac": "Nadzorni odbor Javnog preduzeća",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-naknadama-za-koriscenje-javnih-dobara",
+      "clanovi": [
+        "105",
+        "106",
+        "107",
+        "108",
+        "109",
+        "110"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "3. Takse i druge dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "28/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-28"
+    },
+    {
+      "broj": "121/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "121/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a66dd894-7f9e-4973-8209-e48bc6574a6a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a66dd894-7f9e-4973-8209-e48bc6574a6a?lawActId=439603",
+    "pis_guid": "a66dd894-7f9e-4973-8209-e48bc6574a6a",
+    "pis_id": 439603,
+    "verzija_guid": "3cda0d25-b69b-4ee5-a64d-d563fc85ccde",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/odluka/2025/28/1",
+    "glasnici_u_pis": [
+      "28/2025",
+      "121/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fcd1e41e2600ee16c339b5fb96d60db91c31ebd01e12ef3fabf3c90447e14699",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "memorandum-o-saradnji-u-oblasti-turizma-izmedju-ministarstva-trgovine-turizma-i-telekomuni-2014",
+  "naziv": "Memorandum o saradnji u oblasti turizma između Ministarstva trgovine, turizma i telekomunikacija Republike Srbije i Ministarstva trgovine i turizma Republike Srpske",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "2. Turizam i ugostiteljstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-11-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0db5ab1f-73a1-4d99-a0d2-ad287fbbcf8b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0db5ab1f-73a1-4d99-a0d2-ad287fbbcf8b?lawActId=413319",
+    "pis_guid": "0db5ab1f-73a1-4d99-a0d2-ad287fbbcf8b",
+    "pis_id": 413319,
+    "verzija_guid": "45801106-A01B-4408-B41A-3E3816709965",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2014/15/2",
+    "glasnici_u_pis": [
+      "15/2014"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d4a74ba03b14be1259ef751c86c51fcca301aad703a58aa11a2b915efdaeab03",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

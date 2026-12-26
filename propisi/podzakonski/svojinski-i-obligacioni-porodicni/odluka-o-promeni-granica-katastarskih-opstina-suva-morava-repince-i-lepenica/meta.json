@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-promeni-granica-katastarskih-opstina-suva-morava-repince-i-lepenica",
+  "naziv": "Odluka o promeni granica katastarskih opština Suva Morava, Repince i Lepenica",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "2. Akti o promeni granica katastarskih opština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-09-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "93/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0bf9dd45-50a2-4800-b266-689c1332f5ed",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0bf9dd45-50a2-4800-b266-689c1332f5ed?lawActId=416918",
+    "pis_guid": "0bf9dd45-50a2-4800-b266-689c1332f5ed",
+    "pis_id": 416918,
+    "verzija_guid": "90C95A6F-533E-49A7-B487-C366DFD97F04",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2003/93/6",
+    "glasnici_u_pis": [
+      "93/2003"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1434f4a129b83b49e9581f8ea281fc244e5e4a06bd3f9962f1819f92100e4c75",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

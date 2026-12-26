@@ -1,0 +1,54 @@
+Na osnovu čl. 478. i 481. Zakona o privrednim društvima („Službeni glasnik RS”, br. 36/11, 99/11, 83/14 – dr. zakon i 5/15), a u vezi sa članom 5. stav 1. Zakona o javnim preduzećima („Službeni glasnik RS”, broj 15/06) i člana 43. stav 1. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 7/14 – US i 44/14),
+
+Vlada donosi
+
+ODLUKU
+
+o promeni pravne forme Javnog preduzeća „Elektromreža Srbije”, Beograd
+
+"Službeni glasnik RS", broj 88 od 28. oktobra 2016.
+
+###### Tačka 1
+
+<a id="tac-1-st1"></a>Menja se pravna forma Javnog preduzeća „Elektromreža Srbije”, Beograd, Kneza Miloša 11, Beograd, matični broj 20054182 (u daljem tekstu: Javno preduzeće) iz pravne forme javnog preduzeća u pravnu formu akcionarskog društva, pod punim poslovnim imenom Akcionarsko društvo „Elektromreža Srbije”, Beograd (u daljem tekstu: Akcionarsko društvo).
+
+<a id="tac-1-st2"></a>Skraćeno poslovno ime Akcionarskog društva glasi: EMS AD Beograd.
+
+<a id="tac-1-st3"></a>Sedište Akcionarskog društva je u Beogradu, Kneza Miloša 11.
+
+###### Tačka 2
+
+<a id="tac-2-st1"></a>Registracijom Akcionarskog društva, nastaju sledeće pravne posledice:
+
+- 1) Javno preduzeće nastavlja da posluje kao akcionarsko društvo i prestaje da posluje kao javno preduzeće;
+- 2) Akcionarsko društvo nastavlja da bude vlasnik celokupne imovine i dužnik svih obaveza Javnog preduzeća;
+- 3) sudski i drugi postupci u ime, odnosno protiv Javnog preduzeća nastavljaju se u ime, odnosno protiv Akcionarskog društva;
+- 4) svi ugovori koje je Javno preduzeće punovažno zaključilo do dana registracije promene pravne forme, ostaju na snazi i Akcionarsko društvo nastavlja da bude ugovorna strana u tim ugovorima bez potrebe zaključenja posebnih aneksa;
+- 5) Osnovni kapital Javnog preduzeća konvertuje se u akcije.
+
+###### Tačka 3
+
+<a id="tac-3-st1"></a>Donošenjem ove odluke utvrđuje se da:
+
+- 1) se osnovni kapital Javnog preduzeća u iznosu od 27.048.840.000,00 (slovima: dvadeset sedam milijardi četrdeset osam miliona osamsto četrdeset hiljada) dinara sa stanjem na dan 31. decembar 2015. godine pretvara u osnovni (akcijski) kapital tako da Republika Srbija stiče 2.704.884 običnih akcija sa pravom glasa, što čini 100% osnovnog akcijskog kapitala Akcionarskog društva;
+- 2) je nominalna vrednost jedne akcije Akcionarskog društva 10.000,00 dinara;
+- 3) je akcijski kapital Akcionarskog društva podeljen na 2.704.884 običnih akcija;
+- 4) ukupan upisani i uneti osnovni kapital Akcionarskog društva sa stanjem na dan 31. decembra 2015. godine, iznosi 27.048.840.000,00 (slovima: dvadeset sedam milijardi četrdeset osam miliona osamsto četrdeset hiljada) dinara;
+- 5) posle promene pravne forme ukupan akcijski kapital Akcionarskog društva iznosi 27.048.840.000,00 dinara;
+- 6) će se na osnovu ove odluke formirati knjiga akcionara nakon registracije akcija kod Centralnog registra, depoa i kliringa hartija od vrednosti.
+
+###### Tačka 4
+
+<a id="tac-4-st1"></a>Ovu odluku objaviti u „Službenom glasniku Republike Srbije”.
+
+## Potpis i prilozi
+
+05 broj 023-10172/2016
+
+U Beogradu, 27. oktobra 2016. godine
+
+Vlada
+
+Predsednik,
+
+Aleksandar Vučić, s.r.

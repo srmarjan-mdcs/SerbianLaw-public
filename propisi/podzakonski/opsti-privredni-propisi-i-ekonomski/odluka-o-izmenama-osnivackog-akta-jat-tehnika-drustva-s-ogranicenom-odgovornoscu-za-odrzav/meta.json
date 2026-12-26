@@ -1,0 +1,68 @@
+{
+  "id": "odluka-o-izmenama-osnivackog-akta-jat-tehnika-drustva-s-ogranicenom-odgovornoscu-za-odrzav",
+  "naziv": "Odluka o izmenama osnivačkog akta \"Jat-Tehnika\" društva s ograničenom odgovornošću za održavanje i opravku vazduhoplova, Beograd",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "173"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "79/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2008-08-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "79/2008",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/59b51a84-5d29-4e7c-a5b6-1dd642246814",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/59b51a84-5d29-4e7c-a5b6-1dd642246814?lawActId=418024",
+    "pis_guid": "59b51a84-5d29-4e7c-a5b6-1dd642246814",
+    "pis_id": 418024,
+    "verzija_guid": "D4A6709F-F094-4D7A-8B79-48B3C3F1592F",
+    "eli": null,
+    "glasnici_u_pis": [
+      "79/2008"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "640cfc5ca49ee5e09d5d1e09c3e12d9c325781ceee0a2525bcba994a4801903c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

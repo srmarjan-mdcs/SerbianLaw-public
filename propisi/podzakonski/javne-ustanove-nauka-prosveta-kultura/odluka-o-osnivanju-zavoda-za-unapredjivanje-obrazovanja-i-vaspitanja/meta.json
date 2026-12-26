@@ -1,0 +1,83 @@
+{
+  "id": "odluka-o-osnivanju-zavoda-za-unapredjivanje-obrazovanja-i-vaspitanja",
+  "naziv": "Odluka o osnivanju Zavoda za unapređivanje obrazovanja i vaspitanja",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja",
+      "clanovi": [
+        "17"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-sluzbama",
+      "clanovi": [
+        "4",
+        "13"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "1. Osnovi obrazovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "73/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-06-25"
+    },
+    {
+      "broj": "5/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-01-22"
+    },
+    {
+      "broj": "45/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-05-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "45/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4001b533-2b26-4be9-af6f-a4588807cae4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4001b533-2b26-4be9-af6f-a4588807cae4?lawActId=422579",
+    "pis_guid": "4001b533-2b26-4be9-af6f-a4588807cae4",
+    "pis_id": 422579,
+    "verzija_guid": "EFF75CB1-D102-436E-B5AE-252E4E12D82B",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2004/73/2",
+    "glasnici_u_pis": [
+      "73/2004",
+      "5/2014",
+      "45/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c8a01506824ace574f63ac5e4331828308cecd35ec29699210d33ccca14839db",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

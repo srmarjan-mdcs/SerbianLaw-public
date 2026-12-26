@@ -1,0 +1,76 @@
+{
+  "id": "evropski-sporazum-o-medjunarodnom-drumskom-transportu-opasnog-tereta-adr-2013-aneksi-a-i-b",
+  "naziv": "Evropski sporazum o međunarodnom drumskom transportu opasnog tereta – ADR 2013 (Aneksi A i B)",
+  "vrsta": "evropski",
+  "donosilac": "Ministarstvo saobraćaja",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 3. stav 1. Zakona o potvrđivanju Evropske konvencije o međunarodnom transportu opasnog tereta u drumskom saobraćaju – ADR 2007 („Službeni glasnik RS – Međunarodni ugovori”, broj 2/10) i tačke 3) Zaključka Vlade 05 broj 037-100720/2013",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-12-17"
+    },
+    {
+      "broj": "2/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-02-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8af0e137-4b78-4b26-a9ee-342f8c32bc7f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8af0e137-4b78-4b26-a9ee-342f8c32bc7f?lawActId=413917",
+    "pis_guid": "8af0e137-4b78-4b26-a9ee-342f8c32bc7f",
+    "pis_id": 413917,
+    "verzija_guid": "39512B56-BA8F-4B30-B1C2-5A63DAFA30CD",
+    "eli": "/eli/rep/mu/ministarstva/ostalo/2013/14/1",
+    "glasnici_u_pis": [
+      "14/2013",
+      "2/2014"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c24b3cd2b2b6ce6c394a624443656b7d0feef1928cade4016b7c3cd5bf69420e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 942 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

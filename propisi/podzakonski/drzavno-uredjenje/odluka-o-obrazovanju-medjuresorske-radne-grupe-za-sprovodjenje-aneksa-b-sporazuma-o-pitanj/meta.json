@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-obrazovanju-medjuresorske-radne-grupe-za-sprovodjenje-aneksa-b-sporazuma-o-pitanj",
+  "naziv": "Odluka o obrazovanju Međuresorske radne grupe za sprovođenje Aneksa B Sporazuma o pitanjima sukcesije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "78/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-08-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "78/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/18940e38-f721-45d9-881c-7ab7d75364f3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/18940e38-f721-45d9-881c-7ab7d75364f3?lawActId=410190",
+    "pis_guid": "18940e38-f721-45d9-881c-7ab7d75364f3",
+    "pis_id": 410190,
+    "verzija_guid": "E4503642-42EB-4402-B52E-B522C14FB0CA",
+    "eli": null,
+    "glasnici_u_pis": [
+      "78/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "046760c6166bfbe9d5796c2f681a308d915cd5b6a2bde3de45e1e03500ede57b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-prenosu-novcane-naknade-gradjanima-koji-su-stekli-status-nosioca-prava-na-besplat",
+  "naziv": "Odluka o prenosu novčane naknade građanima koji su stekli status nosioca prava na besplatne akcije i novčanu naknadu koju građani ostvaruju u postupku privatizacije iz sredstava Akcionarskog fonda",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-pravu-na-besplatne-akcije-i-novcanu-naknadu-koju-gradjani-ostvaruju-u-postupku-pri",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "2. Privatizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "82/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-09-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "82/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/406eed2f-d560-4793-b4cf-4e2ccd07dd70",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/406eed2f-d560-4793-b4cf-4e2ccd07dd70?lawActId=440580",
+    "pis_guid": "406eed2f-d560-4793-b4cf-4e2ccd07dd70",
+    "pis_id": 440580,
+    "verzija_guid": "4238e4a2-fc14-4ab7-ada3-8e943fd55bc4",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2026/82/2",
+    "glasnici_u_pis": [
+      "82/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "95973867cb1dd872757afe4276d29a01af488abd564e09f4e2efe14f30493a9d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

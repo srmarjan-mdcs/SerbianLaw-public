@@ -1,0 +1,84 @@
+{
+  "id": "strategija-razvoja-postanskih-usluga-u-republici-srbiji-za-period-2021-2025-godine",
+  "naziv": "Strategija razvoja poštanskih usluga u Republici Srbiji za period 2021–2025. godine",
+  "vrsta": "strategija",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planskom-sistemu-republike-srbije",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-postanskim-uslugama",
+      "clanovi": [
+        "4"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o poštanskim uslugama",
+      "pis_id": 438301,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "68/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-07-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "68/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2664cdb1-22e7-4e3d-9a85-6e94438b53be",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2664cdb1-22e7-4e3d-9a85-6e94438b53be?lawActId=432473",
+    "pis_guid": "2664cdb1-22e7-4e3d-9a85-6e94438b53be",
+    "pis_id": 432473,
+    "verzija_guid": "41E36C3B-4238-4841-8C14-7B3E268F1681",
+    "eli": "/eli/rep/sgrs/vlada/strategija/2021/68/1",
+    "glasnici_u_pis": [
+      "68/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8810e88fdcccd36c14ea48b206f504b7b05e5904a28074cfd5d51fa0b3a22a87",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

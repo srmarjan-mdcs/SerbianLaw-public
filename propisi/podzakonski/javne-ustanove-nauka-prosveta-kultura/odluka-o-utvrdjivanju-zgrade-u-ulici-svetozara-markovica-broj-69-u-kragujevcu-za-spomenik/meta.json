@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-utvrdjivanju-zgrade-u-ulici-svetozara-markovica-broj-69-u-kragujevcu-za-spomenik",
+  "naziv": "Odluka o utvrđivanju zgrade u Ulici Svetozara Markovića broj 69 u Kragujevcu za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 1997. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "39/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "39/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b0e22f79-a9fb-47f6-b2fd-33d998322e9d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b0e22f79-a9fb-47f6-b2fd-33d998322e9d?lawActId=421078",
+    "pis_guid": "b0e22f79-a9fb-47f6-b2fd-33d998322e9d",
+    "pis_id": 421078,
+    "verzija_guid": "EE8354B0-3968-411E-9689-14643A3358DF",
+    "eli": "/eli/rep/sgrs/vlada/odluka/1997/39/25",
+    "glasnici_u_pis": [
+      "39/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7d3b53a847da2965cde3363c95040e9f1f8949c8d77dd25212b36432d7162010",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[39/1997].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

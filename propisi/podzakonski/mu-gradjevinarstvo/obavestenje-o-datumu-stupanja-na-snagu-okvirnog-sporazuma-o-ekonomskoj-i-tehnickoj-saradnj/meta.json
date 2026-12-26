@@ -1,0 +1,71 @@
+{
+  "id": "obavestenje-o-datumu-stupanja-na-snagu-okvirnog-sporazuma-o-ekonomskoj-i-tehnickoj-saradnj",
+  "naziv": "Obaveštenje o datumu stupanja na snagu Okvirnog sporazuma o ekonomskoj i tehničkoj saradnji između Vlade Republike Srbije i Vlade Mađarske u oblasti infrastrukturnih projekata",
+  "vrsta": "obavestenje",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XII GRAĐEVINARSTVO",
+    "1. Izgradnja objekata"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2f7c7fde-b64c-4c16-921a-3b063e6cc492",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2f7c7fde-b64c-4c16-921a-3b063e6cc492?lawActId=427294",
+    "pis_guid": "2f7c7fde-b64c-4c16-921a-3b063e6cc492",
+    "pis_id": 427294,
+    "verzija_guid": "2617556A-A08F-4C74-B5AC-1443690A3433",
+    "eli": "/eli/rep/mu/ministarstva/drugiakt/2018/15/9",
+    "glasnici_u_pis": [
+      "15/2018"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7b3eb68ecd4582fb4e1b6f29d6b42a44a79f93a8d38473f3a11fbd3791d5ffa8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 573 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "zakljucak-o-utvrdjivanju-plana-implementacije-garancije-za-mlade-za-period-od-2023-do-2026",
+  "naziv": "Zaključak o utvrđivanju Plana implementacije Garancije za mlade za period od 2023. do 2026. godine",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "120/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "120/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d2cf17ef-2c55-4233-81d0-af2fb865a332",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d2cf17ef-2c55-4233-81d0-af2fb865a332?lawActId=436719",
+    "pis_guid": "d2cf17ef-2c55-4233-81d0-af2fb865a332",
+    "pis_id": 436719,
+    "verzija_guid": "88F142E7-A041-4A07-935B-DE9A1BFA7A36",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2023/120/1",
+    "glasnici_u_pis": [
+      "120/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ede53180da1c5f959a9340f38a978b49d4edf37051a061d9b899de9cf540b544",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

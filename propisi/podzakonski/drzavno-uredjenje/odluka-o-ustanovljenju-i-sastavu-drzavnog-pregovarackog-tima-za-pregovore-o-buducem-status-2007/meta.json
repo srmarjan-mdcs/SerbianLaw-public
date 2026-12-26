@@ -1,0 +1,60 @@
+{
+  "id": "odluka-o-ustanovljenju-i-sastavu-drzavnog-pregovarackog-tima-za-pregovore-o-buducem-status-2007",
+  "naziv": "Odluka o ustanovljenju i sastavu Državnog pregovaračkog tima za pregovore o budućem statusu Kosova i Metohije",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.2 Odluke Vlade o obrazovanju radnih tela i osnivanju drugih organizacija u skladu sa Zakonom o Vladi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "86/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-09-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "86/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ec506397-2a84-46a7-ac49-d5e41dc81731",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ec506397-2a84-46a7-ac49-d5e41dc81731?lawActId=410189",
+    "pis_guid": "ec506397-2a84-46a7-ac49-d5e41dc81731",
+    "pis_id": 410189,
+    "verzija_guid": "5F6246C2-0721-40CE-BE92-99DF340BD428",
+    "eli": null,
+    "glasnici_u_pis": [
+      "86/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c6f8427722208b5c2a14e0822be50b9e1757e45c02239e050d5f0a98e39cedf3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

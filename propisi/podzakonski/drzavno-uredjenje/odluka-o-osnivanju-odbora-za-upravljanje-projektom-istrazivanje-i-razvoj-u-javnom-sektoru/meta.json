@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-osnivanju-odbora-za-upravljanje-projektom-istrazivanje-i-razvoj-u-javnom-sektoru",
+  "naziv": "Odluka o osnivanju Odbora za upravljanje projektom „Istraživanje i razvoj u javnom sektoru”",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "6",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "93/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a3cc059a-6a12-4449-9dde-5c34976ad1ef",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a3cc059a-6a12-4449-9dde-5c34976ad1ef?lawActId=436273",
+    "pis_guid": "a3cc059a-6a12-4449-9dde-5c34976ad1ef",
+    "pis_id": 436273,
+    "verzija_guid": "1CA17F35-7340-4B69-8921-FFC772FD63A3",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/93/13",
+    "glasnici_u_pis": [
+      "93/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8ffacb40357ec41e57bb127d079f32472897fddb26fd9b7c10653ef35c5061ad",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

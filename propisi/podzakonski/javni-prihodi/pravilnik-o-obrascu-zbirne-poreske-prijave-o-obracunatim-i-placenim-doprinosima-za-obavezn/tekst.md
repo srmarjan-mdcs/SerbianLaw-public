@@ -39,9 +39,7 @@ o obrascu zbirne poreske prijave o obračunatim i plaćenim doprinosima za obave
 
 <a id="cl3-st4"></a>Novčani iznosi se unose u poreske prijave, kao i u instrumente platnog prometa prilikom uplate, u dinarima, zaokruženi na cele brojeve2. Podaci o broju zaposlenih unose se u celom broju.
 
-#### 1Službeni glasnik RS, broj 15/2012
-
-###### Član 4 – 2Službeni glasnik RS, broj 61/2013
+###### Član 4
 
 <a id="cl4-st1"></a>Poresku prijavu PP OD sa specifikacijom OS o uplati doprinosa za svakog obveznika – osiguranika,* poslodavac podnosi odvojeno za isplate:
 

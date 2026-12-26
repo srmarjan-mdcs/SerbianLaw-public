@@ -1,0 +1,62 @@
+{
+  "id": "odluka-o-utvrdjivanju-crkve-vaznesenja-hristovog-u-stavlju-za-spomenik-kulture",
+  "naziv": "Odluka o utvrđivanju crkve Vaznesenja Hristovog u Štavlju za spomenik kulture",
+  "vrsta": "odluka",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-kulturnim-dobrima",
+      "clanovi": [
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "11. Kulturna dobra",
+    "Akti o utvrđivanju spomenika kulture objavljeni u \"Službenom glasniku Republike Srbije\" u 2000. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2000",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2000",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b10e961a-eb5c-46b0-a089-9f4eae7083ac",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b10e961a-eb5c-46b0-a089-9f4eae7083ac?lawActId=420959",
+    "pis_guid": "b10e961a-eb5c-46b0-a089-9f4eae7083ac",
+    "pis_id": 420959,
+    "verzija_guid": "07914D6C-D34C-4E8E-8B86-6B930227317C",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2000/5/43",
+    "glasnici_u_pis": [
+      "5/2000"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "27b0bec60b1f37ff8f721704648cf7d6405578067edd4ab3ce2f7e4abc83c319",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[5/2000].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "zakljucak-o-postupku-oglasavanja-prvog-javnog-konkursa-za-polozaje-koje-popunjava-vlada",
+  "naziv": "Zaključak o postupku oglašavanja prvog javnog konkursa za položaje koje popunjava Vlada",
+  "vrsta": "zakljucak",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [
+        "61"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "75/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-09-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "75/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8a87bd48-9127-4668-99c2-68fee2f50262",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8a87bd48-9127-4668-99c2-68fee2f50262?lawActId=418691",
+    "pis_guid": "8a87bd48-9127-4668-99c2-68fee2f50262",
+    "pis_id": 418691,
+    "verzija_guid": "321C3BAD-F1CF-4DA1-9672-FC8E32EDAEDF",
+    "eli": "/eli/rep/sgrs/vlada/zakljucak/2006/75/1",
+    "glasnici_u_pis": [
+      "75/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f52b2f135e171f483edc9022d4e7d74dbb9b15074d026819c5b015ce0c8ec928",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

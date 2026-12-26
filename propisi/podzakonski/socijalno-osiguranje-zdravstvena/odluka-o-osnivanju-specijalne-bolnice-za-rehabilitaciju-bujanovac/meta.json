@@ -1,0 +1,70 @@
+{
+  "id": "odluka-o-osnivanju-specijalne-bolnice-za-rehabilitaciju-bujanovac",
+  "naziv": "Odluka o osnivanju Specijalne bolnice za rehabilitaciju Bujanovac",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "46",
+        "48"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "3. Osnivački akti zdravstvenih ustanova"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-03-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d2bd977f-238d-4eef-9a88-88ce812f3e71",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d2bd977f-238d-4eef-9a88-88ce812f3e71?lawActId=425419",
+    "pis_guid": "d2bd977f-238d-4eef-9a88-88ce812f3e71",
+    "pis_id": 425419,
+    "verzija_guid": "4A1DFB1A-8820-4AB4-878B-C3475F898A3E",
+    "eli": null,
+    "glasnici_u_pis": [
+      "31/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4ad7134f5d4bbcf3f590d07d73b65c3ea95563693c2add885960f01405240a85",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-izradi-strateske-procene-uticaja-strategije-poljoprivrede-i-ruralnog-razvoja-repu",
+  "naziv": "Odluka o izradi Strateške procene uticaja Strategije poljoprivrede i ruralnog razvoja Republike Srbije za period 2026-2034. godine na životnu sredinu",
+  "vrsta": "odluka",
+  "donosilac": "Ministarstvo poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/92a36a2c-f1b0-4270-909e-9b42784e3220",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/92a36a2c-f1b0-4270-909e-9b42784e3220?lawActId=440003",
+    "pis_guid": "92a36a2c-f1b0-4270-909e-9b42784e3220",
+    "pis_id": 440003,
+    "verzija_guid": "61b660da-ed1e-4467-9d1c-c699b9df128b",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2026/36/1",
+    "glasnici_u_pis": [
+      "36/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dbf2e75d8509e62f84e8fec4ef16087bb970db437355569fb84c3632a24d30cd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

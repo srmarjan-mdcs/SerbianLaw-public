@@ -1,0 +1,61 @@
+{
+  "id": "memorandum-o-saradnji-izmedju-diplomatske-akademije-ministarstva-spoljnih-poslova-republik",
+  "naziv": "Memorandum o saradnji između Diplomatske akademije Ministarstva spoljnih poslova Republike Srbije i Nacionalnog instituta za diplomatiju i međunarodne odnose Ministarstva spoljnih poslova i međunarodne saradnje Kraljevine Kambodže",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "2. Spoljna politika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3d5e3a64-5d60-450f-bd14-8db96231ae3a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3d5e3a64-5d60-450f-bd14-8db96231ae3a?lawActId=436667",
+    "pis_guid": "3d5e3a64-5d60-450f-bd14-8db96231ae3a",
+    "pis_id": 436667,
+    "verzija_guid": "0E8B8015-F855-4431-9674-EFB02903714B",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2023/7/5",
+    "glasnici_u_pis": [
+      "7/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3bd2413c2cf334dd1cef29d217ec25ef3f4e7c0219bb4c89a8c34566bff3238c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

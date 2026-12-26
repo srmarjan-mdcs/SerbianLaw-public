@@ -1,0 +1,59 @@
+{
+  "id": "kodeks-ponasanja-clanova-saveta-regulatornog-tela-za-elektronske-medije",
+  "naziv": "Kodeks ponašanja članova Saveta Regulatornog tela za elektronske medije",
+  "vrsta": "kodeks",
+  "donosilac": "Savet Regulatornog tela za elektronske medije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 9. Statuta Republičke radiodifuzne agencije („Službeni glasnik RS”, broj 102/05)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "9. Informisanje i oglašavanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "112/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-12-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "112/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/82c6bb52-92e0-4833-9cae-66f16a799b08",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/82c6bb52-92e0-4833-9cae-66f16a799b08?lawActId=424479",
+    "pis_guid": "82c6bb52-92e0-4833-9cae-66f16a799b08",
+    "pis_id": 424479,
+    "verzija_guid": "E6E1B3F0-EF2B-4A63-A0D1-17A908040541",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/drugiakt/2017/112/1",
+    "glasnici_u_pis": [
+      "112/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3676593738a6cc573a4274757fdb88e53720064598397c186e6827ff63aa01f1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

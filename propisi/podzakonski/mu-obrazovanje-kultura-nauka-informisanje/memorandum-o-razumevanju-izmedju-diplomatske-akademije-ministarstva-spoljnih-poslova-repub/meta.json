@@ -1,0 +1,65 @@
+{
+  "id": "memorandum-o-razumevanju-izmedju-diplomatske-akademije-ministarstva-spoljnih-poslova-repub",
+  "naziv": "Memorandum o razumevanju između Diplomatske akademije Ministarstva spoljnih poslova Republike Srbije i Diplomatske akademije „Kazi Dikambajev” Ministarstva spoljnih poslova Kirgiske Republike",
+  "vrsta": "memorandum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "1. Obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-05-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/930b182d-e439-4942-8aee-e22b0770b0cc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/930b182d-e439-4942-8aee-e22b0770b0cc?lawActId=435479",
+    "pis_guid": "930b182d-e439-4942-8aee-e22b0770b0cc",
+    "pis_id": 435479,
+    "verzija_guid": "B4DD7204-FD5E-4A56-AA0D-5ECDCB7CE1F6",
+    "eli": "/eli/rep/mu/ministarstva/memorandum/2023/3/1",
+    "glasnici_u_pis": [
+      "3/2023"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b1ffcb99fbf7d53b5eef7988c479624543f6618c3d63fc8675604a0d169b3619",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

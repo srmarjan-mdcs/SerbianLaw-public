@@ -1,0 +1,150 @@
+{
+  "id": "javnobeleznicka-tarifa",
+  "naziv": "Javnobeležnička tarifa",
+  "vrsta": "javnobeleznicka",
+  "donosilac": "Ministar pravde",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnom-beleznistvu",
+      "clanovi": [
+        "135"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "4. Advokatura, javno beležništvo i besplatna pravna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "91/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-08-29"
+    },
+    {
+      "broj": "103/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-09-25"
+    },
+    {
+      "broj": "138/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-12-17"
+    },
+    {
+      "broj": "12/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-02-12"
+    },
+    {
+      "broj": "17/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-03-06"
+    },
+    {
+      "broj": "67/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-07-07"
+    },
+    {
+      "broj": "98/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-11-03"
+    },
+    {
+      "broj": "14/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-03-06"
+    },
+    {
+      "broj": "49/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-07-08"
+    },
+    {
+      "broj": "17/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-02-28"
+    },
+    {
+      "broj": "91/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-06-26"
+    },
+    {
+      "broj": "36/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-04-09"
+    },
+    {
+      "broj": "59/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-07-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "59/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b2a8622c-f008-45c7-8bca-0cb929d79cbe",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b2a8622c-f008-45c7-8bca-0cb929d79cbe?lawActId=438817",
+    "pis_guid": "b2a8622c-f008-45c7-8bca-0cb929d79cbe",
+    "pis_id": 438817,
+    "verzija_guid": "51f0b86e-3c90-4d5c-aad6-1cdcb9285b27",
+    "eli": "/eli/rep/sgrs/ministarstva/ostalo/2014/91/1",
+    "glasnici_u_pis": [
+      "91/2014",
+      "103/2014",
+      "138/2014",
+      "12/2016",
+      "17/2017",
+      "67/2017",
+      "98/2017",
+      "14/2019",
+      "49/2019",
+      "17/2020",
+      "91/2020",
+      "36/2021",
+      "59/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4b0b665afae430b4d7d5fafaa77fc3f294d0372750d72d3ef5917d2ba9e1192a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

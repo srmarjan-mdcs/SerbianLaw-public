@@ -1,0 +1,85 @@
+{
+  "id": "odluka-o-osnivanju-privrednog-drustva-bio4-d-o-o-beograd",
+  "naziv": "Odluka o osnivanju privrednog društva „BIO4” d.o.o. Beograd",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-privrednim-drustvima",
+      "clanovi": [
+        "11",
+        "141"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Osnivački akti privrednih društava i preduzeća"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "54/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-06-30"
+    },
+    {
+      "broj": "16/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-03-01"
+    },
+    {
+      "broj": "24/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-03-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/be544827-9252-4760-9f9d-fa4c93c35ee3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/be544827-9252-4760-9f9d-fa4c93c35ee3?lawActId=439850",
+    "pis_guid": "be544827-9252-4760-9f9d-fa4c93c35ee3",
+    "pis_id": 439850,
+    "verzija_guid": "3975531e-b311-4c8f-9b1f-930350d4e523",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2023/54/2",
+    "glasnici_u_pis": [
+      "54/2023",
+      "16/2024",
+      "24/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1e652d7b8cedc4c0716c5478e365796b1508036e8149da09a49f94580d5cfc6c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "odluka-o-osnivanju-tela-za-koordinaciju-poslova-i-usmeravanje-aktivnosti-u-vezi-sa-ucescem",
+  "naziv": "Odluka o osnivanju Tela za koordinaciju poslova i usmeravanje aktivnosti u vezi sa učešćem Vojske Srbije i drugih snaga odbrane u multinacionalnim operacijama",
+  "vrsta": "odluka",
+  "donosilac": "Vlada",
+  "polozaj": "odlukaVlade",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17a",
+        "43"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-upotrebi-vojske-srbije-i-drugih-snaga-odbrane-u-multinacionalinim-operacijama-van",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "2. Vojska Srbije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-08-30"
+    },
+    {
+      "broj": "109/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-11-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/03b593e2-63f7-4c1c-8b85-7ccb49ae5696",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/03b593e2-63f7-4c1c-8b85-7ccb49ae5696?lawActId=433024",
+    "pis_guid": "03b593e2-63f7-4c1c-8b85-7ccb49ae5696",
+    "pis_id": 433024,
+    "verzija_guid": "A189B82C-43A2-44E3-9D2D-45F216798D5C",
+    "eli": "/eli/rep/sgrs/vlada/odluka/2019/62/8",
+    "glasnici_u_pis": [
+      "62/2019",
+      "109/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b9ef95809aa804d94858a1546455aec6d1cd4d1e8318ea7bc3d73bc4c141c992",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

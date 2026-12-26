@@ -1,0 +1,79 @@
+{
+  "id": "odluka-o-smernicama-za-primenu-odredaba-zakona-o-sprecavanju-pranja-novca-i-finansiranja-t",
+  "naziv": "Odluka o Smernicama za primenu odredaba Zakona o sprečavanju pranja novca i finansiranja terorizma za obveznike nad kojima Narodna banka Srbije vrši nadzor",
+  "vrsta": "odluka",
+  "donosilac": "Izvršni odbor Narodne banke Srbije",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-narodnoj-banci-srbije",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-sprecavanju-pranja-novca-i-finansiranja-terorizma",
+      "clanovi": [
+        "6",
+        "38",
+        "39",
+        "114"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "5. Sprečavanje pranja novca i finansiranja terorizma i ograničavanje raspolaganja imovinom"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-05-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "41/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f64ea7d6-e54a-4bd5-bab0-1a0128933459",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f64ea7d6-e54a-4bd5-bab0-1a0128933459?lawActId=438589",
+    "pis_guid": "f64ea7d6-e54a-4bd5-bab0-1a0128933459",
+    "pis_id": 438589,
+    "verzija_guid": "46099aa1-0477-4f04-bd89-6e80edd239eb",
+    "eli": "/eli/rep/sgrs/narodnabanka/odluka/2025/41/1",
+    "glasnici_u_pis": [
+      "41/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1c556fb96f148cf93424260c7e2a23d3c2c7317677a7e5079f792bcbe50d8b91",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "vise_akata_u_tekstu",
+      "opis": "iza potpisa ima još akata (3); njihov tekst je u prilogu, bez podele na odredbe"
+    }
+  ]
+}

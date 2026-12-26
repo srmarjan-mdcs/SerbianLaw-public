@@ -1,0 +1,66 @@
+{
+  "id": "dinarski-iznosi-mesecnih-zarada-iz-clana-15v-st-5-i-6-zakona-o-porezu-na-dohodak-gradjana",
+  "naziv": "Dinarski iznosi mesečnih zarada iz člana 15v st. 5. i 6. Zakona o porezu na dohodak građana, za 2026. godinu",
+  "vrsta": "dinarski",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-porezu-na-dohodak-gradjana",
+      "clanovi": [
+        "12a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "115/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "115/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bf550c81-09db-4395-a721-1e87d89c3473",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bf550c81-09db-4395-a721-1e87d89c3473?lawActId=439487",
+    "pis_guid": "bf550c81-09db-4395-a721-1e87d89c3473",
+    "pis_id": 439487,
+    "verzija_guid": "557bcf80-0df8-44b0-b65a-0b5b595137bc",
+    "eli": "/eli/rep/sgrs/vlada/iznos/2025/115/2",
+    "glasnici_u_pis": [
+      "115/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b812ecb819b9e8027eae7967381aad2a638babad18d971bfcd4fe105937692ac",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}
