@@ -97,10 +97,11 @@ class _Vidljivo(HTMLParser):
 def uporedi(html: str, izvorni: str) -> list[str]:
     """Delovi vidljivog teksta stranice kojih nema u `izvorni.txt`, i redovi kojih nema na stranici."""
     p = _Vidljivo()
+    html = pis_tekst.popravi_oznake(html)  # prvo: zatvara prekinut stil, da ga izrazi ispod ne zatvore na pogrešnom mestu
     # <p style="text-align: right; >У Београду</p>: navodnik koji nije zatvoren progutao bi tekst pasusa
     html = NEZATVOREN_NAVODNIK_RE.sub(r'\1">', html)
     html = NEZATVOREN_PASUS_RE.sub(r'\1">', html)
-    p.feed(pis_tekst.popravi_oznake(html))
+    p.feed(html)
     p.close()
     delovi = [(znaci(t), sak) for t, sak in p.tekst]
     izvor = "".join(z for z, _ in delovi)
